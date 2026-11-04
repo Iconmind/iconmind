@@ -175,6 +175,26 @@ const ANCHORED = new Set([
   "devtools/run-next", // same play button again
   "security/remove-lock", // a padlock is a heavy left body; the minus beside it cannot balance that
   "ai/checkpoint-alert", "ai/remove-checkpoint", "ai/next-milestone", // a flag pole is a heavy left edge; the small mark beside it cannot balance that
+  // R50–R55, the everyday domains. Landforms stand on the ground line they are drawn from:
+  // a mountain, a valley or a slide is its horizon, and the ink sits on it by definition.
+  "weather/mountain", "weather/snow-mountain", "weather/valley", "weather/landslide",
+  "weather/avalanche", "weather/cliff", "weather/landfill", "weather/volcano",
+  "weather/volcano-peak",
+  // Dawn and dusk are a sun on the horizon line; the half-disc sits on it as in `sunrise`.
+  "weather/dawn", "weather/dusk",
+  // What grows stands on the ground: grass, a harvested field and a reef on its seabed.
+  "weather/grass", "weather/harvest", "weather/coral-reef",
+  // A chimney stands on the ground it smokes over.
+  "weather/emissions",
+  // A funnel hangs from its cloud, the same standing as the filter funnel above.
+  "weather/tornado",
+  // Beaufort is bars on a baseline, exactly as chart-bar; the anomaly is a line on axes.
+  "weather/beaufort", "weather/temperature-anomaly",
+  // Travel's pins share `location`'s teardrop: the payload rides in the head.
+  "travel/pin-start", "travel/pin-end", "travel/eta-arrival", "travel/point-of-interest",
+  "travel/travel-alert",
+  // A building and a stair stand on their floor; a shower head hangs from its pipe.
+  "education/museum", "home/staircase", "home/shower-head",
 ]);
 
 function inkStats(svg: string, size: number) {
