@@ -1,0 +1,19 @@
+# Graphify maps the code, not the icon set: the data below is generated or drawn,
+# 79k files that say nothing about how the project works.
+packages/icons/icons/
+packages/icons/dist/
+packages/blade/resources/
+packages/flutter/lib/src/generated/
+packages/*/src/generated/
+packages/*/dist/
+apps/web/public/
+apps/web/out/
+apps/web/.source/
+apps/web/.next/
+**/*.svg
+**/*.png
+**/*.json
+**/*.md
+**/*.mdx
+**/*.txt
+graphify-out/
