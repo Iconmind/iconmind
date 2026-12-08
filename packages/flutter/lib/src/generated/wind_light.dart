@@ -4,6 +4,6 @@ import '../data.dart';
 /// WindLight
 const IconMindData windLight = IconMindData(
   'wind-light',
-  [N('M3 8h16'), N('M5 15h16')],
-  [N.halo('M3 8h16'), N.halo('M5 15h16'), N('M3 8h16'), N('M5 15h16')],
+  [N('M3 9h11a3 3 0 1 0 -3 -3'), N('M7 19h14')],
+  [N.halo('M3 9h11a3 3 0 1 0 -3 -3'), N.halo('M7 19h14'), N('M3 9h11a3 3 0 1 0 -3 -3'), N('M7 19h14')],
 );

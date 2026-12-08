@@ -4,6 +4,6 @@ import '../data.dart';
 /// RouteMarker
 const IconMindData routeMarker = IconMindData(
   'route-marker',
-  [N('M6 3h12v9l-6 6 -6 -6Z'), N('m9.5 8 2.5 2.5L14.5 8')],
-  [N.tint('M6 3h12v9l-6 6 -6 -6Z'), N('M6 3h12v9l-6 6 -6 -6Z'), N('m9.5 8 2.5 2.5L14.5 8')],
+  [N('M6 5.5h12v9l-6 6 -6 -6Z'), N('M9.5 10.5 12 13l2.5 -2.5')],
+  [N.tint('M6 5.5h12v9l-6 6 -6 -6Z'), N('M6 5.5h12v9l-6 6 -6 -6Z'), N('M9.5 10.5 12 13l2.5 -2.5')],
 );

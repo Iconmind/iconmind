@@ -4,6 +4,6 @@ import '../data.dart';
 /// Toothbrush
 const IconMindData toothbrush = IconMindData(
   'toothbrush',
-  [N('M9 3h6v7H9Z'), N('M12 10v11'), N('M9 6h6')],
-  [N.tint('M9 3h6v7H9Z'), N('M9 3h6v7H9Z'), N('M12 10v11'), N('M9 6h6')],
+  [N('M4 20 15 9'), N('m13 7 4 -4 4 4 -4 4Z'), N('m15 5 4 4')],
+  [N.tint('m13 7 4 -4 4 4 -4 4Z'), N('M4 20 15 9'), N('m13 7 4 -4 4 4 -4 4Z'), N('m15 5 4 4')],
 );

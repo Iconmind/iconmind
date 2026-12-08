@@ -4,6 +4,6 @@ import '../data.dart';
 /// Windsock
 const IconMindData windsock = IconMindData(
   'windsock',
-  [N('M3 3v18'), N('M6 6h6l6 6 -6 6H6Z'), N('M12 6v12')],
-  [N.tint('M6 6h6l6 6 -6 6H6Z'), N('M3 3v18'), N('M6 6h6l6 6 -6 6H6Z'), N('M12 6v12')],
+  [N('M5.5 3v18'), N('M8.5 6h6l6 6 -6 6h-6Z'), N('M14.5 6v12')],
+  [N.tint('M8.5 6h6l6 6 -6 6h-6Z'), N('M5.5 3v18'), N('M8.5 6h6l6 6 -6 6h-6Z'), N('M14.5 6v12')],
 );

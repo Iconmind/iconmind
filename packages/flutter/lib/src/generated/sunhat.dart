@@ -4,6 +4,6 @@ import '../data.dart';
 /// Sunhat
 const IconMindData sunhat = IconMindData(
   'sunhat',
-  [N('M2 15h20'), N('M6 15a6 6 0 0 1 12 0'), N('M6 19h12')],
-  [N.halo('M2 15h20'), N.halo('M6 15a6 6 0 0 1 12 0'), N.halo('M6 19h12'), N('M2 15h20'), N('M6 15a6 6 0 0 1 12 0'), N('M6 19h12')],
+  [N('M7 16v-5a5 5 0 0 1 10 0v5'), N('M2 15c3 3 17 3 20 0')],
+  [N.halo('M7 16v-5a5 5 0 0 1 10 0v5'), N.halo('M2 15c3 3 17 3 20 0'), N('M7 16v-5a5 5 0 0 1 10 0v5'), N('M2 15c3 3 17 3 20 0')],
 );

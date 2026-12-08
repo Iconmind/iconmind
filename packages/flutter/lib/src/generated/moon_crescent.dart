@@ -4,6 +4,6 @@ import '../data.dart';
 /// MoonCrescent
 const IconMindData moonCrescent = IconMindData(
   'moon-crescent',
-  [N('M15 3a9 9 0 1 0 0 18 7 7 0 0 1 0 -18')],
-  [N.tint('M15 3a9 9 0 1 0 0 18 7 7 0 0 1 0 -18'), N('M15 3a9 9 0 1 0 0 18 7 7 0 0 1 0 -18')],
+  [N('M17.5 3a9 9 0 1 0 0 18 7 7 0 0 1 0 -18')],
+  [N.tint('M17.5 3a9 9 0 1 0 0 18 7 7 0 0 1 0 -18'), N('M17.5 3a9 9 0 1 0 0 18 7 7 0 0 1 0 -18')],
 );

@@ -4,6 +4,6 @@ import '../data.dart';
 /// MapScale
 const IconMindData mapScale = IconMindData(
   'map-scale',
-  [N('M3 11h18'), N('M3 11v6'), N('M9 11v4'), N('M15 11v4'), N('M21 11v6')],
-  [N.halo('M3 11h18'), N.halo('M3 11v6'), N.halo('M9 11v4'), N.halo('M15 11v4'), N.halo('M21 11v6'), N('M3 11h18'), N('M3 11v6'), N('M9 11v4'), N('M15 11v4'), N('M21 11v6')],
+  [N('M3 12h18'), N('M3 7v10'), N('M9 12v3'), N('M15 12v3'), N('M21 7v10')],
+  [N.halo('M3 12h18'), N.halo('M3 7v10'), N.halo('M9 12v3'), N.halo('M15 12v3'), N.halo('M21 7v10'), N('M3 12h18'), N('M3 7v10'), N('M9 12v3'), N('M15 12v3'), N('M21 7v10')],
 );

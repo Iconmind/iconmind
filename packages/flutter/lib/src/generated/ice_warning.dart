@@ -4,6 +4,6 @@ import '../data.dart';
 /// IceWarning
 const IconMindData iceWarning = IconMindData(
   'ice-warning',
-  [N('M12 3.5 21.5 20h-19Z'), N('M9 11.5v5m-2.5 0 5 -5'), N('M15 13.5v5m-2.5 0 5 -5')],
-  [N.tint('M12 3.5 21.5 20h-19Z'), N('M12 3.5 21.5 20h-19Z'), N('M9 11.5v5m-2.5 0 5 -5'), N('M15 13.5v5m-2.5 0 5 -5')],
+  [N('m12 2 9.5 16.5h-19Z'), N('M9 10v5m-2.5 0 5 -5'), N('M15 12v5m-2.5 0 5 -5')],
+  [N.tint('m12 2 9.5 16.5h-19Z'), N('m12 2 9.5 16.5h-19Z'), N('M9 10v5m-2.5 0 5 -5'), N('M15 12v5m-2.5 0 5 -5')],
 );

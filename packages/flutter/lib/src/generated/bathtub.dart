@@ -4,6 +4,6 @@ import '../data.dart';
 /// Bathtub
 const IconMindData bathtub = IconMindData(
   'bathtub',
-  [N('M3 11h18v4a4 4 0 0 1 -4 4H7a4 4 0 0 1 -4 -4Z'), N('M6 18.5V21'), N('M18 18.5V21'), N('M3 11V7')],
-  [N.tint('M3 11h18v4a4 4 0 0 1 -4 4H7a4 4 0 0 1 -4 -4Z'), N('M3 11h18v4a4 4 0 0 1 -4 4H7a4 4 0 0 1 -4 -4Z'), N('M6 18.5V21'), N('M18 18.5V21'), N('M3 11V7')],
+  [N('M3 8.5h18v4a4 4 0 0 1 -4 4H7a4 4 0 0 1 -4 -4Z'), N('M6 16v2.5'), N('M18 16v2.5'), N('M3 8.5v-4')],
+  [N.tint('M3 8.5h18v4a4 4 0 0 1 -4 4H7a4 4 0 0 1 -4 -4Z'), N('M3 8.5h18v4a4 4 0 0 1 -4 4H7a4 4 0 0 1 -4 -4Z'), N('M6 16v2.5'), N('M18 16v2.5'), N('M3 8.5v-4')],
 );

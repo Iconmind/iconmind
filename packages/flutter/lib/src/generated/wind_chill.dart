@@ -4,6 +4,6 @@ import '../data.dart';
 /// WindChill
 const IconMindData windChill = IconMindData(
   'wind-chill',
-  [N('M8 4v8m-4 0 8 -8'), N('M4 16h11a3 3 0 1 1 -3 3'), N('M4 20h14')],
-  [N.halo('M8 4v8m-4 0 8 -8'), N.halo('M4 16h11a3 3 0 1 1 -3 3'), N.halo('M4 20h14'), N('M8 4v8m-4 0 8 -8'), N('M4 16h11a3 3 0 1 1 -3 3'), N('M4 20h14')],
+  [N('M16 2v8m-4 0 8 -8'), N('M3 14h12a3 3 0 1 1 -3 3'), N('M4 20h10')],
+  [N.halo('M16 2v8m-4 0 8 -8'), N.halo('M3 14h12a3 3 0 1 1 -3 3'), N.halo('M4 20h10'), N('M16 2v8m-4 0 8 -8'), N('M3 14h12a3 3 0 1 1 -3 3'), N('M4 20h10')],
 );

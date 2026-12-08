@@ -4,6 +4,6 @@ import '../data.dart';
 /// Nappy
 const IconMindData nappy = IconMindData(
   'nappy',
-  [N('M5 8h14l-7 7Z'), N('M5 8V5h4v3'), N('M15 8V5h4v3')],
-  [N.tint('M5 8h14l-7 7Z'), N('M5 8h14l-7 7Z'), N('M5 8V5h4v3'), N('M15 8V5h4v3')],
+  [N('M5 11.5h14l-7 7Z'), N('M5 11.5v-3h4v3'), N('M15 11.5v-3h4v3')],
+  [N.tint('M5 11.5h14l-7 7Z'), N('M5 11.5h14l-7 7Z'), N('M5 11.5v-3h4v3'), N('M15 11.5v-3h4v3')],
 );

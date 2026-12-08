@@ -4,6 +4,6 @@ import '../data.dart';
 /// Roof
 const IconMindData roof = IconMindData(
   'roof',
-  [N('M2 18 12 8l10 10Z'), N('M7 13h10'), N('M12 13v5')],
-  [N.tint('M2 18 12 8l10 10Z'), N('M2 18 12 8l10 10Z'), N('M7 13h10'), N('M12 13v5')],
+  [N('m2 15.5 10 -10 10 10Z'), N('M7 10.5h10'), N('M12 10.5v5')],
+  [N.tint('m2 15.5 10 -10 10 10Z'), N('m2 15.5 10 -10 10 10Z'), N('M7 10.5h10'), N('M12 10.5v5')],
 );

@@ -4,6 +4,6 @@ import '../data.dart';
 /// Doormat
 const IconMindData doormat = IconMindData(
   'doormat',
-  [N('m3 16 7 -7h4l7 7Z'), N('M8 12h8')],
-  [N.tint('m3 16 7 -7h4l7 7Z'), N('m3 16 7 -7h4l7 7Z'), N('M8 12h8')],
+  [N('M2 18 7 6h10l5 12Z'), N('M7 12h10')],
+  [N.tint('M2 18 7 6h10l5 12Z'), N('M2 18 7 6h10l5 12Z'), N('M7 12h10')],
 );

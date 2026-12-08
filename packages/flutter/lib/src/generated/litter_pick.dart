@@ -4,6 +4,6 @@ import '../data.dart';
 /// LitterPick
 const IconMindData litterPick = IconMindData(
   'litter-pick',
-  [N('m4 4 9 9'), N('m13 13 -3 3'), N('m13 13 3 3'), N('M8 19h6v3H8Z')],
-  [N.tint('M8 19h6v3H8Z'), N('m4 4 9 9'), N('m13 13 -3 3'), N('m13 13 3 3'), N('M8 19h6v3H8Z')],
+  [N('m6 3 9 9'), N('m15 12 -3 3'), N('m15 12 3 3'), N('M10 17.5h6v3h-6Z')],
+  [N.tint('M10 17.5h6v3h-6Z'), N('m6 3 9 9'), N('m15 12 -3 3'), N('m15 12 3 3'), N('M10 17.5h6v3h-6Z')],
 );

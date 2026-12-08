@@ -4,6 +4,6 @@ import '../data.dart';
 /// Bookshelf
 const IconMindData bookshelf = IconMindData(
   'bookshelf',
-  [N('M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2Z'), N('M3 12h18'), N('M7 5v5'), N('M10 5v5'), N('M14 14v5'), N('M17 14v5')],
-  [N.tint('M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2Z'), N('M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2Z'), N('M3 12h18'), N('M7 5v5'), N('M10 5v5'), N('M14 14v5'), N('M17 14v5')],
+  [N('M3 3v18h18V3'), N('M3 12h18'), N('M7 5v7'), N('M10 5v7'), N('M15 14v7')],
+  [N.halo('M3 3v18h18V3'), N.halo('M3 12h18'), N.halo('M7 5v7'), N.halo('M10 5v7'), N.halo('M15 14v7'), N('M3 3v18h18V3'), N('M3 12h18'), N('M7 5v7'), N('M10 5v7'), N('M15 14v7')],
 );
