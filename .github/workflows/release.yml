@@ -77,14 +77,13 @@ jobs:
           git add -A
           git commit -m "chore: release v$VERSION"
 
-      # setup-node's registry-url points NPM_CONFIG_USERCONFIG at its own .npmrc, which
-      # reads the token from NODE_AUTH_TOKEN — so that env var is the ONLY place npm will
-      # look. A hand-written ~/.npmrc was tried first and silently ignored; every publish
-      # then failed E404, which is how npm spells "unauthorised" for scoped packages.
+      # npm Trusted Publishing: every @iconmind package trusts this workflow file in
+      # Iconmind/iconmind, and npm (11.5+, shipped with Node 24) trades the job's OIDC token
+      # (id-token: write above) for a one-time publish credential. There is no NPM_TOKEN to
+      # expire: the granular token that was here ran out in December 2026 and the 0.8.5
+      # publish failed E404, which is how npm spells "unauthorised" for scoped packages.
       - name: Build and publish to npm
         run: pnpm release
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       # @iconmind/mcp needs the icon data at runtime, so its range is plain semver rather
       # than workspace: — which means a bumped range sends pnpm to the registry. Patch
