@@ -5,7 +5,7 @@ import { execFileSync } from "node:child_process";
  *
  * The generator knows which version added or last changed an icon (`addedIn`,
  * `updatedIn`, read from git tags at build). The changelog carries no dates, so the
- * dates come from the same tags, which scripts/vercel-build.sh fetches because Vercel's
+ * dates come from the same tags, which scripts/site-build.sh fetches because Vercel's
  * clone has none. A sitemap `lastmod` that is honest beats one that is missing; one that
  * changes on every build is the one Google learns to ignore.
  *

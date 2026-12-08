@@ -1,0 +1,11 @@
+# Cloudflare static-asset headers. Next writes Open Graph images as files with no
+# extension, so without this they would be served as application/octet-stream and social
+# cards would not render. Vercel did the same from apps/web/vercel.json.
+/opengraph-image
+  Content-Type: image/png
+/icons/*/opengraph-image
+  Content-Type: image/png
+/tags/*/opengraph-image
+  Content-Type: image/png
+/categories/*/*/opengraph-image
+  Content-Type: image/png

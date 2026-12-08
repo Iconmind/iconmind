@@ -1,0 +1,17 @@
+# Cloudflare static-asset redirects. Without these, a URL missing its trailing slash is
+# redirected with a 307, which search engines treat as temporary; Vercel answered 308.
+# The site's canonical URLs all end in a slash (trailingSlash: true in next.config.mjs).
+#
+# Only exact paths. A placeholder rule such as `/collections/:slug /collections/:slug/`
+# also matched /collections/index.txt, the payload a click inside the site fetches, and
+# sent it to a page that does not exist. Deeper URLs without a slash keep Cloudflare's 307;
+# no page links to them, and their canonical tags name the slash form.
+/icons /icons/ 301
+/tags /tags/ 301
+/categories /categories/ 301
+/collections /collections/ 301
+/compare /compare/ 301
+/docs /docs/ 301
+/changelog /changelog/ 301
+/contribute /contribute/ 301
+/not-here /not-here/ 301

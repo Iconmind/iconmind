@@ -1,0 +1,17 @@
+// The site on Cloudflare: a Worker with no script, only static assets (the `next build`
+// export in out/). Requests to static assets are free and unlimited on Workers, which is
+// the reason for the move: on Vercel Hobby the same traffic, mostly crawlers, ran into the
+// one-million-requests-a-month ceiling. Built and deployed by
+// .github/workflows/deploy-cloudflare.yml after scripts/site-build.sh.
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "iconmind",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    // /icons/agent/ is out/icons/agent/index.html, and /icons/agent redirects to it, as
+    // `trailingSlash: true` in next.config.mjs promises.
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

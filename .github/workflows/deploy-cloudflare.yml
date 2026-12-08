@@ -1,0 +1,56 @@
+name: Deploy to Cloudflare
+
+# Builds the site and deploys it to the `iconmind` Worker (apps/web/wrangler.jsonc), the
+# way Vercel built every push. It also runs after the Release workflow, from main: the
+# version bump is pushed with GITHUB_TOKEN, which starts no workflow, and without this the
+# site would stay a release behind.
+#
+# The build runs here rather than in Workers Builds because Workers Builds stops a build
+# at 20 minutes and this one takes about 18.
+#
+# Needs two repository secrets: CLOUDFLARE_API_TOKEN (a token with "Workers Scripts:
+# Edit") and CLOUDFLARE_ACCOUNT_ID. Without them the job builds and skips the deploy.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: [Release]
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          # Full history and tags: the generator and lib/releases.ts date every icon from them.
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      - name: Build
+        working-directory: apps/web
+        run: sh ../../scripts/site-build.sh
+
+      - name: Deploy
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        working-directory: apps/web
+        run: npx --yes wrangler@4.69.0 deploy

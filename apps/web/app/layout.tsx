@@ -271,8 +271,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <CommandPalette categories={categoryNames} />
           <Toaster />
         </TooltipProvider>
-        <Analytics />
-        <SpeedInsights />
+        {/* Vercel's beacons only exist on Vercel; anywhere else they are two 404s a page. */}
+        {process.env.VERCEL && <Analytics />}
+        {process.env.VERCEL && <SpeedInsights />}
       </body>
     </html>
   );
