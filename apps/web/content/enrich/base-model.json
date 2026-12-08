@@ -1,0 +1,24 @@
+{
+  "slug": "base-model",
+  "sourceHash": "d0282f66af88a4e9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Base model icon for pretrained foundations",
+  "description": "Model catalogs use the base model icon to label the pretrained checkpoint that comes before any fine tuning.",
+  "overview": "A base model is the pretrained foundation a team downloads and adapts, before anyone has tuned it for a particular task. In a product it marks the starting point in a model catalog, a checkpoint picker or a version history, so people can tell the raw weights apart from the tuned variants built on them.",
+  "useCases": [
+    "The starting point row in a model catalog that lists pretrained checkpoints",
+    "A checkpoint picker where the raw weights sit above the fine tuned versions",
+    "The version history entry that records the foundation a tuned model came from"
+  ],
+  "faqs": [
+    {
+      "q": "What does the base model icon mean?",
+      "a": "It marks the pretrained foundation, the raw checkpoint that exists before any fine tuning, as opposed to a model that has already been adapted to a task."
+    },
+    {
+      "q": "When should I use the base model icon instead of a tuned model icon?",
+      "a": "Use it wherever the item is the pretrained checkpoint itself, such as a catalog entry or version history, and keep it off entries that are already tuned."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "document-alert",
+  "sourceHash": "ca69afafdc217aae",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document alert icon for file warnings",
+  "description": "Use the document alert icon where a file fails validation or needs review, such as upload errors and flagged attachments.",
+  "overview": "A document alert tells someone that a file cannot be trusted as it stands: it failed validation, arrived malformed, or is waiting on a person to review it. In a product it usually sits next to the file name in a list, in an upload result, or on a detail panel, so the problem is visible without opening the file. Search results often call it a file-warning or error marker.",
+  "useCases": [
+    "The failed row of a bulk file upload results table",
+    "A warning badge on an attachment in a review queue",
+    "The status column of a document list showing files that need attention"
+  ],
+  "faqs": [
+    {
+      "q": "What does a document alert icon mean?",
+      "a": "It signals that something is wrong with a file: the document is invalid, malformed or flagged for attention, so the reader should check it before relying on it."
+    },
+    {
+      "q": "When should I show a document alert instead of a generic error icon?",
+      "a": "Show it when the problem belongs to a specific file, such as a failed validation or a pending review, so the warning stays attached to that document in a list or upload result."
+    }
+  ]
+}

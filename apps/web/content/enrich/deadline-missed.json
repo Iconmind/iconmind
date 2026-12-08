@@ -1,0 +1,24 @@
+{
+  "slug": "deadline-missed",
+  "sourceHash": "f3adcbeffa59e25d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Deadline missed icon for overdue task states",
+  "description": "Use the deadline missed icon to show a task that ran past its due date. It marks overdue rows in task lists.",
+  "overview": "A deadline missed state tells a user that a due date has passed and the work is still open. In a product, it usually appears as a status marker on tasks, submissions or milestones, so people can spot overdue items at a glance. Teams often search for it as overdue or past due when they need a clear visual flag.",
+  "useCases": [
+    "Overdue status badge on a task row in a project board",
+    "Warning marker beside a late submission in an assignment list",
+    "Filter chip for past due items on a team dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the deadline missed icon mean?",
+      "a": "It shows a timer dial with an X on its face, standing for a deadline that passed without being met. Use it to mark tasks or submissions that are overdue."
+    },
+    {
+      "q": "When should I use the deadline missed icon instead of a clock icon?",
+      "a": "A clock icon usually means time or duration in general. The deadline missed icon carries the extra meaning of a due date already passed, so it fits overdue and past due states."
+    }
+  ]
+}

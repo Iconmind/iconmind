@@ -1,0 +1,24 @@
+{
+  "slug": "api-quota",
+  "sourceHash": "5bf45ade29ed6fef",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "API quota icon for usage limit checks",
+  "description": "API quota icon: it marks the usage limit a key may consume, shown next to usage meters, billing summaries and rate limit warnings.",
+  "overview": "An API quota is the ceiling on how much a key may consume, so teams need a clear marker wherever that ceiling is tracked. The icon fits usage meters, billing summaries and rate limit warnings, giving the same visual cue across a developer dashboard. Searchers also look for it as a usage limit or quota remaining symbol.",
+  "useCases": [
+    "The usage meter on an API key settings page showing calls consumed against the cap",
+    "A rate limit warning banner that appears when a key nears its allowance",
+    "The quota remaining column in a billing summary for each project"
+  ],
+  "faqs": [
+    {
+      "q": "What does the API quota icon mean?",
+      "a": "It represents the quota an API key may consume, the bars held between brackets standing for a measured allowance. Use it wherever a key's usage limit is shown or checked."
+    },
+    {
+      "q": "Where should a quota remaining indicator appear in a dashboard?",
+      "a": "Next to the usage meter on an API key settings page, in a rate limit warning banner, and in the quota remaining column of a billing summary, so the limit is visible wherever keys are managed."
+    }
+  ]
+}

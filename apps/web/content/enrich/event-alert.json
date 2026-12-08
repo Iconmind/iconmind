@@ -1,0 +1,24 @@
+{
+  "slug": "event-alert",
+  "sourceHash": "32310b1edc2308cd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event alert icon for automation warning states",
+  "description": "The event alert icon stands for an event that raised a warning, used on automation cards and condition rows that need review.",
+  "overview": "In automation, an event can fire and still raise a warning, and that state needs to be visible wherever the event is listed. The event alert icon marks that combination: an event card with a warning shown under its bolt. It appears on condition lists, run histories and trigger cards so someone can see which event needs attention before the automation continues.",
+  "useCases": [
+    "The condition list of an automation builder, marking events that raised a warning",
+    "Run history rows where a trigger fired but returned a warning state",
+    "The trigger card on a workflow canvas that needs review before publishing"
+  ],
+  "faqs": [
+    {
+      "q": "What does the event alert icon mean?",
+      "a": "It shows an event card with an alert under its bolt, meaning an event that raised a warning. Use it wherever an event is listed and its warning state needs to be visible."
+    },
+    {
+      "q": "When should I use the event alert icon instead of a plain event icon?",
+      "a": "Use it when the event raised a warning, not when it ran cleanly. It fits condition lists, run histories and trigger cards where someone needs to spot the warning state."
+    }
+  ]
+}

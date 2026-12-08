@@ -1,0 +1,24 @@
+{
+  "slug": "conversation-buffer",
+  "sourceHash": "d194f778ca28abe7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Conversation buffer icon for chat history",
+  "description": "The conversation buffer icon stands for keeping every turn of a chat in the context window, shown wherever chat history is displayed.",
+  "overview": "A conversation buffer holds the turns of a chat so far, kept as they were said, and that stored history is what fills the context window. In a product it appears wherever that history is shown or managed: a transcript panel, a context settings screen, or a memory view. Developers also search for it as chat history buffer.",
+  "useCases": [
+    "The transcript panel of a chat app, showing every turn kept in the context window",
+    "A context settings screen where the stored chat history is reviewed",
+    "The memory view of an assistant, listing the conversation buffer as it stands"
+  ],
+  "faqs": [
+    {
+      "q": "What does a conversation buffer mean in an AI product?",
+      "a": "It is the stored record of every turn in a chat so far, kept as it was said. That record is what fills the context window the model reads from."
+    },
+    {
+      "q": "How is the conversation buffer different from buffer memory?",
+      "a": "They name the same thing: the chat history held in the context window. Buffer memory is the term some teams use for that stored conversation."
+    }
+  ]
+}

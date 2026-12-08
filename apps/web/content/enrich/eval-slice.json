@@ -1,0 +1,24 @@
+{
+  "slug": "eval-slice",
+  "sourceHash": "cb50622c21c8f665",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Eval slice icon for evaluation subset reports",
+  "description": "An eval slice icon marks one part of an evaluation, looked at on its own, and appears in results tables and filter controls.",
+  "overview": "An eval slice is one part of an evaluation, examined on its own rather than as part of the whole run. For people building evaluation tooling, the concept matters when results need to be split by subgroup so a specific segment can be reviewed. It shows up wherever results are filtered or broken down, such as a table row for one subgroup or a control that narrows the view to a single slice of eval.",
+  "useCases": [
+    "The subgroup filter on an evaluation results dashboard",
+    "A results table row that shows one slice of an eval on its own",
+    "The breakdown panel where an evaluation subset is compared against the full run"
+  ],
+  "faqs": [
+    {
+      "q": "What does an eval slice mean?",
+      "a": "It is one part of an evaluation, looked at on its own. The slice is a subset of the full eval, such as a subgroup, and it is reviewed separately from the whole run."
+    },
+    {
+      "q": "When should I use the eval slice icon instead of a general eval icon?",
+      "a": "Use it when the screen or control is about one part of an evaluation rather than the whole run, for example a subgroup filter, a single result row or a breakdown view."
+    }
+  ]
+}

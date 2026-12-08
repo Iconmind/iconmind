@@ -1,0 +1,24 @@
+{
+  "slug": "auto-instrument",
+  "sourceHash": "299e3899506d4394",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Auto instrument icon for agent tracing",
+  "description": "Auto instrument icon means tracing that arrives without an edit, used where a team switches collection on for a service.",
+  "overview": "Auto instrument covers the case where tracing is switched on by an agent or an operator instead of by hand-written code. In a product it appears in onboarding and service settings, where a team points at a service and confirms that collection has started. People also arrive searching for zero code setup and the java agent, so the icon often sits beside the step that reports what was attached.",
+  "useCases": [
+    "The service setup step where an agent is attached and tracing is switched on",
+    "A status row in the service list showing that collection started without a code change",
+    "The onboarding checklist item that confirms instrumentation is running for a new service"
+  ],
+  "faqs": [
+    {
+      "q": "What does the auto instrument icon mean?",
+      "a": "It stands for tracing that is switched on by an agent or an operator rather than by code written into the service, so the bracket pair shows the span lines already in place."
+    },
+    {
+      "q": "Where should the auto instrument icon appear in an interface?",
+      "a": "In setup and service screens: the step where an agent is attached, the status row that reports collection is running, and the checklist item that confirms it for a new service."
+    }
+  ]
+}

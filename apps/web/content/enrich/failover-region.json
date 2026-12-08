@@ -1,0 +1,24 @@
+{
+  "slug": "failover-region",
+  "sourceHash": "9900a65ed99128de",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Failover region icon for standby sites",
+  "description": "The failover region icon marks the standby location that answers when the home region does not, used on status and recovery screens.",
+  "overview": "A failover region is the standby location a system falls back to when its home region stops answering. For anyone building or running a product, it is the part of the recovery plan that decides where traffic lands during an outage. It shows up on status pages, disaster recovery dashboards and the region settings of a deployment.",
+  "useCases": [
+    "The region status list on a disaster recovery dashboard, marking which site is on standby",
+    "A failover confirmation step before traffic is switched away from the home region",
+    "The outage banner on a status page naming the standby region now serving requests"
+  ],
+  "faqs": [
+    {
+      "q": "What does a failover region mean in cloud architecture?",
+      "a": "It is the standby region kept ready to answer when the home region does not. Traffic moves to it during an outage, so the service keeps responding from another location."
+    },
+    {
+      "q": "When should the failover region icon appear in an interface?",
+      "a": "Use it wherever a standby location is named or chosen: region status lists, recovery dashboards and the step where traffic is switched away from the home region."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "response",
+  "sourceHash": "8819a3480daea7c4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Response icon for returned server data",
+  "description": "A response is what a server sends back after a request, and the response icon marks that returned data in API tools and logs.",
+  "overview": "A response is the data a server sends back once a request has been made, so anyone building or testing an API needs a way to point at that returned side of the exchange. The icon shows up wherever requests and their replies are shown side by side, such as API clients, network panels and request logs, often labelled alongside the inbound payload.",
+  "useCases": [
+    "The response panel of an API client, next to the request that produced it",
+    "A network tab row showing the reply returned for a failed call",
+    "The inbound payload section of a request history list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the response icon mean in an API tool?",
+      "a": "It marks the reply a server returned after a request was sent, separating that returned data from the request that produced it."
+    },
+    {
+      "q": "Is a response the same as a request?",
+      "a": "No. A request goes out to the server, and the response is what comes back from it, which is why the icon is used for the inbound, returned side."
+    }
+  ]
+}

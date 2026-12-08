@@ -1,0 +1,24 @@
+{
+  "slug": "model-lock",
+  "sourceHash": "3a8ba4d911c4ab3c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model lock icon for locked model access",
+  "description": "The model lock icon marks a model core held to approved use, shown on model settings and access screens where restrictions apply.",
+  "overview": "Model lock represents a model that is held to approved use, so people building a product can show which models carry restrictions. It shows up in model settings, access control lists and status rows where an approved state has to be visible at a glance. Teams searching for a locked model or model access control marker can use it to signal that a model is not open to every use.",
+  "useCases": [
+    "The access control list row that marks a model as restricted",
+    "A model settings panel showing which models are locked to approved use",
+    "The status column of a model registry that flags restricted models"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model lock icon mean?",
+      "a": "It stands for a model core locked to approved use, so the icon signals a restricted model rather than one open to any use."
+    },
+    {
+      "q": "Where should a model lock icon appear in a product?",
+      "a": "On model settings, access control lists and model status rows, wherever a restricted model or an approved use state needs to be visible."
+    }
+  ]
+}

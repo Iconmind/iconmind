@@ -1,0 +1,24 @@
+{
+  "slug": "metric-card",
+  "sourceHash": "7a9cc77c6adf79cf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Metric card icon for dashboard KPI tiles",
+  "description": "Dashboards use the metric card icon to mark a tile that holds one number and its trend. It labels KPI panels and stat summaries.",
+  "overview": "A metric card is the small framed unit that puts one number in front of a reader, with its trend beside it, so a dashboard can be scanned rather than read. Teams building analytics screens use it to separate a headline figure from the charts and tables around it. It appears wherever a single KPI needs its own tile, often called a stat tile or a framed metric.",
+  "useCases": [
+    "The KPI row at the top of an analytics dashboard",
+    "A stat tile in a sales report showing one total and its change",
+    "The summary panel of a monitoring screen, one number per tile"
+  ],
+  "faqs": [
+    {
+      "q": "What does a metric card icon represent?",
+      "a": "It represents a dashboard tile that frames one number together with its trend, the unit commonly used for a KPI or a single stat."
+    },
+    {
+      "q": "When should I use a metric card icon instead of a chart icon?",
+      "a": "Use it when the interface shows one headline number on its own tile. A chart icon suits a graph that plots a series over time."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "checkout-step",
+  "sourceHash": "b1d758249daef1c1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Checkout step icon for order progress",
+  "description": "The checkout step icon stands for one stage of a cart flow and the next point after it, used in progress bars and step headers.",
+  "overview": "A checkout step marks one stage in the sequence a buyer moves through to complete an order, from cart review to payment. For anyone building a storefront, it gives the flow a visible position: the current point and the next one. It shows up in progress bars, step headers and order summaries that guide someone through payment.",
+  "useCases": [
+    "The progress bar at the top of a multi-page checkout, marking the current stage",
+    "A step header on the payment screen showing the point reached and the next one",
+    "The order summary panel during cart review, indicating which stage follows"
+  ],
+  "faqs": [
+    {
+      "q": "What does a checkout step icon represent?",
+      "a": "It represents one stage of a checkout flow: the cart with two points tied together, one step and the next. It shows position in the sequence a buyer moves through to finish an order."
+    },
+    {
+      "q": "Where should a checkout step icon appear in an interface?",
+      "a": "Place it in progress bars, step headers and order summaries that track a cart flow, so a buyer can see the current stage and the next one before payment."
+    }
+  ]
+}

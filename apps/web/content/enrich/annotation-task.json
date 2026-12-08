@@ -1,0 +1,24 @@
+{
+  "slug": "annotation-task",
+  "sourceHash": "9cd1999c71a2821f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Annotation task icon for human labelling work",
+  "description": "The annotation task icon marks work where a person labels one item, as shown in review queues and labelling jobs.",
+  "overview": "An annotation task is a single unit of human labelling work: one item, its label and a confirmation that the label is done. Products that collect human judgement, such as review queues and data labelling tools, use it to show what is waiting and what has been completed. It also appears in safety workflows where a person has to check and label content before it moves on.",
+  "useCases": [
+    "The task list of a data labelling tool, showing items still to be labelled",
+    "A review queue row where a person confirms the label on one item",
+    "The empty state of a labelling task screen before any work is assigned"
+  ],
+  "faqs": [
+    {
+      "q": "What does the annotation task icon mean?",
+      "a": "It stands for one item that a person has to label and confirm. The clipboard holds the item and its label, and the tick shows the labelling step is done."
+    },
+    {
+      "q": "Where does an annotation task icon belong in a labelling tool?",
+      "a": "It fits task lists, review queues and progress states, anywhere the interface shows a single labelling job and whether a person has completed it."
+    }
+  ]
+}

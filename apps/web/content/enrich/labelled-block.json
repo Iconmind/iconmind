@@ -1,0 +1,24 @@
+{
+  "slug": "labelled-block",
+  "sourceHash": "26336546bda72b6d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Labelled block icon for named code regions",
+  "description": "Named code regions and labelled statements use the labelled block icon in file outlines and editor gutters.",
+  "overview": "A labelled block is a section of code that carries a name, so a region marker or a labelled statement can be found and folded as one unit. For people building editors and code tools, the concept covers how those named sections are shown, navigated and collapsed. It appears in file outlines, folding controls and the gutter next to a region marker.",
+  "useCases": [
+    "The outline panel entry for a named region in a source file",
+    "Folding controls in the gutter beside a labelled block",
+    "A jump-to-region list in a code editor's navigation menu"
+  ],
+  "faqs": [
+    {
+      "q": "What does a labelled block mean in code?",
+      "a": "It is a section of code with a name attached, such as a region marker or a labelled statement, so the section can be identified and handled as one unit."
+    },
+    {
+      "q": "Where should the labelled block icon appear in an editor?",
+      "a": "Beside the name of a region in a file outline, in folding controls that collapse the block, and in any list that lets a developer jump to a named section."
+    }
+  ]
+}

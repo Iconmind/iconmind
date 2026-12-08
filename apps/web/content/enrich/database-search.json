@@ -1,0 +1,24 @@
+{
+  "slug": "database-search",
+  "sourceHash": "909016e5170c1180",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Database search icon for record lookup queries",
+  "description": "Run a query against a data store to find a record: the database search icon marks search fields and results in data tools.",
+  "overview": "For anyone building a product, database search covers the moment a user runs a query against stored records to find one entry. It shows up wherever people look data up directly: admin panels, data browsers and internal tools with a search field over a table. Developers also read it as the lookup step in a query flow, so the same symbol fits a search bar and a results view.",
+  "useCases": [
+    "The search field above a records table in an internal data admin panel",
+    "A lookup control in a data browser that finds one row by key",
+    "The empty state shown when a query returns no matching records"
+  ],
+  "faqs": [
+    {
+      "q": "What does a database search icon mean?",
+      "a": "It stands for querying a data store to look a record up. The database shape refers to the stored data, and the magnifying glass refers to the search or query run against it."
+    },
+    {
+      "q": "Where should I place it in a data tool?",
+      "a": "Put it on the search field that queries stored records, on the results view that follows a lookup, or on the empty state when a query finds nothing. It labels the lookup step, not general navigation."
+    }
+  ]
+}

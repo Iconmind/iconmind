@@ -1,0 +1,24 @@
+{
+  "slug": "task-split",
+  "sourceHash": "3e6f4cacf9e86d37",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Task split icon for subtasks and divided work",
+  "description": "Planning a job too big for one owner? The task split icon shows a single task divided into two subtasks handed out to others.",
+  "overview": "When a job is too big for one owner, it gets divided and the parts are handed out. The task split concept covers that moment: one task becoming two subtasks with their own owners. In a product it shows up wherever work is planned and assigned, such as a backlog, a planning board or an agent run view, so people can see that a task was divided rather than duplicated.",
+  "useCases": [
+    "The planning board card that marks a task as divided into two subtasks",
+    "An assignment panel where a lead hands each subtask to a different owner",
+    "The agent run view showing one job fanned out into two parallel subtasks"
+  ],
+  "faqs": [
+    {
+      "q": "What does the task split icon mean?",
+      "a": "It stands for a task that was too big for one owner, so it is now two subtasks handed out to separate owners. It marks division of work, not duplication."
+    },
+    {
+      "q": "When should I use the task split icon instead of a plain task icon?",
+      "a": "Use it where the interface needs to show that one task has been divided and the parts handed out, such as a planning board or an assignment panel. A plain task icon does not carry that meaning."
+    }
+  ]
+}

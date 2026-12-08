@@ -1,0 +1,24 @@
+{
+  "slug": "context-budget",
+  "sourceHash": "3083f0661a04c37c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context budget icon for remaining tokens",
+  "description": "The context budget icon shows how much room remains in the window for more tokens, used where a gauge tracks capacity.",
+  "overview": "A context budget is the amount of room left in a model's window before it fills with tokens. Product teams surface it as a gauge or counter so people can see remaining capacity while a conversation or retrieval result grows. It also appears in settings where the window size is chosen.",
+  "useCases": [
+    "The remaining tokens counter beside the prompt box on a chat screen",
+    "A capacity gauge in the header of a retrieval or search dashboard",
+    "The window size setting in a model configuration panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the context budget icon mean?",
+      "a": "It stands for how much room is left in the window for more tokens, so it reads as remaining capacity or headroom rather than a total limit."
+    },
+    {
+      "q": "Where should a context budget indicator appear?",
+      "a": "Place it near the prompt box or in a dashboard header, wherever someone needs to see remaining tokens before the window fills up."
+    }
+  ]
+}

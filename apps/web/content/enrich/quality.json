@@ -1,0 +1,24 @@
+{
+  "slug": "quality",
+  "sourceHash": "0e820d77e435361b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Quality icon for data trust checks",
+  "description": "Quality icon: a line drawing for data graded against a standard and checked, used on validation results and trust indicators.",
+  "overview": "Quality means data is good enough to trust: it has been graded against a standard and checked. For a product team, the concept covers the checks and grades that tell users whether a dataset or pipeline output can be relied on. It shows up wherever validation results, trust indicators or grading steps are displayed.",
+  "useCases": [
+    "The validation results panel of a data pipeline dashboard",
+    "A trust indicator beside a dataset in a catalog listing",
+    "The grading step in a data quality check workflow"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Quality icon mean?",
+      "a": "It stands for data that is good enough to trust, graded against a standard and checked. Use it where a product shows validation results or a trust indicator."
+    },
+    {
+      "q": "Where should a data quality icon appear in an interface?",
+      "a": "Beside validation results, next to a dataset's trust indicator, or at the grading step of a check workflow, so users can see the data has been graded and checked."
+    }
+  ]
+}

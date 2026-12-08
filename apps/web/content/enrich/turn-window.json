@@ -1,0 +1,24 @@
+{
+  "slug": "turn-window",
+  "sourceHash": "5c4e3471c780ec80",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Turn window icon for recent turns",
+  "description": "The turn window icon marks how many exchanges a model can still see, shown in chat settings and context panels.",
+  "overview": "A turn window is the slice of a conversation the model can still see: the last n turns, older exchanges dropping out as new ones arrive. For anyone building chat features, it is the setting that decides how much back and forth informs each reply. It shows up in context panels, chat settings and debugging views where recent turns are counted or trimmed.",
+  "useCases": [
+    "The context panel of a chat app, showing how many recent turns are kept",
+    "A settings slider that sets the last n turns sent with each request",
+    "The debugging view that lists which conversation window was passed to the model"
+  ],
+  "faqs": [
+    {
+      "q": "What does a turn window mean in a chat model?",
+      "a": "It is the number of exchanges, or turns, the model can still see when it answers. Older turns fall outside the window and are no longer part of the context."
+    },
+    {
+      "q": "When should I show a turn window icon in an interface?",
+      "a": "Use it wherever the number of recent turns is set or displayed: chat settings, context panels and debugging views that list the conversation window sent to the model."
+    }
+  ]
+}

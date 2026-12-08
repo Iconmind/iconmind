@@ -1,0 +1,24 @@
+{
+  "slug": "panel-left-open",
+  "sourceHash": "17f56ff036a6cc80",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Panel left open icon for expand sidebar",
+  "description": "The Panel left open icon stands for revealing a sidebar that was collapsed, used on the control that brings navigation back into view.",
+  "overview": "Panel left open covers the state where a sidebar is hidden and a control brings it back. Product teams use it on the toggle that expands the left panel, so people can return to navigation after working in a wider content area. It also fits menus that let someone show the navigation column again.",
+  "useCases": [
+    "The expand control at the top of a collapsed sidebar in a dashboard",
+    "A show navigation button in the header of a document editor",
+    "The state toggle that restores the left panel in a mail client"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Panel left open icon mean?",
+      "a": "It shows a window with its left panel and a chevron pointing into the content, meaning the sidebar is open. It marks the control that expands a collapsed left panel and shows navigation."
+    },
+    {
+      "q": "When should I use Panel left open instead of a menu icon?",
+      "a": "Use it where a left sidebar is hidden and the control brings it back, such as an expand left panel toggle. A menu icon usually opens a navigation drawer rather than restoring a panel that is already part of the layout."
+    }
+  ]
+}

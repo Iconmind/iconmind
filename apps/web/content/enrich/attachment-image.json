@@ -1,0 +1,24 @@
+{
+  "slug": "attachment-image",
+  "sourceHash": "92847f3d9d70da74",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image attachment icon for photo uploads",
+  "description": "Adding a photo to a message starts at the image attachment icon. It sits in chat toolbars and upload forms.",
+  "overview": "An image attachment is a picture sent along with a message or form as a file, so the icon signals the control that picks a photo from the device and adds it to what the user is writing. It shows up in chat composers, comment boxes and upload fields, and often next to a preview of the chosen file before it is sent. People also search for it as upload image.",
+  "useCases": [
+    "The attachment button in a chat composer, next to the text field",
+    "A file upload field on a support form that accepts a screenshot",
+    "The preview row of a comment box after a picture is chosen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the image attachment icon mean?",
+      "a": "It stands for a picture sent along with a message as a file, and it marks the control that adds a photo to a message or form."
+    },
+    {
+      "q": "Where should an image attachment icon go in a chat interface?",
+      "a": "Place it in the composer toolbar beside the text field, so people can add a picture to the message they are writing before they send it."
+    }
+  ]
+}

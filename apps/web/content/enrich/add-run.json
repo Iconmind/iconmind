@@ -1,0 +1,24 @@
+{
+  "slug": "add-run",
+  "sourceHash": "a549cf4c710dbdcd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Add run icon for queuing another run",
+  "description": "The Add run icon marks a control that queues one more run from a run card, used in testing dashboards and job lists.",
+  "overview": "Adding a run means placing one more execution on the list without leaving the screen you are on. For a product team this is the control that lets a tester repeat a pass after a failure or start a fresh job from an existing run card. It shows up on run cards, test result lists and job queues where a plus sits under the play control.",
+  "useCases": [
+    "The plus control under the play button on a run card in a test results list",
+    "The action that queues a repeat pass after a failed test in a CI dashboard",
+    "A new job entry added from an existing run in the job queue screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Add run icon mean?",
+      "a": "It marks a run card with a plus under its play, the control that queues another run in the list rather than starting a separate one."
+    },
+    {
+      "q": "Where does an add run control belong in a testing interface?",
+      "a": "On the run card itself, next to the play control, so a tester can queue another pass from the result they are already looking at."
+    }
+  ]
+}

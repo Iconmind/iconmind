@@ -1,0 +1,24 @@
+{
+  "slug": "consent-record",
+  "sourceHash": "d9104867af73ca55",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Consent record icon for proof of agreement",
+  "description": "A consent record icon stands for proof of who agreed, to what, and when. Use it where a product keeps that proof for review.",
+  "overview": "A consent record is the evidence a product keeps after someone agrees to something: who said yes, to what, and when. Teams building compliance features use it to show that agreement was captured and can be produced later. It appears in admin and audit screens where those records are listed, opened or checked.",
+  "useCases": [
+    "The audit trail table in a compliance dashboard, next to each stored agreement",
+    "A detail panel that opens when a reviewer selects one signed record",
+    "The empty state of a consent log before any agreement has been captured"
+  ],
+  "faqs": [
+    {
+      "q": "What does a consent record icon mean?",
+      "a": "It stands for proof of agreement: who said yes, to what, and when, kept so it can be shown later. The icon labels the place where that proof is stored."
+    },
+    {
+      "q": "Where should a consent record icon go in an interface?",
+      "a": "Put it on screens that deal with the proof itself: an audit trail list, a record detail view, or a consent log. It helps reviewers spot where agreements are kept and checked."
+    }
+  ]
+}

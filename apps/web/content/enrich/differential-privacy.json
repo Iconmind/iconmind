@@ -1,0 +1,24 @@
+{
+  "slug": "differential-privacy",
+  "sourceHash": "67c57fc7999df182",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Differential privacy icon for noisy statistics",
+  "description": "When a query result is published, the differential privacy icon marks that noise has been added to protect individuals.",
+  "overview": "Differential privacy describes a guarantee: a published result stays useful while no single person's data can be singled out. For a product team it marks the places where noise is added to statistics, and where the epsilon budget that limits that noise is set and shown. Developers often search for it as add noise when they build reporting or analytics screens.",
+  "useCases": [
+    "The query result panel of an analytics dashboard that publishes aggregate statistics",
+    "A settings screen where the epsilon privacy budget is chosen before a report runs",
+    "The release step of a data export that adds noise to figures before sharing"
+  ],
+  "faqs": [
+    {
+      "q": "What does the differential privacy icon mean?",
+      "a": "It stands for answers that hold without giving any one person away: a line jittered by noise, showing that a published result carries added noise rather than exact individual data."
+    },
+    {
+      "q": "Where should the epsilon privacy budget be shown in an interface?",
+      "a": "Next to the control that sets how much noise is added before a query result is published, so the person running the report can see the budget the figures rely on."
+    }
+  ]
+}

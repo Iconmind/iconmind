@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-cancel-request",
+  "sourceHash": "899ad9dc28eac884",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cancel request icon to abort a pending call",
+  "description": "The cancel request icon marks the control that stops a pending call before it returns, used in client panels and request logs.",
+  "overview": "A cancel request marks a call the client has decided not to wait for, so the server can stop work and the client can stop listening. In a product it appears wherever pending calls are listed or tracked, giving people a way out of a request that is slow, mistaken or no longer needed. Developers also search for it as the cancelled notification, the message sent back once an abort goes through.",
+  "useCases": [
+    "The cancel button on a request detail panel while a call is still pending",
+    "A row action in a request log that stops an in-flight call",
+    "The cancelled notification shown in a client after an abort is sent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cancel request icon mean?",
+      "a": "It stands for a request the client no longer wants answered, shown as the rack with a slash through it. It marks the action that aborts a pending call and the notification that follows."
+    },
+    {
+      "q": "When should a cancel request control appear?",
+      "a": "Only while a call is still pending, so people can stop a request that is slow or was sent by mistake. Once the call returns or the abort is confirmed, the control no longer applies."
+    }
+  ]
+}

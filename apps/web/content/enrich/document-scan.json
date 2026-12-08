@@ -1,0 +1,24 @@
+{
+  "slug": "document-scan",
+  "sourceHash": "4e3a9734f9e08edd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document scan icon for OCR and file reading",
+  "description": "The document scan icon marks a file being read through, as in OCR or text extraction, and appears on import and review screens.",
+  "overview": "Document scan covers the moment a product reads a file rather than just storing it: running OCR, pulling text out of a page, or checking what an upload holds. It turns up on import flows, review panels and anywhere a user confirms that a scanned page was read correctly. Teams also label the same action as file-scan or inspect file in menus and toolbars.",
+  "useCases": [
+    "The OCR step of a document import flow, next to the button that starts text extraction",
+    "A review panel where a user checks the text pulled from a scanned page",
+    "The toolbar action for inspecting an uploaded file before it is accepted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the document scan icon mean?",
+      "a": "It stands for reading a file through for what it holds, such as running OCR on a scanned page or inspecting an upload, rather than simply saving the file."
+    },
+    {
+      "q": "Where should a document scan icon go in an interface?",
+      "a": "Put it on the control or step that starts reading a file: the OCR button in an import flow, the inspect action in a file menu, or the panel where extracted text is reviewed."
+    }
+  ]
+}

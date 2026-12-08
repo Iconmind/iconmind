@@ -1,0 +1,24 @@
+{
+  "slug": "test-history",
+  "sourceHash": "57c3a1a2ed8cb698",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test history icon for past test runs",
+  "description": "A test history icon stands for the record of a test's past runs, shown where teams check pass rate over time and spot flaky results.",
+  "overview": "Test history covers the record of how a single test has done across its last runs: which ones passed, which failed, and how that pattern has shifted. In a product it appears next to a test name or a run list, giving developers a quick way to see past runs and pass rate over time before they dig into a failure.",
+  "useCases": [
+    "A history tab on a single test's detail page listing its last runs",
+    "The trend column in a test analytics dashboard showing pass rate over time",
+    "A flaky test badge that opens the record of past runs for that test"
+  ],
+  "faqs": [
+    {
+      "q": "What does the test history icon mean?",
+      "a": "It represents the record of a test's past runs, so it marks the place where you look back at how that test has passed or failed over time."
+    },
+    {
+      "q": "Where does a test history icon belong in a testing interface?",
+      "a": "Next to a test name, a run list or a pass rate chart, anywhere a developer wants to open the record of past runs for one test."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "alert-route",
+  "sourceHash": "0fee42095ebfe2b9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Alert route icon for alert delivery",
+  "description": "Routing tree screens use the alert route icon to show where a notification is sent once its labels are matched.",
+  "overview": "An alert route is the rule that takes a firing alert and sends it to a receiver, with the labels on the alert deciding which route applies. Teams building monitoring tools show it wherever someone edits the routing tree, checks a receiver, or traces why a notification went to one place and not another. It also appears next to the notification route settings that tie labels to a destination.",
+  "useCases": [
+    "The routing tree editor where labels are matched to a receiver",
+    "A delivery settings panel that lists each notification route",
+    "The alert detail view showing which receiver was notified"
+  ],
+  "faqs": [
+    {
+      "q": "What does an alert route decide?",
+      "a": "It decides where a notification is sent. The labels on an alert are matched against the route, and the matching route sends the alert on to its receiver."
+    },
+    {
+      "q": "Where does the alert route icon belong in a monitoring tool?",
+      "a": "Put it on the routing tree, on receiver and notification route settings, and on any alert detail view that shows which route handled the alert."
+    }
+  ]
+}

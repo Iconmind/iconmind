@@ -1,0 +1,24 @@
+{
+  "slug": "throughput",
+  "sourceHash": "855a467884e3206e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Throughput icon for rate, volume and capacity",
+  "description": "The throughput icon stands for the rate at which work moves through a system, and it marks the panels that report volume and capacity.",
+  "overview": "Throughput describes how much work a system finishes in a given second, so it gives a product team a single number to watch when load changes. It shows up on inference dashboards, capacity planning views and status pages, often next to tokens per second and qps so the rate is read at a glance.",
+  "useCases": [
+    "The rate panel on an inference monitoring dashboard",
+    "A capacity planning view that compares current volume against headroom",
+    "The status page entry reporting requests served per second"
+  ],
+  "faqs": [
+    {
+      "q": "What does the throughput icon mean?",
+      "a": "It stands for the rate at which work passes through a system, the volume completed per second. Teams use it to label readouts of capacity and rate."
+    },
+    {
+      "q": "When should I use a throughput icon instead of a latency icon?",
+      "a": "Use it where the screen reports how much work gets done per second, such as tokens per second or qps. Latency covers how long a single request takes, which is a different measure."
+    }
+  ]
+}

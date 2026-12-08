@@ -1,0 +1,24 @@
+{
+  "slug": "udp",
+  "sourceHash": "2f5cff5b946c36f5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "UDP icon for connectionless datagram traffic",
+  "description": "Sending without waiting for an acknowledgement is what the UDP icon marks. It appears in protocol pickers and packet capture views.",
+  "overview": "UDP carries datagrams with no handshake and no acknowledgement, so a sender fires packets and moves on. For anyone building network tooling, the label marks where speed matters more than guaranteed delivery. It turns up in protocol selectors, port and firewall rules, and packet capture views where each flow is tagged by transport.",
+  "useCases": [
+    "The protocol dropdown on a firewall rule form, next to TCP",
+    "A packet capture row that tags a flow as datagram traffic",
+    "The transport setting on a DNS or streaming server configuration page"
+  ],
+  "faqs": [
+    {
+      "q": "What does connectionless mean for a UDP icon?",
+      "a": "It means the sender transmits each datagram without setting up a session or waiting for a reply, so lost or out-of-order packets are not retransmitted by the protocol."
+    },
+    {
+      "q": "Where should a UDP option appear in a network interface?",
+      "a": "Anywhere a transport protocol is chosen or reported: firewall and port rule forms, service configuration pages, and capture or log views that label each flow."
+    }
+  ]
+}

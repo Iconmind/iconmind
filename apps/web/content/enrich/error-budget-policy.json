@@ -1,0 +1,24 @@
+{
+  "slug": "error-budget-policy",
+  "sourceHash": "cbb20a37de938b8d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Error budget policy icon for budget spent",
+  "description": "The error budget policy icon marks the page that records what the team does when the budget is spent.",
+  "overview": "An error budget policy is the written agreement a team makes before the budget runs out: what happens when it is spent, who decides, and which work pauses. Product and SRE teams keep it next to their SLO settings so the response is agreed in advance rather than argued over during an incident. It is also searched as budget exhausted, the state that triggers the policy.",
+  "useCases": [
+    "The SLO settings screen where the policy is attached to a service",
+    "A status banner reading budget exhausted on the reliability dashboard",
+    "The feature freeze notice shown to product teams after the budget is spent"
+  ],
+  "faqs": [
+    {
+      "q": "What does an error budget policy actually decide?",
+      "a": "It records what the team does when the error budget is spent, so the response is agreed before the budget runs out rather than decided during an incident."
+    },
+    {
+      "q": "When does the policy come into effect?",
+      "a": "Once the budget is exhausted. The policy then sets out the agreed action, such as a feature freeze while reliability work takes priority."
+    }
+  ]
+}

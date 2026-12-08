@@ -1,0 +1,24 @@
+{
+  "slug": "index-refresh",
+  "sourceHash": "60e98eab6c0ac5da",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Index refresh icon for reindex actions",
+  "description": "The index refresh icon marks the action that rebuilds an index from the source, shown on the control that reruns indexing.",
+  "overview": "Index refresh covers the maintenance step where an index is rebuilt from the source rather than patched in place. In a retrieval product it appears on the control that reruns indexing after documents, vectors or embeddings change, so the stored index matches what the source now holds. Teams also search for it as reindex when they need that action in an admin panel.",
+  "useCases": [
+    "The reindex button in a search admin panel after documents are edited",
+    "A maintenance row on the index settings screen that rebuilds vectors",
+    "The status banner shown while embeddings are refreshed from the source"
+  ],
+  "faqs": [
+    {
+      "q": "What does the index refresh icon mean?",
+      "a": "It shows an index being rebuilt from the source, with the arrow looping back to signal that the existing index is regenerated rather than updated piece by piece."
+    },
+    {
+      "q": "When should I use index refresh instead of a plain refresh icon?",
+      "a": "Use index refresh when the action rebuilds the index from the source, such as reindexing documents or refreshing embeddings. A plain refresh suggests reloading a view, not rebuilding stored data."
+    }
+  ]
+}

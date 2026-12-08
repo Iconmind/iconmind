@@ -1,0 +1,24 @@
+{
+  "slug": "agent-fallback",
+  "sourceHash": "e7759b2e70cf515e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent fallback icon for plan B execution",
+  "description": "The agent fallback icon marks the path an agent takes when its first approach fails, so a run can recover or degrade gracefully.",
+  "overview": "Agent fallback covers what happens when an agent's first approach fails and a simpler one takes over. For anyone building an execution flow, it marks the branch that keeps a run going instead of stopping at the error. It shows up in run logs, step configuration and status views where a fallback strategy is defined or triggered.",
+  "useCases": [
+    "The step configuration panel where a fallback strategy is chosen for an agent run",
+    "A run log entry showing the moment an agent switched to its backup approach",
+    "The error state of an execution view, with a link to the step that recovered"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent fallback icon mean?",
+      "a": "It stands for the point where an agent's first approach fails and a simpler one runs instead, so the run can recover or degrade gracefully rather than stop."
+    },
+    {
+      "q": "When should I show a fallback icon in an agent interface?",
+      "a": "Show it wherever a run may switch to a backup approach: in step settings where the fallback is defined, in logs where it was triggered, and in status views after a failure."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "stratified-sample",
+  "sourceHash": "69c6eaec8b04c306",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stratified sample icon for layer draws",
+  "description": "Stratified sample icon for a fair draw from every layer, used wherever a data quality screen shows each stratum getting its share.",
+  "overview": "A stratified sample takes one draw from every layer, so each stratum is fairly represented instead of one group crowding out the rest. Teams building data pipelines and quality checks use it to mark the step where sampling is split by layer. It also fits anywhere a balanced sample per stratum needs a clear label.",
+  "useCases": [
+    "The sampling step of a data quality pipeline, labelled with this icon",
+    "A results panel showing one draw from every layer",
+    "A quality report row that flags a balanced sample per stratum"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stratified sample mean in a data pipeline?",
+      "a": "It means the draw is split by layer: one sample is taken from every stratum, so each layer is fairly represented rather than letting one group dominate the result."
+    },
+    {
+      "q": "Where would I use the stratified sample icon?",
+      "a": "On sampling and data quality screens, such as the step where a pipeline draws from each layer, or a results panel that shows a balanced sample per stratum."
+    }
+  ]
+}

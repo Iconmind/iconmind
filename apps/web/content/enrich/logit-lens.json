@@ -1,0 +1,24 @@
+{
+  "slug": "logit-lens",
+  "sourceHash": "63ba5e0c11c99c6f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Logit lens icon for layer-wise inspection",
+  "description": "A logit lens icon stands for reading a model's token probabilities before the final layer, as shown in inference debugging views.",
+  "overview": "A logit lens lets you read a model's next-token probabilities at an intermediate layer instead of waiting for the final output. For people building inference tooling, it turns a hidden step into something you can inspect and compare across layers. It shows up in interpretability panels, layer inspection controls and debugging views for generation.",
+  "useCases": [
+    "The layer selector in an interpretability panel that shows token probabilities per layer",
+    "A probe layer readout beside the generated text in an inference debugger",
+    "The inspect tab of a model playground where you compare early and final predictions"
+  ],
+  "faqs": [
+    {
+      "q": "What does a logit lens show?",
+      "a": "It shows the token probabilities a model would produce at an intermediate layer, giving a peek at what the model is thinking one layer before the final output."
+    },
+    {
+      "q": "Where does a logit lens icon belong in an interface?",
+      "a": "Next to controls that open layer-by-layer probability views, such as a probe layer toggle, an inspect tab or a readout beside generated text in an inference debugger."
+    }
+  ]
+}

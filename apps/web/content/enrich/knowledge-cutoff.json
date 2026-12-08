@@ -1,0 +1,24 @@
+{
+  "slug": "knowledge-cutoff",
+  "sourceHash": "40e01827ec11bc6c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Knowledge cutoff icon for training date limits",
+  "description": "Mark the date a model's training data ends with the knowledge cutoff icon, used on model cards and chat footers.",
+  "overview": "Every model has a point where its training data stops, and anything after that date is outside what it can know. The knowledge cutoff marks that boundary so people using the model understand why recent events may be missing from its answers. It shows up on model cards, in chat footers and in release notes that state the training data cutoff date.",
+  "useCases": [
+    "The model card section that states the training data cutoff date",
+    "A chat footer noting the last date covered by the model's training data",
+    "Release notes listing the knowledge cutoff for each model version"
+  ],
+  "faqs": [
+    {
+      "q": "What does a knowledge cutoff mean for a model?",
+      "a": "It is the date at which a model's training data ends. Events after that date are not in the training data, so the model may not know about them or may answer from older information."
+    },
+    {
+      "q": "Where should the cutoff date appear in a product?",
+      "a": "Common places are the model card, a chat footer or the release notes for each model version, so people can see which dates the model's training data covers before they rely on an answer."
+    }
+  ]
+}

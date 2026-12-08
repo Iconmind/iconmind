@@ -1,0 +1,24 @@
+{
+  "slug": "tool-result",
+  "sourceHash": "306c3340603dd571",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tool result icon for agent tool output",
+  "description": "The tool result icon stands for the output a tool returned to an agent, used in run traces and step logs.",
+  "overview": "When an agent calls a tool, the tool result is what comes back: the output the agent reads before it decides the next step. Product teams use it to label that returned data in run traces, step timelines and debugging views, so a call and its answer stay visibly linked. It is also searched as tool output.",
+  "useCases": [
+    "The step detail panel of an agent run trace, next to the tool call it answers",
+    "A timeline entry showing the answer a tool returned before the next step",
+    "The expanded row in a tool-use log that holds the returned payload"
+  ],
+  "faqs": [
+    {
+      "q": "What does a tool result mean in an agent run?",
+      "a": "It is the output a tool handed back to the agent after the tool was called. The agent reads it before choosing its next step, so it sits after the call in a run trace."
+    },
+    {
+      "q": "How is a tool result different from the tool call?",
+      "a": "The tool call is the request the agent makes to a tool. The tool result is what the tool returns in response, the output the agent receives and acts on."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "date-picker",
+  "sourceHash": "84adf70e1400adab",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Date picker icon for choosing a date in a form",
+  "description": "A date picker icon marks the control that opens a calendar so someone can choose a day, used on booking forms and filter panels.",
+  "overview": "A date picker is the control that lets someone choose a day from a calendar instead of typing it. For a product team it marks the field where a date is required, such as a booking, a report range or a deadline, and it tells people that a calendar will open. Searchers also look for it as a calendar picker when they need the same control in a filter or a form.",
+  "useCases": [
+    "The start date field on a booking form, with the calendar opening on tap",
+    "A report filter panel where the range is set by picking two days",
+    "The due date row of a task editor, showing the chosen day in the field"
+  ],
+  "faqs": [
+    {
+      "q": "What does a date picker icon mean?",
+      "a": "It marks the control that opens a calendar so someone can select a day. The calendar shown with one day selected stands for the chosen date in the field."
+    },
+    {
+      "q": "Where should a date picker icon appear in a form?",
+      "a": "Place it beside or inside the date field, so people know a calendar will open when they tap. It also works in filter panels and scheduling rows where a day must be chosen."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "undo",
+  "sourceHash": "f3a6833db03b2acf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Undo icon for reverting an edit or action",
+  "description": "Undo icon marks the control that reverts the last action, so a user can step back through history and restore the previous state.",
+  "overview": "Undo gives people a way out of a mistake without leaving the screen they are working on. In a product it appears wherever an action can be reversed: editing tools, forms and lists that change state. The concept covers revert, rollback and stepping back through history, so the control should read as the opposite of whatever action just happened.",
+  "useCases": [
+    "The toolbar of a text or image editor, next to the redo control",
+    "A confirmation toast after a record is deleted, offering to reverse it",
+    "The history panel of a document editor, stepping back to an earlier state"
+  ],
+  "faqs": [
+    {
+      "q": "What does the undo icon mean?",
+      "a": "It stands for putting something back the way it was, stepping back through history to reverse the last action or edit."
+    },
+    {
+      "q": "When should I show an undo control?",
+      "a": "Show it wherever an action can be reversed, such as after an edit, a delete or a change to a record, so the user can return to the previous state."
+    }
+  ]
+}

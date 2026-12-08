@@ -1,0 +1,24 @@
+{
+  "slug": "grace-period",
+  "sourceHash": "1635f103b27a5e6d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Grace period icon for failed payment retries",
+  "description": "A grace period icon labels the retry window a past due account gets after a failed payment, before access is suspended.",
+  "overview": "A grace period is the stretch of days a subscription keeps working after a payment fails, giving the customer time to fix the card before access stops. Teams building billing flows use it to set that window and to explain it on invoices, dunning emails and account screens. Showing the hourglass on a ticket makes the countdown clear to anyone who sees a past due grace state.",
+  "useCases": [
+    "The past due banner on an account billing page, counting the days left before suspension",
+    "The retry settings panel where an admin sets how many grace days a failed charge allows",
+    "A dunning email summary row that states when access ends if payment is not updated"
+  ],
+  "faqs": [
+    {
+      "q": "What does a grace period mean for a subscription?",
+      "a": "It is the number of days an account stays active after a payment fails. The customer can update the payment method during that window before the subscription is suspended."
+    },
+    {
+      "q": "When should the grace period icon appear in a billing interface?",
+      "a": "Use it wherever a past due state is shown: the account status banner, the retry settings screen and any dunning message that states when access ends."
+    }
+  ]
+}

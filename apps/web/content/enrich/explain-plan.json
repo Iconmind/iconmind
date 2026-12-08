@@ -1,0 +1,24 @@
+{
+  "slug": "explain-plan",
+  "sourceHash": "518fdafc9cd6d47c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Explain plan icon for query execution steps",
+  "description": "The explain plan icon stands for the tree of steps a query planner chose to answer a query, shown in database tools and query editors.",
+  "overview": "An explain plan is the tree of steps the planner chose to answer a query, so developers read it to see how a statement will run. In a product it appears beside the action that reveals that tree, and beside any view that lists the steps in order. People also search for it as a query plan when they look for the control that opens the breakdown.",
+  "useCases": [
+    "The button that opens the step tree for a statement in a SQL editor",
+    "A results panel listing each step the planner chose, in order",
+    "The row action that reveals the plan for a saved query in a database console"
+  ],
+  "faqs": [
+    {
+      "q": "What does an explain plan show?",
+      "a": "It shows the tree of steps the planner chose to answer the query, so you can follow how the statement is broken down before it runs."
+    },
+    {
+      "q": "Where does the explain plan icon belong in a query tool?",
+      "a": "Next to the control that reveals the step tree for a statement, and on any panel or row action that opens the plan for a saved query."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "align-center-horizontal",
+  "sourceHash": "685ddc5aa0b80b94",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Align center horizontal icon for centres",
+  "description": "Centring objects on a shared middle line is what the align center horizontal icon stands for, and it sits in layout toolbars.",
+  "overview": "When you build a layout tool, people need a quick way to put several objects on one shared middle line instead of nudging each one by hand. The align center horizontal icon marks that action in an alignment toolbar or a selection context menu, and it also labels the state where objects already sit on that line. Some people reach for it as align middle or vertical centre.",
+  "useCases": [
+    "The alignment group of a design editor's toolbar, next to the other distribute and align controls",
+    "A right-click menu on a multi-object selection in a diagramming canvas",
+    "The layout panel of a page builder, as the toggle that centres selected blocks on one line"
+  ],
+  "faqs": [
+    {
+      "q": "What does align center horizontal actually align?",
+      "a": "It aligns objects to a shared centre line that runs through their middles, so several objects end up centred on the same vertical axis rather than lined up by their left or right edges."
+    },
+    {
+      "q": "Is this the same as align middle?",
+      "a": "Yes. Align middle and vertical centre are other ways people search for this action: the objects share one centre line through their middles."
+    }
+  ]
+}

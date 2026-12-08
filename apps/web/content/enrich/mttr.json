@@ -1,0 +1,24 @@
+{
+  "slug": "mttr",
+  "sourceHash": "5cfa58e38cc5e91e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MTTR icon for mean time to recovery and repair",
+  "description": "The MTTR icon marks mean time to repair on an incident summary, showing the average span from failure to fixed.",
+  "overview": "MTTR measures how long it takes, on average, to get from a failure back to a working service. For a product team it turns scattered incident records into one number that shows how quickly problems get resolved. It appears on reliability dashboards, incident reports and service health views where that average is tracked over time.",
+  "useCases": [
+    "The recovery time figure on an incident dashboard, next to open and resolved counts",
+    "A post-incident review summary showing the average span from failure to fix",
+    "The service health panel where on-call engineers watch repair time trend across weeks"
+  ],
+  "faqs": [
+    {
+      "q": "What does MTTR stand for?",
+      "a": "MTTR means mean time to recovery, also called mean time to repair or time to restore. It is the average time from a failure occurring to the service being fixed and working again."
+    },
+    {
+      "q": "Where should the MTTR icon appear in an incident dashboard?",
+      "a": "Place it beside the average recovery figure, so readers know the number measures time from failure to fix. It also fits incident review summaries and service health panels that track repair time."
+    }
+  ]
+}

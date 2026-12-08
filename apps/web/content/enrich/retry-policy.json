@@ -1,0 +1,24 @@
+{
+  "slug": "retry-policy",
+  "sourceHash": "6b95d1b7e8788ba4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retry policy icon for backoff and max attempts",
+  "description": "A retry policy icon represents attempt limits and the spacing between tries. It appears wherever backoff and a give-up point are set.",
+  "overview": "A retry policy is the rule that decides how many times a failed operation is tried again and how far apart those attempts sit, often widening the gap with backoff. For a product team it is a setting to expose clearly, because it shapes how long a request waits before it gives up. It shows up in workflow and automation settings, job configuration panels and the retry section of an integration.",
+  "useCases": [
+    "The retry section of a workflow step, where max attempts and backoff are set",
+    "A job configuration panel showing the give-up point for a failing task",
+    "An automation rule editor that adds jitter to the spacing between attempts"
+  ],
+  "faqs": [
+    {
+      "q": "What does a retry policy control?",
+      "a": "It sets how many attempts a failed operation gets and how far apart those attempts are spaced, including backoff and the point at which the operation gives up."
+    },
+    {
+      "q": "Where does the retry policy icon belong in an interface?",
+      "a": "Next to the settings for attempt limits and spacing, such as the retry section of a workflow step, a job configuration panel or an automation rule editor."
+    }
+  ]
+}

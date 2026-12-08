@@ -1,0 +1,24 @@
+{
+  "slug": "cost-explorer",
+  "sourceHash": "c0b8eac64f83f4d0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cost explorer icon for cloud spend analysis",
+  "description": "Cost explorer icon: a marker for the screen where teams analyse cloud spend and break down charges by service, account or period.",
+  "overview": "A cost explorer is the part of a cloud console where a team looks at what it is spending and splits that figure into the services, accounts or periods behind it. The icon marks the entry point to that view, so it belongs wherever spend analysis starts or a cost breakdown is shown. It reads as a tool for looking into money rather than a chart of the money itself.",
+  "useCases": [
+    "The billing section of a cloud console, as the link into the spend analysis view",
+    "A cost management dashboard header, next to the total for the current period",
+    "The empty state shown before a team has opened its first cost breakdown"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cost explorer icon mean?",
+      "a": "It stands for exploring where money goes: a coin beside a magnifying glass. In a product it marks the view where cloud spend is analysed and broken down by service, account or period."
+    },
+    {
+      "q": "When should I use a cost explorer icon instead of a chart icon?",
+      "a": "Use it for the action of opening or entering spend analysis, such as a navigation link or a dashboard header. A chart icon suits a displayed graph of the spend itself."
+    }
+  ]
+}

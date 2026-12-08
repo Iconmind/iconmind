@@ -1,0 +1,24 @@
+{
+  "slug": "image-mask",
+  "sourceHash": "466466364dbc68cd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image mask icon for a masked area",
+  "description": "An image mask icon marks the part of a picture that a step applies to, shown in photo editing and multimodal model tools.",
+  "overview": "An image mask marks the region of a picture that an operation applies to, leaving the rest of the image untouched. In a product, it shows up wherever people or models work on part of an image: painting a masked area before an edit, or passing a region to a multimodal step. The term is also searched as paint mask, which describes the action of drawing the region by hand.",
+  "useCases": [
+    "The brush control in a photo editor that paints a mask region over part of an image",
+    "The input step of a multimodal model tool where a masked area is sent with the prompt",
+    "A layer panel row that shows which region of the picture an edit is limited to"
+  ],
+  "faqs": [
+    {
+      "q": "What does an image mask icon represent?",
+      "a": "It represents the part of a picture that a step applies to. The frame stands for the photo and the marked region stands for the area an edit or model input is limited to."
+    },
+    {
+      "q": "Where should the image mask icon appear in an editor?",
+      "a": "Put it on the control that paints or selects the masked area, and on any row or panel that shows which region an edit is limited to."
+    }
+  ]
+}

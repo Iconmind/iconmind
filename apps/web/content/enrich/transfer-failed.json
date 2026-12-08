@@ -1,0 +1,24 @@
+{
+  "slug": "transfer-failed",
+  "sourceHash": "39ee3c2a33dddfb3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Transfer failed icon for payment error states",
+  "description": "A transfer failed icon marks a payment or bank transfer that did not go through, shown in transaction lists and error banners.",
+  "overview": "A transfer failed state tells someone their money did not move, so the screen has to make the outcome clear without alarm. You will see it on payment status pages, in transaction history rows and in alerts after a bank transfer or payment attempt. People often reach it by searching for failed transaction, and the icon gives that state a single recognisable mark.",
+  "useCases": [
+    "The status banner shown after a bank transfer attempt returns an error",
+    "A failed transaction row in a customer's payment history",
+    "The error state on a checkout screen when a payment does not go through"
+  ],
+  "faqs": [
+    {
+      "q": "What does the transfer failed icon mean?",
+      "a": "It shows a bank with a cross between its columns, standing for money that did not move. Use it wherever a transfer or payment attempt has failed."
+    },
+    {
+      "q": "Where should a transfer failed icon appear in an app?",
+      "a": "Put it on payment status screens, in transaction history rows and in error banners that follow a failed transfer or payment attempt."
+    }
+  ]
+}

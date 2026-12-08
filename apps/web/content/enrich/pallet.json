@@ -1,0 +1,24 @@
+{
+  "slug": "pallet",
+  "sourceHash": "e1ebae95b1644409",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pallet icon for freight and bulk loads",
+  "description": "A pallet icon marks goods stacked for forklift handling, appearing on bulk shipment records and warehouse stock lines.",
+  "overview": "A pallet is the unit goods are stacked on so a forklift can move them in bulk, so the icon signals freight handled as a load rather than as single items. In a product it turns up wherever shipments or stock are recorded by the pallet, such as a bulk shipment line on an order or a warehouse count. It also suits labels for palletised goods and skid loads in a shipping or inventory tool.",
+  "useCases": [
+    "The bulk shipment line on a freight order summary",
+    "A warehouse stock count row listing palletised goods",
+    "The handling unit field on a shipping label form"
+  ],
+  "faqs": [
+    {
+      "q": "What does a pallet icon mean in a shipping interface?",
+      "a": "It marks goods stacked on a pallet for forklift handling, so the item is treated as a bulk load rather than as individual units."
+    },
+    {
+      "q": "When should I use the pallet icon instead of a box icon?",
+      "a": "Use it when the goods are palletised and moved as one forklift load, such as a bulk shipment or a skid of stock, and a box icon when single parcels are meant."
+    }
+  ]
+}

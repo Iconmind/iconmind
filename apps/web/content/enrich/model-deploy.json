@@ -1,0 +1,24 @@
+{
+  "slug": "model-deploy",
+  "sourceHash": "9c2a52fe0d598457",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model deploy icon for shipping a trained model",
+  "description": "Model deploy icon stands for putting a trained model into service, used on release and rollout controls in an AI product.",
+  "overview": "Model deploy covers the point where a trained model leaves training and goes somewhere it can be served. For a product team this is the release step: the model is published to an endpoint and starts answering requests. It shows up in deployment pipelines, model registries and release controls, next to the version being rolled out.",
+  "useCases": [
+    "The release button on a model registry page that publishes a trained model to an endpoint",
+    "A rollout control in a deployment pipeline showing a model moving to production",
+    "The status badge on a serving dashboard that marks a model as live"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model deploy icon mean?",
+      "a": "It stands for putting a trained model where it will be served and used. The tags ship, serve and release describe the same step: the model leaves training and starts answering requests."
+    },
+    {
+      "q": "Where does a deploy icon belong in an AI product?",
+      "a": "On the screens where a model is published or rolled out: the release button in a model registry, a rollout control in a deployment pipeline, or a status badge on a serving dashboard."
+    }
+  ]
+}

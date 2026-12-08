@@ -1,0 +1,24 @@
+{
+  "slug": "user-circle",
+  "sourceHash": "fc6ee2a7af048d00",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User circle icon for account avatars",
+  "description": "The user circle icon stands for an account avatar and the empty slot where a photo would go. It marks profile menus and comment rows.",
+  "overview": "An avatar is the small identity marker that lets people confirm who an account belongs to before they open it. Products use it wherever a name appears without a face: the header, a comment, a member list. The circle-user form also covers the case where no photo has been uploaded yet, so the same slot stays recognisable.",
+  "useCases": [
+    "The account menu in a top navigation bar, showing the signed-in person",
+    "The comment row of a discussion thread where a member has no photo",
+    "The placeholder slot in a member list before a profile photo is uploaded"
+  ],
+  "faqs": [
+    {
+      "q": "What does a user circle icon mean?",
+      "a": "It stands for an account avatar: a person inside a circle, used as the marker for a signed-in user or as the placeholder where a profile photo would go."
+    },
+    {
+      "q": "When should I use a user circle icon instead of a photo?",
+      "a": "Use it when an account has no photo yet, or wherever a neutral avatar is needed, such as a comment row, a member list or the account menu in a header."
+    }
+  ]
+}

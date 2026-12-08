@@ -1,0 +1,24 @@
+{
+  "slug": "threat-event",
+  "sourceHash": "69a2cf512cc2749c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Threat event icon for attack detected alerts",
+  "description": "A threat event icon marks a security incident that reached the guardrails, shown in alert feeds and incident timelines.",
+  "overview": "A threat event is a security incident that got as far as the guardrails, so it needs a clear marker in any product that reports on attacks. Teams use it to separate real hits from routine noise when reviewing what happened and what to do next. It appears in alert feeds, incident timelines and review queues where someone has to judge an attack detected in their system.",
+  "useCases": [
+    "The alert feed row that flags a security incident reaching the guardrails",
+    "Incident timeline entries in a review dashboard for attack detected events",
+    "The triage queue where an analyst assigns severity to a threat event"
+  ],
+  "faqs": [
+    {
+      "q": "What does a threat event mean in a security product?",
+      "a": "It stands for a security incident that hit the guardrails, meaning an attack detected at the boundary rather than a routine log line or a blocked request."
+    },
+    {
+      "q": "When should I use the threat event icon instead of a generic alert icon?",
+      "a": "Use it when the item is a security incident that reached the guardrails, so people can tell an attack detected from ordinary warnings in the same feed."
+    }
+  ]
+}

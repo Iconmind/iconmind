@@ -1,0 +1,24 @@
+{
+  "slug": "container-file",
+  "sourceHash": "f499abcef4036c93",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Container file icon for image build recipes",
+  "description": "A container file icon marks the Dockerfile recipe that describes how an image is built, shown in build and deployment screens.",
+  "overview": "A container file is the recipe that tells a build tool how to assemble an image, listing the steps from base image to final command. Teams keep it beside the code it builds, so it appears in repository file lists, build configuration panels and pipeline logs. Search results often call it a Dockerfile or containerfile, and the icon gives that file a recognisable mark wherever it is referenced.",
+  "useCases": [
+    "The Dockerfile entry in a repository file browser",
+    "A build settings panel where the image recipe path is chosen",
+    "Pipeline log lines that show the container file being processed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the container file icon represent?",
+      "a": "It represents a container file, the Dockerfile recipe that says how to build an image. The icon marks that file wherever a product lists or references it."
+    },
+    {
+      "q": "Is a container file the same as a Dockerfile?",
+      "a": "The input treats them as the same thing: a container file is the Dockerfile recipe that describes how an image is built, and people search for it under both names."
+    }
+  ]
+}

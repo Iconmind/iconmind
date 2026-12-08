@@ -1,0 +1,24 @@
+{
+  "slug": "cloud-off",
+  "sourceHash": "ac2aa047133c4bd5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cloud off icon for disconnected states",
+  "description": "The cloud off icon marks a session that has lost its connection, shown in status bars and sync panels so people know work stays local.",
+  "overview": "When a product depends on a cloud service, people need a clear signal that the link is down and their work is staying on the device. The cloud off icon carries that meaning in status bars, sync panels and account screens, so a disconnected state reads at a glance. It also covers deliberate local only setups, where no sync is expected at all.",
+  "useCases": [
+    "The connection status area of a desktop app's title bar when sync drops",
+    "A sync settings row that lets someone switch to local only storage",
+    "The banner shown on a mobile editor after the device goes offline"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cloud off icon mean?",
+      "a": "It stands for a device or session that is disconnected from the cloud, so work is happening offline or stored locally rather than syncing."
+    },
+    {
+      "q": "When should I show a cloud off icon instead of a warning?",
+      "a": "Use it wherever the state is informational, such as a status bar or sync panel, so people can see the connection is down without an alarm."
+    }
+  ]
+}

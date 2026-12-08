@@ -1,0 +1,24 @@
+{
+  "slug": "scale-down",
+  "sourceHash": "d60b34a249340a62",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scale down icon for reducing capacity",
+  "description": "Screens for managing cloud compute use the scale down icon to stand for giving a service less capacity or fewer instances.",
+  "overview": "Scale down means giving a running service less capacity, either by shrinking to a smaller instance size or by running fewer instances. In a cloud compute product it belongs on the controls and status lines where someone adjusts a deployment, so the direction of the change is clear before anything runs. People also reach for it when they search for scale in or reduce capacity.",
+  "useCases": [
+    "The capacity control on a cloud compute service detail page",
+    "A confirmation dialog before a deployment shrinks to fewer instances",
+    "The status badge on a service that has just been reduced in size"
+  ],
+  "faqs": [
+    {
+      "q": "What does the scale down icon mean?",
+      "a": "It stands for giving a service less capacity: shrinking it to a smaller instance size or to fewer instances. It is the opposite direction from scaling up."
+    },
+    {
+      "q": "Where should a scale down control appear in a cloud console?",
+      "a": "Next to the current capacity of a service, usually on the detail page or in the menu that adjusts instance count and size, so the change is clear before it is applied."
+    }
+  ]
+}

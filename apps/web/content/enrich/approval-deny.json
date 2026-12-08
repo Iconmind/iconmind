@@ -1,0 +1,24 @@
+{
+  "slug": "approval-deny",
+  "sourceHash": "f2683eb58f4392c5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Approval denied icon for a shut gate",
+  "description": "A human said no: the approval denied icon shows a blocked agent action on the review screen where a request is turned down.",
+  "overview": "When an agent asks permission before acting, a person can refuse, and that refusal has to be visible in the product. Approval denied covers that state: the request was reviewed, the human said no, and the gate stays shut for the agent. It appears in approval queues, run histories and audit views where a reviewer or an operator needs to see which actions were turned down and why the run stopped there.",
+  "useCases": [
+    "The decision column of an approval queue, showing which agent requests a reviewer turned down",
+    "A run timeline entry where the gate shut and the agent could not continue",
+    "The detail panel of a blocked action, recording the human no and the reason given"
+  ],
+  "faqs": [
+    {
+      "q": "What does the approval denied icon mean?",
+      "a": "It marks a decision, not an error: a human reviewed an agent's request and said no, so the gate stays shut and the action does not run."
+    },
+    {
+      "q": "Where should approval denied appear in an agent product?",
+      "a": "On approval queues, run timelines and audit logs, anywhere a reviewer or operator needs to see that a request was refused and the agent was stopped at the gate."
+    }
+  ]
+}

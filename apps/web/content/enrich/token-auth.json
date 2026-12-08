@@ -1,0 +1,24 @@
+{
+  "slug": "token-auth",
+  "sourceHash": "b70e223b9fa435a0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Token auth icon for bearer header credentials",
+  "description": "The Token auth icon marks bearer credentials passed in a header, as used in API and authorization settings.",
+  "overview": "Token auth covers the case where a caller proves identity by sending a bearer string in a header rather than a password. For anyone building an API or a client, it is the credential a request carries on every call. It shows up in token entry fields, request header editors and credential lists.",
+  "useCases": [
+    "The bearer token field on an API client's authorization settings",
+    "A request header editor showing the Authorization header and its value",
+    "The token list in a developer settings page where issued API tokens are managed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a token auth icon represent?",
+      "a": "It represents the bearer string sent in a header that vouches for the caller, the credential an API request carries instead of a password."
+    },
+    {
+      "q": "Where does a token auth icon belong in an interface?",
+      "a": "In places where credentials are entered or inspected: the bearer token field of an API client, a request header editor, or a list of issued API tokens in developer settings."
+    }
+  ]
+}

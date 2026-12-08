@@ -1,0 +1,24 @@
+{
+  "slug": "memory-leak",
+  "sourceHash": "344d831e0058ccd9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory leak icon for heap and retained memory",
+  "description": "The memory leak icon marks memory that is taken and never given back, used in profiler views and heap charts.",
+  "overview": "A memory leak means memory is taken and never given back, so usage keeps growing until it hurts the process. Teams building developer tools show this concept in profiler views, heap charts and alert rows where retained memory is tracked over time. It also fits release notes and incident write-ups that describe an out of memory (oom) failure.",
+  "useCases": [
+    "The retained memory column of a heap profiler table",
+    "An alert row in a monitoring dashboard flagging steady memory growth",
+    "The summary panel of a postmortem report on an oom crash"
+  ],
+  "faqs": [
+    {
+      "q": "What does the memory leak icon mean?",
+      "a": "It stands for memory that is taken and never given back, growing until it hurts. Use it wherever a product shows retained memory or heap growth over time."
+    },
+    {
+      "q": "Where does a memory leak icon belong in a profiler?",
+      "a": "Next to heap charts, retained memory columns and growth alerts, so the state is clear at a glance without reading the numbers first."
+    }
+  ]
+}

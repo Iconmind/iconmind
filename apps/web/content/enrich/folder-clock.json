@@ -1,0 +1,24 @@
+{
+  "slug": "folder-clock",
+  "sourceHash": "6f237a1ec051faca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder clock icon for folder history",
+  "description": "A folder clock icon marks recent folders, browsing history or a folder that expires, shown in file managers and storage lists.",
+  "overview": "A folder clock icon gives file and storage interfaces a way to label time in relation to a folder. It suits lists of recently opened folders, a history view of where a user has been, and folders that expire after a set period. Developers often search for it as recent folders, and it reads clearly at small sizes next to plain folder entries.",
+  "useCases": [
+    "The recent folders section of a file manager's sidebar",
+    "A folder history list in a cloud storage dashboard",
+    "An expiring folder row that shows the time left before deletion"
+  ],
+  "faqs": [
+    {
+      "q": "What does a folder clock icon mean?",
+      "a": "It shows a folder linked to time: a folder's history, a list of recent folders, or a folder that expires after a set period."
+    },
+    {
+      "q": "Where should the folder clock icon appear in a file manager?",
+      "a": "Place it beside recent folders, in a history view of opened folders, or on a folder that expires, so the time link is clear before a user opens it."
+    }
+  ]
+}

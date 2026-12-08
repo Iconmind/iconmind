@@ -1,0 +1,24 @@
+{
+  "slug": "pause-game",
+  "sourceHash": "45b87284de7d6985",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pause icon for pausing a game or media",
+  "description": "Pause icon: two bars held together, used on a media player or game screen to stop playback for a moment.",
+  "overview": "Pause means the action stops for now and the state is held, so a player can step away and come back to the same point. In a product it appears as a control on media players and game screens, and as a state marker once the action has stopped. People also search for it as pause the game, which is the same idea: hold it, then resume.",
+  "useCases": [
+    "The main control bar of a media player, beside play and stop",
+    "A game's in-play overlay where the player stops the round for a moment",
+    "The paused state shown on a track or level row in a list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pause icon mean?",
+      "a": "It stands for holding the current action in place: playback or a game stops for now and stays where it was until the player resumes."
+    },
+    {
+      "q": "When should a pause icon be shown instead of a play icon?",
+      "a": "Show the pause icon while the action is running, as the control that stops it. Once it has stopped and is held, the play icon takes over to resume."
+    }
+  ]
+}

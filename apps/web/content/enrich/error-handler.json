@@ -1,0 +1,24 @@
+{
+  "slug": "error-handler",
+  "sourceHash": "7f62b4a00219c8ce",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Error handler icon for catch and fallback",
+  "description": "Catch branches in a workflow need a marker: the error handler icon shows where failed steps go and what runs instead.",
+  "overview": "In a workflow or automation builder, an error handler is the catch branch: the path a run takes when a step fails instead of stopping. Teams use it to send failures to a fallback action, such as a notification or a retry, so a broken step does not end the whole run. It shows up in flow editors, run logs and step settings where you decide what happens on error.",
+  "useCases": [
+    "The catch branch slot in a workflow builder's step settings",
+    "A run log entry showing which fallback path a failed step took",
+    "The on error section of an automation rule editor"
+  ],
+  "faqs": [
+    {
+      "q": "What does the error handler icon mean in a workflow?",
+      "a": "It marks the catch branch, the path that runs when a step fails. Anything placed after it is the fallback for that failure."
+    },
+    {
+      "q": "When should I use the error handler icon instead of a warning icon?",
+      "a": "Use it where you define or show the recovery path itself, such as a catch branch or fallback step. A warning icon flags a problem; this one marks what runs after it."
+    }
+  ]
+}

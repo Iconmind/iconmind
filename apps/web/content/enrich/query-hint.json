@@ -1,0 +1,24 @@
+{
+  "slug": "query-hint",
+  "sourceHash": "874deff9f9c41e79",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Query hint icon for optimizer directives",
+  "description": "The query hint icon stands for the directive that steers the planner toward a chosen path, used in tuning screens and plan views.",
+  "overview": "A query hint is the directive a developer adds to a statement to steer the planner toward a chosen path, such as forcing an index or fixing a join order. In a product it appears wherever query tuning happens: statement editors, execution plan views and index management screens. People also search for it as an optimizer hint when they need to override the default plan.",
+  "useCases": [
+    "The hint clause field in a SQL statement editor, flagged when a directive overrides the default plan",
+    "An execution plan panel that marks the step where a forced index was applied",
+    "Index management screens where a planner directive is attached to a slow query"
+  ],
+  "faqs": [
+    {
+      "q": "What does a query hint icon mean?",
+      "a": "It marks a directive that tells the database planner which path to take, such as forcing an index or setting a join order, rather than leaving the choice to the optimizer."
+    },
+    {
+      "q": "When would I show an optimizer hint in an interface?",
+      "a": "Show it wherever a statement carries a directive that overrides the default plan: in a statement editor, an execution plan view or an index management screen."
+    }
+  ]
+}

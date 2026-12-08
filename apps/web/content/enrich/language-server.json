@@ -1,0 +1,24 @@
+{
+  "slug": "language-server",
+  "sourceHash": "848b510b6cc1543c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Language server icon for LSP tooling",
+  "description": "Editors show the Language server icon where the LSP process reports code meaning. It marks language tooling and editor status.",
+  "overview": "A language server is the background process that parses a project and answers the editor's questions about symbols, types and errors. Product teams building editors or IDE plugins use it to show that code intelligence is running and connected. It appears in status bars, language pickers and settings for LSP tooling.",
+  "useCases": [
+    "Status bar item showing the language server is connected and indexing",
+    "Language picker in an editor settings screen listing available LSP servers",
+    "Plugin manager row for a language server extension that is installed but stopped"
+  ],
+  "faqs": [
+    {
+      "q": "What does the language server icon represent in an editor?",
+      "a": "It represents the LSP process that reads the code and reports meaning back to the editor, so the interface can show that code intelligence is running."
+    },
+    {
+      "q": "Where does the language server icon usually appear?",
+      "a": "Common spots are the editor status bar, language and LSP settings screens, and extension lists where a language server can be started or stopped."
+    }
+  ]
+}

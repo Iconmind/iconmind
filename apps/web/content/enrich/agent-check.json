@@ -1,0 +1,24 @@
+{
+  "slug": "agent-check",
+  "sourceHash": "7a278359752d7058",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent check icon for healthy verified agents",
+  "description": "The Agent check icon marks an agent that passed its checks and is healthy, shown in agent lists and status panels.",
+  "overview": "Agent check gives a product team a single mark for an agent that has passed its checks and is running healthy. It appears wherever agent state is reported: fleet lists, detail headers and lifecycle timelines. Teams also search for it as a ready or passing indicator when they scan a dashboard for agents that need attention.",
+  "useCases": [
+    "The status column of an agent fleet list, marking each agent that passed its checks",
+    "The header of an agent detail page once its health check returns clean",
+    "A lifecycle timeline step showing an agent moved from pending to verified"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Agent check icon mean?",
+      "a": "It shows an agent with a check beside it, meaning the agent passed its checks and is healthy and verified. Use it wherever an interface reports that an agent is valid and ready."
+    },
+    {
+      "q": "Where should a healthy agent marker appear in a UI?",
+      "a": "Put it next to the agent name in a fleet list, in the header of an agent detail page, or on the lifecycle step where the agent becomes verified, so status is readable at a glance."
+    }
+  ]
+}

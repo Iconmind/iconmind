@@ -1,0 +1,24 @@
+{
+  "slug": "sla-freshness",
+  "sourceHash": "3ac6ca4333a8dd94",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Freshness icon for stale docs and age limits",
+  "description": "Freshness icon for the age limit on the newest thing the system knows, shown where ingestion reports whether indexed content is stale.",
+  "overview": "Freshness sets an age limit on the clock: how old the newest thing the system knows is allowed to be. For a team building retrieval or ingestion, it turns staleness into a checkable state rather than a guess. It shows up on ingestion dashboards, search status panels and alert rules that flag content past its limit.",
+  "useCases": [
+    "The ingestion dashboard row that reports the age of the newest indexed document",
+    "A search status panel showing when results last refreshed",
+    "An alert rule that fires when indexed content passes its age limit"
+  ],
+  "faqs": [
+    {
+      "q": "What does freshness mean for a RAG or search system?",
+      "a": "It is the age limit on the clock: how old the newest thing the system knows is allowed to be. Content past that limit counts as stale, so the state can be checked and reported."
+    },
+    {
+      "q": "Where should a freshness icon appear in an interface?",
+      "a": "On screens that report the state of indexed content, such as an ingestion dashboard, a search status panel or an alert rule, so people can see at a glance whether the newest data is still within its age limit."
+    }
+  ]
+}

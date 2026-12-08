@@ -1,0 +1,24 @@
+{
+  "slug": "exactly-once",
+  "sourceHash": "478a5fa98e8cd84e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Exactly once icon for delivery guarantee",
+  "description": "Delivery guarantee settings use the exactly once icon to show a message is processed one time and never repeated or dropped.",
+  "overview": "Exactly once describes a delivery guarantee where a message is processed one time, never zero times and never twice. For teams building automation and integrations, it is the promise that a job or event will not be lost and will not run again by accident. It shows up in queue configuration, integration settings and delivery status panels.",
+  "useCases": [
+    "The delivery guarantee selector in an integration or queue configuration screen",
+    "A status badge on a message log confirming it was processed exactly once",
+    "The retry policy summary shown when a job is marked as delivered"
+  ],
+  "faqs": [
+    {
+      "q": "What does exactly once mean as a delivery guarantee?",
+      "a": "It means a message is processed one time: not zero times, so nothing is lost, and not twice, so nothing is duplicated. The icon marks that guarantee in delivery settings."
+    },
+    {
+      "q": "Where should the exactly once icon appear in an interface?",
+      "a": "Use it wherever a delivery guarantee is chosen or reported, such as queue configuration, integration settings, message logs and retry policy summaries."
+    }
+  ]
+}

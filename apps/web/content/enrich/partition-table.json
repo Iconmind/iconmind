@@ -1,0 +1,24 @@
+{
+  "slug": "partition-table",
+  "sourceHash": "9f655b64b28ddd8a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Partitioned table icon for split storage",
+  "description": "A partitioned table icon marks a table split into ranges that are queried as one, as seen in schema editors and storage overviews.",
+  "overview": "A partitioned table keeps one logical relation while the storage underneath is split into ranges, so queries read it as a single table. In a product this concept turns up wherever people define partitioning keys, inspect how rows are distributed, or check that a range split still resolves to one relation. Engineers often search for it as a table-partition diagram when documenting a schema.",
+  "useCases": [
+    "The partition key field in a table definition form",
+    "A storage overview showing row ranges per partition",
+    "The schema diagram node that joins split ranges into one table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a partitioned table mean in a database?",
+      "a": "It is one table stored as separate ranges that are queried as a single table, so the split stays invisible to the query while the storage is divided."
+    },
+    {
+      "q": "When should I use the partitioned table icon instead of a plain table icon?",
+      "a": "Use it when the point is the split itself, such as a range partition key, a shard boundary or a storage view, and keep the plain table icon for tables that are not divided."
+    }
+  ]
+}

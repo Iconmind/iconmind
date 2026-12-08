@@ -1,0 +1,24 @@
+{
+  "slug": "reorder-point",
+  "sourceHash": "bce44a336359a970",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reorder point icon for restock levels",
+  "description": "The reorder point icon marks the stock level that triggers a new order, shown on inventory screens and low stock alerts.",
+  "overview": "For anyone building inventory or purchasing software, the reorder point is the stock level at which a new order is placed. The icon marks that threshold wherever a product's quantity is shown, so buyers and warehouse staff can see when supply is about to run low. It also fits settings screens where the minimum stock for an item is set.",
+  "useCases": [
+    "The stock column of an inventory list, flagging items at or below their reorder level",
+    "A low stock alert on a merchant dashboard that prompts a purchase order",
+    "The minimum stock field in a product's inventory settings form"
+  ],
+  "faqs": [
+    {
+      "q": "What does the reorder point icon mean?",
+      "a": "It stands for the stock level at which more of an item is ordered. The basket and the falling chevron show quantity dropping to that threshold."
+    },
+    {
+      "q": "When should I show the reorder point icon in an inventory list?",
+      "a": "Show it beside any item whose quantity has reached its reorder level, so staff can see at a glance which products need a new purchase order."
+    }
+  ]
+}

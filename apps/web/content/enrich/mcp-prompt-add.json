@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-prompt-add",
+  "sourceHash": "44002d607ca221f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP prompt add icon for registering a prompt",
+  "description": "Register a new prompt template with the MCP prompt add icon. It labels the action that exposes a template from a server.",
+  "overview": "The MCP prompt add concept covers the action of exposing another prompt template from a server, making it available to clients. In a product it appears wherever someone registers or publishes a new template, such as a server configuration screen or a template management list. You may also see it labelled new template.",
+  "useCases": [
+    "The add button on a server's prompt template management screen",
+    "A menu item for registering a new template from a connected server",
+    "The confirmation state after a prompt template is exposed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP prompt add icon mean?",
+      "a": "It represents the action of exposing another prompt template from a server, so the template becomes available for use. The icon marks the control that registers or publishes a new template."
+    },
+    {
+      "q": "Where should I place the MCP prompt add icon?",
+      "a": "Place it on the control that adds a prompt template, such as a button on a server configuration screen or an item in a template list. It can also mark the state after a template is exposed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "panel-bottom-dashed",
+  "sourceHash": "151d80e7c3a5c8f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Panel bottom dashed icon for optional drawer",
+  "description": "The panel bottom dashed icon shows an optional drawer slot that has not been filled in yet, as seen in layout editors.",
+  "overview": "Some layouts leave room for a bottom drawer or console that the user has not added yet. The panel bottom dashed icon marks that reserved space, so people can see a slot exists and is still empty. It appears in layout editors, settings screens and anywhere an optional panel can be switched on later.",
+  "useCases": [
+    "The bottom drawer slot in a layout editor's canvas, shown as an empty placeholder",
+    "A settings screen where an optional console panel can be added to the view",
+    "The empty bottom bar area of a dashboard before a user drags a drawer in"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dashed line at the bottom of a window mean?",
+      "a": "It marks a reserved spot where a bottom drawer or console would go. The slot is optional and has not been added yet, so the dashed line shows it is still empty."
+    },
+    {
+      "q": "When should I use the panel bottom dashed icon instead of a filled panel icon?",
+      "a": "Use it when the drawer slot is a placeholder or an optional part of the layout. A filled panel icon stands for a drawer that is already there, while the dashed version shows one that is still to be added."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "truncate-context",
+  "sourceHash": "472fc1821e457058",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Truncate context icon for token limits",
+  "description": "Cutting a prompt short to fit a token limit is what the truncate context icon signals in chat and settings screens.",
+  "overview": "Truncate context covers what happens when a prompt or conversation is longer than the model can take, so the oldest tokens are dropped to make it fit. Products show it wherever a request is shortened automatically: context settings, token counters and warnings before a long chat loses its early turns. Developers also search for it as context truncation when they document how a long input is handled.",
+  "useCases": [
+    "The warning shown before a long chat drops its earliest messages",
+    "A context limit field in the model settings panel",
+    "The token counter state that marks input as cut off"
+  ],
+  "faqs": [
+    {
+      "q": "What does truncate context mean?",
+      "a": "It means the input is cut short so it fits the model's context window. The oldest tokens are dropped, which is why the last line in the drawing is cut off."
+    },
+    {
+      "q": "When should the truncate context icon appear?",
+      "a": "Show it where a prompt or conversation is shortened to fit a token limit: a warning before old messages drop, a context limit setting, or a token counter that marks input as cut off."
+    }
+  ]
+}

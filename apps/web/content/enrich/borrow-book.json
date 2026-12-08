@@ -1,0 +1,24 @@
+{
+  "slug": "borrow-book",
+  "sourceHash": "14fbc7182812e6c7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Borrow icon for a book going out on loan",
+  "description": "The borrow icon stands for a book going out on loan, and it sits on the action that takes a title off the shelf in a catalogue.",
+  "overview": "Borrow covers the moment a book leaves the shelf and goes out to a reader. In a library catalogue or reading app, it marks the action that puts a title on loan, so the state of a copy is clear before and after the reader commits. The same mark can show that a title is already out with someone else.",
+  "useCases": [
+    "The primary action button on a library catalogue record for an available copy",
+    "A status label on a reading list entry showing a title is on loan",
+    "The confirmation step after a reader chooses to take it out"
+  ],
+  "faqs": [
+    {
+      "q": "What does the borrow icon mean?",
+      "a": "It stands for a book going out: the action that puts a copy on loan to a reader, or the state of a title that is already out."
+    },
+    {
+      "q": "When should I use the borrow icon instead of a return icon?",
+      "a": "Use it when a copy is available and the reader can take it out. Once the book is back with the library, the return action applies instead."
+    }
+  ]
+}

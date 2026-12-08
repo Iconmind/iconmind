@@ -1,0 +1,24 @@
+{
+  "slug": "top-p",
+  "sourceHash": "68b966467f0c80ae",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Top-p icon for nucleus sampling cutoff",
+  "description": "Nucleus sampling cutoff: the Top-p icon labels the setting that keeps just enough token choices to cover the chosen odds.",
+  "overview": "Top-p, also called nucleus sampling, sets how much of a model's probability mass the sampler keeps before drawing the next token. Lower values trim the candidate list to the most likely choices, higher values leave more of the distribution open. In a product it appears wherever someone tunes text generation, next to temperature and other sampling controls.",
+  "useCases": [
+    "The sampling section of a text generation settings panel",
+    "A playground slider for nucleus sampling next to temperature",
+    "An inference config form where a team records the cutoff per model"
+  ],
+  "faqs": [
+    {
+      "q": "What does Top-p mean in nucleus sampling?",
+      "a": "It sets the smallest group of token choices whose combined probability reaches the chosen value, so the sampler draws only from that group."
+    },
+    {
+      "q": "How is Top-p different from a plain cutoff?",
+      "a": "A plain cutoff keeps a fixed number of top choices. Top-p keeps however many choices are needed to cover the chosen probability mass, so the count changes per step."
+    }
+  ]
+}

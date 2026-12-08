@@ -1,0 +1,24 @@
+{
+  "slug": "comparison-period",
+  "sourceHash": "19877802c0ef1538",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Comparison period icon for period comparison",
+  "description": "Comparison period icon marks a view that sets one reporting window against the one before it, common on analytics dashboards.",
+  "overview": "When a metric only makes sense next to its earlier value, teams need a way to say which two windows are being read. A comparison period control sets the current range against the one before it, so a chart or table can show both. It appears on analytics dashboards, report headers and date range pickers where week over week or previous period views are chosen.",
+  "useCases": [
+    "The date range picker on an analytics dashboard, set to compare with the previous period",
+    "A toggle above a line chart that switches between the current window and the one before it",
+    "The header of a weekly report showing week over week change"
+  ],
+  "faqs": [
+    {
+      "q": "What does a comparison period icon mean in analytics?",
+      "a": "It marks a control or view that reads one reporting window against the window before it, such as this week against last week, so a metric can be seen as a change rather than a single value."
+    },
+    {
+      "q": "Where should the comparison period icon sit on a dashboard?",
+      "a": "Place it next to the date range picker or the chart legend that sets the two windows, so the reader can see which periods are being compared before reading the numbers."
+    }
+  ]
+}

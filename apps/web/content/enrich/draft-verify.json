@@ -1,0 +1,24 @@
+{
+  "slug": "draft-verify",
+  "sourceHash": "28c43f321b70ed18",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Draft and verify icon for speculative decoding",
+  "description": "Inference screens use the Draft and verify icon for the draft model step, where a small model proposes and a larger one checks.",
+  "overview": "Draft and verify describes a decoding setup where a small model proposes tokens quickly and a larger model confirms or rejects them. For a product team, the icon labels the control or diagram for that two-model step, so users can see which model drafts and which one signs off. It turns up in inference settings, latency tuning panels and documentation of speculative decoding.",
+  "useCases": [
+    "The speculative decoding toggle in an inference settings panel",
+    "A latency tuning screen showing draft model and verifier roles",
+    "The decoding diagram in documentation of speculative-decoding"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Draft and verify icon mean?",
+      "a": "It stands for a decoding step where a small model guesses tokens ahead and a larger model signs off on them, the setup often called speculative decoding."
+    },
+    {
+      "q": "Where should the Draft and verify icon go in an interface?",
+      "a": "Place it next to controls or diagrams that set up the draft model and the verifying model, such as an inference settings panel or a speculative decoding explainer."
+    }
+  ]
+}

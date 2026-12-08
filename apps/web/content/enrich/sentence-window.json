@@ -1,0 +1,24 @@
+{
+  "slug": "sentence-window",
+  "sourceHash": "58e26b33bf46fdff",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sentence window icon for context chunks",
+  "description": "Sentence window icon: a chunk stored with its neighbouring sentences, shown in retrieval and context settings.",
+  "overview": "A sentence window keeps a retrieved sentence together with the sentences around it, so a search result carries enough context to be read and used. In a product it appears wherever chunks are configured or inspected: retrieval settings, indexing options and the panel that shows what was matched. People also search for this as sentence window retrieval, which names the same idea.",
+  "useCases": [
+    "The chunk settings panel where the number of surrounding sentences is chosen",
+    "A retrieval results view that expands a matched sentence to show its neighbours",
+    "Indexing options for a document pipeline that stores context around each chunk"
+  ],
+  "faqs": [
+    {
+      "q": "What does a sentence window mean in retrieval?",
+      "a": "It means a sentence is stored and returned together with the sentences around it, so the retrieved chunk carries context rather than standing alone."
+    },
+    {
+      "q": "When should I use the sentence window icon?",
+      "a": "Use it wherever a chunk is shown or configured with its surrounding sentences, such as retrieval settings, indexing options or a results panel that expands a match."
+    }
+  ]
+}

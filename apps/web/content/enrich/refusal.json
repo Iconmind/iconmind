@@ -1,0 +1,24 @@
+{
+  "slug": "refusal",
+  "sourceHash": "5371003a0f50714d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Refusal icon for a declined model request",
+  "description": "The refusal icon marks a request the model declined, used in chat logs and safety dashboards to flag blocked prompts.",
+  "overview": "When a model declines a request, the interface still needs to say so clearly, and a refusal marker does that at a glance. It shows up in chat transcripts, safety review queues and audit logs where blocked prompts are listed. Searchers also look for it as a policy refusal, the case where the model will not answer because the request falls outside what it is allowed to do.",
+  "useCases": [
+    "The message row in a chat transcript where the model declined to answer",
+    "A safety review queue listing prompts marked as blocked",
+    "The status badge on a request detail page showing a policy refusal"
+  ],
+  "faqs": [
+    {
+      "q": "What does a refusal mean when a model declines a request?",
+      "a": "It means the model will not do what was asked. The request was declined, so the response is a refusal rather than an answer, and the icon marks that outcome in the interface."
+    },
+    {
+      "q": "Where should a refusal marker appear in an AI product?",
+      "a": "Next to the declined response in a chat transcript, in a safety review queue of blocked prompts, and on any request detail page that records the outcome for later audit."
+    }
+  ]
+}

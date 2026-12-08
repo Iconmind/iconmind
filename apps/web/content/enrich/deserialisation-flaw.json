@@ -1,0 +1,24 @@
+{
+  "slug": "deserialisation-flaw",
+  "sourceHash": "07c0ba8ac673ffad",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Deserialisation flaw icon for untrusted data",
+  "description": "Deserialisation flaw icon, used where untrusted input is turned into an object and the code that runs on arrival is the risk.",
+  "overview": "A deserialisation flaw happens when data from an untrusted source is unpacked into an object and that object does something on arrival, such as running a gadget chain. Teams use the symbol in threat models, code review notes and security findings to flag the risky path from raw input to live object.",
+  "useCases": [
+    "A finding in a code review that flags an unsafe deserialisation call",
+    "The threat model diagram line from an untrusted request to an object",
+    "A security advisory note about an insecure deserialization path"
+  ],
+  "faqs": [
+    {
+      "q": "What does a deserialisation flaw mean?",
+      "a": "It means untrusted data is unpacked into an object, and the code that runs as that object is built can be steered by whoever supplied the input."
+    },
+    {
+      "q": "How is a gadget chain related to this icon?",
+      "a": "A gadget chain is the sequence of existing code an attacker strings together once a deserialisation flaw lets their input reach an object, so the icon often marks that path."
+    }
+  ]
+}

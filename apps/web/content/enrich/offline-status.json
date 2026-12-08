@@ -1,0 +1,24 @@
+{
+  "slug": "offline-status",
+  "sourceHash": "93343c13f1f6a963",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Offline icon for away and signed out states",
+  "description": "The offline icon marks a person who is away, signed out or not here, and it appears beside names in chat lists and account menus.",
+  "overview": "Offline tells people that someone is not here right now, either because they signed out or stepped away. In a product it usually sits beside a person's name or avatar, so a glance at a chat list or profile shows who can reply and who cannot. It is a status marker, not a warning: the person still exists, they are just away from the app.",
+  "useCases": [
+    "The status dot beside a contact's name in a direct message list",
+    "A profile header showing that an account is currently signed out",
+    "The member row of a team roster where someone has gone away"
+  ],
+  "faqs": [
+    {
+      "q": "What does the offline icon mean next to a name?",
+      "a": "It means that person is not here right now, either signed out or away from the app. Their account still exists, so messages sent to them wait until they return."
+    },
+    {
+      "q": "When should I show the offline icon instead of hiding it?",
+      "a": "Show it when presence matters, such as a chat list or a team roster, so people can tell who is reachable. Hide it in places where status is not relevant, like a settings page."
+    }
+  ]
+}

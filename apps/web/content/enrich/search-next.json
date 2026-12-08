@@ -1,0 +1,24 @@
+{
+  "slug": "search-next",
+  "sourceHash": "f266b374825024fd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Search next icon for stepping through matches",
+  "description": "The search next icon stands for jumping to the following match. It belongs in find bars and result toolbars.",
+  "overview": "When a search returns more than one match, people need a quick way to step through them one at a time. The search next icon labels the control that advances to the following match, so a find bar can offer forward movement without extra wording. It usually sits beside a match counter and a previous button, and it is also searched as find next.",
+  "useCases": [
+    "The forward arrow in a document editor's find bar, beside the current match count",
+    "A results toolbar in a code editor that steps to the next match in the file",
+    "The next match button in a log viewer after a search returns several hits"
+  ],
+  "faqs": [
+    {
+      "q": "What does the search next icon mean?",
+      "a": "It represents moving forward to the following match in a set of search results, so people can step through hits one at a time instead of reading them all at once."
+    },
+    {
+      "q": "When should I use search next instead of a plain search icon?",
+      "a": "Use it when a search is already running and the action is to advance to the next match. A plain search icon starts a search; this one continues through the results."
+    }
+  ]
+}

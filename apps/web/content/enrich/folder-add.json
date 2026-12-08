@@ -1,0 +1,24 @@
+{
+  "slug": "folder-add",
+  "sourceHash": "59afc7d72d17bfc1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder add icon for creating a new directory",
+  "description": "Create a new directory from a toolbar or menu: the folder add icon labels the button that makes a place for files to be kept together.",
+  "overview": "When a product lets people organise files, it needs a clear way to make a new place to put them. The folder add icon marks that action, so a user can see at a glance where to start a directory instead of hunting through a menu. It turns up in file browsers, upload flows and anywhere a save location has to be chosen.",
+  "useCases": [
+    "The toolbar of a file browser, next to the button that makes a new directory",
+    "The destination picker in an upload dialog, where a user creates a folder before saving",
+    "An empty folder list, offering a first directory to keep files together"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder add icon mean?",
+      "a": "It stands for creating a new folder or directory, the action that gives files a place to be kept together. It is used wherever a user needs to make a new location before saving or uploading."
+    },
+    {
+      "q": "When should I use folder add instead of a plain folder icon?",
+      "a": "Use folder add when the control creates a new directory, such as a toolbar button or a menu entry. A plain folder icon points to an existing folder, so the two carry different actions."
+    }
+  ]
+}

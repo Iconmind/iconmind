@@ -1,0 +1,24 @@
+{
+  "slug": "chat-check",
+  "sourceHash": "655205dd954d17c5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat check icon for read receipts",
+  "description": "The chat check icon stands for a message delivered, read or resolved, shown next to the latest message in a thread.",
+  "overview": "A chat check gives people a quick way to see where a message stands: sent, delivered, read or resolved. It shows up beside the latest message in a conversation list, on a read receipt in a thread, and on a support ticket once the exchange is closed. Developers searching for message-square-check usually want this same mark for a status column or a message bubble.",
+  "useCases": [
+    "The status line under the most recent message in a conversation list",
+    "A read receipt shown beside your own message in a direct thread",
+    "The closed state of a support conversation in a ticket queue"
+  ],
+  "faqs": [
+    {
+      "q": "What does a chat check icon mean?",
+      "a": "It represents a message that has been delivered, read or resolved. The check inside the speech bubble ties the status to a conversation rather than to a task or an order."
+    },
+    {
+      "q": "When should I show a chat check instead of a plain check?",
+      "a": "Use the chat check when the status belongs to a message or conversation, such as a read receipt or a resolved thread. A plain check reads as a completed task or a confirmed form."
+    }
+  ]
+}

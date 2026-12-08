@@ -1,0 +1,24 @@
+{
+  "slug": "read-replica",
+  "sourceHash": "3c31d6ef66936af6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Read replica icon for standby copies",
+  "description": "The read replica icon marks a copy that answers reads and takes no writes. It sits in topology views and read-only settings.",
+  "overview": "A read replica is a copy of a database kept in step with the primary that answers reads and takes no writes. For teams building a product, the concept covers where read traffic goes and which connections are read-only. It shows up in topology diagrams, connection settings and monitoring screens that separate read and write traffic.",
+  "useCases": [
+    "The node label for a follower database in a replication topology diagram",
+    "The connection picker where an application selects a read-only endpoint",
+    "A monitoring panel showing lag between the primary and its standby copy"
+  ],
+  "faqs": [
+    {
+      "q": "What does a read replica do?",
+      "a": "It is a copy kept in step with the primary database. It answers reads and takes no writes, so read traffic can be sent to it while the primary handles writes."
+    },
+    {
+      "q": "When should I use the read replica icon instead of a database icon?",
+      "a": "Use it when the point is the copy's role: a read-only endpoint, a follower in a topology, or a standby that answers reads. A plain database icon does not say which side takes writes."
+    }
+  ]
+}

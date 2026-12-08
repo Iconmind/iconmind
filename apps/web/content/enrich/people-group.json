@@ -1,0 +1,24 @@
+{
+  "slug": "people-group",
+  "sourceHash": "0b85db52f8922d66",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Group icon for several people together",
+  "description": "The group icon stands for several people treated as one unit, and it appears on member lists, team pages and sharing dialogs.",
+  "overview": "A group means several people handled as one unit, so the icon has to read as a set rather than a single person. Product teams use it wherever a screen collects people: a members panel, a team directory, a sharing step, or a filter that switches a view from one person to everyone. When a list can show either an individual or a group, this icon keeps the two states distinct at a glance.",
+  "useCases": [
+    "The member list of a workspace settings page, where each row is a team rather than one person",
+    "A share dialog that lets the owner grant access to a whole group at once",
+    "The audience selector on a post, set to a group instead of a single recipient"
+  ],
+  "faqs": [
+    {
+      "q": "What does the group icon mean?",
+      "a": "It represents several people treated as one unit. Use it wherever an interface refers to a set of people rather than a single person, such as a team, a member list or a shared audience."
+    },
+    {
+      "q": "When should I use the group icon instead of a single person icon?",
+      "a": "Use it when the item stands for more than one person, for example a team row in a directory or a share action aimed at a whole group. A single person icon fits a profile or one named user."
+    }
+  ]
+}

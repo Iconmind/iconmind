@@ -1,0 +1,24 @@
+{
+  "slug": "user-deprovision",
+  "sourceHash": "f2b4783d851e9ac7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User deprovisioning icon",
+  "description": "The user deprovisioning icon marks the point where an account is closed and its access taken back, as on an offboarding checklist.",
+  "overview": "Deprovisioning is the step that closes an account and takes back the access it carried. For a product team it marks the end of the identity lifecycle, so it belongs wherever admins review offboarding, confirm a removal or show that a person no longer has access.",
+  "useCases": [
+    "The confirm step of an admin flow that closes a user account",
+    "An offboarding checklist row for removing a departing employee's access",
+    "The closed state shown beside a person in an identity list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the user deprovisioning icon mean?",
+      "a": "It shows a person with a minus on the chest: an account closed and its access taken back. Use it to mark the removal step in an identity lifecycle."
+    },
+    {
+      "q": "Where does a deprovision user action belong in an admin interface?",
+      "a": "Place it where an admin closes an account or takes back access, such as an offboarding checklist or the confirm step of a removal flow, so the action reads as the end of the lifecycle."
+    }
+  ]
+}

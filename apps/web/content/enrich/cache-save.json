@@ -1,0 +1,24 @@
+{
+  "slug": "cache-save",
+  "sourceHash": "79050b738f58312d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cache save icon for build cache uploads",
+  "description": "The cache save icon marks the step that writes build output to a cache key so the next run can reuse it instead of rebuilding.",
+  "overview": "In a CI pipeline, a cache save step writes build output to a cache key so later runs can restore it instead of starting from nothing. The cache save icon marks that step in pipeline editors, job logs and settings screens where teams manage what gets stored. It is often paired with the matching restore action, and people also search for it as upload cache.",
+  "useCases": [
+    "The save step in a pipeline editor's build job configuration",
+    "A job log line confirming the cache key was written after a build",
+    "Cache settings panel listing keys and the jobs that store them"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cache save icon mean in a CI pipeline?",
+      "a": "It marks the step that stores build output under a cache key, so a later run can restore that output rather than rebuilding it from the start."
+    },
+    {
+      "q": "How is cache save different from restoring a cache?",
+      "a": "Saving writes the current build output to a cache key. Restoring reads a previously saved key back into a job, and the two steps usually appear together in a pipeline."
+    }
+  ]
+}

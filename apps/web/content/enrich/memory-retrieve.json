@@ -1,0 +1,24 @@
+{
+  "slug": "memory-retrieve",
+  "sourceHash": "65e0de6990a0d59a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory retrieval icon for recall and context",
+  "description": "The memory retrieval icon marks a lookup of stored context that is brought back into view for an assistant.",
+  "overview": "Memory retrieval covers the step where a product looks up stored context and brings the relevant part back into view. For anyone building an assistant or agent, it marks the point where earlier conversation, saved facts or history are recalled so the next response has something to work from. It shows up wherever that lookup is triggered or explained, from a chat control to a context panel.",
+  "useCases": [
+    "The recall control in an assistant chat that pulls earlier conversation back into the thread",
+    "A context panel listing the saved facts fetched before the next model response",
+    "The memory search field in an agent settings screen where stored entries are looked up"
+  ],
+  "faqs": [
+    {
+      "q": "What does the memory retrieval icon mean?",
+      "a": "It shows a lens over a tray: a memory looked up and brought back. In a product it marks the step where stored context is fetched and returned for use."
+    },
+    {
+      "q": "Where does a memory retrieval icon belong in an interface?",
+      "a": "On the controls and panels where stored context is looked up: a recall button in a chat, a context panel listing fetched facts, or a memory search field in agent settings."
+    }
+  ]
+}

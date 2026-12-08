@@ -1,0 +1,24 @@
+{
+  "slug": "patch",
+  "sourceHash": "eec894ea2eaee677",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Patch icon for hotfix and small release notes",
+  "description": "Release notes and version history use the patch icon to flag a small fix applied over an existing build.",
+  "overview": "A patch is a small fix let into a bigger system, an overlay on what was there rather than a rebuild. For a product team it labels the change that corrects something without replacing the whole release, so people reading release notes or a version list can tell a hotfix from a full update. It also appears wherever a diff is applied or a fix is recorded against a build.",
+  "useCases": [
+    "The release notes entry that lists a hotfix shipped after the main version",
+    "A version history row in the admin panel marking a small fix to an earlier build",
+    "The changelog filter that narrows the list to bugfix entries only"
+  ],
+  "faqs": [
+    {
+      "q": "What does a patch icon mean in release notes?",
+      "a": "It marks a small fix let into a bigger system, an overlay on what was already there, so readers can tell a hotfix apart from a full release."
+    },
+    {
+      "q": "When should I use the patch icon instead of a general update icon?",
+      "a": "Use it when the change corrects something in an existing build rather than replacing it, such as a bugfix or a diff applied over a released version."
+    }
+  ]
+}

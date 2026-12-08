@@ -1,0 +1,24 @@
+{
+  "slug": "delivered",
+  "sourceHash": "993bf3e870b16353",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delivered icon for a completed delivery status",
+  "description": "A Delivered icon signals that a parcel arrived. Place it in order tracking, status badges and delivery confirmation views.",
+  "overview": "Delivered marks the end of a shipment's journey: the parcel has arrived and nothing further is expected. In a product it appears in order tracking timelines, status badges and confirmation screens, so buyers and support staff can see at a glance that a delivery is complete.",
+  "useCases": [
+    "The final step of an order tracking timeline, showing the parcel arrived",
+    "A status badge on the order history list for completed deliveries",
+    "The confirmation screen shown after a customer marks a parcel as received"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Delivered icon mean in an order status?",
+      "a": "It shows that the parcel has arrived and the delivery is complete. Use it where a shipment's status is displayed, such as tracking timelines or order history lists."
+    },
+    {
+      "q": "When should I show the Delivered icon instead of a shipping icon?",
+      "a": "Show it once the parcel has reached the customer, not while it is still in transit. Shipping and in-transit states belong to earlier steps in the same status flow."
+    }
+  ]
+}

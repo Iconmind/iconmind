@@ -1,0 +1,24 @@
+{
+  "slug": "overcast",
+  "sourceHash": "dc93843cf23b5be6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Overcast icon for a closed grey sky",
+  "description": "The Overcast icon shows a sky filled edge to edge with cloud, the state a weather panel uses when no sun is expected all day.",
+  "overview": "Overcast describes a sky with no break in the cloud, so a forecast that shows it tells people to expect flat grey light rather than sun. It appears in daily and hourly weather views, in the summary line at the top of a forecast, and anywhere a sky condition needs a single mark. Searchers also reach it as the grey sky or no sun state.",
+  "useCases": [
+    "The current conditions block of a weather app when the sky is fully covered",
+    "An hourly forecast row where cloud stays solid through the afternoon",
+    "The sky condition field in a trip planner's daily summary"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Overcast icon mean in a forecast?",
+      "a": "It marks a sky with cloud covering it from edge to edge, with no gap and no sun showing. Forecasts use it for days that stay grey throughout."
+    },
+    {
+      "q": "How is Overcast different from a partly cloudy icon?",
+      "a": "Overcast shows two clouds with no gap between them, so the sky reads as closed. A partly cloudy icon leaves space for the sun, which signals breaks in the cloud."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "secure-delete",
+  "sourceHash": "1d6a666f2658e55d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Secure delete icon for shredding data",
+  "description": "A secure delete icon stands for removal that cannot be undone, marking wipe and shred controls in privacy and storage screens.",
+  "overview": "Secure delete covers the moment a product removes data in a way that cannot be reversed, which matters to anyone handling stored files, backups or personal records. It appears on wipe and shred controls, in retention settings and in account deletion flows, where the user needs to see that the action is final before confirming.",
+  "useCases": [
+    "The confirmation step of a wipe device action in device management settings",
+    "A shred file option in a document storage panel",
+    "The final screen of an account deletion flow that clears stored records"
+  ],
+  "faqs": [
+    {
+      "q": "What does a secure delete icon mean?",
+      "a": "It marks an action that removes data so it cannot come back, such as a wipe or shred command. It signals that the deletion is final, not a move to a recycle bin."
+    },
+    {
+      "q": "When should I use the secure delete icon instead of a plain delete icon?",
+      "a": "Use it where the action is unrecoverable, like wiping a device or shredding stored records. A plain delete icon fits ordinary removal, where the item can still be restored."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "inference-fast",
+  "sourceHash": "e9ba15fbbee9cd56",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fast inference icon for quick model output",
+  "description": "The fast inference icon marks low latency at speed in an AI interface, shown next to response times and streaming answers.",
+  "overview": "Fast inference covers the moment a model returns its answer quickly, keeping latency low while it works at speed. Teams building chat, search or agent products show it wherever response time matters to the person waiting. It also fits places where time to first token is tracked, sometimes searched as ttft.",
+  "useCases": [
+    "The latency badge on a model comparison table in an AI playground",
+    "A time to first token readout beside a streaming chat response",
+    "The speed column of an inference provider dashboard listing endpoints"
+  ],
+  "faqs": [
+    {
+      "q": "What does the fast inference icon mean?",
+      "a": "It represents an answer delivered quickly, with low latency at speed. The icon is used where response time is reported, such as a latency figure or a streaming output."
+    },
+    {
+      "q": "Where should fast inference appear in an AI product?",
+      "a": "Put it next to anything that reports how quickly a model answers: a latency badge, a time to first token readout, or a speed column on an endpoint dashboard."
+    }
+  ]
+}

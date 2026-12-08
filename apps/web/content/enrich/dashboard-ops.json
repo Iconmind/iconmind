@@ -1,0 +1,24 @@
+{
+  "slug": "dashboard-ops",
+  "sourceHash": "b0e4191f105a299b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Ops dashboard icon for a NOC wall of panels",
+  "description": "The ops dashboard icon stands for a single view of operations, used where teams watch service health and alerts on one screen.",
+  "overview": "An ops dashboard is the screen a team keeps open to see how a system is behaving: service health, alerts and the panels that matter to operations, gathered in one place. In a product it appears as a navigation entry, a page header or a link back to the main operations view. Teams that run a NOC wall often use it to label the shared display everyone watches.",
+  "useCases": [
+    "The main navigation entry that opens the operations view for the whole team",
+    "A page header on the NOC wall display showing service health and alerts",
+    "The link back to the dashboard from a single alert's detail screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does an ops dashboard icon represent?",
+      "a": "It stands for a single screen that gathers the panels operations staff watch: service health, alerts and other status information, arranged so the state of a system can be read at a glance."
+    },
+    {
+      "q": "Where should the ops dashboard icon appear in a product?",
+      "a": "Common places are the main navigation entry for the operations view, the header of the dashboard page itself, and any link that returns a user to the dashboard from a detail screen."
+    }
+  ]
+}

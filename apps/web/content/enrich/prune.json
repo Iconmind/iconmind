@@ -1,0 +1,24 @@
+{
+  "slug": "prune",
+  "sourceHash": "2907c849a0ced6df",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Prune icon for dropping weights and branches",
+  "description": "Model editing screens use the Prune icon to stand for cutting away branches that were not earning their place.",
+  "overview": "Pruning is the step where a model or a search tree loses the parameters and branches that were not earning their place, so what remains is smaller and easier to run. In a product it shows up wherever someone reviews a trained model, sets a sparsity target or trims a decision tree. Teams also search for it as drop weights when they describe the same cut.",
+  "useCases": [
+    "The sparsity setting on a model compression panel",
+    "A review step in a training run where low value branches are dropped",
+    "The trim action in a decision tree editor"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Prune icon mean in a training interface?",
+      "a": "It marks the action or state where parameters or branches that were not earning their place are cut away, leaving a smaller model or tree."
+    },
+    {
+      "q": "When should I use the Prune icon instead of a delete icon?",
+      "a": "Use it when the removal is about trimming weights or branches to shrink a model, not when a record is being deleted outright."
+    }
+  ]
+}

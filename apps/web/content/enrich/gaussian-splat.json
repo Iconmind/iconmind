@@ -1,0 +1,24 @@
+{
+  "slug": "gaussian-splat",
+  "sourceHash": "6762a73e3df5421c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Gaussian splat icon for radiance fields",
+  "description": "A scene drawn from soft overlapping dots: the Gaussian splat icon marks 3D Gaussian splatting and radiance field output.",
+  "overview": "Gaussian splatting and radiance fields describe a scene as many soft, overlapping dots rather than a mesh, and render new views from that representation. For a product team, the concept covers reconstruction output, trained scene files and the viewer that displays them. Someone searching for splatting usually wants a marker for that rendered result, not for the training job itself.",
+  "useCases": [
+    "The rendered view panel of a 3D scene viewer that plays back a trained splat",
+    "A reconstruction results list, marking each scene file produced from a capture",
+    "The output format selector in an export dialog, next to mesh and point cloud"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Gaussian splat icon represent?",
+      "a": "It stands for a scene rendered from soft overlapping dots, the output of 3D Gaussian splatting and radiance fields, as opposed to a mesh or point cloud."
+    },
+    {
+      "q": "Where should a splatting icon go in a 3D viewer?",
+      "a": "Put it on the rendered view panel, on reconstruction results, or in an export format list, so people can tell splat output apart from other scene representations."
+    }
+  ]
+}

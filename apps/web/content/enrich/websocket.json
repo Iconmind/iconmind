@@ -1,0 +1,24 @@
+{
+  "slug": "websocket",
+  "sourceHash": "2b447f317cdfcb46",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "WebSocket icon for live duplex connections",
+  "description": "A WebSocket icon stands for a connection opened once and kept open both ways, used in status bars and live channel settings.",
+  "overview": "A WebSocket is a connection opened once and kept open both ways, so a client and server can keep sending data without reopening it. In a product it shows up wherever a live channel is managed: connection status, socket settings and the panels that report whether the link is still up. Developers searching for ws will recognise the same idea under that shorter name.",
+  "useCases": [
+    "The connection status indicator in a developer tools dashboard",
+    "A socket settings panel where a live channel is configured",
+    "The reconnect banner shown when a persistent connection drops"
+  ],
+  "faqs": [
+    {
+      "q": "What does the WebSocket icon represent?",
+      "a": "It represents a connection opened once and kept open both ways, so data can move in both directions while the link stays live."
+    },
+    {
+      "q": "Where should a WebSocket icon appear in an interface?",
+      "a": "Next to connection status, in socket settings and on any panel that reports whether a live channel is open or has dropped."
+    }
+  ]
+}

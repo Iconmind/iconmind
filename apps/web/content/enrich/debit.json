@@ -1,0 +1,24 @@
+{
+  "slug": "debit",
+  "sourceHash": "a328f00173a15477",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Debit icon for bookkeeping entries",
+  "description": "Ledger and journal screens use the debit icon to mark an entry posted on the left side of a T-account.",
+  "overview": "For anyone building accounting software, a debit is an entry recorded on the left side of a T-account, the column where what came in is booked. Screens that show ledger accounts, journal entries or trial balances need a clear marker so a bookkeeper can tell a debit line from a credit one at a glance. The term is also searched as dr, and the icon gives that label a consistent shape across tables and detail views.",
+  "useCases": [
+    "The debit column header in a general ledger table",
+    "A journal entry row showing which side the amount was posted to",
+    "The account detail panel that lists debit and credit movements"
+  ],
+  "faqs": [
+    {
+      "q": "What does a debit entry mean in bookkeeping?",
+      "a": "A debit is an entry recorded on the left side of a T-account. It books what came in for that account, and it sits opposite the credit entry on the right."
+    },
+    {
+      "q": "When should a debit icon appear in an accounting interface?",
+      "a": "Use it wherever a screen names the side an amount was posted to: ledger tables, journal entry rows and account detail views, so the left-side entry is easy to identify."
+    }
+  ]
+}

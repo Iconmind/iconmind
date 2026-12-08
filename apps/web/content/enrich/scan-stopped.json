@@ -1,0 +1,24 @@
+{
+  "slug": "scan-stopped",
+  "sourceHash": "e92f62a5a5b15042",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scan stopped icon for halted security checks",
+  "description": "Scan stopped icon stands for a security scan halted early. It appears in scan status lists and on cancel controls.",
+  "overview": "A scan that stops before finishing leaves a gap in coverage, so the interface needs to make that state obvious. This icon marks a scan that was halted, whether by a person or by the system, and it tells the viewer the check did not run to completion. It appears in scan histories, status badges and the controls that stop a running scan.",
+  "useCases": [
+    "The status column of a security scan history table where a scan was halted",
+    "The cancel button on a progress panel for a running vulnerability scan",
+    "The badge on a project overview showing the last scan did not finish"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Scan stopped icon mean?",
+      "a": "It represents a security scan that was halted before it finished. The shield stands for security, and the stop square shows the scan did not complete."
+    },
+    {
+      "q": "When should I use the Scan stopped icon instead of a completed scan icon?",
+      "a": "Use it when a scan was cancelled or stopped early, so the state reads as incomplete. A completed scan needs a different icon that shows the check finished."
+    }
+  ]
+}

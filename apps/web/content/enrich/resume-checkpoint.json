@@ -1,0 +1,24 @@
+{
+  "slug": "resume-checkpoint",
+  "sourceHash": "f58f50534c66fba1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Resume checkpoint icon for restarting a run",
+  "description": "Resume checkpoint icon stands for continuing a training run from saved state, shown in run lists and restart controls.",
+  "overview": "A checkpoint is a saved snapshot of a training run, and resuming means starting again from that snapshot instead of from the beginning. Teams building training tools use this marker to show which runs can be continued and where a restart will pick up. It appears next to saved checkpoints in run lists and on the control that continues a run.",
+  "useCases": [
+    "The checkpoint row in a training run list, marked as resumable",
+    "A restart control on the run detail page after a job stops",
+    "The saved state entry in an experiment tracking table"
+  ],
+  "faqs": [
+    {
+      "q": "What does resume from checkpoint mean?",
+      "a": "It means continuing a training run from a saved snapshot of its state rather than starting over, so the work done up to that point is kept."
+    },
+    {
+      "q": "When would I show this icon instead of a plain restart?",
+      "a": "Use it where the action continues a run from saved state, such as a resumable run in a list or a continue training control, and keep plain restart for starting fresh."
+    }
+  ]
+}

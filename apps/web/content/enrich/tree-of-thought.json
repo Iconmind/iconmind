@@ -1,0 +1,24 @@
+{
+  "slug": "tree-of-thought",
+  "sourceHash": "9924fe6ff190ad74",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tree of thought icon for branching reasoning",
+  "description": "Tree of thought icon: several reasoning branches explored, with the best one kept. It marks the step where an AI model compares paths.",
+  "overview": "Tree of thought describes how a model works through several lines of reasoning at once, follows each branch, and keeps the one that holds up. In a product it shows up wherever inference is made visible: a run view, a comparison panel, or a trace of steps that were tried and dropped. It also gives a name to backtracking, the moment a path is abandoned and an earlier point is picked up again.",
+  "useCases": [
+    "The reasoning trace panel in an AI assistant, marking each branch the model explored",
+    "A run comparison view where two candidate answers are set side by side",
+    "The backtrack control that returns a model run to an earlier step"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tree of thought icon mean?",
+      "a": "It stands for several lines of reasoning explored as branches, with the best one kept. Teams also use it for branching reasoning, exploring paths, and backtracking."
+    },
+    {
+      "q": "Where should a tree of thought icon appear in an AI product?",
+      "a": "Anywhere a model's reasoning is shown: a trace of explored branches, a side by side comparison of candidate answers, or a control that returns a run to an earlier step."
+    }
+  ]
+}

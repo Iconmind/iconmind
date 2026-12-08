@@ -1,0 +1,24 @@
+{
+  "slug": "init-container",
+  "sourceHash": "4f38dc3130930a61",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Init container icon for pod startup setup",
+  "description": "The init container icon marks the setup step that runs before the main container in a pod, shown in pipeline and workload views.",
+  "overview": "For teams building orchestration tooling, an init container is the setup step that runs first in a pod and finishes before the main container starts. It appears in workload detail panels, pod status lists and pipeline diagrams where the startup order matters. Developers also search for it as a setup container when they need to show work that happens ahead of the main process.",
+  "useCases": [
+    "The pod detail panel that lists each container and its startup order",
+    "A deployment timeline showing the setup step finishing before the main container starts",
+    "The workload status column where a pod waits on its init step"
+  ],
+  "faqs": [
+    {
+      "q": "What does an init container do?",
+      "a": "It runs first in a pod and completes its setup work before the main container starts, then steps aside so the main process can run."
+    },
+    {
+      "q": "When should I use the init container icon?",
+      "a": "Use it wherever a screen shows startup order or setup work that happens before the main container, such as pod detail panels and deployment timelines."
+    }
+  ]
+}

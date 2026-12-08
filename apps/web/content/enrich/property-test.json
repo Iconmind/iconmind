@@ -1,0 +1,24 @@
+{
+  "slug": "property-test",
+  "sourceHash": "6d4b84466c2b1f42",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Property test icon for generated input checks",
+  "description": "Property test icon: one rule that must hold for every generated input, shown in test suite lists and fuzzing run results.",
+  "overview": "A property test states a rule that must hold for every input a generator produces, rather than checking one hand-written example. Teams use it to catch edge cases that example-based tests miss, and fuzzing runs often report the same idea as generated inputs hitting an invariant. In a product it appears wherever test runs are listed, labelled or filtered, so a failing property is easy to spot next to ordinary test cases.",
+  "useCases": [
+    "The property checks section of a test run summary in a CI dashboard",
+    "A filter chip that narrows a test list to fuzzing runs",
+    "The failing case detail panel showing the generated input that broke an invariant"
+  ],
+  "faqs": [
+    {
+      "q": "What does a property test check that a normal test does not?",
+      "a": "It checks that one property holds across many generated inputs, instead of asserting the result for a single hand-written example. That is why it is also searched as fuzzing or property-based testing."
+    },
+    {
+      "q": "When should I use the property test icon in a test list?",
+      "a": "Use it to label entries produced by a property or fuzzing run, so they read differently from example-based cases. It helps when a suite mixes both kinds and you need to scan results quickly."
+    }
+  ]
+}

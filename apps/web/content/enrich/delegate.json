@@ -1,0 +1,24 @@
+{
+  "slug": "delegate",
+  "sourceHash": "ef059ccba6cefc0e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delegate icon for handing work to a subagent",
+  "description": "Handing work down to a helper agent is what the Delegate icon marks. Use it on the control that assigns a task to a subagent.",
+  "overview": "In a multi-agent system, delegation means one agent hands a piece of work down to a helper agent instead of passing it sideways to a peer. Anyone building that flow needs a clear marker for the step where a task leaves the main agent and lands with a subagent. It shows up in agent configuration screens, task routing panels and run logs where each handoff is recorded.",
+  "useCases": [
+    "The assign control on an agent configuration panel where a task is routed to a subagent",
+    "A task routing view showing work handed down from a main agent to a helper",
+    "The handoff entry in a run log that records a task given to a subagent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Delegate icon mean?",
+      "a": "It stands for handing work down to a helper agent rather than over to a peer. The direction is downward, from a main agent to a subagent that carries out the task."
+    },
+    {
+      "q": "When should I use the Delegate icon instead of a peer handoff icon?",
+      "a": "Use it when a task moves down to a helper agent that works under the one assigning it. A peer handoff moves work sideways between agents at the same level."
+    }
+  ]
+}

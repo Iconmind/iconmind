@@ -1,0 +1,24 @@
+{
+  "slug": "default-value",
+  "sourceHash": "18ab8da6ae5409b0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Default value icon for preset fallbacks",
+  "description": "A default value icon stands for the preset a column falls back to when an insert leaves the field empty, seen in schema editors.",
+  "overview": "A default value is the preset a column applies when an insert statement supplies nothing for that field, so rows still get a usable entry. In a product, the concept appears wherever someone defines or reviews table structure: column settings, schema diffs and migration previews. Searchers also reach this page through column default and fallback value, which describe the same idea.",
+  "useCases": [
+    "The column definition panel in a schema editor, next to the field that sets the fallback",
+    "A migration preview listing which columns gain or drop a preset value",
+    "The insert form in a data tool, showing the value applied when a field is left blank"
+  ],
+  "faqs": [
+    {
+      "q": "What does a default value mean in a database column?",
+      "a": "It is the value written into the column when an insert statement supplies none for that field, so the row still holds a defined entry rather than an empty one."
+    },
+    {
+      "q": "When should I use the default value icon in an interface?",
+      "a": "Use it to label the setting that holds the fallback for a column, or to mark the value a form applies when the user leaves a field blank."
+    }
+  ]
+}

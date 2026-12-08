@@ -1,0 +1,24 @@
+{
+  "slug": "truncate-table",
+  "sourceHash": "4df17c7b4680a608",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Truncate table icon for clearing all rows",
+  "description": "Clearing every row at once is what the truncate table icon marks in a database console or schema browser.",
+  "overview": "Truncate removes every row from a table in a single operation, leaving the table definition and its columns intact so it can be filled again. In a product, it marks the destructive action on a table's detail page or in a data maintenance menu, usually behind a confirmation step. People also search for it as delete all rows, since the outcome is an empty table rather than a dropped one.",
+  "useCases": [
+    "The confirmation dialog before a table is emptied in a database admin console",
+    "A maintenance menu on the table detail screen of a schema browser",
+    "The empty state of a table view after all rows have been cleared"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between truncating and dropping a table?",
+      "a": "Truncate removes every row but leaves the table and its columns in place. Dropping removes the table itself, so the structure is gone too."
+    },
+    {
+      "q": "When should a truncate action appear in an interface?",
+      "a": "Place it where a table is managed, such as a table detail page or maintenance menu, and confirm before running it because every row is removed at once."
+    }
+  ]
+}

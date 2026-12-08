@@ -1,0 +1,24 @@
+{
+  "slug": "redact",
+  "sourceHash": "6057bb5fe336d724",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Redact icon for hiding sensitive text",
+  "description": "The redact icon marks the control that blacks out private text so nobody else can read it before a file is shared.",
+  "overview": "For anyone building a product that handles documents or personal data, redaction is the step that keeps private details out of shared files. The redact icon marks the control that blacks out sensitive text so it cannot be read by anyone else. It shows up in document review tools, support consoles and compliance workflows, wherever staff decide what a recipient is allowed to see. Some teams search for it as a mask or black bar control.",
+  "useCases": [
+    "The redact button in a document review toolbar before a file is sent to a client",
+    "A support console action that blacks out personal details in a customer record",
+    "The step in a compliance workflow where sensitive text is hidden before export"
+  ],
+  "faqs": [
+    {
+      "q": "What does the redact icon mean?",
+      "a": "It stands for hiding sensitive text so it cannot be read by anyone else. The icon marks the action that blacks out private details before a document or record is shared."
+    },
+    {
+      "q": "When should I use a redact icon instead of a delete icon?",
+      "a": "Use redact when the text stays in the file but is blacked out so nobody else can read it. Delete removes the content entirely, which is a different outcome for the reader."
+    }
+  ]
+}

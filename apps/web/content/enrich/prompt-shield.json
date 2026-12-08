@@ -1,0 +1,24 @@
+{
+  "slug": "prompt-shield",
+  "sourceHash": "752e17e28ae46470",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Prompt shield icon for guarded model input",
+  "description": "Prompt shield icon stands for guarding model input against injection. It marks the check that runs before a prompt reaches the model.",
+  "overview": "For teams building on a model, a prompt shield represents the check that sits between user input and the model itself, catching injection attempts before the prompt is processed. It shows up in AI security settings, request logs and review screens where that guard is configured or inspected. Developers searching for input guard or prompt protection use it to label the layer that protects the model from untrusted text.",
+  "useCases": [
+    "The input guard setting in an AI security configuration panel",
+    "A request log row where a prompt was blocked before reaching the model",
+    "The protection status badge on a model endpoint's detail page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the prompt shield icon mean?",
+      "a": "It stands for a guard on model input: the prompt is checked against injection before it reaches the model, so the icon marks that protection step."
+    },
+    {
+      "q": "Where should a prompt shield icon appear in an AI product?",
+      "a": "Common places are security settings where the input guard is turned on, request logs that record blocked prompts, and status badges on a model endpoint."
+    }
+  ]
+}

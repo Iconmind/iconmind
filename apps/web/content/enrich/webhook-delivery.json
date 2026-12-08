@@ -1,0 +1,24 @@
+{
+  "slug": "webhook-delivery",
+  "sourceHash": "b7e54799aedd2d00",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Webhook delivery icon for acknowledged events",
+  "description": "For delivery logs and API dashboards, the webhook delivery icon marks an event that arrived and was acknowledged.",
+  "overview": "Webhook delivery represents the moment an event reaches its destination and is acknowledged, often as a 200 OK response. In a product, it appears in delivery logs, API dashboards and event timelines to confirm that a sent event was received. Developers and support teams rely on it to distinguish successful deliveries from pending or failed ones.",
+  "useCases": [
+    "The delivery status column in a webhook event log",
+    "A success badge on an API dashboard after a test event is sent",
+    "The acknowledged state in an event timeline for a sent webhook"
+  ],
+  "faqs": [
+    {
+      "q": "What does the check under the bolt mean?",
+      "a": "The check indicates the event was acknowledged, typically by a 200 OK response, confirming delivery."
+    },
+    {
+      "q": "When should I use the webhook delivery icon instead of a generic sent icon?",
+      "a": "Use it when you need to show that an event was not only sent but also received and acknowledged, as in delivery logs."
+    }
+  ]
+}

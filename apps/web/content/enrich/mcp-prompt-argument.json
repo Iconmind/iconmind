@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-prompt-argument",
+  "sourceHash": "14d136f27117fae1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP prompt argument icon for template slots",
+  "description": "The MCP prompt argument icon marks a slot in a prompt template that takes input. Use it beside a required field in a prompt form.",
+  "overview": "When a prompt template needs input before it can run, each fillable slot is an argument. This icon marks those slots in a product, so people can see what the template expects from them and which fields are required. It shows up in prompt builders, template previews and the forms where arguments are entered.",
+  "useCases": [
+    "The argument fields of a prompt template form in an MCP client",
+    "A required marker beside an unfilled slot in a prompt preview",
+    "The variable list in a prompt builder where inputs are mapped"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP prompt argument icon mean?",
+      "a": "It stands for an argument: the slot in a prompt template that you fill with input. The icon marks a field that takes a value before the prompt can run."
+    },
+    {
+      "q": "Where should a prompt argument icon appear in an interface?",
+      "a": "Beside the input field for each argument in a prompt form, next to a required marker on an unfilled slot, or in the list of variables a template accepts."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "war-room",
+  "sourceHash": "6e451f0dc333cd2a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "War room icon for incident response",
+  "description": "The war room icon stands for the incident channel, shown on alert banners and status pages to send responders to the live discussion.",
+  "overview": "A war room is the shared channel where responders work an incident together, so the icon gives that place a fixed marker across an alerting tool or status page. It appears wherever someone needs to join the discussion, from an alert banner to an on-call dashboard. Searches for incident channel or bridge call usually land on the same idea: one place to talk while the incident is open.",
+  "useCases": [
+    "The join button on an alert notification that opens the incident channel",
+    "An on-call dashboard row showing which incidents have an active war room",
+    "The status page note that links customers and staff to the live incident room"
+  ],
+  "faqs": [
+    {
+      "q": "What does the war room icon mean?",
+      "a": "It marks the channel where an incident is worked, the shared place responders join to discuss and coordinate while the incident is open."
+    },
+    {
+      "q": "When should I use the war room icon instead of a chat icon?",
+      "a": "Use it when the link leads to the incident channel itself, for example on an alert banner or on-call dashboard, so responders know it opens the live discussion rather than a general chat."
+    }
+  ]
+}

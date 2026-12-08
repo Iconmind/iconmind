@@ -1,0 +1,24 @@
+{
+  "slug": "storage-class",
+  "sourceHash": "c7f67353487833fd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Storage class icon for Kubernetes provisioning",
+  "description": "A storage class icon stands for the disk tier a claim receives. It appears in provisioning settings and volume configuration panels.",
+  "overview": "A storage class describes the disk a claim gets, from fast and replicated to cheap and cold. In a product, it appears wherever teams set up dynamic provisioning or choose a disk tier for a volume. The icon gives that choice a consistent visual anchor.",
+  "useCases": [
+    "The storage class dropdown in a Kubernetes volume claim form",
+    "A provisioning settings panel for dynamic volume creation",
+    "The disk tier column in a cluster storage overview"
+  ],
+  "faqs": [
+    {
+      "q": "What does a storage class represent?",
+      "a": "A storage class defines the disk tier a claim receives, such as fast, cheap or replicated. It lets teams request storage without naming a specific provisioner."
+    },
+    {
+      "q": "Where does the storage class icon appear in an interface?",
+      "a": "It appears in provisioning screens, volume claim forms and storage settings, wherever a user selects or reviews the disk tier for a claim."
+    }
+  ]
+}

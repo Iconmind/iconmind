@@ -1,0 +1,24 @@
+{
+  "slug": "temperature-high",
+  "sourceHash": "7899afd9aafe5614",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "High temperature icon for creative sampling",
+  "description": "High temperature icon for settings that make a model sample more randomly, so output turns more creative and less predictable.",
+  "overview": "Temperature is a sampling setting in language model inference: raise it and the model takes more risks, choosing less likely tokens so responses come out more random and creative. Product teams surface it in generation settings, playgrounds and API configuration screens, often next to a slider or numeric field.",
+  "useCases": [
+    "The temperature slider in an LLM playground's generation settings",
+    "A sampling settings panel in an API configuration screen",
+    "The advanced options step of a text generation form"
+  ],
+  "faqs": [
+    {
+      "q": "What does high temperature mean in model inference?",
+      "a": "It means the model samples more randomly, giving less likely tokens a better chance. The result is more creative and varied output, and less predictable than a low setting."
+    },
+    {
+      "q": "When should I show the high temperature icon?",
+      "a": "Show it beside the temperature control wherever users adjust sampling, such as a slider or number field, so the creative end of the range is easy to recognise."
+    }
+  ]
+}

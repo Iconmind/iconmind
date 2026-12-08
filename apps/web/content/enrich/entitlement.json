@@ -1,0 +1,24 @@
+{
+  "slug": "entitlement",
+  "sourceHash": "893963543b7220ef",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Entitlement icon for granted rights and access",
+  "description": "Entitlement icon: rights a user is granted by identity or plan, shown in admin access lists and account detail screens.",
+  "overview": "An entitlement is what a user is owed because of who they are: a role, a plan or a group decides it, and the product then grants or denies it. Teams building auth and billing surfaces use the concept to show which rights an account holds and where they came from. It shows up in admin consoles, account settings and audit views, often next to the phrase granted rights.",
+  "useCases": [
+    "The rights column of an admin console listing what each account holds",
+    "A row in account settings showing which entitlements came from the current plan",
+    "The audit log entry recording that a role change granted new rights"
+  ],
+  "faqs": [
+    {
+      "q": "What does an entitlement mean in an access control interface?",
+      "a": "It is a right a user holds because of their identity, role or plan. The interface shows it so admins can see what an account is owed and where the grant came from."
+    },
+    {
+      "q": "When should I use the entitlement icon instead of a lock or key?",
+      "a": "Use it where the point is what a user is granted, such as a rights list or plan detail. A lock or key suits the act of restricting or unlocking access."
+    }
+  ]
+}

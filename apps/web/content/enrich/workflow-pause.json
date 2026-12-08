@@ -1,0 +1,24 @@
+{
+  "slug": "workflow-pause",
+  "sourceHash": "df51dfd7c7beed0d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Workflow pause icon for held automation",
+  "description": "A held automation run appears with the workflow pause icon on run lists and status panels, showing the flow is suspended and waiting.",
+  "overview": "A workflow pause marks a flow that has been held where it is, suspended and waiting rather than finished or failed. For anyone building automation tooling, that state needs its own signal, because a held run is neither running nor done and people checking on it need to see why nothing is moving. It shows up on run lists, run detail headers and status filters wherever a paused flow is listed.",
+  "useCases": [
+    "The status column of an automation run list, marking runs that are held",
+    "A run detail header showing a flow suspended and waiting for a resume",
+    "The paused filter tab in a workflow monitoring dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a workflow pause icon mean?",
+      "a": "It marks a flow that is held where it is: the run is suspended and waiting, not running and not finished, so someone can tell at a glance that the automation has stopped mid-flow."
+    },
+    {
+      "q": "When should a paused flow show this icon instead of a running one?",
+      "a": "Use it once a run has been suspended and is waiting to continue. A run that is still executing keeps the running state, and the pause icon takes over only while the flow is held."
+    }
+  ]
+}

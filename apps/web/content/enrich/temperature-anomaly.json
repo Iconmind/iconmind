@@ -1,0 +1,24 @@
+{
+  "slug": "temperature-anomaly",
+  "sourceHash": "1bb451686e6aff0d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Temperature anomaly icon for warming trends",
+  "description": "The temperature anomaly icon marks a reading that sits above the average, used on climate dashboards and weather detail panels.",
+  "overview": "A temperature anomaly tells a reader how far a reading sits from the expected average, which matters when a product reports climate or weather data over time. The icon marks that comparison in charts, summary cards and detail views, so a value above the average is easy to spot without reading the number first. Searches for warming trend often land on the same symbol.",
+  "useCases": [
+    "The summary card on a climate dashboard that reports the month's departure from average",
+    "A weather detail panel showing a daily high above the seasonal norm",
+    "The legend of a temperature chart that separates above average days from the rest"
+  ],
+  "faqs": [
+    {
+      "q": "What does a temperature anomaly icon mean?",
+      "a": "It stands for a temperature reading that runs above the average. The line in the drawing sits over the average, so the symbol points to a departure from the expected value rather than the value itself."
+    },
+    {
+      "q": "Where should the temperature anomaly icon appear in a weather app?",
+      "a": "Place it next to any figure that compares a reading with the average, such as a monthly summary card, a chart legend or a detail panel. It helps readers see at a glance that the number is a departure, not a plain temperature."
+    }
+  ]
+}

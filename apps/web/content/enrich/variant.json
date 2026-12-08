@@ -1,0 +1,24 @@
+{
+  "slug": "variant",
+  "sourceHash": "c85a0cc4fd3c05cf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Variant icon for A/B test alternatives",
+  "description": "A variant icon marks an alternative version of the same thing, used where a test or release offers more than one option.",
+  "overview": "A variant is the same thing with one difference, an alternative version kept alongside the original. For teams building software, the concept shows up wherever a test compares two options or a release ships more than one flavour of the same feature. The icon gives that alternative a consistent marker in testing and developer tooling interfaces.",
+  "useCases": [
+    "The option list in an A/B test setup screen, marking the alternative to the control",
+    "A release comparison table where each flavour of the same feature is listed",
+    "The state badge on a feature flag row that serves a different version to some users"
+  ],
+  "faqs": [
+    {
+      "q": "What does a variant icon mean in a testing interface?",
+      "a": "It marks an alternative version of the same thing, the option that differs from the original by one change, as in an A/B test where two versions are compared."
+    },
+    {
+      "q": "When should I use the variant icon instead of a version icon?",
+      "a": "Use it when the point is an alternative to something else, such as a flavour or a second option in a test. Version icons suit numbered releases, where the label is about sequence rather than comparison."
+    }
+  ]
+}

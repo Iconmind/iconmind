@@ -1,0 +1,24 @@
+{
+  "slug": "add-checkpoint",
+  "sourceHash": "400f766434181662",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Add checkpoint icon for model save points",
+  "description": "The Add checkpoint icon stands for saving a new training state. Place it on a button that records a model snapshot.",
+  "overview": "In training workflows, a checkpoint is a saved snapshot of a model at a given step. The Add checkpoint icon marks the action that creates a new one, so you can return to that state later. It appears in training dashboards, experiment trackers and run controls where saving progress matters.",
+  "useCases": [
+    "The save button in a training run dashboard that records the current model state",
+    "A toolbar action in an experiment tracker for creating a new checkpoint",
+    "The confirmation step after pausing a training job, to save a snapshot"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Add checkpoint icon mean?",
+      "a": "It represents the action of saving a new checkpoint, a snapshot of a model at a specific step in training. Use it wherever a user can create a new saved state."
+    },
+    {
+      "q": "Where should I place the Add checkpoint icon?",
+      "a": "Place it on buttons or menu items that trigger saving a new checkpoint, such as in training dashboards or experiment trackers. It helps users find the save action quickly."
+    }
+  ]
+}

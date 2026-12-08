@@ -1,0 +1,24 @@
+{
+  "slug": "vision-encoder",
+  "sourceHash": "e98f699a697faae3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vision encoder icon for image tokens in models",
+  "description": "On a model diagram, the vision encoder icon marks the step that turns pixels into tokens for the rest of the network.",
+  "overview": "For anyone building or documenting a model that accepts images, the vision encoder is the part that turns pixels into tokens the rest of the network can read. It is often drawn as a picture beside a model core, which is what this icon shows. You will see it in architecture diagrams, pipeline views and settings where an image input is wired to a model. Some teams call the same part an image encoder or vision tower.",
+  "useCases": [
+    "The image input stage of a model architecture diagram, labelled between the picture and the model core",
+    "A pipeline view in an AI product showing where an uploaded image becomes tokens",
+    "The settings panel where a model's image encoder is chosen or swapped"
+  ],
+  "faqs": [
+    {
+      "q": "What does the vision encoder icon mean?",
+      "a": "It stands for the part of a model that turns an image into tokens. The drawing shows a picture beside a model core, the point where pixels become input the rest of the network can read."
+    },
+    {
+      "q": "Is a vision encoder the same as an image encoder?",
+      "a": "Yes. Image encoder and vision tower are other names people use for the same part, so the icon fits any of those labels in a diagram or pipeline view."
+    }
+  ]
+}

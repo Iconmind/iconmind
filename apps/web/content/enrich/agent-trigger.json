@@ -1,0 +1,24 @@
+{
+  "slug": "agent-trigger",
+  "sourceHash": "afce418fbda5feee",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent trigger icon for event-driven agent runs",
+  "description": "The Agent trigger icon stands for the event that fires an agent into action, and it marks the control or status that starts a run.",
+  "overview": "An agent trigger is the event that fires an agent into action, so a product team uses it to show what starts a run and when. It appears where runs are configured or watched: rule builders, event lists and run status panels. Searches for event-driven agent often lead here, since the concept is the same event that starts the work.",
+  "useCases": [
+    "The event picker in an agent rule builder, where a user chooses what fires the agent",
+    "A run status panel that shows which event fired an agent and when",
+    "The trigger column of a scheduled jobs list, marking entries that start an agent run"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent trigger mean?",
+      "a": "It is the event that fires an agent into action. The icon pairs an agent with a lightning bolt to show that moment, so it marks the control or status that starts a run."
+    },
+    {
+      "q": "Where should the agent trigger icon appear in an interface?",
+      "a": "Put it where a user sets or reads what starts a run: an event picker in a rule builder, a run status panel, or the trigger column of a jobs list. It labels the event, not the agent itself."
+    }
+  ]
+}

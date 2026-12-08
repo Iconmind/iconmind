@@ -1,0 +1,24 @@
+{
+  "slug": "api-diff",
+  "sourceHash": "4e43892a9a82489f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "API diff icon for breaking change reviews",
+  "description": "An API diff icon marks the view where two versions of a schema are compared and additions and removals are listed side by side.",
+  "overview": "An API diff shows what changed between two versions of an endpoint or schema, so a team can see additions and removals before anything ships. In a product it appears in changelogs, release notes and review screens where a breaking change is checked against the previous contract.",
+  "useCases": [
+    "The comparison panel in an API reference that lists added and removed fields",
+    "A changelog entry recording a breaking change between two releases",
+    "The review step before a schema change is merged into the shared contract"
+  ],
+  "faqs": [
+    {
+      "q": "What does an API diff icon represent?",
+      "a": "It stands for the comparison of two versions of an API or schema, showing what was added and what was removed between them."
+    },
+    {
+      "q": "Where should the API diff icon appear in a developer tool?",
+      "a": "Place it on changelog entries, schema comparison views and release review screens, anywhere a reader needs to see what changed between versions."
+    }
+  ]
+}

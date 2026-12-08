@@ -1,0 +1,24 @@
+{
+  "slug": "harm-category",
+  "sourceHash": "b69410854b484ca3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Harm category icon for safety taxonomy",
+  "description": "Moderation queues use the harm category icon to show which class of bad a flagged item belongs to in the safety taxonomy.",
+  "overview": "When a product reviews user content, each flagged item needs a class from the safety taxonomy so reviewers and downstream systems know which kind of bad it is. A harm category marker gives that class a consistent label across queues, reports and audit logs. It appears wherever a flag is triaged or a taxonomy is configured, from a review queue to a policy settings page.",
+  "useCases": [
+    "The class column of a content moderation review queue",
+    "A policy settings page where the harm taxonomy is configured",
+    "The summary panel of a flagged item showing its assigned class"
+  ],
+  "faqs": [
+    {
+      "q": "What does a harm category mean in a safety taxonomy?",
+      "a": "It is the class that says which kind of bad a piece of content is, so reviewers and systems can sort, count and route flagged items by type."
+    },
+    {
+      "q": "Where does the harm category icon appear in a moderation tool?",
+      "a": "Next to the assigned class on a review queue, in a flagged item's summary panel, and on the page where the harm taxonomy itself is set up."
+    }
+  ]
+}

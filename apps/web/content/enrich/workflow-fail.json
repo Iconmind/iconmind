@@ -1,0 +1,24 @@
+{
+  "slug": "workflow-fail",
+  "sourceHash": "03e3eb6ff0e54c66",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Workflow fail icon for broken automation runs",
+  "description": "The Workflow fail icon marks an automation run that stopped partway, so a broken step or a failed flow is easy to spot in a run list.",
+  "overview": "Workflow fail marks the moment an automated flow stops partway because a step returned an error. In a product it appears wherever someone reviews runs: the run history, the step detail panel, and the alert that tells an owner a flow went red. It reads as a state, not an action, so pair it with the step that broke.",
+  "useCases": [
+    "The run history row of an automation that stopped on its third step",
+    "The step detail panel showing which action returned an error",
+    "A failed flow alert sent to the person who owns the automation"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Workflow fail icon mean?",
+      "a": "It marks a flow that broke partway, meaning a step in the run returned an error and the automation did not finish. It shows the state of the run, not a button to press."
+    },
+    {
+      "q": "Where should a failed flow state appear in an interface?",
+      "a": "Put it in the run history next to the run that stopped, in the step detail view that names the error, and in any alert about the broken run, so the same state reads the same way everywhere."
+    }
+  ]
+}

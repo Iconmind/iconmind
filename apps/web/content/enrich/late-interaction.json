@@ -1,0 +1,24 @@
+{
+  "slug": "late-interaction",
+  "sourceHash": "5cfb3dc226c1243d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Late interaction icon for token-level matching",
+  "description": "Late interaction icon marks the point where query and document tokens are matched and scored, as in a search ranking step.",
+  "overview": "Late interaction describes retrieval that keeps query and document tokens separate until scoring, then matches them pair by pair. Teams building search or RAG pipelines use it to label the ranking stage, where per-token scores are combined into a final relevance value. It also appears in diagrams of a retrieval flow, marking where matching happens.",
+  "useCases": [
+    "The relevance scoring stage of a search pipeline diagram",
+    "A retrieval settings panel showing how token scores are combined",
+    "The ranking step in a RAG flow diagram, between retrieval and generation"
+  ],
+  "faqs": [
+    {
+      "q": "What does late interaction mean in retrieval?",
+      "a": "It means query and document are kept as separate token sequences and only matched at scoring time, so each query token is compared against document tokens to produce the relevance score."
+    },
+    {
+      "q": "Where does the late interaction step belong in a search interface?",
+      "a": "It belongs wherever results are ranked: a pipeline diagram, a scoring settings panel, or a debug view that shows how a document matched a query token by token."
+    }
+  ]
+}

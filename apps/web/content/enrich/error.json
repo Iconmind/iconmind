@@ -1,0 +1,24 @@
+{
+  "slug": "error",
+  "sourceHash": "10de2e0ef97e445b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Error icon for failed states and exceptions",
+  "description": "An error icon marks a state where something failed or has stopped working, shown in alerts, form validation and status columns.",
+  "overview": "An error state tells someone that an action did not complete or that something has stopped working, so the interface needs a mark that reads at a glance. It appears in alerts, inline validation and status columns, often next to a short message that says what failed. Developers also search for it as a failure or exception marker when logging and surfacing problems.",
+  "useCases": [
+    "The alert banner shown after a form submission is rejected",
+    "A status column in a job or build list where a run has stopped",
+    "Inline validation message under a field that failed a check"
+  ],
+  "faqs": [
+    {
+      "q": "What does the error icon mean?",
+      "a": "It marks a failure: something did not complete, is broken or has stopped working. It is used wherever an interface needs to flag that state, such as an alert or a validation message."
+    },
+    {
+      "q": "When should I use an error icon instead of a warning icon?",
+      "a": "Use it when something has already failed or stopped working. A warning is for a risk that has not yet caused a failure, so the two states should not share one mark."
+    }
+  ]
+}

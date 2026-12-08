@@ -1,0 +1,24 @@
+{
+  "slug": "network",
+  "sourceHash": "bbbd12c479eb8d40",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Network icon for node and mesh topology",
+  "description": "The network icon marks machines connected so they can reach each other. It fits a topology view, a peer list or a subnet diagram.",
+  "overview": "A network is the set of machines connected so they can reach each other, and the topology that describes how those links run. In a product, the concept appears wherever a team inspects or configures that arrangement: a topology view, a peer list, or the diagram of a subnet and its nodes. People often arrive searching for topology, VPC, subnet or mesh, and this icon covers those uses.",
+  "useCases": [
+    "The topology view in a cloud console that maps nodes and the links between them",
+    "A peer list showing which machines can currently reach each other",
+    "The subnet diagram in a network configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the network icon represent?",
+      "a": "It shows machines connected so they can reach each other, drawn as nodes in a topology. The same drawing covers peers, mesh and subnet relationships."
+    },
+    {
+      "q": "Where should a network icon appear in an interface?",
+      "a": "Anywhere a team looks at connected machines: a topology view, a peer list, or a configuration screen for a subnet. It marks the section rather than a single action."
+    }
+  ]
+}

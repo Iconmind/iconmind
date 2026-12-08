@@ -1,0 +1,24 @@
+{
+  "slug": "runner-pool",
+  "sourceHash": "2de4c3705e8b8322",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Runner pool icon for shared build agents",
+  "description": "The runner pool icon stands for the set of machines a CI job can be handed to. It marks the agent group a build draws from.",
+  "overview": "A runner pool is the group of machines that CI jobs are handed to, so a pipeline does not depend on one host. In a product it shows up in settings and admin screens where teams choose which shared runners a project or pipeline may use. The runner pool icon marks those controls, the same place an agent pool or runner group is configured.",
+  "useCases": [
+    "The runner selection field in a project's CI settings",
+    "An admin page listing shared runners available to a team",
+    "The job detail view showing which agent picked up a build"
+  ],
+  "faqs": [
+    {
+      "q": "What does a runner pool icon mean in CI settings?",
+      "a": "It marks the group of machines that jobs can be assigned to. The icon labels the control where a project or pipeline picks which shared runners it may use."
+    },
+    {
+      "q": "Is a runner pool the same as an agent pool or runner group?",
+      "a": "They name the same idea: a set of machines a job can be handed to. The terms vary between tools, and the icon is used for that group wherever it is configured."
+    }
+  ]
+}

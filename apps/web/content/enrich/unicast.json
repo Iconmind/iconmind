@@ -1,0 +1,24 @@
+{
+  "slug": "unicast",
+  "sourceHash": "182bc1f1598f7898",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Unicast icon for one-to-one network delivery",
+  "description": "The Unicast icon marks traffic sent from one sender to one receiver, used in network diagrams and connection settings.",
+  "overview": "Unicast describes a network exchange with one sender and one receiver, with nobody else on the line. In a product it appears wherever a developer or admin inspects how traffic is addressed: connection details, routing tables and link diagrams. The unicast label tells a reader that a flow is point to point rather than shared across many recipients.",
+  "useCases": [
+    "The connection type field in a network interface settings panel",
+    "A routing table row that lists a single destination host",
+    "The link diagram in a topology view showing one sender and one receiver"
+  ],
+  "faqs": [
+    {
+      "q": "What does unicast mean in networking?",
+      "a": "Unicast is traffic sent from one sender to one receiver, with no other party on the line. It is the direct delivery case, as opposed to sending the same data to a group."
+    },
+    {
+      "q": "When should a UI show the unicast icon?",
+      "a": "Show it wherever a flow or connection is addressed to a single receiver, such as a routing entry, a link diagram or a connection type field."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "watermark-ai",
+  "sourceHash": "993fab5f7a53ac20",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Watermark icon for hidden content provenance",
+  "description": "The watermark icon stands for provenance carried inside the text itself, shown in verification and export controls.",
+  "overview": "Watermarking means content is signed invisibly in the words themselves, so the provenance of a piece of text travels with it rather than sitting in a separate label. For a product team, that matters when output is generated, shared or exported and someone downstream needs to know where it came from. The concept shows up in verification panels, export settings and review screens that record the origin of generated content.",
+  "useCases": [
+    "The provenance column of a generated content review table",
+    "An export dialog where a team confirms text is signed before sharing",
+    "A verification panel that checks the origin of pasted text"
+  ],
+  "faqs": [
+    {
+      "q": "What does the watermark icon mean?",
+      "a": "It stands for an AI watermark: content signed invisibly in the words themselves for provenance, so the origin of the text travels with it."
+    },
+    {
+      "q": "Where does a watermark icon belong in an interface?",
+      "a": "Anywhere a team handles provenance: verification panels, export dialogs and review tables that record where generated text came from."
+    }
+  ]
+}

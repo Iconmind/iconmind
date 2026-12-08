@@ -1,0 +1,24 @@
+{
+  "slug": "hybrid-cloud",
+  "sourceHash": "47ca89ebb289f58d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hybrid cloud icon for mixed environments",
+  "description": "Architecture diagrams use the hybrid cloud icon to show workloads split between your own premises and a provider's cloud.",
+  "overview": "Hybrid cloud describes running part of a system on hardware you own and the rest in a provider's cloud, with the two sides working together. For a product team it is a deployment choice that affects where data lives, how traffic moves between the two sides, and what the network diagram has to show. It turns up in architecture diagrams, environment selectors and infrastructure summaries that list where each service runs.",
+  "useCases": [
+    "The environment selector on a deployment settings page, listing on-prem and provider targets",
+    "An architecture diagram node that groups services split across your own hardware and a provider",
+    "A capacity summary that shows which workloads burst into the provider's cloud during peak load"
+  ],
+  "faqs": [
+    {
+      "q": "What does the hybrid cloud icon mean?",
+      "a": "It stands for a setup where some of the system runs on your own premises and some runs in a provider's cloud, so the two parts are shown as one arrangement."
+    },
+    {
+      "q": "Where should a hybrid cloud icon appear in an interface?",
+      "a": "Common places are architecture diagrams, deployment and environment pickers, and capacity or cost summaries that need to show which workloads sit on premises and which run in a provider's cloud."
+    }
+  ]
+}

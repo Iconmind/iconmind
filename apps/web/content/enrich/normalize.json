@@ -1,0 +1,24 @@
+{
+  "slug": "normalize",
+  "sourceHash": "e6b879b9f8958c9b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Normalise icon for z-score and min max scaling",
+  "description": "On a data preparation screen, the Normalise icon marks the step that brings values onto the same scale for comparison.",
+  "overview": "Normalise means putting values onto a common scale so they can be compared or fed into a model without one measure dominating. In a training or data preparation product it marks the step where a column, feature or dataset is rescaled, and it often sits next to the choice between z-score and min max methods.",
+  "useCases": [
+    "The preprocessing step in a training pipeline where each feature is rescaled before the model runs",
+    "A column settings panel offering z-score and min max as the normalise method",
+    "The summary row of a data quality report showing which fields were standardised"
+  ],
+  "faqs": [
+    {
+      "q": "What does normalise mean in data preparation?",
+      "a": "It means bringing values onto the same scale so they can be compared. Common methods are z-score, which centres on the mean, and min max, which maps values into a fixed range."
+    },
+    {
+      "q": "When should I use the Normalise icon instead of a rescale icon?",
+      "a": "Both names describe the same step. Use Normalise where your product calls the step normalisation, and the rescale wording where users search for rescaling or standardising values."
+    }
+  ]
+}

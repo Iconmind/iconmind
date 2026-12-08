@@ -1,0 +1,24 @@
+{
+  "slug": "cron",
+  "sourceHash": "eaf4b28217f2bf96",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cron icon for recurring scheduled jobs",
+  "description": "Cron icon for a job that runs at the same time on a recurring schedule, used in automation and scheduler screens.",
+  "overview": "Cron marks a job that runs at the same time, every time, on a recurring schedule. In a product it shows up wherever someone sets or checks an automation, from a scheduler form to a list of jobs that run every hour. Use it to label the schedule itself rather than a one-off manual run.",
+  "useCases": [
+    "The schedule field of an automation builder where a job is set to run every hour",
+    "A list of recurring jobs in an admin panel, each row showing its next run time",
+    "The status badge on a scheduled task that reports whether its last run succeeded"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cron icon mean?",
+      "a": "It stands for a job that runs at the same time, every time, on a recurring schedule, so it labels schedulers, recurring tasks and automation settings."
+    },
+    {
+      "q": "When should I use the cron icon instead of a clock?",
+      "a": "Use it where the point is a recurring scheduled job, such as a crontab entry or an automation that runs every hour, rather than a plain time display."
+    }
+  ]
+}

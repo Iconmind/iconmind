@@ -1,0 +1,24 @@
+{
+  "slug": "clipboard-copy",
+  "sourceHash": "dcc32446216743eb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Clipboard copy icon for duplicate actions",
+  "description": "A clipboard copy icon stands for placing a duplicate of the selection on the clipboard, found in toolbars and context menus.",
+  "overview": "Clipboard copy covers the moment a user takes the current selection and puts a duplicate on the clipboard so it can be pasted somewhere else. In a product it shows up next to the content it acts on: text selections, table rows, file entries and code blocks. People also search for it as copy to clipboard, and the same symbol usually sits beside a duplicate action that creates a second copy in place.",
+  "useCases": [
+    "The copy button beside a code block in the documentation viewer",
+    "A row action in the file list that copies the file name or link",
+    "The context menu entry for copying a selected table cell"
+  ],
+  "faqs": [
+    {
+      "q": "What does the clipboard copy icon mean?",
+      "a": "It stands for copying: taking the selected content and putting a duplicate on the clipboard so it can be pasted elsewhere. The second sheet on the clipboard is what distinguishes it from a plain paste icon."
+    },
+    {
+      "q": "When should I use it instead of a duplicate action?",
+      "a": "Use it when the result goes to the clipboard for pasting later. A duplicate action creates a second copy in place, such as a copied sheet, so the two are often shown side by side."
+    }
+  ]
+}

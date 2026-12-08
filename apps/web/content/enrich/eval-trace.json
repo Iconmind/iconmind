@@ -1,0 +1,24 @@
+{
+  "slug": "eval-trace",
+  "sourceHash": "b0fe6b65bc108765",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Eval trace icon for scored run logs",
+  "description": "An eval trace icon marks the log of a run and the verdict it received. Place it on evaluation screens where scored runs are listed.",
+  "overview": "An eval trace is the record of a single model run kept alongside the verdict it received, so a team can look back at what was scored and why. In a product it marks the entries in an evaluation log, the detail view of one scored run, and any list where results are compared over time.",
+  "useCases": [
+    "The run history list on an evaluation dashboard, next to each scored entry",
+    "A detail panel that opens one run and shows the verdict it was given",
+    "The log view where past evaluations are reviewed before a model change ships"
+  ],
+  "faqs": [
+    {
+      "q": "What does an eval trace record?",
+      "a": "It records a single run of a model together with the verdict that run received, so the log keeps both the trace and its score in one place."
+    },
+    {
+      "q": "When should I use the eval trace icon instead of a general log icon?",
+      "a": "Use it when the log entry carries a score or verdict, as in an evaluation log or scored trace. A plain log icon leaves that judgement out."
+    }
+  ]
+}

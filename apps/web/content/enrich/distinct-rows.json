@@ -1,0 +1,24 @@
+{
+  "slug": "distinct-rows",
+  "sourceHash": "ff551c5708895db3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Distinct icon for unique rows in queries",
+  "description": "The Distinct icon marks a query step that collapses duplicates, shown in SQL editors and result grids where each row appears once.",
+  "overview": "Distinct means duplicates are collapsed so each row appears once, which matters when a query or pipeline must return unique values rather than every occurrence. In a product it shows up beside query steps, column settings and result tables where someone chooses to deduplicate rows before reading or exporting them.",
+  "useCases": [
+    "The column setting in a query builder that switches a select to distinct",
+    "A result table header showing that duplicate rows were collapsed",
+    "The dedupe-rows step in a data pipeline before rows are written to a table"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Distinct icon mean in a query?",
+      "a": "It marks a step or setting where duplicates are collapsed so each row appears once, matching the select distinct behaviour people search for as dedupe-rows or unique rows."
+    },
+    {
+      "q": "Where should the Distinct icon appear in a data tool?",
+      "a": "Next to the control that toggles deduplication, on the result table that shows collapsed rows, and on any pipeline step that removes duplicate rows before output."
+    }
+  ]
+}

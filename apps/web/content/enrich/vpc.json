@@ -1,0 +1,24 @@
+{
+  "slug": "vpc",
+  "sourceHash": "d13937c5b5a55751",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "VPC icon for private cloud network diagrams",
+  "description": "The VPC icon stands for a private network segment inside a cloud provider, shown on topology maps and network setup screens.",
+  "overview": "A VPC is the private, walled-off section of a cloud provider's network where a team places its own resources. For anyone building a product on cloud infrastructure, it is the boundary that decides what is reachable from the public internet and what stays internal. It shows up in architecture diagrams, network configuration screens and resource lists that group machines by the network they belong to.",
+  "useCases": [
+    "The network selector on a cloud resource creation form",
+    "An architecture diagram showing which services sit inside the private network",
+    "The overview panel of a cloud console listing each network and its subnets"
+  ],
+  "faqs": [
+    {
+      "q": "What does a VPC icon represent?",
+      "a": "It represents a virtual private cloud: a private, walled-off section of a cloud provider's network that a team controls separately from the public internet."
+    },
+    {
+      "q": "When should I use the VPC icon instead of a general network icon?",
+      "a": "Use it when the point is the isolation boundary, such as a diagram of your own network inside a provider or a settings screen for that network. A general network icon fits connectivity in the broader sense."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "latency-p99",
+  "sourceHash": "9f86ebf7813db0eb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "p99 latency icon for slow request tails",
+  "description": "Use the p99 latency icon where slow requests matter more than the average. It labels tail latency charts and percentile breakdowns.",
+  "overview": "Average response time hides the requests that hurt, and p99 latency is the number that shows them: the slowest one request in a hundred. Teams building observability dashboards put it next to percentile charts, SLA targets and slow request breakdowns so the tail stays visible during an incident.",
+  "useCases": [
+    "The p99 latency panel on an LLM observability dashboard",
+    "A percentile selector on a request time chart",
+    "The SLA target row of a service health page"
+  ],
+  "faqs": [
+    {
+      "q": "What does p99 latency mean?",
+      "a": "It is the 99th percentile of response time: 99 percent of requests finish faster, and the remaining one in a hundred is at or above that value. It describes the slow tail rather than the average."
+    },
+    {
+      "q": "When should I show p99 latency instead of an average?",
+      "a": "When slow requests affect users or breach an SLA. An average can stay low while a small share of requests are slow, so a percentile chart next to the average makes that tail visible."
+    }
+  ]
+}

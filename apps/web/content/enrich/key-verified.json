@@ -1,0 +1,24 @@
+{
+  "slug": "key-verified",
+  "sourceHash": "4c9d21efa5457d7a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key verified icon for confirmed credentials",
+  "description": "The key verified icon marks a credential that has passed a check, shown beside tokens and access entries that are confirmed valid.",
+  "overview": "For anyone building authentication into a product, this icon communicates that a credential has been checked and found valid, rather than merely present. It belongs wherever a user or admin needs to confirm the state of a key or token at a glance, such as account security settings, API key lists or access review screens. Searches for a valid credential often land here.",
+  "useCases": [
+    "The status column of an API key list, next to keys that passed validation",
+    "A security settings panel showing a confirmed access token",
+    "The result state of a credential check in an admin console"
+  ],
+  "faqs": [
+    {
+      "q": "What does the key verified icon mean?",
+      "a": "It represents a key or credential that has been verified, meaning a check confirmed it is valid. Use it to show confirmed status, not a key that is merely present."
+    },
+    {
+      "q": "When should I use this instead of a plain key icon?",
+      "a": "Use it when the state matters: the credential passed a check. A plain key suits a field or menu entry, while this one marks confirmed validity in a list or status view."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "continuous-profile",
+  "sourceHash": "a83de5ed512d1dd0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Continuous profile icon for flame graphs",
+  "description": "The continuous profile icon stands for profiling that never stops. Find it on flame graph views and always-on profiling dashboards.",
+  "overview": "Continuous profiling keeps collecting samples from a running service instead of taking a single snapshot, so you can compare one time window against another and see where CPU or memory goes over time. In a product it shows up as the entry point to flame graphs, profile comparisons and per-service breakdowns, and as the status marker for an agent that is always on.",
+  "useCases": [
+    "The flame graph view of a service's CPU usage over the last hour",
+    "The always-on profiling status row in a service's observability settings",
+    "A profile comparison screen showing two time windows side by side"
+  ],
+  "faqs": [
+    {
+      "q": "What does continuous profiling mean?",
+      "a": "It means profiling that never stops: samples are collected from a running service all the time rather than in a single capture, so you can look at any time window and compare it with another."
+    },
+    {
+      "q": "Where does the continuous profile icon appear in an interface?",
+      "a": "It marks always-on profiling in observability tooling, so it belongs on flame graph views, profile comparison screens and the status row for a profiling agent that is always on."
+    }
+  ]
+}

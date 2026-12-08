@@ -1,0 +1,24 @@
+{
+  "slug": "folder-open",
+  "sourceHash": "67eca672231f62be",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder open icon for browsing a directory",
+  "description": "The folder open icon marks a directory whose contents are showing in a file tree or browser. Use it on the expanded row of a sidebar.",
+  "overview": "Folder open represents a directory that is currently expanded, with its files and subfolders visible. In a file browser, project tree or upload picker, it pairs with the closed folder to show which branch is open and where the user is working. It also marks the current directory in a path or breadcrumb.",
+  "useCases": [
+    "The expanded row of a project tree in a code editor sidebar",
+    "A file picker showing the contents of the selected directory",
+    "The current directory label in a path bar above a file list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder open icon mean?",
+      "a": "It shows a directory that is expanded, so its files and contents are visible. It is the counterpart to the closed folder icon used for collapsed directories."
+    },
+    {
+      "q": "When should I use folder open instead of a plain folder icon?",
+      "a": "Use folder open for the directory the user has opened, such as the expanded branch of a tree or the current directory in a browser. Keep the plain folder for collapsed or unopened directories."
+    }
+  ]
+}

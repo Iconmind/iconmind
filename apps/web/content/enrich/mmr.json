@@ -1,0 +1,24 @@
+{
+  "slug": "mmr",
+  "sourceHash": "66bc3adada22a053",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MMR icon for diverse search result ranking",
+  "description": "The MMR icon marks maximal marginal relevance, the ranking that keeps results relevant but not all the same.",
+  "overview": "Maximal marginal relevance is a ranking method for retrieval systems: it picks results that answer the query while penalising near-duplicates, so a result list covers more of what the query asks. Teams building RAG pipelines and search interfaces use it at the reranking stage, after the first pass of candidates comes back. The MMR icon labels the control that turns this diversity setting on or adjusts it.",
+  "useCases": [
+    "The reranking settings panel of a RAG pipeline builder, next to the diversity control",
+    "A search results toolbar where the user switches between relevance and diverse results",
+    "The advanced options of a retrieval step, marking the maximal marginal relevance toggle"
+  ],
+  "faqs": [
+    {
+      "q": "What does MMR mean in search and RAG?",
+      "a": "MMR stands for maximal marginal relevance. It is a ranking method that selects results which are relevant to the query but not all the same, so the list covers more ground than a plain relevance sort."
+    },
+    {
+      "q": "When should a result list use MMR reranking?",
+      "a": "Use it when a first pass of retrieval returns many near-duplicate passages. Reranking with MMR spreads the results out, which helps when the user needs an overview of what the index holds rather than one best match."
+    }
+  ]
+}

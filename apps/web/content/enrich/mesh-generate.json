@@ -1,0 +1,24 @@
+{
+  "slug": "mesh-generate",
+  "sourceHash": "f06585f93483e419",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mesh generation icon for polygon mesh output",
+  "description": "Mesh generation icon for the step where points and faces become a surface, used in 3D reconstruction and geometry tools.",
+  "overview": "Mesh generation covers the step that turns points and faces into a surface a 3D tool can render and edit. It appears wherever a product builds geometry from scan data, a model or a set of vertices, and users need to see that the mesh is being produced. People also search for it as generate mesh when they look for the action rather than the result.",
+  "useCases": [
+    "The generate mesh button in a 3D reconstruction panel",
+    "A status row showing that polygon mesh output is ready",
+    "The geometry settings screen where surface detail is chosen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the mesh generation icon mean?",
+      "a": "It stands for the step that builds a surface from points and faces, the point where vertices become a polygon mesh a 3D tool can use."
+    },
+    {
+      "q": "When should I use a mesh generation icon in an interface?",
+      "a": "Use it wherever a user starts or checks mesh output, such as a generate mesh action, a progress state during 3D reconstruction, or a geometry result panel."
+    }
+  ]
+}

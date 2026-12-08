@@ -1,0 +1,24 @@
+{
+  "slug": "test-e2e",
+  "sourceHash": "e9eddf3075f892ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "End-to-end test icon for e2e runs",
+  "description": "The end-to-end test icon marks a check that runs a whole user journey. It appears in test lists and pipeline results.",
+  "overview": "An end-to-end test confirms that a complete user journey works from the first screen to the last, with every step joined together. Teams label these runs in test suites, CI pipelines and reporting views so a failure is easy to trace back to the journey it covers. Searches for e2e usually land here.",
+  "useCases": [
+    "The suite list in a test runner, marking which specs cover a full journey",
+    "A CI pipeline stage that runs end-to-end checks before release",
+    "The run history view, showing pass or fail for each full path"
+  ],
+  "faqs": [
+    {
+      "q": "What does an end-to-end test icon mean?",
+      "a": "It marks a check that runs a whole user journey from start to finish, rather than a single unit or component. Use it wherever runs are listed or reported."
+    },
+    {
+      "q": "Is this the same as an integration or e2e icon?",
+      "a": "Yes. People search for e2e, integration, user journey and full path when they want this symbol, and all of them point to the same idea: a complete journey checked end to end."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "model-goal",
+  "sourceHash": "0ce3f2d141cd1fae",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model goal icon for training objectives",
+  "description": "The model goal icon stands for the objective a model is trained toward, shown wherever a training run's target is set or reviewed.",
+  "overview": "A model goal is the objective a model is trained toward, so anyone building or reviewing a training pipeline needs a clear way to point at it. The icon marks that target in training configuration screens, run summaries and documentation, and it also fits the optimisation target named in a model card.",
+  "useCases": [
+    "The objective field in a training run configuration form",
+    "A run summary panel listing the target a model was trained toward",
+    "The optimisation target line in a model card"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model goal icon mean?",
+      "a": "It shows a model core beside a target, standing for the objective a model is trained toward. Use it wherever a training objective or optimisation target is named."
+    },
+    {
+      "q": "Where does a model goal icon belong in a training interface?",
+      "a": "It fits where the objective is set or reviewed: a run configuration form, a run summary panel, or the optimisation target line of a model card."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "membership-inference",
+  "sourceHash": "f7cf2bb743a5b3be",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Membership inference icon for privacy risk",
+  "description": "Membership inference icon: an attack that shows if a record was in the training set, used in privacy reviews.",
+  "overview": "Membership inference matters to anyone training or shipping a model, because it exposes how much a model remembers about the records it learned from. A successful attack tells whether a specific record was in the training set, which turns a privacy concern into a concrete finding. You see it in model risk assessments, audit reports and security review notes.",
+  "useCases": [
+    "The privacy risk section of a model card or audit report",
+    "A security review note flagging a training data leak",
+    "The findings list of an AI red team assessment"
+  ],
+  "faqs": [
+    {
+      "q": "What does membership inference actually reveal?",
+      "a": "It tells whether a particular record was part of the data used to train a model. That answer is what makes it a privacy risk: it can confirm that someone's data was in the training set."
+    },
+    {
+      "q": "Where should a membership inference finding appear in a review?",
+      "a": "Put it in the privacy or model risk section of an assessment, next to the record and model it concerns, so reviewers can see the training data leak risk alongside other findings."
+    }
+  ]
+}

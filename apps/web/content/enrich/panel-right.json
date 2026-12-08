@@ -1,0 +1,24 @@
+{
+  "slug": "panel-right",
+  "sourceHash": "fa27a1938adf4bf9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Panel right icon for sidebars",
+  "description": "The panel right icon marks an inspector or detail pane docked beside content, as shown in layout controls for a right sidebar.",
+  "overview": "A panel right icon represents a secondary area that sits down the right side of a window, holding an inspector or detail pane next to the main content. Product teams use it wherever a layout control lets someone open, close or switch that side region, so the drawing has to read clearly at small sizes. Searches for right sidebar or inspector panel usually land here.",
+  "useCases": [
+    "The layout toggle that opens an inspector beside a document editor",
+    "A properties pane docked to the right of a design canvas",
+    "The header button that collapses a right sidebar in a mail client"
+  ],
+  "faqs": [
+    {
+      "q": "What does the panel right icon mean?",
+      "a": "It shows a window with a panel down its right side, standing for an inspector or detail pane that sits beside the main content rather than replacing it."
+    },
+    {
+      "q": "When should I use a panel right icon instead of a plain sidebar icon?",
+      "a": "Use it when the panel is specifically docked on the right and holds details or inspector controls. A plain sidebar icon suits navigation lists, which this icon does not depict."
+    }
+  ]
+}

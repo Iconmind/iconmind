@@ -1,0 +1,24 @@
+{
+  "slug": "cache-restore",
+  "sourceHash": "12b141d660d9e72b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cache restore icon for build cache hits",
+  "description": "Before a build starts, the cache restore icon marks saved work being pulled back in, as seen on pipeline run details.",
+  "overview": "Cache restore covers the step that pulls previously saved work back into a build before it runs, so dependencies and outputs do not have to be produced again. In a product it appears wherever a pipeline run is shown: the step list, the run log and the cache settings page. Teams watching for a cache hit look for this marker to confirm the saved work was reused.",
+  "useCases": [
+    "The step list of a pipeline run, marking the point where saved work is pulled back in",
+    "A cache settings page showing whether a restore ran before the build",
+    "The run log line that reports a cache hit and the dependencies reused from it"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cache restore mean in a build pipeline?",
+      "a": "It is the step that pulls previously saved work back into the build before it runs, so dependencies and outputs can be reused instead of produced again."
+    },
+    {
+      "q": "When should I show the cache restore icon instead of a plain build step?",
+      "a": "Use it wherever the interface reports saved work being pulled back in before a build, such as the run step list, the log line for a cache hit, or the cache settings page."
+    }
+  ]
+}

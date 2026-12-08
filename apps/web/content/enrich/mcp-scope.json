@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-scope",
+  "sourceHash": "7229dbb43ffa36b1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP scope icon for narrowed permission grants",
+  "description": "The MCP scope icon marks a limited permission grant, showing where an integration is allowed to do this much and no more.",
+  "overview": "An MCP scope sets the boundary of what a connected server or integration may do on a user's behalf. For anyone building a product, it is the place where access is narrowed to a specific grant rather than left open, which is the practical form of least privilege. It shows up in connection settings, consent screens and admin panels where someone reviews or edits what has been granted.",
+  "useCases": [
+    "The permission review step when a client connects to an MCP server",
+    "A consent dialog listing the granted permissions before access is approved",
+    "An admin table row showing the scopes assigned to a server integration"
+  ],
+  "faqs": [
+    {
+      "q": "What does an MCP scope mean?",
+      "a": "It is a narrowed grant of permissions: the connection is allowed to do this much and no more. Each scope names a limit on what the integration may do on the user's behalf."
+    },
+    {
+      "q": "Where should a scope indicator appear in an interface?",
+      "a": "On any screen where access is granted or reviewed, such as a consent dialog before a client connects, a connection settings page, or an admin list of granted permissions."
+    }
+  ]
+}

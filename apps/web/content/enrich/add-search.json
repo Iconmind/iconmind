@@ -1,0 +1,24 @@
+{
+  "slug": "add-search",
+  "sourceHash": "2b432a4d403e62b9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Add search icon for saving a new search query",
+  "description": "The add search icon marks the control that saves a new search query so it can be run again later from a list.",
+  "overview": "A saved search lets someone keep a query they run often and return to it without retyping the terms. The add search icon marks the action that creates one, so it belongs beside a search field, a results header or a saved searches panel. People also find it as a new saved search or create search control.",
+  "useCases": [
+    "The save button beside a search field after results are returned",
+    "A create search action at the top of a saved searches list",
+    "An empty saved searches panel prompting the first query to store"
+  ],
+  "faqs": [
+    {
+      "q": "What does the add search icon mean?",
+      "a": "It stands for saving a new search: the magnifying glass with a plus marks the control that stores a query so it can be run again later."
+    },
+    {
+      "q": "Where should an add search control sit in an interface?",
+      "a": "Next to the search field or results header, so the query on screen can be saved right after it runs, or at the top of a saved searches list."
+    }
+  ]
+}

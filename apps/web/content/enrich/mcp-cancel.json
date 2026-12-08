@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-cancel",
+  "sourceHash": "e2d258bb0ab6a132",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP cancel icon for stopping a running call",
+  "description": "The MCP cancel icon stands for halting a call that is still running. Place it on any control that ends an in-progress request early.",
+  "overview": "MCP cancel covers the action of stopping a call that is currently running before it finishes, so a client can end a request it no longer needs. In a product it shows up on transport and session screens, next to running calls and the controls that end them. Searchers also reach it through the cancelled notification, which signals that a call was stopped early.",
+  "useCases": [
+    "The stop button beside a call still marked as running in a session view",
+    "A cancel control on a transport log entry for an in-progress request",
+    "The action that ends a pending call after a client sends cancelled"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP cancel icon mean?",
+      "a": "It stands for stopping the call that is currently running before it finishes. The icon marks the control a client uses to end an in-progress request early."
+    },
+    {
+      "q": "When should a cancel control appear in an interface?",
+      "a": "Show it while a call is still running, so the user can halt it before completion. Once the call finishes or is cancelled, the control no longer applies."
+    }
+  ]
+}

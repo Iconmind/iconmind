@@ -1,0 +1,24 @@
+{
+  "slug": "degraded-service",
+  "sourceHash": "c8715045c62c6580",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Degraded service icon for incident status",
+  "description": "A status page or incident banner uses the degraded service icon to show a system that is up but running slower or worse than expected.",
+  "overview": "A degraded service is still running, but at reduced capacity or with worse performance than normal. Teams use this state to tell users and responders that something is wrong without calling it a full outage. It appears on status pages, incident timelines and alert lists, often next to the affected component and the time the problem started.",
+  "useCases": [
+    "The component row on a public status page when performance drops but the service stays online",
+    "An incident banner at the top of an admin dashboard during reduced capacity",
+    "The severity badge on an alert list entry for slow response times"
+  ],
+  "faqs": [
+    {
+      "q": "What does a degraded service status mean?",
+      "a": "It means the service is still up and responding, but slower or worse than it should be. It is a warning state between fully healthy and a full outage, so users know performance is reduced."
+    },
+    {
+      "q": "When should I show the degraded service icon instead of an outage icon?",
+      "a": "Show it when the service still responds but at reduced capacity or with worse performance. Use an outage state only when the service is down and not responding at all."
+    }
+  ]
+}

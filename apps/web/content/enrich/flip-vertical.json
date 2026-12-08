@@ -1,0 +1,24 @@
+{
+  "slug": "flip-vertical",
+  "sourceHash": "02f120356bd06b91",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Flip vertical icon for mirroring objects",
+  "description": "Mirroring an object top to bottom across a horizontal axis is what the flip vertical icon stands for in transform panels.",
+  "overview": "Flip vertical covers the transform action that mirrors an object across a horizontal axis, so its top edge and bottom edge swap places. In a product it belongs with the other transform controls, next to rotate and the horizontal flip, and it shows up wherever people adjust how an object is oriented. Designers and developers reach for it when a shape, layer or image needs to face the other way without being rotated.",
+  "useCases": [
+    "The transform section of an image editor toolbar, beside the rotate control",
+    "A layer panel context menu entry that mirrors the selected shape top to bottom",
+    "The orientation row of a print or export preview before the file is saved"
+  ],
+  "faqs": [
+    {
+      "q": "What does the flip vertical icon mean?",
+      "a": "It stands for mirroring an object top to bottom across a horizontal axis, so the top and bottom edges trade places while left and right stay where they are."
+    },
+    {
+      "q": "How is flip vertical different from rotate?",
+      "a": "Rotating turns an object around a point, while flipping mirrors it across a horizontal axis. The icon marks the mirror action, not a turn."
+    }
+  ]
+}

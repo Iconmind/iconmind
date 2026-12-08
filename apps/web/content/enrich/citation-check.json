@@ -1,0 +1,24 @@
+{
+  "slug": "citation-check",
+  "sourceHash": "d4c4e8cb29ae4fc8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Citation check icon for source verification",
+  "description": "Citation check icon: it stands for a quote confirmed against its source. Use it to mark grounded citations in answers and reports.",
+  "overview": "A citation check tells a reader that a quoted source really says what it is cited for. For teams building retrieval and search products, it is the mark that separates a grounded answer from an unverified one, so people can trust what they read. It shows up next to quoted passages in answers, reports and source lists.",
+  "useCases": [
+    "Beside each quoted passage in a generated answer that links back to its source",
+    "The source list panel of a research assistant, marking quotes already checked",
+    "A review step where an editor confirms a quote before publishing it"
+  ],
+  "faqs": [
+    {
+      "q": "What does a citation check mean?",
+      "a": "It means the quoted source has been checked and does say what it is cited for. The mark shows the quote is grounded in its source rather than assumed."
+    },
+    {
+      "q": "When should I show a citation check in an interface?",
+      "a": "Show it once a quote has been compared with its source and confirmed. It belongs beside verified quotes in answers, reports and source lists, not on quotes still awaiting review."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "memory-clear",
+  "sourceHash": "aa991b0c78aceac7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory clear icon for resetting agent memory",
+  "description": "Resetting an agent starts with memory clear: the icon sits on the control that wipes stored context so the next session begins fresh.",
+  "overview": "Memory clear covers the moment an agent drops what it has stored and starts again with nothing carried over. For product teams it marks a destructive action, so the control usually sits behind a confirmation step and reads clearly next to anything that edits or exports memory. People also search for it as wipe or start fresh when they want a clean session.",
+  "useCases": [
+    "The reset control in an agent settings panel that wipes stored context",
+    "A confirmation dialog before an agent forgets everything from past chats",
+    "The clear history button in a chat toolbar that starts a fresh session"
+  ],
+  "faqs": [
+    {
+      "q": "What does the memory clear icon mean?",
+      "a": "It stands for forgetting stored context: the action that resets an agent's memory and wipes what it kept from earlier sessions, so the next conversation starts fresh."
+    },
+    {
+      "q": "Where should a memory clear control sit in an agent interface?",
+      "a": "Usually in agent settings or a chat toolbar, next to controls that edit or export memory, and behind a confirmation step because the action cannot be undone."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "token-count",
+  "sourceHash": "a324c1d1a839d8ee",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Token count icon for context window usage",
+  "description": "Token count icon stands for how many tokens a piece of text became, shown next to a prompt or response in an AI interface.",
+  "overview": "Token count tells you how many units a piece of text became, which is how models measure input and output length. In a product it appears beside a prompt field, a response or a usage readout, so people can see how much of the context window is taken before they send.",
+  "useCases": [
+    "A counter beside the prompt field showing tokens used as you type",
+    "A usage readout under a chat response giving its token length",
+    "The context used indicator in an AI playground before a request is sent"
+  ],
+  "faqs": [
+    {
+      "q": "What does a token count icon mean?",
+      "a": "It stands for how many tokens a piece of text became, its length in units. It is used where a product needs to show the size of a prompt or response."
+    },
+    {
+      "q": "Where does a token count appear in an interface?",
+      "a": "Usually next to a prompt field, under a response or in a usage readout, so the person can see how many tokens the text uses and how much of the context is left."
+    }
+  ]
+}

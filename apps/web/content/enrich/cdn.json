@@ -1,0 +1,24 @@
+{
+  "slug": "cdn",
+  "sourceHash": "b423e65eb22c78a2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "CDN icon for edge cache and content delivery",
+  "description": "Content cached at the edge is what the CDN icon represents. It marks delivery settings and cache status in a hosting console.",
+  "overview": "A CDN keeps copies of your content cached at edge locations, so each request is served from somewhere near the person making it. In a product, the concept shows up wherever teams manage how assets reach users: hosting consoles, network diagrams and cache settings. Some teams also call this an edge cache or a point of presence.",
+  "useCases": [
+    "The distribution settings panel of a hosting console, next to the origin and cache rules",
+    "A network diagram showing edge locations between the origin server and end users",
+    "The cache status column of an asset list, marking files served from the edge"
+  ],
+  "faqs": [
+    {
+      "q": "What does the CDN icon mean?",
+      "a": "It represents a content delivery network: copies of your content cached at edge locations, close to everyone who asks for it, rather than served from one central origin."
+    },
+    {
+      "q": "When should I use the CDN icon instead of a server icon?",
+      "a": "Use it when the point is delivery from edge caches near users, such as cache settings or a point of presence on a diagram. A server icon suits the origin itself."
+    }
+  ]
+}

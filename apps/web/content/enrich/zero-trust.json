@@ -1,0 +1,24 @@
+{
+  "slug": "zero-trust",
+  "sourceHash": "b3918bf4038b89ba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Zero trust icon for identity and access policy",
+  "description": "The zero trust icon marks settings where every request is verified and nothing is trusted by default in a security policy.",
+  "overview": "Zero trust means a product treats no user, device or service as trusted just because of where it sits on the network. Every request is checked on its own before access is granted. Teams building admin consoles use this symbol on policy pages, session rules and audit views where that per-request check is configured or reviewed.",
+  "useCases": [
+    "The access policy page where an admin sets rules for verifying each request",
+    "A session detail panel showing that a connection was re-checked before access",
+    "The security settings screen where a team turns on per-request verification"
+  ],
+  "faqs": [
+    {
+      "q": "What does the zero trust icon mean?",
+      "a": "It represents a security model where nobody is inside by default and every request is verified before it is allowed. It is used to label policy and access control screens."
+    },
+    {
+      "q": "Where should a zero trust icon appear in a product?",
+      "a": "On pages where access rules are set or reviewed: policy editors, session and request detail views, and security settings that control per-request verification."
+    }
+  ]
+}

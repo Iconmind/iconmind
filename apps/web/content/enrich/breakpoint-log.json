@@ -1,0 +1,24 @@
+{
+  "slug": "breakpoint-log",
+  "sourceHash": "41a512ef0f72ad06",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Logpoint icon for breakpoint logging",
+  "description": "The Logpoint icon shows a breakpoint that logs instead of stopping. It sits in the editor gutter to mark a traced line.",
+  "overview": "A logpoint is a breakpoint that does not pause the program. When execution reaches the marked line, it records that it was here, so a developer can follow a path through running code without stopping it. In a debugger it appears in the editor gutter, next to the line numbers, where ordinary breakpoints also sit.",
+  "useCases": [
+    "The editor gutter beside a line where you want a log message without pausing execution",
+    "A debug session where the program keeps running and each hit on the line is recorded",
+    "The breakpoint list in a debugger panel, showing a logpoint next to the line it traces"
+  ],
+  "faqs": [
+    {
+      "q": "How is a logpoint different from a regular breakpoint?",
+      "a": "A regular breakpoint stops execution so you can inspect the state. A logpoint does not stop: it just logs that execution reached the line, so the program keeps running."
+    },
+    {
+      "q": "Where does a logpoint appear in a code editor?",
+      "a": "It sits in the gutter next to the line numbers, on the line it traces, in the same place as an ordinary breakpoint. The gutter marker shows that the line logs instead of stopping."
+    }
+  ]
+}

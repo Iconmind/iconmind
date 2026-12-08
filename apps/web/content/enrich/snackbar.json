@@ -1,0 +1,24 @@
+{
+  "slug": "snackbar",
+  "sourceHash": "53ab0d7e5f744da5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Snackbar icon for brief messages at the bottom",
+  "description": "The snackbar icon represents a brief message shown at the foot of a screen, often with an action attached.",
+  "overview": "A snackbar gives people a short confirmation or notice at the foot of the screen, and often a single action such as undo. When you build the feedback layer of a product, this icon labels the component that shows those brief messages without blocking the rest of the page. It shows up in component libraries, settings for notification behaviour and design documentation.",
+  "useCases": [
+    "The component picker in a design system library, next to toast and banner entries",
+    "The notification settings screen where brief messages at the bottom are toggled on or off",
+    "A feedback state after a record is deleted, with an undo action beside the message"
+  ],
+  "faqs": [
+    {
+      "q": "What does a snackbar icon mean in an interface?",
+      "a": "It stands for a brief message that rests at the foot of a screen and can carry an action, so it labels the component that delivers short feedback without taking over the page."
+    },
+    {
+      "q": "How is a snackbar different from a toast?",
+      "a": "Both are brief messages, and the icon is also searched as bottom toast. The drawing shows the message resting at the foot of the screen with an action beside it."
+    }
+  ]
+}

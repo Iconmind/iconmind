@@ -1,0 +1,24 @@
+{
+  "slug": "metric-label",
+  "sourceHash": "76c6fadff638cbb9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Metric label icon for chart series names",
+  "description": "Metric label icon: the key-value tag that names one series. It appears next to legend entries and axis controls in chart settings.",
+  "overview": "A metric label is the key-value pair that names one series, so a chart can tell its lines apart and a query can pick the right one. In a product it shows up wherever people choose or read series: legend rows, axis settings and query builders. Developers also call it a label set, a series label or a dimension.",
+  "useCases": [
+    "Legend rows in an analytics dashboard, naming each plotted series",
+    "The series picker in a chart settings panel",
+    "Axis label fields in a query builder for metrics"
+  ],
+  "faqs": [
+    {
+      "q": "What does a metric label mean on a chart?",
+      "a": "It is the key-value tag attached to a series that names it, so the chart and its legend can distinguish one series from another."
+    },
+    {
+      "q": "Is a metric label the same as a dimension?",
+      "a": "People often search for it as a dimension or a label set. All three refer to the key-value tag that identifies one series in a metric chart."
+    }
+  ]
+}

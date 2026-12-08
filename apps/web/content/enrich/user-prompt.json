@@ -1,0 +1,24 @@
+{
+  "slug": "user-prompt",
+  "sourceHash": "1151ea80b6cac2f7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User prompt icon for the human turn in a chat",
+  "description": "The user prompt icon marks the human turn in a conversation: the question or instruction a person typed before the model replies.",
+  "overview": "A user prompt is the human turn in a conversation with a model: the question, instruction or message a person actually typed. In a product it marks who started the exchange, so a transcript reads as a back and forth rather than one block of text. It appears wherever messages are listed or attributed, and in logs where a team reviews what was asked.",
+  "useCases": [
+    "The speaker label beside each message in a chat transcript",
+    "A conversation history list that separates the human turn from the reply",
+    "The input field placeholder on a chat screen before a message is sent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the user prompt icon mean in a chat?",
+      "a": "It marks the human turn: the message a person typed and sent, as opposed to the model's reply. It is used to attribute a message to the person who asked."
+    },
+    {
+      "q": "Is a user prompt the same as a question?",
+      "a": "Not always. A prompt can be a question, an instruction or a longer message. The icon covers the whole human turn, which is why it is also searched as user message or human turn."
+    }
+  ]
+}

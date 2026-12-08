@@ -1,0 +1,24 @@
+{
+  "slug": "incident-open",
+  "sourceHash": "f4cb8629f7c261b7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Open incident icon for new incident",
+  "description": "Declare a new incident from an alert or status screen with the open incident icon, which marks an incident that has been raised.",
+  "overview": "Declaring an incident is the moment an alert becomes a tracked event with an owner and a number. Teams building incident tooling use the open incident icon on the control that raises that record, and on any list or dashboard where a newly declared incident is shown.",
+  "useCases": [
+    "The declare incident button on an alert detail screen",
+    "A new incident row at the top of the incident list",
+    "The status banner shown after an incident is raised"
+  ],
+  "faqs": [
+    {
+      "q": "What does the open incident icon mean?",
+      "a": "It shows an incident that has been declared and given a number. The plus marks the act of raising a new incident, so the icon fits controls that open one."
+    },
+    {
+      "q": "Where should the open incident icon go in an interface?",
+      "a": "Put it on the control that declares an incident, on the row of a newly raised incident in a list, or beside the status shown once an incident is open."
+    }
+  ]
+}

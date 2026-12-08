@@ -1,0 +1,24 @@
+{
+  "slug": "frozen-layer",
+  "sourceHash": "a0bf8a0ad1fdacf8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Frozen layer icon for fixed weights",
+  "description": "Fixed weights during transfer learning: the frozen layer icon marks the parts of a model that training leaves untouched.",
+  "overview": "When you fine-tune a model, some layers keep their weights fixed while the rest continue to learn. A frozen layer icon marks those locked weights in training configuration screens, so a developer can see at a glance which parts of the model will change and which will not. It also appears in model summaries and layer lists where no grad settings are recorded.",
+  "useCases": [
+    "The layer list in a fine-tuning setup screen, marking entries whose weights stay fixed",
+    "A training run summary showing which blocks were excluded from gradient updates",
+    "The freeze toggle beside a layer in a model configuration panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does a frozen layer icon mean?",
+      "a": "It marks a layer whose weights stay fixed during transfer learning, so training does not change them. It is the visual counterpart of a no grad setting on that layer."
+    },
+    {
+      "q": "Where should the frozen layer icon appear in a training interface?",
+      "a": "Put it next to layer entries in configuration and summary screens, wherever someone needs to tell which parts of a model are locked and which continue to update."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-resource",
+  "sourceHash": "a9ab06696067b53f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP resource icon for server-provided data",
+  "description": "An MCP resource icon marks a file, record or piece of data a server offers to a model, used in client panels that list provided data.",
+  "overview": "In MCP, a resource is a file, record or piece of data that a server offers to a model, usually addressed by a URI and read rather than called. Product teams use the symbol in client interfaces that list what a server provides, so people can see which data is available before a model reads it.",
+  "useCases": [
+    "The resource list in an MCP client showing files and records a server offers",
+    "A server detail panel where each provided data entry is listed with its URI",
+    "The attachment row in a chat client that shows data a model can read"
+  ],
+  "faqs": [
+    {
+      "q": "What does an MCP resource represent?",
+      "a": "It represents a file, record or piece of data that a server offers to a model. Resources are the provided data side of a server, distinct from actions a model calls."
+    },
+    {
+      "q": "When should a client show this icon next to an item?",
+      "a": "Use it wherever a client lists data a server provides, such as a resource list or a server detail panel, so users can tell provided data apart from other entries."
+    }
+  ]
+}

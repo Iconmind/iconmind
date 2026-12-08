@@ -1,0 +1,24 @@
+{
+  "slug": "target-leak",
+  "sourceHash": "7679539b35ad930e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Target leak icon for training data leakage",
+  "description": "The target leak icon flags label leakage in a training set. It marks the warning in data quality checks.",
+  "overview": "Target leakage means the answer key ended up in the training set, so the model learns to cheat rather than to generalise. For anyone building a data pipeline, it is a quality failure to catch before a model ships. The icon marks that warning in data quality reports, pipeline checks and model review screens, and it is also searched as label-leak.",
+  "useCases": [
+    "The warning row in a data quality report that lists features flagged as label leaks",
+    "A pipeline check step that blocks a training run when the target column reaches the feature set",
+    "The review panel where a model's suspiciously high score is traced back to target leakage"
+  ],
+  "faqs": [
+    {
+      "q": "What does target leakage mean?",
+      "a": "Target leakage means the answer key fell into the training set. The model learns from information it would not have when making real predictions, so it cheats and its reported score does not hold up."
+    },
+    {
+      "q": "When should I show the target leak icon in an interface?",
+      "a": "Show it wherever a data quality check finds the target column or a proxy for it inside the training features, such as a flagged row in a report or a blocked training run."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "synthesise",
+  "sourceHash": "a4c295ca7f41bf38",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Synthesise icon for multi-source write-ups",
+  "description": "Synthesise icon: the point in an agent run where many sources become one written answer. It labels summary panels and report steps.",
+  "overview": "Synthesise covers the step where an agent takes many sources and distils them into a single written answer. For anyone building agent tools, it labels the moment output stops being a list of inputs and becomes one readable result. It shows up in run timelines, summary panels and report views where the combined answer is displayed.",
+  "useCases": [
+    "The final step of an agent run timeline, where collected sources are written up as one answer",
+    "A summary panel in a research assistant that shows the combined result of several documents",
+    "The report view of a multi-source workflow, labelled to show the answer was distilled, not copied"
+  ],
+  "faqs": [
+    {
+      "q": "What does the synthesise icon mean in an agent interface?",
+      "a": "It marks the step where many sources are distilled and written up into one answer, so users can tell combined output apart from raw collected inputs."
+    },
+    {
+      "q": "When should I use the synthesise icon instead of a plain summary icon?",
+      "a": "Use it where several sources are combined into a single written answer, such as the write-up step of a research or agent run, rather than for a summary of one document."
+    }
+  ]
+}

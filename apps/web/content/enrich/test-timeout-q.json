@@ -1,0 +1,24 @@
+{
+  "slug": "test-timeout-q",
+  "sourceHash": "6eb8d127af3b9a9e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test timeout icon for timed out runs",
+  "description": "The test timeout icon stands for a test stopped for taking too long, used on run cards and test results.",
+  "overview": "A test timeout means a run was stopped because it took longer than its time limit allows. For anyone building a testing product, the state needs a symbol that reads at a glance on a run card, so people can tell a timed out test from a failed one. It shows up wherever run status is listed: run cards, test result rows and build summaries.",
+  "useCases": [
+    "The status badge on a run card for a test that hit its time limit",
+    "The result row in a test list where a run was stopped for taking too long",
+    "The summary panel of a build that reports a timed out test"
+  ],
+  "faqs": [
+    {
+      "q": "What does a test timeout mean?",
+      "a": "It means the test was stopped because it took too long. The run did not finish within its time limit, so the interface marks it as timed out rather than passed or failed."
+    },
+    {
+      "q": "Where should the test timeout icon appear in a test interface?",
+      "a": "Put it where run status is shown, such as a run card, a test result row or a build summary, so a timed out run is easy to pick out from the other results."
+    }
+  ]
+}

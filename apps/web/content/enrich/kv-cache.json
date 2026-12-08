@@ -1,0 +1,24 @@
+{
+  "slug": "kv-cache",
+  "sourceHash": "ff11201b7e1728e3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "KV cache icon for key value cache reuse",
+  "description": "The KV cache icon marks stored attention keys and values reused for speed. It appears where inference and prefill are configured.",
+  "overview": "A KV cache holds the attention keys and values a model has already computed, so generation reuses them instead of recalculating the same work for every new token. In a product it marks the settings and readouts tied to prefill and inference speed, and it helps teams see what is being kept in memory between steps.",
+  "useCases": [
+    "The prefill settings panel of an inference dashboard",
+    "A memory readout showing cached attention keys and values",
+    "The speed section of a model serving configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the KV cache icon represent?",
+      "a": "It represents the attention keys and values a model has already worked out and keeps, so later steps reuse them for speed instead of computing them again."
+    },
+    {
+      "q": "Where does a KV cache appear in an interface?",
+      "a": "It shows up around prefill and inference settings, memory readouts and serving configuration screens, where teams track what is stored between generation steps."
+    }
+  ]
+}

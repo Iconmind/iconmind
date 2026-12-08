@@ -1,0 +1,24 @@
+{
+  "slug": "rate-window",
+  "sourceHash": "2031bbc1fe8d1b80",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rate window icon for event count limits",
+  "description": "A rate window icon marks the frame of time that caps how many events pass, used in trigger settings and throttling rules.",
+  "overview": "A rate window sets how many events fit inside a frame of time, so a trigger or rule fires only within that count. In a product it appears wherever someone configures throttling: trigger settings, alert rules and automation steps that need a cap on volume. Teams also search for it as a sliding rate limit when the window moves with each event rather than resetting on a fixed schedule.",
+  "useCases": [
+    "The trigger settings panel where an automation caps events per window",
+    "A throttling rule row in an alerting dashboard showing the count limit",
+    "The step editor for a sliding rate limit on incoming events"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rate window mean in an automation trigger?",
+      "a": "It is the frame of time that caps how many events can pass, so a trigger fires only when the count stays within that limit."
+    },
+    {
+      "q": "Is a rate window the same as a sliding rate limit?",
+      "a": "A sliding rate limit is one form of rate window, where the frame moves with each event instead of resetting on a fixed schedule."
+    }
+  ]
+}

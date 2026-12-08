@@ -1,0 +1,24 @@
+{
+  "slug": "run-goal",
+  "sourceHash": "a81aa3f2b6c989a8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Run goal icon for a test target",
+  "description": "The run goal icon marks the target a test run or job is working toward, shown in run summaries and job setup screens.",
+  "overview": "A run goal is the outcome a test run or job is measured against, so teams can tell at a glance what a run was meant to achieve. It appears in run summaries, job setup screens and status views where the target is set or checked. Searchers also look for it as a job objective.",
+  "useCases": [
+    "The target field on a test run setup form",
+    "Run summary panel showing the goal a run was measured against",
+    "Job status view where the objective is compared with the result"
+  ],
+  "faqs": [
+    {
+      "q": "What does a run goal mean in a testing tool?",
+      "a": "It is the target a test run or job is working toward, such as the outcome the run is measured against. The icon marks where that target is set or shown."
+    },
+    {
+      "q": "When should I use the run goal icon instead of a plain target icon?",
+      "a": "Use it where the target belongs to a specific run or job, as in run summaries and job setup screens, so the goal reads as part of that run rather than a general target."
+    }
+  ]
+}

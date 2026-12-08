@@ -1,0 +1,24 @@
+{
+  "slug": "review",
+  "sourceHash": "3a81a57028f07ff1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Review icon for pull request approval",
+  "description": "Review icon stands for a second look at a change before it merges. Use it on pull request screens to mark approval and sign-off.",
+  "overview": "Review covers the moment a change gets another pair of eyes before it lands in the main branch. In a version-control product it shows up on pull request screens, approval controls and status labels, so a teammate can see at a glance that a change has been checked.",
+  "useCases": [
+    "The approve button on a pull request detail page",
+    "A status label showing a change has been reviewed",
+    "The sign-off step in a merge checklist before a branch lands"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Review icon mean in a pull request?",
+      "a": "It marks a second look at a change before it lands in the main branch. Teams use it on approval controls and status labels to show that a teammate has checked the work."
+    },
+    {
+      "q": "When should I use the Review icon instead of a checkmark?",
+      "a": "Use it where the action is asking someone for another look at a change. A checkmark reports that a step is done, while Review names the review step itself on pull request screens."
+    }
+  ]
+}

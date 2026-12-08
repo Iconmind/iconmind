@@ -1,0 +1,24 @@
+{
+  "slug": "trace",
+  "sourceHash": "5cd9f724a859855a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Trace icon for distributed request timelines",
+  "description": "Trace icon: one request followed through every service it touched. Appears in observability views for span timelines and latency.",
+  "overview": "A trace represents a single request as it moves through multiple services, with each span marking a segment of work. For product teams, it is the unit that makes latency and failure points visible across service boundaries. The trace icon appears in observability dashboards, trace lists and span detail views, and is often searched as distributed tracing or waterfall.",
+  "useCases": [
+    "The trace list in an observability dashboard, showing recent requests and their durations",
+    "The span waterfall view on a trace detail page, where each service segment is timed",
+    "The latency breakdown panel that groups spans by service and operation"
+  ],
+  "faqs": [
+    {
+      "q": "What does a trace icon represent in observability tools?",
+      "a": "It represents a single request followed through every service it touched, with each span showing a segment of work. The icon marks trace lists, span waterfalls and latency breakdowns."
+    },
+    {
+      "q": "When should I use the trace icon instead of a span icon?",
+      "a": "Use the trace icon for the whole request across services, and a span icon for one segment within it. Trace views show the full path and timing; span views show a single operation."
+    }
+  ]
+}

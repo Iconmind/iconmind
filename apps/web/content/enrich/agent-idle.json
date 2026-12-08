@@ -1,0 +1,24 @@
+{
+  "slug": "agent-idle",
+  "sourceHash": "61acaf8e396458bc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent idle icon for waiting and standby states",
+  "description": "The agent idle icon marks a ready agent with nothing to do right now, shown in status columns and agent lists.",
+  "overview": "An agent idle state tells the people running a product that an agent is ready and available but has no work at the moment. It is different from offline or failed, so the label needs to read as quiet rather than broken. You will see it in agent status columns, monitoring dashboards and queue views where standby capacity matters.",
+  "useCases": [
+    "Status badge on an agent row in the agents list",
+    "Empty queue panel showing standby agents ready to pick up work",
+    "Filter option for agents currently in the idle state"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent idle icon mean?",
+      "a": "It marks an agent that is ready and waiting, with nothing to do right now. It signals standby capacity rather than an error or an offline agent."
+    },
+    {
+      "q": "When should I show the agent idle icon instead of an offline state?",
+      "a": "Show it when the agent is available and can take work but has none at the moment. Reserve offline or failed states for agents that cannot respond."
+    }
+  ]
+}

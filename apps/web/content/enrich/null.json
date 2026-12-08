@@ -1,0 +1,24 @@
+{
+  "slug": "null",
+  "sourceHash": "a301d955d22af8ae",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Null icon for empty or missing values",
+  "description": "A null icon marks a field where no value was recorded, shown in table cells and detail views that would otherwise look blank.",
+  "overview": "Null means a field holds no value at all, which is different from a value that happens to be zero or blank text. Products show it in tables, record detail panels and data quality reports so people can tell a missing entry from an empty string. It is also searched as missing value, and it belongs anywhere a dataset is reviewed for gaps.",
+  "useCases": [
+    "Cells in a data table where a record has no value for that column",
+    "The field list on a record detail page that shows which entries were never filled",
+    "A data quality report flagging rows with missing values before export"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between null and an empty string?",
+      "a": "Null means no value was recorded for the field at all. An empty string is a value that exists but contains no characters, so the two are shown differently in tables and record views."
+    },
+    {
+      "q": "Where should a null icon appear in a data table?",
+      "a": "In the cell itself, in place of a blank, so a reader can tell that the field has no value rather than that the table failed to load it."
+    }
+  ]
+}

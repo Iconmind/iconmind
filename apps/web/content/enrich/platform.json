@@ -1,0 +1,24 @@
+{
+  "slug": "platform",
+  "sourceHash": "3b7b4c594d3ce492",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Platform icon for station edge and rail",
+  "description": "The platform icon marks the station edge and the rail beyond it, and it appears on transit maps, boarding screens and route diagrams.",
+  "overview": "For anyone building a transit product, the platform icon gives a station edge a fixed mark that reads the same on a map, a timetable and a boarding screen. It shows up wherever a rider needs to know which side of the track to stand on, or which platform a service leaves from. Teams also search for it as a station platform symbol when labelling stops on a route diagram.",
+  "useCases": [
+    "The platform label on a station detail page in a journey planner",
+    "A boarding screen showing which side of the track a train departs from",
+    "Stop markers along a route diagram in a transit map"
+  ],
+  "faqs": [
+    {
+      "q": "What does the platform icon represent?",
+      "a": "It stands for the platform edge at a station, with its line and the rail beyond, so it reads as the place where riders wait beside the track."
+    },
+    {
+      "q": "Where should a platform icon go in a transit interface?",
+      "a": "Put it where a rider needs to find the platform: station detail pages, boarding screens and stop markers on a route diagram."
+    }
+  ]
+}

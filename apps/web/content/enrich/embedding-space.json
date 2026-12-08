@@ -1,0 +1,24 @@
+{
+  "slug": "embedding-space",
+  "sourceHash": "1f3615843343f282",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Embedding space icon for latent vector maps",
+  "description": "Embedding space icon: a latent space where vectors live as points, shown in projection views and vector search interfaces.",
+  "overview": "An embedding space is the latent space where vectors live as points, so a product that stores or searches embeddings needs a way to show that space on screen. The icon marks views where those points are plotted, compared or projected, and it also labels the space itself in documentation and model inspection tools.",
+  "useCases": [
+    "The scatter plot panel of a model inspection view that plots embeddings as points",
+    "A similarity search results page that shows where a query lands in the latent space",
+    "The projection settings control that switches how points are laid out on screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the embedding space icon represent?",
+      "a": "It represents the latent space where vectors live as points, the space that embeddings are placed in when a model maps text, images or other data to vectors."
+    },
+    {
+      "q": "Where does an embedding space icon belong in an interface?",
+      "a": "It fits views that plot or compare vectors, such as a scatter plot of points in a model inspection panel, a similarity search results page or a projection settings control."
+    }
+  ]
+}

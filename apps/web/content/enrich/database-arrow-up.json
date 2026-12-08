@@ -1,0 +1,24 @@
+{
+  "slug": "database-arrow-up",
+  "sourceHash": "766ce699d894db5a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Database arrow up icon for export and push",
+  "description": "Use the database arrow up icon for export and upload actions that push stored records out of a database.",
+  "overview": "For anyone building a data tool, the database arrow up icon signals movement out of the store: an export, a push or an upload of records. It appears wherever a user sends data from a database to a file, another system or an external destination. Teams looking to export database content often meet it on the button or menu item that starts the job.",
+  "useCases": [
+    "The export button on a database admin panel that writes a table out to a file",
+    "The push data action in a sync settings screen that sends records to another system",
+    "The upload records step of an import and export wizard in a data tool"
+  ],
+  "faqs": [
+    {
+      "q": "What does the database arrow up icon mean?",
+      "a": "It shows a database with an arrow pointing up, standing for export from the store: pushing data out, such as an export, a push or an upload of records."
+    },
+    {
+      "q": "When should I use the database arrow up icon instead of a plain database icon?",
+      "a": "Use it when the control moves data out of the database, for example an export or upload button. A plain database icon suits a label or a section that only names the store."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "scorecard",
+  "sourceHash": "a1d536a9aec29219",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scorecard icon for graded results",
+  "description": "A scorecard icon marks the graded summary of how each thing did, used on analytics screens and report views.",
+  "overview": "A scorecard condenses how each thing did into one graded summary, so a reader can see the outcome without opening every underlying record. In a product it appears wherever results are reported: analytics dashboards, report views and check panels that mark each item as passed or graded. People also search for it as a report card when they want the summary view rather than the raw data.",
+  "useCases": [
+    "The results summary panel at the top of an analytics dashboard",
+    "A report card view that grades each check in a release review",
+    "The graded summary row in a weekly performance report"
+  ],
+  "faqs": [
+    {
+      "q": "What does a scorecard icon mean in a dashboard?",
+      "a": "It marks a graded summary of results, a single card that shows how each thing did rather than the individual records behind it."
+    },
+    {
+      "q": "Where should a scorecard icon be placed in an interface?",
+      "a": "Put it on the control or heading that opens the graded summary, such as a results panel, a report card view or a check summary."
+    }
+  ]
+}

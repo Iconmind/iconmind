@@ -1,0 +1,24 @@
+{
+  "slug": "bind-mount",
+  "sourceHash": "00ba38a0318099aa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bind mount icon for host directory mapping",
+  "description": "The bind mount icon marks a host directory shown into a container as is, used in volume and mount configuration.",
+  "overview": "A bind mount maps a directory on the host machine directly into a container, so edits on either side show up on the other. For anyone building container tooling, the concept belongs in volume and mount configuration, where a host folder is paired with a path inside the container. Use it wherever users set up or review that mapping.",
+  "useCases": [
+    "The volume section of a container create form, next to the host folder and container path fields",
+    "A mount path row in a compose file editor, showing which host directory is mapped",
+    "The storage tab of a running container, listing active bind mounts"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bind mount do?",
+      "a": "It shows a directory from the host into the container as is, so the container reads and writes the same files that exist on the host at that path."
+    },
+    {
+      "q": "When should I use the bind mount icon instead of a volume icon?",
+      "a": "Use it when the interface maps a specific host directory into a container, such as a mount path field, rather than showing managed storage."
+    }
+  ]
+}

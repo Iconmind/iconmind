@@ -1,0 +1,24 @@
+{
+  "slug": "milestone-filter",
+  "sourceHash": "b7e96da1a7799708",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Milestone filter icon for reached milestones",
+  "description": "Narrowing a user list to those who reached a milestone is what the milestone filter icon marks in analytics segment controls.",
+  "overview": "For a product team, a milestone filter narrows a user list to the people who reached a given milestone, so a report or segment reflects that group alone. It shows up in analytics segment builders, report filter rows and audience pickers where a milestone is chosen as the condition. Teams also search for it as segment by milestone when setting up that condition.",
+  "useCases": [
+    "The condition row of an analytics segment builder where a milestone is chosen",
+    "A report filter panel narrowing a user list to those who reached a milestone",
+    "The audience picker in a lifecycle campaign aimed at users past a milestone"
+  ],
+  "faqs": [
+    {
+      "q": "What does the milestone filter icon mean?",
+      "a": "It represents filtering a user list down to the people who reached a particular milestone, as used in analytics segments and report filters."
+    },
+    {
+      "q": "Where does a milestone filter appear in a product?",
+      "a": "In segment builders, report filter rows and audience pickers, wherever a milestone is set as the condition that decides which users are included."
+    }
+  ]
+}

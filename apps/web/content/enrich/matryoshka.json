@@ -1,0 +1,24 @@
+{
+  "slug": "matryoshka",
+  "sourceHash": "881beb4908671252",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Matryoshka icon for nested vector dimensions",
+  "description": "A Matryoshka icon marks nested embeddings: one vector inside another, ready to truncate to fewer dimensions.",
+  "overview": "Matryoshka embeddings keep a usable vector at several sizes, so a team can shorten dimensions and save storage without a separate model. In a product this shows up wherever index size, retrieval cost or embedding configuration is set, and it helps people see that a truncated vector is still a valid one.",
+  "useCases": [
+    "The dimension setting on an embedding model configuration page",
+    "A storage estimate panel comparing full and truncated vector sizes",
+    "The index rebuild step where a shorter vector is chosen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a Matryoshka embedding mean?",
+      "a": "It is an embedding trained so that its first dimensions carry the most signal, letting you truncate to a shorter vector and still get useful search results."
+    },
+    {
+      "q": "When would I truncate vector dimensions?",
+      "a": "When index size or query cost matters, you can cut a nested vector to fewer dimensions instead of running a second embedding model."
+    }
+  ]
+}

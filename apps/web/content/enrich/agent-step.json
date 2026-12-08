@@ -1,0 +1,24 @@
+{
+  "slug": "agent-step",
+  "sourceHash": "5064418286f5820a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent step icon for single step execution",
+  "description": "Advancing an agent by one step is what the agent step icon marks, used on run controls and step-through views.",
+  "overview": "Agent step covers the moment a person moves an agent forward by exactly one step instead of letting it run to completion. In a product it shows up on run controls, step-through debuggers and trace views where each action is checked before the next begins. People also search for it as next action when they want that single advance control.",
+  "useCases": [
+    "The step button on an agent run control that advances execution by one action",
+    "A step-through debugger panel that pauses an agent after each action",
+    "The next action control in an agent trace view during a manual review"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent step icon mean?",
+      "a": "It shows an agent with a chevron ahead of it, meaning advance an agent by a single step. It marks controls that move execution forward one action at a time."
+    },
+    {
+      "q": "Where should a step agent control appear?",
+      "a": "Place it where a person advances an agent by one step: on run controls, in a step-through debugger, or beside a trace view where each action is reviewed before the next."
+    }
+  ]
+}

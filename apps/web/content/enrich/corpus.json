@@ -1,0 +1,24 @@
+{
+  "slug": "corpus",
+  "sourceHash": "8739c656515dbc15",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Corpus icon for a document set",
+  "description": "The corpus icon stands for the whole body of documents a system has read and can draw on, shown in search and knowledge screens.",
+  "overview": "A corpus is the whole body of documents a system has read and can draw on when it answers a question or runs a search. Teams building retrieval and knowledge products use the corpus icon wherever they show what the system has indexed, how much it holds, or which collection a query runs against. It also fits anywhere a document set is managed, such as an archive or library view.",
+  "useCases": [
+    "The sources panel of a RAG search tool, listing the documents the system has indexed",
+    "A knowledge base settings screen showing which document set a query runs against",
+    "The empty state of an archive view before any documents have been added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a corpus icon represent?",
+      "a": "It represents a corpus: the whole body of documents a system has read and can draw on. The icon marks the collected document set rather than a single file."
+    },
+    {
+      "q": "Where should the corpus icon appear in a knowledge product?",
+      "a": "Use it wherever the full document set is shown or managed, such as a sources list, an index summary, or the header of an archive view."
+    }
+  ]
+}

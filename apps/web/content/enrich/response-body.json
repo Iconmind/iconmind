@@ -1,0 +1,24 @@
+{
+  "slug": "response-body",
+  "sourceHash": "44bbaf5959dce4e3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Response body icon for API payload output",
+  "description": "The response body icon marks the payload an API call returns, shown wherever a client reads data back from a request.",
+  "overview": "A response body is the payload a server sends back after a request, and it is the part a client parses to get its result. Teams building or testing an API use this concept to separate the returned data from status codes and headers. It appears in request builders, API documentation and log viewers, where the returned payload is shown on its own.",
+  "useCases": [
+    "The response panel of an API client, beside the status code and headers",
+    "A documentation page showing the payload a successful request returns",
+    "The result view of a webhook log, where the returned data is inspected"
+  ],
+  "faqs": [
+    {
+      "q": "What does a response body contain?",
+      "a": "It is the payload an answer brings back to the client, the data returned after a request completes, kept apart from the status code and headers that describe the response."
+    },
+    {
+      "q": "Where should a response body icon appear in an API tool?",
+      "a": "Place it on the tab or panel that shows returned data, such as the response section of a request builder or the result view of a log, so the payload is distinct from metadata."
+    }
+  ]
+}

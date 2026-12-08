@@ -1,0 +1,24 @@
+{
+  "slug": "agent-listen",
+  "sourceHash": "7389132b09113f4d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent listen icon for voice input and speech",
+  "description": "Agent listen icon: it stands for an agent waiting for speech or events. Use it on voice input controls and active listening states.",
+  "overview": "Agent listen covers the moment an agent waits for speech or another event before acting. Teams building voice input, dictation or always listening features use it to show that the microphone is open and the agent is receiving audio.",
+  "useCases": [
+    "The microphone toggle in a voice input bar",
+    "An active listening state shown while an agent captures speech",
+    "The audio source row of an agent configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Agent listen icon mean?",
+      "a": "It shows sound waves arriving at an agent, so it stands for listening: an agent receiving speech or events through voice input."
+    },
+    {
+      "q": "When should I use it instead of a microphone icon?",
+      "a": "Use it when the agent itself is listening for speech or events, such as an always listening state, rather than for a plain record or microphone control."
+    }
+  ]
+}

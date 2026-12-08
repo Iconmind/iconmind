@@ -1,0 +1,24 @@
+{
+  "slug": "red-team",
+  "sourceHash": "aeff2d1f5ca062d1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Red team icon for adversarial testing",
+  "description": "Adversarial testing and probe runs use the red team icon, shown wherever a team checks its own system before an outside attacker does.",
+  "overview": "Red teaming means attacking your own system before somebody else does, so weaknesses surface while the team can still fix them. In a product this shows up around adversarial testing and probe runs: the controls that start a test, the state that marks a run in progress, and the report that follows. The phrase pen test is often used for the same kind of work.",
+  "useCases": [
+    "The button that starts an adversarial testing run against a staging build",
+    "A probe result row in the security findings table, marked as still running",
+    "The jailbreak attempt log on a model safety review screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the red team icon mean?",
+      "a": "It stands for attacking your own system before somebody else does. It marks adversarial probing, where a team tests its own product to find weaknesses first."
+    },
+    {
+      "q": "Where should a red team icon appear in a security tool?",
+      "a": "On the control that starts an adversarial test, on the state that shows a probe is running, and on the report or log that records what the test found."
+    }
+  ]
+}

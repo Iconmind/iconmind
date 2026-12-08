@@ -1,0 +1,24 @@
+{
+  "slug": "human-loop",
+  "sourceHash": "f8214a8a66c07166",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Human in the loop icon for approval gates",
+  "description": "Human in the loop icon stands for a person checking automated output before it moves on. It marks approval gates in workflow builders.",
+  "overview": "Human in the loop describes a checkpoint where an automated process pauses and a person reviews the result before it continues. Teams building workflow tools use it to show where oversight sits, so users know which steps wait on a person and which run on their own. It often appears beside approval gates and review queues.",
+  "useCases": [
+    "The approval gate on a workflow builder canvas where a run waits for a reviewer",
+    "A review queue screen listing automated outputs that need a person to sign off",
+    "The oversight settings panel where an admin chooses which steps require human review"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Human in the loop icon mean?",
+      "a": "It shows a person inside a cycle, meaning a step where someone reviews work before an automated process continues. Use it wherever a run pauses for human approval or oversight."
+    },
+    {
+      "q": "Where should a human review icon appear in a workflow tool?",
+      "a": "Place it on the approval gate itself, in the review queue, and in any list of runs waiting on a person. Keeping it on those spots makes clear where oversight happens."
+    }
+  ]
+}

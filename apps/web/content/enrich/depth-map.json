@@ -1,0 +1,24 @@
+{
+  "slug": "depth-map",
+  "sourceHash": "30001930a20cd2c3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Depth map icon for depth estimation output",
+  "description": "Depth estimation results appear next to the depth map icon, showing how far each part of a scene is from the camera.",
+  "overview": "A depth map records how far each pixel in an image sits from the camera, so a flat photo gains a sense of distance. Teams building multimodal or 3D products use it to pass scene geometry between models and viewers. It shows up wherever depth estimation runs, from import panels to result viewers, and the phrase monocular depth often labels the single-image case.",
+  "useCases": [
+    "The result panel of a monocular depth estimation run, beside the generated map",
+    "A layer list in a 3D scene editor where the imported depth map is toggled on or off",
+    "The input step of a depth-aware image tool, next to the photo being analysed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a depth map icon represent in an interface?",
+      "a": "It marks output or settings that describe how far each pixel in an image sits from the camera, the result of a depth estimation step rather than the photo itself."
+    },
+    {
+      "q": "When should I use the depth map icon instead of a plain image icon?",
+      "a": "Use it where the data is distance per pixel, such as depth estimation results or 3D scene layers. A plain image icon fits ordinary photos and does not carry that meaning."
+    }
+  ]
+}

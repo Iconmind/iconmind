@@ -1,0 +1,24 @@
+{
+  "slug": "spend-cap",
+  "sourceHash": "c38299776697bae0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Spend cap icon for agent budget limits",
+  "description": "The spend cap icon stands for a hard ceiling on budget, used on cost control and agent budget settings.",
+  "overview": "A spend cap is the point where spending stops, a hard ceiling rather than a soft warning. For anyone building an agent or an automated workflow, it is the control that keeps a run from going past its budget. It shows up in budget settings, cost dashboards and alert states where a limit has been reached.",
+  "useCases": [
+    "The budget limit field in an agent's cost settings",
+    "A cost dashboard row showing the ceiling reached",
+    "The confirmation step before a run is stopped at its spend cap"
+  ],
+  "faqs": [
+    {
+      "q": "What does a spend cap icon mean?",
+      "a": "It stands for a hard ceiling on budget: the money stops at that point. It is used wherever a limit on spending is set or shown."
+    },
+    {
+      "q": "Where should a spend cap icon appear in a product?",
+      "a": "On budget settings for an agent, on cost dashboards near the limit, and in any state that reports the ceiling has been reached."
+    }
+  ]
+}

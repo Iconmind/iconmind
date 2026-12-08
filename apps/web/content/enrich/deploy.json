@@ -1,0 +1,24 @@
+{
+  "slug": "deploy",
+  "sourceHash": "5cc34baf24a02ad2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Deploy icon for shipping a build to production",
+  "description": "The deploy icon marks the step that ships a build to where people use it, and it appears on release controls and pipeline stages.",
+  "overview": "Deploy covers the moment a build leaves the pipeline and goes to the place where people actually use it. In a product it shows up on release controls, pipeline stages and rollout status views, so a team can see what has shipped and what is still waiting. Searches for release and rollout often land here, since the same step carries all three names.",
+  "useCases": [
+    "The final stage of a CI/CD pipeline view, next to the button that ships the build",
+    "A release checklist row marking the step that publishes to production",
+    "The rollout status panel on a dashboard, showing which environments have the new build"
+  ],
+  "faqs": [
+    {
+      "q": "Does the deploy icon mean the same as release or publish?",
+      "a": "Yes, it is used for the same step: shipping a build to the place where people use it. Ship, release, publish and rollout are all searches that lead to this icon."
+    },
+    {
+      "q": "Where should the deploy icon go in a CI/CD interface?",
+      "a": "Put it on the stage or control that ships a build, and on status views that show what has reached production. It marks the step itself, not the build or the environment."
+    }
+  ]
+}

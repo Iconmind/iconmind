@@ -1,0 +1,24 @@
+{
+  "slug": "dimension-table",
+  "sourceHash": "07ede1e54e3bd760",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dimension table icon for lookup attributes",
+  "description": "A dimension table icon marks the lookup of labels and attributes that describe a fact, used in schema diagrams and data model views.",
+  "overview": "In a warehouse model, a dimension table holds the labels and attributes that describe a fact, and nothing that happened. Diagrams use it to separate that lookup from the event tables it joins to, so readers can see which columns give a fact its context. It also appears in data catalogues and modelling tools where tables are grouped by role.",
+  "useCases": [
+    "The table cards in an entity relationship diagram for a star schema",
+    "A data catalogue entry that lists a table's lookup columns",
+    "The join step in a modelling tool where a fact table links to its labels"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dimension table icon represent in a data model?",
+      "a": "It represents the lookup of labels and attributes that describe a fact, kept apart from the tables that record what happened."
+    },
+    {
+      "q": "Where does the dimension table icon belong in a schema diagram?",
+      "a": "Next to the lookup tables that join to a fact table, so the diagram shows which columns supply context rather than events."
+    }
+  ]
+}

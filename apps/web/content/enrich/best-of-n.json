@@ -1,0 +1,24 @@
+{
+  "slug": "best-of-n",
+  "sourceHash": "5673cf17af984b55",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Best of N icon for sampling several candidates",
+  "description": "Best of N icon stands for generating several candidates and keeping one winner as the answer, used in evaluation and sampling panels.",
+  "overview": "Best of N describes a step where a model generates several candidate outputs and one is kept as the final answer, usually after scoring or comparison. In a product it appears wherever sampling and evaluation settings are configured, and in run logs that record which candidate was chosen. People also search for this step as rejection sampling or reranking samples.",
+  "useCases": [
+    "The sampling settings panel where the number of candidates is set before a run",
+    "A run results table that marks which candidate was kept as the answer",
+    "The evaluation report comparing scored candidates from one prompt"
+  ],
+  "faqs": [
+    {
+      "q": "What does Best of N mean in an AI product?",
+      "a": "It means the model generates several candidate outputs for the same prompt, and one of them is kept as the answer, often after scoring or comparison."
+    },
+    {
+      "q": "Where does the Best of N icon belong in an interface?",
+      "a": "It fits sampling settings, run results and evaluation reports, anywhere a developer sets how many candidates to generate or checks which one was kept."
+    }
+  ]
+}

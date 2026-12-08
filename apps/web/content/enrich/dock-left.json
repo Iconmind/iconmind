@@ -1,0 +1,24 @@
+{
+  "slug": "dock-left",
+  "sourceHash": "c66e4163ee03ac01",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dock left icon for left panel layouts",
+  "description": "The dock left icon stands for pinning a panel to the left edge of a window, used in layout controls and workspace settings.",
+  "overview": "Dock left covers the layout action of pinning a panel to the left edge of a window so it stays in place while the main content changes. Product teams use it wherever users arrange their own workspace, such as a side panel that holds navigation, layers or file details. Searchers also reach it as snap to left, which is the same action under a different name.",
+  "useCases": [
+    "The layout menu in a design editor, next to the option that pins the layers panel to the left",
+    "A workspace settings screen where a user chooses which side the navigation panel sits on",
+    "The toolbar button that moves a details pane to the left edge of a split view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dock left icon mean?",
+      "a": "It represents docking a view to the left edge of a window, so the panel stays fixed on that side instead of floating or sitting on the right."
+    },
+    {
+      "q": "When should I use dock left instead of a generic panel icon?",
+      "a": "Use it when the action is specifically about placing a panel on the left edge, such as in a layout menu or workspace setting. A generic panel icon does not say which side the panel moves to."
+    }
+  ]
+}

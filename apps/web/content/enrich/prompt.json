@@ -1,0 +1,24 @@
+{
+  "slug": "prompt",
+  "sourceHash": "7164396dc1766b2c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Prompt icon for model instructions and queries",
+  "description": "Where a model takes your instruction, the prompt icon marks the input field. It appears on screens for writing and editing queries.",
+  "overview": "A prompt is the instruction, question or input a person writes for a language model to answer. In a product, the prompt icon marks the places where that text is written, stored or sent, so users can tell an instruction apart from the model's reply. It also fits settings screens where a system prompt is set once and applied to every request.",
+  "useCases": [
+    "The text box where a user types a question before sending it to the model",
+    "A saved instruction list in a workspace, each entry marked with the prompt icon",
+    "The system prompt field in a project settings screen that applies to every request"
+  ],
+  "faqs": [
+    {
+      "q": "What does a prompt icon mean in an AI interface?",
+      "a": "It marks the instruction, question or input written for a language model to answer, separating what the user sends from what the model returns."
+    },
+    {
+      "q": "When should I use the prompt icon instead of a chat icon?",
+      "a": "Use it where the text itself is the subject, such as an input field, a saved instruction or a system prompt setting. A chat icon suits the conversation view."
+    }
+  ]
+}

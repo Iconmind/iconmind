@@ -1,0 +1,24 @@
+{
+  "slug": "locked-label",
+  "sourceHash": "f88d83f8ca616e60",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Locked label icon for admin-only tags",
+  "description": "The Locked label icon marks a tag that only administrators can change, used beside read-only label rows in settings.",
+  "overview": "A locked label is a tag that ordinary users can see but not rename or remove, so the interface has to say who controls it. Teams use it when labels carry policy or routing meaning that should stay stable. The icon appears next to the tag in list views and in the editor that manages it, and it often sits beside a short note naming the admin role.",
+  "useCases": [
+    "The label list in project settings, marking rows that only admins can rename",
+    "A tag chip on an issue or record where editing is disabled for the current user",
+    "The permissions section of a workspace admin panel, beside protected tag rules"
+  ],
+  "faqs": [
+    {
+      "q": "What does a locked label mean in an interface?",
+      "a": "It marks a label that regular users cannot edit. The tag stays visible and selectable, but renaming or removing it is limited to administrators."
+    },
+    {
+      "q": "When should I show a locked label icon instead of hiding the tag?",
+      "a": "Show it when people still need to read or apply the tag but should not change it. The icon explains why the edit controls are missing, which is clearer than hiding the tag."
+    }
+  ]
+}

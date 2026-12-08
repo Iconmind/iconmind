@@ -1,0 +1,24 @@
+{
+  "slug": "billing-address",
+  "sourceHash": "5725d941b53e95ea",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Billing address icon for card address fields",
+  "description": "Billing address icon stands for the card address fields at checkout, the address a payment card is registered to.",
+  "overview": "Billing address means the address a payment card is registered to, which a checkout collects so the card can be verified against it. Products show it as a labelled field group, often separate from the shipping address, and sometimes collapsed behind a checkbox when the two match. The icon marks that group and any saved card address a customer can review or change.",
+  "useCases": [
+    "The billing address section of a card payment form at checkout",
+    "A saved card details screen where the customer reviews the registered address",
+    "The invoice address block on an order confirmation page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the billing address icon mean?",
+      "a": "It stands for the address a payment card is registered to, the one a checkout collects to verify the card. It is not the shipping address, though the two are often the same."
+    },
+    {
+      "q": "Where should the billing address icon go on a checkout form?",
+      "a": "Place it beside the heading of the billing address field group, or next to a saved card address the customer can edit. Keeping it on the heading marks the whole group rather than one input."
+    }
+  ]
+}

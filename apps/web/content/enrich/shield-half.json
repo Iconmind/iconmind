@@ -1,0 +1,24 @@
+{
+  "slug": "shield-half",
+  "sourceHash": "37a6159fa136f5f3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shield half icon for partial protection states",
+  "description": "The shield half icon marks a state where only part of a policy or protection is in force, shown in status rows and policy summaries.",
+  "overview": "Partial protection means a policy covers some of what it should and leaves the rest open. Teams building security or admin screens use this symbol when a rule applies to part of a scope, so a reader can tell a half-enforced state from a fully enforced one at a glance. It appears in policy lists, resource status panels and audit views where mixed coverage has to be visible.",
+  "useCases": [
+    "The coverage column of a policy list, marking rules that apply to only some resources",
+    "A resource detail panel showing that a guardrail is partly enforced",
+    "The summary bar of an audit report listing items with mixed policy coverage"
+  ],
+  "faqs": [
+    {
+      "q": "What does a half shield mean in a security interface?",
+      "a": "It shows partial protection: a policy or guardrail is in force for part of a scope but not all of it, so the state is neither fully covered nor fully open."
+    },
+    {
+      "q": "When should I use the shield half icon instead of a full shield?",
+      "a": "Use it when coverage is split across resources or rules and the reader needs to see that only half of the policy applies. A full shield would suggest complete protection."
+    }
+  ]
+}

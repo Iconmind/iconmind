@@ -1,0 +1,24 @@
+{
+  "slug": "layout-dashboard",
+  "sourceHash": "82062dca92fd6a23",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Layout dashboard icon for widget grid screens",
+  "description": "A layout dashboard icon marks a screen where widgets of different sizes sit side by side, used for the overview page of an app.",
+  "overview": "A layout dashboard represents an overview screen where widgets of different sizes share one window, so a user can scan several panels at once. In a product it appears in navigation for the overview page, in settings for arranging the widget grid, and in menus that switch between layouts.",
+  "useCases": [
+    "The dashboard layout entry in an app's main navigation",
+    "A widget grid settings screen where tiles are resized and reordered",
+    "The overview page tab that returns from a detail view"
+  ],
+  "faqs": [
+    {
+      "q": "What does a layout dashboard icon mean?",
+      "a": "It stands for a screen split into unequal tiles, where widgets of different sizes sit side by side as an overview of several panels."
+    },
+    {
+      "q": "Where should the layout dashboard icon go in an interface?",
+      "a": "Put it in navigation or a tab for the overview page, and in settings for the widget grid, so people can tell it leads to the dashboard layout."
+    }
+  ]
+}

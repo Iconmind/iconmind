@@ -1,0 +1,24 @@
+{
+  "slug": "goal-missed",
+  "sourceHash": "eb2811e3f019dc2f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Goal missed icon for a target that failed",
+  "description": "The goal missed icon marks a target that was not reached, used in dashboards and reports where a metric falls short of its objective.",
+  "overview": "A goal missed marker tells a reader at a glance that a target was not reached, so a dashboard or report does not rely on colour or a number alone. It appears next to metric rows, objective lists and period summaries, where a team reviews results against what was set. People also search for it as target missed, which is the same idea applied to a single metric rather than a whole objective.",
+  "useCases": [
+    "The status column of a quarterly objectives list, beside each target that was not reached",
+    "A metric row on an analytics dashboard where the value falls short of its goal",
+    "The summary panel of a weekly performance report that counts missed targets"
+  ],
+  "faqs": [
+    {
+      "q": "What does the goal missed icon mean?",
+      "a": "It stands for a target that was not reached and has been marked as missed. The X beside the target shows the goal was checked and came up short, rather than still being in progress."
+    },
+    {
+      "q": "When should I show a goal missed icon instead of a warning icon?",
+      "a": "Use it when the subject is a target and its outcome, such as a metric below its goal or an objective that closed unmet. A warning icon suits a problem that needs attention; this one records a result."
+    }
+  ]
+}

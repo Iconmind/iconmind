@@ -1,0 +1,24 @@
+{
+  "slug": "edge-function",
+  "sourceHash": "31961670abd5d4cd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Edge function icon for serverless compute",
+  "description": "The edge function icon marks code that runs on a worker near the user, shown in serverless and cloud compute panels.",
+  "overview": "An edge function is code that runs on a worker near the user rather than in one central region. In a product it appears wherever teams deploy, inspect or route that compute, such as a deployment list or a region map. People also search for it as an edge worker, and the icon labels that entry point in a cloud console.",
+  "useCases": [
+    "The function list in a serverless platform, marking each worker deployed to the edge",
+    "A region map panel that shows where a request is handled near the user",
+    "The deploy step where a developer publishes code to an edge runtime"
+  ],
+  "faqs": [
+    {
+      "q": "What does the edge function icon represent?",
+      "a": "It represents code that runs out at the edge, on a worker near the user, rather than in a single central data centre."
+    },
+    {
+      "q": "Where should an edge function icon appear in a UI?",
+      "a": "Anywhere a team deploys, lists or inspects worker compute, such as a function list, a deploy step or a map of where requests are handled."
+    }
+  ]
+}

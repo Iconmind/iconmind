@@ -1,0 +1,24 @@
+{
+  "slug": "pilot-light",
+  "sourceHash": "505fdb9cc2a50b5a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pilot light icon for standby and DR tier",
+  "description": "Pilot light icon for a minimal standby region kept alive as a spark in DR tier diagrams and failover views.",
+  "overview": "A pilot light keeps a small piece of infrastructure running while the rest of the standby region sits off, ready to scale up when a failover happens. Teams use it to describe a disaster recovery tier that trades cost for recovery time, so the diagram shows what stays warm and what stays dark.",
+  "useCases": [
+    "The DR tier diagram showing which region stays on during normal operation",
+    "A failover status panel listing the standby region kept at minimal capacity",
+    "The architecture slide explaining recovery time against cost for a pilot light setup"
+  ],
+  "faqs": [
+    {
+      "q": "What does a pilot light mean in disaster recovery?",
+      "a": "It describes a standby setup where almost everything is off and only a small spark of infrastructure stays running, so the full environment can be brought up when needed."
+    },
+    {
+      "q": "When should I use the pilot light icon instead of a full standby icon?",
+      "a": "Use it when the diagram needs to show a minimal standby region rather than a complete duplicate of production, such as a DR tier that keeps only core services alive."
+    }
+  ]
+}

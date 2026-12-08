@@ -1,0 +1,24 @@
+{
+  "slug": "graphql-node",
+  "sourceHash": "158582522393456e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "GraphQL node icon for query fields",
+  "description": "The GraphQL node icon marks a single field in a query and the fields selected under it, for schema browsers and query builders.",
+  "overview": "In a GraphQL schema, every field is a node, and each node can hold a selection set of fields beneath it. That structure is what a query builder or schema browser has to render, and this icon labels a single node in that tree. It also suits resolver listings, where each field maps to the function that returns it.",
+  "useCases": [
+    "The field rows of a schema browser that expand into a selection set",
+    "A query builder panel where a dragged field becomes a node in the tree",
+    "The resolver list on a field's detail page in an API explorer"
+  ],
+  "faqs": [
+    {
+      "q": "What does a GraphQL node represent in a query?",
+      "a": "It stands for one field in a query, together with the selection set of fields that hangs off it. Nested nodes show how the query descends through the schema."
+    },
+    {
+      "q": "Is a GraphQL node the same as a resolver?",
+      "a": "Not quite. The node is the field as it appears in the schema and the query; the resolver is the function on the server that returns that field's value."
+    }
+  ]
+}

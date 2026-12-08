@@ -1,0 +1,24 @@
+{
+  "slug": "refusal-response",
+  "sourceHash": "1197ee3766d235f4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Refusal icon for a model declining a request",
+  "description": "A refusal icon marks the point where a model declines to answer a request, shown in chat transcripts and safety review screens.",
+  "overview": "A refusal is the response a model gives when it will not answer a request, and the interface has to show that outcome clearly rather than as an error. It appears in chat transcripts, moderation queues and safety dashboards where reviewers check why a request was declined. Teams also use it to label the state in evaluation results, so a declined request reads as a deliberate outcome rather than a failure.",
+  "useCases": [
+    "The message bubble in a chat transcript where the model declines to answer",
+    "A safety review queue listing requests the model refused to handle",
+    "The outcome column in an evaluation report that records declined requests"
+  ],
+  "faqs": [
+    {
+      "q": "What does a refusal mean in a model response?",
+      "a": "It is the model declining to answer a request. The icon shows that outcome in a transcript or log, so it reads as a deliberate response rather than a system error."
+    },
+    {
+      "q": "Where should a refusal state appear in an interface?",
+      "a": "Place it wherever the declined answer is shown or reviewed: the chat bubble itself, a moderation queue, or an evaluation report that tracks how often requests are declined."
+    }
+  ]
+}

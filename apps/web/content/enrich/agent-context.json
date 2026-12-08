@@ -1,0 +1,24 @@
+{
+  "slug": "agent-context",
+  "sourceHash": "e2b39d95d50f27ae",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent context icon for the context window",
+  "description": "The agent context icon stands for the context window an agent carries into each step, shown where working memory is displayed.",
+  "overview": "Agent context covers what an agent holds in front of it while it works: the instructions, history and tool results carried into each step. Product teams use it to mark where that working memory is shown, such as a panel listing what the model can currently see. It also fits settings where the context window is sized or trimmed.",
+  "useCases": [
+    "A side panel in an agent run view listing the context the model currently holds",
+    "The settings control where the context window is sized or trimmed",
+    "A status line on a step detail screen showing working memory in use"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent context icon mean?",
+      "a": "It stands for the context window an agent carries into each step, the working memory of instructions, history and tool results that the model sees at that point."
+    },
+    {
+      "q": "Where should the agent context icon appear in a product?",
+      "a": "Place it wherever working memory is shown or changed, such as a run view panel listing the current context, a step detail screen, or the settings that size and trim the context window."
+    }
+  ]
+}

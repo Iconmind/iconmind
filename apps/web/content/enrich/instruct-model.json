@@ -1,0 +1,24 @@
+{
+  "slug": "instruct-model",
+  "sourceHash": "057e9bdbfa6fd325",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Instruct model icon for tuned chat models",
+  "description": "Instruct model icon: a model tuned to follow requests and stay aligned for chat, shown wherever assistants are configured or selected.",
+  "overview": "An instruct model is one tuned to follow the requests it is given and aligned for chat, rather than continuing text on its own. In a product it shows up wherever a model is selected or configured, such as a model picker, an assistant setup screen or a settings panel. People also search for it as an instruction tuned model or a chat model.",
+  "useCases": [
+    "The model picker in a chat app, marking the tuned option among the available models",
+    "The assistant setup screen where a chat model is chosen for a new agent",
+    "A settings panel showing which aligned model handles a conversation"
+  ],
+  "faqs": [
+    {
+      "q": "What does an instruct model mean?",
+      "a": "It is a model tuned to follow the instructions it is given and aligned for chat, so it responds to requests instead of only continuing text."
+    },
+    {
+      "q": "When should I use the instruct model icon instead of a general model icon?",
+      "a": "Use it where the interface needs to show that the selected model is tuned and aligned for chat, such as a model picker or assistant settings."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "filter-trend",
+  "sourceHash": "61386a6c9102517c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Filter trend icon for segment trend views",
+  "description": "A filter trend icon marks a filtered slice and the trend it shows. It sits on controls that narrow data before charting it.",
+  "overview": "Filter trend covers the step where a product narrows a dataset to one slice and then shows how that slice moves across periods. Teams reach for it when a view combines a filter with a time series, so the funnel and the rising line read as one action. It appears on dashboard toolbars and report headers, and some teams search for it as the trend of a segment.",
+  "useCases": [
+    "The segment picker on an analytics dashboard that narrows a chart to one slice",
+    "A report header where a filtered view is compared across periods",
+    "The saved view control that stores a filter and its trend line together"
+  ],
+  "faqs": [
+    {
+      "q": "What does the filter trend icon mean?",
+      "a": "It stands for a filtered slice of data and the direction that slice takes over time. The funnel shows the narrowing and the rising line shows the trend."
+    },
+    {
+      "q": "Where does a filter trend icon belong in a dashboard?",
+      "a": "Next to the control that narrows data to a segment, or on the header of a chart that shows that segment across periods, so filtering and trend read as one step."
+    }
+  ]
+}

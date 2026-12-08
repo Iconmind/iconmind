@@ -1,0 +1,24 @@
+{
+  "slug": "bias-check",
+  "sourceHash": "8ff63487148a4a69",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bias check icon for fairness audit",
+  "description": "A bias check icon marks the step where a model is reviewed for equal treatment, shown in audit reports and review queues.",
+  "overview": "A bias check asks whether a model treats like cases alike, which makes it a fairness audit rather than a performance metric. In a product it appears wherever teams record that review: model cards, evaluation runs and sign-off before a model ships. Searches for disparate impact often land here, since the check is where that concern gets examined.",
+  "useCases": [
+    "The fairness review row of a model evaluation report",
+    "A sign-off checklist before a model moves to production",
+    "Audit log entries recording that a fairness check was run"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bias check icon mean?",
+      "a": "It stands for a fairness audit: a review of whether the model treats like cases alike. Teams use it to mark that check in reports, review queues and sign-off steps."
+    },
+    {
+      "q": "Where should a bias check icon appear in a product?",
+      "a": "Put it where the fairness review is recorded or acted on, such as an evaluation report, a model card or a pre-release checklist, so readers can see the audit happened."
+    }
+  ]
+}

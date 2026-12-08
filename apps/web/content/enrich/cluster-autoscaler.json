@@ -1,0 +1,24 @@
+{
+  "slug": "cluster-autoscaler",
+  "sourceHash": "43bc69ba6ff26075",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cluster autoscaler icon for adding nodes",
+  "description": "The cluster autoscaler icon stands for adding nodes when pods cannot fit, shown in capacity and scaling views.",
+  "overview": "For teams running workloads on a cluster, the cluster autoscaler is the piece that adds nodes when pods cannot fit on the existing ones. The icon marks that behaviour wherever capacity is watched or changed, so operators can tell automatic node scaling apart from manual resizing. It also fits settings and status panels that report why the cluster grew.",
+  "useCases": [
+    "The capacity panel of a cluster dashboard, next to the current node count",
+    "A scaling policy form where automatic node addition is switched on or off",
+    "The event log entry that records a node added because pods were pending"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cluster autoscaler icon mean?",
+      "a": "It stands for nodes being added to a cluster when pods cannot fit on the existing ones, so it marks automatic capacity scaling rather than manual resizing."
+    },
+    {
+      "q": "Where should the cluster autoscaler icon appear in an interface?",
+      "a": "Put it on capacity and scaling screens: the node count panel, the autoscaling policy form, and log entries that record a node arriving because pods were pending."
+    }
+  ]
+}

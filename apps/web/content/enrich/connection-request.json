@@ -1,0 +1,24 @@
+{
+  "slug": "connection-request",
+  "sourceHash": "c48069ed557dd810",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Request icon for pending add requests",
+  "description": "A request icon marks the moment someone asks to be added, shown in lists of pending connections and friend requests.",
+  "overview": "A request is the state between asking and being accepted: one person has asked to be added and is waiting on the other. In a product this state needs a visible marker, because pending items sit apart from confirmed connections and need a decision. The icon appears in notification badges, request lists and profile actions where someone accepts or declines.",
+  "useCases": [
+    "The pending row in a connection request list on a networking profile",
+    "A badge on the notifications tab counting friend requests",
+    "The accept or decline control on an incoming add someone prompt"
+  ],
+  "faqs": [
+    {
+      "q": "What does a request icon mean in a social app?",
+      "a": "It marks the one asking to be added. The request is pending until the other person accepts or declines, so the icon usually sits beside a name in a list of incoming asks."
+    },
+    {
+      "q": "When should I show the request icon instead of a confirmed connection?",
+      "a": "Show it while the ask is still pending, before either side has accepted. Once the connection is confirmed, the request state ends and the icon no longer applies."
+    }
+  ]
+}

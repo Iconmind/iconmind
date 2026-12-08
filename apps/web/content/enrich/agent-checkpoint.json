@@ -1,0 +1,24 @@
+{
+  "slug": "agent-checkpoint",
+  "sourceHash": "3f60ab1f547dc228",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent checkpoint icon for restore points",
+  "description": "The Agent checkpoint icon stands for a saved state an agent can return to. It appears in run history and restore controls.",
+  "overview": "A checkpoint is a saved point in an agent's run that you can return to later, so the concept matters to anyone building lifecycle controls around agents. In a product it shows up wherever runs are listed or managed: history tables, restore actions and status views that tell someone a state was captured. Searches for a save point or a way to restore agent state usually land on this same idea.",
+  "useCases": [
+    "The restore action in an agent run history table",
+    "A lifecycle timeline marking where a checkpoint was captured",
+    "The confirmation step before rolling an agent back to a saved state"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent checkpoint represent?",
+      "a": "It represents a saved point in an agent's run that the agent can be restored to later, drawn as an agent beside a flag on its pole."
+    },
+    {
+      "q": "Where should a checkpoint icon appear in an interface?",
+      "a": "Next to saved states in run history, on lifecycle timelines that mark capture points, and on the control that restores an agent to a checkpoint."
+    }
+  ]
+}

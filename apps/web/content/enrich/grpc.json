@@ -1,0 +1,24 @@
+{
+  "slug": "grpc",
+  "sourceHash": "b90bf3ad50fb3897",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "gRPC icon for remote procedure calls",
+  "description": "Where a screen covers remote procedure calls, the gRPC icon labels binary protobuf traffic between two services.",
+  "overview": "gRPC covers the case where two services call each other directly, sending binary messages defined in protobuf rather than text over HTTP. In a product it turns up on API and service mesh screens, where teams inspect remote procedure calls, duplex streaming and the contracts between services.",
+  "useCases": [
+    "The service mesh view that lists remote procedure calls between backends",
+    "An API settings panel where a protobuf contract is chosen for a service",
+    "The streaming state shown when a duplex call is open between two services"
+  ],
+  "faqs": [
+    {
+      "q": "What does the gRPC icon represent?",
+      "a": "It shows two services calling each other in binary over protobuf, the pattern behind remote procedure calls between backends."
+    },
+    {
+      "q": "Where would I use a gRPC icon in an interface?",
+      "a": "On API and service mesh screens, next to remote procedure call entries, protobuf contracts and duplex streaming states."
+    }
+  ]
+}

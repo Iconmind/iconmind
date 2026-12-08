@@ -1,0 +1,24 @@
+{
+  "slug": "api-bridge",
+  "sourceHash": "961b4e76daa560b2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "API bridge icon for adapters between systems",
+  "description": "An adapter that lets one system reach into another: the API bridge icon labels connection and translation points in a service.",
+  "overview": "An API bridge is the piece of code that lets one system reach into another, translating requests and responses so neither side has to change. In a product it usually appears as a named connection or integration, a gateway entry, or a configuration screen where teams point a service at an outside endpoint. Searches for shim, proxy or adapter lead to the same idea: a layer that sits between two systems.",
+  "useCases": [
+    "The integration settings screen where a service is pointed at a partner endpoint",
+    "A gateway configuration panel listing the bridges between internal and external APIs",
+    "The connection status row that shows an adapter is active between two systems"
+  ],
+  "faqs": [
+    {
+      "q": "What does an API bridge icon represent?",
+      "a": "It represents an adapter that lets one system reach into another, so it marks the layer that translates between two systems rather than either system itself."
+    },
+    {
+      "q": "When should I use the API bridge icon instead of a general link icon?",
+      "a": "Use it where the connection involves an adapter or shim that translates between systems, such as a partner API connection or a gateway entry, not for a plain hyperlink."
+    }
+  ]
+}

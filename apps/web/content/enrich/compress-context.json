@@ -1,0 +1,24 @@
+{
+  "slug": "compress-context",
+  "sourceHash": "652ae8e28053f1ab",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Compress context icon for token reduction",
+  "description": "The Compress context icon represents reducing the number of tokens in a context window, used in AI tools to show token-saving actions.",
+  "overview": "Compress context refers to reducing the number of tokens in a context window while keeping the same content. For product teams building AI features, it is a control that helps manage token limits and cost. You will see it in settings for context management, in actions that summarize or trim prompts, and in indicators of token usage.",
+  "useCases": [
+    "A button in an AI chat settings panel to compress the current context",
+    "The token usage indicator in a prompt editor showing when compression is applied",
+    "A menu option in a context management dashboard to reduce tokens"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Compress context icon mean?",
+      "a": "It represents the action of reducing the number of tokens in a context window while keeping the same content, often called context compression or token compression."
+    },
+    {
+      "q": "Where is the Compress context icon used?",
+      "a": "It appears in AI and LLM interfaces, such as settings for context management, buttons to compress context, and indicators of token usage."
+    }
+  ]
+}

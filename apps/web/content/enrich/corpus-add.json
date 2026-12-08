@@ -1,0 +1,24 @@
+{
+  "slug": "corpus-add",
+  "sourceHash": "795282cf03e92ec1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Corpus add icon for ingesting a document",
+  "description": "The corpus add icon stands for bringing another document into the corpus. It appears on upload controls and ingestion queues.",
+  "overview": "Adding to the corpus is the step where a new document becomes part of what the system has read and can draw on later. For anyone building a retrieval product, that step decides what enters the index and when. The icon marks the controls and queue states around it, from an upload button to a list of documents waiting to be ingested.",
+  "useCases": [
+    "The upload button on a document ingestion screen",
+    "A queue row showing a file waiting to be added to the corpus",
+    "The empty state of a knowledge base with no documents yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the corpus add icon mean?",
+      "a": "It stands for adding another document to the pile the system has read. The icon marks the action of ingesting a document so it becomes part of the corpus."
+    },
+    {
+      "q": "Where does an add to corpus control belong in an interface?",
+      "a": "On ingestion and upload screens, in a queue of documents waiting to be processed, and in empty states that prompt someone to grow the knowledge base with a first file."
+    }
+  ]
+}

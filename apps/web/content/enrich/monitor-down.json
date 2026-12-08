@@ -1,0 +1,24 @@
+{
+  "slug": "monitor-down",
+  "sourceHash": "f48ceaa5fd8fc116",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Monitor down icon for download to desktop",
+  "description": "A download or fetch to the local machine: the monitor down icon labels buttons and menu items that save a file to the desktop.",
+  "overview": "A monitor down icon tells someone that an action brings something onto the machine they are using, rather than sending it away. In a product it appears wherever a file, build or asset is fetched to the local desktop, so the direction of the transfer is clear before anyone clicks. People also search for it as download to desktop.",
+  "useCases": [
+    "The download button in a file browser that saves an asset to the local machine",
+    "A fetch action in a build tool that pulls the latest artifact to the desktop",
+    "The save-to-desktop option in a media library's export menu"
+  ],
+  "faqs": [
+    {
+      "q": "What does the monitor down icon mean?",
+      "a": "It shows a screen with an arrow pointing down on it, standing for a fetch to this machine or a download to the desktop."
+    },
+    {
+      "q": "When should I use the monitor down icon instead of an upload icon?",
+      "a": "Use it when the action brings a file onto the local machine. An upload icon points the other way, sending data away from the screen."
+    }
+  ]
+}

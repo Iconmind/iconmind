@@ -1,0 +1,24 @@
+{
+  "slug": "faithfulness",
+  "sourceHash": "1137c702b099e8db",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Faithfulness icon for grounded answer checks",
+  "description": "Faithfulness icon: a retrieval metric for answers grounded in the retrieved sources, used in RAG evaluation reports.",
+  "overview": "Faithfulness measures whether a generated answer says only what the retrieved sources say. Teams building retrieval augmented generation pipelines track it to catch answers that drift past their evidence. It appears in evaluation dashboards and scoring reports, often next to other retrieval metrics, so reviewers can see which answers stay grounded in sources and which need a closer look.",
+  "useCases": [
+    "The metric summary row of a RAG evaluation dashboard",
+    "A per-answer score column in a retrieval quality report",
+    "The badge shown on an answer that is grounded in sources"
+  ],
+  "faqs": [
+    {
+      "q": "What does faithfulness mean as a RAG metric?",
+      "a": "It measures whether an answer says only what the retrieved sources say. An answer that adds claims the sources do not support scores low on faithfulness."
+    },
+    {
+      "q": "Where should the faithfulness icon appear in a product?",
+      "a": "Beside faithfulness scores in evaluation dashboards, in per-answer columns of retrieval quality reports, and on badges that mark an answer as grounded in sources."
+    }
+  ]
+}

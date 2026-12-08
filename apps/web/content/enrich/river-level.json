@@ -1,0 +1,24 @@
+{
+  "slug": "river-level",
+  "sourceHash": "f6e6ae1c804fe359",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "River level icon for flood warnings",
+  "description": "A river level icon shows the height of water between the banks, used on flood warning pages and river gauge readouts.",
+  "overview": "For anyone building weather or storm products, river level is the reading that tells people how high the water stands between the banks. It appears on flood warning pages, monitoring dashboards and local gauge readouts, often next to a threshold or trend. Searchers also look for it as water level or how high the river is.",
+  "useCases": [
+    "The current reading panel on a river gauge dashboard",
+    "Flood warning banner shown when a river passes its threshold",
+    "Monitoring table row that lists each river and its latest level"
+  ],
+  "faqs": [
+    {
+      "q": "What does the river level icon mean?",
+      "a": "It stands for the height of water between the banks, with the level marked, so it reads as a gauge or measurement rather than a river as a place."
+    },
+    {
+      "q": "Where should a river level icon go in an interface?",
+      "a": "Put it beside a current reading, a threshold alert or a gauge on a map, so the number is read as a water level rather than rainfall or tide."
+    }
+  ]
+}

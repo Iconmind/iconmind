@@ -1,0 +1,24 @@
+{
+  "slug": "filter-metadata",
+  "sourceHash": "61e243b4e82c7067",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Metadata filter icon for tag and facet search",
+  "description": "The metadata filter icon marks controls that restrict candidates by tags or facets ahead of a search.",
+  "overview": "A metadata filter lets someone cut down the candidate set by tags or facets before a search runs, so retrieval only looks at records that already match the chosen attributes. In a product it shows up wherever people scope a query: search bars with facet controls, retrieval settings, and admin screens for namespaces or where clauses.",
+  "useCases": [
+    "The facet panel beside a search bar, where tags are ticked to restrict the candidate set",
+    "Retrieval settings in a RAG pipeline, setting a pre-filter on document tags",
+    "An admin screen for namespaces, limiting a query to one tagged collection"
+  ],
+  "faqs": [
+    {
+      "q": "What does a metadata filter do before a search?",
+      "a": "It restricts the candidates by tags or facets first, so the search only runs over records that already match the chosen attributes."
+    },
+    {
+      "q": "Where does a metadata filter appear in a search interface?",
+      "a": "It shows up as facet controls beside a search bar, in retrieval settings for a RAG pipeline, and in admin screens for namespaces or where clauses."
+    }
+  ]
+}

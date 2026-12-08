@@ -1,0 +1,24 @@
+{
+  "slug": "agent-sandbox-limit",
+  "sourceHash": "307d1a51b699a3e4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sandbox limit icon for agent action boundaries",
+  "description": "Sandbox limit icon: it stands for the walls an agent's actions stay inside, used wherever a run's boundaries are set or checked.",
+  "overview": "A sandbox limit defines the walls an agent's actions stay inside during a run: the floor and ceiling that bound what it can do. For anyone building an agent product, it is the concept behind run configuration, permission checks and the logs that record when an action was refused. The icon marks those places, so a restricted environment reads as a deliberate boundary rather than an error.",
+  "useCases": [
+    "The boundary settings panel where an agent run's floor and ceiling are configured",
+    "A refused action entry in the execution log, showing the sandbox limit that stopped it",
+    "The restricted environment badge on an agent run's detail page"
+  ],
+  "faqs": [
+    {
+      "q": "What does a sandbox limit mean for an agent run?",
+      "a": "It is the floor and ceiling an agent's actions stay inside during that run, so the agent works within a restricted environment rather than acting without bounds."
+    },
+    {
+      "q": "Where should the sandbox limit icon appear in an agent tool?",
+      "a": "On run configuration screens where the boundary is set, in execution logs that record a refused action, and on any view that labels a run as a restricted environment."
+    }
+  ]
+}

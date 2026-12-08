@@ -1,0 +1,24 @@
+{
+  "slug": "pos-receipt",
+  "sourceHash": "2bdf2fe09ec83b53",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "POS receipt icon for point of sale printouts",
+  "description": "A POS receipt icon marks the printed slip a till gives a customer after a sale, used on checkout and order confirmation screens.",
+  "overview": "A POS receipt is the printed slip a till produces once a sale is complete, and the icon gives that moment a recognisable mark in a product. It appears wherever a merchant or customer needs to find, reprint or confirm a transaction: checkout flows, order histories and payment settings. Developers building retail tools also use it for the print receipt action that sends a sale to the till's printer.",
+  "useCases": [
+    "The print receipt button on a checkout confirmation screen",
+    "Order history rows in a merchant back office, marking sales that were printed",
+    "The reprint action on a returned sale in a point of sale app"
+  ],
+  "faqs": [
+    {
+      "q": "What does a POS receipt icon mean?",
+      "a": "It represents the printed slip a till produces after a sale, so it is used to mark print receipt actions, completed transactions and order records in retail software."
+    },
+    {
+      "q": "When should I use the POS receipt icon instead of a generic document icon?",
+      "a": "Use it when the action or record is tied to a till transaction, such as printing a sales slip or reviewing a completed sale, so the mark matches what the user is handling."
+    }
+  ]
+}

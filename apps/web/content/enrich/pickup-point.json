@@ -1,0 +1,24 @@
+{
+  "slug": "pickup-point",
+  "sourceHash": "21abc73e9cf8bfad",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pickup point icon for parcel collection",
+  "description": "Pickup point icon marks where a parcel waits to be collected, used in delivery options and store locators at checkout.",
+  "overview": "A pickup point is a place a parcel waits until the recipient collects it, so the icon needs to read as both a location and a parcel. In a product it marks the collection address in a delivery option list, on a store locator map, and on order tracking once a parcel has arrived. Shoppers searching for a collection point or parcel shop will recognise the pin with a parcel inside it.",
+  "useCases": [
+    "The collection option in a checkout delivery method list",
+    "A store locator map showing nearby parcel shops",
+    "The order tracking step where a parcel is ready for collection"
+  ],
+  "faqs": [
+    {
+      "q": "What does a pickup point icon mean?",
+      "a": "It marks a place where a parcel waits to be collected, such as a collection point or parcel shop. The pin shows the location and the parcel inside shows what is waiting there."
+    },
+    {
+      "q": "Where should a pickup point icon appear in a checkout?",
+      "a": "Place it beside the collection delivery option, next to the chosen pickup location, and on the tracking screen once the parcel has arrived at the point."
+    }
+  ]
+}

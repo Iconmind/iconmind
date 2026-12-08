@@ -1,0 +1,24 @@
+{
+  "slug": "structured-output",
+  "sourceHash": "6f6157dd5319abcc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Structured output icon for schema replies",
+  "description": "The structured output icon marks a model answer returned as typed JSON that matches your schema, shown in result views.",
+  "overview": "When a product needs a model's answer as data rather than prose, structured output is the contract that makes it usable: the reply arrives in the JSON schema or type you asked for, so code can read it without guessing. In an inference product this shows up around the request settings where a schema is attached, and in result views that display parsed fields. Developers sometimes call the same idea json mode or function calling.",
+  "useCases": [
+    "The response format selector in an inference playground, set to a JSON schema",
+    "A parsed result panel that lists each field returned by the model",
+    "The request settings step where a schema is attached before a call runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does structured output mean for a model reply?",
+      "a": "It means the answer comes back in the JSON schema or type you asked for, rather than as free text, so the response can be parsed and used directly by code."
+    },
+    {
+      "q": "How is structured output different from json mode?",
+      "a": "Json mode is another name people search for the same idea: a model reply constrained to JSON. Structured output also covers the schema or type the reply must match."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "slice-analysis",
+  "sourceHash": "833612a6b0bd529f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Slice analysis icon for per-group evaluation",
+  "description": "Slice analysis icon for a score broken down by group, shown in evaluation dashboards and subgroup reports.",
+  "overview": "Slice analysis means reading a score group by group instead of trusting one overall figure. For teams building evaluation tooling, it is the view that shows where a model or system does well and where it falls short across subgroups. It appears in evaluation dashboards, disaggregated metrics panels and reports that compare performance across slices.",
+  "useCases": [
+    "The per-group breakdown panel of an evaluation dashboard",
+    "A disaggregated metrics report comparing subgroups",
+    "The slice selector on a model performance review screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does slice analysis mean in evaluation?",
+      "a": "It means breaking a score down by group so you can see per-group performance instead of a single overall number. Each slice is one subgroup, and the results are compared side by side."
+    },
+    {
+      "q": "When should I use the slice analysis icon instead of a chart icon?",
+      "a": "Use it where the screen is about subgroup analysis or disaggregated metrics, such as a per-group breakdown panel. A general chart icon fits a plain trend view, while this one signals that results are split by group."
+    }
+  ]
+}

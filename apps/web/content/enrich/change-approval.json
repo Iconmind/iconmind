@@ -1,0 +1,24 @@
+{
+  "slug": "change-approval",
+  "sourceHash": "e19588fc65736ae1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Change approval icon for signed off changes",
+  "description": "A change approval icon marks a change someone has signed off, shown on review queues and audit trails.",
+  "overview": "A change approval records that someone with authority signed off a change before it went ahead. In a product it shows up wherever changes are reviewed, tracked or audited, so people can tell a pending request from one that has been cleared. Teams that follow a change advisory board process use the same mark to show CAB approval on a record.",
+  "useCases": [
+    "The approval column of a change request list, showing which changes are signed off",
+    "A change record detail page with the approver name and the date of sign off",
+    "The audit export of a release, marking each change that has CAB approval"
+  ],
+  "faqs": [
+    {
+      "q": "What does a change approval icon mean?",
+      "a": "It marks a change that someone has signed off. The page with a ring seal stands for the record of that approval, not the change itself."
+    },
+    {
+      "q": "Where should the change approval icon appear in a change workflow?",
+      "a": "Put it on review queues, change record pages and audit trails, next to the state that shows a change has been approved rather than left pending."
+    }
+  ]
+}

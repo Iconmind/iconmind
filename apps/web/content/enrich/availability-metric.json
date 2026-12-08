@@ -1,0 +1,24 @@
+{
+  "slug": "availability-metric",
+  "sourceHash": "37f5ae708d1ad89f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Availability icon for uptime percent and nines",
+  "description": "Uptime percent and nines are what the Availability icon marks on a status dashboard or service level report.",
+  "overview": "Availability measures the share of time a service was up, usually quoted as uptime percent or as nines such as 99.9. Teams building a product use it to report service level targets and to show how a dependency performed over a period. It turns up on status dashboards, incident reviews and service level reports.",
+  "useCases": [
+    "The service level summary at the top of a status dashboard",
+    "A dependency health panel listing each upstream service and its uptime percent",
+    "The monthly reliability section of an incident review report"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Availability icon mean?",
+      "a": "It represents the share of time a service was up, the metric often quoted as uptime percent or as nines such as 99.9."
+    },
+    {
+      "q": "Where should the Availability icon appear in a dashboard?",
+      "a": "Next to uptime percent figures, on service level summaries and on dependency health panels, so the number reads as a measure of time up."
+    }
+  ]
+}

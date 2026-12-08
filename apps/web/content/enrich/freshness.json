@@ -1,0 +1,24 @@
+{
+  "slug": "freshness",
+  "sourceHash": "89370b6005eac386",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Freshness icon for last updated and stale data",
+  "description": "Freshness icon: it stands for how recently data was checked or updated, and its age before it goes stale. Used on search results.",
+  "overview": "Freshness tells you how recently a piece of data was checked or updated, and how long it stays valid before it goes stale. In a product it shows up beside search results, knowledge entries and cached records, where a reader needs to judge whether the information still holds. Teams also use it to mark a time to live or a re-index step, so old content is flagged rather than trusted silently.",
+  "useCases": [
+    "The last updated timestamp beside each result in a knowledge search list",
+    "A stale warning badge on a cached record that has passed its time to live",
+    "The re-index status column in a content pipeline dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Freshness icon mean?",
+      "a": "It stands for how recently data was checked or updated, and its age before it goes stale. Use it where a reader needs to judge whether the information is still current."
+    },
+    {
+      "q": "When should I show a freshness indicator instead of a plain date?",
+      "a": "Show it when the age of the data matters to the decision, such as search results or cached records that expire. A plain date gives the time; the indicator adds whether it has gone stale."
+    }
+  ]
+}

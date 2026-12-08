@@ -1,0 +1,24 @@
+{
+  "slug": "pay-to-run",
+  "sourceHash": "c487d7e36d59cf04",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pay to run icon for billable job starts",
+  "description": "The Pay to run icon marks a job that costs money to start, shown beside the control that launches it.",
+  "overview": "Pay to run describes a job that only starts after a charge is accepted, so the person building the product has to show the price at the moment of launching. It appears next to run and execute controls in billing and cloud cost screens, and in any console where a paid execution is triggered. Users also search for it as billable job, which is the same idea: a run that carries a cost.",
+  "useCases": [
+    "The launch button on a cloud job console, showing the charge before the job starts",
+    "A billing summary row that lists each paid execution and what it cost",
+    "The confirmation step before a scheduled task runs and bills the account"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Pay to run icon mean?",
+      "a": "It stands for a run that costs money to start: a banknote with a play on it, marking a job that only begins once payment is accepted."
+    },
+    {
+      "q": "Where should a pay to run marker appear in an interface?",
+      "a": "Beside the control that starts a billable job, and in cost screens that list paid executions, so the charge is clear before the user commits."
+    }
+  ]
+}

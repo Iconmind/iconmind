@@ -1,0 +1,24 @@
+{
+  "slug": "agent-trend",
+  "sourceHash": "91b5b1fdf3f15a54",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent trend icon for performance over time",
+  "description": "Agent trend icon: a rising line beside an agent, used on dashboards that chart how results change across runs.",
+  "overview": "Agent trend covers the question of whether an agent is getting better or worse as it runs. For anyone building an agent product, that means a place to chart results across runs and compare them over time. The icon marks that view in navigation, on summary cards and beside any chart of agent metrics.",
+  "useCases": [
+    "The results chart on an agent monitoring dashboard",
+    "A summary card showing how an agent's score moved across recent runs",
+    "The performance trend tab in an agent analytics view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent trend icon mean?",
+      "a": "It stands for an agent's results tracked over time. The rising line beside the agent shows the direction of change, so the icon is used wherever a product charts agent metrics across runs."
+    },
+    {
+      "q": "Where should an agent trend icon go in a product?",
+      "a": "Put it on the control or tab that opens a chart of results over time, and on summary cards that report a change between runs. It also fits navigation entries for agent analytics."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "geo-event",
+  "sourceHash": "268072036a0c464d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Geo event icon for geofence trigger alerts",
+  "description": "A geo event icon marks an event fired by a place, used wherever location triggers and geofence alerts are set up.",
+  "overview": "A geo event is an event fired by a place: something happens when a device enters or leaves a defined area. In an automation builder, the geo event icon marks that trigger in a rule, so a team can see at a glance that a location, not a schedule or a manual action, starts the workflow.",
+  "useCases": [
+    "The trigger step of an automation rule that runs when a device enters a geofence",
+    "A geofence alert row in the list of events a location can fire",
+    "The location trigger picker in a workflow builder, next to schedule and manual triggers"
+  ],
+  "faqs": [
+    {
+      "q": "What does a geo event mean in an automation?",
+      "a": "It is an event fired by a place, such as a device entering or leaving a defined area. The icon marks that location trigger in a rule."
+    },
+    {
+      "q": "Where does the geo event icon appear in a product?",
+      "a": "It shows up wherever location triggers are chosen or listed, including the trigger step of an automation rule and the alert list for a geofence."
+    }
+  ]
+}

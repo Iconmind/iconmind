@@ -1,0 +1,24 @@
+{
+  "slug": "self-join",
+  "sourceHash": "facdd1407c4aa7d7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Self join icon for comparing rows in one table",
+  "description": "A self join icon represents a table joined to itself so its own rows can be compared, used in query builders and schema diagrams.",
+  "overview": "A self join lets one table be queried against itself, with an alias giving each side a separate name so rows can be compared. In a product it appears wherever people write or read SQL: query editors, schema diagrams and documentation of relational models. Developers also search for it as a recursive join when they need to explain how a table relates to its own records.",
+  "useCases": [
+    "The join type picker in a visual SQL query builder",
+    "A schema diagram showing a table linked to itself through an alias",
+    "The explanation panel for a recursive join in data documentation"
+  ],
+  "faqs": [
+    {
+      "q": "What does a self join actually do?",
+      "a": "It joins a table to itself so that rows within the same table can be compared, with an alias giving each side of the join its own name."
+    },
+    {
+      "q": "Why is a table alias needed in a self join?",
+      "a": "The alias separates the two uses of the same table, so the query can refer to each side by a distinct name when comparing its rows."
+    }
+  ]
+}

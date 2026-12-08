@@ -1,0 +1,24 @@
+{
+  "slug": "build-number",
+  "sourceHash": "ac422b228dfbfd99",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Build number icon for CI run identifiers",
+  "description": "The build number icon stands for the identifier that names one CI run, shown in pipeline lists and build detail headers.",
+  "overview": "A build number is the identifier that names one run of a pipeline, so people can point to a specific build when they report a failure or compare results. In a product it appears wherever runs are listed or opened: history tables, detail headers and links pasted into tickets. The same value is often searched as a run number or build id, so keep the label consistent across those screens.",
+  "useCases": [
+    "The run column of a CI pipeline history table",
+    "Header of a build detail page next to the commit hash",
+    "Copy link control that shares a build ID with a teammate"
+  ],
+  "faqs": [
+    {
+      "q": "What does a build number identify?",
+      "a": "It names one build, a single run of a pipeline, so a specific run can be referenced in reports, tickets and build detail pages."
+    },
+    {
+      "q": "Is a build number the same as a build id?",
+      "a": "People use both terms for the identifier that names one run, and the number is often written with a hash, as in #123."
+    }
+  ]
+}

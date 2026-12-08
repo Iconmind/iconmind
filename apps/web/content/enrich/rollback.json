@@ -1,0 +1,24 @@
+{
+  "slug": "rollback",
+  "sourceHash": "fe98e964130306f2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rollback icon for restoring a previous version",
+  "description": "Use the rollback icon wherever a team can return to the last good build, such as a release history list or a deploy menu.",
+  "overview": "A rollback returns a running product to the version that was live before the current release, usually because the new build misbehaves in production. In a release tool it appears on deploy history rows, next to the current release, and in the confirmation step before the switch happens. Teams also search for it as revert or restore when they need to undo a deploy quickly.",
+  "useCases": [
+    "The action menu on a release history row that lets an engineer return to the last good build",
+    "The confirmation dialog shown before a deploy is rolled back to the previous version",
+    "A status banner on the service dashboard after a bad release has been reverted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the rollback icon mean?",
+      "a": "It marks the action that puts the previous version back after a bad release, so a team can return a service to the build that ran before the current one."
+    },
+    {
+      "q": "Where should a rollback icon appear in a release tool?",
+      "a": "On deploy history rows, in the release action menu, and in the confirmation step before the previous version is restored."
+    }
+  ]
+}

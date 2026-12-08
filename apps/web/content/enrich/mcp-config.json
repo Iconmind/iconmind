@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-config",
+  "sourceHash": "49fd00c00d2bd5d1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP config icon for server setup and manifests",
+  "description": "MCP config icon: the manifest listing the servers a client connects to, used on settings screens where that setup is edited.",
+  "overview": "MCP config covers how servers are set up and the manifest that lists what a client connects to. In a product, it marks the place where a client's server entries are listed and edited, so people can see what is wired up before they rely on it. Searches for config file and claude_desktop_config usually lead here.",
+  "useCases": [
+    "The settings screen where a client's server entries are listed and edited",
+    "A setup step that asks the user to confirm which servers the client connects to",
+    "The manifest file row in a registry listing of MCP servers"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP config icon represent?",
+      "a": "It represents how servers are set up: the manifest that lists what a client connects to. It is used where that setup is shown or edited."
+    },
+    {
+      "q": "Where does an MCP config icon belong in an interface?",
+      "a": "On the settings screen that lists a client's server entries, on a setup step that confirms those entries, or beside a manifest file in a registry listing."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "sensitive-category",
+  "sourceHash": "bb416e9e851996ee",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sensitive category icon for private data",
+  "description": "Sensitive category icon: it flags personal data that needs extra care, shown on consent and data mapping screens.",
+  "overview": "Some personal data, such as health details or beliefs, falls into a special category that the law treats with extra care. Teams building privacy and compliance tools use this marker to flag those fields wherever data is collected, stored or reviewed. It also appears in data mapping records and consent screens, so reviewers can see at a glance which entries carry the stricter rules.",
+  "useCases": [
+    "The field label beside a health details question in a consent form",
+    "A data mapping table row that records special category data",
+    "The warning badge on a stored record in a privacy dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the sensitive category icon mean?",
+      "a": "It marks data of a kind the law treats with extra care, such as special category data under privacy rules. Use it wherever those fields or records appear."
+    },
+    {
+      "q": "When should I show this icon next to a form field?",
+      "a": "Show it when the field collects sensitive personal data, so people filling in the form and staff reviewing it can see the entry needs extra care."
+    }
+  ]
+}

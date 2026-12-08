@@ -1,0 +1,24 @@
+{
+  "slug": "account-number",
+  "sourceHash": "0c81f98ea7be9e78",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Account number icon for bank account IDs",
+  "description": "On transfer forms and saved payee records, the account number icon marks the identifier a bank assigns to an account.",
+  "overview": "For anyone building banking or payments software, the account number is the identifier a bank assigns to a customer's account, and it is the value people copy between statements, forms and saved payees. The icon marks that field wherever it appears: on a transfer form, in a payee list, or beside a masked number on an account summary. It also gives account id fields a consistent mark across screens.",
+  "useCases": [
+    "The account number field on a domestic transfer form",
+    "A saved payee row in the recipients list of a banking app",
+    "The masked account id shown on an account summary card"
+  ],
+  "faqs": [
+    {
+      "q": "What does the account number icon represent?",
+      "a": "It represents the number a bank assigns to an account, the identifier the account goes by on statements, transfer forms and saved payee records."
+    },
+    {
+      "q": "Where should an account number icon appear in a banking interface?",
+      "a": "Next to the field or value that holds the number: on a transfer form, in a payee list, or beside the masked number on an account summary."
+    }
+  ]
+}

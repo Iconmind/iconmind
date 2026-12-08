@@ -1,0 +1,24 @@
+{
+  "slug": "query-rewrite",
+  "sourceHash": "0c4059ecfcffd890",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Query rewrite icon for search rephrasing",
+  "description": "A search bar can reword a request before it runs: the query rewrite icon marks that step in a retrieval interface.",
+  "overview": "Query rewrite covers the step where a user's search request is reworded before it reaches the index, so a vague or awkward phrase still finds the right records. In a product it appears around search bars, retrieval settings and result pages that show the terms actually searched. Teams building RAG and search features use it to mark query transformation as a visible, adjustable part of the pipeline.",
+  "useCases": [
+    "The search bar toggle that rephrases a typed request before running it",
+    "A retrieval settings panel where query transformation is switched on or off",
+    "The results header showing the reworded terms a search actually used"
+  ],
+  "faqs": [
+    {
+      "q": "What does the query rewrite icon mean?",
+      "a": "It marks the step where a search request is reworded before it is searched. The lens stands for search and the pencil stroke stands for the rewriting."
+    },
+    {
+      "q": "Where does a query rewrite control belong in a search interface?",
+      "a": "Near the search bar or in retrieval settings, so people can see that their request may be rephrased and can turn that step off when they want the exact words searched."
+    }
+  ]
+}

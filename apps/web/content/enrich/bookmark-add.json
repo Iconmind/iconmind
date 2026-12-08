@@ -1,0 +1,24 @@
+{
+  "slug": "bookmark-add",
+  "sourceHash": "84b876b91fe5a733",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bookmark add icon for save for later actions",
+  "description": "The Bookmark add icon marks the action that keeps an item and stores it as a new favourite, shown on cards, articles and list rows.",
+  "overview": "Bookmark add covers the moment a person decides an item is worth keeping. In a product it appears wherever content can be collected: an article, a listing, a saved search. The action usually creates a new entry in a personal list rather than changing an existing one, so the icon reads as adding rather than toggling. People also search for it as save for later, which is the same intent.",
+  "useCases": [
+    "The save control on an article card in a reading list",
+    "A toolbar button on a search result row that adds the item to a collection",
+    "The empty state of a favourites screen prompting the first save"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Bookmark add icon mean?",
+      "a": "It marks the action that keeps an item and saves it as a new favourite, so the person can find it again. It is about adding a new saved entry, not changing one that already exists."
+    },
+    {
+      "q": "When should I use Bookmark add instead of a plain bookmark icon?",
+      "a": "Use Bookmark add where the action creates a new saved item, such as saving an article or a search result. A plain bookmark suits a control that toggles an existing item on and off."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "inbox",
+  "sourceHash": "8021851d0073f2f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Inbox icon for received messages",
+  "description": "Arriving messages and requests land in the inbox, so this icon labels the main list where a person reads what has been received.",
+  "overview": "An inbox is where anything addressed to a person or a team first lands: messages, requests and notifications waiting to be read or handled. In a product it marks the main list of received items and often carries a count of what is still unread. People also search for it as a queue, since work that arrives and waits to be picked up behaves the same way.",
+  "useCases": [
+    "The unread count badge on the inbox item in a messaging app's main navigation",
+    "The header of a support tool's list of incoming customer requests",
+    "An empty state shown when a mail client has no received messages to display"
+  ],
+  "faqs": [
+    {
+      "q": "What does the inbox icon mean?",
+      "a": "It represents the tray where new messages, requests and notifications arrive, so it points to the list of received items waiting to be read or handled."
+    },
+    {
+      "q": "When should I use an inbox icon instead of a mail envelope?",
+      "a": "Use it for the list of received items and its unread count. An envelope usually stands for sending or composing a message, while the inbox stands for what has arrived."
+    }
+  ]
+}

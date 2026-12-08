@@ -1,0 +1,24 @@
+{
+  "slug": "stream",
+  "sourceHash": "dd7c14d59051a042",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stream icon for realtime data and event flow",
+  "description": "The stream icon stands for data or tokens arriving continuously in real time. It fits pipeline views and live event screens.",
+  "overview": "Streaming means data or tokens arrive continuously in real time instead of in batches, so a product has to show that flow as it happens. Developers also search for this as an event stream, and the icon marks the place where live data enters or moves through a system. It appears in pipeline views, connection settings and status areas where someone checks that events are still arriving.",
+  "useCases": [
+    "The live events panel of a data pipeline dashboard",
+    "A Kafka topic list showing incoming messages",
+    "Status badge on a connection that is receiving tokens in real time"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stream icon mean in a data interface?",
+      "a": "It marks data or tokens that arrive continuously in real time rather than in batches, so it usually sits next to live feeds, pipelines and event sources."
+    },
+    {
+      "q": "When should I use the stream icon instead of a batch icon?",
+      "a": "Use it where events or tokens arrive continuously as they happen, such as a live feed or an event stream view, and keep batch icons for grouped, scheduled loads."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "credit-entry",
+  "sourceHash": "4ec1cd176d8eefff",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Credit entry icon for right-side accounting",
+  "description": "Credit entry icon: a T-account with a posting on its right side, used in ledgers and journal views to mark money recorded as a credit.",
+  "overview": "A credit entry is a posting recorded on the right side of a T-account, and this icon shows exactly that placement. Product teams use it where ledgers, journals and account balances are displayed, so a reader can tell a credit posting apart from a debit at a glance. It also fits labels and filters that sort entries by side.",
+  "useCases": [
+    "The credit column of a general ledger table",
+    "Journal entry rows marked as credit postings",
+    "A filter control that shows only right-side entries"
+  ],
+  "faqs": [
+    {
+      "q": "What does a credit entry mean in bookkeeping?",
+      "a": "It is an amount recorded on the right side of a T-account. The icon shows that right-side placement so the posting reads as a credit rather than a debit."
+    },
+    {
+      "q": "Where should the credit entry icon appear in an accounting interface?",
+      "a": "Anywhere postings are listed or labelled: ledger tables, journal entry rows, account balance summaries and filters that narrow a list to credit entries."
+    }
+  ]
+}

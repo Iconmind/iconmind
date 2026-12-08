@@ -1,0 +1,24 @@
+{
+  "slug": "claim-denied",
+  "sourceHash": "9a7baf813fe284c3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Claim denied icon for declined claims",
+  "description": "Claim denied icon: a request an insurer has turned down. It labels the status of a rejected case in a claims list or case detail view.",
+  "overview": "A claim denial is the point where a submitted request comes back turned down, and the person handling the case needs to see that outcome at a glance. In a product this shows up as a status marker on a claim record, in a list of cases and on the detail view where an adjuster reviews the decision. Searchers also look for it as a declined claim or a claim refused, and the umbrella with a cross carries that meaning without extra text.",
+  "useCases": [
+    "The status column of a claims queue, marking each case that came back denied",
+    "A case detail header where an adjuster records that the claim was turned down",
+    "The notification sent to a policyholder whose request was rejected"
+  ],
+  "faqs": [
+    {
+      "q": "What does the claim denied icon mean?",
+      "a": "It stands for a claim that has been turned down. The umbrella with a cross on its canopy shows the request rejected, so the icon marks a denied outcome rather than a pending or approved one."
+    },
+    {
+      "q": "Where should a claim denied icon appear in a claims interface?",
+      "a": "Place it wherever a claim's outcome is shown: the status column of a claims list, the header of a case detail view, or a notice telling a policyholder the request was refused."
+    }
+  ]
+}

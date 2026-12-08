@@ -1,0 +1,24 @@
+{
+  "slug": "token-expiry",
+  "sourceHash": "c64b655e4fa95abf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Token expiry icon for expiring credentials",
+  "description": "Token expiry icon marks a credential that stops working after a set time, shown beside session timers and key lists.",
+  "overview": "Token expiry covers credentials that stop being valid after a fixed period, so a product has to show how long a session or key still has. It turns up in account security screens, API key tables and admin panels where someone sets a TTL or checks when access runs out. Developers often search for it as credential ttl when they need a marker for that countdown.",
+  "useCases": [
+    "The session timeout field in an account security settings page",
+    "An API key table column showing when each key stops working",
+    "A banner warning that the current login expires soon"
+  ],
+  "faqs": [
+    {
+      "q": "What does the token expiry icon mean?",
+      "a": "It represents a credential that expires after a while, drawn as a key with a clock in its head. Use it wherever a session, token or key has a limited lifetime."
+    },
+    {
+      "q": "Where should a token expiry icon go in an interface?",
+      "a": "Place it next to TTL values, countdowns and expiry dates, such as in an API key list or a session settings form, so the time limit reads as part of the credential."
+    }
+  ]
+}

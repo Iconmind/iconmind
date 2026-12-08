@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-error",
+  "sourceHash": "6c35c450494ac499",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP error icon for failed tool calls",
+  "description": "An MCP error icon marks a call that came back wrong, shown beside failed tool calls and rejected requests in a client log.",
+  "overview": "For anyone building an MCP client or server, this icon marks a call that came back wrong: a fault the server rejected rather than a result. It belongs wherever a request's outcome is shown, such as a transport log, a tool call history or a status row, so a failed call reads differently from a successful one at a glance. Developers often search for it as a json-rpc error marker.",
+  "useCases": [
+    "The status column of a tool call history, marking each call the server rejected",
+    "An error row in a transport log after a request comes back wrong",
+    "The failure state on a request detail panel in an MCP client"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP error icon mean?",
+      "a": "It stands for an MCP call that came back wrong: a fault the server rejected, rather than a successful result. It is used to mark failure, fault and rejected states."
+    },
+    {
+      "q": "When should I show this icon instead of a success mark?",
+      "a": "Show it when a call returns an error or the server rejects the request, so the failed outcome is distinct from a completed call in logs and status rows."
+    }
+  ]
+}

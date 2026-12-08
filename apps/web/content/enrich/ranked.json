@@ -1,0 +1,24 @@
+{
+  "slug": "ranked",
+  "sourceHash": "92b21ce7b6fdd351",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Ranked icon for tier and placement",
+  "description": "The Ranked icon marks the tier a player sits in after placement matches, shown on profiles and match history screens.",
+  "overview": "Ranked covers the tier a player sits in once placement matches are done. In a product it appears wherever a player checks standing: a profile badge, a post-match summary or a leaderboard row. People also search for it as your tier, so the label should read clearly next to the badge.",
+  "useCases": [
+    "The tier badge on a player profile above the match history",
+    "A post-placement summary screen showing where a player landed",
+    "The ranked play column in a seasonal leaderboard table"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Ranked icon mean?",
+      "a": "It stands for the tier a player sits in. Use it next to a tier name or badge so the label reads as standing rather than a single match result."
+    },
+    {
+      "q": "When should I show the Ranked icon instead of a match result?",
+      "a": "Show it where the screen reports placement or standing, such as a profile badge or a post-placement summary, not on individual match scores."
+    }
+  ]
+}

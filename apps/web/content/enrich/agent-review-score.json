@@ -1,0 +1,24 @@
+{
+  "slug": "agent-review-score",
+  "sourceHash": "ccb02011cb4afd6b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent review score icon for rating an agent",
+  "description": "Rating an agent's work in review is what the Agent review score icon marks, pairing the agent with score bars in evaluation screens.",
+  "overview": "An agent's work is checked in review and given a score, and that result needs a place to live in the product. The Agent review score concept pairs the agent with score bars, so a rating reads as a judgement on that agent's output rather than a loose number. It appears in evaluation and reflection views, agent detail panels and review summaries where a team compares how agents performed.",
+  "useCases": [
+    "The results column of an agent evaluation dashboard",
+    "A review summary panel listing each agent's rating",
+    "The reflection step after an agent's task is checked"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Agent review score icon mean?",
+      "a": "It stands for how an agent's work was rated in review. The drawing puts an agent next to a set of score bars, so the rating is tied to that agent's output rather than standing alone."
+    },
+    {
+      "q": "Where should an agent rating icon go in an interface?",
+      "a": "Use it wherever a review score for an agent is shown: evaluation dashboards, agent detail panels and review summaries. It also fits the reflection step after an agent's task has been checked."
+    }
+  ]
+}

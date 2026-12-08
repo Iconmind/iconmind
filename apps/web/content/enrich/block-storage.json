@@ -1,0 +1,24 @@
+{
+  "slug": "block-storage",
+  "sourceHash": "95855aab62d0c951",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Block storage icon for attached disk volumes",
+  "description": "Block storage icon stands for a disk volume attached to a single machine as a local drive, shown wherever cloud storage is configured.",
+  "overview": "Block storage gives a machine its own disk volume, mounted like a local drive rather than shared across many hosts. In a product it appears wherever storage is provisioned and inspected: volume lists, attachment settings and the disk details of a single instance. Developers also search for it as ebs when they need to mark persistent storage tied to one server.",
+  "useCases": [
+    "The volume list in a cloud console, showing which disk is attached to which instance",
+    "The storage section of a server detail page, next to the attached volume and its mount point",
+    "A provisioning form where a new disk volume is added to a single machine"
+  ],
+  "faqs": [
+    {
+      "q": "What does the block storage icon represent?",
+      "a": "It represents a disk volume attached to one machine, mounted and used like a local drive. It marks storage that belongs to a single host rather than being shared."
+    },
+    {
+      "q": "When should I use the block storage icon instead of a general storage icon?",
+      "a": "Use it when the screen is about a disk volume attached to one machine, such as a volume list or an instance's disk details. A general storage icon fits broader storage areas."
+    }
+  ]
+}

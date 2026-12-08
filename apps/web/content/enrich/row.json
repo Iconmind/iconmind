@@ -1,0 +1,24 @@
+{
+  "slug": "row",
+  "sourceHash": "f26de3178ed54b32",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Row icon for one record across a table",
+  "description": "The row icon marks one record read across a table, every field for a single item, as shown in a data grid or query result.",
+  "overview": "A row is one record read across a table: every field for a single item, which is how most people picture a tuple or entry once it lands in a grid. In a product it shows up wherever data is listed line by line, from a query result to a table editor, and it helps users tell a single record apart from the columns that describe it.",
+  "useCases": [
+    "The results grid of a SQL editor, marking the line a query returns",
+    "A table editor toolbar button that inserts a new record",
+    "The selected state of one entry in a data preview panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does a row mean in a table?",
+      "a": "A row is one record read across a table: it holds every field for a single item, so each column gives one value for that item."
+    },
+    {
+      "q": "Is a row the same as a record or tuple?",
+      "a": "Yes, people search for this icon as record, tuple or one entry. All three name the same thing: the complete set of fields for a single item in a table."
+    }
+  ]
+}

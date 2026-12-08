@@ -1,0 +1,24 @@
+{
+  "slug": "stale-bookmark",
+  "sourceHash": "a747547676940197",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stale bookmark icon for outdated saved links",
+  "description": "A stale bookmark icon marks a saved link whose page has since changed, shown in bookmark lists and saved-items menus.",
+  "overview": "A stale bookmark stands for a saved link that points at a page which has since changed, so the entry no longer matches what the reader saved. In a product it appears beside saved items in a bookmark list, a reading queue or a saved-links menu, where it tells someone the entry needs a second look before they rely on it.",
+  "useCases": [
+    "The saved-links list in a browser, next to entries whose pages changed since they were saved",
+    "A reading queue row that flags an outdated bookmark before the reader opens it",
+    "The bookmark manager detail panel when a saved page no longer matches its stored title"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stale bookmark mean?",
+      "a": "It marks a bookmark to a page that has since changed, so the saved entry no longer reflects what the page now contains. It is also used for outdated bookmarks and dead links."
+    },
+    {
+      "q": "When should a stale bookmark icon appear in a list?",
+      "a": "Show it next to a saved link once the page behind it has changed, so people can tell which bookmarks need checking before they open or share them."
+    }
+  ]
+}

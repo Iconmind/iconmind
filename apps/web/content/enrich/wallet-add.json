@@ -1,0 +1,24 @@
+{
+  "slug": "wallet-add",
+  "sourceHash": "698ce39902c199bd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Add to wallet icon for adding a card or funds",
+  "description": "The add to wallet icon marks the action that puts a card or funds into a stored wallet, used on payment and account screens.",
+  "overview": "Add to wallet covers the moment a person puts a card or money into a wallet they keep in your product. It is the action control on payment and account screens, and it also labels the state that follows once an item has been stored. Developers often search for it as add funds when the wallet holds a balance rather than a card.",
+  "useCases": [
+    "The button that saves a newly entered card into the wallet on a checkout screen",
+    "A top up control on the account balance screen where funds are added",
+    "The empty wallet state that invites the first card or amount to be stored"
+  ],
+  "faqs": [
+    {
+      "q": "What does the add to wallet icon mean?",
+      "a": "It shows a wallet with a plus inside, standing for money or a card being put into a wallet. Use it for the action that stores a payment method or adds funds."
+    },
+    {
+      "q": "When should I use add to wallet instead of a plain wallet icon?",
+      "a": "Use add to wallet when the control performs the add action, such as saving a card or topping up a balance. A plain wallet icon suits the wallet screen itself."
+    }
+  ]
+}

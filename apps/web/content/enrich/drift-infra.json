@@ -1,0 +1,24 @@
+{
+  "slug": "drift-infra",
+  "sourceHash": "6879443a54328db5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Infrastructure drift icon for terraform state",
+  "description": "Infrastructure drift icon stands for a live environment that no longer matches its declared code, seen in state comparison screens.",
+  "overview": "Infrastructure drift happens when what is running no longer matches what was declared in code, often after a manual change or an unmanaged resource. For teams building platform tooling, the concept belongs on screens that compare declared and actual state, flag diverged resources, or ask someone to review a change before it is applied.",
+  "useCases": [
+    "The state comparison panel that lists resources diverged from the declared configuration",
+    "A change review row flagging an unmanaged resource found in the live environment",
+    "The summary card on a terraform plan screen counting resources that differ from code"
+  ],
+  "faqs": [
+    {
+      "q": "What does infrastructure drift mean?",
+      "a": "It means the running infrastructure no longer matches what was declared in code, so the live state and the declared state have diverged and someone needs to review the difference."
+    },
+    {
+      "q": "When should the drift icon appear in a dashboard?",
+      "a": "Use it wherever declared and actual state are compared, such as a plan summary, a resource list, or an alert about an unmanaged change that was made outside the code."
+    }
+  ]
+}

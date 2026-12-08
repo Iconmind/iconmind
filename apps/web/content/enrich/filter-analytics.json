@@ -1,0 +1,24 @@
+{
+  "slug": "filter-analytics",
+  "sourceHash": "3da32eb23a00f160",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Analytics filter icon for narrowed data",
+  "description": "An analytics filter icon stands for the slice of data currently in view, so reports and dashboards can show which segment is applied.",
+  "overview": "An analytics filter marks a narrowed view: the slice of data a report or dashboard is currently showing. For anyone building a product, it gives people a visible cue that what they see is a subset of the whole, not the full data set. It appears wherever a segment is applied, from report headers to saved views.",
+  "useCases": [
+    "The filter bar above a dashboard, showing which segment is currently applied",
+    "A saved report header that states the narrowed view it was built on",
+    "The empty state of a chart when a segment filter returns no rows"
+  ],
+  "faqs": [
+    {
+      "q": "What does the analytics filter icon mean?",
+      "a": "It represents the slice of data you are looking at, a segment narrowed down from the full set, so people can tell that a view shows a subset rather than everything."
+    },
+    {
+      "q": "When should I show a segment filter icon in a report?",
+      "a": "Show it whenever a filter or segment is active, so the narrowed view is clear at a glance, and keep it visible in saved reports that were built on a specific slice."
+    }
+  ]
+}

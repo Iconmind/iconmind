@@ -1,0 +1,24 @@
+{
+  "slug": "document-add",
+  "sourceHash": "af1d2afa06e5a8df",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document add icon for starting a new file",
+  "description": "The document add icon marks the action that opens a blank file or page, and it sits on new-file buttons in editors and file managers.",
+  "overview": "Document add stands for the action of starting a new file or page from nothing. In a product it usually appears as a toolbar button or menu entry that opens a blank document in the editor, so people can tell it apart from opening an existing file. Searches for new-file and file-plus usually mean this same action.",
+  "useCases": [
+    "The primary new-file button in the toolbar of a text editor",
+    "A create menu item in a file manager's folder view",
+    "The empty state button shown when a workspace has no documents yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the document add icon mean?",
+      "a": "It means starting a new file or page from scratch, shown as a blank document. Teams use it on buttons that create a blank document rather than opening an existing one."
+    },
+    {
+      "q": "When should I use document add instead of an open file icon?",
+      "a": "Use document add when the action creates a blank file or page. Use an open file icon when the action loads a file that already exists, since the two actions lead to different results."
+    }
+  ]
+}

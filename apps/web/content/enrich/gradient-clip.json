@@ -1,0 +1,24 @@
+{
+  "slug": "gradient-clip",
+  "sourceHash": "55bfa2c078940802",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Gradient clip icon for training update limits",
+  "description": "Capping update step size is what the gradient clip icon means. It sits in optimizer settings and training run configuration panels.",
+  "overview": "Gradient clipping keeps a single update step from growing past a set ceiling during training. For anyone building or tuning a model, the icon marks the control that sets that cap, so a run stays within the limit you chose. It shows up in optimizer settings, training configuration and run monitoring views, and some teams search for it as max norm.",
+  "useCases": [
+    "The optimizer settings panel where a maximum norm value is entered",
+    "A training run configuration form with a field for the clip value",
+    "The run summary that reports whether clipping was applied during training"
+  ],
+  "faqs": [
+    {
+      "q": "What does the gradient clip icon mean?",
+      "a": "It stands for gradient clipping, the practice of capping an update step so no single step is bigger than the ceiling you set."
+    },
+    {
+      "q": "Where does a gradient clip icon appear in a product?",
+      "a": "Usually beside the control that sets the cap, in optimizer settings or training configuration, and in run summaries that report clipping."
+    }
+  ]
+}

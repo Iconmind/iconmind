@@ -1,0 +1,24 @@
+{
+  "slug": "artifact-promote",
+  "sourceHash": "96fbcfc482373a01",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Promote artifact icon for release stages",
+  "description": "Approving a build output for the next stage: the promote artifact icon sits on pipeline approval and release controls.",
+  "overview": "Promotion is the point where a build output stops being a candidate and becomes something the next stage can consume. For a product team, the promote artifact icon labels the control or state that records that decision, so a pipeline view shows which outputs were cleared and which are still waiting. It turns up wherever a release or environment gate is shown.",
+  "useCases": [
+    "The approval button on a pipeline run that moves a build output to the release stage",
+    "A status column in the artifact list showing which builds were marked as release",
+    "The confirmation step before a deployment promotes an artifact to production"
+  ],
+  "faqs": [
+    {
+      "q": "What does the promote artifact icon mean?",
+      "a": "It stands for an artifact marked as good enough for the next stage, the pipe with a chevron lifting a bar. Use it wherever a build output is approved and moved forward in a pipeline."
+    },
+    {
+      "q": "Where does artifact promotion show up in a CI/CD interface?",
+      "a": "On pipeline run views, artifact lists and release gates, usually as a button or status next to the build output being cleared for the next stage."
+    }
+  ]
+}

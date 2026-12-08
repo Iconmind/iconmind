@@ -1,0 +1,24 @@
+{
+  "slug": "chat-reply",
+  "sourceHash": "ffca2027b3a9e210",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat reply icon for responding to a message",
+  "description": "Use the chat reply icon on the control that answers a message in a thread. It signals a response sent back to the sender.",
+  "overview": "A chat reply is the action of answering a specific message inside a conversation, keeping the response tied to what was said. In a product it appears on message threads, comment lists and inboxes, usually as a control next to a message or in a hover menu. Searchers also look for it as reply to message or respond.",
+  "useCases": [
+    "The reply control in the hover menu of a message in a team chat thread",
+    "A quoted reply block above the compose field in a support inbox",
+    "The respond action on a comment in a project discussion panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chat reply icon mean?",
+      "a": "It shows a speech bubble with an arrow pointing back, which stands for replying to a message. Use it wherever a person answers a specific message rather than starting a new conversation."
+    },
+    {
+      "q": "When should I use a chat reply icon instead of a plain send button?",
+      "a": "Use it on the action that answers an existing message, such as a reply control on a thread or comment. A send button covers any message, while this icon points back to the message being answered."
+    }
+  ]
+}

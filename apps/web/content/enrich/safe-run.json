@@ -1,0 +1,24 @@
+{
+  "slug": "safe-run",
+  "sourceHash": "687db67cbc66b9f9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Safe run icon for guarded execution",
+  "description": "A safe run icon marks a test or job that executes under guardrails, shown on run cards and status lists where execution is protected.",
+  "overview": "A safe run means a test or job executes inside defined guardrails, so the people running it know the execution is protected rather than open. In a developer tool it appears on run cards, status lists and execution details, marking which runs carry that protection. Teams also search for it as guarded execution when they describe this state in documentation.",
+  "useCases": [
+    "The run card in a test dashboard that shows a job executing under guardrails",
+    "A status column in a CI results list marking runs that are protected",
+    "The execution details panel where a guarded run is confirmed before it starts"
+  ],
+  "faqs": [
+    {
+      "q": "What does a safe run icon mean in a testing tool?",
+      "a": "It marks a run that executes inside its guardrails, so the run is guarded rather than open. The shield under the play on the run card carries that meaning."
+    },
+    {
+      "q": "When should I show the safe run icon instead of a plain run icon?",
+      "a": "Show it when the run is protected by guardrails and that protection is what the user needs to see, for example on a run card or in a status list of executions."
+    }
+  ]
+}

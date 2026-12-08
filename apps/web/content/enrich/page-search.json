@@ -1,0 +1,24 @@
+{
+  "slug": "page-search",
+  "sourceHash": "34e581c8fd3d2492",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Page search icon for find on page controls",
+  "description": "The page search icon marks the find in page action, letting someone jump to a word inside the current document.",
+  "overview": "Page search covers the action of locating a word or phrase inside the document already open, without leaving it. In a product it appears wherever a reader needs to scan a long page, so place it on the find bar, in the toolbar of a document viewer, or beside a search field that stays scoped to the current view. People also reach for it as find on page when they expect the shortcut to open a small search box over the content.",
+  "useCases": [
+    "The find bar that drops down over a long article in a browser",
+    "A search field in a PDF reader that only scans the open document",
+    "The toolbar button in a code editor that opens search within the current file"
+  ],
+  "faqs": [
+    {
+      "q": "Does page search mean searching the whole site or just the open page?",
+      "a": "Just the open page. The icon marks a search scoped to the document on screen, so it finds words in the current view rather than across a site or a collection of files."
+    },
+    {
+      "q": "Where should a find on page control sit in an interface?",
+      "a": "Close to the content it searches, usually in a toolbar above the document or in a small bar that appears over it. Keeping it near the page makes clear the search stays inside that document."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "location-alert",
+  "sourceHash": "44d2b6a14d5edfa5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Location alert icon for place warning notices",
+  "description": "Screens that flag a problem at a place use the location alert icon, a pin with a warning mark beside it.",
+  "overview": "A location alert tells someone that a specific place carries a warning or a condition worth knowing about. In a product it appears next to a pin, an address or a saved place, so the reader sees the problem at the spot rather than in a separate message. Searchers also come to it through map-pin-alert and place warning.",
+  "useCases": [
+    "A warning badge on a saved address in an account's places list",
+    "The pin detail panel on a map that flags a reported issue at that spot",
+    "A row in a delivery or service area table marked with a place warning"
+  ],
+  "faqs": [
+    {
+      "q": "What does the location alert icon mean?",
+      "a": "It shows a location pin beside an alert mark, meaning there is something to know about this place. The warning belongs to the spot, not to the whole screen."
+    },
+    {
+      "q": "When should I use a location alert instead of a plain warning icon?",
+      "a": "Use it when the warning is tied to a specific place, such as a pin on a map or an address in a list. A plain warning icon suits a message with no location attached."
+    }
+  ]
+}

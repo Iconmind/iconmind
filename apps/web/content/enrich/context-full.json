@@ -1,0 +1,24 @@
+{
+  "slug": "context-full",
+  "sourceHash": "4af80781b34efe21",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context full icon for max tokens and overflow",
+  "description": "Context full icon signals that a model's window holds no more tokens, used on token meters and input warnings.",
+  "overview": "A context full state means the model's window has no room left for more tokens, so new input cannot be added until something is removed or the request is shortened. Product teams show it wherever token capacity is tracked: a meter beside the prompt box, a warning before a long message is sent, or a log entry for a request that was cut short.",
+  "useCases": [
+    "The token meter beside a chat prompt box when the window reaches capacity",
+    "A warning banner shown before a long message is sent to the model",
+    "The status column of a request log marking a response that was truncated"
+  ],
+  "faqs": [
+    {
+      "q": "What does the context full icon mean?",
+      "a": "It marks a model's window as having no room left for more tokens. It appears where token capacity is tracked, such as a prompt box meter or a request log."
+    },
+    {
+      "q": "When should I show the context full icon instead of a warning?",
+      "a": "Show it when the window has actually reached capacity, not when it is merely close. A meter or log entry can carry it, while a warning banner explains what the user can do next."
+    }
+  ]
+}

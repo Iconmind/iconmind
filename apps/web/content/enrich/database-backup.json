@@ -1,0 +1,24 @@
+{
+  "slug": "database-backup",
+  "sourceHash": "214e7cfaa9084ba5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Database backup icon for data copy and restore",
+  "description": "Backup screens use the database backup icon to show a saved copy of the data, alongside restore and snapshot controls.",
+  "overview": "A database backup means a copy of the stored data kept aside so it can be brought back later. In a product, the concept appears wherever someone schedules copies, checks that a snapshot exists or starts a restore. Teams building admin and data tools use the icon to label those screens and actions, and people often search for it as back up data.",
+  "useCases": [
+    "The scheduled backup row in a database admin panel, showing the last saved copy",
+    "A restore point list where each entry carries the database backup icon",
+    "The snapshot store settings page where retention of copies is configured"
+  ],
+  "faqs": [
+    {
+      "q": "What does the database backup icon mean?",
+      "a": "It represents a copy of the data kept aside, so it marks backup jobs, saved snapshots and the restore points a team can return to."
+    },
+    {
+      "q": "Where should the database backup icon appear in an interface?",
+      "a": "Use it on backup schedules, snapshot lists and restore settings, anywhere a saved copy of the data is created, listed or brought back."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "colbert",
+  "sourceHash": "d011065fec4c81f1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "ColBERT icon for multi-vector retrieval models",
+  "description": "The ColBERT icon marks per-token embeddings, a multi-vector approach to retrieval in search and RAG tooling.",
+  "overview": "ColBERT keeps a separate vector for every token rather than compressing a passage into one embedding, so retrieval compares token-level representations. For a team building search or RAG features, the concept shows up wherever models, indexes or embedding strategies are chosen and inspected. ColBERTv2 is the later version of the same approach.",
+  "useCases": [
+    "The model picker in a retrieval pipeline configuration screen",
+    "An index settings panel where the embedding strategy is chosen",
+    "A search results debug view comparing token-level matches"
+  ],
+  "faqs": [
+    {
+      "q": "What does multi-vector mean in ColBERT?",
+      "a": "It means the model stores one vector per token instead of a single vector per document, so a passage is represented by many embeddings that are matched at token level during retrieval."
+    },
+    {
+      "q": "Where would a ColBERT icon appear in a product?",
+      "a": "Usually next to a model name or embedding option in search and RAG tooling, such as a retrieval model picker, an index configuration panel or a results debug view."
+    }
+  ]
+}

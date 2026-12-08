@@ -1,0 +1,24 @@
+{
+  "slug": "hnsw-graph",
+  "sourceHash": "6460b96a334501ba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "HNSW graph icon for vector search indexes",
+  "description": "A layered graph index for approximate nearest neighbour search, the HNSW graph icon marks vector search settings and index status.",
+  "overview": "For teams building retrieval, an HNSW graph stands for the layered index that keeps approximate nearest neighbour search fast as a collection grows. It shows up wherever a product exposes how vectors are indexed and queried, from index settings to search diagnostics. People also reach it through the phrase hierarchical navigable small world, which names the same structure.",
+  "useCases": [
+    "The index type selector in a vector collection's settings panel",
+    "A search diagnostics view showing which layers a query traversed",
+    "The retrieval configuration step of a RAG pipeline builder"
+  ],
+  "faqs": [
+    {
+      "q": "What does an HNSW graph represent in a search product?",
+      "a": "It represents a layered index for approximate nearest neighbour search: links are coarse on the top layers and fine below, so a query can move quickly toward nearby vectors."
+    },
+    {
+      "q": "Where should the HNSW graph icon appear in an interface?",
+      "a": "Use it wherever the index itself is the subject: the index type field of a collection, a retrieval settings screen, or a diagnostics view of how a query was routed."
+    }
+  ]
+}

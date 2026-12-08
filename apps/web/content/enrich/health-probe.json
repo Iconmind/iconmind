@@ -1,0 +1,24 @@
+{
+  "slug": "health-probe",
+  "sourceHash": "b570f809a93abcfa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Health probe icon for service liveness checks",
+  "description": "A health probe icon marks the scheduled check that confirms a service is alive. It appears beside container status and uptime rows.",
+  "overview": "A health probe is the scheduled request a platform sends to a running service to confirm it still responds. Teams watch probe results to tell a healthy instance from one that needs a restart. The icon marks probe configuration and the pass or fail state shown on a service's status page.",
+  "useCases": [
+    "The liveness probe row in a container's status panel",
+    "A failed readiness check flagged on a service detail page",
+    "The probe interval field in a deployment settings form"
+  ],
+  "faqs": [
+    {
+      "q": "What does a health probe check actually confirm?",
+      "a": "It confirms that the service answered on schedule, which tells the platform the instance is alive. A failed answer usually triggers a restart or takes the instance out of rotation."
+    },
+    {
+      "q": "How is a health probe different from a liveness check?",
+      "a": "People search both terms for the same idea: a scheduled poke that asks a service whether it is alive. The healthcheck label covers the same check in configuration files and dashboards."
+    }
+  ]
+}

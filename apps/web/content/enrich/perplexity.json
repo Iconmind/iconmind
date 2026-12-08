@@ -1,0 +1,24 @@
+{
+  "slug": "perplexity",
+  "sourceHash": "ca802f1b4f1b3ecc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Perplexity icon for model uncertainty",
+  "description": "Perplexity icon: how surprised a model is by text, a measure of uncertainty shown in evaluation reports and benchmark dashboards.",
+  "overview": "Perplexity measures how surprised a language model is by text, so a lower value means the model found the text more predictable. Teams building or evaluating models use it to compare checkpoints and flag uncertain outputs. It shows up in evaluation reports, benchmark tables and monitoring dashboards.",
+  "useCases": [
+    "The evaluation report section that compares perplexity across model checkpoints",
+    "A benchmark results table where each row lists a model's uncertainty score",
+    "The monitoring dashboard panel tracking perplexity on a validation set over time"
+  ],
+  "faqs": [
+    {
+      "q": "What does perplexity mean for a language model?",
+      "a": "It measures how surprised a model is by text. A lower value means the model found the text more predictable, so perplexity is read as a measure of uncertainty."
+    },
+    {
+      "q": "Where does a perplexity figure appear in a product?",
+      "a": "Usually in evaluation reports, benchmark tables and monitoring dashboards, where it is compared across checkpoints or tracked over time on a validation set."
+    }
+  ]
+}

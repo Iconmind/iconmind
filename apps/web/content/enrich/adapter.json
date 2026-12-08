@@ -1,0 +1,24 @@
+{
+  "slug": "adapter",
+  "sourceHash": "5d4d8d6dcb515116",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Adapter icon for LoRA and PEFT model tuning",
+  "description": "An adapter icon marks a small trained piece attached to a frozen model, used where LoRA and PEFT settings are listed.",
+  "overview": "An adapter is a small trained piece that is attached to a large model whose weights stay frozen, so a team can adjust behaviour without retraining the whole model. In a product it shows up wherever LoRA or PEFT settings are managed: a list of attached adapters, a picker for choosing one, or a panel showing which adapter is active. Searchers also reach this icon through the term plugin weights.",
+  "useCases": [
+    "The adapter list in a model settings page, showing each attached LoRA by name",
+    "A picker for choosing which adapter to load before a generation run",
+    "The active adapter badge on a playground screen where a frozen model is running"
+  ],
+  "faqs": [
+    {
+      "q": "What does the adapter icon mean in a model interface?",
+      "a": "It marks a small trained piece that is attached to a large frozen model, such as a LoRA or another PEFT method, rather than a full model of its own."
+    },
+    {
+      "q": "When should I show the adapter icon instead of a model icon?",
+      "a": "Use it when the item is a small trained piece attached to a frozen model, for example in a list of LoRA adapters or a picker for plugin weights, not for the base model itself."
+    }
+  ]
+}

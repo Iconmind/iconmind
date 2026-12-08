@@ -1,0 +1,24 @@
+{
+  "slug": "triage-agent",
+  "sourceHash": "14fb981b1f7a1b05",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Triage agent icon for sorting the queue",
+  "description": "The triage agent icon marks the first pass over a pile of tickets, ordering them by priority before anyone opens them.",
+  "overview": "Triage is the first pass over incoming work: someone or something sorts the pile by priority before anyone opens it. For a product team, that means the queue a support or operations group watches has an order before the first ticket is read. The triage agent icon marks that sorting step, so people can see where priority is assigned and where the funnel begins.",
+  "useCases": [
+    "The header of a support queue that orders tickets by priority",
+    "A sorting step in an agent workflow builder, placed before the review stage",
+    "The status badge shown while incoming tickets are being ranked"
+  ],
+  "faqs": [
+    {
+      "q": "What does the triage agent icon mean?",
+      "a": "It represents a triage agent that sorts a pile of tickets by priority before anyone opens them, so the icon stands for the first ordering pass over incoming work."
+    },
+    {
+      "q": "Where does a triage agent icon belong in a ticket queue?",
+      "a": "Put it on the screen or control that ranks incoming tickets, such as the queue header or the sorting step in a workflow, so people can see where priority is set."
+    }
+  ]
+}

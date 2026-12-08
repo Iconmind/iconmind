@@ -1,0 +1,24 @@
+{
+  "slug": "wait-event",
+  "sourceHash": "47d38d9197da8435",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Wait for event icon for automation pause steps",
+  "description": "The Wait for event icon marks a step that holds until a signal arrives, used in automation builders and trigger lists.",
+  "overview": "In an automation builder, a wait for event step holds the flow in place until something else signals that it can continue. That makes it a listener rather than a timer: the step stays open and reacts when the signal comes. It appears in trigger lists, node palettes and step summaries where someone is assembling a sequence that depends on an outside event.",
+  "useCases": [
+    "The trigger picker in an automation builder, as the option that listens for a signal",
+    "A paused step in a workflow canvas, showing the flow is held until the event fires",
+    "The status column of a run list, marking a job that is still waiting on its signal"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Wait for event icon mean?",
+      "a": "It stands for a step that holds in place until something happens and signals it to continue. The tags pause, signal and listen describe the same idea: the step is open and waiting, not finished."
+    },
+    {
+      "q": "When should a flow use a wait for event step instead of moving on?",
+      "a": "Use it when the next action depends on an outside signal rather than a fixed schedule. The step stays held until that signal arrives, so the sequence continues only after the event it listens for."
+    }
+  ]
+}

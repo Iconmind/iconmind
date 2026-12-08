@@ -1,0 +1,24 @@
+{
+  "slug": "vector-upsert",
+  "sourceHash": "b5b5fffc8619e211",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vector upsert icon for add embeddings",
+  "description": "The vector upsert icon stands for writing new or updated vectors into an index in one operation, shown on ingestion screens.",
+  "overview": "Vector upsert covers the write step that sends new or changed vectors into an index in one operation, so a pipeline does not need separate add and update calls. In a product it appears wherever embeddings enter the store: ingestion jobs, sync controls and the status row that reports how many vectors were written. Teams that upsert vectors on a schedule often watch this step to confirm the index matches the source data.",
+  "useCases": [
+    "The run button on a vector ingestion job that writes embeddings to the index",
+    "A status row reporting how many vectors an upsert wrote or replaced",
+    "The sync control that pushes changed documents into the vector store"
+  ],
+  "faqs": [
+    {
+      "q": "What does upsert mean for a vector index?",
+      "a": "It means one write operation adds vectors that are new and replaces vectors that already exist, so the index stays current without a separate insert and update step."
+    },
+    {
+      "q": "Where does a vector upsert action belong in an interface?",
+      "a": "Put it on the control or job that sends embeddings to the index, and pair it with a status line so people can see how many vectors were written."
+    }
+  ]
+}

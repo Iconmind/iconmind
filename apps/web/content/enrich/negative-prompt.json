@@ -1,0 +1,24 @@
+{
+  "slug": "negative-prompt",
+  "sourceHash": "c4f35eb02c6ff302",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Negative prompt icon for prompt constraints",
+  "description": "The negative prompt icon stands for content excluded from generation. It labels the exclusion field in a model's prompt settings.",
+  "overview": "A negative prompt is the instruction that tells a model what to leave out of what it generates. For anyone building a generation tool, the concept needs a clear place in the prompt settings, separate from the positive prompt, so people can state exclusions without mixing them into the main request. The icon marks that field and any control that adds or reviews an exclusion.",
+  "useCases": [
+    "The exclusion field in a text to image prompt panel",
+    "A settings row that adds a term to the negative prompt",
+    "The summary of prompt constraints before a generation runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the negative prompt icon mean?",
+      "a": "It stands for the negative prompt, the instruction that tells a model what to leave out of its output. The speech bubble with a minus marks fields and controls for those exclusions."
+    },
+    {
+      "q": "Where should a negative prompt control appear in a generation tool?",
+      "a": "Place it with the prompt settings, kept distinct from the main prompt so exclusions are not mixed into the request. It can also label a summary of prompt constraints before a run."
+    }
+  ]
+}

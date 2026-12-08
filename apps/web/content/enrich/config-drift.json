@@ -1,0 +1,24 @@
+{
+  "slug": "config-drift",
+  "sourceHash": "7c30a89facee2d58",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Config drift icon for diverged environments",
+  "description": "Config drift icon marks two environments whose settings have diverged, shown on a comparison view or an infrastructure dashboard.",
+  "overview": "Config drift happens when settings in one environment change and the others are left behind, so staging and production stop matching. For teams building infrastructure tooling, the concept covers any state where two environments are out of sync and someone needs to see it before a deploy. It appears in comparison views, audit reports and alerts about untracked change.",
+  "useCases": [
+    "The environment comparison view that lists settings differing between staging and production",
+    "An alert row on an infrastructure dashboard flagging an untracked change",
+    "The audit report section that records where two environments diverged"
+  ],
+  "faqs": [
+    {
+      "q": "What does config drift mean?",
+      "a": "It means two environments no longer match because their settings diverged, so one has a value the other does not. The icon marks that mismatch wherever environments are compared."
+    },
+    {
+      "q": "Where should a config drift icon appear in a dashboard?",
+      "a": "Put it next to any state where environments are out of sync: comparison tables, drift alerts and audit entries. It signals that settings need review before the next deploy."
+    }
+  ]
+}

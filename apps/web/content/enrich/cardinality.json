@@ -1,0 +1,24 @@
+{
+  "slug": "cardinality",
+  "sourceHash": "2f4ee4b58b909ad7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cardinality icon for distinct value counts",
+  "description": "The cardinality icon represents a column's count of distinct values, shown in table profiles and query planning panels.",
+  "overview": "Cardinality tells you how many distinct values a column actually holds, which shapes how a query gets planned and how selective a filter will be. In a product it shows up beside column statistics, query plan estimates and data profiling views, where the number guides indexing and join decisions. Engineers often search for it as distinct count or ndv when they want that figure at a glance.",
+  "useCases": [
+    "The column statistics panel of a table profile, next to the distinct value count",
+    "A query plan viewer, marking the estimated cardinality on a join step",
+    "The data quality report that flags columns with unusually low selectivity"
+  ],
+  "faqs": [
+    {
+      "q": "What does cardinality mean in a database?",
+      "a": "It is the number of distinct values a column actually holds. A column with many repeated entries has low cardinality, while one with mostly unique values has high cardinality."
+    },
+    {
+      "q": "When should I use the cardinality icon instead of a plain count icon?",
+      "a": "Use it when the number you are showing is distinct values rather than total rows. A plain count icon suggests row totals, while this one points to the distinct count or ndv figure."
+    }
+  ]
+}

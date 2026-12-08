@@ -1,0 +1,24 @@
+{
+  "slug": "agent-sleep",
+  "sourceHash": "f5056fb85c541467",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent sleep icon for idle and dormant agents",
+  "description": "Agent sleep icon: an agent with a Z beside it, showing an idle agent put to sleep until it is needed. It fits lifecycle status labels.",
+  "overview": "Agent sleep represents an agent that is idle and dormant, set aside until it is needed again. For anyone building an agent product, it gives that paused state a visible mark in lifecycle views, so people can tell a sleeping agent from one that is running. It shows up in agent lists, status badges and lifecycle timelines.",
+  "useCases": [
+    "The status badge on an agent row that is idle and dormant",
+    "A lifecycle timeline marking the step where an agent is put to sleep",
+    "The filter option for paused agents in an agent management list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent sleep icon mean?",
+      "a": "It shows an agent with a Z beside it: an idle agent put to sleep until it is needed. Use it wherever a product needs to mark that paused, dormant state."
+    },
+    {
+      "q": "Where should a sleeping agent icon appear in an interface?",
+      "a": "Common places are agent lists, status badges and lifecycle timelines, wherever a running agent and an idle one need to be told apart."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "task-merge",
+  "sourceHash": "b5a6ecfe3ff5ee80",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Task merge icon for combining parallel work",
+  "description": "On a run summary screen, the task merge icon marks the step that combines parallel work into one deliverable.",
+  "overview": "When several agents or branches run in parallel, someone has to bring their output back together. Task merge is that step: two halves of the work joined into one deliverable at the end. In a product it appears in run timelines, agent configuration panels and result views, wherever a developer needs to see that separate pieces of work become a single output.",
+  "useCases": [
+    "The final step of an agent run timeline, where parallel branches rejoin",
+    "A run summary panel showing combined output from several workers",
+    "Settings for an execution graph where two paths feed one deliverable"
+  ],
+  "faqs": [
+    {
+      "q": "What does the task merge icon mean?",
+      "a": "It represents the point where separate pieces of work are joined into one deliverable, typically the last step of a run that split work across parallel branches."
+    },
+    {
+      "q": "When should I use a task merge icon instead of a plain arrow?",
+      "a": "Use it where the meaning is combining work or joining results, such as a step that gathers output from several branches. A plain arrow only shows direction and does not say that the results are combined."
+    }
+  ]
+}

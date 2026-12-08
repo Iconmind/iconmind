@@ -1,0 +1,24 @@
+{
+  "slug": "order-by",
+  "sourceHash": "500319a6dec0fa0d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Order by icon for sorted query results",
+  "description": "The Order by icon stands for rows returned in the sequence the query requested, shown in result grids and query builders.",
+  "overview": "Order by sets the sequence of rows a query returns, so a result grid or report reads in the direction the user asked for. It appears in query builders, sort controls and data preview panels where ascending or descending order is chosen.",
+  "useCases": [
+    "The sort direction control above a query result grid",
+    "A column header menu for ascending and descending order",
+    "The order clause step in a visual SQL query builder"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Order by icon mean in a query?",
+      "a": "It marks the clause that decides the sequence of returned rows, so results come back ascending or descending as the query asked."
+    },
+    {
+      "q": "Where does the Order by icon appear in a data tool?",
+      "a": "It shows up on sort controls, column header menus and query builder steps, next to the setting that fixes the row order of a result set."
+    }
+  ]
+}

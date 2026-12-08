@@ -1,0 +1,24 @@
+{
+  "slug": "payment-success",
+  "sourceHash": "d72b26c51c940556",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Payment success icon for paid checkout",
+  "description": "Payment success icon marks a card payment that went through. It appears on checkout confirmation screens and in transaction histories.",
+  "overview": "Payment success tells a customer or an operator that a card payment went through. In a product, it appears at the end of checkout, in order confirmations and in payment records, so people can see the transaction was approved without reading a status label. Use it wherever a paid state needs to be recognised at a glance.",
+  "useCases": [
+    "The confirmation screen shown after a customer completes card checkout",
+    "The status column of an admin payments list, marking approved transactions",
+    "The receipt page for a paid order, next to the amount charged"
+  ],
+  "faqs": [
+    {
+      "q": "What does the payment success icon mean?",
+      "a": "It means a card payment was approved and the money went through. The card with a check under the band is used to show a completed transaction."
+    },
+    {
+      "q": "When should I use the payment success icon instead of a pending or failed icon?",
+      "a": "Use it only once a transaction is approved. For a payment still processing, show a pending state; for a declined one, show a failed state."
+    }
+  ]
+}

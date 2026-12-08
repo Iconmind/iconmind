@@ -1,0 +1,24 @@
+{
+  "slug": "sliding-window",
+  "sourceHash": "888b5a2e2d971070",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sliding window icon for overlapping chunking",
+  "description": "Sliding window icon: a frame that advances along text with an overlapping stride, used in chunking settings.",
+  "overview": "A sliding window is how a chunking step moves a frame along a document, taking a new chunk each time the frame advances by the stride, with the overlap kept between neighbours. It shows up wherever someone sets window size and stride before text is split for retrieval, and the icon marks those controls so the relationship between the frame and the text stays clear.",
+  "useCases": [
+    "The window size and stride fields in a chunking configuration panel",
+    "The overlap setting on a document indexing screen",
+    "A preview that steps through windowed chunks of a source text"
+  ],
+  "faqs": [
+    {
+      "q": "What does the stride mean in a sliding window?",
+      "a": "The stride is the distance the frame moves along the text between chunks. When it is smaller than the window, consecutive chunks overlap, which keeps context that would otherwise be cut at a boundary."
+    },
+    {
+      "q": "Where does a sliding window icon belong in a chunking interface?",
+      "a": "Next to the controls that set window size, stride and overlap, and on any preview that steps through windowed chunks, so the moving frame and its overlap are easy to read at a glance."
+    }
+  ]
+}

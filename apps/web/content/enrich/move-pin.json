@@ -1,0 +1,24 @@
+{
+  "slug": "move-pin",
+  "sourceHash": "706c2f5710dd1c0c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Move pin icon for relocating a marker on a map",
+  "description": "Use the move pin icon on map screens and address forms where a saved location can be dragged or reassigned to a new spot.",
+  "overview": "A move pin represents the action of taking a saved location and placing it somewhere else, which matters when a product lets people correct or update an address. It shows up in map editors, delivery address forms and saved place lists, usually as a handle or a button beside the current marker. People also find it when they search for relocate marker, since the same action covers moving a point on a map and reassigning a stored location.",
+  "useCases": [
+    "The drag handle on a map pin in a delivery address editor",
+    "A relocate marker button beside a saved place in a customer profile",
+    "The confirmation step after moving a store location on an admin map"
+  ],
+  "faqs": [
+    {
+      "q": "What does the move pin icon mean?",
+      "a": "It shows a location pin with an arrow in its head, standing for the action of moving a marker to a new spot on a map or in an address field."
+    },
+    {
+      "q": "When should I use a move pin instead of a plain pin?",
+      "a": "Use the plain pin to show where a place is, and the move pin when the user can change that position, such as dragging a marker or reassigning a saved address."
+    }
+  ]
+}

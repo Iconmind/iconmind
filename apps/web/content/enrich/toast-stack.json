@@ -1,0 +1,24 @@
+{
+  "slug": "toast-stack",
+  "sourceHash": "627f0e998c883ae7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Toast stack icon for notification queues",
+  "description": "A toast stack icon represents several transient messages waiting in line, shown where a product confirms actions or reports errors.",
+  "overview": "A toast stack stands for more than one short-lived message arriving at once, so a product needs a way to show them in order rather than on top of each other. It appears in settings for notification behaviour, in design system documentation, and in any panel that lists recent alerts. People also search for it as stacked toasts when they want a symbol for a snackbar queue.",
+  "useCases": [
+    "The notification settings panel where a user sets how many toasts appear at once",
+    "A design system page documenting the stacked toast component and its states",
+    "The corner of a dashboard where recent confirmations are listed in order"
+  ],
+  "faqs": [
+    {
+      "q": "What does a toast stack icon mean?",
+      "a": "It shows two notification toasts stacked and offset, standing for a queue of transient messages that appear one after another rather than all at once."
+    },
+    {
+      "q": "Where should a toast stack icon be used in an interface?",
+      "a": "Use it wherever a queue of short messages is the subject: notification settings, documentation of the toast component, or a list of recent alerts and confirmations."
+    }
+  ]
+}

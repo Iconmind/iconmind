@@ -1,0 +1,24 @@
+{
+  "slug": "currency-convert",
+  "sourceHash": "839d4ec766f43156",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Currency conversion icon for FX and billing",
+  "description": "Use the currency conversion icon where a price is shown in another currency, such as exchange rate displays and billing totals.",
+  "overview": "Currency conversion covers any screen where an amount is shown in a currency other than the one it was charged in. For product teams it marks the point where a rate is applied, so people can tell a converted total from an original one. It shows up in billing summaries, pricing tables and anywhere multi-currency amounts are listed.",
+  "useCases": [
+    "The exchange rate line on a billing summary that shows the converted total",
+    "A pricing table toggle that switches plan prices between currencies",
+    "The FX rate field in an invoice detail view for a cross-border charge"
+  ],
+  "faqs": [
+    {
+      "q": "What does the currency conversion icon mean?",
+      "a": "It stands for swapping one currency for another. The banknote with a two-way arrow marks a converted amount, an exchange rate or a multi-currency total."
+    },
+    {
+      "q": "Where should the currency conversion icon sit next to an amount?",
+      "a": "Place it beside the converted figure or the exchange rate line, so it reads as the rate applied rather than the original charge. Keep it off the base amount, which stays in the billing currency."
+    }
+  ]
+}

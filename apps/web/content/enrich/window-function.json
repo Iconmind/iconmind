@@ -1,0 +1,24 @@
+{
+  "slug": "window-function",
+  "sourceHash": "53a54cd1b47a3faa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Window function icon for SQL over clause rows",
+  "description": "The window function icon stands for SQL over clauses that read across a set of rows, seen in query editors and analytics tools.",
+  "overview": "A window function lets a query read across a set of related rows while still returning one result per row, which is what the over clause expresses in SQL. In a product, the concept turns up wherever people write or review queries, from a SQL editor to a data pipeline builder, so the icon labels those controls and the rows they act on.",
+  "useCases": [
+    "The over clause snippet in a SQL query editor's autocomplete list",
+    "A data pipeline step that computes running totals across ordered rows",
+    "The column settings panel where a user picks the rows a window spans"
+  ],
+  "faqs": [
+    {
+      "q": "What does a window function icon represent in SQL?",
+      "a": "It represents a calculation that reads across a set of neighbouring rows, defined by an over clause, while each row still returns its own result."
+    },
+    {
+      "q": "Where should the window function icon appear in a query tool?",
+      "a": "Place it on controls tied to over clauses and row windows, such as the autocomplete entry for the clause or the panel where a user sets which rows the window spans."
+    }
+  ]
+}

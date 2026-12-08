@@ -1,0 +1,24 @@
+{
+  "slug": "checkpoint-alert",
+  "sourceHash": "01b2aaf2332ea5c4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Checkpoint alert icon for save warnings",
+  "description": "A checkpoint alert icon marks a training checkpoint that needs attention, shown on run dashboards and save status panels.",
+  "overview": "In training pipelines a checkpoint is the saved state of a run, and a checkpoint alert tells the team that one of those saves needs attention. Builders surface it wherever checkpoints are listed or monitored, so a person can spot the flagged entry and decide what to do next. It is often searched as checkpoint warning.",
+  "useCases": [
+    "The checkpoint list of a training run dashboard, on the row that failed to save",
+    "A save status panel showing which checkpoint needs attention before the next run",
+    "The warning badge on a model version card in an experiment tracker"
+  ],
+  "faqs": [
+    {
+      "q": "What does a checkpoint alert mean in a training run?",
+      "a": "It signals that a saved checkpoint needs attention, for example a save that did not complete as expected. The icon marks that state in a checkpoint list or status panel."
+    },
+    {
+      "q": "When should I show the checkpoint alert icon instead of a plain warning?",
+      "a": "Use it when the warning is tied to a specific checkpoint, such as a save issue on one entry in a list. A plain warning fits problems that are not about a saved checkpoint."
+    }
+  ]
+}

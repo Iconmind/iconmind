@@ -1,0 +1,24 @@
+{
+  "slug": "cost-code",
+  "sourceHash": "bbc23dff52ace691",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cost code icon for expense allocation",
+  "description": "A cost code icon marks the category a spend is booked to, used on expense forms and allocation fields.",
+  "overview": "A cost code is the label that decides which budget or ledger line a spend lands on, so finance teams can report by category later. In a product it appears wherever someone records money: expense entry, invoice coding, purchase orders and budget reports. Teams often call the same field a cost centre or GL code, and the icon gives that field one consistent mark across screens.",
+  "useCases": [
+    "The cost code field on an employee expense claim form",
+    "Budget report column showing spend grouped by cost centre",
+    "Purchase order screen where a buyer assigns a GL code before approval"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cost code icon represent?",
+      "a": "It represents the code that assigns a cost to a specific pot, such as a department, project or ledger account, so the spend can be tracked and reported."
+    },
+    {
+      "q": "Where should a cost code icon appear in an app?",
+      "a": "Next to any field or column that holds the allocation itself: expense entry, invoice coding, purchase orders and budget breakdowns grouped by cost centre."
+    }
+  ]
+}

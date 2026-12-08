@@ -1,0 +1,24 @@
+{
+  "slug": "ingress-traffic",
+  "sourceHash": "f9eba7d4cfb14b40",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Ingress traffic icon for inbound requests",
+  "description": "The ingress traffic icon marks inbound requests crossing into a system, used on network and gateway screens.",
+  "overview": "Ingress traffic covers the requests that arrive from outside a boundary and cross into a system. In a product it appears on network, gateway and service screens where someone checks what is coming in. Teams also search for it as inbound-traffic when they need a label for the arriving side of a connection.",
+  "useCases": [
+    "The inbound traffic column on a gateway overview",
+    "A network diagram marking requests that cross into the cluster",
+    "The incoming traffic counter on a service detail panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the ingress traffic icon mean?",
+      "a": "It represents everything arriving from outside the boundary, so it labels the inbound side of a connection rather than the traffic leaving."
+    },
+    {
+      "q": "Where should ingress traffic appear in an interface?",
+      "a": "Place it on network, gateway or service screens beside counters, diagrams or lists that show requests coming in from outside the boundary."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "request-id-api",
+  "sourceHash": "edbe278c0b3b8a62",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Request ID icon for log correlation",
+  "description": "The Request ID icon marks the value that follows a single call through every log line it touches, shown beside a trace or log entry.",
+  "overview": "A request ID is the value a service attaches to one call so every log line, error and trace it produces can be tied back together. Teams building APIs show it in log tables, trace views and error details so support and on-call engineers can follow a single request across services. It is also known as a correlation id or the x-request-id header.",
+  "useCases": [
+    "The trace column of a log viewer that groups lines by request ID",
+    "An error detail panel showing the request ID to quote in a support ticket",
+    "The response headers section of an API reference for the x-request-id field"
+  ],
+  "faqs": [
+    {
+      "q": "What does a request ID icon mean?",
+      "a": "It stands for the identifier attached to one request so its log lines, errors and traces can be correlated across services, often sent as the x-request-id header."
+    },
+    {
+      "q": "When should I show a request ID in an interface?",
+      "a": "Show it wherever someone needs to follow or report one call: log tables, trace views, error detail panels and API response headers."
+    }
+  ]
+}

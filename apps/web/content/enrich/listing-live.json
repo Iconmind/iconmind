@@ -1,0 +1,24 @@
+{
+  "slug": "listing-live",
+  "sourceHash": "c37bce53208eb48f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Listing live icon for an active listing",
+  "description": "The listing live icon marks a listing that is up and for sale, shown beside an item's status in a seller's dashboard.",
+  "overview": "For a merchant building a product, a listing live state tells a seller that an item is published and available to buyers. It shows up wherever sellers manage their inventory: status columns, item detail panels and confirmation messages after publishing. Searchers also look for it as publish listing or listing active, so it belongs anywhere that state is set or confirmed.",
+  "useCases": [
+    "The status column of a seller's inventory table, next to each published item",
+    "A confirmation banner shown after a seller publishes a listing",
+    "The item detail panel where a seller checks if a listing is online"
+  ],
+  "faqs": [
+    {
+      "q": "What does the listing live icon mean?",
+      "a": "It represents a listing that is up and for sale: the item has been published and is active, so buyers can find it."
+    },
+    {
+      "q": "Where should a listing live icon appear in a seller dashboard?",
+      "a": "Place it beside the status of each item, in the inventory table or the item detail panel, and in the message that confirms a listing was published."
+    }
+  ]
+}

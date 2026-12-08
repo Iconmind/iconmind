@@ -1,0 +1,24 @@
+{
+  "slug": "staleness",
+  "sourceHash": "843bfbeb3df72f31",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Staleness icon for outdated data age",
+  "description": "Staleness icon represents outdated data and its age, used in data quality dashboards to flag records that are no longer current.",
+  "overview": "Staleness tells you how long since a value was last true, so teams can see which data is aging or out of date before it causes problems. It appears in data quality dashboards and monitoring views, often next to a last updated timestamp or an alert for expired records.",
+  "useCases": [
+    "The data quality dashboard column showing how many days since each table was refreshed",
+    "An alert badge on a monitoring view when a record is out of date",
+    "The aging data summary panel in a data engineering quality report"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Staleness icon mean?",
+      "a": "It represents the age of outdated data, showing how long since a value was last true. Use it to flag records that are old, aging or expired in data quality views."
+    },
+    {
+      "q": "Where should the Staleness icon appear in an interface?",
+      "a": "Place it next to last updated timestamps, in data quality dashboards, or on alerts for out of date records so teams can spot aging data quickly."
+    }
+  ]
+}

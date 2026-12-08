@@ -1,0 +1,24 @@
+{
+  "slug": "listbox",
+  "sourceHash": "571bf2be5822d509",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Listbox icon for option lists and selection",
+  "description": "The listbox icon marks a field where one option is selected from a visible list. It fits forms, settings and filter panels.",
+  "overview": "A listbox keeps its options visible and marks the one currently chosen, so people can see the full set before they commit. In a product it appears wherever a form or panel asks for a single value from a short, fixed set. Teams often search for it as a select list, since the two controls solve the same task of picking one option.",
+  "useCases": [
+    "The country field in a checkout form, opened to show the full option list",
+    "A settings panel where one display mode is chosen from a visible list",
+    "The filter sidebar on a search results page, with one category selected"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a listbox and a dropdown?",
+      "a": "A listbox keeps its options visible on the page with one marked as selected, while a dropdown hides them until opened. The icon shows the visible list with a highlighted choice."
+    },
+    {
+      "q": "When should I use a listbox instead of a select list?",
+      "a": "Use a listbox when the set of options is short and seeing them all at once helps the choice. A select list is the same idea in a more compact control."
+    }
+  ]
+}

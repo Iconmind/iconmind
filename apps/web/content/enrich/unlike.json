@@ -1,0 +1,24 @@
+{
+  "slug": "unlike",
+  "sourceHash": "f512f7fbf5164fa8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Unlike icon for taking a like back",
+  "description": "A screen uses the Unlike icon to let someone take a like back. It belongs in like buttons and favourite toggles.",
+  "overview": "Likes are easy to give and sometimes need to be taken back, so an interface needs a clear control for that second action. The Unlike icon covers removing a like or un-favouriting an item, and it often appears as the pressed state of a heart button or in activity lists where a reaction can be undone. People also search for it as heart-off when they want the opposite of a filled heart.",
+  "useCases": [
+    "The pressed state of a heart button on a post, where a second tap removes the like",
+    "A favourites list where each saved item has a control to un-favourite it",
+    "An activity feed entry that lets someone take back a reaction they left"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Unlike icon mean?",
+      "a": "It shows a heart with an X beside it, standing for the action of taking a like back or un-favouriting something. Use it wherever a reaction can be removed, such as the pressed state of a like button."
+    },
+    {
+      "q": "When should I show the Unlike icon instead of a heart?",
+      "a": "Show it once an item has already been liked or favourited, so the control signals that tapping again removes the reaction. A plain heart fits the unliked state."
+    }
+  ]
+}

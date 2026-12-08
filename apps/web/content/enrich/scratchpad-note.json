@@ -1,0 +1,24 @@
+{
+  "slug": "scratchpad-note",
+  "sourceHash": "40609f0eb9904fa0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scratchpad note icon for agent working notes",
+  "description": "A scratchpad note icon stands for the working notes an agent keeps while it thinks, shown beside a session's context or memory panel.",
+  "overview": "A scratchpad note is the place an agent writes down what it works out mid-task: partial results, reminders, and context it wants to keep close. In a product it usually appears as a panel or tab beside the conversation, so people can look at the working notes behind a run. Teams building agent tools also use it to label stored scratch memory that carries across steps.",
+  "useCases": [
+    "The context panel beside an agent chat that lists the notes kept during the current run",
+    "A tab in a debugging view showing the scratch memory an agent built up before answering",
+    "The empty state of a new session, prompting the agent to start its working notes"
+  ],
+  "faqs": [
+    {
+      "q": "What does a scratchpad note icon mean?",
+      "a": "It marks the working notes an agent keeps while it thinks: the partial results and reminders it writes down during a task rather than showing to the user."
+    },
+    {
+      "q": "Where should the scratchpad note icon go in an agent interface?",
+      "a": "Next to the panel or tab that holds the agent's working notes, and on any control that opens or clears that scratch memory for a session."
+    }
+  ]
+}

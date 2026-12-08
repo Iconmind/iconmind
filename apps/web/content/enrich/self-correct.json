@@ -1,0 +1,24 @@
+{
+  "slug": "self-correct",
+  "sourceHash": "083969f27c038278",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Self-correct icon for revising a wrong answer",
+  "description": "A self-correct icon means a model caught its own error and amended the answer. It belongs on agent review screens and step logs.",
+  "overview": "Self-correct covers the moment a model rejects its own output and produces a second attempt. For product teams building agents, the concept marks a step where an answer was checked and amended rather than sent as first drafted, so reviewers can see that a correction happened. It appears in reflection and critique panels, retry logs and review tools where someone inspects what the model changed.",
+  "useCases": [
+    "The reflection step, where an agent reviews its own output before replying",
+    "A run log entry marking a retried answer after the model caught a mistake",
+    "The review panel where a person inspects what the model amended"
+  ],
+  "faqs": [
+    {
+      "q": "What does the self-correct icon mean?",
+      "a": "It marks the point where a model noticed its own mistake and fixed it. The correction can mean revising an earlier answer, amending a draft before release, or making a second attempt after a failed check."
+    },
+    {
+      "q": "Where does a self-correct step appear in an agent interface?",
+      "a": "It sits in reflection or critique steps, in retry logs, and in review tools where an operator checks the amended answer. The icon signals that the visible answer was revised, not sent as first written."
+    }
+  ]
+}

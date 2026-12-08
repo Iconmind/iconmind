@@ -1,0 +1,24 @@
+{
+  "slug": "terraform",
+  "sourceHash": "fb74bc0f738d0584",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Terraform icon for declared infrastructure",
+  "description": "Terraform icon for infrastructure as code: it marks the declared files, the plan step and the apply step in a provisioning workflow.",
+  "overview": "Terraform represents infrastructure that is declared in files, then planned and applied as code rather than configured by hand. For a product team, it is the shorthand for a repeatable provisioning workflow where a plan is reviewed before changes are applied. It shows up in pipeline views, change previews and run histories, and is often searched as infrastructure as code.",
+  "useCases": [
+    "The plan review step of a provisioning pipeline, before any change is applied",
+    "A run history list showing which declared infrastructure changes succeeded",
+    "The environment settings screen where infrastructure is managed as code"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Terraform icon mean?",
+      "a": "It stands for infrastructure declared in files and then planned and applied as code, so it marks the steps where a change is previewed and then applied."
+    },
+    {
+      "q": "Where should a Terraform icon appear in an interface?",
+      "a": "Next to plan and apply actions, in pipeline and run history views, and anywhere a team reviews declared infrastructure changes before they are applied."
+    }
+  ]
+}

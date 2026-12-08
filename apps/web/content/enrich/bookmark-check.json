@@ -1,0 +1,24 @@
+{
+  "slug": "bookmark-check",
+  "sourceHash": "48f1c94f72966a67",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bookmark check icon for saved and kept items",
+  "description": "The bookmark check icon signals that an item is already added to a list. It sits on save buttons and cards to show the work is done.",
+  "overview": "For anyone building a reading list, a saved items view or a collection feature, the bookmark check gives people a clear signal that something is already in their list. It shows up on article cards, in save buttons and beside entries in a saved items panel, where the mark replaces the plain bookmark once the action is complete. People also search for it as the already added state of a save control.",
+  "useCases": [
+    "The save button on an article card, switched to its checked state after the reader saves the piece",
+    "Each row in a saved items panel, confirming the entry is kept in the list",
+    "A collection detail screen, marking the links a user has already added"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bookmark check icon mean?",
+      "a": "It shows that an item is already saved and kept in a list of bookmarks, so the reader knows the save action is done and the entry will be there later."
+    },
+    {
+      "q": "When should a save button switch to the bookmark check?",
+      "a": "After the item has been added to the list. The plain bookmark invites the action, and the check confirms it, so the same control shows both states."
+    }
+  ]
+}

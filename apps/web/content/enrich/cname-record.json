@@ -1,0 +1,24 @@
+{
+  "slug": "cname-record",
+  "sourceHash": "b78cf17692bbc106",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "CNAME record icon for DNS alias lookups",
+  "description": "A CNAME record icon stands for a DNS alias: one name that resolves through another name. It fits DNS and domain settings screens.",
+  "overview": "A CNAME record lets one hostname stand in for another, so the alias resolves by looking up the canonical name it points to. In a product it shows up in DNS management panels, domain settings and network configuration views, where teams need to see that a name is indirect rather than a direct address.",
+  "useCases": [
+    "The DNS records table in a domain management console, marking an entry as an alias",
+    "A record type selector in a DNS editing form, with CNAME chosen for a hostname",
+    "The network settings view where a subdomain is mapped to a canonical name"
+  ],
+  "faqs": [
+    {
+      "q": "What does a CNAME record point to?",
+      "a": "It points to another name, the canonical name, which is looked up in turn. The alias itself holds no address, so resolution follows the target name."
+    },
+    {
+      "q": "When should a DNS entry use a CNAME instead of a direct address?",
+      "a": "Use it when one hostname should mean another name, such as an alias for a subdomain. The lookup then continues to the canonical name rather than stopping at the alias."
+    }
+  ]
+}

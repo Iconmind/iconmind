@@ -1,0 +1,24 @@
+{
+  "slug": "inter-annotator",
+  "sourceHash": "225533099cb8f1a3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Inter-annotator agreement icon",
+  "description": "Inter-annotator agreement icon stands for how often two labellers give the same label, shown in annotation quality reports.",
+  "overview": "Inter-annotator agreement measures how often two people labelling the same data reach the same answer, which tells a team whether its labels are consistent enough to trust. It shows up in annotation quality dashboards, dataset review screens and reports that track kappa scores over time.",
+  "useCases": [
+    "The agreement summary row of an annotation quality dashboard",
+    "A dataset review screen comparing two labellers' labels side by side",
+    "The kappa score panel in a model evaluation report"
+  ],
+  "faqs": [
+    {
+      "q": "What does inter-annotator agreement mean?",
+      "a": "It is a measure of how often two labellers assign the same label to the same item. High agreement suggests the labelling guidelines are clear and the labels can be trusted."
+    },
+    {
+      "q": "Where does the inter-annotator agreement icon belong in a product?",
+      "a": "It fits annotation quality dashboards, dataset review screens and evaluation reports, anywhere a team checks label consistency or reads a kappa score."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "lifecycle",
+  "sourceHash": "ecf3a6394b717e91",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lifecycle icon for phases and states",
+  "description": "The lifecycle icon marks the phases a thing passes through, and it labels state timelines and agent status views.",
+  "overview": "A lifecycle covers the phases something passes through: born, works, rests, gone. For a team building a product, it gives a name to the state model behind agents, jobs or records, so a screen can show where each one sits. It shows up in status columns, phase timelines and detail views that trace a record from start to end.",
+  "useCases": [
+    "The state column of an agent dashboard, showing which phase each agent is in",
+    "A phase timeline on a job detail page that traces a run from start to end",
+    "The empty state of a records list before any lifecycle events are logged"
+  ],
+  "faqs": [
+    {
+      "q": "What does the lifecycle icon mean?",
+      "a": "It stands for the phases something passes through: born, works, rests, gone. Teams use it to label state models, phase timelines and status views for agents or records."
+    },
+    {
+      "q": "Where should a lifecycle icon go in an interface?",
+      "a": "Put it on the control or heading that opens a state timeline, a status column or a detail view tracing a record from start to end, so the phases read as one sequence."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "message-thread",
+  "sourceHash": "34f11b4f6c5275ba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Message thread icon for threaded replies",
+  "description": "A message thread icon marks a conversation where replies stay grouped under the original message, used in inboxes and comment panels.",
+  "overview": "A message thread groups a reply with the message it answers, so a conversation stays readable as it grows. In a product it appears wherever people follow a discussion: inbox rows, comment panels and notification lists that point back to the original post. Developers also search for it as message-square-text when picking a marker for a threaded reply.",
+  "useCases": [
+    "The reply count badge on an inbox row that has more than one response",
+    "A comment panel where each reply is indented under the message it answers",
+    "The notification entry that links back to a thread the user follows"
+  ],
+  "faqs": [
+    {
+      "q": "What does a message thread icon mean?",
+      "a": "It stands for a conversation where replies are grouped under the original message, so the whole exchange reads as one thread rather than separate messages."
+    },
+    {
+      "q": "Where should a threaded reply icon appear in an interface?",
+      "a": "Place it next to reply counts, indented replies in a comment panel, or notification entries that open a conversation thread."
+    }
+  ]
+}

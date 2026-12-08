@@ -1,0 +1,24 @@
+{
+  "slug": "delegate-access",
+  "sourceHash": "52e0c5787153f36b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delegate access icon for delegated permissions",
+  "description": "Delegate access icon: rights handed on to someone else, shown where an account passes permissions to another person.",
+  "overview": "Delegate access covers the case where one person hands their rights on to someone else, so the second person can act on their behalf. In a product it appears wherever permissions are assigned to another account, such as sharing a mailbox or passing an approval duty to a colleague. Teams often search for it as delegated permissions when they build that flow into an admin screen.",
+  "useCases": [
+    "The sharing panel where an account owner grants mailbox access to a colleague",
+    "An admin row that marks a user acting on behalf of another account",
+    "The confirmation step before an approval duty is passed to a deputy"
+  ],
+  "faqs": [
+    {
+      "q": "What does the delegate access icon mean?",
+      "a": "It stands for rights handed on to someone else: one person passes their access to another, who can then act on their behalf."
+    },
+    {
+      "q": "Where should a delegate access icon appear in an interface?",
+      "a": "Anywhere permissions are granted to another person: sharing panels, admin lists of delegated permissions, and the step that confirms a duty is passed on."
+    }
+  ]
+}

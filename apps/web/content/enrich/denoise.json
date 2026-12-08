@@ -1,0 +1,24 @@
+{
+  "slug": "denoise",
+  "sourceHash": "197e04a520f41567",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Denoise icon for cleaning up a noisy signal",
+  "description": "A denoise icon marks the step that takes noise out of a signal. It belongs on the control that cleans and smooths a noisy source.",
+  "overview": "Denoise means removing the noise from a signal so what remains is clean and smooth. In a product it marks the control or step that cleans up a noisy source before anyone works with it, and people often reach for it when they want to clean up a recording or image.",
+  "useCases": [
+    "The cleanup control in an audio editor that removes background noise from a recording",
+    "The filter step in an image tool that smooths artifacts out of a noisy source",
+    "The restore action in a media pipeline that cleans up a degraded signal"
+  ],
+  "faqs": [
+    {
+      "q": "What does the denoise icon mean?",
+      "a": "It stands for taking the noise out of a signal, smoothing and cleaning it so the result is usable. The icon marks the control or step that does that cleanup."
+    },
+    {
+      "q": "Where does a denoise control belong in an interface?",
+      "a": "Anywhere a noisy source has to be cleaned before use, such as an audio editor, an image tool or a media pipeline. It marks the action that smooths and restores the signal."
+    }
+  ]
+}

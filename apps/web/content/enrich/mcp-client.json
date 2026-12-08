@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-client",
+  "sourceHash": "1dee09bf6c19fd13",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP client icon for host and tool requests",
+  "description": "The MCP client icon marks the caller that asks a server for tools, resources and prompts. It sits in setup and connection views.",
+  "overview": "An MCP client is the host side of a connection: the part that reaches out to a server and asks it for tools, resources and prompts. In a product it marks the end of the link that initiates requests, so people can tell it apart from the server that answers them. You will see it in connection setup, status panels and any list that names both ends of an MCP link, often labelled host or consumer.",
+  "useCases": [
+    "The connection setup screen where a user points the app at an MCP server",
+    "A status panel listing the active MCP client and the server it is connected to",
+    "The role label on a settings page that names the host side of an MCP link"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP client icon represent?",
+      "a": "It represents the host side of an MCP connection, the part that asks a server for tools, resources and prompts. It is the caller in the exchange, not the server that answers."
+    },
+    {
+      "q": "Where should an MCP client icon appear in an interface?",
+      "a": "Use it wherever the host side of a connection is named: connection setup, status panels and role labels that separate the client from the server it talks to."
+    }
+  ]
+}

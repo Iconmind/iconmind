@@ -1,0 +1,24 @@
+{
+  "slug": "composite-key",
+  "sourceHash": "2f474460f58eed68",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Composite key icon for compound primary keys",
+  "description": "Composite key icon: it stands for a primary key built from more than one column, used in table design and schema views.",
+  "overview": "A composite key is a key made of more than one column together, so no single column identifies a row on its own. In a data model or table editor it marks the columns that form the key as a group. People also search for it as a compound key, and the icon appears beside that constraint wherever the schema is shown.",
+  "useCases": [
+    "The key constraint list in a table design view, next to a multi column primary key",
+    "A schema diagram where two columns are joined to mark a compound key",
+    "The column settings panel of a table editor when several columns are set as the key"
+  ],
+  "faqs": [
+    {
+      "q": "What does a composite key mean in a table?",
+      "a": "It is a key made of more than one column together. The columns only identify a row as a group, so no single one of them is unique on its own."
+    },
+    {
+      "q": "When should I use the composite key icon instead of a plain key icon?",
+      "a": "Use it when the key spans several columns, such as a compound key in a junction table. A plain key icon fits a key on a single column."
+    }
+  ]
+}

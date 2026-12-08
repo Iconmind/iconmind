@@ -1,0 +1,24 @@
+{
+  "slug": "workflow-stop",
+  "sourceHash": "2dd54b0ead7265a5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Workflow stop icon for cancelled flows",
+  "description": "A workflow stop icon shows a flow ended before its end, cancelled or killed. It labels the status of a run in an automation list.",
+  "overview": "A workflow stop marks a flow that ended before its end, cancelled or killed, so the run never reached its final step. Teams building automation tools use it to separate stopped runs from ones that finished normally, and it appears wherever a run's status is shown. Searchers also look for it as a stopped flow.",
+  "useCases": [
+    "The status column of an automation run list, marking runs that were cancelled",
+    "A run detail header showing that the flow was killed before its last step",
+    "The filter menu for narrowing a run history to halted executions"
+  ],
+  "faqs": [
+    {
+      "q": "What does a workflow stop mean for a run?",
+      "a": "It means the flow ended before its end: the run was cancelled or killed, so it did not reach its final step and should not be read as a completed run."
+    },
+    {
+      "q": "When should I use the workflow stop icon instead of a finished status?",
+      "a": "Use it when a run was cancelled or killed before its end. Runs that reached their final step need a different status marker, so the two states stay distinct in a list."
+    }
+  ]
+}

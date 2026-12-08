@@ -1,0 +1,24 @@
+{
+  "slug": "policy",
+  "sourceHash": "fd3f85c8d97313a6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Policy icon for rules and governance",
+  "description": "The written rules that govern what may happen: the policy icon marks governance settings and enforcement notices across admin screens.",
+  "overview": "A policy is the written rule set that says what may happen and what must not, so anyone building a product needs a way to point at it in the interface. It shows up wherever governance is configured or enforcement is reported, from an admin settings page to a notice that a rule blocked an action. People also search for it as governance, which fits the same idea: the standard that governs behaviour.",
+  "useCases": [
+    "The governance section of an admin settings page where rule sets are listed",
+    "A banner telling a user that an enforcement rule blocked their action",
+    "The policy column in a table of standards applied to each workspace"
+  ],
+  "faqs": [
+    {
+      "q": "What does the policy icon mean?",
+      "a": "It represents a policy: the rules written down, the standard that governs what may happen. Use it wherever a product refers to rules, standards or governance."
+    },
+    {
+      "q": "When should I use the policy icon instead of a warning icon?",
+      "a": "Use it to point at the rule itself, such as a governance setting or a list of standards. A warning icon marks a problem, while this one marks the rule that governs behaviour."
+    }
+  ]
+}

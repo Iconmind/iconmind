@@ -1,0 +1,24 @@
+{
+  "slug": "ndcg",
+  "sourceHash": "e48444868c0a9abf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "NDCG icon for graded relevance ranking",
+  "description": "Search dashboards use the NDCG icon to label a metric that grades each result by relevance and by how high it ranks.",
+  "overview": "NDCG scores a ranked list by relevance grade and by position, so a highly relevant result near the top counts for more than the same result further down. In a product it marks the evaluation readout for a retrieval or search pipeline, next to the run that produced the ranking. Teams use it to compare ranking configurations and to track whether changes to retrieval move quality in the right direction.",
+  "useCases": [
+    "The evaluation summary panel of a retrieval pipeline, beside precision and recall",
+    "A column header in a ranking experiment table comparing two retrieval configurations",
+    "The run detail page of a search evaluation job, showing the score for the latest ranking"
+  ],
+  "faqs": [
+    {
+      "q": "What does NDCG stand for?",
+      "a": "Normalised discounted cumulative gain. It grades each result by relevance and discounts results that sit lower in the list, then normalises the score so runs can be compared."
+    },
+    {
+      "q": "How is NDCG different from plain relevance scoring?",
+      "a": "It accounts for position as well as grade: a highly relevant result near the top counts for more than the same result further down the ranked list."
+    }
+  ]
+}

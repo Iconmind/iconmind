@@ -1,0 +1,24 @@
+{
+  "slug": "port",
+  "sourceHash": "1fbdaba17319aba8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Port icon for listening port and port number",
+  "description": "A port icon marks the numbered door on a host where a connection arrives, used in network settings and connection forms.",
+  "overview": "For anyone building network tooling, a port is the numbered door on a host that a connection arrives at, so the number and its listening state matter as much as the address. The icon shows up wherever a host and its services are configured or inspected, from connection forms to firewall rules. People often search for it as a listening port when they want to know which service is accepting traffic.",
+  "useCases": [
+    "The host and port fields of a database connection form",
+    "A firewall rule row that lists the allowed TCP port",
+    "The listening port column in a service status table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a port icon represent in a network interface?",
+      "a": "It represents the numbered door on a host that a connection arrives at. Interfaces use it next to a port number field or a listening port entry to show where traffic is accepted."
+    },
+    {
+      "q": "When should I use a port icon instead of a server icon?",
+      "a": "Use the port icon when the point is the numbered endpoint a connection arrives at, such as a port number field or a listening port. A server icon stands for the host itself."
+    }
+  ]
+}

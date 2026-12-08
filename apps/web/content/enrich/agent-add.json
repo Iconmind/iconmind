@@ -1,0 +1,24 @@
+{
+  "slug": "agent-add",
+  "sourceHash": "e556efa4a1215b01",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent add icon for spawning a new agent",
+  "description": "Agent add icon: it stands for spawning or registering another agent, and appears on agent lists and setup screens.",
+  "overview": "Agent add covers the moment a product brings another agent into the system, whether that means spawning a fresh one or registering an existing one. It belongs wherever a team manages its agents: list views, setup flows and empty states that prompt someone to create the first one. People also search for it as a create or register action.",
+  "useCases": [
+    "The primary button on an agent list screen that opens the form for a new agent",
+    "An empty state on the agents page that prompts someone to spawn the first one",
+    "The register step in a setup flow where an existing agent is added to the system"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent add icon mean?",
+      "a": "It shows an agent with a plus beside it, standing for the action that brings another agent into the system, either by spawning a new one or registering an existing one."
+    },
+    {
+      "q": "Where should the agent add icon appear in a product?",
+      "a": "Put it on the control that starts agent creation, such as a button on an agent list, an empty state that invites the first agent, or the register step of a setup flow."
+    }
+  ]
+}

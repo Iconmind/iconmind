@@ -1,0 +1,24 @@
+{
+  "slug": "lint-rule",
+  "sourceHash": "c2e2d150419698b8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lint rule icon for code quality checks",
+  "description": "A lint rule icon represents a single check a linter runs against source files, shown beside each rule in a configuration list.",
+  "overview": "A lint rule is one named check a linter runs over source files, catching style and quality problems before review. In a product it appears wherever teams manage those checks: a rules list, a settings panel, or a report of findings tied to a specific rule.",
+  "useCases": [
+    "Each row of a linter configuration file, next to the rule name and its severity",
+    "The findings list in a code review, grouped by the rule that raised them",
+    "A project settings panel where a team turns individual style rules on or off"
+  ],
+  "faqs": [
+    {
+      "q": "What does a lint rule icon mean?",
+      "a": "It marks a single check that a linter applies to source code, such as a style or quality rule. The squiggle in the drawing stands for the underline a linter puts under a line that breaks the rule."
+    },
+    {
+      "q": "Is a lint rule the same as an eslint rule?",
+      "a": "An eslint rule is one kind of lint rule: a named check that the eslint linter runs against JavaScript files. The icon stands for the general idea of a rule, so it fits any linter's rule list."
+    }
+  ]
+}

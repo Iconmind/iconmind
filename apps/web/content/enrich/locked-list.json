@@ -1,0 +1,24 @@
+{
+  "slug": "locked-list",
+  "sourceHash": "3c6a41d8593029c3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Locked list icon for restricted records",
+  "description": "Restricted records need a clear marker, and the locked list icon supplies it in permission screens and admin views of a product.",
+  "overview": "A locked list stands for records that are not open to everyone: a set of entries whose viewing or editing is limited to particular people or roles. In a product it shows up wherever access is decided or displayed, such as permission settings, admin panels and record views that carry a restriction. People often search for it as restricted list when they need a marker for protected records.",
+  "useCases": [
+    "The permissions column of an admin panel, marking records limited to certain roles",
+    "A record view that shows a padlock beside lists only the owner can open",
+    "The access settings screen where an editor sets who may change a shared list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the locked list icon mean?",
+      "a": "It shows a list that only some people may see or change. The padlock beside the list signals a restriction on who can view or edit the entries."
+    },
+    {
+      "q": "Where should a locked list icon appear in an interface?",
+      "a": "Use it wherever a list carries an access restriction: permission settings, admin panels and record views that show a padlock for lists limited to certain people."
+    }
+  ]
+}

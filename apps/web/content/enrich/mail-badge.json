@@ -1,0 +1,24 @@
+{
+  "slug": "mail-badge",
+  "sourceHash": "546f030018cc64b8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mail badge icon for unread messages",
+  "description": "A mail badge icon marks an opened envelope with a dot, the signal for unread mail or a message waiting in an inbox or navigation bar.",
+  "overview": "A mail badge tells someone there is a message they have not opened yet. In a product it sits next to an inbox link, a navigation item or a tab, so the count or the dot is visible before anyone clicks. Teams also use it in notification settings, where people choose how new mail is announced.",
+  "useCases": [
+    "The inbox link in a webmail sidebar, showing a dot while unread mail waits",
+    "A navigation tab in a team chat app that flags a new message badge",
+    "The notification settings row where someone turns on alerts for new mail"
+  ],
+  "faqs": [
+    {
+      "q": "What does a mail badge icon mean?",
+      "a": "It shows an opened envelope with a dot in its pocket, the common sign for unread mail or a message waiting. It tells someone there is mail they have not opened yet."
+    },
+    {
+      "q": "Where should a mail badge icon go in an interface?",
+      "a": "Next to an inbox link, a navigation item or a tab, so the unread state is visible before anyone opens it. It also fits a settings row for new mail alerts."
+    }
+  ]
+}

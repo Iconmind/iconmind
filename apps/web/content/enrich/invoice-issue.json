@@ -1,0 +1,24 @@
+{
+  "slug": "invoice-issue",
+  "sourceHash": "bdb7c96ad0035cfd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Issue invoice icon for sending a bill",
+  "description": "Issue invoice icon marks the action that sends a bill to a customer, used on billing screens and in accounts receivable lists.",
+  "overview": "Issuing an invoice is the step where a finished bill leaves your system and reaches the customer who owes it. For a product team, the icon marks the action that raises and sends that bill, so it belongs wherever a draft becomes a sent invoice and the amount moves into accounts receivable. Developers also search for it as send invoice when labelling the button that dispatches the document.",
+  "useCases": [
+    "The send action on a draft invoice in a billing dashboard",
+    "A row action in the accounts receivable list that raises and sends a bill",
+    "The confirmation step after a customer order is marked as billable"
+  ],
+  "faqs": [
+    {
+      "q": "What does the issue invoice icon mean?",
+      "a": "It stands for sending a bill out to a customer: the envelope with an arrow leaving its note, used for the action that raises and dispatches an invoice."
+    },
+    {
+      "q": "Where should the issue invoice icon go in an interface?",
+      "a": "On the control that sends a bill, such as the send button on a draft invoice, a row action in an accounts receivable list, or the step that turns an order into a bill."
+    }
+  ]
+}

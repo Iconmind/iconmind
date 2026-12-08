@@ -1,0 +1,24 @@
+{
+  "slug": "kiosk",
+  "sourceHash": "b2af2ba58ac9593a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Kiosk icon for a locked fullscreen display",
+  "description": "Kiosk icon for the setting that pins one app to a public screen, used in device setup and lobby display controls.",
+  "overview": "Kiosk mode keeps one app on a screen that visitors use without a keyboard or mouse, so nothing else on the device can be reached. Product teams meet it in device setup screens, where an admin turns the mode on for a lobby or reception display, and in status views that report whether a device is still locked to its app.",
+  "useCases": [
+    "The device setup screen where an admin turns on kiosk mode for a lobby display",
+    "A status badge on the device list showing which screens are locked to one app",
+    "The toggle in display settings that holds a single app in fullscreen on a public screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the kiosk icon mean?",
+      "a": "It stands for kiosk mode, where one app runs alone on a public display in a lobby and the rest of the device stays out of reach."
+    },
+    {
+      "q": "Where does a kiosk icon appear in a product?",
+      "a": "Usually in device setup and display settings, next to the control that locks a screen to one app, and on status views that show a device is still in kiosk mode."
+    }
+  ]
+}

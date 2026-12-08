@@ -1,0 +1,24 @@
+{
+  "slug": "key-lookup",
+  "sourceHash": "9e4a16331826fd4d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key lookup icon for identifying a credential",
+  "description": "The key lookup icon marks the screen where a credential is identified, used in key managers and audit logs.",
+  "overview": "Key lookup covers the moment someone needs to know which credential a key belongs to before acting on it. In a product it appears wherever keys are listed or inspected: a key manager, an access audit log, or a settings screen that shows stored credentials. Teams also use it when they need to find a credential by name or fingerprint rather than by the secret itself.",
+  "useCases": [
+    "The search field in a key manager where a stored credential is found by name",
+    "An audit log row that opens to show which key signed a request",
+    "The detail panel of a settings screen listing credentials for an integration"
+  ],
+  "faqs": [
+    {
+      "q": "What does a key lookup icon mean?",
+      "a": "It stands for looking up which credential a key is, such as finding a stored key by name or fingerprint in a key manager or audit log."
+    },
+    {
+      "q": "Where should a key lookup icon appear in an interface?",
+      "a": "Place it on the control or screen where a credential is identified: a search field in a key manager, a row in an audit log, or a detail panel for stored keys."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "audio-vad",
+  "sourceHash": "b9671d9a8e19026c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Voice activity detection icon for speech",
+  "description": "Voice activity detection icon shows where someone is speaking in a recording. Use it on the step that finds speech and trims silence.",
+  "overview": "Voice activity detection finds the parts of a recording where someone is speaking, so a product can trim silence or send only speech onward. In a speech pipeline it appears at the step that marks speech and silence before transcription or analysis. Teams also search for it as speech detection, since that is the job the step does.",
+  "useCases": [
+    "The speech detection step of a transcription pipeline, shown while a recording is scanned",
+    "A silence trimming control in an audio editor, marking regions with no speech",
+    "The VAD toggle in a voice assistant's settings, next to the microphone input"
+  ],
+  "faqs": [
+    {
+      "q": "What does voice activity detection mean?",
+      "a": "It is the step that finds where in a recording someone is speaking, separating speech from silence so the rest of a pipeline can work on the speech alone."
+    },
+    {
+      "q": "Where does a VAD icon belong in an interface?",
+      "a": "Next to the control or pipeline step that detects speech and trims silence, such as a toggle in audio settings or a stage in a transcription flow."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "shield-alert",
+  "sourceHash": "126c77d69e411481",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shield alert icon for flagged risks",
+  "description": "Shield alert icon marking a safety policy that caught something: a risk or violation to review in a security dashboard or audit trail.",
+  "overview": "A shield alert marks the moment a safety policy catches something and hands it to a person to review. For a product team, that means a state worth surfacing clearly: a risk, a breach or a violation that has been flagged but not yet resolved. It shows up in security dashboards, audit logs and alert lists, often beside the item that needs a decision.",
+  "useCases": [
+    "The open alerts column of a security dashboard listing flagged risks",
+    "A violation row in an audit log, marked for review before it closes",
+    "The banner on a policy settings screen when a breach needs attention"
+  ],
+  "faqs": [
+    {
+      "q": "What does a shield alert icon mean in a security interface?",
+      "a": "It signals that a safety policy caught something, such as a risk, a violation or a breach, and the item is flagged for someone to review."
+    },
+    {
+      "q": "When should I use a shield alert icon instead of a plain shield?",
+      "a": "Use it when the state is an open issue to review, as on an alert list or audit log. A plain shield reads as protection in general, with nothing flagged."
+    }
+  ]
+}

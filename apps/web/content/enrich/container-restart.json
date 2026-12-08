@@ -1,0 +1,24 @@
+{
+  "slug": "container-restart",
+  "sourceHash": "5faa2897a70ba260",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Container restart icon for start again actions",
+  "description": "A container restart icon stands for starting a container again from the beginning, used on service and deployment controls.",
+  "overview": "Container restart covers the action of starting a container over from the beginning, which teams reach for after a crash, a config change or a failed health check. In a product it appears on service and deployment screens, next to status details and the controls that manage a running workload. It is also the marker used when describing a restart policy, so operators can see how a container behaves when it stops.",
+  "useCases": [
+    "The action button on a container detail panel that starts a stopped container again",
+    "A restart policy field in a deployment settings form, next to the rule for handling exits",
+    "The row action in a service list for rebooting a container after a config change"
+  ],
+  "faqs": [
+    {
+      "q": "What does the container restart icon mean?",
+      "a": "It stands for starting a container over from the beginning. The play against a bar inside the crate shows the container running again from the start, not resuming where it stopped."
+    },
+    {
+      "q": "Where does a container restart icon belong in an interface?",
+      "a": "Place it on the control that starts a stopped container again, and beside restart policy settings so the rule for handling exits is easy to find."
+    }
+  ]
+}

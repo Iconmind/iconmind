@@ -1,0 +1,24 @@
+{
+  "slug": "firewall-cloud",
+  "sourceHash": "7909a346b1199e96",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cloud firewall icon for WAF and edge rules",
+  "description": "A cloud firewall icon marks the managed wall at the edge, the WAF you rent, shown on security settings and traffic policy screens.",
+  "overview": "A cloud firewall is a managed wall at the edge: traffic is filtered before it reaches your application, and the rules are rented rather than run on your own hardware. In a product it turns up wherever someone sets or reviews that policy, from a security dashboard to the request path of a single service. Teams often search for it as a WAF, the same edge rules under a shorter name.",
+  "useCases": [
+    "The edge rules section of a security settings page, where traffic filtering is switched on",
+    "A managed firewall row in the list of protections attached to a service",
+    "The blocked requests state on a traffic policy screen after a rule takes effect"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cloud firewall icon represent?",
+      "a": "It represents a managed wall at the edge, a WAF you rent rather than host, filtering traffic before it reaches the application."
+    },
+    {
+      "q": "Is a cloud firewall the same as a WAF?",
+      "a": "The concept is often searched as a WAF: both describe edge rules that filter traffic. The icon marks that managed filtering layer in an interface."
+    }
+  ]
+}

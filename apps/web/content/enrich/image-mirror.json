@@ -1,0 +1,24 @@
+{
+  "slug": "image-mirror",
+  "sourceHash": "fa16078184e466dc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image mirror icon for registry copies",
+  "description": "A registry that keeps a copy of another's images is what the image mirror icon stands for, as seen in pull through cache settings.",
+  "overview": "An image mirror lets one registry hold a copy of the images another registry serves, so pulls can come from a local source instead of the origin. In a product, it appears wherever teams set up a registry mirror or a pull through cache and point their container pulls at the copy. The label is also searched as mirror registry, which is the same idea under a different name.",
+  "useCases": [
+    "The pull through cache settings page where a team points pulls at a local registry",
+    "A registry mirror configuration form listing the upstream source to copy from",
+    "The status row showing that a mirrored image is cached and ready to pull"
+  ],
+  "faqs": [
+    {
+      "q": "What does an image mirror do?",
+      "a": "It keeps a copy of another registry's images, so pulls can be served from the mirror instead of the original source."
+    },
+    {
+      "q": "Is a registry mirror the same as a pull through cache?",
+      "a": "Both describe a registry that holds a copy of another's images and serves pulls from that copy, which is why the same icon covers both."
+    }
+  ]
+}

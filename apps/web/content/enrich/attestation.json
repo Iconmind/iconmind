@@ -1,0 +1,24 @@
+{
+  "slug": "attestation",
+  "sourceHash": "30ba663c70e1e078",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Attestation icon for provenance claims",
+  "description": "An attestation icon marks a signed claim about how an artifact was built, shown beside provenance records in a supply chain view.",
+  "overview": "An attestation records a signed claim about how an artifact came to be, so a pipeline can show what was built and who vouched for it. In a product it appears wherever provenance is stored or checked: build records, artifact details and policy results. Teams that search for a provenance statement usually want this mark to point at the evidence attached to an image or package.",
+  "useCases": [
+    "The provenance panel on a container image detail page",
+    "A build record row showing the signed claim for an artifact",
+    "Policy check results that list each attestation and its signer"
+  ],
+  "faqs": [
+    {
+      "q": "What does an attestation icon represent?",
+      "a": "It represents a signed claim about how an artifact came to be, such as a provenance statement attached to a built image or package."
+    },
+    {
+      "q": "Where should an attestation icon appear in a product?",
+      "a": "Place it next to stored provenance: on an artifact detail page, in a build record list or beside policy results that check the signed claim."
+    }
+  ]
+}

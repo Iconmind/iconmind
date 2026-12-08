@@ -1,0 +1,24 @@
+{
+  "slug": "waf-rule",
+  "sourceHash": "bcbea8f06aeefa8f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "WAF rule icon for request filtering",
+  "description": "A WAF rule icon represents one block rule applied to incoming requests, shown in firewall policy and traffic screens.",
+  "overview": "A WAF rule is one condition a web application firewall checks against every incoming request before it reaches the application. In a product, it appears wherever teams write, order or review those conditions, from a policy editor to a log of blocked traffic.",
+  "useCases": [
+    "The rule list in a web application firewall policy editor",
+    "A blocked request entry in the traffic log",
+    "The add rule step of a firewall setup screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a WAF rule icon represent?",
+      "a": "It represents a single rule that a web application firewall applies to every request, such as a block rule or a request filter, and it marks the places where those rules are written or reviewed."
+    },
+    {
+      "q": "Where should a WAF rule icon appear in an interface?",
+      "a": "Anywhere rules are managed: the policy editor, the list of active rules, or a traffic log entry showing a request that a rule blocked."
+    }
+  ]
+}

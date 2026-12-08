@@ -1,0 +1,24 @@
+{
+  "slug": "http-post",
+  "sourceHash": "3ddee9f3417219a0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "HTTP POST icon for create requests",
+  "description": "The HTTP POST icon marks the request method that sends new data to a server, shown on API docs and request builders.",
+  "overview": "POST is the HTTP method a client uses to send data to a server so a new resource is created or a form is submitted. In a product it appears in API documentation, request builders and test consoles, where developers pick a method before sending a call. People also search for it as create resource, since that is what the method usually does.",
+  "useCases": [
+    "The method selector on an API request builder, next to GET and PUT",
+    "A REST endpoint reference page that lists the POST route and its body fields",
+    "The submit step of a contact form that posts its values to a server"
+  ],
+  "faqs": [
+    {
+      "q": "What does the HTTP POST icon mean?",
+      "a": "It stands for the POST request method, which sends new data to the server. An arrow rising between brackets shows something going out to create a resource."
+    },
+    {
+      "q": "Where should a POST icon appear in an API tool?",
+      "a": "Next to the method name in a request builder, in endpoint lists and in test consoles, so developers can tell a create or submit call from a read call."
+    }
+  ]
+}

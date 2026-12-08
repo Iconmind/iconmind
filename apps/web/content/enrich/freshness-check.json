@@ -1,0 +1,24 @@
+{
+  "slug": "freshness-check",
+  "sourceHash": "0e3b5994a71a4fb7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Freshness check icon for recent verified data",
+  "description": "A freshness check icon shows that data is current and recently verified. It sits next to dataset timestamps in a quality dashboard.",
+  "overview": "For anyone building a data product, a freshness check answers one question: is this still current, or has it gone stale? Teams surface it beside dataset names, pipeline status and last-verified timestamps so reviewers can trust what they read. It also fits SLA reporting, where a stale feed needs to be visible before it reaches a report.",
+  "useCases": [
+    "The last-verified column of a data quality dashboard listing each dataset",
+    "A pipeline status badge that turns to a warning when a feed goes stale",
+    "The header of a reporting table showing when its figures were last checked"
+  ],
+  "faqs": [
+    {
+      "q": "What does a freshness check icon mean?",
+      "a": "It marks data that is still current, recently verified and not stale. Teams use it to show that a dataset or feed has been checked and can be trusted at the time it is displayed."
+    },
+    {
+      "q": "When should I show a freshness check instead of a warning?",
+      "a": "Show it while the data is recent and verified. Once a feed passes its expected update window, switch to a warning state so the stale data is not mistaken for current."
+    }
+  ]
+}

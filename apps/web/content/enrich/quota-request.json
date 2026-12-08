@@ -1,0 +1,24 @@
+{
+  "slug": "quota-request",
+  "sourceHash": "4f803815cf32365f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Quota request icon for limit increase requests",
+  "description": "Quota request icon: the action for asking a service for more room when a usage limit is reached in a console.",
+  "overview": "A quota request is how a team asks a cloud service for more room after a usage limit blocks its work. In a product it appears wherever usage is measured against a cap: a console panel, an alert, or a form that sends the request. The icon pairs a tank with a plus, so it reads as asking for capacity rather than adding a resource outright.",
+  "useCases": [
+    "The over-limit banner in a cloud console, next to the current usage figure",
+    "A request more quota form that records the service, region and amount needed",
+    "The row action on a usage table where a limit is close to being reached"
+  ],
+  "faqs": [
+    {
+      "q": "What does a quota request icon mean?",
+      "a": "It marks the action of asking a service for more room after a usage limit is reached. The tank stands for capacity and the plus stands for the increase being requested."
+    },
+    {
+      "q": "Where should a quota request icon go in a console?",
+      "a": "Place it where usage is shown against a limit: an over-limit banner, a usage table row, or the button that opens a limit increase request form."
+    }
+  ]
+}

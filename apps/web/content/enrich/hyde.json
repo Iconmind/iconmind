@@ -1,0 +1,24 @@
+{
+  "slug": "hyde",
+  "sourceHash": "6d214cfef5947f21",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "HyDE icon for hypothetical document embedding",
+  "description": "Search screens use the HyDE icon to mark a retrieval step that embeds a hypothetical answer rather than the raw query.",
+  "overview": "HyDE means generating a hypothetical answer to a query and using that answer's embedding to search, rather than embedding the question directly. For a team building retrieval, it is a named step in the pipeline that changes what gets compared against the index. It shows up in search configuration, retrieval debugging and documentation of the query path.",
+  "useCases": [
+    "The retrieval settings panel where a team switches a query between raw embedding and HyDE",
+    "A pipeline diagram node that marks where the hypothetical document is embedded",
+    "The search debug view that shows the hypothetical answer generated for a query"
+  ],
+  "faqs": [
+    {
+      "q": "What does HyDE stand for in retrieval?",
+      "a": "HyDE is the hypothetical document embedding approach: a hypothetical answer is written for the query, and that answer's embedding is used to search the index instead of the query's own embedding."
+    },
+    {
+      "q": "When should a search interface show the HyDE icon?",
+      "a": "Use it wherever the retrieval path uses a hypothetical answer rather than the raw query, such as the pipeline diagram, the retrieval settings panel or a search debug view."
+    }
+  ]
+}

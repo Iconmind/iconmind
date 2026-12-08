@@ -1,0 +1,24 @@
+{
+  "slug": "hierarchical-memory",
+  "sourceHash": "feda2469f408c112",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hierarchical memory icon for memory tiers",
+  "description": "The hierarchical memory icon marks the screen where stored context is split into tiers, near and far.",
+  "overview": "Hierarchical memory describes context held in tiers, with a small amount kept close at hand and more stored further away. For a team building an AI product, the concept shapes how context is loaded, trimmed and recalled across a session. It shows up in settings and debug views where someone inspects what the model retains, often labelled memory hierarchy.",
+  "useCases": [
+    "The context panel of an AI assistant, listing what is kept close and what sits in longer-term storage",
+    "A settings screen where a user sets how much conversation history is retained between sessions",
+    "A debug view for engineers tracing which tier supplied the context behind a model response"
+  ],
+  "faqs": [
+    {
+      "q": "What does a hierarchical memory icon mean?",
+      "a": "It stands for context kept in tiers: a little held close and more kept further away. The rows narrowing upward over a tray show that arrangement of near and far memory."
+    },
+    {
+      "q": "Where does the memory hierarchy icon belong in a product?",
+      "a": "Anywhere a product shows or controls stored context: an assistant's memory panel, retention settings, or a debug view of which tier supplied context to a response."
+    }
+  ]
+}

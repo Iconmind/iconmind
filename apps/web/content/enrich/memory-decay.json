@@ -1,0 +1,24 @@
+{
+  "slug": "memory-decay",
+  "sourceHash": "0c6f81eed669ff76",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory decay icon for fading context over time",
+  "description": "Use the memory decay icon where context loses weight with age. It marks fading memory and recency weighting in a model's state.",
+  "overview": "Memory decay describes context that counts for less as it ages, so older items carry less weight than recent ones. For anyone building a product, the concept explains why a model or a store may drop old details while recent ones stay sharp. It shows up in settings and readouts that track what a system still remembers.",
+  "useCases": [
+    "The context settings panel where a team sets how quickly older memories lose weight",
+    "A model state readout showing which recent items still count",
+    "The memory management screen where fading memories are reviewed and cleared"
+  ],
+  "faqs": [
+    {
+      "q": "What does memory decay mean in an AI product?",
+      "a": "It means stored context counts for less as it ages, so recent items carry more weight than older ones. The icon marks that fading memory and recency weighting wherever a product shows it."
+    },
+    {
+      "q": "Where should the memory decay icon appear in an interface?",
+      "a": "Put it on screens that track what a system still remembers: context settings, a model state readout, or a memory management view where older items lose weight over time."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "memory-audit",
+  "sourceHash": "c75edf35aee44287",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory audit icon for memory inspection",
+  "description": "The memory audit icon stands for reviewing what an agent remembers, and it marks the screens where stored context is inspected.",
+  "overview": "A memory audit is the step where a person goes over what an agent remembers and checks that the stored context is right. In a product it shows up wherever that stored context is listed, inspected or signed off, so teams can see what the agent is carrying forward. People also search for this as memory inspection when they want to find the screen that shows it.",
+  "useCases": [
+    "The stored context list on an agent settings page, marked for review",
+    "A review step in a context management dashboard where memories are checked",
+    "The audit log entry showing a person has gone over an agent's memory"
+  ],
+  "faqs": [
+    {
+      "q": "What does the memory audit icon mean?",
+      "a": "It stands for a person going over what an agent remembers: a checklist over a tray, used where stored context is reviewed and inspected."
+    },
+    {
+      "q": "Where does a memory audit icon belong in an interface?",
+      "a": "On screens that list or inspect what an agent remembers, such as a context management dashboard, an agent settings page or a review step before stored memories are kept."
+    }
+  ]
+}

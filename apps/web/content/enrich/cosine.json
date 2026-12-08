@@ -1,0 +1,24 @@
+{
+  "slug": "cosine",
+  "sourceHash": "c4089e4d7baff1ac",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cosine similarity icon for vector search",
+  "description": "Cosine similarity icon, showing the angle between two vectors as a closeness score used in search and ranking.",
+  "overview": "Cosine similarity turns the angle between two vectors into a score for how close they are, which is how a search or retrieval step decides what matches a query. Builders meet it wherever embeddings are compared: ranking results, deduplicating records or checking that a retrieval pipeline returns sensible neighbours. People also search for it as a similarity metric when they want the score behind a match rather than the raw distance.",
+  "useCases": [
+    "The results panel of a semantic search tool, beside each match score",
+    "A vector index settings screen where the similarity metric is chosen",
+    "The evaluation view that compares ranked results against expected ones"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cosine similarity icon represent?",
+      "a": "It represents the angle between two vectors, drawn as a single line figure. That angle is read as a closeness score, so a smaller angle means the two vectors are more alike."
+    },
+    {
+      "q": "Where does a cosine similarity icon appear in a product?",
+      "a": "It marks anything that compares embeddings: search result scores, the metric setting on a vector index, or a retrieval evaluation view. It also fits next to a dot product or distance label."
+    }
+  ]
+}

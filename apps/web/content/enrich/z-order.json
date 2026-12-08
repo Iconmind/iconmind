@@ -1,0 +1,24 @@
+{
+  "slug": "z-order",
+  "sourceHash": "7faf65072f85691c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Z-order icon for data clustering and layout",
+  "description": "The Z-order icon stands for clustering rows so nearby data stays together on disk, used in table layout and query tuning screens.",
+  "overview": "Z-order clustering groups rows so that data likely to be read together sits close on disk. For someone building a catalog or query tool, it marks the layout setting that controls this grouping and the state that shows a table is clustered. It appears wherever table layout, clustering keys or data locality are configured.",
+  "useCases": [
+    "The clustering key section of a table layout editor",
+    "A catalog table detail page showing the current Z-order layout",
+    "Query tuning panel where a clustered table is compared with an unclustered one"
+  ],
+  "faqs": [
+    {
+      "q": "What does Z-order mean for a data table?",
+      "a": "It is a clustering layout: rows are grouped so that nearby data stays together, which helps queries that read related rows."
+    },
+    {
+      "q": "Where does a Z-order icon appear in a catalog tool?",
+      "a": "Next to clustering settings, on table detail pages that show the current layout, and in query tuning screens where data locality matters."
+    }
+  ]
+}

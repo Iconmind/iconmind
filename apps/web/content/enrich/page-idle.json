@@ -1,0 +1,24 @@
+{
+  "slug": "page-idle",
+  "sourceHash": "3c5d49ca13e9b9bb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Page idle icon for stale or unvisited pages",
+  "description": "Page idle icon marks a page that has gone quiet, used in tab strips and session lists to flag windows left unvisited.",
+  "overview": "Page idle covers the state of a page that nobody has visited in a while, so a product can show which windows have gone quiet rather than treating them like active ones. It appears in tab strips, session lists and dashboards that track open pages, often as a small marker beside the page name. Searchers also reach it as the stale page or unvisited page symbol.",
+  "useCases": [
+    "The tab strip of a browser or editor, marking tabs left unvisited for a while",
+    "A session list in an admin dashboard, flagging pages with no recent visits",
+    "The empty state of a page that has gone quiet, with a note on when it was last opened"
+  ],
+  "faqs": [
+    {
+      "q": "What does the page idle icon mean?",
+      "a": "It stands for a page nobody has visited in a while, gone quiet. The window with a Z inside shows that state rather than an active page."
+    },
+    {
+      "q": "Where should a page idle icon appear in an interface?",
+      "a": "Beside a page name in a tab strip or session list, or in the empty state of a page that has gone quiet, so people can tell it apart from pages in active use."
+    }
+  ]
+}

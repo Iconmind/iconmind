@@ -1,0 +1,24 @@
+{
+  "slug": "memory-search",
+  "sourceHash": "ed06be770a87cddb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory search icon for recall and retrieval",
+  "description": "Memory search icon: a magnifying glass over stored notes, used where an agent looks up earlier context before answering.",
+  "overview": "Memory search covers the moment an agent goes back through what it has stored and pulls out the notes that matter for the current request. In a product it appears wherever someone inspects or queries that store, from a recall panel to a retrieval log. It is the visual shorthand for looking something up rather than starting fresh.",
+  "useCases": [
+    "The recall panel where a user searches an agent's saved notes",
+    "A retrieval log entry showing which stored memories were matched",
+    "The search field above a list of remembered facts about a project"
+  ],
+  "faqs": [
+    {
+      "q": "What does memory search mean for an agent?",
+      "a": "It is the step where an agent queries its stored notes to find the context relevant to a request, rather than relying only on the current conversation."
+    },
+    {
+      "q": "When should I use the memory search icon instead of a plain search icon?",
+      "a": "Use it when the search runs against an agent's stored memory, such as a recall panel or retrieval log. A plain search icon suits general search across a page or list."
+    }
+  ]
+}

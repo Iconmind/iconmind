@@ -1,0 +1,24 @@
+{
+  "slug": "heap",
+  "sourceHash": "b7238fdf165a07d6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Heap icon for object allocation in memory",
+  "description": "The heap icon stands for the region where objects are allocated while a program runs, shown in memory profilers and debug views.",
+  "overview": "The heap is the memory region where a program allocates objects while it runs, so a heap icon points to the data behind allocation and retention questions. You will see it in memory profilers, debug panels and garbage collection views where retained objects are listed.",
+  "useCases": [
+    "The memory breakdown panel of a profiler, next to the heap total",
+    "The retained objects list in a debug session",
+    "A garbage collection view showing heap usage over time"
+  ],
+  "faqs": [
+    {
+      "q": "What does the heap icon represent?",
+      "a": "It represents the heap, the area of memory where objects are allocated while a program runs. You will find it in profilers and debug views that report allocation and retained objects."
+    },
+    {
+      "q": "When should I use a heap icon instead of a stack icon?",
+      "a": "Use it when the screen is about objects allocated at runtime and retained in memory, such as a profiler or garbage collection view. A stack icon fits call stack and trace views instead."
+    }
+  ]
+}

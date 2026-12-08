@@ -1,0 +1,24 @@
+{
+  "slug": "state-lock",
+  "sourceHash": "a654f490d0384802",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "State lock icon for exclusive context access",
+  "description": "The state lock icon marks a context window that one run holds exclusively, so no other run may change it while the lock is held.",
+  "overview": "When several runs share a context window, a lock records that one run has exclusive control and others must wait before changing it. Builders use it to show which run currently owns a piece of state and to keep concurrent writes from colliding. It appears wherever runs queue for the same context, such as a run detail panel or a concurrency monitor.",
+  "useCases": [
+    "The run detail panel showing which run currently holds the context window",
+    "A concurrency monitor listing runs waiting on a locked state",
+    "The status badge on a shared context that another run has reserved"
+  ],
+  "faqs": [
+    {
+      "q": "What does a state lock mean in a context window?",
+      "a": "It means one run holds the context window exclusively, and no other run may change that state until the lock is released."
+    },
+    {
+      "q": "How is a state lock different from a state mutex?",
+      "a": "They describe the same idea: a mutex is the mechanism that grants one run exclusive access, and the state lock is the held state others must respect."
+    }
+  ]
+}

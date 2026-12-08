@@ -1,0 +1,24 @@
+{
+  "slug": "agent-toolbelt",
+  "sourceHash": "236f768e0aaba0d3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent toolbelt icon for equipped tool kits",
+  "description": "The agent toolbelt icon stands for the kit of tools an agent carries everywhere, shown where a product lists what an agent can use.",
+  "overview": "An agent toolbelt is the set of tools an agent carries with it and can call on wherever it works. For anyone building an agent product, the toolbelt is the part users configure and check: which tools are loaded, what the agent can reach, and what it takes into a task. The icon marks those places, from a setup panel to a summary of an agent's loadout.",
+  "useCases": [
+    "The tools section of an agent setup screen, listing what the agent carries",
+    "A summary card showing an agent's equipped tools before a run",
+    "The loadout panel where a user adds or removes tools from an agent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent toolbelt icon represent?",
+      "a": "It represents the kit of tools an agent carries everywhere, the equipment loaded onto the agent rather than a single tool."
+    },
+    {
+      "q": "When should I use the agent toolbelt icon instead of a single tool icon?",
+      "a": "Use it when the subject is the whole carried kit, such as a loadout or equipped tools list, and a single tool icon when the subject is one tool."
+    }
+  ]
+}

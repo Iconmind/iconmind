@@ -1,0 +1,24 @@
+{
+  "slug": "rightsizing",
+  "sourceHash": "561f66bbac84adba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rightsizing icon for instance fit and cost",
+  "description": "Rightsizing icon stands for matching what you pay for to what you need, used where cloud spend and instance fit are reviewed.",
+  "overview": "Rightsizing means the resources you pay for and the resources you actually need end up the same size. In a product it appears wherever someone reviews cloud spend, compares an instance against real usage, or acts on a recommendation to shrink. Developers also search for it as fit instance, so it suits any control that brings capacity back in line with demand.",
+  "useCases": [
+    "The recommendation column of a cloud cost dashboard, next to a suggested downsize",
+    "A review step in the instance list where an oversized machine is flagged",
+    "The empty state shown after every instance has been matched to its usage"
+  ],
+  "faqs": [
+    {
+      "q": "What does the rightsizing icon mean?",
+      "a": "It stands for bringing what you pay for and what you need to the same size, so it is used for cost and capacity decisions rather than for the act of deleting a resource."
+    },
+    {
+      "q": "Where should the rightsizing icon appear in a cloud console?",
+      "a": "Place it on cost review screens, on instance lists that flag oversized machines, and on any action that applies a downsize recommendation."
+    }
+  ]
+}

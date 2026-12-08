@@ -1,0 +1,24 @@
+{
+  "slug": "just-in-time-access",
+  "sourceHash": "9e0bd7478ec27e9c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Just-in-time access icon for timed keys",
+  "description": "Just-in-time access icon: a key that exists only for the hour it is needed, shown where temporary elevation is requested and reviewed.",
+  "overview": "Just-in-time access covers the request, approval and expiry of a credential that exists only for the hour it is needed. In a product it appears wherever temporary elevation is granted, so people can see how long a key lasts and when it stops working.",
+  "useCases": [
+    "The temporary elevation request form in an admin console",
+    "A session expiry banner on a privileged access screen",
+    "The pending approval row in an access request queue"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Just-in-time access icon mean?",
+      "a": "It stands for a key that exists only for the hour it is needed, so it marks timed grants and temporary elevation rather than standing access."
+    },
+    {
+      "q": "Where should a JIT access icon appear in an interface?",
+      "a": "Use it on access request forms, approval queues and session timers, anywhere a person needs to see that a credential is temporary and will expire."
+    }
+  ]
+}

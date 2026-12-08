@@ -1,0 +1,24 @@
+{
+  "slug": "refresh-token-api",
+  "sourceHash": "653034d6df011c00",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Refresh token icon for silent session renewal",
+  "description": "Session renewal is what the refresh token icon signals: a stored credential exchanged quietly so the user stays signed in.",
+  "overview": "A refresh token is the credential an app holds so it can get a new access token without asking the user to sign in again. For anyone building auth, the icon marks the code path, setting or log entry where that exchange happens. It also shows up in API client configuration and in session management screens where silent refresh is configured.",
+  "useCases": [
+    "The token settings panel of an OAuth client configuration screen",
+    "A session management page listing active logins and their renewal state",
+    "The auth interceptor in an API client where expired tokens are retried"
+  ],
+  "faqs": [
+    {
+      "q": "What does a refresh token icon represent?",
+      "a": "It represents the exchange of a stored credential for a new access token, so a session continues without the user signing in again."
+    },
+    {
+      "q": "Where does silent refresh appear in an interface?",
+      "a": "Usually in auth settings, session management pages and logs, marking where an expired token is renewed in the background."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "metric-cardinality",
+  "sourceHash": "283fee986dff842d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Metric cardinality icon for series explosion",
+  "description": "Screens that track label blowup use the metric cardinality icon to show how many series one metric has become.",
+  "overview": "Cardinality is the count of distinct series a single metric produces once its labels are applied, and it decides how much storage and query work that metric costs. In a product it appears on metric detail pages, label breakdown tables and alert rules, where a rising count signals label blowup before it reaches the backend.",
+  "useCases": [
+    "The label breakdown table on a metric detail page, sorted by series count",
+    "An alert rule that fires when a metric's series count passes a set threshold",
+    "The ingestion settings screen where a team caps series per metric"
+  ],
+  "faqs": [
+    {
+      "q": "What does high cardinality mean for a metric?",
+      "a": "It means one metric has fanned out into many distinct series because of its label values, which raises the storage and query cost of that metric."
+    },
+    {
+      "q": "When should the metric cardinality icon appear in a dashboard?",
+      "a": "Use it wherever a count of series is shown or limited: metric detail pages, label breakdown tables, alert rules and ingestion settings."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "transfer-between",
+  "sourceHash": "938b70a19bda9877",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Transfer between accounts icon for transfers",
+  "description": "On a banking screen, the transfer between accounts icon labels the action that moves money from one account to another.",
+  "overview": "For a banking product, this icon marks the action that moves money between two accounts the customer already holds, rather than paying a third party. It appears wherever that action is offered or confirmed: transfer forms, account detail screens and activity lists that log an internal transfer.",
+  "useCases": [
+    "The account picker on a form for moving money between two of the customer's own accounts",
+    "The activity row that logs an internal transfer between two accounts",
+    "A quick action button on the accounts overview for starting a transfer"
+  ],
+  "faqs": [
+    {
+      "q": "What does the transfer between accounts icon mean?",
+      "a": "It shows a bank with an arrow pointing both ways, standing for money moved from one account to another. Use it for internal transfers, not for payments to someone else."
+    },
+    {
+      "q": "Where should the transfer between accounts icon appear?",
+      "a": "Put it on the control or screen where a customer moves money between their own accounts, such as a transfer form, an account detail page or a logged internal transfer in the activity list."
+    }
+  ]
+}

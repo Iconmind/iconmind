@@ -1,0 +1,24 @@
+{
+  "slug": "encoder-decoder",
+  "sourceHash": "7ee569b9d2b842d7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Encoder-decoder icon for seq2seq models",
+  "description": "The encoder-decoder icon shows a seq2seq pair, one side reading input and the other writing output, used in translation tools.",
+  "overview": "An encoder-decoder pair is the seq2seq arrangement where one side reads the input and the other writes the output. For anyone building a product, it is the shorthand for that two-part model in architecture diagrams, model pickers and translation features. Searchers also look for it as seq2seq.",
+  "useCases": [
+    "The model architecture diagram on a translation tool's settings page",
+    "A seq2seq model entry in an AI platform's model picker",
+    "The input and output panels of a machine translation demo"
+  ],
+  "faqs": [
+    {
+      "q": "What does the encoder-decoder icon represent?",
+      "a": "It represents a seq2seq pair: one side reads the input and the other writes the output. The icon marks that two-part model in diagrams and interface labels."
+    },
+    {
+      "q": "Where should an encoder-decoder icon appear in a product?",
+      "a": "It fits anywhere a seq2seq model is named or drawn, such as a model picker, an architecture diagram or the input and output panels of a translation feature."
+    }
+  ]
+}

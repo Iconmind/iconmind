@@ -1,0 +1,24 @@
+{
+  "slug": "panel-right-dashed",
+  "sourceHash": "8d0498d9f9bb57ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Panel right dashed icon for an optional pane",
+  "description": "Layout editors use the Panel right dashed icon to show a right-hand inspector slot that is still empty. It signals an optional pane.",
+  "overview": "For a product team, this icon marks a space that is set aside but not filled: the right-hand inspector area of a window that a user can add later. It shows up in layout editors, workspace settings and panel pickers, where the dashed edge tells someone the slot exists and is optional rather than broken or missing.",
+  "useCases": [
+    "The empty inspector slot in a layout editor's right-hand column",
+    "A panel picker offering an optional right pane to add to the workspace",
+    "The placeholder state of a document window before an inspector is opened"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dashed line on the right side mean?",
+      "a": "The dashed line marks where an inspector would sit in the window. It shows the slot is reserved and optional, not that a panel is open there now."
+    },
+    {
+      "q": "When should I use this instead of a solid right panel icon?",
+      "a": "Use it when the right pane is absent or optional, such as an empty inspector slot or a pane a user can add. A solid panel icon suits a pane that is already open."
+    }
+  ]
+}

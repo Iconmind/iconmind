@@ -1,0 +1,24 @@
+{
+  "slug": "treemap",
+  "sourceHash": "c36722a4b072e759",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Treemap icon for nested tiles sized by value",
+  "description": "Treemap icon: a chart type where nested tiles are sized by value. It marks chart selectors and part-to-whole panels.",
+  "overview": "A treemap shows a whole as a frame split into tiles, with each tile sized by how much its part holds. For a product team, the icon marks the chart type in a picker or the widget that breaks a total into its parts. It also appears where nested tiles stand in for a hierarchy, such as storage or spend broken down by category.",
+  "useCases": [
+    "The chart type picker in an analytics dashboard, next to bar and line",
+    "A storage breakdown panel that splits used space by folder",
+    "The part-to-whole widget on a spend report, sized by category"
+  ],
+  "faqs": [
+    {
+      "q": "What does a treemap icon mean in a chart menu?",
+      "a": "It marks the treemap option, a chart that divides a frame into tiles sized by each part's value, so people can pick it alongside other chart types."
+    },
+    {
+      "q": "When should I use a treemap instead of a bar chart?",
+      "a": "A treemap suits part-to-whole views where nested tiles show how much each category holds. A bar chart compares individual values more directly."
+    }
+  ]
+}

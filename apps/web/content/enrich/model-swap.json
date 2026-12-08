@@ -1,0 +1,24 @@
+{
+  "slug": "model-swap",
+  "sourceHash": "51f5981521dd316a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model swap icon for routing and fallback",
+  "description": "A model swap icon stands for replacing the model behind a call while the caller stays the same, used in routing and fallback settings.",
+  "overview": "A model swap changes which model answers a call while the calling code stays as it is. For a team building an AI product, that means routing, fallback and A/B tests can be handled in configuration rather than in the application. The icon marks the control where that change happens, such as a model selector or a routing rule in an admin panel.",
+  "useCases": [
+    "The model selector in an AI gateway settings panel where a route points to a new model",
+    "A fallback rule row that names the backup model used when the first call fails",
+    "The A/B test setup screen that splits traffic between two models behind one endpoint"
+  ],
+  "faqs": [
+    {
+      "q": "What does a model swap mean in an AI product?",
+      "a": "It means putting a different model behind the same call, so the caller does not change. The switch happens in routing or configuration, not in the code that makes the request."
+    },
+    {
+      "q": "Where does the model swap icon belong in an interface?",
+      "a": "Next to controls that change which model answers a call: model selectors, routing rules, fallback settings and A/B test setup. It labels the action of replacing the model behind a call."
+    }
+  ]
+}

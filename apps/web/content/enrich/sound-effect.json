@@ -1,0 +1,24 @@
+{
+  "slug": "sound-effect",
+  "sourceHash": "400e738b223bf028",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sound effect icon for generated sfx and foley",
+  "description": "Sound effect icon for generated sfx: it labels audio a tool creates from a prompt, as seen in a clip list or an editor timeline.",
+  "overview": "For teams building audio tools, a sound effect icon marks audio the product generated rather than recorded: sfx and foley made from a prompt. It appears wherever that audio is listed, previewed or placed on a timeline, so people can tell generated clips apart from source recordings. Searches for sound effect generation and text to audio usually land here.",
+  "useCases": [
+    "The generated clips list in a text to audio tool, beside each rendered sfx",
+    "The audio track of an editor timeline, marking a foley clip added from a prompt",
+    "A media library filter that shows only generated sfx and hides recorded audio"
+  ],
+  "faqs": [
+    {
+      "q": "What does the sound effect icon mean?",
+      "a": "It stands for generated sound effects and foley: audio a tool produced from a prompt, rather than a recording. It labels clips of that kind in a library, a preview or a timeline."
+    },
+    {
+      "q": "Where should a sound effect icon appear in an audio tool?",
+      "a": "Next to any clip the product generated, such as in a results list after a text to audio request, on a timeline track, or in a library filter for generated sfx."
+    }
+  ]
+}

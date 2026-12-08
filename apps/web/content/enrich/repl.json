@@ -1,0 +1,24 @@
+{
+  "slug": "repl",
+  "sourceHash": "86f5305a28550755",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "REPL icon for interactive code sessions",
+  "description": "The REPL icon stands for interactive read-eval-print: type, see the result, repeat. It marks console and scratchpad controls.",
+  "overview": "A REPL is a loop where you type an expression, the environment evaluates it, prints the result, and waits for your next input. For product teams, the REPL icon signals a place to try code and see output immediately rather than running a full script. It appears on console panels, scratchpad tabs and interactive evaluation views in developer tools, and some people search for it as read eval print.",
+  "useCases": [
+    "The console panel header in a developer tool where each entered expression is evaluated and its result printed",
+    "A scratchpad tab that opens a live evaluation session beside the code editor",
+    "The interactive prompt state shown after a command runs and the next input is awaited"
+  ],
+  "faqs": [
+    {
+      "q": "What does REPL stand for?",
+      "a": "REPL stands for read-eval-print loop: the system reads your input, evaluates it, prints the result, and loops back to read the next entry."
+    },
+    {
+      "q": "Where should a REPL icon appear in an interface?",
+      "a": "Use it on console panels, scratchpad tabs and any control that opens an interactive evaluation session where typed input is evaluated and the result shown immediately."
+    }
+  ]
+}

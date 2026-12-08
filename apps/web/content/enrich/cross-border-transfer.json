@@ -1,0 +1,24 @@
+{
+  "slug": "cross-border-transfer",
+  "sourceHash": "f82213919d779b02",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cross-border transfer icon for GDPR data",
+  "description": "A cross-border transfer icon marks personal data sent to another country, as in a data flow map or a third country record.",
+  "overview": "A cross-border transfer is personal data sent from one country to another, a step that often needs its own record and safeguards. In a product it appears wherever data flows cross a national boundary, such as a data map or a transfer record. Teams building for GDPR compliance also label these entries as a third country transfer.",
+  "useCases": [
+    "The transfer record row that names the destination country for personal data",
+    "A data flow map showing where personal data leaves its home country",
+    "The compliance checklist item for a transfer to a third country"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cross-border transfer icon mean?",
+      "a": "It stands for personal data sent from one country to another. The cloud with an arrow through it marks the point where a data flow crosses a national boundary."
+    },
+    {
+      "q": "When should a product show this icon?",
+      "a": "Show it wherever personal data leaves its home country, such as a transfer record, a data flow map or a compliance checklist entry for a third country."
+    }
+  ]
+}

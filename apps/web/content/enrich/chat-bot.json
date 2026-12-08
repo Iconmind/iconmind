@@ -1,0 +1,24 @@
+{
+  "slug": "chat-bot",
+  "sourceHash": "a7b00a8196e4ba49",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat bot icon for assistant reply bubbles",
+  "description": "The chat bot icon marks an assistant reply inside a conversation. It labels automated messages in support threads and chat panels.",
+  "overview": "A chat bot represents an automated assistant that answers inside a conversation, so people can tell its replies apart from messages written by a person. It appears in support threads, chat panels and messaging screens wherever an assistant reply is shown next to a human one.",
+  "useCases": [
+    "The assistant reply label on a message in a support chat thread",
+    "A bot message badge in a messaging panel next to human replies",
+    "The automated assistant entry in a conversation list on a help screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chat bot icon mean?",
+      "a": "It shows a speech bubble with an agent inside, standing for a message from an automated assistant. Use it wherever a bot reply appears in a conversation."
+    },
+    {
+      "q": "When should I use a chat bot icon instead of a plain speech bubble?",
+      "a": "Use it when the message comes from an automated assistant rather than a person, so the reply is clearly marked as a bot message in the thread."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "vm",
+  "sourceHash": "f1c2fb6ed681b8e2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Virtual machine icon for cloud compute",
+  "description": "A virtual machine icon stands for a guest computer running as software on a host, used in cloud consoles and instance lists.",
+  "overview": "A virtual machine is a whole computer that is really software running on a host, so a product that creates or manages them needs a symbol for the guest itself. It shows up in cloud consoles, instance lists and infrastructure dashboards where people start, inspect or stop machines. Some teams also search for it as an instance or as an ec2 entry.",
+  "useCases": [
+    "The instance list in a cloud console, next to each running machine and its state",
+    "A create machine dialog where the user picks an image and a host",
+    "The compute section of an infrastructure dashboard showing guest machines"
+  ],
+  "faqs": [
+    {
+      "q": "What does a virtual machine icon represent?",
+      "a": "It represents a whole computer that is really software running on a host, the guest machine a cloud platform starts and manages for you."
+    },
+    {
+      "q": "Where should a virtual machine icon appear in a cloud console?",
+      "a": "Next to entries in an instance list, in a create machine dialog and in compute dashboards, so people can tell a guest machine from the host it runs on."
+    }
+  ]
+}

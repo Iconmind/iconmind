@@ -1,0 +1,24 @@
+{
+  "slug": "counter-metric",
+  "sourceHash": "6f1dd2d9e20b3b93",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Counter metric icon for guardrail pairs",
+  "description": "Dashboards pair a guardrail with a goal, and the counter metric icon marks the number that must not fall while the target rises.",
+  "overview": "A counter metric is the guardrail half of a pair: one number is meant to climb while the other must hold or it signals a problem. Teams building analytics screens use it to keep a goal and its limit visible side by side, so a rising target never hides a falling counter. It appears wherever metrics are configured, compared or watched over time.",
+  "useCases": [
+    "The guardrail row of a metrics dashboard, next to the target it protects",
+    "A metric setup form where a counter is paired with a rising goal",
+    "The alert rule that fires when a counter metric drops below its floor"
+  ],
+  "faqs": [
+    {
+      "q": "What does a counter metric icon represent?",
+      "a": "It represents a counter metric, the number in a guardrail pair that must not fall while the target rises. The icon marks that limit wherever a goal and its guardrail are shown together."
+    },
+    {
+      "q": "When should I use the counter metric icon instead of a plain chart icon?",
+      "a": "Use it where the point is the guardrail relationship, such as a paired metric row or an alert on a falling counter. A plain chart icon suits a single trend with no counterpart to watch."
+    }
+  ]
+}

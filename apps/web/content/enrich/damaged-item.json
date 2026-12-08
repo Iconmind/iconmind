@@ -1,0 +1,24 @@
+{
+  "slug": "damaged-item",
+  "sourceHash": "b135650404b68324",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Damaged item icon for broken parcel claims",
+  "description": "The damaged item icon marks a parcel that arrived broken, used in order tracking, delivery status badges and damage claim forms.",
+  "overview": "A damaged item is a parcel that reached the customer but arrived broken, so the interface has to show the problem and point to a way to report it. The icon appears in order tracking timelines, delivery status badges and the start of a damage claim flow, where the customer describes what went wrong with the shipment.",
+  "useCases": [
+    "The delivery status badge on an order tracking page when a parcel arrives broken",
+    "The first step of a damage claim form where the customer reports a broken on arrival parcel",
+    "A support inbox row flagging a shipment that was damaged in transit"
+  ],
+  "faqs": [
+    {
+      "q": "What does the damaged item icon mean?",
+      "a": "It shows a parcel with a crack under the lid: the shipment arrived, but it is broken. Use it wherever an order or delivery record needs to say the item reached the customer damaged."
+    },
+    {
+      "q": "Where should a damaged item icon appear in a shipping flow?",
+      "a": "Put it on the delivery status badge or tracking timeline entry for the affected parcel, and at the start of the damage claim form so the customer can see which shipment the report is about."
+    }
+  ]
+}

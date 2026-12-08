@@ -1,0 +1,24 @@
+{
+  "slug": "time-zone-map",
+  "sourceHash": "370be50575cb1d00",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Time zones icon for world clock and UTC offset",
+  "description": "Time zones icon marking the local hour in another region, used beside a city name or a meeting time in scheduling screens.",
+  "overview": "Time zones matter when a product serves people in more than one region: a meeting, a deadline or a support window has to read correctly for each person who sees it. The icon marks the hour in another place, so it sits next to city names, call slots and timestamps. Searches for world clock and local time there usually lead to this symbol.",
+  "useCases": [
+    "Beside a city name in a meeting scheduler to show the hour there",
+    "On a support page listing the hours a regional team is online",
+    "In a flight booking summary showing departure and arrival local time"
+  ],
+  "faqs": [
+    {
+      "q": "What does the time zones icon mean?",
+      "a": "It stands for the hour in a region other than the viewer's own. Products place it next to a city, a meeting slot or a timestamp to say that the time shown is local to that place."
+    },
+    {
+      "q": "When should I use a time zones icon instead of a plain clock?",
+      "a": "Use it when the point is the difference between regions, such as a call across countries or a support window. A plain clock suits a single local time, while this symbol signals that another place's hour is involved."
+    }
+  ]
+}

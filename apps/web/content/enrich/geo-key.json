@@ -1,0 +1,24 @@
+{
+  "slug": "geo-key",
+  "sourceHash": "17c44a5bcbacaebf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Geo key icon for location-bound credentials",
+  "description": "The geo key icon stands for a credential that only works from one place, shown on access and permission screens.",
+  "overview": "A geo key ties a credential to a single place, so the same key fails anywhere else. For anyone building auth or key management, it marks the setting that restricts a key to one region and the log entries that record where a key was used. Teams often call it a geo-restricted key when they describe the rule to users.",
+  "useCases": [
+    "The region field on a key creation form that limits where a credential can be used",
+    "An access denied state shown when a key is presented from outside its allowed area",
+    "The location column in an audit log of key usage across regions"
+  ],
+  "faqs": [
+    {
+      "q": "What does a geo key mean in an auth system?",
+      "a": "It is a key that is valid only from one defined place. Requests that present it from another location are refused, so the credential cannot be reused elsewhere."
+    },
+    {
+      "q": "When should a location-bound credential be used?",
+      "a": "Use one when a key should stay tied to a single region or site, such as a service account that only runs from one data centre, so a copy taken elsewhere stops working."
+    }
+  ]
+}

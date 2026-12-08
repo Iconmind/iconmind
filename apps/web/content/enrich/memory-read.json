@@ -1,0 +1,24 @@
+{
+  "slug": "memory-read",
+  "sourceHash": "0130bdd410800f11",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory read icon for agent recall and lookup",
+  "description": "Memory read icon stands for fetching what an agent stored earlier and bringing it back into context, as in a recall or lookup step.",
+  "overview": "Agents keep state between turns, and a memory read is how that state comes back into the current context. Use it wherever a product shows retrieval, lookup or recall of something an agent saved earlier, such as a step in a trace or a control that loads prior state.",
+  "useCases": [
+    "The recall step in an agent trace timeline showing stored context being fetched",
+    "A lookup control that retrieves a saved memory entry into the current session",
+    "The state load row in a memory panel listing what an agent stored earlier"
+  ],
+  "faqs": [
+    {
+      "q": "What does a memory read mean for an agent?",
+      "a": "It is the step where an agent fetches something it stored earlier and brings it back into context, so the current turn can use that saved state."
+    },
+    {
+      "q": "When should I use the memory read icon instead of a save icon?",
+      "a": "Use it for retrieval, recall or lookup of stored state. A save icon marks writing a memory entry, while memory read marks getting one back."
+    }
+  ]
+}

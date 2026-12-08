@@ -1,0 +1,24 @@
+{
+  "slug": "expert-router",
+  "sourceHash": "802ee7efb7215bce",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Expert router icon for MoE model routing",
+  "description": "Routing controls in inference tooling use the expert router icon, which marks the gating step that sends a token to a specialist.",
+  "overview": "In a mixture of experts model, a gating step decides which specialist each token goes to, and that decision shapes both quality and cost. The expert router icon labels the controls and readouts for that step, so people tuning inference can see and adjust how tokens are assigned. It appears wherever routing is configured or inspected, from model settings to per-token traces.",
+  "useCases": [
+    "The gating settings panel in an inference configuration screen",
+    "A per-token trace view showing which specialist received each token",
+    "The routing summary row of a mixture of experts model card"
+  ],
+  "faqs": [
+    {
+      "q": "What does the expert router icon represent?",
+      "a": "It represents the gating step in a mixture of experts model, where each token is sent to a chosen specialist rather than through one shared path."
+    },
+    {
+      "q": "Where should a router icon appear in inference tooling?",
+      "a": "Use it to label routing and gating controls, per-token assignment traces, and any model settings screen where the choice of specialist is configured or reviewed."
+    }
+  ]
+}

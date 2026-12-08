@@ -1,0 +1,24 @@
+{
+  "slug": "lockfile",
+  "sourceHash": "1353e6662b778901",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lockfile icon for pinned dependency versions",
+  "description": "A lockfile icon stands for the resolved dependency tree that keeps installs identical, shown in package manager panels and build logs.",
+  "overview": "A lockfile records the exact version of every dependency your project resolved, so a teammate or a build server installs the same tree you did. Products show it wherever dependency state matters: package manager views, install output and diff screens that flag a changed lockfile in a pull request. Developers also search for it as package-lock when they need to confirm an install is reproducible.",
+  "useCases": [
+    "The dependency list in a package manager panel, next to the resolved version of each package",
+    "A pull request diff that flags a changed lockfile before merge",
+    "The install summary in a build log confirming a reproducible dependency tree"
+  ],
+  "faqs": [
+    {
+      "q": "What does a lockfile icon mean in a package manager?",
+      "a": "It marks the resolved dependency tree: the exact versions of every package your project installed, pinned so the same tree is reproduced on another machine or in CI."
+    },
+    {
+      "q": "When should a lockfile icon appear in a pull request view?",
+      "a": "When the lockfile changed, so reviewers can see that dependency versions moved and check the resolved tree before merging."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "forecast-spend",
+  "sourceHash": "f6da6111ada873b5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Forecast spend icon for cost projection",
+  "description": "Forecast spend icon stands for a projected cost figure, where a bill is headed if the trend continues, shown on budget screens.",
+  "overview": "Forecast spend gives a product team a way to label the projected cost figure, the amount a bill is expected to reach if the current trend continues. It shows up wherever a budget or spend report moves from what was spent to what is likely next, so the reader can tell a projection apart from a recorded total. Teams also use it when a cost projection needs its own marker in a chart legend or a summary row.",
+  "useCases": [
+    "The projected total row of a monthly budget summary",
+    "A spend report chart legend entry that separates forecast from actual",
+    "The trend up callout on a cost projection card in a finance dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Forecast spend icon mean?",
+      "a": "It stands for a projected cost figure: where a bill is headed if the current trend continues. It labels a projection rather than an amount already spent."
+    },
+    {
+      "q": "When should I use it instead of a plain spend icon?",
+      "a": "Use it when the figure on screen is a projection, such as a budget summary or a cost projection card, so readers can tell the forecast apart from a recorded total."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "overfit",
+  "sourceHash": "f19b9101d0f10dea",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Overfit icon for memorised training data",
+  "description": "Overfit icon: a curve that followed every wobble of the training data and memorised it, shown where a model fails to generalise.",
+  "overview": "Overfit describes a model that followed every wobble of the training data closely enough to memorise it, so the fit says little about new examples. For anyone building or reviewing a model, the term is a warning about high variance: the training curve looks good while results on unseen data do not hold up. It shows up in training dashboards, evaluation reports and notes where a run is flagged for review.",
+  "useCases": [
+    "A training dashboard row flagging a run whose validation results stopped improving",
+    "The evaluation report section that compares training and held-out results",
+    "A model review note marking a run that memorised its training set"
+  ],
+  "faqs": [
+    {
+      "q": "What does the overfit icon mean?",
+      "a": "It marks a curve that followed every wobble of the training data and memorised it, the state people also search for as overfitting or high variance."
+    },
+    {
+      "q": "When should I use the overfit icon in a training view?",
+      "a": "Use it wherever a run is flagged for review, such as a dashboard row or an evaluation report, to show the model memorised its training set rather than generalising."
+    }
+  ]
+}

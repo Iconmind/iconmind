@@ -1,0 +1,24 @@
+{
+  "slug": "supplier",
+  "sourceHash": "7033c0e4efd3276a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Supplier icon for vendor and sourcing records",
+  "description": "The supplier icon marks the vendor or wholesaler a store buys its goods from, and it appears on sourcing and purchase screens.",
+  "overview": "A supplier is the vendor or wholesaler a store buys its goods from, so the icon marks the source side of a purchase. It shows up wherever a product record, order or stock list needs to name where the goods came from, and it keeps that link distinct from the customer side of the same screen.",
+  "useCases": [
+    "The vendor field on a product record in a merchant dashboard",
+    "A purchase order line naming the wholesaler that ships the goods",
+    "The supply source column in a stock list for a shop"
+  ],
+  "faqs": [
+    {
+      "q": "What does the supplier icon mean?",
+      "a": "It stands for the vendor or wholesaler a shop buys its goods from, the source side of a purchase rather than the customer."
+    },
+    {
+      "q": "Where should a supplier icon go in a merchant dashboard?",
+      "a": "Put it next to any field or list that names where goods come from, such as a product's vendor, a purchase order or a stock list."
+    }
+  ]
+}

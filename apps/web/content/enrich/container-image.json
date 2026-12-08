@@ -1,0 +1,24 @@
+{
+  "slug": "container-image",
+  "sourceHash": "290e800f06cd0be6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Container image icon for layered templates",
+  "description": "Container image icon for the immutable layered template a container starts from, shown in registries and tag lists.",
+  "overview": "A container image is the immutable layered template a container is started from, so teams tag and store it in a registry rather than editing it in place. The icon marks the artifact itself wherever a product shows what will run: image lists, tag pickers and registry views.",
+  "useCases": [
+    "The image list in a registry browser, showing each tag and its layers",
+    "A tag picker on a deployment form where the image to run is chosen",
+    "The artifact row in a build pipeline that records the pushed image"
+  ],
+  "faqs": [
+    {
+      "q": "What does the container image icon represent?",
+      "a": "It represents a container image: the immutable layered template a container is started from. It fits anywhere a product names the artifact that gets pulled and run."
+    },
+    {
+      "q": "When should I use it instead of a running container?",
+      "a": "Use it for the stored template and its tags, such as in a registry or image list. A running container is a separate state, so keep the image icon for the artifact itself."
+    }
+  ]
+}

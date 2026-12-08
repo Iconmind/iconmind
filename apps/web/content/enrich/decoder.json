@@ -1,0 +1,24 @@
+{
+  "slug": "decoder",
+  "sourceHash": "5273ece71b32cd95",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Decoder icon for model output steps",
+  "description": "On generation and inference screens, the decoder icon stands for the step that turns an internal representation into output.",
+  "overview": "In a model pipeline, the decoder is the part that takes an internal representation and turns it back into an output a person can read or use. Product teams use the decoder icon to label that stage on inference screens, so it is clear where generation happens and what feeds the final result. Searches for detokenise often lead here, since the decoder is where tokens become output again.",
+  "useCases": [
+    "The generation step of an inference pipeline diagram, between the model and the output",
+    "A model settings panel where the output head is chosen or configured",
+    "The token stream view that shows decoded text arriving during a run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the decoder icon represent in a model pipeline?",
+      "a": "It represents the stage that turns an internal representation back into an output, the point where a model's internal state becomes text or another result a user can read."
+    },
+    {
+      "q": "Is the decoder icon the same as the output head?",
+      "a": "People often search for it as the output head, and the icon is used for that final stage of generation. It marks where the model produces its output rather than where it reads the input."
+    }
+  ]
+}

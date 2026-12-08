@@ -1,0 +1,24 @@
+{
+  "slug": "sliding-attention",
+  "sourceHash": "9f497c4d1f6acab9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sliding attention icon for local attention",
+  "description": "The sliding attention icon marks a context window that reads only the last stretch, shown in model configuration screens.",
+  "overview": "Sliding attention describes a context window that moves forward and reads only the most recent stretch of tokens rather than the whole history. For anyone building with a model, it sets how far back the model can look and what drops out of view as new tokens arrive. It shows up in model configuration panels, token budget readouts and documentation of context handling.",
+  "useCases": [
+    "The context length setting in a model configuration panel",
+    "A token budget readout showing how much recent history the model keeps",
+    "Documentation page explaining how a sliding window trims older tokens"
+  ],
+  "faqs": [
+    {
+      "q": "What does sliding attention mean?",
+      "a": "It means attention looks only at the last stretch of the context window. As new tokens arrive, the window slides forward and older tokens fall outside what the model reads."
+    },
+    {
+      "q": "How is sliding attention different from full attention?",
+      "a": "Full attention reads the whole context window. Sliding attention, also called local attention, reads only the most recent stretch, so the window moves with the text instead of covering all of it."
+    }
+  ]
+}

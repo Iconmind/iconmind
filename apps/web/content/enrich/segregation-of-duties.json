@@ -1,0 +1,24 @@
+{
+  "slug": "segregation-of-duties",
+  "sourceHash": "ef3f0bb776f022c6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Segregation of duties icon for access control",
+  "description": "The segregation of duties icon marks role and approval settings where a task is split between two people.",
+  "overview": "Segregation of duties means a single task is divided so that no one person holds both halves, which keeps one account from approving its own work. In a product it appears wherever roles, permissions and approvals are configured, and it signals that a step needs a second person before it can proceed. Teams often search for it as separation of duties or four eyes.",
+  "useCases": [
+    "The role editor where an admin assigns approval rights to two separate people",
+    "An access review screen flagging a user who holds both request and approve rights",
+    "The approval step of a payment run that requires a second reviewer"
+  ],
+  "faqs": [
+    {
+      "q": "What does the segregation of duties icon mean?",
+      "a": "It stands for splitting a task between two people so no one person holds both halves, which is why it appears next to role and approval settings."
+    },
+    {
+      "q": "Where should a segregation of duties icon appear in an interface?",
+      "a": "Next to role and permission settings, on access review screens, and at approval steps that require a second person before a task can go ahead."
+    }
+  ]
+}

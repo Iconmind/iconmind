@@ -1,0 +1,24 @@
+{
+  "slug": "error-path",
+  "sourceHash": "b5a524cba324849c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Error path icon for catch branches",
+  "description": "The error path icon marks the branch a flow takes when a step fails, used in automation builders and form logic.",
+  "overview": "An error path is the branch a flow follows when a step does not succeed, so the failure is handled instead of stopping the run. In an automation builder it appears on the catch branch of a step, and in form or workflow logic it marks the fallback route taken on error.",
+  "useCases": [
+    "The catch branch drawn from a failed step in an automation builder",
+    "A fallback route set on a form step that fails validation",
+    "The on error setting in a workflow node's configuration panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the error path icon mean in a workflow?",
+      "a": "It marks the branch a flow takes when a step goes wrong, so the failure is caught and handled rather than ending the run."
+    },
+    {
+      "q": "When should I use the error path icon instead of a normal branch?",
+      "a": "Use it where a step can fail and you want to show the catch branch or fallback route that runs on error, not the path taken on success."
+    }
+  ]
+}

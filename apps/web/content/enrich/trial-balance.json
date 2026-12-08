@@ -1,0 +1,24 @@
+{
+  "slug": "trial-balance",
+  "sourceHash": "26679ca1c13c6dc8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Trial balance icon for ledger totals checks",
+  "description": "The trial balance icon marks a check that debits and credits agree. It sits beside the report of unadjusted ledger totals.",
+  "overview": "A trial balance is the checkpoint that tells an accounting team the ledger is internally consistent: every debit has a matching credit. For a product, that means a report screen listing account totals with a clear pass or fail signal, plus a row or badge wherever someone needs to confirm the books are in order. Developers also search for it as balance the books, so the icon often appears next to a period close checklist.",
+  "useCases": [
+    "The report header on the trial balance screen, beside the period selector",
+    "A status badge on the month end checklist showing ledger totals agree",
+    "The summary card on an accounting dashboard that flags an out of balance ledger"
+  ],
+  "faqs": [
+    {
+      "q": "What does a trial balance icon represent?",
+      "a": "It represents the check that total debits equal total credits across the ledger. The T-account with a weight on each side shows the two columns adding up to the same figure."
+    },
+    {
+      "q": "When should I use the trial balance icon instead of a general ledger icon?",
+      "a": "Use it for the check itself: the report of unadjusted totals, a pass or fail badge, or a close checklist step. A general ledger icon suits the full list of accounts and entries."
+    }
+  ]
+}

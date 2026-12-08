@@ -1,0 +1,24 @@
+{
+  "slug": "category-browse",
+  "sourceHash": "b128f18165e7375a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Browse categories icon for store departments",
+  "description": "Shoppers pick a department from the store's section list, and the browse categories icon labels that menu or sidebar entry.",
+  "overview": "Browse categories covers the moment a shopper stops searching and starts narrowing: the store's sections laid out so one can be picked. In a product it appears wherever that list is offered, from a storefront menu to a sidebar of departments, and it tells people the entry leads to the full range of sections rather than a single collection.",
+  "useCases": [
+    "The departments menu in a storefront header, opened from a browse categories link",
+    "A sidebar on a product listing page that lists every shop section",
+    "The empty state of a search results page, offering shop by category as the next step"
+  ],
+  "faqs": [
+    {
+      "q": "What does the browse categories icon mean?",
+      "a": "It stands for the storefront with a list in it: the shop's sections, one under another. Use it wherever shoppers choose a department to browse."
+    },
+    {
+      "q": "When should I use browse categories instead of a search icon?",
+      "a": "Use it where the interface offers the shop's section list, such as a departments menu or a category sidebar. A search icon points to a query field, not to a list of sections."
+    }
+  ]
+}

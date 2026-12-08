@@ -1,0 +1,24 @@
+{
+  "slug": "service-principal",
+  "sourceHash": "1d3a30cc6a9479ae",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Service principal icon for app identity",
+  "description": "On access screens, the service principal icon labels an account that acts on its own rather than a person signing in.",
+  "overview": "A service principal is the identity an application or automated job uses to authenticate, so it acts on its own rather than on behalf of a signed-in person. In a product, that distinction matters wherever access is granted or reviewed: people and non-interactive accounts need to be told apart at a glance. The icon marks those entries in identity lists, permission settings and credential screens.",
+  "useCases": [
+    "The identity list on an access management page, separating app identities from human users",
+    "A permissions panel where a service account is granted a role on a resource",
+    "The credentials section of an app registration, next to the secret it authenticates with"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a service principal and a user account?",
+      "a": "A user account belongs to a person who signs in. A service principal belongs to an application or service that authenticates on its own, without anyone present at a keyboard."
+    },
+    {
+      "q": "When should I use the service principal icon instead of a person icon?",
+      "a": "Use it wherever an entry represents a non-interactive account, such as an app identity in a list of identities or a service account holding a role, so readers do not mistake it for a human user."
+    }
+  ]
+}

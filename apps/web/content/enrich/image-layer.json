@@ -1,0 +1,24 @@
+{
+  "slug": "image-layer",
+  "sourceHash": "f3086ac5983b81b6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image layer icon for filesystem steps",
+  "description": "The image layer icon stands for one filesystem step in a container build, used where layers are listed or inspected.",
+  "overview": "A container image is built from a series of filesystem steps, and each one becomes a layer stacked on the last. For anyone building or debugging a product that ships in containers, the image layer icon marks one of those steps: a single change to the filesystem recorded in the build. It shows up in build logs, image inspection panels and layer lists where teams check what each step added.",
+  "useCases": [
+    "The step list in a container build log, one row per filesystem layer",
+    "The layer breakdown panel on an image inspection screen",
+    "A Dockerfile step annotation in a build pipeline view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the image layer icon represent in a container build?",
+      "a": "It represents one filesystem step the image is built from: a single layer added on top of the layers before it, recorded as part of the build."
+    },
+    {
+      "q": "Where does the image layer icon appear in a container tool?",
+      "a": "It appears wherever layers are listed or inspected, such as build logs, image inspection panels and layer lists that show what each build step added."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "build",
+  "sourceHash": "7176d6d302ebc79c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Build icon for compile and artifact steps",
+  "description": "The build icon stands for turning source code into the artifact that runs, and it marks the compile stage of a pipeline.",
+  "overview": "A build is the step that turns source code into the artifact that actually runs, so the icon marks the point in a pipeline where compiling and assembling happen. Teams use it to label that stage in CI configuration, job lists and status views, where the output is a bundle ready to ship.",
+  "useCases": [
+    "The compile stage of a CI pipeline view, shown as a labelled step",
+    "A job list in a build dashboard, marking which run produced an artifact",
+    "The assemble step in a release checklist before deployment"
+  ],
+  "faqs": [
+    {
+      "q": "What does a build icon mean in a CI pipeline?",
+      "a": "It marks the stage where source code is compiled and assembled into the artifact that runs, separating that step from testing and deployment in a pipeline view."
+    },
+    {
+      "q": "When should I use the build icon instead of a deploy icon?",
+      "a": "Use it for the step that produces the artifact from source, such as compiling or assembling. Deployment moves that finished artifact to an environment, which is a separate stage."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "duplicate",
+  "sourceHash": "b2f355f029ecd1c3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Duplicate icon for repeated records and rows",
+  "description": "A duplicate icon marks the same record appearing twice in a table or dataset, used where a list flags repeated rows for review.",
+  "overview": "A duplicate means the same record shows up twice when it should appear once. For anyone building a data product, it is the state a table, import or sync has to surface so someone can decide which copy to keep. The duplicate icon appears in quality checks, review queues and row-level warnings about repeated records.",
+  "useCases": [
+    "The row-level warning on a table that lists repeated records",
+    "A data quality report grouping duplicate row findings by source",
+    "The review step of a CSV import that found the same record twice"
+  ],
+  "faqs": [
+    {
+      "q": "What does the duplicate icon mean in a data table?",
+      "a": "It marks a row that repeats a record already present, so the same entry appears twice where it should appear once. It is a quality signal, not an error state on its own."
+    },
+    {
+      "q": "When should a repeated record be flagged rather than merged?",
+      "a": "Flag it when someone still has to decide which copy is correct, for example after an import or sync. The icon points at the collision so a person can review the pair before merging."
+    }
+  ]
+}

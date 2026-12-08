@@ -1,0 +1,24 @@
+{
+  "slug": "csrf-token",
+  "sourceHash": "620c9e89103286d1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "CSRF token icon for anti-forgery form checks",
+  "description": "The CSRF token icon marks the anti-forgery value a form submits, used in security settings and request logs.",
+  "overview": "A CSRF token is the value a form carries so the server can tell the request came from this site and not from another one. Teams building sign-in, checkout or account forms use it to mark where that check happens. It also appears in security settings and request logs, often labelled as an anti-forgery token.",
+  "useCases": [
+    "The security settings panel where a team turns on token checks for submitted forms",
+    "A request log row showing the synchronizer token attached to a form submission",
+    "The form builder field that marks a hidden token input on a checkout page"
+  ],
+  "faqs": [
+    {
+      "q": "What does a CSRF token icon represent?",
+      "a": "It represents the token a form carries to prove it came from this site, so the server can reject requests sent from elsewhere."
+    },
+    {
+      "q": "Where does the anti-forgery token icon appear in a product?",
+      "a": "It marks token checks in security settings, form builders and request logs, wherever a team reviews how submitted forms are verified."
+    }
+  ]
+}

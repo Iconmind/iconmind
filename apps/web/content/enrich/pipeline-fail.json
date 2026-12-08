@@ -1,0 +1,24 @@
+{
+  "slug": "pipeline-fail",
+  "sourceHash": "01da2ef56e03b583",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pipeline failure icon for a broken build stage",
+  "description": "A pipeline failure icon marks the stage that went red, so the build is broken and needs a fix before anything moves on.",
+  "overview": "For anyone building CI/CD tooling, pipeline failure is the state that tells a team a stage went red and the build is broken. It shows up in run lists, stage views and notifications, where a quick glance has to separate a broken pipeline from one still running. People often reach for it after a build failed and they need to find the run that broke.",
+  "useCases": [
+    "The stage row in a CI run detail view where one job has gone red",
+    "A dashboard tile counting broken pipelines over the last day",
+    "The status badge on a merge request when the build failed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a pipeline failure icon mean?",
+      "a": "It marks a stage that went red: the build is broken and needs a fix before the pipeline can pass again."
+    },
+    {
+      "q": "When should I show a pipeline failure icon instead of a warning?",
+      "a": "Use it when the build is actually broken and the run has stopped, not for a stage that is still running or only at risk."
+    }
+  ]
+}

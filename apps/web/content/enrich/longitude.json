@@ -1,0 +1,24 @@
+{
+  "slug": "longitude",
+  "sourceHash": "70dd8d2509b66f2f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Longitude icon for east-west position on a map",
+  "description": "A longitude icon represents east-west distance on the globe. It marks coordinate readouts and map tools that show position.",
+  "overview": "Longitude gives a place its east-west position, measured from a meridian line that runs from pole to pole. For a product team, the icon labels the field, toggle or readout where that value is shown or entered, keeping it distinct from latitude. It turns up in location pickers, coordinate displays and map settings where a user needs to know which axis they are reading.",
+  "useCases": [
+    "The coordinate entry form in a mapping app, next to the longitude field",
+    "A location details panel that lists latitude and longitude for a saved pin",
+    "The map settings toggle that switches the graticule between latitude and longitude lines"
+  ],
+  "faqs": [
+    {
+      "q": "What does the longitude icon mean?",
+      "a": "It stands for a place's east-west position on the globe, drawn as a meridian line running from pole to pole. Use it wherever that coordinate value is shown or entered."
+    },
+    {
+      "q": "When should I use it instead of a latitude icon?",
+      "a": "Use it when the value is the east-west coordinate, such as the longitude field in a coordinate form or a readout of how far east a point lies. Latitude covers the north-south axis."
+    }
+  ]
+}

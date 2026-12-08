@@ -1,0 +1,24 @@
+{
+  "slug": "event-spike",
+  "sourceHash": "be76bca3da72f4d7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event spike icon for sudden burst of events",
+  "description": "The event spike icon shows a sudden burst of events. It belongs on charts and trigger rules that flag a jump in activity.",
+  "overview": "An event spike is a short, sharp jump in activity, the kind of moment a monitoring or automation product has to point out fast. In a product it shows up on charts where a line bumps upward, on alert rules that fire when volume jumps, and in lists of recent triggers. Someone scanning a dashboard should see the spike marker and know a burst of events happened there.",
+  "useCases": [
+    "The alert row of a monitoring dashboard where a burst of events fired",
+    "A trigger rule editor, marking the condition that fires on a traffic surge",
+    "The annotation on a traffic chart where the line jumps above the baseline"
+  ],
+  "faqs": [
+    {
+      "q": "What does the event spike icon mean?",
+      "a": "It stands for a sudden burst of events: a lightning bolt beside a bump in a line, marking the moment activity jumps. It is used to flag spikes on charts and in trigger rules."
+    },
+    {
+      "q": "Where should an event spike icon appear in an interface?",
+      "a": "Put it where a jump in activity is shown or acted on: on a chart annotation at the bump, in an alert row for a burst of events, or in a trigger rule that fires on a traffic surge."
+    }
+  ]
+}

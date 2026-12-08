@@ -1,0 +1,24 @@
+{
+  "slug": "gateway",
+  "sourceHash": "e29e248ccc2f58ed",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Gateway icon for API entry points and ingress",
+  "description": "The gateway icon stands for the one way in, an entry point that requests pass through, shown on network and API screens.",
+  "overview": "A gateway is the single entry point a system exposes, so everything arriving from outside passes through it first. In a product it shows up wherever people reason about traffic coming in: network diagrams, API configuration, and access rules. Teams often label it as the ingress or entry point on a diagram so the path of a request is easy to follow.",
+  "useCases": [
+    "The ingress node in a network diagram showing how outside traffic reaches internal services",
+    "The entry point row in an API configuration screen where incoming requests are routed",
+    "A proxy settings panel that lists the address requests are forwarded through"
+  ],
+  "faqs": [
+    {
+      "q": "What does a gateway icon represent?",
+      "a": "It represents the one way in: the entry point through which requests pass before reaching anything behind it. It is used on network and API screens to mark that single point of entry."
+    },
+    {
+      "q": "When should I use the gateway icon instead of a server icon?",
+      "a": "Use it when the point you are marking is where requests enter, not where they are processed. It fits ingress, proxy and API entry point labels on diagrams and configuration screens."
+    }
+  ]
+}

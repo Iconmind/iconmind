@@ -1,0 +1,24 @@
+{
+  "slug": "query-timeout",
+  "sourceHash": "c51e2f6565e53afb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Query timeout icon for a cancelled statement",
+  "description": "A query timeout icon marks the point where a statement is cancelled because it ran too long, shown in database and admin tools.",
+  "overview": "A query timeout is the limit that stops a statement once it has run longer than allowed, so a slow query cannot hold a connection open. In a product, the concept appears wherever people watch or manage running statements: query editors, monitoring dashboards and job logs. Designers also search for it as statement timeout, and the icon marks the moment a query is cancelled rather than finished.",
+  "useCases": [
+    "The cancelled state shown next to a statement in a SQL query editor",
+    "A monitoring dashboard row where a long running query hit its deadline",
+    "The abort action on a job detail page for a statement still running"
+  ],
+  "faqs": [
+    {
+      "q": "What does a query timeout mean?",
+      "a": "It means the statement was cancelled because it ran longer than the time allowed. The database stops it and returns an error instead of a result."
+    },
+    {
+      "q": "When should a query timeout icon appear in an interface?",
+      "a": "Show it wherever a statement was cancelled for running too long: in query editors, monitoring lists and job logs, so people can tell a timeout apart from a failed query."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "git-compare",
+  "sourceHash": "550134141773d25a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Git compare icon for diffing two branches",
+  "description": "The Git compare icon stands for reviewing the difference between two branches or commits, shown in a repository diff view.",
+  "overview": "Comparing two points in history is how a team checks what a branch adds before it merges. The Git compare icon labels the control or view that puts two commits or branches side by side and lists the changes between them. It turns up in repository browsers, merge request pages and any diff screen where a base and a head revision are chosen.",
+  "useCases": [
+    "The branch selector on a repository page where a base and a head branch are chosen for a diff",
+    "A merge request header that opens the list of changed files against the target branch",
+    "The commit history view where two revisions are picked to see what lies between them"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Git compare icon mean?",
+      "a": "It stands for comparing two branches or two commits. The arrows between the two points show that a diff is taken from one revision to the other, so a reviewer can see what changed."
+    },
+    {
+      "q": "When should I use a compare branches icon instead of a diff icon?",
+      "a": "Use it where the user picks two branches or commits to compare, such as a merge request header or a repository branch selector. A plain diff icon suits a single file or commit view."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "claim-check",
+  "sourceHash": "c3251721d6ead980",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Claim check icon for stored payloads",
+  "description": "The claim check icon marks a message that carries a reference to stored data rather than the data itself, as in an integration flow.",
+  "overview": "In messaging and integration work, a claim check lets one step store a large payload and pass along only a small reference, so later steps fetch the parcel when they need it. The pattern keeps messages light and separates the data from the flow that moves it. It shows up in pipeline diagrams, message routing screens and storage steps where the reference and the payload live apart.",
+  "useCases": [
+    "The payload handoff step in an integration pipeline diagram",
+    "A message routing screen that shows a stored parcel and its stub",
+    "The storage node in an automation flow where a large payload is parked"
+  ],
+  "faqs": [
+    {
+      "q": "What does the claim check pattern mean?",
+      "a": "It means a step leaves a large payload in storage and passes a small reference, the claim check, so the next step can fetch the parcel when it needs it."
+    },
+    {
+      "q": "When should a message carry a reference instead of the payload?",
+      "a": "When the payload is large or should not travel through every step, the message can carry a reference message and the stored parcel stays in storage until a step fetches it."
+    }
+  ]
+}

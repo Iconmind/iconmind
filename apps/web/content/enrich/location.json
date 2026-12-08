@@ -1,0 +1,24 @@
+{
+  "slug": "location",
+  "sourceHash": "c2bdb80f77e28f10",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Location icon for map pins and place markers",
+  "description": "A location icon marks a place on a map, a saved address or a detected position in a booking or delivery screen.",
+  "overview": "A location icon gives a product a single, recognisable way to point at a place: a spot on a map, a saved address or a position the app has detected. It appears wherever a user picks, confirms or reads a place, from a map view to an address field. Developers often search for it as a map-pin or marker when they need one symbol for all of these.",
+  "useCases": [
+    "The pin dropped on a map view to show the place a user selected",
+    "An address field in a checkout form, marking where the order should go",
+    "The detected position shown on a store locator or delivery tracking screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a location icon mean in an interface?",
+      "a": "It stands for a place: a point on a map, a saved address or a position the app has detected. It is a marker, not a navigation control, so it usually labels or confirms a place rather than moving the map."
+    },
+    {
+      "q": "When should I use a location icon instead of a map icon?",
+      "a": "Use the location icon when you mean one specific place, such as an address or a dropped marker. A map icon suits opening a map view or a broader map feature, while the pin points at a single spot."
+    }
+  ]
+}

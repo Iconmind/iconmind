@@ -1,0 +1,24 @@
+{
+  "slug": "format-check",
+  "sourceHash": "2fd846517f2a03d2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Format check icon for code style and linting",
+  "description": "A format check icon stands for verifying that source files match the agreed code style, shown in lint results and pre-commit hooks.",
+  "overview": "A format check tells you whether a file already matches the layout rules a formatter would apply, so a diff can be reviewed before it lands. In a product it appears wherever style is enforced: continuous integration output, editor warnings and pre-commit steps. Teams often wire it into the same pipeline as a prettier check or gofmt run.",
+  "useCases": [
+    "The style status column of a continuous integration results page",
+    "A pre-commit hook summary that lists files needing reformatting",
+    "The lint panel in an editor, next to a warning that a file is not formatted"
+  ],
+  "faqs": [
+    {
+      "q": "What does a format check actually verify?",
+      "a": "It compares a file against the layout a formatter would produce, so indentation, line breaks and spacing follow the agreed style. It reports a pass or a diff, not a logic error."
+    },
+    {
+      "q": "When should a format check run in a project?",
+      "a": "Commonly before a commit or in continuous integration, so unformatted code is caught early. Running it alongside tests keeps style separate from behaviour checks."
+    }
+  ]
+}

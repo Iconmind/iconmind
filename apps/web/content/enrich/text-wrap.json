@@ -1,0 +1,24 @@
+{
+  "slug": "text-wrap",
+  "sourceHash": "f3f93cc70cb10787",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Text wrap icon for line breaks and word wrap",
+  "description": "Text wrap icon: a setting that turns a line of text back under the one above. Editors and layout panels use it for paragraph flow.",
+  "overview": "Text wrap decides where a line of words ends and the next one begins, so a label or paragraph stays inside its box. In a product it shows up in text settings, layout panels and any place where a fixed width forces a break. Developers searching for wrap text or line wrap reach for this mark to label that control.",
+  "useCases": [
+    "The paragraph settings panel of a text editor, next to the line break toggle",
+    "A table column header menu where long labels are set to wrap onto a second line",
+    "The label properties of a chart axis, where a long title must fit a narrow band"
+  ],
+  "faqs": [
+    {
+      "q": "What does the text wrap icon mean?",
+      "a": "It stands for wrapping text onto the next line, so words that reach the edge of a box continue below instead of running past it. It is used to label wrap and line-break controls."
+    },
+    {
+      "q": "When should I use the text wrap icon instead of a line-break icon?",
+      "a": "Use it where the setting controls how a whole block of text flows at the edge of its container. A line-break icon marks a single forced break inside a line."
+    }
+  ]
+}

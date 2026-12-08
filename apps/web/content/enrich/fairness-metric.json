@@ -1,0 +1,24 @@
+{
+  "slug": "fairness-metric",
+  "sourceHash": "a1a05b42e4b15d64",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fairness metric icon for bias audits",
+  "description": "A fairness metric icon stands for comparing outcomes across groups, used on model evaluation screens and bias audit reports.",
+  "overview": "A fairness metric gives a team a number to compare how a model treats different groups, so a review can rest on evidence rather than assumption. In a product it appears wherever evaluation results are read: model cards, bias audit reports and release checklists that gate a model before launch. Searches for equalised odds often lead here, since the same chart marks that comparison.",
+  "useCases": [
+    "The group comparison row of a model evaluation dashboard",
+    "A bias audit report section listing scores by group",
+    "The sign-off checklist before a model release"
+  ],
+  "faqs": [
+    {
+      "q": "What does a fairness metric measure?",
+      "a": "It gives one number for whether groups are treated alike, so reviewers can compare outcomes across groups instead of judging by impression."
+    },
+    {
+      "q": "Where should a fairness metric appear in a product?",
+      "a": "On evaluation dashboards, in bias audit reports and in release checklists, next to the results a team reads before approving a model."
+    }
+  ]
+}

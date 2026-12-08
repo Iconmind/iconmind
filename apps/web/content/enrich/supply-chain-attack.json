@@ -1,0 +1,24 @@
+{
+  "slug": "supply-chain-attack",
+  "sourceHash": "c4d2c53851b30748",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Supply chain attack icon for build compromise",
+  "description": "Mark a compromised dependency with the supply chain attack icon, used wherever a build or package needs a threat flag.",
+  "overview": "A supply chain attack means something was altered before it arrived: a dependency, a package or a build step that carries code nobody on the team wrote. For a product team, the concept is about trusting what comes in from outside and having a way to flag it when that trust breaks. The icon shows up in dependency lists, build logs and security alerts where a component needs to be marked as compromised.",
+  "useCases": [
+    "The dependency list row where a package is flagged as a malicious package",
+    "A build log entry showing a compromised step in the pipeline",
+    "The security alert banner raised when a third-party package is found tampered with"
+  ],
+  "faqs": [
+    {
+      "q": "What does a supply chain attack mean for a software project?",
+      "a": "It means code you rely on was changed before it reached you, such as a compromised dependency or a malicious package. The threat sits in something the team did not write but does ship or run."
+    },
+    {
+      "q": "When should the supply chain attack icon be shown?",
+      "a": "Show it wherever a dependency, package or build step is marked as compromised, so the flag sits next to the item it concerns in a list, log or alert."
+    }
+  ]
+}

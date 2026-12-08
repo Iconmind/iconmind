@@ -1,0 +1,24 @@
+{
+  "slug": "drop-pin",
+  "sourceHash": "e2ac5164b13b10cd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Drop a pin icon for marking a place on a map",
+  "description": "Drop a pin icon marks a chosen spot on a map, used when someone saves a location or shares where to meet.",
+  "overview": "Dropping a pin is how someone fixes a point on a map: a meeting spot, a saved address, a place worth returning to. In a product it appears wherever a location has to be chosen or recorded, from a map picker to a list of saved places. Developers often search for it as mark this place, since the action and the symbol share one meaning.",
+  "useCases": [
+    "The map picker in a delivery address form, where the customer drags the pin to the door",
+    "A saved places list in a travel app, each entry shown with the pin beside its name",
+    "The meeting point step of an event invite, letting guests confirm where to gather"
+  ],
+  "faqs": [
+    {
+      "q": "What does the drop a pin icon mean?",
+      "a": "It stands for fixing a location on a map, the moment someone marks a place so it can be saved, shared or returned to later."
+    },
+    {
+      "q": "Where does a drop a pin icon belong in an interface?",
+      "a": "Anywhere a location is chosen or stored: a map picker in an address form, a saved places list, or the meeting point step of an event invite."
+    }
+  ]
+}

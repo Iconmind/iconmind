@@ -1,0 +1,24 @@
+{
+  "slug": "port-forward",
+  "sourceHash": "650ef77a867bb13b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Port forward icon for port mapping and tunnels",
+  "description": "Port forward icon: traffic on one port carried straight through to another, as shown in network and tunnel settings.",
+  "overview": "A port forward carries traffic that arrives on one port straight through to another, so a service reachable on one address can be reached on a different one. In a product it appears wherever someone sets up or checks a mapping, such as a router rule, a tunnel or a forwarded port list. People also search for this as port-mapping.",
+  "useCases": [
+    "The port mapping row in a router or firewall rule table",
+    "A tunnel configuration form where a local port is mapped to a remote one",
+    "The forwarded port entry in a connection or session details panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does a port forward icon mean?",
+      "a": "It stands for traffic arriving on one port being carried straight through to another, the idea behind a port mapping or tunnel rule."
+    },
+    {
+      "q": "Where would I use a port forward icon in an interface?",
+      "a": "Anywhere a mapping is set up or reviewed: a router rule table, a tunnel configuration form, or a list of forwarded ports on a connection."
+    }
+  ]
+}

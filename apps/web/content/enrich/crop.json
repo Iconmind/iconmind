@@ -1,0 +1,24 @@
+{
+  "slug": "crop",
+  "sourceHash": "5a0f23c9e178eabe",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Crop icon for trimming an image to a frame",
+  "description": "Crop icon: keep the part of an image inside the frame and cut the rest. It sits on the tool that trims a picture before it is saved.",
+  "overview": "Crop means choosing the part of an image to keep and cutting away the rest around it. In a product it belongs to the editing step, where someone sets a frame over a picture and confirms the trim before saving. Searchers also use trim, frame and aspect ratio to describe the same action.",
+  "useCases": [
+    "The crop control in an image editor's toolbar, next to rotate and resize",
+    "The frame handles dragged over a photo before an upload is saved",
+    "A thumbnail editor step where a picture is trimmed to fit the layout"
+  ],
+  "faqs": [
+    {
+      "q": "Does the crop icon mean resize as well as trim?",
+      "a": "It marks trimming: keeping the part of an image inside the frame and cutting away the rest. Resizing changes the whole picture, so it is a separate action."
+    },
+    {
+      "q": "Where does a crop icon usually sit in an interface?",
+      "a": "On the image editing toolbar, beside the other picture tools, and on the step where a frame is set over a photo before the trimmed result is saved."
+    }
+  ]
+}

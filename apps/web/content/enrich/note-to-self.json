@@ -1,0 +1,24 @@
+{
+  "slug": "note-to-self",
+  "sourceHash": "0a6ce8f0b42dddad",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Note to self icon for agent memory",
+  "description": "The note to self icon marks a message an agent records for its own later use, shown where memory and context are edited.",
+  "overview": "A note to self is a message an agent records for its own later use rather than for the person it is talking to. In a product, it belongs where memory and context are reviewed, such as a list of stored reminders or a panel showing what the agent has kept. It helps people see what the agent has chosen to remember.",
+  "useCases": [
+    "The memory list in an agent settings panel, marking entries the agent wrote for itself",
+    "A context inspector showing which reminders the agent carries into the next turn",
+    "The saved notes section of a chat sidebar, next to items the agent pinned to remember"
+  ],
+  "faqs": [
+    {
+      "q": "What does a note to self icon mean in an AI product?",
+      "a": "It stands for a message the agent tells itself to remember, so it marks stored reminders and memory entries rather than anything sent to the user."
+    },
+    {
+      "q": "Where should the note to self icon appear in an interface?",
+      "a": "Use it wherever agent memory is shown or edited, such as a memory list, a context inspector or a saved notes section, so people can tell self-written reminders apart from other content."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "multi-hop",
+  "sourceHash": "199170e3509fc00d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Multi-hop icon for chained retrieval questions",
+  "description": "Multi-hop icon for a question whose answer sits two documents away, reached by chaining retrievals in a search or RAG interface.",
+  "overview": "Multi-hop covers the case where a question cannot be answered from a single retrieved document, because the answer is two documents away and each retrieval feeds the next. Teams building retrieval pipelines use it to label queries that need chaining, and to show where a run moved from one hop to the next. Searchers often arrive with the phrase hop-question, meaning a query whose reasoning crosses several documents.",
+  "useCases": [
+    "The query type badge on a retrieval results page that flags a hop-question",
+    "A trace view showing each hop in a chained retrieval run",
+    "The empty state shown when a single-document search cannot answer the question"
+  ],
+  "faqs": [
+    {
+      "q": "What does multi-hop mean for a retrieval question?",
+      "a": "It means the answer is two documents away: the first retrieval finds a document that points to a second one, and the answer only appears once both are chained together."
+    },
+    {
+      "q": "When should a query be marked with the multi-hop icon?",
+      "a": "Mark a query when one retrieved document is not enough and the answer depends on chaining retrievals, such as a hop-question that links two documents before it can be answered."
+    }
+  ]
+}

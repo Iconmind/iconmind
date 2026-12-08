@@ -1,0 +1,24 @@
+{
+  "slug": "consistency-check",
+  "sourceHash": "5aab4c3c4ddb86a3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Consistency check icon for repeated answers",
+  "description": "Evaluation screens use the consistency check icon to label a test that asks the same question twice and compares the answers.",
+  "overview": "A consistency check asks a model the same question more than once and compares the replies, so a team can see whether an answer holds steady or shifts between runs. It belongs in evaluation and safety tooling, where reviewers judge whether output is stable enough to rely on. People also search for it as self-consistency or the same answer twice.",
+  "useCases": [
+    "The results column of an evaluation dashboard that scores repeated runs of one prompt",
+    "A safety review screen flagging prompts whose answers changed between two runs",
+    "The test case editor where a reviewer adds a second run of the same question"
+  ],
+  "faqs": [
+    {
+      "q": "What does a consistency check measure?",
+      "a": "It measures whether a model gives the same answer when the same question is asked twice. The equals sign in the speech bubble stands for that match between two replies."
+    },
+    {
+      "q": "Where does the consistency check icon belong in a product?",
+      "a": "In evaluation and safety tooling: on test result rows, review screens and prompt editors where someone compares two runs of the same question."
+    }
+  ]
+}

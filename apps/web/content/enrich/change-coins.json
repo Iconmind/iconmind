@@ -1,0 +1,24 @@
+{
+  "slug": "change-coins",
+  "sourceHash": "608e14a81667663c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Change icon for cash payments and coin returns",
+  "description": "Change icon stands for the small coins a customer gets back after paying, shown beside a total on receipts and checkout summaries.",
+  "overview": "Change means the small coins a customer receives back when a cash payment is larger than the amount due. In a product it appears wherever a till or checkout has to show what is owed back, so staff and customers can read the returned amount at a glance. People also search for it as loose change when they mean the same coins.",
+  "useCases": [
+    "The change due line on a printed or digital receipt after a cash sale",
+    "A cashier till screen showing the coins to hand back once payment is entered",
+    "The cash payment summary in a point of sale app, next to the amount tendered"
+  ],
+  "faqs": [
+    {
+      "q": "What does the change icon mean?",
+      "a": "It stands for the small coins a customer gets back after paying, the amount left over when the cash handed over is more than the total due."
+    },
+    {
+      "q": "Where should a change icon appear in a checkout flow?",
+      "a": "Next to any figure showing coins returned, such as the change due line on a receipt or the amount a cashier hands back at the till."
+    }
+  ]
+}

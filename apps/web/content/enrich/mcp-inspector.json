@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-inspector",
+  "sourceHash": "a4cebc2ae6f83089",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP inspector icon for server debug and test",
+  "description": "The MCP inspector icon marks the tool you open to debug and test a server, shown in devtools panels and test harness screens.",
+  "overview": "For anyone building an MCP server, the inspector is the tool you open to debug and test what the server does before it ships. It appears where developers expect a devtool: a toolbar button, a panel tab, or an entry in a test harness. Searchers also call it a debug UI or a way to poke at a server, and the icon marks that entry point.",
+  "useCases": [
+    "The devtool toolbar button that opens the inspector against a running server",
+    "A panel tab in the test harness where a request is sent and the reply checked",
+    "The empty state on a server page offering to open the inspector"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP inspector icon mean?",
+      "a": "It stands for the MCP inspector, the tool you debug and test a server with. Use it wherever a developer opens that tool from a toolbar, panel or test harness."
+    },
+    {
+      "q": "Where does the inspector icon belong in a devtool interface?",
+      "a": "Put it on the control or tab that opens the inspector for a server, and on the empty state that offers the same action when no inspector session is running."
+    }
+  ]
+}

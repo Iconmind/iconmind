@@ -1,0 +1,24 @@
+{
+  "slug": "pipeline-stage",
+  "sourceHash": "fd0ef0fc04829bcc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pipeline stage icon for CI/CD steps",
+  "description": "A pipeline stage icon marks one named step in a CI/CD run, such as build, test or deploy, and appears in run views and stage lists.",
+  "overview": "A pipeline stage is one named step that a change passes through on its way to release, and the icon gives that step a fixed marker in a CI/CD interface. Teams use it to label stages such as build, test and deploy so a run reads as an ordered sequence rather than a flat list of jobs. It appears wherever a run is shown, from the stage list on a pipeline view to the step header on a single run.",
+  "useCases": [
+    "The stage list on a CI/CD pipeline view, marking each named step in order",
+    "The header of a single run page, naming the step currently in progress",
+    "A build test deploy summary row on a deployment dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a pipeline stage icon represent?",
+      "a": "It represents one named step that a change passes through in a CI/CD pipeline, such as build, test or deploy. The icon marks that step in run views and stage lists."
+    },
+    {
+      "q": "When should I use the pipeline stage icon instead of a general step icon?",
+      "a": "Use it when the step belongs to an ordered CI/CD pipeline and its position in the sequence matters. A general step icon fits plain task lists where no pipeline order applies."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "sunset-header",
+  "sourceHash": "2ebc9f2294d065ff",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sunset header icon for API shutdown dates",
+  "description": "The Sunset header icon marks the date an API version stops being served, shown beside deprecation notices and status pages.",
+  "overview": "The Sunset header names the day an API goes away, so clients know when a version stops responding. Teams surface it in changelogs, version timelines and status pages, often next to a countdown or a migration link. It also appears in API reference docs as the field that carries the shutdown date.",
+  "useCases": [
+    "The deprecation notice banner above an API reference page",
+    "A version timeline row showing the end of life date for v2",
+    "The status page entry announcing an upcoming API shutdown"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Sunset header mean?",
+      "a": "It is the HTTP response header naming the date an API or one of its versions will stop being available, so clients can plan a migration before the shutdown."
+    },
+    {
+      "q": "Where should the sunset icon appear in a developer portal?",
+      "a": "Next to any deprecation date: the changelog entry, the version timeline, the reference page for the retiring endpoint, and the status page notice about the shutdown."
+    }
+  ]
+}

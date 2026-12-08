@@ -1,0 +1,24 @@
+{
+  "slug": "type-infer",
+  "sourceHash": "c8c1b1c7295190a5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Type inference icon for deduced variable types",
+  "description": "When a compiler deduces a type without an annotation, the type inference icon marks the result in editors and type checkers.",
+  "overview": "Type inference means a compiler or language server works out a value's type from how it is used, so the type stays unwritten in the source. For people building developer tools, the concept shows up wherever a deduced type has to be surfaced: hover cards, inline hints and type checker output. Searches for inferred type often lead here.",
+  "useCases": [
+    "The hover tooltip that reveals the deduced type of a variable in an editor",
+    "Inline type hints shown beside a declaration that has no annotation",
+    "A type checker report listing values whose types were inferred automatically"
+  ],
+  "faqs": [
+    {
+      "q": "What does type inference mean in code?",
+      "a": "It means the type of a value is not written in the source but is deduced automatically from how the value is declared or used, so the compiler still knows the type."
+    },
+    {
+      "q": "When should a deduced type be shown in an interface?",
+      "a": "Show it where the reader cannot see the annotation, such as a hover card over a variable, an inline hint beside a declaration, or a type checker report."
+    }
+  ]
+}

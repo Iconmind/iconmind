@@ -1,0 +1,24 @@
+{
+  "slug": "cell-arch",
+  "sourceHash": "df070ff70f73636e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cell architecture icon for failure containment",
+  "description": "The cell architecture icon marks an isolation boundary where failures stay contained inside their cell.",
+  "overview": "Cell architecture limits the blast radius by construction: failures stay inside the cell where they start instead of spreading across the whole system. For anyone building a product, the concept shows up wherever isolation boundaries are drawn and reviewed, such as architecture diagrams, service maps and capacity planning notes. Teams also search for it as cell-based isolation when they describe how a failure is contained.",
+  "useCases": [
+    "The isolation boundary drawn on a service map to show where a failure stops",
+    "An architecture diagram that groups services into cells with limited blast radius",
+    "A capacity planning note that records which services share a cell"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cell architecture icon mean?",
+      "a": "It stands for failure containment: the blast radius is limited by construction, so a failure stays inside its cell rather than spreading to the rest of the system."
+    },
+    {
+      "q": "Where does a cell architecture icon belong in an interface?",
+      "a": "On architecture diagrams and service maps, at the point where an isolation boundary is drawn, and in capacity planning notes that record which services share a cell."
+    }
+  ]
+}

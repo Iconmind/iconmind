@@ -1,0 +1,24 @@
+{
+  "slug": "cloud-add",
+  "sourceHash": "b80a3ab2c08bec4b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cloud add icon for provisioning resources",
+  "description": "Connect a new cloud account or spin up a resource: the cloud add icon labels the action that starts provisioning in a console.",
+  "overview": "For teams building a cloud console, the cloud add concept covers the first step of onboarding: linking an account or creating a resource that did not exist before. It appears wherever a user starts that work, from an empty resource list to a provider settings page, and it signals that the action creates something new rather than editing what is already there.",
+  "useCases": [
+    "The primary button on an empty cloud resources list that starts provisioning",
+    "The connect account step of a cloud provider setup wizard",
+    "A toolbar action on the compute dashboard that spins up a new instance"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cloud add icon mean?",
+      "a": "It stands for connecting a new cloud account or provisioning a new cloud resource, so it marks actions that create or link something rather than change an existing item."
+    },
+    {
+      "q": "Where should the cloud add icon appear in a console?",
+      "a": "Place it on the control that begins provisioning, such as the button on an empty resource list or the connect account step of a setup flow, so the action reads as adding something new."
+    }
+  ]
+}

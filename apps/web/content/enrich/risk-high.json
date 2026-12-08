@@ -1,0 +1,24 @@
+{
+  "slug": "risk-high",
+  "sourceHash": "06b713bc51a50a55",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "High risk icon for volatile holdings",
+  "description": "The high risk icon marks a gauge reading at the far end, used where a product flags volatile holdings or an aggressive position.",
+  "overview": "High risk describes a holding or position where the gauge sits toward the far end, meaning a lot could be lost. In a finance product it shows up wherever a rating or warning has to be read at a glance: portfolio summaries, holding detail pages and order confirmations. Teams also use it when labelling an aggressive or volatile investment so the label stands apart from ordinary risk levels.",
+  "useCases": [
+    "The risk rating column of a portfolio summary table",
+    "A holding detail page where the gauge reads toward the volatile end",
+    "The confirmation step before placing an aggressive order"
+  ],
+  "faqs": [
+    {
+      "q": "What does the high risk icon mean in a finance app?",
+      "a": "It marks the top of a risk scale, where the gauge needle sits to the right and a lot could be lost. Products show it next to a holding, portfolio or order that carries the most risk."
+    },
+    {
+      "q": "When should a volatile investment be marked with this icon?",
+      "a": "Use it wherever a holding or position is rated at the high end of the scale, such as a portfolio summary or an order confirmation, so the rating reads clearly next to the item it describes."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "vector-search",
+  "sourceHash": "eba1f2f95bee1cfb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vector search icon for kNN retrieval",
+  "description": "Vector search icon for the nearest neighbour lookup that ranks points in embedding space by distance on a retrieval screen.",
+  "overview": "Vector search covers the lookup step that takes a query embedding and returns the points closest to it in embedding space, usually a k-nearest-neighbour search. In a product it appears wherever retrieval is configured or inspected: index settings, similarity thresholds and the results list that shows which chunks came back and how far away they were. Developers also search for it as knn or cosine distance when wiring up a retrieval pipeline.",
+  "useCases": [
+    "The retrieval settings panel where the number of nearest neighbours returned is set",
+    "A results list showing each matched chunk with its distance score",
+    "The index configuration screen for a RAG pipeline, next to the embedding model choice"
+  ],
+  "faqs": [
+    {
+      "q": "What does the vector search icon represent?",
+      "a": "It represents a k-nearest-neighbour lookup: finding the nearest points to a query in embedding space, which is the retrieval step behind similarity search."
+    },
+    {
+      "q": "Where should a vector search icon appear in a retrieval interface?",
+      "a": "On the screens that configure or report retrieval, such as index settings, the neighbour count control, or a results list that shows the distance of each match."
+    }
+  ]
+}

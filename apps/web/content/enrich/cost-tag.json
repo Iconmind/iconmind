@@ -1,0 +1,24 @@
+{
+  "slug": "cost-tag",
+  "sourceHash": "9a920616f97caf3f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cost tag icon for grouping cloud spend by team",
+  "description": "The cost tag icon stands for the label a cost is grouped by, so teams can see which budget, project or department a charge belongs to.",
+  "overview": "A cost tag is the label a charge is grouped by, so a bill can be split by team, project or department instead of arriving as one total. In a product it shows up wherever spend is broken down: billing breakdowns, allocation reports and the filters that narrow a cost view to a single group.",
+  "useCases": [
+    "The team column of a cloud billing breakdown that splits spend by cost tag",
+    "A filter on the spend report that narrows charges to one allocation tag",
+    "The tag field on a charge detail view in a billing dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cost tag mean in a billing interface?",
+      "a": "It is the label a cost is grouped by. Teams, projects or departments are attached to charges as tags, and the bill can then be read or filtered by those groups."
+    },
+    {
+      "q": "When should I use a cost tag icon instead of a plain tag icon?",
+      "a": "Use the cost tag when the label is attached to money: billing breakdowns, allocation reports and spend filters. A plain tag icon fits labelling in general, where no charge is involved."
+    }
+  ]
+}

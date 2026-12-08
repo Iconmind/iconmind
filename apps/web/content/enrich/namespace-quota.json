@@ -1,0 +1,24 @@
+{
+  "slug": "namespace-quota",
+  "sourceHash": "f9be11e431c1d236",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Namespace quota icon for spend caps",
+  "description": "A namespace quota icon marks the cap on what one namespace may consume, shown beside usage meters in cluster and tenant admin screens.",
+  "overview": "A namespace quota sets the ceiling on what one namespace may consume, so a team or tenant cannot take more than its share of a shared cluster. In a product it appears wherever an operator sets that ceiling or checks how close a namespace is to it, from cluster administration to per tenant settings. Searches for namespace limits usually land on the same concept: the boundary drawn around one namespace.",
+  "useCases": [
+    "The quota field in a cluster admin form that caps CPU and memory for one namespace",
+    "A usage bar on a tenant dashboard showing how close a namespace is to its limit",
+    "The warning state shown when a namespace nears the quota set for it"
+  ],
+  "faqs": [
+    {
+      "q": "What does a namespace quota icon mean?",
+      "a": "It stands for the limit on how much one namespace may spend, the ceiling set so a single namespace cannot consume more than its share."
+    },
+    {
+      "q": "Where does the namespace quota icon belong in an interface?",
+      "a": "Next to fields and meters that set or report a cap for one namespace, such as cluster admin forms, tenant dashboards and usage warnings."
+    }
+  ]
+}

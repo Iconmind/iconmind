@@ -1,0 +1,24 @@
+{
+  "slug": "race-detect",
+  "sourceHash": "9b1e1306770090e4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Race icon for concurrent write bugs",
+  "description": "Race icon for a concurrency bug where two writers reach one address with no referee, shown in debug views and thread inspectors.",
+  "overview": "A race condition happens when two writers reach the same address without anything arbitrating between them, so the result depends on timing. For teams building software, the race icon marks the places where that risk is reported: debug panels, thread views and issue trackers. It also appears wherever a data race gets logged or triaged.",
+  "useCases": [
+    "The concurrency warning row in a debug panel",
+    "A thread inspector flagging two writers on one address",
+    "The bug tracker label for a logged data race"
+  ],
+  "faqs": [
+    {
+      "q": "What does a race condition mean in debugging?",
+      "a": "It describes a concurrency bug where two writers reach one address and no referee decides the order, so the outcome depends on timing."
+    },
+    {
+      "q": "When should I use the race icon instead of a general bug icon?",
+      "a": "Use it when the issue is specifically a data race or concurrent write, such as a warning in a thread inspector, rather than a general defect."
+    }
+  ]
+}

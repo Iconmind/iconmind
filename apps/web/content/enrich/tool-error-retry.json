@@ -1,0 +1,24 @@
+{
+  "slug": "tool-error-retry",
+  "sourceHash": "803273b24a2bf691",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tool error retry icon for failed tool calls",
+  "description": "The tool error retry icon marks a tool call that failed and is being tried again, shown in agent logs and run timelines.",
+  "overview": "When an agent calls a tool and the call fails, the run does not always stop: it can try the call again. This icon marks that moment, so a failed attempt and its retry read as one event. It appears in run timelines, tool call logs and debugging views where someone traces what an agent did and where it recovered.",
+  "useCases": [
+    "The tool call log of an agent run, next to an entry marked as failed and retried",
+    "A run timeline step showing a tool failure recovery before the agent continues",
+    "The error summary panel of a debugging view, listing tool calls that were attempted again"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tool error retry icon mean?",
+      "a": "It stands for a tool call that failed and was tried again. The plug is the tool call, and the chevrons up and down mark the retry."
+    },
+    {
+      "q": "When should I show the tool error retry icon instead of a plain error icon?",
+      "a": "Use it when the failed tool call was attempted again, so the retry is part of the event. A plain error icon suits a failure that stopped the run."
+    }
+  ]
+}

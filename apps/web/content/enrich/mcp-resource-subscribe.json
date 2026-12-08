@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-resource-subscribe",
+  "sourceHash": "f14487811eef80e2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP resource subscribe icon for watch requests",
+  "description": "MCP resource subscribe icon: a client asks the server to send a notification whenever the resource changes, so the view can reload.",
+  "overview": "Subscribe is the MCP request a client sends when it wants the server to notify it about changes to a resource, rather than checking again and again. In a product it appears wherever a session watches a resource: a connection panel, a resource detail view, or a list of active subscriptions.",
+  "useCases": [
+    "The subscribe action on a resource detail view in an MCP client",
+    "A list of active subscriptions showing which resources a session watches",
+    "The confirmation step after a resources/subscribe request is accepted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP resource subscribe icon mean?",
+      "a": "It stands for the resources/subscribe request: the client asks the server to send a notification when the resource changes, so it can reload instead of polling."
+    },
+    {
+      "q": "When should a client subscribe to a resource?",
+      "a": "When it needs to know about changes while a session is open. The client sends resources/subscribe and waits for the server to notify it, then reloads the resource."
+    }
+  ]
+}

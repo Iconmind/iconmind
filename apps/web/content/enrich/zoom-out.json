@@ -1,0 +1,24 @@
+{
+  "slug": "zoom-out",
+  "sourceHash": "4ff6ca88cf03eaca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Zoom out icon for shrinking the view",
+  "description": "A zoom out icon marks the control that shrinks the view and shows more of it at once. It sits in the toolbar of any viewer or canvas.",
+  "overview": "Zoom out lets someone step back from a view so more of it fits on screen at once. For a product team it marks the control that reduces scale, usually paired with zoom in so the two directions read as one pair. It shows up in map toolbars, image and document viewers, and canvas editors where the view can be scaled.",
+  "useCases": [
+    "The minus button in a map toolbar, next to the plus that zooms in",
+    "A zoom control in the corner of a photo viewer where the image is scaled down",
+    "The toolbar of a canvas editor, beside zoom in, for pulling back to see the whole board"
+  ],
+  "faqs": [
+    {
+      "q": "What does the zoom out icon mean?",
+      "a": "It marks the action that pulls back and shrinks the view so you see more of it at once. It is the opposite direction of zoom in and is usually placed beside it."
+    },
+    {
+      "q": "Where should a zoom out control sit in an interface?",
+      "a": "Put it in the toolbar or control cluster of whatever can be scaled, such as a map, image viewer or canvas, next to zoom in so the two directions sit together."
+    }
+  ]
+}

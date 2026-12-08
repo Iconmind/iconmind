@@ -1,0 +1,24 @@
+{
+  "slug": "etf",
+  "sourceHash": "40312213eb9069ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "ETF icon for exchange traded fund baskets",
+  "description": "The ETF icon marks an exchange traded fund, a basket of holdings traded like a share, in fund lists and trade controls.",
+  "overview": "An ETF is a fund that trades on an exchange like a share, so a product that handles one needs a mark that separates it from ordinary mutual funds and single stocks. The icon appears wherever a fund is listed, compared or traded, from a watchlist row to the confirmation step of an order. Searchers also reach it through exchange traded fund phrasing.",
+  "useCases": [
+    "The fund type column of a brokerage watchlist that separates ETFs from single stocks",
+    "The buy and sell buttons on an ETF order ticket before the trade is confirmed",
+    "A portfolio breakdown screen that groups holdings by fund and by share"
+  ],
+  "faqs": [
+    {
+      "q": "What does the ETF icon mean?",
+      "a": "It stands for an exchange traded fund, a basket of holdings that is bought and sold like a share. The basket and the arrow each way in the drawing point to that dual nature."
+    },
+    {
+      "q": "When should an interface use the ETF icon instead of a stock icon?",
+      "a": "Use it wherever the item is a fund rather than a single company share, such as a fund row in a watchlist, a fund filter or an order ticket for a basket that trades on an exchange."
+    }
+  ]
+}

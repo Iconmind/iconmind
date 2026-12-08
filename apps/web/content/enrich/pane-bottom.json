@@ -1,0 +1,24 @@
+{
+  "slug": "pane-bottom",
+  "sourceHash": "348740974b26e3af",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bottom pane icon for console drawers",
+  "description": "Use the bottom pane icon to label a console drawer docked below the main layout, a common spot for logs and output in a workspace.",
+  "overview": "A bottom pane is the drawer that runs along the bottom of a layout, below the main content, and often holds a console or output. For a product team, the icon marks the control that opens, closes or resizes that drawer, so people can tell at a glance where the panel will appear. It shows up in workspace toolbars and layout settings, and some people search for it as a bottom drawer.",
+  "useCases": [
+    "The toggle in a workspace toolbar that opens the console drawer along the bottom edge",
+    "A layout settings row where a user picks which edge the console pane docks to",
+    "The collapsed state of a debug console under an editor, with the icon on its handle"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bottom pane icon mean?",
+      "a": "It represents a console drawer that sits under everything else in the layout, docked along the bottom edge of the screen rather than beside or above the main content."
+    },
+    {
+      "q": "Where should a bottom pane icon appear in an interface?",
+      "a": "Put it on the control that opens or closes the console drawer, on the handle of a collapsed pane, or in layout settings where the docking edge of the pane is chosen."
+    }
+  ]
+}

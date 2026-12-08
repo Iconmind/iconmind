@@ -1,0 +1,24 @@
+{
+  "slug": "struct-column",
+  "sourceHash": "4a4d8091f2ff95b4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Struct column icon for nested record fields",
+  "description": "A struct column icon marks a column whose value is a record of named fields, shown in schema and table design screens.",
+  "overview": "A struct column holds several named, typed fields inside one column of a row, so a single value carries a small record rather than one scalar. For anyone modelling data, that means schema editors and table views need a way to show a column as a group of fields rather than a plain type. It shows up wherever columns are listed or defined, and developers often search for it as a composite type.",
+  "useCases": [
+    "The column list in a table schema editor, marking a field that holds a record",
+    "A nested field tree in a data model diagram, expanding a struct column into its fields",
+    "The type picker when adding a column that groups several named fields"
+  ],
+  "faqs": [
+    {
+      "q": "What does a struct column hold?",
+      "a": "It holds named fields inside one column of the row, so one column value is a record made of several typed fields rather than a single value."
+    },
+    {
+      "q": "When should I use the struct column icon instead of a plain column icon?",
+      "a": "Use it when the column's value is a record of named fields, for example in a schema editor or field tree, so the grouped structure is visible at a glance."
+    }
+  ]
+}

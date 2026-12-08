@@ -1,0 +1,24 @@
+{
+  "slug": "annotation-chart",
+  "sourceHash": "6aacb766fe884af4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chart annotation icon for event markers",
+  "description": "Marking a point on a graph with a chart annotation icon ties a deploy or incident to the metric line it affected.",
+  "overview": "A chart annotation records that something happened at a point in time and places it against a metric, so a change in the line can be read next to the release, incident or campaign that caused it. Product teams use it wherever a graph needs context: dashboards, release timelines and incident reviews. Some teams call it a deploy marker when the event being noted is a release.",
+  "useCases": [
+    "The deploy marker pinned to a latency graph on a release dashboard",
+    "An incident review chart with a vertical marker at the moment the error rate rose",
+    "The annotation control in a metrics editor for adding an event to a time series"
+  ],
+  "faqs": [
+    {
+      "q": "What does a chart annotation icon mean?",
+      "a": "It stands for a moment noted on a chart: a marker dropped through the axes and line so an event, such as a deploy or an incident, can be read against the metric at that time."
+    },
+    {
+      "q": "When should I use an event marker on a graph?",
+      "a": "Use it when a chart needs to show that something happened at a specific time and the reader should compare the metric before and after that point, for example a release or an outage."
+    }
+  ]
+}

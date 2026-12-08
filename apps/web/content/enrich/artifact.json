@@ -1,0 +1,24 @@
+{
+  "slug": "artifact",
+  "sourceHash": "a6cbd22c442a545b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Artifact icon for build output and binaries",
+  "description": "The artifact icon stands for the binary, bundle or package a build produces, and it marks the file that gets shipped from a pipeline.",
+  "overview": "An artifact is the file a build leaves behind: the binary, bundle or package that goes on to be shipped. For anyone building a release pipeline, it is the handoff point between compiling code and delivering it, so it needs a clear marker wherever files are listed or attached to a run. It shows up in build results, release pages and download lists.",
+  "useCases": [
+    "The artifacts section of a completed pipeline run, listing each package the build produced",
+    "A release page where the downloadable binary is attached to a version",
+    "The build output step of a CI job, showing the bundle passed to deployment"
+  ],
+  "faqs": [
+    {
+      "q": "What does the artifact icon represent in a build pipeline?",
+      "a": "It represents the output of a build: the binary, bundle or package that was produced and is ready to ship, as opposed to the source code or the build logs."
+    },
+    {
+      "q": "Is an artifact the same as a build output?",
+      "a": "Yes. Build output is another name for it, along with bundle, jar, wheel and tarball, depending on the language and packaging tool in use."
+    }
+  ]
+}

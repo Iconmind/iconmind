@@ -1,0 +1,24 @@
+{
+  "slug": "image-sign",
+  "sourceHash": "e5654c84b98cdbdc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image sign icon for signed containers",
+  "description": "The Image sign icon marks a container image whose signature proves where it came from, shown on registry and pipeline screens.",
+  "overview": "Image signing attaches a signature to a container image so its origin can be proven before it is deployed. Teams that build and ship containers see this concept in registries, CI pipelines and admission checks, where a signed image is trusted and an unsigned one is held back. Searches for image signing or a signed image usually land here.",
+  "useCases": [
+    "The signature status column in a container registry's image list",
+    "A deploy gate that blocks unsigned images from reaching production",
+    "The provenance step of a CI pipeline after the image build"
+  ],
+  "faqs": [
+    {
+      "q": "What does a signed image prove?",
+      "a": "It proves the image's origin: the signature shows where the image came from, so a registry or deploy gate can confirm it before the image is used."
+    },
+    {
+      "q": "Where does image signing fit in a container workflow?",
+      "a": "Signing happens after an image is built, and the result is checked in registries, CI pipelines and admission gates before deployment."
+    }
+  ]
+}

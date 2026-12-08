@@ -1,0 +1,24 @@
+{
+  "slug": "cache-miss",
+  "sourceHash": "b744b21788d03d1c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cache miss icon for uncached requests",
+  "description": "The cache miss icon stands for a request that was not cached and must reach the origin. It marks the slow path in network views.",
+  "overview": "A cache miss is what happens when a lookup finds nothing stored locally, so the request has to travel to the origin along the slower path. For anyone building or monitoring a product, that distinction matters: it explains latency spikes and tells you which requests are paying the full cost. You will see it in request traces, cache statistics panels and network dashboards, often labelled as not cached.",
+  "useCases": [
+    "The request detail panel of a network trace, next to a lookup that reached the origin",
+    "A cache statistics card counting requests that were not cached",
+    "The status column of a CDN log table, flagging each slow path to the origin"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cache miss mean?",
+      "a": "It means the requested item was not found in the cache, so the request goes to the origin instead. That path is slower than a cache hit, which is why the icon is used to mark it."
+    },
+    {
+      "q": "Where should a cache miss icon appear in a dashboard?",
+      "a": "Place it beside any request, log row or counter that records a lookup which was not cached, so the slow path to the origin is visible at a glance."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "user-shield",
+  "sourceHash": "38e3da3813796a3b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User shield icon for guarded accounts",
+  "description": "The user shield icon stands for a protected user, shown next to account rows and access controls in admin screens.",
+  "overview": "For anyone building an account system, the user shield stands for a person whose access is protected, either by a role, a policy or a verification step. It shows up in admin tables, profile headers and permission editors, where a quick mark tells a reviewer that this user is guarded. Teams often search for it as a protected user symbol when they need to flag accounts that carry extra access rules.",
+  "useCases": [
+    "The account row in an admin user table that carries an extra access policy",
+    "A profile header badge showing that a user has two-factor verification turned on",
+    "The permission editor panel where a role is marked as guarded"
+  ],
+  "faqs": [
+    {
+      "q": "What does the user shield icon mean?",
+      "a": "It shows a person with a shield beside them, standing for a protected user or an account under guard. Use it wherever an interface needs to mark a user whose access is restricted or verified."
+    },
+    {
+      "q": "When should I use a user shield instead of a plain user icon?",
+      "a": "Use the shield version when the point is the protection around the account, such as a guarded account in an admin list or a verified profile. A plain user icon says nothing about access rules."
+    }
+  ]
+}

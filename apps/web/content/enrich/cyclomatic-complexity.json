@@ -1,0 +1,24 @@
+{
+  "slug": "cyclomatic-complexity",
+  "sourceHash": "bc8dfe012987f79a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cyclomatic complexity icon for branch count",
+  "description": "A code quality panel uses the cyclomatic complexity icon to mark how many branches a function has and flag ones that need tests.",
+  "overview": "Cyclomatic complexity counts the independent paths through a function, so a rising score points to code that is harder to test and review. Teams surface it in quality dashboards, pull request checks and coverage reports, where a high number is a prompt to split the function or add tests. Searchers often arrive with the phrase too many branches, which is exactly the state this metric is meant to catch.",
+  "useCases": [
+    "A quality dashboard row that flags functions with a high complexity score",
+    "The coverage report column showing branch count per function",
+    "A pull request check that warns when a change raises the complexity metric"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cyclomatic complexity icon represent?",
+      "a": "It represents the number of independent paths through a function, the McCabe metric that rises with each decision point such as an if, loop or case."
+    },
+    {
+      "q": "Where should the complexity score icon appear in a tool?",
+      "a": "On code quality and coverage screens, next to the score for a function or file, and in review checks that flag code with too many branches."
+    }
+  ]
+}

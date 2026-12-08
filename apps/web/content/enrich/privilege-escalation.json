@@ -1,0 +1,24 @@
+{
+  "slug": "privilege-escalation",
+  "sourceHash": "5ae575779e3f0ec0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Privilege escalation icon for elevated access",
+  "description": "An upright key with a climbing arrow marks the privilege escalation icon, for screens covering elevated access and escalation attacks.",
+  "overview": "Privilege escalation covers the moment access climbs past what was originally granted, whether through a misconfiguration or a deliberate attack path. Security teams use it to label findings, review permissions and flag accounts that reach further than their role allows. It also appears in documentation about escalation attacks and how to contain them.",
+  "useCases": [
+    "A finding row in an access review dashboard flagging an account that gained elevated access",
+    "The severity badge on a security alert describing a suspected escalation attack",
+    "A step in a permissions audit checklist where granted roles are compared with actual use"
+  ],
+  "faqs": [
+    {
+      "q": "What does the privilege escalation icon mean?",
+      "a": "It represents access that climbs beyond what was granted, drawn as an upright key with an arrow rising inside its bow. Use it wherever elevated access or an escalation attack is being described."
+    },
+    {
+      "q": "Where should the privilege escalation icon appear in a security interface?",
+      "a": "Common spots are access review findings, alert severity badges and permission audit steps, anywhere a reader needs to spot elevated access at a glance."
+    }
+  ]
+}

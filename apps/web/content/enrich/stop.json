@@ -1,0 +1,24 @@
+{
+  "slug": "stop",
+  "sourceHash": "7f7dfbf1d3a2d72e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stop icon to halt playback or cancel a task",
+  "description": "The Stop icon marks the control that ends playback or cancels a running process, and it appears on media players and task panels.",
+  "overview": "Stop gives people a clear way to end something that is already running, whether that is audio, video or a background process. In a product it usually sits next to play and pause, or beside a progress indicator for a task that can be interrupted. Developers also search for it as halt or terminate when they need a control that cancels work in progress.",
+  "useCases": [
+    "The main transport bar of an audio or video player, beside play and pause",
+    "A progress panel where a running import or export can be cancelled",
+    "The recording toolbar of a voice or screen capture tool"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Stop icon mean?",
+      "a": "It stands for ending something now: halting playback or cancelling a running process. The tags end, halt and cancel describe the same action."
+    },
+    {
+      "q": "When should I use Stop instead of Pause?",
+      "a": "Pause holds playback or a process where it is and allows it to resume. Stop ends it, so use Stop when the action cannot or should not continue from the same point."
+    }
+  ]
+}

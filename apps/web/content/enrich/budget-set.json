@@ -1,0 +1,24 @@
+{
+  "slug": "budget-set",
+  "sourceHash": "96e0d74422abfb81",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Set budget icon for planning an amount",
+  "description": "Set budget icon marks the step where an amount is decided and allocated. It appears where a new budget amount is created.",
+  "overview": "Setting a budget means deciding an amount and allocating it before spending starts, which is the moment a plan turns into a number someone can track against. In a finance or wallet product this shows up wherever a user creates a budget amount, such as a starting balance for a category or a spending limit for a period. The set budget icon labels that action so it reads clearly next to a form, a button or a summary row.",
+  "useCases": [
+    "The create budget button on a wallet overview screen",
+    "A category row in a finance app where a spending amount is entered",
+    "The confirmation state after a new budget amount is saved"
+  ],
+  "faqs": [
+    {
+      "q": "What does the set budget icon mean?",
+      "a": "It represents deciding an amount and allocating it as a budget. The envelope with a plus on its note shows that a new budget amount is being created or planned."
+    },
+    {
+      "q": "Where should a set budget icon appear in a finance app?",
+      "a": "Place it on the control or screen where a user creates a budget amount, such as a create budget button, a category form, or the state shown once the amount is saved."
+    }
+  ]
+}

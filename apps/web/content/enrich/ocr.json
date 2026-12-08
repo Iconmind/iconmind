@@ -1,0 +1,24 @@
+{
+  "slug": "ocr",
+  "sourceHash": "2372bc7dd16c4357",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "OCR icon for turning a scan into text",
+  "description": "The OCR icon stands for reading the words out of a picture as text, and it appears beside scan and extract actions in document tools.",
+  "overview": "OCR means optical character recognition: reading the words out of a picture as text. For product teams it marks the step where a scan, photo or screenshot becomes searchable, editable copy. It shows up in document tools, image import screens and anywhere a file is converted into text.",
+  "useCases": [
+    "The scan upload step of a document tool that converts a photo into editable text",
+    "The extract text action on an image preview in a note or file manager",
+    "A text recognition result panel showing the words read from a scanned page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the OCR icon mean?",
+      "a": "It stands for optical character recognition, reading the words out of a picture as text. Use it wherever a scan or image is turned into editable, searchable copy."
+    },
+    {
+      "q": "Where does a text recognition icon belong in an interface?",
+      "a": "Beside the action that extracts words from an uploaded image or scan, and on the result panel that shows the text read from it. It marks the conversion step, not the file itself."
+    }
+  ]
+}

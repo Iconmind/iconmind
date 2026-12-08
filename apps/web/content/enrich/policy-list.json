@@ -1,0 +1,24 @@
+{
+  "slug": "policy-list",
+  "sourceHash": "7d707ea37cb6d378",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Policy list icon for security rules",
+  "description": "A policy list icon marks the screen where the rules and security policies for a resource are listed, reviewed or changed.",
+  "overview": "A policy list gathers the rules and security policies that apply to a resource in one place, so an admin can see what is enforced and change it. In a product it usually marks the settings area where those rules are listed, reviewed or edited. Developers often search for it as security policies when they need a label for that section.",
+  "useCases": [
+    "The access settings page where an admin reviews the policies attached to a project",
+    "A row action that opens the rule set for a single resource",
+    "The empty state shown when no security policies have been added yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the policy list icon mean?",
+      "a": "It shows a shield beside a list, standing for the policies and rules that apply to a resource. Use it wherever those rules are listed, reviewed or edited."
+    },
+    {
+      "q": "Where should the policy list icon go in an interface?",
+      "a": "Put it on the navigation entry or settings tab that holds the security policies for a resource, and on any control that opens the rule set for review."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "log",
+  "sourceHash": "91fb0b32218d09f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Log icon for records, entries and history",
+  "description": "A log icon stands for what happened, written down entry by entry, and it marks the screens where records, history and stdout are read.",
+  "overview": "A log is the record of what happened, written down as it happened, entry by entry. For a product team it marks the places where that history is kept and read back, from a stream of stdout to a journal of past events. Developers meet it as logs, entries and syslog output, and it usually sits beside the view that shows them.",
+  "useCases": [
+    "The activity history panel in an admin console, listing each change with a time",
+    "A log viewer tab that follows stdout from a running service",
+    "The audit trail screen where past entries are filtered by date"
+  ],
+  "faqs": [
+    {
+      "q": "What does a log icon mean in an interface?",
+      "a": "It stands for a record of what happened, written down as it happened, entry by entry. Interfaces use it to label history, entries and the output a service writes."
+    },
+    {
+      "q": "Where does a log icon belong in a product?",
+      "a": "Anywhere past events are read back: a log viewer, an activity history panel, an audit trail, or a tab that follows stdout from a running service."
+    }
+  ]
+}

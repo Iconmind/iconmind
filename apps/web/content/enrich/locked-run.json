@@ -1,0 +1,24 @@
+{
+  "slug": "locked-run",
+  "sourceHash": "4b5153f96f1c4502",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Locked run icon for protected job access",
+  "description": "The locked run icon stands for a run held back until permission is granted, used on pipeline lists and approval screens.",
+  "overview": "A locked run represents a job or test run that is held back until someone grants permission to start it. In a product it appears wherever runs are listed or triggered, marking the entries that wait on an approval step rather than starting on their own. Teams use it to tell a protected job apart from one that runs freely.",
+  "useCases": [
+    "The run list in a CI dashboard, marking jobs that wait for approval",
+    "An approval prompt that asks a reviewer to release a protected job",
+    "The status badge on a pipeline entry blocked until permission is granted"
+  ],
+  "faqs": [
+    {
+      "q": "What does a locked run icon mean?",
+      "a": "It marks a run that cannot be started without permission, such as a protected job that waits for an approval before it begins."
+    },
+    {
+      "q": "When should a locked run icon appear in a pipeline?",
+      "a": "Show it on any run entry that is held back until someone grants permission, so people can see the job is waiting on approval rather than stalled."
+    }
+  ]
+}

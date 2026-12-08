@@ -1,0 +1,24 @@
+{
+  "slug": "audio-transcribe",
+  "sourceHash": "85621204d60d590d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Audio transcription icon for speech to text",
+  "description": "Turning speech into text is what the audio transcription icon stands for, shown beside the action that produces a written transcript.",
+  "overview": "Audio transcription covers the step where recorded speech becomes a written transcript a person can read, search and edit. In a product it appears wherever audio is handled: an upload or record control, a transcript panel, or a status line while speech recognition runs. Developers also search for it as speech recognition, since the same action turns what was said into text.",
+  "useCases": [
+    "The record button in a meeting notes tool, showing that speech will be written down",
+    "A transcript panel beside a podcast episode, with the text synced to playback",
+    "The status row on an upload screen while speech recognition processes a file"
+  ],
+  "faqs": [
+    {
+      "q": "What does the audio transcription icon mean?",
+      "a": "It stands for converting spoken audio into written text. The speech bubble with lines of text shows what was said being written down, so the icon marks the action or the panel where a transcript is produced."
+    },
+    {
+      "q": "Where should I place the audio transcription icon in an interface?",
+      "a": "Put it on the control that starts a transcript, on the panel that displays the written text, or on a status line while speech recognition runs. It reads as the step from audio to text in each case."
+    }
+  ]
+}

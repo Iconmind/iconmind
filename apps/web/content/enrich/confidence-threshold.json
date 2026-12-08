@@ -1,0 +1,24 @@
+{
+  "slug": "confidence-threshold",
+  "sourceHash": "10658d6643f097c2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Confidence threshold icon for answer cutoffs",
+  "description": "Set a min confidence cutoff in a model settings panel, where the confidence threshold icon marks the line answers must clear.",
+  "overview": "A confidence threshold is the line a model's answer has to clear before a product shows it. Teams building on an LLM use it to trade coverage for reliability: raise the cutoff and fewer answers come back, but the ones that do are more certain. In a product it shows up in model settings, in review queues for low confidence answers, and in selective prediction flows that hand uncertain cases to a person.",
+  "useCases": [
+    "The threshold slider in an LLM model settings panel",
+    "A review queue listing answers that fell below the min confidence cutoff",
+    "The routing step that sends uncertain predictions to a human reviewer"
+  ],
+  "faqs": [
+    {
+      "q": "What does a confidence threshold mean in an LLM product?",
+      "a": "It is the minimum confidence an answer needs before the product returns it. Answers below the cutoff are withheld, flagged or passed on, which is the idea behind selective prediction."
+    },
+    {
+      "q": "When should a low confidence answer be filtered out?",
+      "a": "When the cost of a wrong answer is higher than the cost of no answer. Setting a min confidence cutoff keeps uncertain answers out of the main flow so they can be reviewed or retried."
+    }
+  ]
+}

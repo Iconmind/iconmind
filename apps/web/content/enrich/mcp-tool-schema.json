@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-tool-schema",
+  "sourceHash": "a0d7dc07c7e0c488",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP tool schema icon for tool arguments",
+  "description": "A tool's argument contract is what the MCP tool schema icon marks. Use it to label the JSON input definition for a tool.",
+  "overview": "An MCP tool schema is the JSON contract that states what arguments a tool takes, so a client knows what to send before it calls the tool. In a product, it shows up wherever tool definitions are listed, inspected or edited, and it is the reference developers check when wiring up a call. Searches for input schema or JSON schema usually land here.",
+  "useCases": [
+    "The input definition panel on a tool configuration screen",
+    "A schema viewer for checking argument names and types before a call",
+    "The contract section of an MCP server's tool listing"
+  ],
+  "faqs": [
+    {
+      "q": "What does an MCP tool schema describe?",
+      "a": "It describes the JSON contract for a tool: which arguments the tool takes and what types they are, so a client can build a valid call."
+    },
+    {
+      "q": "When would I show this icon next to a tool?",
+      "a": "Show it where the tool's input definition is displayed or edited, such as a configuration panel or a schema viewer, to point at the arguments contract."
+    }
+  ]
+}

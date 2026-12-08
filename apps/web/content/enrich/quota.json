@@ -1,0 +1,24 @@
+{
+  "slug": "quota",
+  "sourceHash": "fa912ae7346b9008",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Quota icon for usage limits and service caps",
+  "description": "Quota icon marks the ceiling on usage a service allows. It appears where admins set caps and where users check how much room is left.",
+  "overview": "A quota is the most a service will allow before it starts refusing requests, so the icon marks both the setting and the state. It shows up in admin panels where caps are configured, in billing and usage screens where people watch how close they are to the ceiling, and in the error state that appears once the hard limit is reached.",
+  "useCases": [
+    "The usage bar on a billing page that shows how close an account is to its cap",
+    "The admin form where a team sets a service limit for an API key",
+    "The warning banner shown when a request is refused for reaching the ceiling"
+  ],
+  "faqs": [
+    {
+      "q": "What does a quota icon mean in a dashboard?",
+      "a": "It marks a ceiling on usage: the most an account or service is allowed before further requests are refused. Dashboards use it next to usage bars and limit settings."
+    },
+    {
+      "q": "Is a quota icon the same as a hard limit?",
+      "a": "It is often used for that meaning. A hard limit is the point where the service stops accepting more, and the quota icon marks both the cap itself and the state once it is reached."
+    }
+  ]
+}

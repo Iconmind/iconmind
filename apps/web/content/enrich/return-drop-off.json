@@ -1,0 +1,24 @@
+{
+  "slug": "return-drop-off",
+  "sourceHash": "a8db208b8be91d4c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Return drop-off icon for return points",
+  "description": "Return drop-off icon for the step where a parcel is handed in at a shop, shown in return flows and store locators.",
+  "overview": "A return drop-off is the moment a customer hands a parcel back at a shop counter instead of sending it through the post. In a product it appears wherever a return is started or tracked, and wherever a customer picks the store that will take the parcel. People also search for it as a return point, so the label should read clearly next to the drawing.",
+  "useCases": [
+    "The store selection step of an online return, where the customer picks a return point",
+    "A parcel tracking page showing that the item was handed in at a shop",
+    "The confirmation screen after a return is booked at a counter"
+  ],
+  "faqs": [
+    {
+      "q": "What does the return drop-off icon mean?",
+      "a": "It stands for a parcel handed back in at a shop counter, the point in a return where the customer gives the item to store staff rather than posting it."
+    },
+    {
+      "q": "Where should a return drop-off icon appear in a return flow?",
+      "a": "Next to the option to return an item in store, on the store or return point picker, and on the status that confirms the parcel was handed in."
+    }
+  ]
+}

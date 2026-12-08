@@ -1,0 +1,24 @@
+{
+  "slug": "table-lock",
+  "sourceHash": "3162ed576a88a01c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Table lock icon for blocking writes",
+  "description": "Lock table states show up in database tools, where a table lock icon marks the whole table held by one session while others wait.",
+  "overview": "A table lock takes the entire table for one session, so every other session that needs it waits until the lock is released. In a product, this shows up in database administration and monitoring views, where a lock table state needs to be visible before someone runs a migration or a bulk update. Showing the lock level next to the table tells an operator why queries are queuing.",
+  "useCases": [
+    "The lock column of a database monitoring dashboard listing each table and its current lock level",
+    "A migration review screen warning that an exclusive lock will block writes for the duration",
+    "The table detail panel in an admin tool, showing which session holds the lock and which are waiting"
+  ],
+  "faqs": [
+    {
+      "q": "What does a table level lock mean?",
+      "a": "It means one session holds the whole table, not just a row or a page. Other sessions that need the table wait until the lock is released."
+    },
+    {
+      "q": "When would I show a table lock icon in an admin tool?",
+      "a": "When a table is held exclusively, so an operator can see why other sessions are waiting before running a migration or a bulk update."
+    }
+  ]
+}

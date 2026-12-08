@@ -1,0 +1,24 @@
+{
+  "slug": "pane-left",
+  "sourceHash": "74ba9f3b0af09a5a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Left pane icon for sidebar navigation layouts",
+  "description": "Left pane icon: a narrow sidebar on the left that carries the choosing, shown in layout controls and editor settings.",
+  "overview": "A left pane is the narrow column on the left of a screen that carries navigation, filters or a list of choices while the main area shows the result. For a product team it is a layout decision: the pane stays visible so people can switch context without leaving the page. It shows up in layout pickers, editor settings and any screen where a sidebar left of the content drives what the main area displays.",
+  "useCases": [
+    "The layout picker in a dashboard builder, where the sidebar left option is selected",
+    "A settings screen that toggles the left pane on or off for a workspace",
+    "The editor view where a file tree sits in the left pane beside the open document"
+  ],
+  "faqs": [
+    {
+      "q": "What does a left pane icon mean in a layout control?",
+      "a": "It stands for a narrow sidebar placed on the left of the main content, the column that does the choosing, such as navigation or a list of items, while the main area shows the result."
+    },
+    {
+      "q": "When should I use the left pane icon instead of a general sidebar icon?",
+      "a": "Use it when the point is the position of the pane on the left, as in a layout picker or a setting that shows or hides that column. A general sidebar icon suits navigation menus where the side does not matter."
+    }
+  ]
+}

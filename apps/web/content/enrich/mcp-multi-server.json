@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-multi-server",
+  "sourceHash": "7c7e7ddaca188dcb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Multi-server icon for connected server lists",
+  "description": "Use the multi-server icon to stand for many servers behind a single client, as shown in a connection list or switcher.",
+  "overview": "Multi-server describes a setup where one client talks to several servers instead of a single one. For anyone building a developer tool or admin panel, the concept covers the list of connected servers, switching between them and showing which one is active. The icon gives that idea a compact mark, often searched as connected servers, for menus and status areas.",
+  "useCases": [
+    "The server list panel in an MCP client showing every connected server",
+    "A connection switcher in the toolbar for moving between servers",
+    "The empty state of a dashboard before any servers are connected"
+  ],
+  "faqs": [
+    {
+      "q": "What does the multi-server icon mean?",
+      "a": "It stands for several servers reached through one client. The rack with two slots shows more than one server behind a single connection point."
+    },
+    {
+      "q": "Where should a multi-server icon appear in an interface?",
+      "a": "Common spots are the connected servers list, a switcher for changing the active server, and the state shown before any server is added."
+    }
+  ]
+}

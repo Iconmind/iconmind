@@ -1,0 +1,24 @@
+{
+  "slug": "dispatch",
+  "sourceHash": "a1c856a52af53255",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dispatch icon for orders handed to the carrier",
+  "description": "Order tracking screens use the dispatch icon to show that a parcel has been handed to the carrier and is on its way.",
+  "overview": "For anyone building a commerce product, dispatch is the handover point: the order has left the warehouse and the carrier now holds it. It appears in order timelines, shipping status badges and admin views where staff record that a parcel went out. Customers also meet it in tracking pages, often labelled as shipped or handed to carrier.",
+  "useCases": [
+    "The shipped step of a customer's order tracking timeline",
+    "A status badge on the admin order list showing parcels handed to the carrier",
+    "The confirmation screen after warehouse staff mark an order as dispatched"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dispatch icon mean?",
+      "a": "It shows a parcel leaving under the lid, handed to the carrier. In an interface it marks the point where an order has left the warehouse and is now with the shipping company."
+    },
+    {
+      "q": "When should I use the dispatch icon instead of a delivery icon?",
+      "a": "Use it for the handover to the carrier, such as a shipped status in an order timeline. Delivery concerns the parcel arriving with the customer, which is a later step."
+    }
+  ]
+}

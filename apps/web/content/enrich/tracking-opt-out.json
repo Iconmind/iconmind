@@ -1,0 +1,24 @@
+{
+  "slug": "tracking-opt-out",
+  "sourceHash": "702ab11815fbdb55",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tracking opt-out icon for privacy controls",
+  "description": "Privacy settings use the tracking opt-out icon to show where a user declines to be followed across sites and apps.",
+  "overview": "Tracking opt-out covers the moment a user tells a product not to follow their activity across sites or sessions. For anyone building privacy settings, it labels the switch, checkbox or banner action that records that choice, and it helps people find the control without reading the policy text. It also fits consent dialogs and account privacy pages.",
+  "useCases": [
+    "The do not track switch in a browser or app privacy settings screen",
+    "A consent banner button that records a refusal of cross-site tracking",
+    "The privacy section of an account page showing a saved opt-out state"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tracking opt-out icon mean?",
+      "a": "It shows an eye with a small cross where the pupil was, meaning the user asked not to be followed. Use it to label the control that records that choice."
+    },
+    {
+      "q": "Where should a do not track control appear?",
+      "a": "Place it in privacy settings, in a consent banner, or on an account privacy page, so the user can find and change the choice where tracking is set up."
+    }
+  ]
+}

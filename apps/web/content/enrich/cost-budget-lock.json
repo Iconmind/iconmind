@@ -1,0 +1,24 @@
+{
+  "slug": "cost-budget-lock",
+  "sourceHash": "c5b24689f06ea552",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Budget lock icon for locked spend limits",
+  "description": "The budget lock icon marks a spending limit that stays fixed until someone signs off on a change, shown on cost and approval screens.",
+  "overview": "A budget lock marks a spending cap that stays fixed until someone with authority signs off on raising it. In a product, it shows up wherever teams review cloud cost limits, approval queues and the state of a cap that is currently frozen. People also search for it as spend control, since the lock makes the rule visible at a glance.",
+  "useCases": [
+    "The cost control panel where a team's monthly cloud spend cap is shown as locked",
+    "The approval queue row for a request to raise a budget, waiting on a signature",
+    "The settings screen where an admin confirms that a budget stays fixed for the quarter"
+  ],
+  "faqs": [
+    {
+      "q": "What does a budget lock mean in a cost dashboard?",
+      "a": "It means the spending cap is fixed and cannot be raised without a signature. The lock signals that a change needs approval before the budget moves."
+    },
+    {
+      "q": "When should I show the budget lock instead of a plain budget figure?",
+      "a": "Show it when the cap is frozen and a signature is required to raise it. A plain figure fits when the budget can still be changed freely."
+    }
+  ]
+}

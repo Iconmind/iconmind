@@ -1,0 +1,24 @@
+{
+  "slug": "braces",
+  "sourceHash": "ae8dcf973740d469",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Braces icon for JSON objects and code blocks",
+  "description": "Braces icon, the curly brackets that mark a code block or JSON object, used wherever structured syntax is shown or edited.",
+  "overview": "Braces mark the boundaries of a code block or a JSON object, so anyone building a developer tool needs a symbol for that structure. It appears next to editors, config files and payload viewers where the shape of the data matters. Searchers also look for it as the curly brackets or object symbol, and it reads the same way at small sizes in a toolbar or a file tree.",
+  "useCases": [
+    "The JSON payload panel of an API response viewer",
+    "A file tree entry that marks a config file as structured data",
+    "The format selector in a code editor toolbar"
+  ],
+  "faqs": [
+    {
+      "q": "What does the braces icon represent?",
+      "a": "It represents a code block or a JSON object: the curly brackets that open and close a section of structured syntax."
+    },
+    {
+      "q": "Where should a braces icon go in a developer interface?",
+      "a": "Next to anything that shows or edits structured syntax, such as a JSON payload panel, a config file entry or a format selector in an editor."
+    }
+  ]
+}

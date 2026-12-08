@@ -1,0 +1,24 @@
+{
+  "slug": "fixture-data",
+  "sourceHash": "37b041940f9d9347",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fixture icon for test data and seed records",
+  "description": "A fixture icon stands for the prepared data a test starts from, shown on setup screens and test configuration panels.",
+  "overview": "A fixture is the data a test starts from, prepared ahead of time so a run begins from a known state. In a product it shows up wherever test data is defined or seeded, such as setup screens and configuration panels for a test suite.",
+  "useCases": [
+    "The seed data section of a test configuration panel",
+    "A setup step in a testing dashboard where fixture records are chosen",
+    "The state shown before a test run starts, labelled as prepared data"
+  ],
+  "faqs": [
+    {
+      "q": "What does a fixture icon mean in testing?",
+      "a": "It refers to the data a test starts from, prepared ahead of the run. The icon marks places where that setup data is defined or seeded."
+    },
+    {
+      "q": "Where does the fixture icon belong in a test tool?",
+      "a": "It fits on setup screens, seed data sections and configuration panels where the starting state for a test run is defined."
+    }
+  ]
+}

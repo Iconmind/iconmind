@@ -1,0 +1,24 @@
+{
+  "slug": "funnel-step",
+  "sourceHash": "3530451d7e9bb6ed",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Funnel step icon for conversion stage tracking",
+  "description": "Funnel step icon for one stage of a conversion path, shown in analytics views where each stage narrows toward the next.",
+  "overview": "A funnel step is one stage on the way through a conversion funnel, the point where some users continue and others drop off. For anyone building analytics or segment tooling, it gives a single stage a place in a sequence, so a report can show where a path narrows. It appears in funnel builders, stage lists and cohort breakdowns.",
+  "useCases": [
+    "A stage row in a conversion funnel builder, next to the count of users who reached it",
+    "The drop-off label between two steps in an analytics report",
+    "A cohort step marker on a segment breakdown chart"
+  ],
+  "faqs": [
+    {
+      "q": "What does a funnel step represent in analytics?",
+      "a": "It stands for one stage on the way through a conversion funnel. Each step is a point where users either continue to the next stage or drop off, so a series of steps shows where a path narrows."
+    },
+    {
+      "q": "When should I use a funnel step icon instead of a full funnel?",
+      "a": "Use the step icon when the item is a single stage, such as a row in a stage list or a drop-off label. A full funnel drawing suits the whole sequence rather than one point in it."
+    }
+  ]
+}

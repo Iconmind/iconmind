@@ -1,0 +1,24 @@
+{
+  "slug": "scope-grant",
+  "sourceHash": "32df2882e4544282",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scope grant icon for OAuth consent screens",
+  "description": "A scope grant icon marks the permissions a user has approved for an application, shown on consent and account access screens.",
+  "overview": "A scope grant records the permissions a user has approved for an application, so the product can show what that app may reach in the account. It appears wherever people review or change those permissions, such as a consent step during sign-in or an account settings page listing granted scopes. Teams building OAuth flows use it to make consented scopes readable at a glance.",
+  "useCases": [
+    "The permission list on an OAuth consent screen during app sign-in",
+    "An account settings page showing granted scopes for each connected app",
+    "The review step where a user revokes access an app was granted"
+  ],
+  "faqs": [
+    {
+      "q": "What does a scope grant icon mean?",
+      "a": "It stands for the permissions an application has been allowed on a user's account, the scopes the user consented to during an authorization flow."
+    },
+    {
+      "q": "Where should the scope grant icon appear in an app?",
+      "a": "Place it on consent screens, in account settings that list granted scopes, and anywhere a user reviews or revokes an app's access."
+    }
+  ]
+}

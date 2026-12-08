@@ -1,0 +1,24 @@
+{
+  "slug": "memory-pin",
+  "sourceHash": "7fc33dce5b9382c1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory pin icon for keeping a note pinned",
+  "description": "A memory pin icon marks a note or memory that stays pinned in place so it is not lost. Use it on saved notes and agent memory lists.",
+  "overview": "Some notes and agent memories need to stay put instead of fading out of view. A memory pin marks one of those items as kept, so people can see at a glance which notes were deliberately saved. It shows up in memory lists, note panels and anywhere a user pins something to remember.",
+  "useCases": [
+    "The pin control on a saved note in an agent memory panel",
+    "A pinned memory marker in a list of remembered facts",
+    "The keep action beside a note a user wants to remember later"
+  ],
+  "faqs": [
+    {
+      "q": "What does the memory pin icon mean?",
+      "a": "It stands for a memory that is not allowed to fade, pinned to be kept. People also search for it as pin memory or keep note."
+    },
+    {
+      "q": "When should I use a memory pin instead of a plain pin?",
+      "a": "Use it where the thing being kept is a note or a remembered fact, such as an agent memory list. A plain pin suits general pinning, while this one signals that a memory is kept."
+    }
+  ]
+}

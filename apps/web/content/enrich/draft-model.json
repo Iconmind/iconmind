@@ -1,0 +1,24 @@
+{
+  "slug": "draft-model",
+  "sourceHash": "2d037daa6b9ba69d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Draft model icon for speculative decoding",
+  "description": "Draft model icon: a small model proposes tokens while the large model verifies them, used in inference and serving screens.",
+  "overview": "Speculative decoding pairs a small draft model with a large one: the draft proposes tokens and the large model verifies them, so a product team can show where the two models sit in a serving pipeline. The icon marks that pairing in inference settings, throughput charts and architecture diagrams, and it also fits assisted generation controls where a user picks which draft model runs ahead of the main one.",
+  "useCases": [
+    "The draft model selector in an inference settings panel",
+    "A speculative decoding diagram in the serving documentation",
+    "The assisted generation toggle on a model configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the draft model icon represent?",
+      "a": "It shows a small model core beside a large one: the draft model proposes tokens that the larger model then verifies, the arrangement behind speculative decoding."
+    },
+    {
+      "q": "Where does a draft model icon appear in a product?",
+      "a": "Usually where a serving pipeline is configured or explained: model settings, assisted generation toggles, throughput charts and architecture diagrams that separate the drafting step from verification."
+    }
+  ]
+}

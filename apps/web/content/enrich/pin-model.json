@@ -1,0 +1,24 @@
+{
+  "slug": "pin-model",
+  "sourceHash": "e205dc13f307ff49",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pin model icon for a fixed model version",
+  "description": "A fixed model version held in place: the pin model icon labels the setting that keeps a deployment on one release.",
+  "overview": "Model pinning keeps a deployment on one exact version of a model instead of following the newest release. Teams pin when they need stable output, reproducible evaluations or a rollback target they can name. In a product it shows up next to version selectors, deployment settings and run records, marking the point where a model version is frozen.",
+  "useCases": [
+    "The version selector on a deployment settings page, showing the model is locked",
+    "A run record in an evaluation dashboard that names the exact weights used",
+    "The rollback control that returns an endpoint to its previously pinned model"
+  ],
+  "faqs": [
+    {
+      "q": "What does model pinning mean?",
+      "a": "It means a deployment or run is tied to one exact model version, so it keeps using those weights even after a newer release becomes available."
+    },
+    {
+      "q": "When should a deployment show a pin model icon?",
+      "a": "When its model version is fixed rather than tracking the latest release. The icon tells anyone reading the settings that the version will not change on its own."
+    }
+  ]
+}

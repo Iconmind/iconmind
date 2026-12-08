@@ -1,0 +1,24 @@
+{
+  "slug": "bulk-endpoint",
+  "sourceHash": "d7f400cbdeb5ded9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bulk endpoint icon for mass import and updates",
+  "description": "The bulk endpoint icon marks the API route that accepts many records in one request, used in import wizards and admin tools.",
+  "overview": "A bulk endpoint is the API route that takes many records in one request instead of one call per record. Teams building importers, sync jobs and admin tools use it to move a whole set of rows in a single round trip. The icon marks that route in API references, import wizards and job status screens.",
+  "useCases": [
+    "The endpoint picker in an API reference, marking the route that accepts an array of records",
+    "The upload step of a CSV import wizard, where a whole file is sent in one request",
+    "A job status row in an admin console for a running mass update"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bulk endpoint mean in an API?",
+      "a": "It is a route that accepts many records in one request rather than one call per record, so a client can send a whole set of rows together."
+    },
+    {
+      "q": "When should I use a bulk endpoint instead of single calls?",
+      "a": "Use it for imports, mass updates and sync jobs where a client has many records to send and wants to avoid a separate request for each one."
+    }
+  ]
+}

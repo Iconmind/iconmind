@@ -1,0 +1,24 @@
+{
+  "slug": "filtered-chat",
+  "sourceHash": "7932db8c027f00a8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Filtered chat icon for message filtering",
+  "description": "The filtered chat icon shows a conversation narrowed by a filter, placed wherever a message list shows only matching results.",
+  "overview": "A filtered chat icon signals that a conversation is being shown through a filter, so the list on screen is a narrowed view rather than the full thread. Product teams use it to make that state visible, because a shortened message list can otherwise look like missing history. It belongs near the control that applies the filter and in any header or result row that reports the narrowed view.",
+  "useCases": [
+    "The header of a message thread showing an active keyword filter",
+    "The filter control on a team chat search panel",
+    "An empty state where a chat filter returns no matching messages"
+  ],
+  "faqs": [
+    {
+      "q": "What does the filtered chat icon mean?",
+      "a": "It stands for a conversation with a filter applied, a speech bubble with a funnel inside. It tells people that the messages on screen are a narrowed view of a chat, not the whole thread."
+    },
+    {
+      "q": "When should I use a filtered chat icon instead of a plain chat icon?",
+      "a": "Use it wherever the conversation is currently filtered, such as a message list showing search results or a thread narrowed by a keyword. A plain chat icon suits an unfiltered conversation."
+    }
+  ]
+}

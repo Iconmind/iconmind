@@ -1,0 +1,24 @@
+{
+  "slug": "stream-job",
+  "sourceHash": "af05ee090c0a4c82",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stream job icon for live data pipelines",
+  "description": "Continuous processing of live data that never finishes: the stream job icon marks always on tasks in pipeline dashboards.",
+  "overview": "A stream job keeps processing live data and never reaches a finished state, so the icon marks work that stays running rather than completing once. Teams building data platforms use it to label jobs in pipeline dashboards, job lists and monitoring views where a task's running state matters. It also suits documentation that explains continuous processing, sometimes searched as streaming job.",
+  "useCases": [
+    "The job list in a streaming pipeline dashboard, marking tasks that stay running",
+    "A status column showing an always on job next to batch jobs that finish",
+    "The monitoring panel for a live data feed that never reaches a done state"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stream job icon mean?",
+      "a": "It stands for a stream job: continuous processing of live data that is always running and never done. The icon marks tasks that stay active rather than finishing once."
+    },
+    {
+      "q": "When should I use the stream job icon instead of a batch job symbol?",
+      "a": "Use it when the task processes live data continuously and has no end state. A batch job finishes after its run, so it needs a different marker in job lists and dashboards."
+    }
+  ]
+}

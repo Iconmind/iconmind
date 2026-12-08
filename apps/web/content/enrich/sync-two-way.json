@@ -1,0 +1,24 @@
+{
+  "slug": "sync-two-way",
+  "sourceHash": "0879b4722b5d6a1f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Two-way sync icon for mirror and exchange",
+  "description": "A mirror in both directions is what the two-way sync icon stands for. It appears on controls that exchange data between two sides.",
+  "overview": "Two-way sync means data moves in both directions, so each side ends up with what the other has. For a product team it signals a connection that mirrors rather than copies once, which matters when users expect changes on either end to show up on the other. It shows up in pipeline settings, account connections and any screen where two stores are kept in step.",
+  "useCases": [
+    "The connection settings panel where a user links two data stores and picks the sync direction",
+    "A status row on the integrations page showing that records are mirrored in both directions",
+    "The confirmation step before a reconcile job runs between two systems"
+  ],
+  "faqs": [
+    {
+      "q": "What does two-way sync mean on this icon?",
+      "a": "It stands for a mirror in both directions: each side gets what the other has, so changes made on either end are exchanged rather than copied one way."
+    },
+    {
+      "q": "When should I use the two-way sync icon instead of a one-way arrow?",
+      "a": "Use it where data is exchanged both ways between two systems, such as a connection that mirrors records. A single arrow suits a one-directional copy."
+    }
+  ]
+}

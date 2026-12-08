@@ -1,0 +1,24 @@
+{
+  "slug": "role",
+  "sourceHash": "86ab7dcaa1135a5f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Role icon for access badges and RBAC",
+  "description": "A role icon marks the badge that carries a person's permissions, shown beside a member in an admin list or an access review.",
+  "overview": "A role is the badge that decides what a person or account can do inside a product, so the icon appears wherever access is granted, checked or changed. Teams building RBAC often place it next to a member's name in a directory, on the control that opens a permission editor, and in review screens where an assignment is confirmed.",
+  "useCases": [
+    "The member row of a team directory, next to the badge that lists each person's permissions",
+    "A permission editor panel where an admin changes what a role is allowed to do",
+    "The access review step that confirms a group assignment before it is saved"
+  ],
+  "faqs": [
+    {
+      "q": "What does the role icon mean in an access control interface?",
+      "a": "It marks a badge that carries permissions: the thing assigned to a person or account to say what they are here to do. It is used wherever that assignment is shown or changed."
+    },
+    {
+      "q": "When should I use the role icon instead of a group icon?",
+      "a": "Use it when the badge itself is the subject, such as a permission editor or an assignment control. A group icon fits a collection of members, while the role icon points at the permissions attached to an account."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "tax-paid",
+  "sourceHash": "eaa0834b7e290e9a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tax paid icon for invoices marked as settled",
+  "description": "A tax paid icon marks an amount as settled. Place it beside invoice rows and receipt entries so a cleared balance reads at a glance.",
+  "overview": "A tax paid marker tells someone reading a ledger or invoice list that an amount has been settled, without opening the record. It appears next to payment statuses, receipt rows and account summaries where a quick scan has to separate cleared items from open ones. The stamp and its line carry the same meaning as the paid stamp people already know from paper paperwork.",
+  "useCases": [
+    "The status column of an invoice list, marking rows that are settled",
+    "A payment confirmation panel on a single bill's detail view",
+    "The filter chip for cleared items in an accounts payable report"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tax paid icon mean?",
+      "a": "It shows a rubber stamp and the line it leaves, standing for an amount that has been paid and marked as settled. Use it wherever a record needs to read as cleared."
+    },
+    {
+      "q": "When should I use a paid stamp icon instead of a checkmark?",
+      "a": "A checkmark reads as done or approved in general. The paid stamp points specifically to a settled bill or tax amount, so it fits invoice and payment records better than a generic tick."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "rest",
+  "sourceHash": "c663eb2ff9d7bee5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "REST icon for HTTP verbs and CRUD API routes",
+  "description": "The REST icon marks HTTP verbs against addresses, the CRUD style of web API. It fits endpoint lists and request builders.",
+  "overview": "REST describes the CRUD style of web API, where HTTP verbs like get, post, put and delete act on addresses. In a product it turns up wherever developers list endpoints, pick a method or read request and response examples, and it often labels the API section of documentation.",
+  "useCases": [
+    "The endpoint list in an API reference page, with each route tagged by its HTTP method",
+    "A method picker in a request builder where get, post, put and delete are chosen",
+    "The API section of a developer settings screen listing available routes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the REST icon mean in an API interface?",
+      "a": "It marks HTTP verbs acting on addresses, the CRUD style of web API. Use it where endpoints, methods or request examples are listed so developers can tell that part of the interface apart from other API concepts."
+    },
+    {
+      "q": "When should I use the REST icon instead of a general API icon?",
+      "a": "Use it when the subject is the HTTP method and address pattern itself, such as a list of routes or a method picker. A general API icon suits broader references to the API as a whole."
+    }
+  ]
+}

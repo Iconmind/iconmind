@@ -1,0 +1,24 @@
+{
+  "slug": "unavailable-limit",
+  "sourceHash": "a1027073ac69774d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Max unavailable icon for rolling update limits",
+  "description": "Max unavailable icon for the setting that caps how many pods a rollout may take down at once, shown beside a replica count.",
+  "overview": "Max unavailable sets the ceiling on how many pods a rolling update may take down at once, so a rollout replaces pods without dropping below the capacity you need. It appears in workload and deployment settings next to the replica count and the update strategy. Teams tune it when a release must stay available while pods are replaced.",
+  "useCases": [
+    "The update strategy section of a deployment settings panel, beside the replica count",
+    "A rollout status view that flags when down pods reach the max unavailable limit",
+    "The form field where a team sets how many pods may be down during a rolling update"
+  ],
+  "faqs": [
+    {
+      "q": "What does max unavailable mean in a rolling update?",
+      "a": "It is the limit on how many pods a rollout may take down at once. The rolling update replaces pods in steps, and this value keeps the count of unavailable pods from going above the number you set."
+    },
+    {
+      "q": "Why is max unavailable shown next to a crossed out pod?",
+      "a": "The crossed out pod stands for a pod that is down, and the bar beside it stands for the limit. Together they mark the setting that caps how many pods a rollout may take down at once."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "test-unit",
+  "sourceHash": "8a077beb6a6bc991",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Unit test icon for isolated code checks",
+  "description": "The unit test icon represents one small piece of code checked on its own. It sits next to test files and passing runs in a codebase.",
+  "overview": "A unit test checks one small piece of code on its own, apart from the rest of the system, so a failure points to a single function rather than a whole flow. Teams use the concept to keep tests small and fast, and to read a green run as a sign that each piece still behaves. It shows up in test runners, file trees and continuous integration output.",
+  "useCases": [
+    "The test file list in an editor, marking specs that cover one function",
+    "A passing run in the continuous integration log, shown as green",
+    "The filter that shows only isolated tests for a single module"
+  ],
+  "faqs": [
+    {
+      "q": "What does a unit test icon mean?",
+      "a": "It stands for one small piece of code checked on its own, in isolation. Developers use it to label test files and runs that cover a single function rather than a whole flow."
+    },
+    {
+      "q": "When should I use the unit test icon instead of a general test icon?",
+      "a": "Use it when the check covers one small piece of code on its own. A general test icon fits broader runs, while this one signals that a single function is tested apart from the rest of the system."
+    }
+  ]
+}

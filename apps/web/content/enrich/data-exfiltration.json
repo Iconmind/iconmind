@@ -1,0 +1,24 @@
+{
+  "slug": "data-exfiltration",
+  "sourceHash": "a8cf70779b69f879",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data exfiltration icon for stolen data alerts",
+  "description": "The Data exfiltration icon marks data that left a system when it should not have, used in alerts and audit logs that report a leak.",
+  "overview": "Data exfiltration covers the case where data left a system when it should not have, so the icon belongs wherever a product reports a leak. Teams place it on alert rows, audit trails and incident summaries so a reader can tell an outbound leak apart from other security events at a glance. Searchers also reach it as the data-leak symbol.",
+  "useCases": [
+    "The alert row in a security dashboard that flags a possible data leak",
+    "An audit log entry recording outbound traffic that carried stolen data",
+    "The incident summary panel where an analyst confirms a breach"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Data exfiltration icon mean?",
+      "a": "It stands for data that left the system when it should not have, a leak. Use it wherever an interface reports stolen data or an outbound transfer that was not allowed."
+    },
+    {
+      "q": "Where should a data leak icon appear in a security product?",
+      "a": "On alert rows, audit log entries and incident summaries, so a reader can spot a leak among other events. The same symbol works for egress and breach reports."
+    }
+  ]
+}

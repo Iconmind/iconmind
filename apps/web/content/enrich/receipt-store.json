@@ -1,0 +1,24 @@
+{
+  "slug": "receipt-store",
+  "sourceHash": "75e063d5e3bb0681",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Store receipt icon for kept purchases",
+  "description": "A store receipt icon stands for a purchase record kept for later, shown where a wallet or expense list saves proof of payment.",
+  "overview": "A store receipt icon marks a purchase record that is kept rather than discarded, so a developer can show where proof of payment lives after checkout. It fits wallet and expense views where people look back at past transactions, and it signals an archive action that files a receipt away. Searches for keep receipt often lead here, since the bookmark on the drawing makes the keeping explicit.",
+  "useCases": [
+    "The saved receipts list in a personal finance wallet",
+    "An archive button on a single transaction detail screen",
+    "The empty state of a receipt archive before any purchase is kept"
+  ],
+  "faqs": [
+    {
+      "q": "What does a store receipt icon mean?",
+      "a": "It represents a purchase record kept for later. The receipt with a bookmark shows that a transaction has been saved rather than thrown away, so the icon marks stored proof of payment."
+    },
+    {
+      "q": "Where should a keep receipt icon appear in an app?",
+      "a": "Place it on the control that saves a receipt to an archive, and beside entries in a saved receipts list. It also suits the empty state shown before any receipt has been kept."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "stop-sequence",
+  "sourceHash": "ceb883e063ef961f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stop sequence icon for ending model generation",
+  "description": "A stop sequence icon stands for the words that halt generation. Place it beside the field where those ending words are entered.",
+  "overview": "A stop sequence is the text that tells a model to end its output, so the run halts as soon as those words appear. In a product it shows up in prompt and inference settings, next to the field where a developer lists the words that should close a response. Teams also search for it as stop words when configuring where generation stops.",
+  "useCases": [
+    "The stop sequence field in an inference settings panel",
+    "A prompt editor row listing the words that end generation",
+    "The advanced options section of a model playground"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stop sequence icon represent?",
+      "a": "It represents the stop sequence: the words that end the generation when the model produces them. The icon marks the control or label tied to that setting."
+    },
+    {
+      "q": "Is a stop sequence the same as stop words?",
+      "a": "Yes, the two names point to the same idea: the text that halts generation once the model outputs it. The icon is used for that setting wherever it appears."
+    }
+  ]
+}

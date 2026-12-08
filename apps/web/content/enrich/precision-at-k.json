@@ -1,0 +1,24 @@
+{
+  "slug": "precision-at-k",
+  "sourceHash": "1c915cb6c998c9bb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Precision@k icon for retrieval quality checks",
+  "description": "Precision@k icon stands for how much of the top results is worth keeping, used in search and retrieval dashboards.",
+  "overview": "Precision@k tells you how many of the first k results a search or retrieval system returns are actually relevant, so a team can judge ranking quality at a fixed cutoff. It appears wherever evaluation output is shown: retrieval dashboards, experiment reports and quality review screens. People often search for it as retrieval precision, and the same measure sits behind many top k result checks.",
+  "useCases": [
+    "The ranking quality panel of a retrieval evaluation dashboard",
+    "A search experiment report comparing precision at several cutoffs",
+    "The summary row above a list of top k results in a review tool"
+  ],
+  "faqs": [
+    {
+      "q": "What does Precision@k measure?",
+      "a": "It measures how much of the top results is worth having: the share of the first k results returned by a search or retrieval system that are relevant."
+    },
+    {
+      "q": "Where does a Precision@k icon belong in a product?",
+      "a": "Next to any figure that reports ranking quality at a fixed cutoff, such as a retrieval dashboard, an experiment report or a quality review screen."
+    }
+  ]
+}

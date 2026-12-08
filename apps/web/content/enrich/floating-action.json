@@ -1,0 +1,24 @@
+{
+  "slug": "floating-action",
+  "sourceHash": "56dfa9e556984a87",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Floating action icon for a round button",
+  "description": "The floating action icon marks the round corner button that holds a screen's main task. It shows where the primary action sits.",
+  "overview": "A floating action button keeps one primary action within reach while the rest of a screen scrolls or changes beneath it. In a product it usually sits in a fixed corner, above the content, and opens the task a team does most often from that view. Designers reach for it when a screen has one action that should stay visible without taking space in the layout.",
+  "useCases": [
+    "The compose step of a mobile inbox, where a round button opens a new message",
+    "A map screen whose corner button starts a new route or report",
+    "The empty state of a project board, offering the first task to create"
+  ],
+  "faqs": [
+    {
+      "q": "What does a floating action button usually do?",
+      "a": "It carries the primary action of the screen it sits on, such as composing a message or starting a new item, and stays visible above the content while the rest of the screen scrolls."
+    },
+    {
+      "q": "When should I use the floating action icon instead of a plain button icon?",
+      "a": "Use it when the layout has a round button fixed over a corner of the screen and the point is to mark that placement. A plain button icon fits toolbars and forms where the control sits in the normal flow."
+    }
+  ]
+}

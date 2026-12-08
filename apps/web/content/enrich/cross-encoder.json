@@ -1,0 +1,24 @@
+{
+  "slug": "cross-encoder",
+  "sourceHash": "13136220377116c8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cross-encoder icon for reranking results",
+  "description": "Reranking a result list calls for the cross-encoder icon, marking the step that scores each query and document pair jointly.",
+  "overview": "A cross-encoder reads a query and a document as one input and returns a relevance score, so it can rank candidates that a faster first pass has already gathered. In a product it usually appears at the reranking stage of a search or RAG pipeline, where a shortlist of results gets scored again before anything reaches the user. Teams also use it to label the model choice in settings and evaluation screens, where joint scoring is compared against scoring the two sides apart.",
+  "useCases": [
+    "The reranking stage of a search pipeline diagram, between retrieval and the answer",
+    "A results table column that shows the relevance score given to each query and document pair",
+    "The model picker in a RAG settings panel, where a pairwise reranker is selected"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cross-encoder do that a bi-encoder does not?",
+      "a": "It takes the query and the document together as one input and returns a single relevance score for that pair, rather than encoding each side separately and comparing the results."
+    },
+    {
+      "q": "When should the cross-encoder icon appear in a search interface?",
+      "a": "Use it wherever joint scoring is the subject: the rerank step of a pipeline diagram, a relevance score column, or the model choice in a RAG settings panel."
+    }
+  ]
+}

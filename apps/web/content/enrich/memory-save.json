@@ -1,0 +1,24 @@
+{
+  "slug": "memory-save",
+  "sourceHash": "0205b90bfa73fccb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory save icon for agent memory writes",
+  "description": "Memory save icon stands for writing a note into an agent's stored memory. Use it on the control that commits a fact to recall.",
+  "overview": "Memory save covers the moment an agent commits a note to its stored memory so it can be recalled later. In a product, that step needs a clear control and a visible record, separate from reading memory back. The icon marks the write action wherever a user or agent stores a fact, a preference or a note for later recall.",
+  "useCases": [
+    "The save control on an agent memory panel, next to the field for a new stored note",
+    "A confirmation state after an agent writes a fact to memory during a session",
+    "The write step in a memory settings screen where a user stores a preference for recall"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Memory save icon mean?",
+      "a": "It stands for writing something into stored notes, the step where an agent saves a fact or note to memory so it can be recalled later. It marks the write action, not reading memory back."
+    },
+    {
+      "q": "When should I use the Memory save icon instead of a plain save icon?",
+      "a": "Use it when the thing being saved is a memory entry an agent will recall later, such as a stored note or preference. A plain save icon suits saving a file or document."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "issuer-claim",
+  "sourceHash": "075aa0aa325dcbb9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Issuer claim icon for token issuer identity",
+  "description": "The Issuer claim icon represents the field that records which party minted a token, shown wherever auth flows display token details.",
+  "overview": "The issuer claim answers a simple question about any token: who minted it. For teams building auth, that means showing the value next to the rest of the token's claims so a developer or admin can confirm the token came from a source they trust. It appears in token inspectors, session debuggers and identity configuration screens where the iss value is read or checked.",
+  "useCases": [
+    "The claims table in a token inspector, beside the iss value",
+    "A trusted issuer list in an identity provider settings screen",
+    "The decoded payload view of a session debugger after a login"
+  ],
+  "faqs": [
+    {
+      "q": "What does the issuer claim mean in a token?",
+      "a": "It is the claim that records which party minted the token. The value is read as iss and lets a verifier confirm the token came from a source it trusts."
+    },
+    {
+      "q": "Where should the issuer claim appear in an auth interface?",
+      "a": "Show it with the other decoded claims in a token inspector, and in the settings where trusted issuers are listed, so the value can be checked against what is expected."
+    }
+  ]
+}

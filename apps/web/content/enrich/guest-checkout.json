@@ -1,0 +1,24 @@
+{
+  "slug": "guest-checkout",
+  "sourceHash": "6ee0e99b42182e32",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Guest checkout icon for paying without account",
+  "description": "Use the guest checkout icon on the cart screen to show payment without an account, then keep it beside the option that skips sign-in.",
+  "overview": "Guest checkout lets a shopper pay for an order without creating an account or signing in. The cart page needs a clear way to show that path, so the guest checkout icon sits next to the plain option a returning shopper and a first-time buyer both look for. Searchers reach it as checkout as guest, continue as guest or no account.",
+  "useCases": [
+    "The continue as guest option under the sign-in form on a store's cart page",
+    "The order review step where a shopper pays without registering",
+    "The account prompt in a checkout flow that offers a no account path"
+  ],
+  "faqs": [
+    {
+      "q": "What does the guest checkout icon stand for?",
+      "a": "It shows the payment card with a person under the band, meaning a paid order placed without an account. Use it wherever a store offers checkout as guest so shoppers can tell that path apart from signing in."
+    },
+    {
+      "q": "Where should the guest checkout icon appear in a checkout flow?",
+      "a": "Put it beside the continue as guest choice on the cart or sign-in step, and again at order review when the shopper pays without an account. Keep it off screens where an account is required."
+    }
+  ]
+}

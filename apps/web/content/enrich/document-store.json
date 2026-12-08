@@ -1,0 +1,24 @@
+{
+  "slug": "document-store",
+  "sourceHash": "f2e2cb53620b6ee1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document store icon for the source repository",
+  "description": "The document store icon marks where source documents live. It labels the repository panel in a knowledge or search tool.",
+  "overview": "A document store is the repository that holds the original files a product reads from, separate from whatever index or retrieval layer sits in front of it. Teams building knowledge and search features use it to point at where the source documents actually live. In a product it shows up as the library or repository view, and as the label on the originals behind a search result.",
+  "useCases": [
+    "The source library tab in a knowledge base admin screen",
+    "A repository panel listing the original files behind a search index",
+    "The originals view opened from a retrieved answer"
+  ],
+  "faqs": [
+    {
+      "q": "What does a document store icon mean?",
+      "a": "It marks the repository where the documents themselves live, the source files behind retrieval. Use it wherever a product shows the originals rather than an index or a set of results."
+    },
+    {
+      "q": "When should I use the document store icon instead of a search icon?",
+      "a": "Use it for the place files are stored and managed, such as a source library or repository view. A search icon fits the act of querying, while this one points at where the originals sit."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "mrr",
+  "sourceHash": "c6aea294968a37c8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MRR icon for first relevant result rank",
+  "description": "Search quality dashboards use the MRR icon to label the score for how high the first relevant result lands in a ranked list.",
+  "overview": "Mean reciprocal rank scores a ranked list by how high its first relevant result sits, so a hit at the top counts more than one further down. Teams building retrieval or search features use it to compare ranking approaches and to watch quality as content or models change. It shows up in evaluation dashboards, experiment readouts and reports on a search pipeline.",
+  "useCases": [
+    "The retrieval quality panel of a search evaluation dashboard",
+    "A column heading in a table comparing ranking runs",
+    "The summary card shown after a test query set finishes"
+  ],
+  "faqs": [
+    {
+      "q": "What does MRR measure?",
+      "a": "It scores a ranked list by the position of the first relevant result, giving a higher value when that first right answer appears nearer the top."
+    },
+    {
+      "q": "Where does an MRR value appear in a product?",
+      "a": "Usually in evaluation views: a dashboard panel, an experiment summary or a report comparing ranking runs on the same query set."
+    }
+  ]
+}

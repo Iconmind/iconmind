@@ -1,0 +1,24 @@
+{
+  "slug": "dependency-map",
+  "sourceHash": "405f5779cbf47ecd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dependency map icon for service topology views",
+  "description": "A dependency map icon marks the links between services and what each one needs before it can answer.",
+  "overview": "A dependency map records which services a given service calls before it can answer a request. For anyone building an observability or platform tool, it is the view that turns a list of services into a graph of upstream and downstream links, so an on-call engineer can see what a failure will reach. It shows up wherever teams inspect topology or trace a call graph.",
+  "useCases": [
+    "The topology panel of a service health dashboard, next to each service's upstream and downstream links",
+    "A call graph view opened from a slow trace to show which services the request passed through",
+    "The dependency column of a service catalogue entry, listing what the service needs before it answers"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dependency map icon represent?",
+      "a": "It stands for the links between services: two nodes leading down into one, the way a service needs other services before it can answer a request."
+    },
+    {
+      "q": "Where does a dependency map icon belong in an interface?",
+      "a": "On topology and call graph views, in service catalogues, and on health dashboards where teams check what a service depends on and what depends on it."
+    }
+  ]
+}

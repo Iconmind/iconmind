@@ -1,0 +1,24 @@
+{
+  "slug": "while-loop",
+  "sourceHash": "a33325d95e45bf8d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "While icon for conditional loop control",
+  "description": "While icon stands for a loop that repeats as long as a condition holds, then stops. It labels conditional loop steps in flow builders.",
+  "overview": "While describes a loop that runs again as long as a condition holds and stops when it no longer does. For someone building an automation tool or flow editor, it gives that repeated step a clear label in a sequence of actions. It shows up in flow builders, condition editors and run logs where a step repeats until its check fails.",
+  "useCases": [
+    "The loop step in a visual automation flow builder",
+    "A condition branch in a workflow editor that repeats until the check fails",
+    "The repeated step shown in an automation run log"
+  ],
+  "faqs": [
+    {
+      "q": "What does a while loop mean in an automation flow?",
+      "a": "It means the step runs again as long as its condition holds, and stops once the condition no longer holds. The While icon labels that repeated step in a flow."
+    },
+    {
+      "q": "When should I use the While icon instead of a plain repeat icon?",
+      "a": "Use it when the repetition depends on a condition being checked each time, rather than a fixed number of runs. It marks a conditional loop step in a flow builder."
+    }
+  ]
+}

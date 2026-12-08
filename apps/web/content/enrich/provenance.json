@@ -1,0 +1,24 @@
+{
+  "slug": "provenance",
+  "sourceHash": "7da7d490da7bac18",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Provenance icon for data origin history",
+  "description": "A provenance icon labels lineage and history views, marking the chain of origin behind each record in a catalog.",
+  "overview": "Provenance covers the whole story of where a record came from: its chain of origin, the steps it passed through and the history behind it. In a data catalog it gives people a single marker for lineage and origin, so a table or field can be traced back to its source. Teams also use the idea as a chain of custody for data, showing who handled it and when.",
+  "useCases": [
+    "The lineage panel on a table detail page in a data catalog",
+    "A history tab listing every source a field was derived from",
+    "The origin column in an audit export of a dataset"
+  ],
+  "faqs": [
+    {
+      "q": "What does the provenance icon mean?",
+      "a": "It stands for the chain of origin of a record: where it came from, the steps it passed through and its history. In a catalog it marks lineage and origin views."
+    },
+    {
+      "q": "Where should a provenance icon appear in a catalog?",
+      "a": "Place it on lineage panels, history tabs and origin columns, wherever someone needs to see the chain of custody for a dataset or field."
+    }
+  ]
+}

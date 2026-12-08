@@ -1,0 +1,24 @@
+{
+  "slug": "source-weight",
+  "sourceHash": "b67ad7161fadac23",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Source weight icon for weighted sources",
+  "description": "Source weight icon: a page with a weight on it, used where sources are ranked and one counts more than another in search.",
+  "overview": "When a product pulls answers from several sources, each one rarely deserves the same say. Source weight is the value that decides how much one source counts against another, so a trusted document can outrank a passing note. In a product it appears wherever retrieval is tuned: a list of sources with a weight beside each, a slider that raises or lowers a source's pull on the final ranking, and a summary of which sources shaped a result. Teams also call it source priority or a source boost.",
+  "useCases": [
+    "The source list in a retrieval settings panel, with a weight beside each entry",
+    "A ranking view that shows which sources counted most toward a result",
+    "The control that raises or lowers one source's pull on search results"
+  ],
+  "faqs": [
+    {
+      "q": "What does source weight mean in retrieval?",
+      "a": "It is the value that sets how much one source counts against another when results are ranked, so a higher weight gives that source more pull on the order of results."
+    },
+    {
+      "q": "When should I show the source weight icon?",
+      "a": "Use it beside any control or label that sets or reports how strongly a source counts, such as a weight field in a source list or a ranking summary."
+    }
+  ]
+}

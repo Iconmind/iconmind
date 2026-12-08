@@ -1,0 +1,24 @@
+{
+  "slug": "limit-range",
+  "sourceHash": "3c7bf5f54bc79b18",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Limit range icon for pod resource defaults",
+  "description": "A limit range icon marks the least and most resources a pod may ask for, shown where namespace defaults are set.",
+  "overview": "A limit range sets the least and most resources a pod may ask for in a namespace, and it can supply defaults when a container leaves them out. Teams building orchestration tooling use it to keep requests and limits inside a known span before workloads are scheduled. It appears wherever namespace policy is configured or reviewed.",
+  "useCases": [
+    "The namespace policy form where an administrator sets default container limits",
+    "A validation warning on a pod spec that asks for more than the range allows",
+    "The resource defaults panel in a cluster settings screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a limit range control for a pod?",
+      "a": "It sets the floor and ceiling on what a pod may request, and it can provide default limits when a container does not declare its own."
+    },
+    {
+      "q": "Where do default limits come from when a container sets none?",
+      "a": "A limit range in the namespace can supply them, so the container gets a minimum and maximum even when its spec leaves the values out."
+    }
+  ]
+}

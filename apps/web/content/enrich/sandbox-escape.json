@@ -1,0 +1,24 @@
+{
+  "slug": "sandbox-escape",
+  "sourceHash": "d43a73aabed0589d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sandbox escape icon for isolation bypass",
+  "description": "A sandbox escape icon stands for code reaching past the walls of its container, shown on security alerts and threat review screens.",
+  "overview": "A sandbox escape is code getting past the boundary meant to contain it, so the concept matters to anyone building isolation into a product. It shows up in security dashboards, incident timelines and threat reports where a breakout is recorded and reviewed.",
+  "useCases": [
+    "The threat summary row of a security dashboard flagging a detected breakout",
+    "An incident report timeline marking the moment isolation was bypassed",
+    "The alert detail panel for a container escape finding"
+  ],
+  "faqs": [
+    {
+      "q": "What does a sandbox escape mean in software security?",
+      "a": "It means code has reached past the walls of its sandbox, the boundary meant to keep it contained. The icon shows that breakout so teams can spot and review it."
+    },
+    {
+      "q": "When should I use the sandbox escape icon instead of a general warning?",
+      "a": "Use it when the finding is specifically a breakout from an isolation boundary, such as a container escape. A general warning fits alerts that are not about containment being bypassed."
+    }
+  ]
+}

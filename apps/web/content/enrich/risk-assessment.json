@@ -1,0 +1,24 @@
+{
+  "slug": "risk-assessment",
+  "sourceHash": "258c1a4f231b27b9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Risk assessment icon for change reviews",
+  "description": "Before a deploy is approved, the risk assessment icon marks the step where a team weighs what could go wrong and how badly.",
+  "overview": "A risk assessment is the step where a team names what could go wrong with a change and how badly it would land, before the change goes out. In a product it shows up around change requests, deploy approvals and release checklists, often as the point where someone records the blast radius of a rollout. The hazard diamond makes that step easy to spot in a list of routine approvals.",
+  "useCases": [
+    "The approval step on a change request where the reviewer records what could go wrong",
+    "A deploy checklist row that asks for the blast radius of the rollout",
+    "The risk review panel shown before a release is promoted to production"
+  ],
+  "faqs": [
+    {
+      "q": "What does the risk assessment icon mean?",
+      "a": "It marks a review of what could go wrong with a change and how badly it would affect the system, shown as a page carrying a hazard diamond."
+    },
+    {
+      "q": "Where does a risk assessment icon belong in a deploy flow?",
+      "a": "Next to change requests, deploy approvals and release checklists, so the review of what could go wrong is visible before a change is promoted."
+    }
+  ]
+}

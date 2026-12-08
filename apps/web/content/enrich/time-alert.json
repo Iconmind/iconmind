@@ -1,0 +1,24 @@
+{
+  "slug": "time-alert",
+  "sourceHash": "4ae6ddb4b6d1e81a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Time alert icon for a due warning",
+  "description": "The time alert icon marks a warning that a deadline or scheduled moment is close, shown beside due dates and countdowns.",
+  "overview": "A time alert signals that a scheduled moment is close or has passed, so the interface needs to draw attention before the user misses it. It appears on countdowns, reminder settings and task lists where a due date is near. People also search for it as clock-alert when they want a warning tied to a running clock.",
+  "useCases": [
+    "The due-soon badge on a task row in a project board",
+    "A countdown banner above a form with a submission deadline",
+    "The reminder settings screen where a user sets an alert before an event"
+  ],
+  "faqs": [
+    {
+      "q": "What does the time alert icon mean?",
+      "a": "It shows a timer dial with an alert on its face, so it reads as a warning tied to a set time: something is due, running out or already late."
+    },
+    {
+      "q": "When should I use a time alert instead of a plain clock icon?",
+      "a": "Use it when the moment needs attention, such as a deadline that is close or a timer that has expired. A plain clock only states the time, while this one carries the warning."
+    }
+  ]
+}

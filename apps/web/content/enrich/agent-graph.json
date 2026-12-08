@@ -1,0 +1,24 @@
+{
+  "slug": "agent-graph",
+  "sourceHash": "c3768a2946236bf7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent graph icon for agent topology",
+  "description": "Agent graph icon: it stands for connected agents and the topology of nodes, used where a product shows how agents relate.",
+  "overview": "An agent graph describes how several agents connect and relate, with nodes standing for agents and edges for the links between them. In a product it appears wherever someone inspects or edits that structure, such as a topology view or a diagram of connected agents.",
+  "useCases": [
+    "The topology view of a multi-agent system in an agents dashboard",
+    "A node diagram on the screen that shows how connected agents relate",
+    "The section heading for agent graph settings in a configuration panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent graph icon represent?",
+      "a": "It represents a graph of agents and how they connect, with nodes standing for agents and the links between them showing the topology."
+    },
+    {
+      "q": "Where does an agent graph icon belong in an interface?",
+      "a": "Anywhere a product shows connected agents as a structure: a topology view, a node diagram, or a settings section for the agent graph."
+    }
+  ]
+}

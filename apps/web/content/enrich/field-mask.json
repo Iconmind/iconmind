@@ -1,0 +1,24 @@
+{
+  "slug": "field-mask",
+  "sourceHash": "78d616a81e575bdd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Field mask icon for selecting response fields",
+  "description": "The field mask icon stands for asking for only the fields you need, and it appears beside projection settings in an API console.",
+  "overview": "A field mask tells an API to return only the fields you name, which keeps payloads small and responses focused. For anyone building a client or an internal console, it is the control that decides which parts of a resource come back. It shows up in request builders, query editors and response previews, and developers often search for it as sparse fieldsets.",
+  "useCases": [
+    "The fields parameter row in an API request builder",
+    "A response preview panel that lists only the requested fields",
+    "Projection settings on a resource detail screen in an admin console"
+  ],
+  "faqs": [
+    {
+      "q": "What does a field mask icon mean in an API tool?",
+      "a": "It marks the setting that limits a response to the fields you list, so the server returns a partial resource instead of the whole one."
+    },
+    {
+      "q": "When should I show the field mask icon instead of a general filter icon?",
+      "a": "Use it when the control selects which fields of a resource come back, not when it narrows a list of records by a condition."
+    }
+  ]
+}

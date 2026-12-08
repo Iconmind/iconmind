@@ -1,0 +1,24 @@
+{
+  "slug": "code-diff",
+  "sourceHash": "8fc681c17e6b710a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Diff icon for code changes and review",
+  "description": "A Diff icon stands for a line by line comparison of code, marking where additions and removals are shown for review.",
+  "overview": "A diff shows what changed between two versions of a file, line by line, with additions and removals set against each other. For a team building version-control or review tooling, the diff is the screen where a change is read and judged before it is accepted. It appears wherever a file's history or a proposed edit has to be inspected closely.",
+  "useCases": [
+    "The changed-files panel of a pull request review screen",
+    "A commit detail view listing added and removed lines",
+    "The compare step before merging one branch into another"
+  ],
+  "faqs": [
+    {
+      "q": "What does a diff icon represent in version control?",
+      "a": "It represents a line by line comparison of code that shows what changed, marking added and removed lines so a reviewer can read the difference between two versions."
+    },
+    {
+      "q": "Where should a diff icon appear in a review interface?",
+      "a": "Next to any control that opens a comparison: a changed-files list, a commit detail view, or the compare step before a merge, so the action reads as reviewing changes."
+    }
+  ]
+}

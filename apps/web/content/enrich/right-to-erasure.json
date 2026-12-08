@@ -1,0 +1,24 @@
+{
+  "slug": "right-to-erasure",
+  "sourceHash": "c221e5af1e116634",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Right to erasure icon for delete my data",
+  "description": "The right to erasure icon marks a request to have personal data deleted. It appears in privacy settings and compliance tools.",
+  "overview": "The right to erasure covers a person's request to have their personal data deleted, often called the right to be forgotten. For a product team it means giving users a clear route to ask for deletion and tracking that request through to completion. It shows up in privacy settings, account deletion flows and compliance dashboards.",
+  "useCases": [
+    "The delete my data option in a user's privacy settings",
+    "An erasure request row in a compliance team's request queue",
+    "The confirmation step of an account deletion flow"
+  ],
+  "faqs": [
+    {
+      "q": "What does the right to erasure icon mean?",
+      "a": "It stands for a person asking to be forgotten: a request to have their personal data deleted. The folder with a cross shows data being removed at the request of the person it belongs to."
+    },
+    {
+      "q": "Where should the right to erasure icon appear in a product?",
+      "a": "Use it wherever a user can ask for their data to be deleted, such as privacy settings or an account deletion flow, and in compliance tools where erasure requests are logged and tracked."
+    }
+  ]
+}

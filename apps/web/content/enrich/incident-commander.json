@@ -1,0 +1,24 @@
+{
+  "slug": "incident-commander",
+  "sourceHash": "95a9ed54206cd7d8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Incident commander icon for incident lead",
+  "description": "Role pickers and on-call schedules use the incident commander icon to mark the person who runs the response.",
+  "overview": "An incident commander is the person who runs the response when something breaks, holding the role while others investigate and fix. In a product, the role shows up wherever a team assigns ownership of an active incident: the role picker on the incident page, the on-call schedule, and the header that names who is in charge. People often search for it as the response lead.",
+  "useCases": [
+    "The role picker on an active incident page where a team names who is in charge",
+    "The on-call schedule row that shows which responder holds the incident lead role",
+    "The incident header that names the current commander during a live outage"
+  ],
+  "faqs": [
+    {
+      "q": "What does the incident commander icon stand for?",
+      "a": "It stands for the person who runs the response to an incident, the role that holds ownership while others investigate and fix the problem."
+    },
+    {
+      "q": "Where should an incident commander icon appear in an incident tool?",
+      "a": "On role pickers, on-call schedules and incident headers, anywhere a team needs to show or assign who is running the response."
+    }
+  ]
+}

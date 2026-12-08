@@ -1,0 +1,24 @@
+{
+  "slug": "time-add",
+  "sourceHash": "eee2d4b3065d263d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Time add icon for extending a deadline",
+  "description": "The Time add icon marks controls that give a task more time, such as a button that extends a deadline or books another slot.",
+  "overview": "Time add covers any action that gives a task more time: pushing a deadline back, adding minutes to a running timer, or booking another slot. In a product it appears next to the control that grants that extra time, so the action reads clearly before anyone clicks it. Searchers also reach it as clock-plus.",
+  "useCases": [
+    "The button that adds five minutes to a running countdown timer",
+    "A deadline field in a task editor with an option to extend the due date",
+    "The booking screen where someone reserves an extra slot in a schedule"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Time add icon mean?",
+      "a": "It shows a timer dial with a plus on its face, and it stands for adding time: extending a deadline, adding minutes to a timer or booking another slot."
+    },
+    {
+      "q": "When should I use the Time add icon instead of a plain plus?",
+      "a": "Use it where the action adds time rather than creating something new, such as extending a deadline or adding minutes to a timer, so the control reads as more time."
+    }
+  ]
+}

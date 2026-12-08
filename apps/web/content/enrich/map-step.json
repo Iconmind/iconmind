@@ -1,0 +1,24 @@
+{
+  "slug": "map-step",
+  "sourceHash": "ef31c1904c78f908",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Map step icon for applying to every item",
+  "description": "The map step icon stands for one operation applied to every item at once, shown wherever a workflow fans work out in parallel.",
+  "overview": "A map step is the part of a workflow that takes a list and runs the same operation on every item, spreading the work out in parallel instead of one at a time. For anyone building an automation product, it is the control that turns a single configured action into many runs. It shows up on workflow canvases and in step pickers where a user sets up a fan-out.",
+  "useCases": [
+    "The step picker in a workflow builder, where a user adds a fan-out over a list",
+    "A node on the automation canvas that marks where each item gets the same operation",
+    "The run detail view showing one parallel branch per item after a map step"
+  ],
+  "faqs": [
+    {
+      "q": "What does a map step do in a workflow?",
+      "a": "It applies the same operation to each item in a list, fanning the work out in parallel rather than running it once. People also search for it as for each, map over or apply to all."
+    },
+    {
+      "q": "When should I use the map step icon instead of a loop icon?",
+      "a": "Use it where the work fans out in parallel across items, since the icon shows the same operation applied to each item at once. A loop suggests repeating steps in sequence, which is a different shape of work."
+    }
+  ]
+}

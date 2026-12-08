@@ -1,0 +1,24 @@
+{
+  "slug": "idle-timeout",
+  "sourceHash": "e663f73230fd990b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Idle timeout icon for session inactivity",
+  "description": "Account settings use the idle timeout icon to label the rule that signs a user out after inactivity.",
+  "overview": "For anyone building a product, idle timeout is the rule that ends a session once nobody has interacted with it for a set period. It protects accounts left open on a shared or unattended device and limits how long a stale session stays valid. In an interface it turns up in security settings, admin policy screens and the warning a user sees before being signed out automatically.",
+  "useCases": [
+    "The session settings panel where an admin sets the inactivity limit before auto logout",
+    "A countdown notice shown to a user before the session closes on its own",
+    "The security section of an account page listing idle timeout alongside other session rules"
+  ],
+  "faqs": [
+    {
+      "q": "What does the idle timeout icon mean?",
+      "a": "It stands for a session that ends when nobody has touched it for a while, which is also called an inactivity timeout or auto logout."
+    },
+    {
+      "q": "Where should the idle timeout icon appear in a product?",
+      "a": "Place it wherever the rule is set or announced: account security settings, admin session policy screens, and the warning shown before a user is signed out."
+    }
+  ]
+}

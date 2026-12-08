@@ -1,0 +1,24 @@
+{
+  "slug": "gauge-metric",
+  "sourceHash": "5b899db4255991c5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Gauge metric icon for current value display",
+  "description": "A gauge metric icon marks a reading that can move up or down, used beside a current value on a dashboard or status panel.",
+  "overview": "A gauge metric represents a single reading that can move in either direction, so a product can show a current value without implying it only grows. It appears where teams watch a number change over time, such as a dashboard tile or a status panel, and the up and down chevrons tell the reader the value is not fixed.",
+  "useCases": [
+    "The summary tile of an analytics dashboard that shows a current value",
+    "A status panel row where a reading can rise or fall between checks",
+    "The header of a metric detail view that tracks a value over time"
+  ],
+  "faqs": [
+    {
+      "q": "What does the gauge metric icon mean?",
+      "a": "It stands for a value that can go either way. The axes with a chevron up over a chevron down show that the reading can rise or fall, so it suits a current value rather than a count that only grows."
+    },
+    {
+      "q": "When should I use the gauge metric icon instead of a trend arrow?",
+      "a": "Use it to label the metric itself, where a current value is shown and the direction is not yet known. A trend arrow reports one direction for a period, while this icon marks the reading that can move up or down."
+    }
+  ]
+}

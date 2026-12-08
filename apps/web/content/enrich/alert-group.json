@@ -1,0 +1,24 @@
+{
+  "slug": "alert-group",
+  "sourceHash": "8cc73c415341efdd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Alert group icon for grouped alerts",
+  "description": "Grouped alerts shown as one notification: the alert group icon marks the setting that batches alerts before they reach a person.",
+  "overview": "Grouped alerts keep a noisy system from sending a separate message for every event that fires at the same moment. Someone building a monitoring product uses this concept to decide how alerts are batched before they reach an inbox or a phone. It shows up in notification settings, alert routing rules and the summary row of an alert list.",
+  "useCases": [
+    "The notification settings screen where alerts are batched into one message",
+    "A routing rule that groups alerts by service before sending",
+    "The summary row of an alert list showing how many alerts fired together"
+  ],
+  "faqs": [
+    {
+      "q": "What does the alert group icon mean?",
+      "a": "It represents several alerts that fire together and are sent as one notification, rather than a separate message for each event."
+    },
+    {
+      "q": "Where would I use an alert group icon in an interface?",
+      "a": "In notification settings, alert routing rules or an alert list summary, anywhere the product explains how alerts are batched before they reach someone."
+    }
+  ]
+}

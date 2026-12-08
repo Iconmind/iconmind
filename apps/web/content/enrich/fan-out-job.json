@@ -1,0 +1,24 @@
+{
+  "slug": "fan-out-job",
+  "sourceHash": "2ac2ea7081c2f8fd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fan out icon for parallel pipeline jobs",
+  "description": "Use the fan out icon where a single job starts several parallel runs. It marks the split point in a pipeline diagram.",
+  "overview": "Fan out describes a step where one job ends by starting several jobs at once, so work that used to run in sequence runs side by side. In a CI/CD product it shows up in pipeline graphs, where the split point tells a reader that the following stages run in parallel. It is also useful wherever a single action has to spawn many tasks, such as a build that tests several targets at once.",
+  "useCases": [
+    "The split point in a pipeline graph where one build job starts several parallel test jobs",
+    "A job detail panel that lists the child runs spawned by a fan out step",
+    "The stage editor control that turns a single job into parallel branches"
+  ],
+  "faqs": [
+    {
+      "q": "What does the fan out icon mean in a pipeline?",
+      "a": "It marks a job whose end starts several jobs at once. The single line splitting into two shows that one run becomes many, so the following stages execute in parallel."
+    },
+    {
+      "q": "When should I use the fan out icon instead of a plain job icon?",
+      "a": "Use it at the point where one job spawns multiple jobs, not for an ordinary step. It helps readers spot where a pipeline branches into parallel work."
+    }
+  ]
+}

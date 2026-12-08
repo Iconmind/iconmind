@@ -1,0 +1,24 @@
+{
+  "slug": "toxicity-score",
+  "sourceHash": "1f7c322e1279cfb3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Toxicity score icon for moderation review",
+  "description": "A toxicity score icon labels the rating a classifier assigns to a comment, shown next to flagged text in a moderation queue.",
+  "overview": "A toxicity score is the rating a classifier assigns to a piece of text, telling a moderation system or a reviewer how harmful a comment or message is. Products show it beside flagged content, in review queues and in reports on what a community has posted, so people can decide what to hide, escalate or leave alone.",
+  "useCases": [
+    "The flagged comments list in a moderation dashboard, next to each rating",
+    "A review panel where a moderator reads a reported message and its score",
+    "The summary row of a trust and safety report on harmful content"
+  ],
+  "faqs": [
+    {
+      "q": "What does a toxicity score measure?",
+      "a": "It rates how harmful a piece of text is, as judged by a classifier such as a toxicity classifier or the Perspective API, so a moderation system can rank comments and reviewers can act on the worst first."
+    },
+    {
+      "q": "Where should the toxicity score icon appear in an interface?",
+      "a": "Next to the rating itself: in a moderation queue, on a reported comment, or in a trust and safety report, so readers can tell the number is a harmful content score and not another metric."
+    }
+  ]
+}

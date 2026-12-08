@@ -1,0 +1,24 @@
+{
+  "slug": "long-running-operation",
+  "sourceHash": "154b5bcd93bd0f55",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Long-running operation icon for async jobs",
+  "description": "The long-running operation icon marks work that returns a job instead of a result, used where an API answers with 202 accepted.",
+  "overview": "Some API calls do not return the result in the response. They hand back an operation id and a 202 accepted status, and the client checks again until the work finishes. The long-running operation icon labels that state in a console, a job list or a status panel, so a pending async job reads differently from one that has already completed.",
+  "useCases": [
+    "The 202 accepted response shown in an API request log",
+    "A job list row where an async job is still marked as pending",
+    "The status panel of an operation id being polled for its result"
+  ],
+  "faqs": [
+    {
+      "q": "What does a long-running operation mean in an API?",
+      "a": "It is work the server starts but does not finish during the request. The response returns an operation id and a 202 accepted status, and the client checks that id later for the result."
+    },
+    {
+      "q": "When should the long-running operation icon appear?",
+      "a": "Use it wherever a job is still pending: beside an operation id, on a job list row or in a status panel, so the async state is clear before the result arrives."
+    }
+  ]
+}

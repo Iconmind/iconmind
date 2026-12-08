@@ -1,0 +1,24 @@
+{
+  "slug": "data-tag",
+  "sourceHash": "1ccf9e3138bc6601",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data tag icon for column classification labels",
+  "description": "A data tag icon marks a label attached to a column or table that classifies what it holds, used in catalog and schema views.",
+  "overview": "A data tag is the label a catalog attaches to a column or table to record what it holds, such as a classification or a mark like PII. Teams building a data catalog, a schema browser or a lineage view use it to show at a glance how a field has been annotated, so reviewers and analysts can see the classification without opening the full record.",
+  "useCases": [
+    "The column detail panel in a data catalog, next to the classification field",
+    "A schema browser row that shows which tables carry a PII tag",
+    "The review step where an owner annotates a new table with metadata"
+  ],
+  "faqs": [
+    {
+      "q": "What does a data tag icon represent?",
+      "a": "It represents a label on a column or a table that classifies what the column or table holds, such as a PII tag or another classification recorded in a catalog."
+    },
+    {
+      "q": "Where should a data tag icon appear in a catalog interface?",
+      "a": "Next to the column or table it labels, in schema browsers, column detail panels and review screens where someone annotates a field with metadata."
+    }
+  ]
+}

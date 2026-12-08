@@ -1,0 +1,24 @@
+{
+  "slug": "contamination-check",
+  "sourceHash": "68151c62db708f55",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Contamination check icon for test set leakage",
+  "description": "The contamination check icon flags test data found inside a training set. It belongs on benchmark review and dataset audit screens.",
+  "overview": "For anyone training or evaluating a model, contamination means test data has leaked into the training set, so a benchmark score no longer reflects real performance. The contamination check icon marks the screen or step where that comparison happens and where a flagged overlap is reported. It also fits dataset audit logs and benchmark setup pages, where teams record that leakage was checked before results were published.",
+  "useCases": [
+    "The dataset audit screen that compares a benchmark's test split against training data",
+    "A warning row in a benchmark results table when overlap is detected",
+    "The pre-release checklist step confirming leakage was checked before scores are shared"
+  ],
+  "faqs": [
+    {
+      "q": "What does the contamination check icon mean?",
+      "a": "It represents a check for test data that has leaked into a training set, shown as a flask with a drop that should not be there. It marks where that overlap is found and reported."
+    },
+    {
+      "q": "When should a contamination check appear in a benchmark workflow?",
+      "a": "Before benchmark scores are trusted or published, on the screen or step that compares the test set against training data and reports any overlap found."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "folder-check",
+  "sourceHash": "3904f37342af46a9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder check icon for verified folders",
+  "description": "The folder check icon marks a folder that is synced, verified or done, shown beside directory names in file lists.",
+  "overview": "A folder check tells someone at a glance that a directory needs no further attention: its contents are synced, backed up or verified. In a product it sits beside folder names in file lists, sync panels and backup summaries, so people can scan a long list and spot which folders are complete. It is also searched as backed up, which is the state it most often reports after a sync or backup run finishes.",
+  "useCases": [
+    "The folder list in a desktop sync client, marking directories that finished uploading",
+    "A backup summary screen showing which folders were copied in the last run",
+    "The status column of a file manager after a verification scan completes"
+  ],
+  "faqs": [
+    {
+      "q": "What does a folder check icon mean?",
+      "a": "It marks a folder that is in order: synced, verified or done. The check signals that the directory needs no further action, as opposed to a folder still uploading or waiting to be verified."
+    },
+    {
+      "q": "When should I show a folder check instead of a plain folder icon?",
+      "a": "Use the check once a folder's state is confirmed, for example after a sync or backup completes or a verification scan passes. A plain folder icon suits a directory whose status is unknown or still pending."
+    }
+  ]
+}

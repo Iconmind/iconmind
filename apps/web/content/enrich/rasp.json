@@ -1,0 +1,24 @@
+{
+  "slug": "rasp",
+  "sourceHash": "bc391c8ab2e40755",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "RASP icon for in-app protection",
+  "description": "The RASP icon stands for protection built into a running application, used where security settings and threat status are shown.",
+  "overview": "RASP means protection that runs inside the application itself rather than sitting in front of it. For a product team, the concept covers the settings, status and alerts that show whether that protection is active while the app runs. It appears in security dashboards, admin settings and incident views.",
+  "useCases": [
+    "The protection status row of an application security dashboard",
+    "A toggle in admin settings that turns runtime defence on or off",
+    "An alert badge on an incident view when in-app protection blocks a request"
+  ],
+  "faqs": [
+    {
+      "q": "What does RASP stand for?",
+      "a": "Runtime application self-protection. It is protection that runs inside the application itself while it is running, rather than as a separate layer in front of it."
+    },
+    {
+      "q": "When should the RASP icon be used in an interface?",
+      "a": "Use it wherever runtime defence is shown or controlled: a security status panel, an admin toggle for in-app protection, or an alert that reports a blocked request."
+    }
+  ]
+}

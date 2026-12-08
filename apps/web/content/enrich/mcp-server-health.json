@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-server-health",
+  "sourceHash": "64241fd1f36fb535",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Server health icon for health check status",
+  "description": "The Server health icon stands for whether a machine is alive and answering, and it appears on status pages and monitoring dashboards.",
+  "overview": "For anyone running a service, server health is the question of whether a machine is alive and answering requests. The icon gives that state a single mark you can place next to a host name, a status row or a check result. It fits monitoring dashboards, status pages and admin panels where someone needs to read liveness at a glance.",
+  "useCases": [
+    "The host status column of a monitoring dashboard",
+    "A status page row showing whether each server is answering",
+    "The liveness probe result on an admin panel for a single machine"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Server health icon mean?",
+      "a": "It stands for whether a server is alive and answering. The rack with a heart in it marks a health check or liveness state rather than the server itself."
+    },
+    {
+      "q": "When should I use the Server health icon instead of a plain server icon?",
+      "a": "Use it where the point is the state of the machine, such as a health check result or a status row, and a plain server icon where you only mean the hardware or host."
+    }
+  ]
+}

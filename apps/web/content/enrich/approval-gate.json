@@ -1,0 +1,24 @@
+{
+  "slug": "approval-gate",
+  "sourceHash": "0de150cb56f94b4b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Approval gate icon for agent sign-off",
+  "description": "Approval gate icon shows an agent paused at a closed door until a human approves. Use it to label review steps and sign-off screens.",
+  "overview": "An approval gate is the checkpoint where an agent stops and waits for a person to sign off before it continues. Product teams use it to make that pause visible, so reviewers know work is held and agents know what is blocking them. It appears wherever a human decision sits between one automated step and the next.",
+  "useCases": [
+    "The pending review state on an agent activity feed, shown while a person decides",
+    "A sign-off button on the checkpoint screen where a run is held until approved",
+    "The blocked badge on a task list when an agent is waiting for human approval"
+  ],
+  "faqs": [
+    {
+      "q": "What does an approval gate mean in an agent workflow?",
+      "a": "It marks a checkpoint where the agent stops and waits for a human to approve before it continues. The gate stays closed until that person signs off."
+    },
+    {
+      "q": "When should a team add an approval gate to an agent?",
+      "a": "Add one wherever an automated step should not proceed without a person checking it first, such as before a run moves past a review point."
+    }
+  ]
+}

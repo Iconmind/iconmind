@@ -1,0 +1,24 @@
+{
+  "slug": "synthetic-row",
+  "sourceHash": "564db0cdbcdaeaf9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Synthetic row icon for generated records",
+  "description": "The synthetic row icon stands for a generated record that fills a gap. It marks fake sample rows in data quality tables.",
+  "overview": "A synthetic row is a record that nobody collected: it is generated to fill a gap in a dataset. For anyone building data tooling, the concept matters because such rows must be visible and distinguishable from collected records. The icon shows up in table views, data quality reports and previews of generated sample data.",
+  "useCases": [
+    "The row preview of a generated sample dataset, marking records that were not collected",
+    "A data quality report that lists gaps filled by generated rows",
+    "A table filter that shows only synthetic rows alongside collected records"
+  ],
+  "faqs": [
+    {
+      "q": "What does the synthetic row icon mean?",
+      "a": "It stands for a record nobody collected, generated to fill a gap. The dotted drawing marks it as a fake sample rather than a collected row."
+    },
+    {
+      "q": "Where should a synthetic row marker appear in a data tool?",
+      "a": "Wherever generated records could be mistaken for collected ones: in table previews, data quality reports and gap-filling summaries, so people can tell the two apart."
+    }
+  ]
+}

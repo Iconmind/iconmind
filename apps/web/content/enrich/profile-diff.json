@@ -1,0 +1,24 @@
+{
+  "slug": "profile-diff",
+  "sourceHash": "d8c5066047a36bce",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Profile diff icon for comparing profiles",
+  "description": "Comparing two profiles to spot what changed is what the Profile diff icon stands for. It labels diff views in profiling tools.",
+  "overview": "A profile diff puts two captured profiles next to each other so a team can see what got slower or faster between builds. In a profiling or observability tool it labels the view that compares a baseline against a new run, which is where regressions surface before they reach production.",
+  "useCases": [
+    "The compare view that lines up a baseline profile against the latest run",
+    "A regression alert in a build pipeline that links to the profile diff",
+    "The diff tab in a profiling dashboard after a new deploy"
+  ],
+  "faqs": [
+    {
+      "q": "What does a profile diff show?",
+      "a": "It compares two profiles, such as a baseline and a new run, so you can see what changed between them, including where performance regressed."
+    },
+    {
+      "q": "When should I use the Profile diff icon in an interface?",
+      "a": "Use it wherever a screen compares two profiles: a diff tab, a compare view, or a regression alert that opens the comparison."
+    }
+  ]
+}

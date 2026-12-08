@@ -1,0 +1,24 @@
+{
+  "slug": "transit-gateway",
+  "sourceHash": "7715be40041864b7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Transit gateway icon for network hub routing",
+  "description": "Routing diagrams use the transit gateway icon to stand for one hub joining every network. It appears in cloud topology views.",
+  "overview": "A transit gateway is the single point where traffic from every connected network is routed, so a product that manages cloud networking needs a clear mark for it. The icon shows up in topology diagrams, routing configuration screens and connection lists, where it labels the hub that the spokes attach to. People also search for it as hub and spoke when they describe the same arrangement.",
+  "useCases": [
+    "The hub node at the centre of a cloud network topology diagram",
+    "A routing table row that lists the transit gateway as the next hop",
+    "The attachment list on a cloud networking console showing spoke connections"
+  ],
+  "faqs": [
+    {
+      "q": "What does the transit gateway icon represent?",
+      "a": "It stands for a transit gateway, the one hub that every network's traffic is routed through, so it marks the central node in a hub and spoke layout."
+    },
+    {
+      "q": "Where should the transit gateway icon appear in a network diagram?",
+      "a": "Place it at the centre of the topology, with the connected networks around it, and reuse it in routing tables or attachment lists that name the same hub."
+    }
+  ]
+}

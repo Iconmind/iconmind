@@ -1,0 +1,24 @@
+{
+  "slug": "claim-payout",
+  "sourceHash": "1f5705c77cab3ddd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Claim payout icon for settlement records",
+  "description": "Claim payout icon: it stands for the payment made after a claim is settled, shown on claim detail pages and payout queues.",
+  "overview": "A claim payout is the money an insurer releases after a claim is approved, so the concept covers both the decision and the payment that follows it. In a product it appears wherever a claim moves from review to settlement: claim detail pages, payout queues and payment history. Teams building insurance tools also file it under claim settlement when they label the step that closes a claim.",
+  "useCases": [
+    "The payout amount field on an approved claim record",
+    "A settlement history table listing payments made against claims",
+    "The payment status badge on a claim awaiting release"
+  ],
+  "faqs": [
+    {
+      "q": "What does a claim payout mean on an insurance claim?",
+      "a": "It is the money the insurer pays out once a claim is approved. The icon shows the umbrella with an arrow leaving its canopy, standing for the amount released to settle the claim."
+    },
+    {
+      "q": "Where should the claim payout icon appear in a claims system?",
+      "a": "Put it next to the payout amount on a claim record, on settlement history rows and on the status of a claim that is being paid, so the payment step is distinct from review and approval."
+    }
+  ]
+}

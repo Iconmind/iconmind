@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-tool-result",
+  "sourceHash": "d0e04ccfd87346af",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP tool result icon for returned output",
+  "description": "A tool response has to be readable once the call finishes. The MCP tool result icon marks that returned output in a run view or log.",
+  "overview": "When an agent calls a tool, something comes back: the result. This icon marks that returned output wherever a product shows a tool call and its response, so people can tell the result apart from the request. It appears in run logs, response panels and debugging views.",
+  "useCases": [
+    "The response panel of a tool call inspector, next to the returned output",
+    "A run log entry showing what a tool call sent back",
+    "The result section of an agent trace, separated from the request"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP tool result icon represent?",
+      "a": "It represents the output returned from a tool call: the content that comes back once the tool has run, as distinct from the request that was sent."
+    },
+    {
+      "q": "Is a tool result the same as a response?",
+      "a": "Yes. Response, content, returned and output all describe the same thing here: what a tool call hands back to the caller after it runs."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "operation-poll",
+  "sourceHash": "e9c7a3f1d8e37e85",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Operation polling icon for status check loops",
+  "description": "Operation polling icon stands for asking a server again on a timer until long running work reports done, used on job status screens.",
+  "overview": "Polling is how a client keeps asking an API whether a long running job has finished, waiting on a timer between each request. The operation polling concept covers that loop: send the status check, wait, ask again, and stop once the work reports done. It appears wherever a product shows progress on a background task, such as a build, an export or a queued request.",
+  "useCases": [
+    "The status check loop on a background job progress screen",
+    "A build queue row that refreshes on a timer until the run finishes",
+    "The waiting state shown after an export request is submitted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the operation polling icon mean?",
+      "a": "It stands for a repeated status check: the client asks the server again on a timer until the work reports done, rather than holding one request open."
+    },
+    {
+      "q": "When should a status check use polling instead of a single request?",
+      "a": "Use it when the work takes longer than a normal request can wait, so the interface shows a waiting state and asks again on a timer until the job reports done."
+    }
+  ]
+}

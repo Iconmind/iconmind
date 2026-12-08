@@ -1,0 +1,24 @@
+{
+  "slug": "dashboard-panel",
+  "sourceHash": "68275dfec307c95f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dashboard panel icon for metric tiles",
+  "description": "The dashboard panel icon stands for one tile on an analytics screen, where a single chart sits alongside other metric panels.",
+  "overview": "A dashboard panel is the unit that analytics screens use to hold one chart, so a page of metrics reads as a set of separate tiles rather than one dense view. Product teams reach for it when they lay out a home screen of key numbers or let people arrange which panels appear. Searchers also know it as a widget or a chart tile.",
+  "useCases": [
+    "The tile picker in a dashboard builder, where users choose which panels to add",
+    "A metrics home screen showing one chart per panel in a grid",
+    "The empty state of a dashboard before any chart tile has been added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dashboard panel icon mean?",
+      "a": "It stands for one tile on a dashboard, a single chart shown as its own panel among other metric panels."
+    },
+    {
+      "q": "When should I use a dashboard panel icon instead of a chart icon?",
+      "a": "Use it when the subject is the tile itself, such as adding, arranging or removing panels, and a chart icon when the subject is the data being plotted."
+    }
+  ]
+}

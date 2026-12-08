@@ -1,0 +1,24 @@
+{
+  "slug": "thermometer",
+  "sourceHash": "f4865750c534dfaa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Thermometer icon for temperature and degrees",
+  "description": "A thermometer icon stands for temperature and degrees, used wherever a screen reports how warm or cold a place or a reading is.",
+  "overview": "Temperature is a reading people check quickly, so a product needs a mark that says degrees before the number is read. The thermometer shows up beside current conditions, sensor values and any setting measured in degrees. Developers also search for it as how warm a location is when they build a weather view.",
+  "useCases": [
+    "The current conditions block of a weather screen, next to the degrees value",
+    "A sensor status row on a monitoring dashboard that reports temperature",
+    "The temperature field in a daily forecast list for a saved location"
+  ],
+  "faqs": [
+    {
+      "q": "What does the thermometer icon mean?",
+      "a": "It stands for temperature and degrees. The tube with its bulb and the column halfway up reads as a temperature value, so the icon labels a reading rather than a setting on its own."
+    },
+    {
+      "q": "Where should a thermometer icon go in a weather interface?",
+      "a": "Place it beside the degrees value it labels, such as the current conditions block or a forecast row, so the number is read as a temperature without a separate caption."
+    }
+  ]
+}

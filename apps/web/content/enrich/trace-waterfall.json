@@ -1,0 +1,24 @@
+{
+  "slug": "trace-waterfall",
+  "sourceHash": "14f51e9c35715eca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Trace waterfall icon for span timelines",
+  "description": "The trace waterfall icon represents one trace's spans laid out in time. It labels a waterfall view in an observability tool.",
+  "overview": "A trace waterfall turns one request into a row of spans, each bar showing when that step started and how long it ran. Teams read it to find the slow step in a request and see which service or call held things up. It appears as a view toggle or tab in tracing and observability tools, next to the raw span list.",
+  "useCases": [
+    "The waterfall view tab on a single trace detail page",
+    "A span timeline panel that expands each step of a request",
+    "The view switch between a trace waterfall and a flat span list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the trace waterfall icon represent?",
+      "a": "It stands for the spans of one trace laid out in time, the waterfall view where each step of a request appears as a bar showing when it started and how long it ran."
+    },
+    {
+      "q": "Where does a trace waterfall view appear in a tool?",
+      "a": "It usually sits on the detail page for a single trace, often as a tab or toggle beside the flat span list, and shows the request's steps in the order they ran."
+    }
+  ]
+}

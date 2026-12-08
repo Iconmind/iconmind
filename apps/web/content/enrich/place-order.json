@@ -1,0 +1,24 @@
+{
+  "slug": "place-order",
+  "sourceHash": "76a0982369009aa9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Place order icon for submit order buttons",
+  "description": "On a checkout screen, the Place order icon labels the control that submits the cart and confirms the purchase.",
+  "overview": "Place order covers the moment a customer stops reviewing a cart and commits to buying. In a product it marks the last action of checkout, the control that sends the order to the shop. Teams also use it wherever a saved cart becomes a real purchase, such as a confirm purchase step after payment details are entered.",
+  "useCases": [
+    "The final submit button at the bottom of a checkout page, after payment details are entered",
+    "A confirm purchase dialog that appears when a shopper returns to an abandoned cart",
+    "The order review step in a mobile checkout, where the cart total is shown before sending"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Place order icon mean?",
+      "a": "It shows a storefront with an arrow going in, standing for the order being handed to the shop. In an interface it marks the action that submits a cart as a confirmed purchase."
+    },
+    {
+      "q": "Where should the Place order icon go in a checkout flow?",
+      "a": "On the control that ends the flow, such as the final submit button or a confirm purchase dialog. It should sit with the action that sends the order, not with earlier steps like cart review."
+    }
+  ]
+}

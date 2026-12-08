@@ -1,0 +1,24 @@
+{
+  "slug": "agent-sandbox",
+  "sourceHash": "621ec94a094025f3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent sandbox icon for isolated code execution",
+  "description": "An isolated place where an agent runs without touching anything real: the agent sandbox icon marks run and test screens.",
+  "overview": "An agent sandbox is a contained space where an agent can run code or take actions without reaching anything real. For a product team it signals a boundary: what happens inside stays inside, so a run can be tried before it touches live data. It appears wherever runs are started, watched or reviewed, and in settings that describe how restricted an execution is.",
+  "useCases": [
+    "The run panel of an agent testing tool, marking a session that stays isolated from live data",
+    "A settings screen that sets how restricted an agent's execution environment is",
+    "The status badge on a task list showing which agent runs are contained"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent sandbox icon mean?",
+      "a": "It marks an isolated place where an agent can run without touching anything real. Use it wherever a run is contained, such as a test session or a restricted execution environment."
+    },
+    {
+      "q": "When should I use the agent sandbox icon instead of a general run icon?",
+      "a": "Use it when the point is the boundary around the run, not the run itself: a contained test session, a restricted environment, or a status showing that an agent's actions stay isolated."
+    }
+  ]
+}

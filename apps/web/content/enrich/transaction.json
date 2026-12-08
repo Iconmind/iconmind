@@ -1,0 +1,24 @@
+{
+  "slug": "transaction",
+  "sourceHash": "d0746940a26161ee",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Transaction icon for all or nothing work",
+  "description": "Commit or roll back a whole unit of work: the transaction icon marks all or nothing steps in data tools.",
+  "overview": "For anyone building data tools, a transaction is a unit of work that either all lands or none of it does, so a failure leaves nothing half applied. The icon shows up wherever a user starts, commits or rolls back such a unit, from database consoles to pipeline editors. Developers also search for it as txn or under the acid guarantees that describe these units.",
+  "useCases": [
+    "The commit and rollback buttons in a database query console",
+    "A pipeline step that wraps several writes into one atomic unit",
+    "The status badge on a job that reports committed or rolled back"
+  ],
+  "faqs": [
+    {
+      "q": "What does the transaction icon mean?",
+      "a": "It represents a unit of work that either all lands or none of it does: the whole unit commits together or rolls back entirely, leaving no partial result."
+    },
+    {
+      "q": "When should I use the transaction icon in an interface?",
+      "a": "Use it anywhere a user begins, commits or rolls back a unit of work, such as a query console, a pipeline step or a job status badge."
+    }
+  ]
+}

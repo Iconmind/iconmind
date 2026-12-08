@@ -1,0 +1,24 @@
+{
+  "slug": "attach",
+  "sourceHash": "ab1a8e3d7fa4ff60",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Attach icon for adding files to a message",
+  "description": "On a compose window, the attach icon stands for clipping a file to the message so it travels along with it.",
+  "overview": "Attach covers the moment a file is joined to a message so the two travel together. In a product it shows up wherever someone writes a message and needs to include a document, image or other file before sending. People also search for it as a paperclip, and that is the shape the control usually takes in a compose toolbar.",
+  "useCases": [
+    "The paperclip button in the toolbar of a message compose window",
+    "A reply box where the sender adds a document before answering",
+    "The attachment row under a draft that lists files ready to send"
+  ],
+  "faqs": [
+    {
+      "q": "What does the attach icon mean?",
+      "a": "It stands for clipping a file to a message so the file travels along with it. The control it labels opens a file picker or adds the chosen file to the message being written."
+    },
+    {
+      "q": "Where does an attach icon usually appear?",
+      "a": "Most often in the toolbar of a compose window or reply box, next to the send control. It can also sit in a chat input bar or above a draft that already holds files."
+    }
+  ]
+}

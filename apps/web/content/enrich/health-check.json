@@ -1,0 +1,24 @@
+{
+  "slug": "health-check",
+  "sourceHash": "53bd51196e5341f9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Health check icon for liveness and uptime",
+  "description": "Health check icon: the probe that asks whether a service is still alive and answering, used on uptime and status views.",
+  "overview": "A health check is the probe a system runs to confirm a service is still alive and answering. For anyone building or running a product, it is the signal behind uptime figures, restart rules and status pages. Teams also search for it as a liveness or readiness check when wiring up a deployment.",
+  "useCases": [
+    "The liveness column of a service status dashboard",
+    "A probe configuration row in a deployment settings panel",
+    "The uptime summary on an incident response screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a health check icon mean?",
+      "a": "It represents the probe that asks whether a service is still alive and answering, so it usually appears next to status, uptime or probe configuration in an observability interface."
+    },
+    {
+      "q": "Is a health check the same as a heartbeat or ping?",
+      "a": "People search for it as heartbeat, liveness, readiness, ping or probe. Each names a check that confirms a service is still responding, and the icon covers that same idea of a live signal."
+    }
+  ]
+}

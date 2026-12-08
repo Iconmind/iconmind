@@ -1,0 +1,24 @@
+{
+  "slug": "mock-server",
+  "sourceHash": "8bcc3a4bae5b2c3a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mock icon for test doubles and expectations",
+  "description": "Test code uses a mock icon to label a stand-in that expects particular calls. It shows up in test editors and mock server panels.",
+  "overview": "A mock lets a test replace a real dependency with a stand-in that expects to be called a certain way and records what it receives. For a team building a product, it is how callers get verified without touching a live service. It shows up in test editors, mock server configuration and the results that list unmet expectations.",
+  "useCases": [
+    "The mock server setup panel where a team defines the responses a test run will return",
+    "A failing test result that lists the calls a mock expected but never received",
+    "The test editor line where a mock is configured to verify calls before the test ends"
+  ],
+  "faqs": [
+    {
+      "q": "What does a mock icon mean in a test suite?",
+      "a": "It marks a stand-in object that expects to be called in a particular way and records the calls it receives, so the test can verify them afterwards."
+    },
+    {
+      "q": "How is a mock different from a stub?",
+      "a": "A mock sets expectations and checks that the calls happened, while a stub only returns canned answers. The icon points to the checking side of that work."
+    }
+  ]
+}

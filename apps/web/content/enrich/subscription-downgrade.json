@@ -1,0 +1,24 @@
+{
+  "slug": "subscription-downgrade",
+  "sourceHash": "dda3ecd8e2ccb4f6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Downgrade subscription icon for plan changes",
+  "description": "Moving an account to a smaller plan is what the downgrade subscription icon stands for, shown on billing pages and plan settings.",
+  "overview": "Downgrade subscription covers the moment a customer moves from a larger plan to a smaller one, usually to cut cost or match actual usage. In a product it appears next to plan controls in billing settings, in confirmation dialogs before the change takes effect, and in account menus where the current tier is displayed. People also reach for it when they search for how to move down a tier or switch to a lower plan.",
+  "useCases": [
+    "The plan selector in account billing settings, beside the option to move to a lower tier",
+    "A confirmation dialog that appears before a downgrade takes effect at the next renewal",
+    "The usage summary panel that suggests a smaller plan when consumption drops"
+  ],
+  "faqs": [
+    {
+      "q": "What does the downgrade subscription icon mean?",
+      "a": "It represents moving a subscription to a smaller plan, shown as a ticket with two chevrons dropping. Use it wherever a customer can lower their current tier."
+    },
+    {
+      "q": "Where should a downgrade icon appear in a billing interface?",
+      "a": "Place it on plan comparison tables, in the account menu that shows the current tier, and in the confirmation step before the change is applied, so the action is clear before it happens."
+    }
+  ]
+}

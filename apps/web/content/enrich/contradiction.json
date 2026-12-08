@@ -1,0 +1,24 @@
+{
+  "slug": "contradiction",
+  "sourceHash": "2183e5f8f254c84a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Contradiction icon for conflicting statements",
+  "description": "Where a review screen flags claims that cannot both be true, the contradiction icon marks the conflict.",
+  "overview": "A contradiction is a pair of statements that cannot both hold at once, so a product that checks claims has to surface the clash rather than pick a side. In an inference or review workflow, the contradiction icon marks the spot where two sources disagree and a person has to resolve it. Teams building contradiction detection often search for it as inconsistent claims.",
+  "useCases": [
+    "The conflicting claims warning on an AI answer review screen",
+    "A side-by-side source comparison where two passages disagree",
+    "The flag on a fact-checking queue item that needs a human decision"
+  ],
+  "faqs": [
+    {
+      "q": "What does the contradiction icon mean?",
+      "a": "It marks two statements that cannot both be true. The icon flags the conflict itself, so a reader sees that the claims clash before deciding which one to keep."
+    },
+    {
+      "q": "When should a contradiction icon appear in an interface?",
+      "a": "Put it where two claims are shown together and disagree, such as a review screen or a comparison of sources. It signals the clash to the person who has to resolve it."
+    }
+  ]
+}

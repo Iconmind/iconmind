@@ -1,0 +1,24 @@
+{
+  "slug": "inbox-pattern",
+  "sourceHash": "32d8499688478573",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Inbox icon for reliable message receipt",
+  "description": "The inbox icon marks the step where incoming messages land before processing, used in integration and automation screens.",
+  "overview": "In automation and integration work, the inbox is where every incoming message lands before it counts. It gives a product a single place to hold deliveries until they are processed, so nothing is lost between arrival and handling. Teams building reliable receipt often call this the inbox pattern, and the icon marks that stage in a flow or settings screen.",
+  "useCases": [
+    "The message intake step of an integration flow builder",
+    "A queue settings panel showing where deliveries are held",
+    "The consumer status row in an automation dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the inbox pattern mean in an integration?",
+      "a": "It is the stage where incoming messages are held before processing, so a consumer can handle each one once and keep reliable receipt."
+    },
+    {
+      "q": "When should I use the inbox icon instead of a mail icon?",
+      "a": "Use it when the screen is about receiving and holding messages in a flow, such as an intake step or queue, rather than about reading mail."
+    }
+  ]
+}

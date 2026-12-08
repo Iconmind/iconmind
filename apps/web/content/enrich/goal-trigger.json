@@ -1,0 +1,24 @@
+{
+  "slug": "goal-trigger",
+  "sourceHash": "cfa0fa7388bf28cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Goal trigger icon for goal reached events",
+  "description": "A goal trigger icon stands for the action fired when a goal is hit, shown in analytics dashboards and event lists.",
+  "overview": "A goal trigger is the event that fires when a tracked goal is reached, so the product can respond at the moment of the hit. Teams building analytics or metric features use it to label the point where a goal reached event starts a downstream action. It appears wherever those events are configured or reviewed, such as a conversion event list or a goal settings screen.",
+  "useCases": [
+    "The event list in an analytics dashboard where a goal reached event is logged",
+    "The trigger settings panel where an action is attached to a goal",
+    "A conversion event row in a metrics report showing a hit goal"
+  ],
+  "faqs": [
+    {
+      "q": "What does a goal trigger represent?",
+      "a": "It represents the action that fires when a tracked goal is hit. The trophy stands for the goal, and the bolt stands for the event that is triggered at the moment the goal is reached."
+    },
+    {
+      "q": "Where should a goal trigger icon appear in a product?",
+      "a": "Use it wherever goal reached events are set up or reviewed: trigger settings panels, conversion event lists and metric reports that show a goal being hit and the action it fires."
+    }
+  ]
+}

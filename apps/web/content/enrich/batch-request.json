@@ -1,0 +1,24 @@
+{
+  "slug": "batch-request",
+  "sourceHash": "749fc3d78895a25d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Batch request icon for grouped API calls",
+  "description": "Batch request icon: a single call that carries many requests together, used where an API client groups calls into one round trip.",
+  "overview": "A batch request lets a client send several calls in one round trip instead of one at a time. For teams building API tools, the concept covers the control that groups calls, the state while the bundle is in flight, and the result that comes back for each call. It appears wherever developers manage traffic to an endpoint.",
+  "useCases": [
+    "The send control in an API client that groups selected calls into one request",
+    "A job queue row showing several calls bundled for a single dispatch",
+    "The result panel that lists each call returned from one batch request"
+  ],
+  "faqs": [
+    {
+      "q": "What does a batch request mean in an API?",
+      "a": "It means several calls are sent together as a single request, so the client makes one round trip instead of one per call. The icon marks the control or state for that grouping."
+    },
+    {
+      "q": "When should an interface show the batch request icon?",
+      "a": "Wherever a user selects several calls and sends them as one, or where a queue shows bundled calls waiting to go out. It also fits the panel that reports results for each call in the bundle."
+    }
+  ]
+}

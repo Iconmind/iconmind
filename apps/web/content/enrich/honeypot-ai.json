@@ -1,0 +1,24 @@
+{
+  "slug": "honeypot-ai",
+  "sourceHash": "40eddc0783db2550",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Honeypot icon for decoy systems and traps",
+  "description": "Security tooling uses the honeypot icon to mark a decoy system that lures and traps an attacker, shown on trap and decoy entries.",
+  "overview": "A honeypot is a decoy system placed where an attacker will find it, so the intrusion is drawn in and recorded rather than left unseen. For a product team, the concept covers the decoy itself and the trap it sets, which makes it useful wherever those assets are listed or reviewed. The icon appears in security consoles next to decoy system entries, trap alerts and the rules that keep a lure in place.",
+  "useCases": [
+    "The decoy systems list in a security console, marking each honeypot asset",
+    "A trap alert row that flags activity against a lure host",
+    "The rule editor where a decoy system is given its bait settings"
+  ],
+  "faqs": [
+    {
+      "q": "What does a honeypot icon mean in a security tool?",
+      "a": "It marks a decoy system, a lure set out to draw in an attacker and trap the activity. In a console it labels the decoy assets and the trap alerts tied to them."
+    },
+    {
+      "q": "When should a decoy system be shown with this icon?",
+      "a": "Use it wherever a lure host or trap is listed or reviewed, such as a decoy systems inventory or an alert raised against a honeypot, so the decoy reads apart from real hosts."
+    }
+  ]
+}

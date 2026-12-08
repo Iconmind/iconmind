@@ -1,0 +1,24 @@
+{
+  "slug": "text-to-video",
+  "sourceHash": "cee775affb967180",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Text to video icon for prompt to video",
+  "description": "The text to video icon represents turning a written prompt into a video clip, and it marks the generate action in an AI media tool.",
+  "overview": "Text to video covers the step where a written prompt becomes a video clip, which is the core action in any tool that generates media from language. It appears wherever someone writes a prompt, starts a render and then checks the result, so the same symbol can label the input, the action and the output. People also search for it as prompt to video.",
+  "useCases": [
+    "The prompt field on a video generation screen, where the written description is entered",
+    "A generate button that starts a render from the current prompt",
+    "The empty state of a clip library before the first generated video is saved"
+  ],
+  "faqs": [
+    {
+      "q": "What does the text to video icon mean?",
+      "a": "It stands for text-to-video generation: a written prompt is turned into a video clip, shown as lines of text pointing at a strip of film."
+    },
+    {
+      "q": "Where does a text to video icon belong in an interface?",
+      "a": "Next to the prompt input, on the button that starts a render, or on the empty state of a clip library, so users see where a prompt becomes a video."
+    }
+  ]
+}

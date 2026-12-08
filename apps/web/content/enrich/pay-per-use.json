@@ -1,0 +1,24 @@
+{
+  "slug": "pay-per-use",
+  "sourceHash": "87f721ae4198ee52",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pay per use icon for usage-based billing",
+  "description": "A pay per use icon marks screens where cost tracks each request, from a usage-based billing summary to a metered pricing table.",
+  "overview": "Pay per use means the customer is charged for what they actually consume, so the bill follows the number of requests rather than a flat fee. For a product team, that shows up wherever cost has to be explained next to activity: a usage dashboard, a billing breakdown, or the pricing page that sets expectations before signup. The concept is also searched as usage-based billing, which is the same idea described from the invoice side.",
+  "useCases": [
+    "The usage summary panel of a cloud billing dashboard, next to the current request count",
+    "A metered pricing table row that lists the charge for each request",
+    "The cost estimate step of a checkout flow for an API plan"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pay per use icon mean?",
+      "a": "It stands for billing by the request: a coin with a lightning bolt beside it, marking places where cost is tied to usage rather than a flat fee."
+    },
+    {
+      "q": "Where should a pay per use icon appear in a billing interface?",
+      "a": "Anywhere the charge follows consumption: a usage summary, a metered pricing table, or a cost estimate shown before a customer commits to a plan."
+    }
+  ]
+}

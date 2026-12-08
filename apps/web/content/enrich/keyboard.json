@@ -1,0 +1,24 @@
+{
+  "slug": "keyboard",
+  "sourceHash": "22ae2b4b9bfd3f85",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Keyboard icon for text input and shortcuts",
+  "description": "The keyboard icon marks text input fields and shortcut hints, so people know where to type or which keys to press.",
+  "overview": "A keyboard icon tells people that a control accepts typed text or that a shortcut involves the keys. It shows up next to input fields, in shortcut menus and in help panels that list hotkeys. Designers and developers reach for it when a label alone would not make the input method clear.",
+  "useCases": [
+    "The text field on a search bar that opens when a user starts typing",
+    "A shortcut hint beside a command in an app menu",
+    "The hotkey list in a settings panel for keyboard navigation"
+  ],
+  "faqs": [
+    {
+      "q": "What does a keyboard icon mean in an interface?",
+      "a": "It signals typed text input or a keyboard shortcut. Placed beside a field, it shows where to type; placed beside a command, it points to the keys that trigger it."
+    },
+    {
+      "q": "When should I use a keyboard icon instead of a text label?",
+      "a": "Use it where space is tight or the meaning is obvious, such as a shortcut hint or a compact input control. Keep a text label where the input method is not clear."
+    }
+  ]
+}

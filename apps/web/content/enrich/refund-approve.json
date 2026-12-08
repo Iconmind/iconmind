@@ -1,0 +1,24 @@
+{
+  "slug": "refund-approve",
+  "sourceHash": "bc8d8bd6235b0b7e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Approve refund icon for merchant order screens",
+  "description": "The Approve refund icon marks a refund that has been agreed, shown on merchant order screens and payout lists.",
+  "overview": "For anyone building a merchant or commerce product, approving a refund is the moment a return becomes money going back to the customer. The Approve refund icon labels that decision in order details, payout lists and support tools, so staff can see at a glance that a refund has been accepted rather than merely requested. It also fits status columns where a refund approved state sits beside pending and declined ones.",
+  "useCases": [
+    "The action button on a merchant order detail page that accepts a customer refund request",
+    "A status column in a payouts table showing which refunds have been approved",
+    "The confirmation row in a support tool after an agent accepts a refund"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Approve refund icon mean?",
+      "a": "It stands for a refund that has been agreed: a receipt with money going back and a check. Use it wherever a merchant or support agent accepts a refund request."
+    },
+    {
+      "q": "When should I use it instead of a plain refund icon?",
+      "a": "Use it when the state is approval, not the refund itself. It suits buttons and status labels for accepting a refund, while a general refund icon covers the request or the money returned."
+    }
+  ]
+}

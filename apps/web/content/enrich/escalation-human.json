@@ -1,0 +1,24 @@
+{
+  "slug": "escalation-human",
+  "sourceHash": "97f313ed17523ba4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Escalate to human icon for human handoff",
+  "description": "Escalate to human icon marks the point where an automated flow passes a case to a person, as on handoff prompts and queue views.",
+  "overview": "Escalation is the moment an automated flow stops and a person takes over the case. For a product team, the icon marks that handoff in prompts, queue views and status labels so users and staff can see when a human is now responsible. It also fits the human in the loop step of an AI feature, where a person reviews or answers before anything is sent.",
+  "useCases": [
+    "The handoff prompt in a support chat when the bot cannot resolve the request",
+    "A queue view listing conversations waiting for a human agent",
+    "The human in the loop review step in an AI assistant's answer flow"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Escalate to human icon mean?",
+      "a": "It shows a case being handed to a person, drawn as an alarm bell with a head in it. Use it wherever an automated flow stops and a human takes over."
+    },
+    {
+      "q": "Where should a human handoff icon appear in a support product?",
+      "a": "Place it on the prompt that offers to pass a chat to an agent, on queue views of waiting conversations, and on status labels showing a case is now with a person."
+    }
+  ]
+}

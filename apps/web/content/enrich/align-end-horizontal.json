@@ -1,0 +1,24 @@
+{
+  "slug": "align-end-horizontal",
+  "sourceHash": "92f4dec4da8f1687",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Align end horizontal icon for bottom edges",
+  "description": "Use the Align end horizontal icon for controls that line objects up along their bottom edge in a layout toolbar.",
+  "overview": "Align end horizontal covers the layout action that moves selected objects so their bottom edges sit on one line. In a product it belongs with the other alignment controls, next to align start, align top and distribute, wherever people arrange several objects at once. Designers and developers reach for it when a row of boxes should rest on a shared baseline rather than float at different heights.",
+  "useCases": [
+    "The alignment group of a design editor toolbar, beside align start and align top",
+    "A layout panel button that snaps selected boxes to their lowest edge",
+    "The arrange menu entry used when a row of cards should share one baseline"
+  ],
+  "faqs": [
+    {
+      "q": "What does align end horizontal mean?",
+      "a": "It means lining up selected objects along their bottom edge, so every object ends at the same horizontal line. The icon shows two boxes standing on a line below them."
+    },
+    {
+      "q": "Where does the align end horizontal control appear in an interface?",
+      "a": "Usually in the alignment group of a layout or design toolbar, alongside the other align controls, and in arrange menus where several selected objects can be moved to a shared bottom edge."
+    }
+  ]
+}

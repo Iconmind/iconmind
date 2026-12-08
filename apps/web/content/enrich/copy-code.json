@@ -1,0 +1,24 @@
+{
+  "slug": "copy-code",
+  "sourceHash": "e11fd3caf9e7b8e3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Copy code icon for checkout code fields",
+  "description": "Copy code icon: the control that copies a coupon or promo code to the clipboard, so a shopper can paste it into the checkout field.",
+  "overview": "Copy code covers the small action that saves a shopper from retyping a coupon or promo code by hand. It appears next to a code in a cart, a promotion banner or an order summary, and after a tap it usually changes to a copied state so the shopper knows the code is on the clipboard. It is also searched as copy coupon, which is the same action on a discount rather than a code string.",
+  "useCases": [
+    "The copy button beside a promo code in a cart summary, before checkout",
+    "A coupon row in a promotions list, with a copied state after the tap",
+    "The discount code field on a checkout page, next to the code a shopper has to paste"
+  ],
+  "faqs": [
+    {
+      "q": "What does a Copy code icon mean?",
+      "a": "It marks the control that copies a coupon or promo code to the clipboard. The shopper taps it instead of selecting and retyping the code, then pastes it into the checkout field."
+    },
+    {
+      "q": "Should the icon change after the code is copied?",
+      "a": "A copied state after the tap tells the shopper the code is on the clipboard. Without it, the tap gives no visible result and people often press again."
+    }
+  ]
+}

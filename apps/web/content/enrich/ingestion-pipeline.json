@@ -1,0 +1,24 @@
+{
+  "slug": "ingestion-pipeline",
+  "sourceHash": "3aad4d861d8487e5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Ingestion pipeline icon for documents to index",
+  "description": "Documents in, index entries out: the ingestion pipeline icon marks the intake step of a search or RAG build.",
+  "overview": "An ingestion pipeline covers the step where raw documents enter a system and leave as index entries ready to search. Teams building RAG or search products use it to label the stage between a document source and a queryable index. It also appears in status views that track how far a batch of documents has moved along the processing line.",
+  "useCases": [
+    "The document intake stage of a RAG setup, shown as a step in the build flow",
+    "A pipeline status panel listing documents waiting to become index entries",
+    "The processing line view in a search dashboard, from upload to indexed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the ingestion pipeline icon mean?",
+      "a": "It stands for the step where documents go in and index entries come out, the intake and processing stage before content can be searched."
+    },
+    {
+      "q": "Where does an ingestion pipeline icon belong in a RAG product?",
+      "a": "On any screen that shows document intake, such as a pipeline status panel, a build flow or a processing line view that tracks documents moving toward the index."
+    }
+  ]
+}

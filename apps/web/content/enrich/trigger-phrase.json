@@ -1,0 +1,24 @@
+{
+  "slug": "trigger-phrase",
+  "sourceHash": "f064491afded67cb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Trigger phrase icon for spoken activation",
+  "description": "Voice assistant settings use the trigger phrase icon to label the words that activate a model and change how it responds.",
+  "overview": "A trigger phrase is a set of words that changes how a model behaves once it is spoken, so the phrase itself is a setting people need to see and edit. In a product it appears wherever someone records, reviews or clears the phrase that activates a model, and wherever a session shows that the phrase was heard. Searches for activation phrase point to the same idea.",
+  "useCases": [
+    "The phrase field in a voice assistant setup screen",
+    "A session log line confirming the trigger phrase was detected",
+    "The clear phrase control in an assistant's privacy settings"
+  ],
+  "faqs": [
+    {
+      "q": "What does a trigger phrase icon mean?",
+      "a": "It stands for the spoken words that change a model's behaviour once they are said, so the icon labels the phrase itself rather than a microphone or a recording."
+    },
+    {
+      "q": "Where should the trigger phrase icon appear in an interface?",
+      "a": "Next to the field where the phrase is entered or changed, beside a log entry that confirms the phrase was heard, and on the control that removes the phrase."
+    }
+  ]
+}

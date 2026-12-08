@@ -1,0 +1,24 @@
+{
+  "slug": "lock",
+  "sourceHash": "a504dbed57839911",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lock icon for private and protected content",
+  "description": "The lock icon marks a private area or a setting that stays closed to anyone without the key, and it appears beside protected content.",
+  "overview": "A lock tells the person using your product that something is closed to anyone without the key, so it carries weight wherever access matters. It shows up beside private content, in permission settings and on states where a session or a record is protected. Developers and designers also search for it as the protected marker on screens that guard sensitive data.",
+  "useCases": [
+    "The padlock marker beside a private repository in a project list",
+    "A permission settings row that shows a record is protected",
+    "The locked state shown when a session ends and the screen closes"
+  ],
+  "faqs": [
+    {
+      "q": "What does a lock icon mean in an interface?",
+      "a": "It marks something that is closed to anyone without the key: private content, a protected record or a setting that only permitted people can open."
+    },
+    {
+      "q": "When should I show a lock instead of a key?",
+      "a": "Use the lock for a state that is closed or protected right now. The key stands for the means of access, the lock for the access being shut."
+    }
+  ]
+}

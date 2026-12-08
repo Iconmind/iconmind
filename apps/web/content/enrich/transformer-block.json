@@ -1,0 +1,24 @@
+{
+  "slug": "transformer-block",
+  "sourceHash": "a6ba05e97cb72691",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Transformer block icon for model layers",
+  "description": "A transformer block icon stands for one repeated unit of attention followed by a thinking layer, used in model architecture diagrams.",
+  "overview": "A transformer block is the repeated unit of a model: attention first, then the thinking layer, stacked again and again through the network. For anyone building or documenting a model, the transformer block icon marks that unit on an architecture diagram or in a layer list, so readers can see where one block ends and the next begins. It is also searched as attention layer, which names the first part of the block.",
+  "useCases": [
+    "The architecture diagram in model documentation, marking each repeated transformer block",
+    "A layer list in a model viewer, grouping the attention and MLP parts of one block",
+    "The attention layer section of a training run summary"
+  ],
+  "faqs": [
+    {
+      "q": "What does the transformer block icon represent?",
+      "a": "It represents one transformer block: attention followed by the thinking layer, the unit a model stacks again and again."
+    },
+    {
+      "q": "Where should the transformer block icon appear in model docs?",
+      "a": "On architecture diagrams and layer lists, marking where one attention and MLP block sits and where the next one repeats."
+    }
+  ]
+}

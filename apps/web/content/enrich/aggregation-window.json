@@ -1,0 +1,24 @@
+{
+  "slug": "aggregation-window",
+  "sourceHash": "e30dc5fb25bd212b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Aggregation window icon for query ranges",
+  "description": "Charts and query builders use the aggregation window icon to mark the span a metric is computed over, such as a rolling average.",
+  "overview": "An aggregation window is the span of time a single metric value is computed over, so a rate or average is only meaningful once that range is set. In a product it shows up in query builders, chart settings and alert rules, where someone picks a lookback before the number is calculated. The icon marks that control and the span it defines.",
+  "useCases": [
+    "The lookback selector in a metrics query builder",
+    "Chart settings panel where a rolling average span is chosen",
+    "Alert rule form showing the range a threshold is evaluated over"
+  ],
+  "faqs": [
+    {
+      "q": "What does an aggregation window mean in a metrics query?",
+      "a": "It is the span of time one value is computed over, such as a 5m window for a rate or average. Changing the window changes the number the query returns."
+    },
+    {
+      "q": "Where does the aggregation window icon appear in a dashboard?",
+      "a": "Next to controls that set the span a metric is computed over, such as a lookback picker in a query builder, a chart settings panel or an alert rule form."
+    }
+  ]
+}

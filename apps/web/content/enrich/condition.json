@@ -1,0 +1,24 @@
+{
+  "slug": "condition",
+  "sourceHash": "9fc35467bc1c75c0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Condition icon for branch and decision points",
+  "description": "The Condition icon marks the point in a flow where a test splits the path, used in automation editors and rule builders.",
+  "overview": "A condition is the step where a flow checks something and sends the run down one path or another. In an automation builder it is the node that holds the test, so people reading the canvas can see where the logic divides. It also appears wherever rules are written, such as a gate before an action runs.",
+  "useCases": [
+    "The branch node on an automation flow canvas",
+    "A rule builder row where the if test is set",
+    "The decision step in a workflow editor's step list"
+  ],
+  "faqs": [
+    {
+      "q": "What does a condition icon mean in a flow?",
+      "a": "It marks the point where the path splits depending on a test, so the flow continues down one branch or another based on the result."
+    },
+    {
+      "q": "Is a condition icon the same as a decision or branch?",
+      "a": "Yes. People search for it as decision, if, branch, switch, rule or gate, and all of these name the same split point in a flow."
+    }
+  ]
+}

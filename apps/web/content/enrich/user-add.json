@@ -1,0 +1,24 @@
+{
+  "slug": "user-add",
+  "sourceHash": "7c1f98b602a334b4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User add icon for invites and new accounts",
+  "description": "Use the user add icon where an invite is sent or an account is created, such as a members list or a signup form.",
+  "overview": "User add covers the moment a product gains another person: an invite sent to a colleague, a signup that creates an account, or a member added to a team. Teams building admin and identity screens use it to mark the control that starts that flow, and it reads clearly next to a members list or an empty team page.",
+  "useCases": [
+    "The invite button on a team members settings page",
+    "The add member action in a workspace admin panel",
+    "The signup entry point on an account creation screen"
+  ],
+  "faqs": [
+    {
+      "q": "Does the user add icon mean invite or signup?",
+      "a": "Both. It covers inviting somebody, creating an account and adding a member, so it fits invite buttons, signup entry points and member lists alike."
+    },
+    {
+      "q": "Where should the user add icon sit in a members list?",
+      "a": "Place it on the control that starts the invite flow, usually the add member button beside the list or the action on an empty team page."
+    }
+  ]
+}

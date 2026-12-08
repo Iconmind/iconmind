@@ -1,0 +1,24 @@
+{
+  "slug": "batch-window",
+  "sourceHash": "ecf91446fe6b7ee6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Batch window icon for off-peak scheduling",
+  "description": "The batch window icon marks the scheduled hours when heavy jobs are allowed to run, shown on orchestration and maintenance screens.",
+  "overview": "A batch window is the span of hours a team reserves for heavy work, such as overnight jobs or maintenance, so it does not compete with normal traffic. In a product it appears wherever schedules are set or checked: job configuration, maintenance planning and status views that show when the next run is allowed.",
+  "useCases": [
+    "The schedule settings panel where an operator sets the start and end of the nightly job window",
+    "A maintenance planning screen listing the off-peak hours reserved for upgrades",
+    "The status row on a job dashboard showing the next allowed batch window"
+  ],
+  "faqs": [
+    {
+      "q": "What does a batch window icon mean?",
+      "a": "It stands for the hours when heavy work is allowed to run, often called a maintenance window or off-peak period, so jobs do not compete with normal traffic."
+    },
+    {
+      "q": "Where should the batch window icon appear in an interface?",
+      "a": "Put it next to schedule settings, maintenance planning screens and status rows that show when the next run is allowed, so the reserved hours are easy to find."
+    }
+  ]
+}

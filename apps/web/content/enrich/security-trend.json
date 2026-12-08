@@ -1,0 +1,24 @@
+{
+  "slug": "security-trend",
+  "sourceHash": "246750f27e93e69a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Security trend icon for posture over time",
+  "description": "A security trend icon shows how risk moves over time, and it labels the panel where posture is charted.",
+  "overview": "Security trend covers the direction a posture is moving, not just its value on a given day. Teams building a security product use it to label the panel where risk is charted across releases or weeks, so a reviewer can see whether things are getting better or worse. It also fits a summary card that reports the change since the last check.",
+  "useCases": [
+    "The posture over time chart on a security overview dashboard",
+    "A summary card on the risk register showing change since last week",
+    "The trend column of an AI security findings table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a security trend icon mean?",
+      "a": "It represents how a security posture is moving over time. The shield stands for security, and the rising line inside shows the direction of change, so the icon points to a trend rather than a single score."
+    },
+    {
+      "q": "Where should a security trend icon be placed in a dashboard?",
+      "a": "Put it on the panel or card that charts posture over time, next to the heading or the change value. That keeps the icon tied to the trend view rather than to a one-off scan result."
+    }
+  ]
+}

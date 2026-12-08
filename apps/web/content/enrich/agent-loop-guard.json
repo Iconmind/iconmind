@@ -1,0 +1,24 @@
+{
+  "slug": "agent-loop-guard",
+  "sourceHash": "dac52dcb3af10a6b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Loop guard icon for infinite loop protection",
+  "description": "The loop guard icon marks the point where a run is stopped before it repeats forever, and it appears in agent settings and run logs.",
+  "overview": "When an agent can call itself or repeat a step, a loop guard sets the limit that ends the run instead of letting it go round forever. Teams building execution controls use it to show where that limit is set and where it has been hit. It also fits anywhere cycle detection is reported, such as a run log or a warning on a stalled task.",
+  "useCases": [
+    "The max iterations field in an agent's execution settings",
+    "A run log entry showing a task stopped by cycle detection",
+    "The warning banner on a run that was halted before repeating"
+  ],
+  "faqs": [
+    {
+      "q": "What does the loop guard icon mean?",
+      "a": "It stands for a run stopped before it goes round forever: the rotation loop with a shield in it, marking the point where a guard ends the run."
+    },
+    {
+      "q": "Where does a loop guard icon belong in an agent interface?",
+      "a": "Next to the setting that caps iterations, in run logs where a loop was caught, and on warnings for a run halted by cycle detection."
+    }
+  ]
+}

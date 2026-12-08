@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-progress",
+  "sourceHash": "fa704990aae7b008",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP progress icon for long running calls",
+  "description": "A long running call reports back through the MCP progress icon, which sits next to a percent value or partial result in the client.",
+  "overview": "When a tool call takes a while, the client needs a way to show that work is still moving and how much is left. The MCP progress icon marks that state, paired with a progress token or a percent value the server sends back. It appears in call detail panels, streaming result views and any log line that tracks a long running request.",
+  "useCases": [
+    "The status column of a tool call list, next to a call that is still running",
+    "A progress token readout in the detail panel of an open MCP request",
+    "The streaming result view where partial output arrives before the call ends"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP progress icon mean?",
+      "a": "It stands for how far through a long running call the server has got, and is usually shown with a progress token or a percent value the server reports back."
+    },
+    {
+      "q": "When should I show this icon in a client?",
+      "a": "Show it while a call is still in flight and the server is reporting partial results or a percent, so the user can tell the request is moving rather than stalled."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "image-caption",
+  "sourceHash": "e019b1e90eebca73",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image caption icon for alt text generation",
+  "description": "Used for alt text generation and vision output, the image caption icon stands for a model describing a picture in words.",
+  "overview": "Image captioning is the step where a vision model looks at a picture and returns a written description of it. In a product, that output becomes alt text for accessibility, a searchable summary in a media library, or a line of context attached to an uploaded file. The icon marks the control or result that produces this description, so people can tell model-written text apart from text a person typed.",
+  "useCases": [
+    "The alt text field in an image upload dialog, filled in by a vision model",
+    "A vision output panel in an inference playground that returns a description for a test image",
+    "The describe image action in a media library, run across a batch of assets"
+  ],
+  "faqs": [
+    {
+      "q": "What does the image caption icon mean?",
+      "a": "It stands for image captioning: a model writes a description of a picture, which can serve as alt text or as a summary attached to the file."
+    },
+    {
+      "q": "Where does an image caption control belong in an interface?",
+      "a": "Next to an image field or in a media library, wherever a person asks a model to describe a picture or generate alt text for it."
+    }
+  ]
+}

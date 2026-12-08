@@ -1,0 +1,24 @@
+{
+  "slug": "accuracy",
+  "sourceHash": "05e6f7c84fdffe29",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Accuracy icon for model evaluation scores",
+  "description": "Accuracy icon showing how often a model gets it right, used on evaluation dashboards and score summaries.",
+  "overview": "Accuracy tells you how often a model gets it right, so it belongs wherever a team checks model quality before shipping a change. It shows up on evaluation dashboards, benchmark summaries and score cards, often next to precision and recall so the numbers can be read together. Teams also use it to label the hit rate of a single test run.",
+  "useCases": [
+    "The score summary row of a model evaluation dashboard",
+    "A benchmark results table comparing runs before release",
+    "The hit rate figure on a single test run report"
+  ],
+  "faqs": [
+    {
+      "q": "What does the accuracy icon mean?",
+      "a": "It stands for how often a model gets it right, the share of results that hit the target. It is used to label evaluation scores, hit rate figures and benchmark results."
+    },
+    {
+      "q": "Is accuracy the same as precision and recall?",
+      "a": "No. Accuracy counts how often the model gets it right overall, while precision and recall describe different parts of that result. The icon is often placed beside them on evaluation screens."
+    }
+  ]
+}

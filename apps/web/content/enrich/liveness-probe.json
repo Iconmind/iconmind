@@ -1,0 +1,24 @@
+{
+  "slug": "liveness-probe",
+  "sourceHash": "dc9c17a9d260cf63",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Liveness probe icon for container health",
+  "description": "A liveness probe icon marks the check that confirms a container is still alive, shown in pod status panels and health check settings.",
+  "overview": "A liveness probe is the check that answers one question: is this container still alive? For teams running pods, it decides when a container that has stopped responding gets restarted. The concept shows up wherever a product reports pod status, health check configuration or restart counts, so operators can see at a glance which containers are passing the check and which are being restarted on failure.",
+  "useCases": [
+    "The health check column of a pod status table, marking containers that pass the liveness probe",
+    "The probe settings form where a team sets the interval and failure threshold for a container",
+    "A restart count badge on a deployment dashboard, linking back to the liveness probe that triggered it"
+  ],
+  "faqs": [
+    {
+      "q": "What does a liveness probe actually check?",
+      "a": "It checks whether the container is still alive. When the probe fails, the container is treated as unhealthy and restarted on failure, which is how a pod recovers from a stuck process."
+    },
+    {
+      "q": "When should I use a liveness probe icon in an interface?",
+      "a": "Use it anywhere the container alive state is shown or configured: pod status tables, health check forms and restart summaries, so the check is easy to tell apart from readiness checks."
+    }
+  ]
+}

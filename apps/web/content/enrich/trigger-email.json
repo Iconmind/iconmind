@@ -1,0 +1,24 @@
+{
+  "slug": "trigger-email",
+  "sourceHash": "e3a88b209cdbb407",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Email trigger icon for inbound mail automation",
+  "description": "The email trigger icon represents an inbound mail event that starts a workflow, shown where automations are set to begin on receive.",
+  "overview": "An email trigger marks the point where an incoming message starts a workflow without manual action. In a product, it appears in automation builders and rule settings as the starting condition for inbound mail, often labelled on receive or mailbox automation.",
+  "useCases": [
+    "The trigger selection step in a workflow builder, where inbound mail is chosen as the starting event",
+    "A rule settings panel for a shared inbox, showing that new messages start an automation",
+    "The status line of a mailbox automation that runs when a message arrives"
+  ],
+  "faqs": [
+    {
+      "q": "What does an email trigger mean in an automation?",
+      "a": "It means the workflow starts when a mail arrives in the inbox. The trigger is the inbound message event, not a manual start, so the automation runs on receive."
+    },
+    {
+      "q": "Where should the email trigger icon appear in an interface?",
+      "a": "Use it wherever a user picks or confirms the starting event for an automation, such as a trigger picker, a rule summary or a mailbox automation status line."
+    }
+  ]
+}

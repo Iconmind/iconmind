@@ -1,0 +1,24 @@
+{
+  "slug": "spend-alert-daily",
+  "sourceHash": "1e4198ea0cbbc9b6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Daily spend alert icon for cost alarms",
+  "description": "Daily spend alert icon: a day's spend has gone over the threshold, shown on cost dashboards and alert rules.",
+  "overview": "For anyone building cloud cost tooling, the daily spend alert stands for the moment a day's spending crosses a limit someone set in advance. It shows up wherever budgets are configured and where overruns are reported, so a team can see the threshold was hit without reading the numbers first. Searches for spend threshold often lead here.",
+  "useCases": [
+    "The alert rule row in a cloud cost dashboard where a daily budget limit is set",
+    "A notification banner on the billing overview when today's spend passes the threshold",
+    "The status column of a cost alerts list showing which daily limits were triggered"
+  ],
+  "faqs": [
+    {
+      "q": "What does the daily spend alert icon mean?",
+      "a": "It stands for a day's spend going over a set limit. The bell with a coin inside is rung when the threshold is crossed, so it marks an overrun rather than general spending."
+    },
+    {
+      "q": "When should I show this icon instead of a general cost icon?",
+      "a": "Use it when the point is the limit being crossed, such as an alert rule, a triggered notification or a threshold setting. A plain cost icon fits totals and reports where no limit is involved."
+    }
+  ]
+}

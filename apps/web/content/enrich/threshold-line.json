@@ -1,0 +1,24 @@
+{
+  "slug": "threshold-line",
+  "sourceHash": "9366a7abb801d972",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Threshold line icon for metric limits",
+  "description": "Charts use a threshold line to show the level that counts as too much. This icon marks limits and breach states.",
+  "overview": "A threshold line gives a metric a fixed reference: everything above it is too much and needs attention. Teams building analytics or monitoring products use it to set alert rules, mark breach levels and show where a value crossed the limit. It appears wherever a chart, gauge or table needs to state the level that counts as over threshold.",
+  "useCases": [
+    "The alert rule form where a metric limit is set for a chart",
+    "A monitoring dashboard panel that flags a bar over the threshold line",
+    "The breach report row that marks a value above its limit"
+  ],
+  "faqs": [
+    {
+      "q": "What does a threshold line mean on a chart?",
+      "a": "It is the level drawn across the chart that counts as too much. Bars or points above it are over the limit, so the viewer can see at a glance which values breached it."
+    },
+    {
+      "q": "When should I use a threshold icon instead of a warning icon?",
+      "a": "Use it when the point is the limit itself, such as setting an alert level or marking a breach level on a metric. A warning icon says something is wrong without naming a level."
+    }
+  ]
+}

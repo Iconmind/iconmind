@@ -1,0 +1,24 @@
+{
+  "slug": "bookmark-alert",
+  "sourceHash": "354487fd4f84b6e8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bookmark alert icon for a saved item warning",
+  "description": "Saved items that need attention carry the bookmark alert icon, shown next to a bookmark in a list or on its detail view.",
+  "overview": "A bookmark alert tells someone that a saved item needs attention, so the saved state and the warning read as one signal rather than two separate badges. In a product it shows up wherever saved items are listed or opened: a sidebar of bookmarks, a saved searches panel, or the detail view of a single saved record. The phrase saved item warning describes the same idea and is useful when naming the state in code or documentation.",
+  "useCases": [
+    "The row of a saved items list where one bookmark has a warning attached",
+    "A bookmarks sidebar entry that needs review before it can be used",
+    "The detail view of a saved record showing an issue with the saved item"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bookmark alert icon mean?",
+      "a": "It stands for a saved item that needs attention: the bookmark is still saved, but something about it carries an alert or warning that the user should look at."
+    },
+    {
+      "q": "When should I show a bookmark alert instead of a plain bookmark?",
+      "a": "Use it when a saved item has an issue or warning attached and the user needs to act on it. A plain bookmark icon suits saved items with nothing to flag."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "command",
+  "sourceHash": "f811d7f919746c63",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Command icon for CLI prompt input",
+  "description": "A command icon marks the line typed at a prompt to make something happen, used on terminal input fields and run actions.",
+  "overview": "A command is the line a user types at a shell prompt to make something happen, so the icon marks anywhere a product accepts that input or offers to run it. It appears in terminal panels, command palettes and setup steps that ask for a shell command. Searches for command line and prompt usually land here.",
+  "useCases": [
+    "The input field of an embedded terminal panel where a developer types a command",
+    "A run button beside a code sample in a setup guide that asks for a shell command",
+    "The empty state of a command palette before the user types anything"
+  ],
+  "faqs": [
+    {
+      "q": "What does the command icon represent?",
+      "a": "It shows a command: the line you type at a prompt in the shell to make something happen. It is used wherever a product accepts that input or offers to run it."
+    },
+    {
+      "q": "When should I use the command icon instead of a terminal icon?",
+      "a": "Use it for the typed line itself, such as an input field, a run action or a command palette. A terminal icon suits the window or session as a whole."
+    }
+  ]
+}

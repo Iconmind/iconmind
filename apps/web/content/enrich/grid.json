@@ -1,0 +1,24 @@
+{
+  "slug": "grid",
+  "sourceHash": "dd2241de8cb36c5e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Grid icon for tile layouts and galleries",
+  "description": "Gallery screens and view switchers use the grid icon to mark a tile layout of thumbnails and columns.",
+  "overview": "A grid view arranges items in rows and columns so people can scan many thumbnails at once. In a product it usually appears as one option in a view switcher, sitting beside a list view, and as the default layout for galleries and media libraries. The concept covers tiles, columns and masonry arrangements, so the same symbol can label any screen where content is packed into a regular layout.",
+  "useCases": [
+    "The view switcher above a photo gallery, as the option that shows thumbnails in rows and columns",
+    "The layout control in a dashboard editor where widgets are arranged as tiles",
+    "An empty media library state that offers a grid arrangement for uploaded files"
+  ],
+  "faqs": [
+    {
+      "q": "What does a grid icon mean in a view switcher?",
+      "a": "It marks the option that lays items out in rows and columns, usually as thumbnails or tiles, as opposed to a list view that stacks the same items one per row."
+    },
+    {
+      "q": "Where does a grid icon belong in a gallery screen?",
+      "a": "Place it in the control that changes how the gallery is displayed, so people can switch between tiles and a list. It can also label the gallery layout itself when that layout is fixed."
+    }
+  ]
+}

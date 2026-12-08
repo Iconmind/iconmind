@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-tool-error",
+  "sourceHash": "e2c3772f943b5841",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP tool error icon for failed tool calls",
+  "description": "When a tool call fails instead of returning a result, an MCP tool error icon flags the failure in the transcript.",
+  "overview": "For anyone building an agent or client that calls tools over MCP, a tool error is the outcome where the call failed instead of returning a result. The response carries an error flag, so the interface can show the failure rather than an empty result. It appears in run logs, chat transcripts and tool call detail views where each call and its outcome are listed.",
+  "useCases": [
+    "The tool call row in an agent chat transcript where the call returned an error",
+    "A run log entry that records a failed MCP tool call and its error message",
+    "The detail panel of a single tool call showing the error state instead of a result"
+  ],
+  "faqs": [
+    {
+      "q": "What does an MCP tool error mean?",
+      "a": "It means the tool call failed instead of returning a result. The response is flagged as an error, so the client can show the failure rather than treating the call as complete."
+    },
+    {
+      "q": "When should I show this icon instead of a result?",
+      "a": "Show it when a tool call comes back flagged as an error, in the transcript, run log or call detail view where that call is listed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "gradient-fill",
+  "sourceHash": "603d311ab3b6a3e9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Gradient fill icon for fade and shading",
+  "description": "The gradient fill icon represents a fill that fades across a shape. It appears in fill and style controls.",
+  "overview": "A gradient fill is a fill that fades from dense to sparse across a shape, so the same control has to offer it next to a plain colour. In a product it shows up wherever someone sets how a shape is painted: fill pickers, style panels and shape properties. Designers and developers also search for it as gradient fill when they want the control that switches a selection from one colour to a fade.",
+  "useCases": [
+    "The fill dropdown in a shape properties panel, as the option next to a solid colour",
+    "The style section of a vector editor, where a selected shape is set to fade",
+    "A colour picker in a presentation tool, on the tab for gradient fills"
+  ],
+  "faqs": [
+    {
+      "q": "What does a gradient fill icon mean in an interface?",
+      "a": "It marks the control that sets a shape's fill to a fade from dense to sparse, as opposed to a single flat colour. It usually sits in a fill picker or style panel."
+    },
+    {
+      "q": "When should I use a gradient fill icon instead of a solid colour icon?",
+      "a": "Use it when the control changes how a shape fades across its area. A solid colour icon fits controls that set one flat colour, so the two options read apart in a fill menu."
+    }
+  ]
+}

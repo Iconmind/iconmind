@@ -1,0 +1,24 @@
+{
+  "slug": "consumer",
+  "sourceHash": "71d379bdf9d4b320",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Consumer icon for message queue subscribers",
+  "description": "A consumer icon marks the subscriber that reads messages off a queue, as shown in pipeline diagrams and streaming job views.",
+  "overview": "In a streaming or queue-based system, the consumer is the subscriber that takes messages off the queue and processes them. Diagrams and dashboards use this symbol to show where reading happens, so a team can see which worker or sink is attached to a topic. People also search for it as a subscriber or reader when mapping out a pipeline.",
+  "useCases": [
+    "The consumer group panel in a streaming dashboard, listing each subscriber and its lag",
+    "A pipeline diagram in the docs, marking the step that reads messages off the queue",
+    "The worker detail page that shows which topics a subscriber polls"
+  ],
+  "faqs": [
+    {
+      "q": "What does the consumer icon represent in a streaming pipeline?",
+      "a": "It represents the consumer: the subscriber that takes messages off the queue. In a diagram it marks the reading end of the pipeline, the counterpart to whatever writes messages in."
+    },
+    {
+      "q": "Is a consumer the same as a subscriber or a sink?",
+      "a": "The input lists subscriber, reader and sink among the terms people search for this icon. All of them point to the same role: the part of the system that reads messages off the queue."
+    }
+  ]
+}

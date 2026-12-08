@@ -1,0 +1,24 @@
+{
+  "slug": "cross-attention",
+  "sourceHash": "439fbac5eff19d81",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cross-attention icon for encoder attention",
+  "description": "Cross-attention icon for diagrams where a decoder reads from an encoder, used in model architecture views and attention maps.",
+  "overview": "Cross-attention describes the step where one side of a model reads from the other: the decoder queries the encoder's output rather than its own past tokens. Teams building or documenting encoder-decoder systems use it to label that link in architecture diagrams, attention maps and inference traces. Some people reach for it under the name encoder attention.",
+  "useCases": [
+    "The encoder-decoder block of a model architecture diagram",
+    "An attention map view showing decoder queries over encoder keys",
+    "The inference trace panel that breaks down each decoding step"
+  ],
+  "faqs": [
+    {
+      "q": "What does cross-attention mean in a model?",
+      "a": "It is the step where one side looks at the other: the decoder attends over the encoder's output, so each generated token can draw on the whole input sequence."
+    },
+    {
+      "q": "How is cross-attention different from self-attention?",
+      "a": "In self-attention a sequence attends to itself. In cross-attention the queries come from one side, usually the decoder, and the keys and values come from the other, the encoder."
+    }
+  ]
+}

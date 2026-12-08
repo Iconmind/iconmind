@@ -1,0 +1,24 @@
+{
+  "slug": "reserved-discount",
+  "sourceHash": "6b186bf69c3cd550",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reserved discount icon for commitment pricing",
+  "description": "A reserved discount icon stands for a cheaper rate you get by promising to keep using a service, used on plan and billing rows.",
+  "overview": "A reserved discount is a lower rate you get in exchange for promising to keep using a service, so the saving is tied to a commitment rather than a one-off promotion. In a product it appears on plan comparisons, billing breakdowns and cost reports, where a reader needs to tell a committed rate apart from an on-demand one. People also search for it as reserved pricing.",
+  "useCases": [
+    "The plan comparison table where a committed rate sits beside the on-demand price",
+    "A billing breakdown line that shows the saving from a commitment",
+    "The cost report filter that groups charges by reserved pricing"
+  ],
+  "faqs": [
+    {
+      "q": "What does a reserved discount mean on a bill?",
+      "a": "It is a lower price you get because you promised to keep using a service for a set commitment. The saving comes from that promise, not from a temporary promotion."
+    },
+    {
+      "q": "When should the reserved discount icon appear in an interface?",
+      "a": "Use it wherever a rate is cheaper because of a commitment: plan comparison rows, billing breakdown lines and cost reports that separate committed charges from on-demand ones."
+    }
+  ]
+}

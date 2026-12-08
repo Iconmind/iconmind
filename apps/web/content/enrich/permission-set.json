@@ -1,0 +1,24 @@
+{
+  "slug": "permission-set",
+  "sourceHash": "5d77168ff81d12cb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Permission set icon for grouped access rights",
+  "description": "A permission set icon stands for grouped access rights. It appears in admin panels where roles and policies are assigned.",
+  "overview": "A permission set groups access rights so they can be assigned as one unit. In a product, it shows up wherever administrators define roles, bundle policies or review who can do what. The icon also helps when users search for a permission bundle or policy set.",
+  "useCases": [
+    "The role editor where a set of permissions is assigned to a team",
+    "The policy summary panel listing grouped access rights",
+    "The access review screen showing which permission bundles a user holds"
+  ],
+  "faqs": [
+    {
+      "q": "What does a permission set icon mean?",
+      "a": "It represents a collection of access rights that are managed together, often called a permission bundle or policy set. The padlock with a list inside signals that multiple permissions are grouped into one assignable unit."
+    },
+    {
+      "q": "Where should I use the permission set icon in an interface?",
+      "a": "Use it in admin areas for roles, bundles and policy assignments, such as a role editor or access review screen. It helps users recognise where grouped permissions are defined and managed."
+    }
+  ]
+}

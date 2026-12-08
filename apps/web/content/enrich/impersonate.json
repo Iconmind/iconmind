@@ -1,0 +1,24 @@
+{
+  "slug": "impersonate",
+  "sourceHash": "833b0b2ccb261a6c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Impersonate icon for acting as another user",
+  "description": "The impersonate icon marks acting as another user, used on support and admin screens where a session switches to a customer account.",
+  "overview": "Impersonation lets a support agent or administrator work inside a customer's account to reproduce a problem or check what that person sees. In a product it shows up as a control on user detail pages, a banner while the session is switched, and an entry in the audit log. Developers also search for it as log in as user, the action behind the control.",
+  "useCases": [
+    "The action menu on a user detail page in an admin console",
+    "A banner shown while a support session is acting as a customer",
+    "The audit log entry recording who impersonated which account"
+  ],
+  "faqs": [
+    {
+      "q": "What does the impersonate icon mean?",
+      "a": "It stands for acting as another user: two heads overlapping on one pair of shoulders, the signed-in person and the account being used."
+    },
+    {
+      "q": "Where should an impersonate control appear in an admin tool?",
+      "a": "On the user detail page as an action, with a visible banner while the session is switched and a record in the audit log afterwards."
+    }
+  ]
+}

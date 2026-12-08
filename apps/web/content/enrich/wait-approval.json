@@ -1,0 +1,24 @@
+{
+  "slug": "wait-approval",
+  "sourceHash": "5ce20d1a5791c043",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Waiting for approval icon for pending sign off",
+  "description": "Waiting for approval icon marks a record that is stopped at a gate until a person says yes, shown on queues and status columns.",
+  "overview": "Waiting for approval covers the state where an automated step has finished and a person still has to say yes before the process moves on. In a product it appears wherever a record sits at a gate: request queues, status columns, notification badges and detail pages that show who still has to act. Searchers also look for it as pending approval or blocked on human, so the state reads as a hold rather than a failure.",
+  "useCases": [
+    "The status column of a request queue where items sit until a manager signs off",
+    "A notification badge on an approver's inbox showing work blocked on a human",
+    "The detail panel of a record that stopped at a gate and is waiting for approval"
+  ],
+  "faqs": [
+    {
+      "q": "What does the waiting for approval icon mean?",
+      "a": "It marks a state where a process has stopped at a gate and cannot continue until a person gives approval. It signals a hold, not an error."
+    },
+    {
+      "q": "When should I show it instead of a general pending icon?",
+      "a": "Use it when the next step depends on a human decision, such as a sign off or approval. A general pending state covers waits that clear without anyone acting."
+    }
+  ]
+}

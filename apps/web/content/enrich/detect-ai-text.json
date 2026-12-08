@@ -1,0 +1,24 @@
+{
+  "slug": "detect-ai-text",
+  "sourceHash": "515b42678762801d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Detect AI text icon for generated text checks",
+  "description": "A classifier reading for the machine's accent, the Detect AI text icon marks where a product flags generated text on review screens.",
+  "overview": "Detect AI text covers the classifier that reads a passage for the machine's accent, so a product can flag text that looks generated. Teams building content review, submission checks or moderation tools use it to mark the result of that read. It shows up wherever a person needs to see that a classifier has run and what it found.",
+  "useCases": [
+    "The result panel of a content review screen that flags generated text",
+    "A submission check that runs a classifier before a post is published",
+    "Moderation queue entries where a reviewer confirms the classifier's reading"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Detect AI text icon mean?",
+      "a": "It stands for a classifier reading a passage for the machine's accent, the check a product runs to flag text that looks generated."
+    },
+    {
+      "q": "Where does a detect AI text classifier appear in a product?",
+      "a": "On review screens, submission checks and moderation queues, wherever a person needs to see that a classifier has run and what it found."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "goal-milestone",
+  "sourceHash": "504b496316686e77",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Goal milestone icon for progress markers",
+  "description": "A goal milestone icon marks a checkpoint between where work starts and the target, used in planning views and progress trackers.",
+  "overview": "A goal milestone gives a team a fixed point to aim at between the start of work and the final target. In a product it appears wherever progress is tracked: agent plans, project timelines and status panels that show how far a run has come. Developers also search for it as a waypoint when they need a marker for an intermediate step.",
+  "useCases": [
+    "The progress column of an agent planning view, marking each checkpoint a run has passed",
+    "A project timeline row where a waypoint sits between kickoff and the final target",
+    "The status panel of a long task, showing the next milestone still to reach"
+  ],
+  "faqs": [
+    {
+      "q": "What does a goal milestone icon mean?",
+      "a": "It stands for a checkpoint planted partway to a target, so it signals progress made rather than completion. Teams use it to mark intermediate steps in a plan."
+    },
+    {
+      "q": "When should I use a milestone icon instead of a target icon?",
+      "a": "Use the milestone for a point reached along the way, and keep the target for the end goal itself. The flag marks progress, not the finish."
+    }
+  ]
+}

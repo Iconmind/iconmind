@@ -1,0 +1,24 @@
+{
+  "slug": "report",
+  "sourceHash": "fa087bdb56e12aa2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Report icon for summary documents and charts",
+  "description": "The report icon marks a summary document with charts, and it appears on dashboard buttons that open or export written figures.",
+  "overview": "A report turns figures into a summary document with charts, so the reader gets the numbers written up rather than a live view. In a product it shows up where a dashboard lets someone open, save or export that summary, and where a list of past reports is kept. Searches for summary and monthly often lead to the same control.",
+  "useCases": [
+    "The export control on an analytics dashboard that saves the current figures as a summary document",
+    "A monthly reports list in an admin panel, each row opening a written summary with charts",
+    "The header of a generated summary page that collects the figures and charts for one period"
+  ],
+  "faqs": [
+    {
+      "q": "What does the report icon mean?",
+      "a": "It stands for a report: the numbers written up as a summary document with charts, rather than a live dashboard view."
+    },
+    {
+      "q": "When should I use the report icon instead of a chart icon?",
+      "a": "Use it where the action opens or exports a written summary document with charts, and keep chart icons for views that show the figures live."
+    }
+  ]
+}

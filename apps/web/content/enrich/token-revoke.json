@@ -1,0 +1,24 @@
+{
+  "slug": "token-revoke",
+  "sourceHash": "859090521c2c9ea5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Revoke token icon for invalidating access",
+  "description": "Revoking a token means it stops working. The revoke token icon labels that action in security and auth interfaces.",
+  "overview": "Revoking a token is how a team cuts off access that was granted earlier, so a leaked or unused credential stops working. In a product, the revoke token control usually sits in an access or session list, next to each token, and confirms the change once the token is invalidated.",
+  "useCases": [
+    "The revoke action beside each active token in an API access list",
+    "A confirmation dialog shown after someone invalidates a token",
+    "The status label marking a token as revoked in a session table"
+  ],
+  "faqs": [
+    {
+      "q": "What does the revoke token icon mean?",
+      "a": "It shows a token that no longer opens anything, so it stands for the act of revoking or invalidating a token rather than for a token that is still valid."
+    },
+    {
+      "q": "When should I use the revoke token icon instead of a generic delete icon?",
+      "a": "Use it when the action invalidates a token rather than removing a record, for example on a button or menu item that revokes access for a specific token."
+    }
+  ]
+}

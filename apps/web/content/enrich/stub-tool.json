@@ -1,0 +1,24 @@
+{
+  "slug": "stub-tool",
+  "sourceHash": "bcf4d64ce5b8dd32",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stub icon for fake dependencies in tests",
+  "description": "A stub icon marks a fake dependency in tests: a hollow stand-in that looks like the real tool but does nothing.",
+  "overview": "A stub stands in for a real dependency during testing: it looks like the tool it replaces but does nothing, so a test can run without the real thing. Teams building test tooling use the concept to mark fake dependencies in a suite, and the icon gives that stand-in a visible label on a test screen or in a report.",
+  "useCases": [
+    "The fake dependency list in a test runner's setup panel",
+    "A test case row that swaps a real service for a stub",
+    "The empty state of a mock registry before any stubs are added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stub mean in testing?",
+      "a": "A stub is a stand-in that looks like the tool it replaces but does nothing. It lets a test run without the real dependency, and the icon marks that hollow fake in a test setup."
+    },
+    {
+      "q": "When should I use the stub icon instead of a real tool icon?",
+      "a": "Use it wherever a test setup swaps a real dependency for a fake one, such as a test case row or a dependency list, so readers can see at a glance that the entry is a stand-in and not the real tool."
+    }
+  ]
+}

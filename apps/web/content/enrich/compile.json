@@ -1,0 +1,24 @@
+{
+  "slug": "compile",
+  "sourceHash": "3a6acd2269200310",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Compile icon for build and transpile steps",
+  "description": "The Compile icon stands for turning source code into a binary or bundle that runs, and it marks build steps in a pipeline.",
+  "overview": "Compile covers the step where source code becomes a binary or bundle that actually runs. In a product it appears wherever a build is started, watched or reported, from a CI pipeline stage to a local build menu. Teams also use it for transpile and assemble steps, since the same action of translating source into a runnable output is involved.",
+  "useCases": [
+    "The build stage row of a CI pipeline view, next to the step that produces the binary",
+    "A compile button in an editor toolbar that triggers a local build of the open project",
+    "The failed state on a build log page, where the compile step stopped with errors"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Compile icon mean?",
+      "a": "It represents turning source code into a binary or bundle that actually runs, so it labels build, transpile and assemble steps in a pipeline or editor."
+    },
+    {
+      "q": "Where should a compile action sit in an interface?",
+      "a": "Place it on the control or stage that starts or reports a build, such as a pipeline stage row, a build menu item or the header of a build log."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "judge-model",
+  "sourceHash": "969c2089c208f059",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Judge model icon for LLM answer evaluation",
+  "description": "Evaluation screens use the judge model icon to stand for a model that weighs two answers and picks one.",
+  "overview": "A judge model weighs two answers and picks one, which is how teams score model output without a person reading every pair. It shows up in evaluation dashboards, grading runs and review queues where a result has to be settled. People also search for it as llm as judge, the same idea under its common name.",
+  "useCases": [
+    "The results column of an evaluation dashboard that scores two model answers side by side",
+    "A review queue where a grader marks which of two responses wins",
+    "The settings panel where a team picks which model acts as the judge"
+  ],
+  "faqs": [
+    {
+      "q": "What does the judge model icon mean?",
+      "a": "It stands for a model that weighs two answers and picks one, the step that settles a comparison during evaluation."
+    },
+    {
+      "q": "Where does a judge model icon belong in an interface?",
+      "a": "On evaluation and grading screens: the results column, the review queue and the setting that names the model doing the judging."
+    }
+  ]
+}

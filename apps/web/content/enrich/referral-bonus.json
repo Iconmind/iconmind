@@ -1,0 +1,24 @@
+{
+  "slug": "referral-bonus",
+  "sourceHash": "fda3ed39d76662fd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Referral bonus icon for refer a friend",
+  "description": "A referral bonus icon marks the reward a customer earns for bringing a friend, shown on invite screens and account reward summaries.",
+  "overview": "A referral bonus is the reward a customer receives for bringing someone new, so the icon needs to read clearly wherever that offer is explained or tracked. It appears on invite screens, in account reward summaries and in checkout prompts that mention a refer a friend offer. Teams building commerce flows use it to label the reward without adding another block of text.",
+  "useCases": [
+    "The invite a friend panel in a customer account settings page",
+    "A reward balance row in the loyalty section of a checkout summary",
+    "The confirmation state after a referral link is shared from the app"
+  ],
+  "faqs": [
+    {
+      "q": "What does the referral bonus icon mean?",
+      "a": "It stands for the reward a customer earns by bringing a friend, so it labels invite offers and the reward balance tied to them."
+    },
+    {
+      "q": "Where should a referral bonus icon appear in a checkout flow?",
+      "a": "Place it next to any prompt that mentions a refer a friend offer, and in the reward summary that shows what the customer has earned so far."
+    }
+  ]
+}

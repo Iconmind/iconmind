@@ -1,0 +1,24 @@
+{
+  "slug": "sandbox-agent",
+  "sourceHash": "5e263fc0bdea3893",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sandbox agent icon for isolated execution",
+  "description": "Sandbox agent icon: an agent running inside an isolated box. Use it on screens that set up or check contained execution environments.",
+  "overview": "A sandbox agent is an agent that runs inside an isolated box, so the work it does stays contained rather than reaching the wider system. For anyone building a product, the concept covers setting up that boundary, starting runs inside it and checking what happened afterwards. The icon shows up in agent configuration screens, run logs and any place where containment is the point.",
+  "useCases": [
+    "The environment setup step where an agent is assigned to an isolated execution box",
+    "A run log entry marking that the agent executed inside containment",
+    "The containment status badge on an agent's detail panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the sandbox agent icon mean?",
+      "a": "It shows an agent enclosed in a box, meaning the agent runs inside an isolated sandbox rather than directly against the wider system."
+    },
+    {
+      "q": "Where should a sandboxed agent icon appear in a product?",
+      "a": "On screens that set up or review isolated execution: environment configuration, run logs and status panels that show an agent is contained."
+    }
+  ]
+}

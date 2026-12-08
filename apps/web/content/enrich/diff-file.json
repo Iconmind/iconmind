@@ -1,0 +1,24 @@
+{
+  "slug": "diff-file",
+  "sourceHash": "76969cc8aad01b6f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Diff file icon for patch changes",
+  "description": "A patch or unified diff is what the diff file icon stands for, shown beside changed files in a review or merge view.",
+  "overview": "A diff file records line changes between two versions of a file, and the icon marks it wherever a product lists changed files or shows a patch. It appears in commit summaries, code review panels and merge screens, telling a reader that the entry holds changes rather than a full file. Searches for patch file and unified diff lead here too.",
+  "useCases": [
+    "The changed files list in a pull request review panel",
+    "A commit summary showing which files the patch touches",
+    "The merge conflict screen where a patch needs resolving"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a diff file and a patch file?",
+      "a": "They name the same thing here: a file listing line changes between two versions. A patch is a diff that can be applied to a file, and a unified diff is one common format for writing it."
+    },
+    {
+      "q": "When should I use the diff file icon instead of a plain file icon?",
+      "a": "Use it when the entry holds changes rather than a full file, such as a patch in a review list or a commit summary. A plain file icon would suggest the whole file, not the lines that changed."
+    }
+  ]
+}

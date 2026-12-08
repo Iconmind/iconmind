@@ -1,0 +1,24 @@
+{
+  "slug": "abstain-answer",
+  "sourceHash": "f4c0f854f8169522",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Abstain icon for I don't know responses",
+  "description": "Abstain icon: a model saying it does not know. Use it to label responses that decline to answer in an AI chat interface.",
+  "overview": "Abstain marks the moment a model says it does not know instead of guessing. For teams building AI products, it gives that response a visible label so reviewers and users can tell a declined answer from a confident one. It shows up in chat transcripts, evaluation dashboards and safety review queues where uncertain replies are collected.",
+  "useCases": [
+    "The answer badge on a chat message where the model declines to respond",
+    "A filter in an evaluation dashboard that lists abstention cases for review",
+    "The status column in a safety review queue for responses marked as uncertain"
+  ],
+  "faqs": [
+    {
+      "q": "What does the abstain icon mean in an AI interface?",
+      "a": "It marks a model response that declines to answer because it does not know, rather than giving a guess. The label separates that reply from a confident answer in the same transcript."
+    },
+    {
+      "q": "When should a response be labelled with this icon?",
+      "a": "Use it when the model says it does not know or declines to answer. It suits chat transcripts, review queues and dashboards where uncertain replies need to stand out from answered ones."
+    }
+  ]
+}

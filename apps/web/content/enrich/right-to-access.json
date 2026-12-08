@@ -1,0 +1,24 @@
+{
+  "slug": "right-to-access",
+  "sourceHash": "96ba6da3020aa943",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Right to access icon for data requests",
+  "description": "Use the right to access icon on screens where people ask to see the data held about them, such as a privacy request form.",
+  "overview": "The right to access covers the request a person makes to see the personal data an organisation holds about them, often called a subject access request or DSAR. In a product it shows up on privacy settings, account data pages and request forms where someone starts that ask. Teams building compliance tools use it to mark the entry point for these requests and the states that follow them.",
+  "useCases": [
+    "The data request section of a privacy settings page",
+    "A subject access request form in a customer account area",
+    "The pending state shown to a user waiting on a DSAR response"
+  ],
+  "faqs": [
+    {
+      "q": "What does the right to access icon mean?",
+      "a": "It stands for a person asking to see the personal data an organisation holds about them. The folder with a lens shows the request to look at what is held, which is the right to access."
+    },
+    {
+      "q": "Where does a subject access request icon belong in a product?",
+      "a": "Place it wherever a user can start or track a request to see their data: the privacy settings page, the account data section, or the status view for a DSAR in progress."
+    }
+  ]
+}

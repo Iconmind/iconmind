@@ -1,0 +1,24 @@
+{
+  "slug": "agent-bookmark",
+  "sourceHash": "c483aa0491b6b27f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent bookmark icon for saved places",
+  "description": "The agent bookmark icon marks a place an agent saved to come back to, used in agent memory panels and saved-place lists.",
+  "overview": "An agent bookmark records a place an agent has marked to return to, so the concept covers both the saved spot and the agent that keeps it. In a product it appears wherever saved places are listed or a return point is set, giving the agent a visible memory of where it left off.",
+  "useCases": [
+    "The saved places list in an agent memory panel",
+    "A marked-for-later row in an agent activity log",
+    "The return point marker an agent sets before leaving a task"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent bookmark icon mean?",
+      "a": "It shows an agent beside a bookmark: a place an agent marked to return to. Use it for saved places and return points rather than for a user's own browser bookmarks."
+    },
+    {
+      "q": "Where does an agent bookmark icon belong in an interface?",
+      "a": "Put it in agent memory panels, saved-place lists and activity logs, next to any entry where an agent has marked a place to come back to later."
+    }
+  ]
+}

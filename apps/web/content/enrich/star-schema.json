@@ -1,0 +1,24 @@
+{
+  "slug": "star-schema",
+  "sourceHash": "235e817505cf2098",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Star schema icon for fact and dimension tables",
+  "description": "The star schema icon stands for a central fact table surrounded by dimension tables, shown in modelling tools and warehouse diagrams.",
+  "overview": "A star schema is a way to organise a warehouse so that one fact table holds the measurements and the dimension tables around it hold the context. Teams drawing that layout need a symbol that reads at a glance, and this icon gives the fact table and its dimensions a single mark. It appears in modelling tools, data dictionaries and architecture diagrams where the shape of the model has to be clear.",
+  "useCases": [
+    "The model diagram in a data warehouse design tool, marking the fact table and its dimensions",
+    "A data dictionary entry that records the grain of a fact table",
+    "Architecture documentation showing how a dimensional model is laid out"
+  ],
+  "faqs": [
+    {
+      "q": "What does a star schema icon represent?",
+      "a": "It represents a star schema: one fact table in the middle with its dimension tables arranged around it, the layout used in dimensional modelling."
+    },
+    {
+      "q": "When should I use the star schema icon instead of a table icon?",
+      "a": "Use it where the point is the shape of the model, such as a warehouse diagram or a data dictionary, rather than a single table."
+    }
+  ]
+}

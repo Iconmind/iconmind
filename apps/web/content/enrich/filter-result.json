@@ -1,0 +1,24 @@
+{
+  "slug": "filter-result",
+  "sourceHash": "8f8821b4bf9b1873",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Filter result icon for kept rows and matches",
+  "description": "Filter result icon: the matching output that made it through a filter, used where a query returns kept rows.",
+  "overview": "A filter result is the output that remains after a query removes everything that does not match. In a retrieval or search interface, it marks the kept rows or matches a user sees once filters are applied, so the label points at what survived rather than at the filter controls themselves.",
+  "useCases": [
+    "The results count above a search list showing how many rows matched",
+    "A summary panel stating what remains after filters are applied",
+    "The empty state shown when no kept rows match the current query"
+  ],
+  "faqs": [
+    {
+      "q": "What does a filter result icon represent?",
+      "a": "It stands for the matching output of a filter: the kept rows or matches that survived the query, as opposed to the filter settings that produced them."
+    },
+    {
+      "q": "Where does a filter result icon belong in a search interface?",
+      "a": "Next to the count or summary of matches, in a results panel, or in the empty state that appears when nothing survived the filter."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "weather-station",
+  "sourceHash": "2891cbcacd5ac64b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Weather station icon for wind and met readings",
+  "description": "The weather station icon marks a mast that measures conditions on site, such as wind speed and direction.",
+  "overview": "A weather station is a fixed mast on site that measures conditions such as wind speed and direction. In a product, the icon marks the place where those readings arrive, so a user can tell live field data from a forecast or a manual entry. It appears on monitoring dashboards, site detail panels and map markers for installed stations.",
+  "useCases": [
+    "The wind speed readout on a site monitoring dashboard",
+    "A map marker for each installed measuring mast",
+    "The station detail panel showing current wind direction"
+  ],
+  "faqs": [
+    {
+      "q": "What does a weather station icon represent?",
+      "a": "It represents a fixed mast that measures conditions on site, drawn with its cups and a vane. The cups and vane are the parts that read wind speed and direction."
+    },
+    {
+      "q": "When should I use a weather station icon instead of a forecast icon?",
+      "a": "Use it for readings taken by a mast on site, such as live wind speed and direction. A forecast icon suits predicted conditions rather than measured ones."
+    }
+  ]
+}

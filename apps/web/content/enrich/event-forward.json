@@ -1,0 +1,24 @@
+{
+  "slug": "event-forward",
+  "sourceHash": "b5edc90b32f91ec7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event forward icon for passing events on",
+  "description": "Event forward icon: an event card with an arrow under its bolt, showing an event relayed to the next handler in a flow.",
+  "overview": "In automation and action flows, an event often arrives at one handler and then has to be passed along to the next one. The Event forward icon marks that relay step, so people reading a flow can see where an event leaves the current handler. It shows up in flow editors, routing rules and logs that trace how an event moved through the system.",
+  "useCases": [
+    "The relay step in a visual automation flow editor",
+    "A routing rule that passes an incoming event to the next handler",
+    "An event log entry showing where an event was forwarded"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Event forward icon mean?",
+      "a": "It shows an event card with an arrow under its bolt: an event that has been passed on to the next handler. Use it to mark a relay step in a flow."
+    },
+    {
+      "q": "When should I use the Event forward icon instead of a plain event icon?",
+      "a": "Use it when the point of the step is passing an event along, as in a routing rule or a relay step in an automation flow, rather than the event itself."
+    }
+  ]
+}

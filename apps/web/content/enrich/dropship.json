@@ -1,0 +1,24 @@
+{
+  "slug": "dropship",
+  "sourceHash": "093de8abbe43ef40",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dropship icon for supplier direct fulfilment",
+  "description": "Order screens use the dropship icon to show goods going from the supplier to the customer, skipping the shop's own stock.",
+  "overview": "Dropship means an order leaves the supplier and reaches the customer without passing through the merchant's own stock. For anyone building a commerce product, the concept matters wherever order routing, supplier assignment and stock ownership are shown. It appears on order detail pages, fulfilment settings and supplier records, often under the search term drop shipping.",
+  "useCases": [
+    "The fulfilment method field on an order detail page, set to supplier direct",
+    "A supplier record showing which products ship straight to customers",
+    "The order routing step that sends a purchase to the supplier instead of the warehouse"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dropship icon mean?",
+      "a": "It represents an order that the supplier ships straight to the customer, so the goods never pass through the shop's own stock."
+    },
+    {
+      "q": "Where should a dropship icon appear in a merchant dashboard?",
+      "a": "On order detail pages and supplier records, next to the fulfilment method, so staff can tell supplier direct shipping from warehouse fulfilment."
+    }
+  ]
+}

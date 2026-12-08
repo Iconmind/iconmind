@@ -1,0 +1,24 @@
+{
+  "slug": "thumbnail-pick",
+  "sourceHash": "2966de19ed33f540",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Thumbnail pick icon for choosing a cover image",
+  "description": "The thumbnail pick icon marks the single frame chosen to represent a set, used where a cover image is selected in a media library.",
+  "overview": "When a product holds many images or frames, one of them usually has to stand for the rest: a video cover, a gallery preview, a project card. A thumbnail pick control is where that choice is made and shown. It appears in media libraries, upload flows and editors, next to the image currently set as the representative.",
+  "useCases": [
+    "The cover image selector on a video upload form",
+    "A gallery grid where one image is marked as the project preview",
+    "The frame picker in a clip editor before publishing"
+  ],
+  "faqs": [
+    {
+      "q": "What does a thumbnail pick icon mean?",
+      "a": "It stands for the one frame or image chosen to represent a whole set, such as the cover image shown for a video or gallery."
+    },
+    {
+      "q": "Where does a thumbnail pick control belong in a product?",
+      "a": "Anywhere a set of images needs one representative: upload forms, media libraries and editors that set a cover or preview."
+    }
+  ]
+}

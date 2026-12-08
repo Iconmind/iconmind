@@ -1,0 +1,24 @@
+{
+  "slug": "candle-chart",
+  "sourceHash": "6baf9e2e809b13d2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Candle chart icon for price and OHLC data",
+  "description": "Candle chart icon marks a trading view where each candle carries one session of open, high, low and close values.",
+  "overview": "A candle chart packs four numbers into each mark: open, high, low and close for one session. Traders read the body and wick together to judge whether buyers or sellers held the session, then compare candles across time to find a trend.",
+  "useCases": [
+    "The chart tab of any trading or portfolio app, where past sessions are drawn candle by candle",
+    "A watchlist row that previews the latest candles for a tracked stock or currency pair",
+    "The OHLC summary panel beside an order ticket, showing the last session's open, high, low and close"
+  ],
+  "faqs": [
+    {
+      "q": "What do the three candles in this icon mean?",
+      "a": "They stand for consecutive trading sessions drawn as candles, each one built from an open, high, low and close. Three in a row suggests a short sequence of sessions rather than a single price point."
+    },
+    {
+      "q": "When should I use a candle chart icon instead of a line chart?",
+      "a": "Use it when the view shows open, high, low and close per session, which is what a candlestick chart or OHLC chart records. A line chart only follows one value over time, so the candle mark would mislead there."
+    }
+  ]
+}

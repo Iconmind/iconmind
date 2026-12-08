@@ -1,0 +1,24 @@
+{
+  "slug": "executor",
+  "sourceHash": "b14f32682219c160",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Executor icon for running agent steps",
+  "description": "Executor icon: the worker that carries out planned steps. It marks the run control and the state where a task is dispatched.",
+  "overview": "In an agent system, the executor is the part that takes the plan and actually does the work: it runs each step and reports back. Product teams use it to label the worker side of an agent, separate from planning, so people can see where a task is carried out. It also appears wherever a run is started or invoked.",
+  "useCases": [
+    "The run button on an agent task panel that dispatches the planned steps",
+    "A worker status row showing which step is currently being carried out",
+    "The invoke action in a step list where a single task is sent to the executor"
+  ],
+  "faqs": [
+    {
+      "q": "What does the executor icon represent in an agent?",
+      "a": "It represents the worker part of an agent, the piece that carries out the planned steps rather than deciding them. Use it to mark the execution side of a run."
+    },
+    {
+      "q": "Where should the executor icon appear in an interface?",
+      "a": "Put it on run and invoke controls, on worker status rows, and anywhere a task is dispatched to be carried out. It helps separate execution from planning in the same view."
+    }
+  ]
+}

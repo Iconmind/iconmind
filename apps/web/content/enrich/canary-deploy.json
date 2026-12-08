@@ -1,0 +1,24 @@
+{
+  "slug": "canary-deploy",
+  "sourceHash": "c1529b2dd2a3f75f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Canary deploy icon for gradual release",
+  "description": "A canary deploy icon stands for a release tried on a slice of traffic first. It marks rollout controls and release status panels.",
+  "overview": "A canary deploy lets a team send a small slice of traffic to a new version and watch it before the rest of the users move over. In a product, the concept shows up wherever releases are planned and watched: rollout settings, traffic split controls and the status of a release in progress. People also search for it as progressive delivery.",
+  "useCases": [
+    "The rollout settings panel where a release is set to reach a slice of traffic first",
+    "A release status view showing a new version running beside the current one",
+    "The traffic split control on a deployment dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a canary deploy mean?",
+      "a": "It is a release that sends a new version to a slice of traffic first, so the team can watch it before the rest of the users move over."
+    },
+    {
+      "q": "When should the canary deploy icon be used instead of a general release icon?",
+      "a": "Use it when the release is gradual and traffic is split between versions. A general release icon fits a full rollout that goes out to everyone at once."
+    }
+  ]
+}

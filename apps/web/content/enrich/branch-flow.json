@@ -1,0 +1,24 @@
+{
+  "slug": "branch-flow",
+  "sourceHash": "20ee9825042b6a5a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Branch icon for conditional flow and routing",
+  "description": "Where a flow forks, the branch icon marks the split. Designers use it on routing and if else steps in automation editors.",
+  "overview": "A branch is the point in a flow where the path divides and routes one way or another. For anyone building an automation or routing tool, it marks the conditional step where a single path becomes two or more. It shows up in flow editors, rule builders and anywhere a user sets up an if else split.",
+  "useCases": [
+    "The condition step in a visual automation builder where one path splits into two",
+    "A routing rule editor showing where a request forks to different handlers",
+    "The decision node on a workflow canvas that sends each case down its own path"
+  ],
+  "faqs": [
+    {
+      "q": "What does a branch icon mean in a flow?",
+      "a": "It marks the point where the path divides and routes one way or another, so it usually labels a conditional or if else step in the flow."
+    },
+    {
+      "q": "When should I use a branch icon instead of an arrow?",
+      "a": "Use it where a path splits into more than one route. An arrow shows a single direction of travel, while a branch shows the fork itself."
+    }
+  ]
+}

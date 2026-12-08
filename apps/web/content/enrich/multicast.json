@@ -1,0 +1,24 @@
+{
+  "slug": "multicast",
+  "sourceHash": "e1b4fcc8dcb1448d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Multicast icon for one to many group delivery",
+  "description": "Sending one copy to many receivers is what the Multicast icon marks. It appears in network configuration and traffic diagrams.",
+  "overview": "Multicast means a sender transmits a single stream that reaches every receiver that joined the group, rather than repeating the same data for each one. For anyone building network tooling, it is the label for that delivery model and for the protocols that manage group membership. It shows up in routing configuration, traffic monitoring and interface settings where an engineer chooses how traffic is addressed.",
+  "useCases": [
+    "The group address field in a network interface configuration panel",
+    "A routing table row showing one to many delivery for a subnet",
+    "The membership status shown on a multicast group monitoring screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Multicast icon mean?",
+      "a": "It represents data sent once and delivered to everyone who asked for it, the one to many model rather than separate copies to each receiver."
+    },
+    {
+      "q": "Where does a multicast icon appear in network software?",
+      "a": "Common places are interface configuration panels, routing tables and group membership views, where an engineer sets or checks how traffic is addressed to a group."
+    }
+  ]
+}

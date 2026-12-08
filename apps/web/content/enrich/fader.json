@@ -1,0 +1,24 @@
+{
+  "slug": "fader",
+  "sourceHash": "a0a0c14c2212fcf6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fader icon for audio mix level control",
+  "description": "The fader icon marks a level you slide to where it sounds right, used on channel strips and mix controls in audio interfaces.",
+  "overview": "A fader is the control you slide to set a level in a mix, so the icon stands for volume and balance rather than a simple on or off. In a product it marks the channel strips of a mixer, the level slider on a track, and any place a value is dragged up or down to taste. Developers also search for it as a vertical slider, since the same control appears in settings panels outside audio work.",
+  "useCases": [
+    "The channel strip of a mixing console, beside the level readout for each track",
+    "A track volume slider in the editor of a music or podcast app",
+    "The vertical slider in a settings panel where a value is dragged to set a level"
+  ],
+  "faqs": [
+    {
+      "q": "What does a fader icon mean in an audio interface?",
+      "a": "It stands for a level in a mix that you slide to where it sounds right. The icon marks the control that sets how loud a channel or track sits against the others."
+    },
+    {
+      "q": "When should I use a fader icon instead of a plain slider icon?",
+      "a": "Use the fader when the control sets a level in a mix, such as a channel strip or track volume. A plain slider fits settings where the value is not a level."
+    }
+  ]
+}

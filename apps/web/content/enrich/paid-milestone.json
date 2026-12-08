@@ -1,0 +1,24 @@
+{
+  "slug": "paid-milestone",
+  "sourceHash": "f95bcdae15d9a075",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Paid milestone icon for payment on delivery",
+  "description": "Billing screens use the paid milestone icon to show a payment released once a project point is reached.",
+  "overview": "A paid milestone ties money to progress: the payment is held until a defined point in the work is reached, then released. For a product team this means the billing state has to track both the milestone and the payment, so people can see what is owed and what has already been paid out. It shows up in project billing views, delivery confirmations and payment schedules.",
+  "useCases": [
+    "The milestone list on a project billing page, showing which payments have been released",
+    "A payment schedule row that marks a milestone as paid on delivery",
+    "The confirmation step after a client signs off a milestone and the invoice is raised"
+  ],
+  "faqs": [
+    {
+      "q": "What does a paid milestone mean?",
+      "a": "It is a payment that is released when a set point in the work is reached, rather than at the start or on a fixed date. The flag on the banknote marks that point."
+    },
+    {
+      "q": "When should this icon appear in a billing interface?",
+      "a": "Use it wherever a payment is tied to a milestone: the payment schedule, the milestone list on a project, or the confirmation shown once a milestone is marked as paid."
+    }
+  ]
+}

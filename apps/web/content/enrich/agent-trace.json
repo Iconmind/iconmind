@@ -1,0 +1,24 @@
+{
+  "slug": "agent-trace",
+  "sourceHash": "8ce067f038fdd56e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent trace icon for run step history",
+  "description": "An agent trace icon marks the ordered record of steps a run took, shown in run history panels and execution logs.",
+  "overview": "An agent trace is the ordered record of the steps a run took, so anyone reading a run can see what happened and in what sequence. In a product it marks the place where that record lives: a run history panel, a step log, or a detail view opened from a run list. Teams reach for it when they need to follow a single execution from start to finish.",
+  "useCases": [
+    "The run history panel that lists each step an agent took in order",
+    "A step log tab on the detail view of a single run",
+    "The expandable row in an execution trace table that shows the sequence of steps"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent trace icon mean?",
+      "a": "It stands for the ordered steps a run took. The ring with a trail of points shows a run and the sequence of steps that followed from it."
+    },
+    {
+      "q": "Where should an agent trace icon appear in an interface?",
+      "a": "Put it where the record of a run is shown or opened: run history panels, step log tabs, and rows in an execution trace table that expand to show each step."
+    }
+  ]
+}

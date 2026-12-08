@@ -1,0 +1,24 @@
+{
+  "slug": "circuit-close",
+  "sourceHash": "350601046eaf75e0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Circuit closed icon for breaker reset",
+  "description": "The circuit closed icon marks a breaker that has reset and is passing traffic again, shown on status boards and incident timelines.",
+  "overview": "A closed breaker is the state a team wants to see: the switch has reset and traffic is flowing through the circuit again. In a product, that state appears on status boards, incident timelines and service health panels, where a reader needs to tell a closed breaker from an open one at a glance. Searches for breaker reset usually land on this state.",
+  "useCases": [
+    "The service health panel that lists each breaker as open or closed",
+    "The recovery step of an incident timeline after a breaker reset",
+    "A status board row showing traffic flowing through a closed circuit"
+  ],
+  "faqs": [
+    {
+      "q": "What does a closed circuit breaker mean?",
+      "a": "A closed breaker has reset and is passing traffic through the circuit. It is the healthy state, as opposed to an open breaker that has tripped and stopped the flow."
+    },
+    {
+      "q": "When should the circuit closed icon appear in an interface?",
+      "a": "Use it wherever a breaker's state is shown: status boards, service health panels and incident timelines, so a reader can tell a closed breaker from an open one at a glance."
+    }
+  ]
+}

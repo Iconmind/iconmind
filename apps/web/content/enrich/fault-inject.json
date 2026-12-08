@@ -1,0 +1,24 @@
+{
+  "slug": "fault-inject",
+  "sourceHash": "b07ee39d7eaad112",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fault injection icon for chaos tests",
+  "description": "Chaos experiment screens use the fault injection icon to mark where failures are introduced on purpose, so teams can see what breaks.",
+  "overview": "Fault injection means breaking a system on purpose so you find its weak points before real failures do. For teams building and running software, it marks the step where an experiment adds a failure and watches how the service responds. The fault injection icon labels those experiment controls, results and schedules in a chaos engineering workflow.",
+  "useCases": [
+    "The experiment setup form where a team chooses which failure to inject",
+    "A run history list showing which chaos tests passed and which exposed a weakness",
+    "The status badge on a service that is currently under an active fault injection run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the fault injection icon mean?",
+      "a": "It stands for deliberately introducing a failure into a system, a chaos test, so teams can see how the software reacts and recovers before a real incident happens."
+    },
+    {
+      "q": "Where does a fault injection icon appear in a product?",
+      "a": "It usually marks chaos experiment controls, such as the setup form, the run history and the status of a service under an active test."
+    }
+  ]
+}

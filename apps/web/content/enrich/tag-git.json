@@ -1,0 +1,24 @@
+{
+  "slug": "tag-git",
+  "sourceHash": "cabe7282c35c92ef",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Git tag icon for pinned release versions",
+  "description": "The git tag icon stands for a named commit pinned to a version label. It shows up in release lists and version pickers.",
+  "overview": "A git tag gives a commit a name, so a release can be pointed at by a version label instead of a long hash. In a product that builds on version control, the tag is what ties a shipped build to a specific point in history. It shows up wherever releases are listed, compared or checked out.",
+  "useCases": [
+    "The release header of a repository page, showing the tag a build was cut from",
+    "A version picker in a changelog, marking which tag each entry belongs to",
+    "The tag list on a commit detail view, next to the pinned version label"
+  ],
+  "faqs": [
+    {
+      "q": "What does a git tag icon represent?",
+      "a": "It represents a git tag: a commit with a name on it, a pinned version label. Teams use it to mark a specific commit as a release point rather than referring to it by hash."
+    },
+    {
+      "q": "When should I use a git tag icon instead of a commit icon?",
+      "a": "Use it when the point is the name or version label attached to a commit, such as a release list or version picker. A plain commit icon fits general history views where no tag is involved."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "model-card",
+  "sourceHash": "0d489fbef2a4f694",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model card icon for model specs",
+  "description": "Model card icon: the page setting out what a model is, how it was trained and where it is safe to use, shown in model listings.",
+  "overview": "A model card gathers what a model is, how it was trained and where it is safe to use onto one page. For a team shipping AI features, it is the reference that reviewers and downstream users read before adopting a model. It shows up in model listings, review screens and documentation links.",
+  "useCases": [
+    "The model detail page of an internal registry, next to the version number",
+    "A review checklist item asking for the spec sheet before a model is approved",
+    "A documentation sidebar link from an integration guide to the model's card"
+  ],
+  "faqs": [
+    {
+      "q": "What does a model card icon represent?",
+      "a": "It represents a model card: a single page stating what the model is, how it was trained and where it is safe to use, often searched as a spec sheet."
+    },
+    {
+      "q": "Where should a model card icon appear in a product?",
+      "a": "Beside model entries in a registry or listing, on model detail and review screens, and as a link from documentation where capabilities and limitations are discussed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "similarity-dot",
+  "sourceHash": "1cd4f8a8133e53d2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dot product icon for vector similarity scores",
+  "description": "The dot product icon represents the inner product of two vectors, used in search and retrieval interfaces to show similarity scores.",
+  "overview": "The dot product, also called the inner product, measures how much one vector extends along another. In retrieval and search interfaces it often appears as the similarity score between a query and a document, or as an unnormalised similarity value in ranking results. Use it wherever a raw inner product needs a clear label.",
+  "useCases": [
+    "The similarity score column in a vector search results table",
+    "A tooltip on a ranking score showing the inner product value",
+    "The metric selector in a retrieval evaluation dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dot product icon represent?",
+      "a": "It represents the inner product of two vectors, showing how far one vector reaches along another. In interfaces it labels similarity scores or unnormalised similarity values."
+    },
+    {
+      "q": "When should I use the dot product icon instead of a cosine icon?",
+      "a": "Use it when the score is an unnormalised similarity, the raw inner product. A cosine icon fits when vectors are normalised and only direction matters."
+    }
+  ]
+}

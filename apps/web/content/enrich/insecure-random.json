@@ -1,0 +1,24 @@
+{
+  "slug": "insecure-random",
+  "sourceHash": "3df4ad197a2f5e5e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Insecure random icon for weak PRNG risk",
+  "description": "Security panels use the insecure random icon to flag a generator whose output can be predicted by an attacker.",
+  "overview": "Insecure random covers the case where a program draws values from a source an attacker can predict, such as a weak PRNG or a seeded generator reused across sessions. For a team building a product, it is a finding to surface and fix, not a state to ship. It appears in security review reports, static analysis results and code scanning dashboards, next to the line or function that needs a stronger source.",
+  "useCases": [
+    "A static analysis finding that flags a call to a predictable random function",
+    "The security review checklist row for entropy sources in session tokens",
+    "A code scanning dashboard grouping weak PRNG warnings by file"
+  ],
+  "faqs": [
+    {
+      "q": "What does an insecure random finding mean?",
+      "a": "It means the random values come from a source an attacker can predict, so anything built on them, such as tokens or keys, can be guessed rather than brute forced."
+    },
+    {
+      "q": "Where does the insecure random icon appear in a product?",
+      "a": "Usually in security review reports, static analysis results and code scanning dashboards, marking the line or function that relies on a weak PRNG."
+    }
+  ]
+}

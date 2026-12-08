@@ -1,0 +1,24 @@
+{
+  "slug": "folder-archive",
+  "sourceHash": "0bcc35b4a24ac1e9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder archive icon for packed directories",
+  "description": "The folder archive icon stands for a directory that is packed and stored, used in file lists and backup views.",
+  "overview": "A folder archive is a directory that has been packed into a single stored item, so people can keep it out of the way without deleting it. In a product it shows up wherever directories are listed or managed, giving users a quick way to tell an archived folder from one still in active use. It is also searched as a zipped directory, which is the same idea: a folder packed down and set aside.",
+  "useCases": [
+    "The archived folders section of a file manager sidebar",
+    "A backup tool listing directories that were packed and stored",
+    "The status badge on a folder row showing it has been archived"
+  ],
+  "faqs": [
+    {
+      "q": "What does a folder archive icon mean?",
+      "a": "It represents a folder that has been packed and put away, so the directory is stored rather than in active use. The box on the folder marks it as archived."
+    },
+    {
+      "q": "When should I use the folder archive icon instead of a plain folder icon?",
+      "a": "Use it where the directory has been packed or stored, such as an archived folders list or a backup view. A plain folder icon suits directories still in normal use."
+    }
+  ]
+}

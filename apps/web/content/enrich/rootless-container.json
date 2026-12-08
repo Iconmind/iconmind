@@ -1,0 +1,24 @@
+{
+  "slug": "rootless-container",
+  "sourceHash": "538a514d1ba90383",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rootless container icon for non-root users",
+  "description": "Rootless container icon marks a container that runs as an ordinary user, shown in the security section of a deployment form.",
+  "overview": "Rootless containers run as an ordinary user rather than root, so a process that escapes the container has no root privileges on the host. Teams building or operating container platforms use the concept when they configure how a workload starts and who it runs as. The icon marks that setting in deployment forms, security summaries and documentation about unprivileged runs.",
+  "useCases": [
+    "The security section of a container deployment form, next to the run-as-user setting",
+    "A pod security summary row that reports whether the workload runs unprivileged",
+    "Setup guide step for starting a container as a non-root user on the host"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rootless container mean?",
+      "a": "It means the container runs as an ordinary user and never as root, so the process inside has no root privileges on the host even if it escapes the container."
+    },
+    {
+      "q": "When should I show the rootless container icon?",
+      "a": "Use it wherever the run-as-user setting appears: deployment forms, security summaries and setup guides that describe running a container as an unprivileged user."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "rain-chance",
+  "sourceHash": "015484d024f79fc1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chance of rain icon for probability forecasts",
+  "description": "Forecast screens use the chance of rain icon to show how likely rain is at a location. It marks the percent figure in a daily outlook.",
+  "overview": "A chance of rain figure tells someone how likely rain is at a place and time, so they can decide whether to carry a jacket or move a plan indoors. In a weather product it sits beside the percent value in a daily forecast row, an hourly outlook or a rain alert, giving the number a label people can read at a glance. Searches for how likely the rain is often lead here.",
+  "useCases": [
+    "The daily forecast row in a weather app, next to the percent chance of rain",
+    "An hourly outlook strip where each hour shows its rain probability",
+    "A rain alert notification that states how likely rain is before an outdoor event"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chance of rain icon mean?",
+      "a": "It stands for the probability that rain will fall at a given place and time, shown as a percent under a cloud with one drop. It labels the percent figure in a forecast."
+    },
+    {
+      "q": "When should I use the chance of rain icon instead of a rain icon?",
+      "a": "Use it when the interface shows a probability, such as a percent chance in a daily or hourly forecast. A plain rain icon suits a definite rain condition rather than a likelihood."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "ethernet",
+  "sourceHash": "fa08f17943bc46c4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Ethernet icon for wired network and RJ45 ports",
+  "description": "Network settings use the Ethernet icon to mark a wired connection, alongside the RJ45 port and its link state.",
+  "overview": "Ethernet covers the wired side of networking: a device joined to a network through a cable and an RJ45 port rather than over the air. In a product it shows up wherever a connection type or link state is reported, so people can tell a cable link from a wireless one at a glance. Searches for lan port usually land on this same symbol.",
+  "useCases": [
+    "The connection type row in a device's network settings screen",
+    "A port status list on a switch or router admin page",
+    "The link indicator beside a machine's hostname in an inventory view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Ethernet icon represent?",
+      "a": "It represents a wired network connection: an RJ45 plug with its clip and pins, the connector used for a cable link between a device and a network."
+    },
+    {
+      "q": "When should I use the Ethernet icon instead of a wireless symbol?",
+      "a": "Use it wherever the interface reports a cable link, such as a port status panel or a connection type field, so the wired connection is distinct from a wireless one."
+    }
+  ]
+}

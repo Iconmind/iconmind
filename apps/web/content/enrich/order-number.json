@@ -1,0 +1,24 @@
+{
+  "slug": "order-number",
+  "sourceHash": "92fd76db5ef21438",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Order number icon for order references",
+  "description": "The order number icon marks the reference that identifies one order, used on receipts and confirmation screens.",
+  "overview": "An order number is the reference that names one order, so a customer and a support agent can point at the same purchase. In a product it appears on receipts, confirmation screens and any place where someone looks up or quotes an order. It is also searched as an order reference, which is the same thing under another name.",
+  "useCases": [
+    "The confirmation screen shown after checkout, next to the order number",
+    "A receipt panel in account history where a past order is opened",
+    "Support ticket form field for the order reference being queried"
+  ],
+  "faqs": [
+    {
+      "q": "What does an order number icon mean?",
+      "a": "It stands for the reference that names one order, the number a customer quotes when asking about a purchase and the one printed on a receipt."
+    },
+    {
+      "q": "Where should an order number icon appear in a checkout flow?",
+      "a": "On the confirmation screen after payment and on any receipt or order history view, so the reference is easy to find when someone needs to quote it."
+    }
+  ]
+}

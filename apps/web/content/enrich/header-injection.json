@@ -1,0 +1,24 @@
+{
+  "slug": "header-injection",
+  "sourceHash": "5fbb55fe8f3d4a34",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Header injection icon for HTTP header attacks",
+  "description": "Header injection icon: a header line with a bolt beneath it, marking where a smuggled line break splits a response.",
+  "overview": "Header injection covers attacks that slip extra line breaks into an HTTP header so the server writes headers or body content the developer never intended. For anyone building a product, it belongs wherever untrusted input reaches a header: request handling, redirects and cookie setting. Security tooling uses the same mark to flag a finding, and the phrase CRLF injection names the carriage return and line feed characters at the centre of it.",
+  "useCases": [
+    "A security finding row in a vulnerability scanner report",
+    "The request inspection panel of a proxy or API debugging tool",
+    "A warning state on a form field that feeds a redirect header"
+  ],
+  "faqs": [
+    {
+      "q": "What does the header injection icon mean?",
+      "a": "It marks a header line with a line break smuggled into it, the pattern behind attacks that add headers or split a response."
+    },
+    {
+      "q": "Where does header injection show up in a security report?",
+      "a": "As a finding on any input that reaches a response header, such as a redirect target or a cookie value, often labelled CRLF injection."
+    }
+  ]
+}

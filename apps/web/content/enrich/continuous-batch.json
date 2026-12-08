@@ -1,0 +1,24 @@
+{
+  "slug": "continuous-batch",
+  "sourceHash": "a674030887bf12a1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Continuous batching icon for request streams",
+  "description": "Scheduling screens use the continuous batching icon to show new requests joining a run that is already serving earlier ones.",
+  "overview": "Continuous batching describes a serving pattern where new requests join a run that is already in progress instead of waiting for the current batch to finish. For anyone building an inference or job service, it is the scheduling choice that keeps the queue moving and the workers busy. It shows up in serving dashboards, throughput charts and request queue views, often labelled as in-flight batching.",
+  "useCases": [
+    "The throughput panel of an inference serving dashboard",
+    "A request queue view that shows new arrivals joining a running batch",
+    "Scheduler settings where in-flight batching is switched on or off"
+  ],
+  "faqs": [
+    {
+      "q": "What does continuous batching mean?",
+      "a": "New requests board the moving train while others are still being served, so a batch keeps accepting work instead of waiting for the current run to finish."
+    },
+    {
+      "q": "Where does the continuous batching icon belong in a product?",
+      "a": "On serving and scheduling screens: throughput panels, request queue views and the settings where in-flight batching is enabled."
+    }
+  ]
+}

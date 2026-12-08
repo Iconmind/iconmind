@@ -1,0 +1,24 @@
+{
+  "slug": "page-alert",
+  "sourceHash": "42bbf395909ef98e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Page alert icon for warning banners",
+  "description": "A page alert icon shows a window carrying a warning. It marks site notices and status rows where a page has a problem.",
+  "overview": "A page alert signals that something on a screen needs attention, so people building a product use it wherever a warning applies to a whole page rather than a single field. It shows up in site notices, error banners and layout previews that flag a problem before someone opens the page.",
+  "useCases": [
+    "The warning banner at the top of a settings page that failed to save",
+    "A site notice row in an admin dashboard listing pages with problems",
+    "The status column of a page list that marks screens with an active alert"
+  ],
+  "faqs": [
+    {
+      "q": "What does the page alert icon mean?",
+      "a": "It shows a window with an alert mark inside, standing for a page that carries a warning. Use it when the warning applies to the whole screen or site notice rather than to one input."
+    },
+    {
+      "q": "When should I use a page alert icon instead of a general alert icon?",
+      "a": "Use it when the warning concerns a page or window as a whole, such as a site notice or a banner about a screen that failed. A general alert icon suits warnings that are not tied to a page."
+    }
+  ]
+}

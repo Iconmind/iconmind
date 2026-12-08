@@ -1,0 +1,24 @@
+{
+  "slug": "score-distribution",
+  "sourceHash": "bafa71e3a9b8f59b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Score distribution icon for histogram charts",
+  "description": "A score distribution icon labels the histogram panel where the spread of scores across buckets is charted.",
+  "overview": "A score distribution view answers the question of where the scores actually landed, grouping results into buckets so the spread is visible at a glance. In an LLM observability product it sits beside evaluation results, model comparisons and scoring dashboards. Teams reach for it when a single average hides the shape of the results.",
+  "useCases": [
+    "The histogram panel on an evaluation results page",
+    "A model comparison screen showing how scores spread across buckets",
+    "The summary card for a scoring run, opened to check the spread"
+  ],
+  "faqs": [
+    {
+      "q": "What does the score distribution icon represent?",
+      "a": "It represents the spread of scores across buckets, drawn as a histogram. The icon labels the view where you see where the scores actually landed rather than a single summary number."
+    },
+    {
+      "q": "When should I use the score distribution icon instead of a chart icon?",
+      "a": "Use it when the screen is specifically about how scores are spread across buckets, such as an evaluation or scoring dashboard. A general chart icon fits any plot, while this one names the histogram of scores."
+    }
+  ]
+}

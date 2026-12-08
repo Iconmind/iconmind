@@ -1,0 +1,24 @@
+{
+  "slug": "seed",
+  "sourceHash": "6ca4e18679dde2ee",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Seed icon for reproducible random generation",
+  "description": "The seed icon stands for the starting value a random generation grows from, and it marks the field where you set or lock that value.",
+  "overview": "A seed is the starting value that a random or generative process grows from. When you fix it, the same input can be run again and produce the same output, which matters when you need to compare results or report a bug. In a product it appears next to the seed field in a generation form, in run settings, and in the record of a past run.",
+  "useCases": [
+    "The seed field in a text or image generation form",
+    "Run settings panel where a fixed seed is enabled",
+    "The metadata line of a saved generation in run history"
+  ],
+  "faqs": [
+    {
+      "q": "What does a seed icon mean in a generation tool?",
+      "a": "It marks the starting value a random or generative process grows from. Setting it lets the same input be run again and produce the same output, which helps when comparing results or reporting a bug."
+    },
+    {
+      "q": "When should I show a seed icon instead of a label?",
+      "a": "Use it where space is tight and the seed is a secondary control, such as a run settings panel or the metadata of a saved run. Keep a text label on the main generation form, where people set the value for the first time."
+    }
+  ]
+}

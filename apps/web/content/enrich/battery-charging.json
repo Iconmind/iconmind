@@ -1,0 +1,24 @@
+{
+  "slug": "battery-charging",
+  "sourceHash": "b79101bc35a67b00",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Battery charging icon for power status",
+  "description": "The battery charging icon marks a device that is plugged in and taking power, shown on status bars and device panels.",
+  "overview": "Battery charging covers the moment a device is plugged in and taking power, a state users check to know whether they can keep working or need to find a cable. It appears on status bars, device panels and settings screens where the current power state is reported. Developers also search for it as plugged in when labelling that state in an interface.",
+  "useCases": [
+    "The status bar of a laptop or phone showing that the device is plugged in",
+    "A device card in a settings screen reporting the current power state",
+    "The charging row of a battery panel in a system monitoring dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the battery charging icon mean?",
+      "a": "It shows a battery with a bolt through it, meaning power is going in and the device is charging now rather than running on stored charge."
+    },
+    {
+      "q": "When should I show the battery charging icon instead of a full battery?",
+      "a": "Show it while the device is plugged in and taking power. A full battery marks a charge level, while this icon reports the charging state itself."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "stale-memory",
+  "sourceHash": "74ad6ba6e1bfeac0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stale memory icon for outdated context",
+  "description": "Stale memory icon marks a stored memory that no longer matches the thing it describes, used in AI context panels and memory lists.",
+  "overview": "Stale memory covers the case where something an AI system stored earlier no longer matches the thing it describes. For a product team, it is a way to show that a saved memory or context entry has aged past its usefulness. It shows up in memory lists, context panels and review screens where someone decides what to keep.",
+  "useCases": [
+    "The memory list in an AI assistant settings page, flagging entries that no longer match current data",
+    "A context panel badge on a stored memory that has gone out of date",
+    "The review step where a user clears old memory entries before a new session"
+  ],
+  "faqs": [
+    {
+      "q": "What does the stale memory icon mean?",
+      "a": "It marks a stored memory that is older than the thing it describes, so the saved context no longer matches the current state."
+    },
+    {
+      "q": "When should I use the stale memory icon in an interface?",
+      "a": "Use it wherever saved context is listed or reviewed, to point out entries that are outdated and may need refreshing or removal."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "corrective-action",
+  "sourceHash": "42984536216145f7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Corrective action icon for incident fixes",
+  "description": "A corrective action icon marks the follow-up fix logged after an incident. It shows up in review checklists and remediation backlogs.",
+  "overview": "A corrective action is the change a team commits to after an incident so the same failure cannot happen again. In a product it appears as a tracked item in incident reviews and remediation backlogs, where each entry names the fix and its owner. Teams also log it as preventive action when the goal is to stop a known risk from reaching users.",
+  "useCases": [
+    "The follow-up task list in a post-incident review",
+    "A remediation backlog column for fixes still open",
+    "The action item row on an incident report"
+  ],
+  "faqs": [
+    {
+      "q": "What does a corrective action icon represent?",
+      "a": "It represents the change made after an incident so the same failure cannot happen the same way again. Teams log it as a follow-up task with an owner and a status."
+    },
+    {
+      "q": "How is corrective action different from preventive action?",
+      "a": "Corrective action responds to something that already went wrong and records the fix. Preventive action covers a known risk before it reaches users, and both appear as tracked items in incident reviews."
+    }
+  ]
+}

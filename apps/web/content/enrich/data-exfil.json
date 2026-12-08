@@ -1,0 +1,24 @@
+{
+  "slug": "data-exfil",
+  "sourceHash": "fde0dd0d6eac9bbd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data exfiltration icon for a leak alert",
+  "description": "A data exfiltration icon marks data that left through the wall, a leak or a breach, and it appears in security alerts and audit logs.",
+  "overview": "Data exfiltration covers any case where data leaves through the wall: a leak, an escape or a breach. Teams building security products use the concept to flag events where information moved out of a network or account without approval. It shows up in alert lists, incident timelines and audit logs, often next to the volume or destination of the data that left.",
+  "useCases": [
+    "An alert row in a security dashboard flagging a suspected data exfiltration event",
+    "The incident timeline entry recording when data left the network",
+    "An audit log filter for breach events where records were sent outside"
+  ],
+  "faqs": [
+    {
+      "q": "What does the data exfiltration icon mean?",
+      "a": "It stands for data that left through the wall, a leak or a breach. Use it where a product needs to mark information that moved out of a network or account without approval."
+    },
+    {
+      "q": "When should I use the data exfiltration icon instead of a general warning?",
+      "a": "Use it when the event is specifically about data leaving, such as a leak or a breach, rather than a generic warning. A general alert icon fits unknown problems; this one names what happened."
+    }
+  ]
+}

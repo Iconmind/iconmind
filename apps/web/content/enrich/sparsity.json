@@ -1,0 +1,24 @@
+{
+  "slug": "sparsity",
+  "sourceHash": "de113340da7cf361",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sparsity icon for sparse matrix data",
+  "description": "A matrix that is mostly zeros on purpose, so it computes faster: the sparsity icon marks sparse data views and model settings.",
+  "overview": "Sparsity means a matrix is mostly zeros on purpose, which lets the computation run faster. For anyone building a model or a data tool, the concept shows up wherever sparse data is stored, inspected or configured, and the icon gives that state a quick visual marker. Developers often search for it as sparse-matrix when they need to label a view or a setting.",
+  "useCases": [
+    "The matrix summary panel of a model inspection view, marking entries stored as zeros",
+    "A data settings toggle that switches a layer to a sparse representation",
+    "Column headers in a tensor viewer where most cells hold zeros"
+  ],
+  "faqs": [
+    {
+      "q": "What does sparsity mean in a matrix?",
+      "a": "A matrix is sparse when most of its entries are zeros on purpose. Storing and computing only the non-zero values is what makes the operation faster."
+    },
+    {
+      "q": "When should I show the sparsity icon in an interface?",
+      "a": "Use it wherever a matrix or tensor is mostly zeros: a data summary panel, a storage setting, or a viewer that marks zero entries, so the state is clear at a glance."
+    }
+  ]
+}

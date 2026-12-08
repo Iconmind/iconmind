@@ -1,0 +1,24 @@
+{
+  "slug": "kv-evict",
+  "sourceHash": "4690f3b3d12e8863",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "KV evict icon for dropping cached entries",
+  "description": "The KV evict icon shows a cache letting its oldest entries go to make room. It belongs where memory limits are set.",
+  "overview": "A key-value cache grows until it hits a memory limit, then has to let entries go. The KV evict concept covers that release: the oldest entries drop so the cache can keep serving. It shows up wherever cache size and eviction policy are configured, and in the state that reports entries being dropped.",
+  "useCases": [
+    "The eviction policy setting on a key-value cache configuration screen",
+    "A memory pressure warning in an inference dashboard",
+    "The cache size control in a serving configuration panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does KV evict mean in a cache?",
+      "a": "It refers to a key-value cache releasing its oldest entries to make room, so memory stays within a set limit. The icon marks that policy or the state where entries are dropped."
+    },
+    {
+      "q": "When should a cache eviction control appear?",
+      "a": "Wherever cache size and eviction policy are configured, or where a dashboard reports entries being dropped under memory pressure. The icon labels the setting or the state."
+    }
+  ]
+}

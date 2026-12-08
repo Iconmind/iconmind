@@ -1,0 +1,24 @@
+{
+  "slug": "prefilter",
+  "sourceHash": "a6625279b9bc6bad",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pre-filter icon for metadata-first search",
+  "description": "The Pre-filter icon marks the step that narrows candidates before a search runs, shown in retrieval settings and query builders.",
+  "overview": "Pre-filtering means cutting the candidate set down before the search itself runs, so the query only has to look at what is left. In a retrieval product it shows up wherever someone sets conditions ahead of a query, such as metadata filters on a collection or a scope chosen before results load. People often arrive searching for filter then search, and the icon marks that ordering.",
+  "useCases": [
+    "The metadata conditions panel in a retrieval query builder, set before the search runs",
+    "A collection scope selector on a document search screen, applied ahead of the query",
+    "The advanced filters step of a RAG pipeline configuration form"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Pre-filter icon mean?",
+      "a": "It stands for narrowing the candidates first, then searching what is left, so the query runs against a smaller set."
+    },
+    {
+      "q": "Where does a pre-filter step belong in a search interface?",
+      "a": "Ahead of the query: in metadata conditions, a collection scope or a pipeline configuration form that is applied before results load."
+    }
+  ]
+}

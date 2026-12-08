@@ -1,0 +1,24 @@
+{
+  "slug": "time-shift",
+  "sourceHash": "dffd9d3f992f775d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Time shift icon for rescheduling a schedule",
+  "description": "Moving a schedule to a later time is what the time shift icon stands for, and it sits on reschedule buttons in calendars.",
+  "overview": "Time shift covers the case where a schedule moves to a later time instead of being cancelled or deleted. In a product it marks the control that pushes a planned slot forward, so people can tell a reschedule apart from a removal. It belongs wherever a date or time can be adjusted, from a calendar entry to a task list row.",
+  "useCases": [
+    "The reschedule button on a calendar event, next to the option to cancel it",
+    "A task row menu where a due date moves to a later day",
+    "The confirmation step after a booking time is pushed forward"
+  ],
+  "faqs": [
+    {
+      "q": "What does the time shift icon mean?",
+      "a": "It stands for shifting a schedule to a later time. The timer dial, bar and arrow on its face show a planned time being moved forward, so it reads as reschedule rather than delete or cancel."
+    },
+    {
+      "q": "When should I use the time shift icon instead of a plain clock?",
+      "a": "Use it on the control that moves a schedule later, such as a reschedule button or a menu item that pushes a due date forward. A plain clock marks a time itself, while this icon marks the action of changing it."
+    }
+  ]
+}

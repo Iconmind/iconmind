@@ -1,0 +1,24 @@
+{
+  "slug": "consent-withdraw",
+  "sourceHash": "a8dbb28116175c17",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Withdraw consent icon for privacy settings",
+  "description": "Use the withdraw consent icon where people revoke permission they granted earlier, such as privacy settings.",
+  "overview": "Consent is not permanent, and a product needs a clear way for someone to take it back. This icon marks the control that records a withdrawal: a clipboard with a minus on it, showing permission given and then removed. It appears in privacy settings, account screens and anywhere a person manages what they have agreed to.",
+  "useCases": [
+    "The revoke consent button on an account privacy settings page",
+    "A consent withdrawal entry in a compliance audit log",
+    "The opt out control in a cookie preferences panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the withdraw consent icon mean?",
+      "a": "It shows a clipboard with a minus on it: permission that was given and is now taken back. Use it wherever someone revokes consent they granted earlier."
+    },
+    {
+      "q": "Where should a withdraw consent control appear in a product?",
+      "a": "Place it in privacy settings, account screens or a cookie preferences panel, next to the record of what the person agreed to, so revoking consent is easy to find."
+    }
+  ]
+}

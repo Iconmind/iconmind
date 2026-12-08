@@ -1,0 +1,24 @@
+{
+  "slug": "panel-right-close",
+  "sourceHash": "719d1cdd5ac41f51",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Panel right close icon for hiding an inspector",
+  "description": "The panel right close icon marks the control that collapses a side inspector, so the main view regains the space the panel was using.",
+  "overview": "When a product puts an inspector or details panel on the right, someone has to be able to put it away again. This icon labels that control: it tells a user the panel will fold back rather than close the whole window. It appears on the toggle at the edge of the panel, in the toolbar above a canvas, and on any button that restores space to the main view.",
+  "useCases": [
+    "The toggle button at the top of a right hand inspector panel",
+    "A toolbar control that hides a details drawer on a document editor",
+    "The collapse action in the header of a properties sidebar"
+  ],
+  "faqs": [
+    {
+      "q": "What does the panel right close icon mean?",
+      "a": "It stands for collapsing a panel on the right side of a window, such as an inspector or details view, so the main content takes the space back. The chevron points back at the panel to show the direction it will move."
+    },
+    {
+      "q": "How is this different from a plain close icon?",
+      "a": "A close icon usually dismisses a dialog or removes something. This one hides a side panel that can be reopened, which is why it is often drawn as a chevron rather than an X."
+    }
+  ]
+}

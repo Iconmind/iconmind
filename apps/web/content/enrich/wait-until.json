@@ -1,0 +1,24 @@
+{
+  "slug": "wait-until",
+  "sourceHash": "6cbfb615a47bf7cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Wait until icon for a timed delay step",
+  "description": "The wait until icon stands for a pause in a flow that lets go when the clock says go, and it sits on schedule steps in builders.",
+  "overview": "Wait until means a flow does not run at once; it halts at a step and lets go when a chosen time arrives, then the next step runs. In an automation builder, the wait until icon marks that scheduled resume node, so a reader can tell where a run is parked until its moment. It is also searched as delay until and scheduled resume.",
+  "useCases": [
+    "The scheduled resume node in an automation flow editor",
+    "A pause step that holds a run until a set date and time",
+    "The timeline row that lists runs waiting for a timed resume"
+  ],
+  "faqs": [
+    {
+      "q": "What does a wait until icon mean in a flow?",
+      "a": "It marks the point where a flow is held until a set time arrives. The step does not continue at once; it pauses, and when the clock reaches the chosen moment, the rest of the flow proceeds."
+    },
+    {
+      "q": "Is the wait until icon the same as a delay until step?",
+      "a": "Yes. People search for it as wait until, delay until or scheduled resume, and all three name the same idea: a step that holds a flow until a moment you set, then lets it continue."
+    }
+  ]
+}

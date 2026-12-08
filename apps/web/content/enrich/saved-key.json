@@ -1,0 +1,24 @@
+{
+  "slug": "saved-key",
+  "sourceHash": "e4582404b12f649c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Saved key icon for stored credentials",
+  "description": "The saved key icon marks a credential kept for reuse in future runs, so it appears where stored keys are listed and picked again.",
+  "overview": "A saved key is a credential kept for reuse in future runs, so people do not have to enter it again each time. In a product it shows up where stored credentials are listed, selected before a run, or confirmed as remembered. It also fits the moment a user is told a key will be kept for later.",
+  "useCases": [
+    "The stored credentials list in an account or project settings screen",
+    "The key picker shown before starting a scheduled run",
+    "A confirmation state after a key is remembered for later runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the saved key icon mean?",
+      "a": "It stands for a credential kept for reuse in future runs. The upright key with a bookmark in its bow signals that the key is stored rather than entered once and discarded."
+    },
+    {
+      "q": "Where should a saved key icon appear in an interface?",
+      "a": "Use it wherever stored credentials are shown or chosen, such as a credentials list, a key picker before a run, or a state confirming that a remembered key will be reused."
+    }
+  ]
+}

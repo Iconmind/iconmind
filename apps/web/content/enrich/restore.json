@@ -1,0 +1,24 @@
+{
+  "slug": "restore",
+  "sourceHash": "f89a9575715658b4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Restore icon for backup recovery and rollback",
+  "description": "Bringing a backup copy back is what the restore icon marks, so developers place it on the control that recovers lost data.",
+  "overview": "Restore covers the step where a saved backup copy is put back and lost data is recovered. For anyone building storage or data tools, it labels the action that reverses a deletion or a bad change and returns the system to an earlier state. It usually appears in backup and recovery screens, next to a snapshot or archive, and in admin panels where a rollback can be started.",
+  "useCases": [
+    "The recovery action on a backup management screen, next to a saved snapshot",
+    "A row action in a file browser that brings a deleted file back",
+    "The confirmation button in a rollback data dialog before an earlier state is applied"
+  ],
+  "faqs": [
+    {
+      "q": "What does the restore icon mean?",
+      "a": "It stands for putting a backup copy back and recovering what was lost, so it marks the action that returns data to an earlier saved state."
+    },
+    {
+      "q": "Where should a restore icon go in an interface?",
+      "a": "Place it on the control that starts a recovery, such as a backup screen action, a deleted file row or a rollback dialog, so the action is clear before it runs."
+    }
+  ]
+}

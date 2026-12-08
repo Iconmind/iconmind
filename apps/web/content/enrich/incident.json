@@ -1,0 +1,24 @@
+{
+  "slug": "incident",
+  "sourceHash": "d84c411b4096335c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Incident icon for outage and on-call response",
+  "description": "The incident icon stands for a production failure that needs a response, used on alert banners and on-call dashboards.",
+  "overview": "An incident means something is wrong in production and someone has to respond. Teams building software use the term for the whole span of that work: the alert that wakes someone up, the response in progress, and the record kept afterwards. The icon shows up wherever that state needs to be visible at a glance, such as an alert banner, an on-call schedule, or a list of past outages.",
+  "useCases": [
+    "The active alert banner at the top of an on-call dashboard",
+    "A row in the incident list showing which outages are still open",
+    "The status badge on a postmortem document linked to a past failure"
+  ],
+  "faqs": [
+    {
+      "q": "What does an incident icon mean in a DevOps context?",
+      "a": "It stands for a production problem that requires a response. The term covers the alert, the response while it is happening, and the record kept after it is resolved."
+    },
+    {
+      "q": "When should I use the incident icon instead of a general alert icon?",
+      "a": "Use it when the state is a production failure someone must act on, such as an outage or a sev. A general alert icon suits warnings that do not require an on-call response."
+    }
+  ]
+}

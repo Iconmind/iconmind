@@ -1,0 +1,24 @@
+{
+  "slug": "reproducible-build",
+  "sourceHash": "9c26212035839c67",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reproducible build icon for same bytes",
+  "description": "Reproducible build icon: a build you can run again and get identical bytes. It labels verification steps in build pipelines.",
+  "overview": "A reproducible build means running the same source twice, on different machines or at different times, and getting byte-identical output. For a team shipping software, that property makes a build verifiable: anyone can rebuild it and compare the result against what was published. It shows up in pipeline configuration, release checks and supply chain review screens, where the deterministic build claim has to be confirmed rather than assumed.",
+  "useCases": [
+    "The verification step in a CI pipeline that compares a fresh build against the published artifact",
+    "A release checklist item confirming the shipped binary matches a rebuild from source",
+    "The supply chain review screen where a maintainer records that a build was reproduced independently"
+  ],
+  "faqs": [
+    {
+      "q": "What does a reproducible build actually guarantee?",
+      "a": "That building the same source again, on another machine or at another time, produces the very same bytes. Anyone can then rebuild and compare the output against what was published."
+    },
+    {
+      "q": "Where should a reproducible build icon appear in a pipeline UI?",
+      "a": "Next to the step that compares a fresh build against a known result, and on release or supply chain screens where someone confirms the deterministic build claim."
+    }
+  ]
+}

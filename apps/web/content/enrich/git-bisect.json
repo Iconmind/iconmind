@@ -1,0 +1,24 @@
+{
+  "slug": "git-bisect",
+  "sourceHash": "a7bdd0dce5310b88",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Git bisect icon for finding the bad commit",
+  "description": "Git bisect icon representing a marker over the middle of a commit chain, used in version-control tools to narrow down a bad commit.",
+  "overview": "Git bisect splits a range of commits in half repeatedly to find the one that introduced a problem. In a version-control interface, the concept appears wherever a team narrows a regression down to a single commit, often as a search action on a history view.",
+  "useCases": [
+    "The start action on a commit history panel for a bisect run",
+    "A regression triage screen where a range of commits is split in half",
+    "The result state that names the first bad commit after a search"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Git bisect icon mean?",
+      "a": "It stands for binary search through commit history: a marker over the middle of a chain of commits, showing where a range is split to find the bad commit."
+    },
+    {
+      "q": "Where would I use a find bad commit icon?",
+      "a": "On history and regression triage screens, such as a start action for a bisect run or the result state that names the first bad commit."
+    }
+  ]
+}

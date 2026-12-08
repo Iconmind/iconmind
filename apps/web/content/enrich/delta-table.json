@@ -1,0 +1,24 @@
+{
+  "slug": "delta-table",
+  "sourceHash": "28d82ae305bb9839",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delta table icon for lakehouse versioning",
+  "description": "A Delta table icon stands for a lakehouse table that keeps every change as a version, used in catalogs and pipeline views.",
+  "overview": "A Delta table is a lakehouse table that remembers every change as a version, so anyone reading it can see what the data looked like before. In a product it shows up wherever people browse or manage stored tables, such as a data catalog or a pipeline view. Developers also search for it as delta lake when they need a marker for versioned table storage.",
+  "useCases": [
+    "The table list in a data catalog, marking entries that keep a version history",
+    "A pipeline run detail view showing which table version a job read",
+    "The storage type badge on a dataset page in a lakehouse workspace"
+  ],
+  "faqs": [
+    {
+      "q": "What does a Delta table icon mean?",
+      "a": "It stands for a lakehouse table that remembers every change as a version, so the icon marks tables whose history is kept rather than overwritten."
+    },
+    {
+      "q": "Where should the Delta table icon appear in a catalog?",
+      "a": "Use it next to table entries, storage type badges and pipeline views where people need to tell a versioned lakehouse table apart from other stored data."
+    }
+  ]
+}

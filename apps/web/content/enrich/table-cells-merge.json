@@ -1,0 +1,24 @@
+{
+  "slug": "table-cells-merge",
+  "sourceHash": "1215dd9ee6d835f3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Table cells merge icon for joining cells",
+  "description": "The table cells merge icon stands for joining adjacent cells into one, and it appears in table editing toolbars and layout controls.",
+  "overview": "Merging cells combines two or more adjacent table cells into a single cell, which is how a header spans several columns or a label covers a block of rows. In a product, the control sits in the table editing toolbar, usually beside the split action, and stays disabled until more than one cell is selected. People also search for it as merge cells when they are building a layout and need to join cells across a row or column.",
+  "useCases": [
+    "The table editing toolbar, next to the split cells control",
+    "A selected range of cells in a document or report editor",
+    "The layout panel where a header row is set to span columns"
+  ],
+  "faqs": [
+    {
+      "q": "What does the table cells merge icon mean?",
+      "a": "It marks the action that joins two or more adjacent table cells into one cell, so a single cell can span the columns or rows the selection covered."
+    },
+    {
+      "q": "When should the merge cells control be enabled?",
+      "a": "Enable it only when more than one adjacent cell is selected, and place it beside the split action so the two opposite operations sit together in the table toolbar."
+    }
+  ]
+}

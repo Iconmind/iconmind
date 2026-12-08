@@ -1,0 +1,24 @@
+{
+  "slug": "folder-symlink",
+  "sourceHash": "5ab5b98de95c7646",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder symlink icon for linked directories",
+  "description": "A folder symlink icon marks a directory that points to a folder stored elsewhere, shown in file managers and path pickers.",
+  "overview": "A folder symlink stands for a directory entry that points to a folder stored at another path. In a product it tells people that opening the item leads somewhere else, which matters when they move, copy or delete files. It appears in file trees, path pickers and storage settings, often next to the target path so the real location stays visible.",
+  "useCases": [
+    "The file tree row for a linked directory in a code editor's project panel",
+    "A path picker that marks a symlinked folder before someone selects it",
+    "The storage settings list showing a folder alias and the path it resolves to"
+  ],
+  "faqs": [
+    {
+      "q": "What does a folder symlink icon mean in a file manager?",
+      "a": "It marks a folder that is a link to a directory stored elsewhere. Opening it takes you to the target folder, and the icon separates it from folders that hold their own files."
+    },
+    {
+      "q": "How is a folder alias different from a normal folder?",
+      "a": "A normal folder contains its files directly. A folder alias, also called a symlinked folder or linked directory, only points to a folder at another path, so changes made through it affect the target."
+    }
+  ]
+}

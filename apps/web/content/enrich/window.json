@@ -1,0 +1,24 @@
+{
+  "slug": "window",
+  "sourceHash": "b04d87202bf8af13",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Window icon for app frames, panes and layout",
+  "description": "Window icon for an app frame: use it to label the draggable pane a user moves and resizes, or to mark a layout slot in an editor.",
+  "overview": "A window is one app's frame on the screen, a pane the user can move and resize. For anyone building a product, the concept covers both the container that holds an app and the layout slot it occupies, so the icon fits window controls, pane menus and layout pickers. People also search for it as an app window when they mean the same frame with its titlebar.",
+  "useCases": [
+    "The titlebar of a floating panel, beside the close and resize controls",
+    "A layout picker where users choose how panes are arranged in the workspace",
+    "The pane menu of a desktop app, next to the item that opens a new frame"
+  ],
+  "faqs": [
+    {
+      "q": "What does the window icon mean in a layout context?",
+      "a": "It stands for one app's frame on the screen, a pane you can move and resize. Use it to mark a container that holds an app, or a layout slot in an editor."
+    },
+    {
+      "q": "Where should a window icon go in an interface?",
+      "a": "Put it on window controls such as the titlebar and resize handles, in pane menus that open a new frame, and in layout pickers where the arrangement of panes is chosen."
+    }
+  ]
+}

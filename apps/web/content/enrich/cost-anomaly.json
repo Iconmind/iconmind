@@ -1,0 +1,24 @@
+{
+  "slug": "cost-anomaly",
+  "sourceHash": "e3b2233d51c8edf1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cost anomaly icon for billing spike alerts",
+  "description": "A cost anomaly icon marks a bill that moved in an unexpected way, used on cloud spending screens and alert rows that flag a spike.",
+  "overview": "A cost anomaly is what a bill does when it moves in a way it has not before, such as a spike that appears overnight. For a product team, the concept is about catching that change early and giving someone a clear place to look. It shows up on cloud cost dashboards, alert rows and review queues where a spike is raised for investigation.",
+  "useCases": [
+    "The alert row on a cloud cost dashboard that flags a spike from last night",
+    "A billing review queue where each unexpected charge waits for an owner",
+    "The summary card on a spend report that marks a jump against the usual total"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cost anomaly mean in a billing interface?",
+      "a": "It marks a charge or total that moved in a way it has not before, such as a spike that appeared overnight. The icon points to the change so someone can open it and investigate."
+    },
+    {
+      "q": "Where should a cost anomaly icon appear in a product?",
+      "a": "Place it next to the alert, row or card that reports the change, so the spike is visible in the list where spending is reviewed. It works best beside the amount and the date it was noticed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "event-sourcing-agent",
+  "sourceHash": "b3932cba363f1417",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event-sourced agent icon for replayable state",
+  "description": "Rebuilding state from a stored log is what the Event-sourced agent icon stands for, shown wherever an interface replays events.",
+  "overview": "Event sourcing keeps state as an ordered record of events, and the current condition is whatever those events produce when replayed. For a product team this means the log is the source of truth, so you can audit how a value was reached and rebuild it later. The concept shows up in agent context views, history panels and debugging screens where past events are listed and replayed.",
+  "useCases": [
+    "The history panel of an agent context view, listing each event that shaped the current state",
+    "A replay control on a debugging screen that rebuilds state from the stored event log",
+    "The audit trail section of a settings page, showing how a configuration reached its current value"
+  ],
+  "faqs": [
+    {
+      "q": "What does event-sourced mean for an agent?",
+      "a": "It means the agent's state is not stored directly. Instead the events are kept in order, and the current state is whatever those events produce when replayed."
+    },
+    {
+      "q": "Where should an event log state icon appear in an interface?",
+      "a": "Anywhere a user inspects or rebuilds state from stored events: history panels, replay controls and audit trails that list the events behind a current value."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "workspace",
+  "sourceHash": "673adf19e6eab7e1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Workspace icon for project environment",
+  "description": "The workspace icon stands for an environment arranged and kept as you left it, used on project space tabs and saved setup menus.",
+  "overview": "A workspace is the environment someone arranges around their work and expects to find unchanged when they return. In a product it usually appears as a named space in a switcher, a saved layout, or a settings entry that restores a setup. Use it where people choose between environments or confirm that their arrangement has been kept.",
+  "useCases": [
+    "The space switcher at the top of a project dashboard",
+    "A saved layout entry in the settings menu",
+    "The empty state shown before a new environment is created"
+  ],
+  "faqs": [
+    {
+      "q": "What does a workspace icon mean in an interface?",
+      "a": "It marks a saved environment: a place where a person's arrangement of tools and panels is kept as they left it, so they can return to the same setup."
+    },
+    {
+      "q": "When should I use a workspace icon instead of a folder icon?",
+      "a": "Use it when the thing being opened is an arranged environment rather than a container of files, such as a project space or a saved layout in a switcher."
+    }
+  ]
+}

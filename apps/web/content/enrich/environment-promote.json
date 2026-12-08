@@ -1,0 +1,24 @@
+{
+  "slug": "environment-promote",
+  "sourceHash": "a6c440b88e80812d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Promote environment icon for dev to staging",
+  "description": "A promote environment icon stands for the same build being moved up to the next environment in a pipeline.",
+  "overview": "Promotion is the step where a build that passed in one environment is moved up to the next, keeping the same artifact rather than rebuilding it. In a pipeline view or a release checklist, the promote environment icon marks that action and the stage it leads to, so a team can see what is waiting to move from dev to staging or from staging to prod.",
+  "useCases": [
+    "The promote action on a build that has passed its staging checks",
+    "A pipeline stage row showing a build waiting to move to production",
+    "The release checklist step that sends the same artifact from dev to staging"
+  ],
+  "faqs": [
+    {
+      "q": "What does the promote environment icon mean?",
+      "a": "It shows a pipe with an arrow rising in it: the same build moved up to the next environment, rather than a new build being made for that stage."
+    },
+    {
+      "q": "When should I use the promote environment icon instead of a deploy icon?",
+      "a": "Use it where a build already running in one environment is moved up to the next, such as dev to staging or staging to prod. A deploy icon suits sending a build out to an environment in the first place."
+    }
+  ]
+}

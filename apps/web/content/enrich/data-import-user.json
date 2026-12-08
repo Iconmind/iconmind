@@ -1,0 +1,24 @@
+{
+  "slug": "data-import-user",
+  "sourceHash": "96035c825a5d548f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Import user data icon for account migration",
+  "description": "Bringing a person's records in from elsewhere is what the import user data icon marks on account migration screens.",
+  "overview": "Bringing a person's records in from another system is a sensitive step, so the control that starts it needs to read clearly. This icon marks that action on migration wizards, profile setup and account transfer screens, where someone confirms that their data should be pulled in from elsewhere.",
+  "useCases": [
+    "The data transfer step of an account migration wizard",
+    "A profile setup screen offering to bring my data across from another service",
+    "The confirmation dialog before a user data import begins"
+  ],
+  "faqs": [
+    {
+      "q": "What does the import user data icon mean?",
+      "a": "It shows a person with an arrow dropping on the chest, standing for their data being brought in from somewhere else. Use it where a product pulls a person's records in from another source."
+    },
+    {
+      "q": "Where does an import user data icon belong in a product?",
+      "a": "On screens where someone moves their records into a new account: migration wizards, profile setup, and the confirmation step before a user data import starts."
+    }
+  ]
+}

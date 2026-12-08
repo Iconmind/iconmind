@@ -1,0 +1,24 @@
+{
+  "slug": "agent-resume",
+  "sourceHash": "54be172ca30e3f53",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent resume icon for continuing a stopped run",
+  "description": "A run that halted can be continued from its last checkpoint, and the agent resume icon labels that action in the toolbar.",
+  "overview": "When a run stops partway, someone has to decide to carry on from the last checkpoint rather than start over. The agent resume concept covers that decision: the run keeps its earlier work and continues from the point it reached. In a product it shows up on run detail pages, checkpoint lists and the controls next to a paused or failed run.",
+  "useCases": [
+    "The continue button on a paused agent run detail page",
+    "A checkpoint list row offering to pick up the run from that point",
+    "The toolbar action shown after a run stops on an error"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent resume icon mean?",
+      "a": "It stands for continuing a run from the checkpoint where it stopped, so the work already done is kept and execution carries on from that point."
+    },
+    {
+      "q": "When should I show the agent resume icon instead of a restart control?",
+      "a": "Show it when a run has a checkpoint to continue from, such as a paused or failed run. A restart control belongs where the run has to begin again from the start."
+    }
+  ]
+}

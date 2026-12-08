@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-server-log",
+  "sourceHash": "31c934fa469a77a7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Server log icon for runtime output",
+  "description": "The server log icon marks the stream of messages a running server writes, used in monitoring views and output panels.",
+  "overview": "A server log is the record of what a server wrote while it ran: startup lines, requests, warnings and errors. For anyone building a product, it is the first place to look when behaviour does not match expectations. The icon marks the places in an interface where that output is shown or filtered, such as an output panel or a level selector.",
+  "useCases": [
+    "The output panel of a server detail page, showing recent log messages",
+    "A logging level selector that filters entries by severity",
+    "The empty state of a monitoring view before any server output arrives"
+  ],
+  "faqs": [
+    {
+      "q": "What does the server log icon mean?",
+      "a": "It stands for the output a server writes while it runs, the lines it records as it starts, handles requests and reports problems."
+    },
+    {
+      "q": "Where should a server log icon appear in an interface?",
+      "a": "Wherever server output is shown or controlled: an output panel, a monitoring view, or a control that sets the logging level."
+    }
+  ]
+}

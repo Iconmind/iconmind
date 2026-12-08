@@ -1,0 +1,24 @@
+{
+  "slug": "parent-document",
+  "sourceHash": "8ba95d8daa17aa99",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Parent document icon for chunk lookup",
+  "description": "The parent document icon marks the whole page a retrieved chunk came from, so a search result can link back to its source document.",
+  "overview": "Retrieval often returns a small chunk, but the reader needs the full page it was cut from. The parent document concept keeps that link, so a result can expand to the source text around it. It appears wherever chunks are listed or opened, such as search result cards and source panels.",
+  "useCases": [
+    "The source link on a search result card that opens the full document a chunk came from",
+    "The expand control on a retrieved chunk that reveals its parent document",
+    "A citation row in an answer panel that points back to the original page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the parent document icon mean in a retrieval interface?",
+      "a": "It marks the whole document that a retrieved chunk was taken from. It signals that a result can be traced back to the full page rather than only the excerpt shown."
+    },
+    {
+      "q": "When should I show the parent document icon instead of a chunk icon?",
+      "a": "Show it when the action opens or links to the full source page. Keep it off chunk-level controls, where the reader is still working with the excerpt itself."
+    }
+  ]
+}

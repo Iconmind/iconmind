@@ -1,0 +1,24 @@
+{
+  "slug": "remote-write",
+  "sourceHash": "1bd804cf5970c2f3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Remote write icon for remote storage",
+  "description": "The Remote write icon marks samples sent on to another store. Place it beside a forwarding target in metric settings.",
+  "overview": "Remote write covers the step where samples collected locally are sent on to another store, so a product can keep a copy of its metrics somewhere else. In a metric pipeline it shows up as the control or status for that forwarding target, and as the label on the endpoint that receives the samples. Teams often reach it by searching for remote storage or forwarding samples.",
+  "useCases": [
+    "The forwarding target row in a metric pipeline settings screen",
+    "A status badge showing that samples are being sent to a remote store",
+    "The endpoint field where a remote storage address is entered"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Remote write icon mean?",
+      "a": "It stands for samples sent on to another store. The axes show the local collection point, and the arrow leaving them marks the samples going out to a remote destination."
+    },
+    {
+      "q": "Where does a remote write control belong in a metrics product?",
+      "a": "Next to the forwarding target it configures, such as the endpoint row in pipeline settings, or on a status badge that shows samples are being sent to another store."
+    }
+  ]
+}

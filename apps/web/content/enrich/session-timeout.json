@@ -1,0 +1,24 @@
+{
+  "slug": "session-timeout",
+  "sourceHash": "5b896d14e460fc8e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Session timeout icon for expiring logins",
+  "description": "A session timeout icon signals that a login session has reached its limit and will end. Used in auth settings and warning prompts.",
+  "overview": "A session timeout sets a fixed limit on how long a signed-in session stays valid, after which the user is signed out and must authenticate again. For teams building auth flows, the icon marks the settings that control that limit and the warnings shown before it is reached. It also fits audit and security screens where session age and expiry are reviewed.",
+  "useCases": [
+    "The absolute timeout field in an account security settings page",
+    "A warning banner shown before an idle session is signed out",
+    "The session expiry column in an admin audit log of active logins"
+  ],
+  "faqs": [
+    {
+      "q": "What does a session timeout icon mean?",
+      "a": "It represents a session that ends when its time runs out. The ring with an hourglass stands for a login that expires at a set limit, after which the user signs in again."
+    },
+    {
+      "q": "Where should the session timeout icon appear in an auth interface?",
+      "a": "Common places are the timeout setting in account security, the warning shown before an idle session ends, and audit views that list session age or expiry."
+    }
+  ]
+}

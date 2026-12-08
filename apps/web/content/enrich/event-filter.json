@@ -1,0 +1,24 @@
+{
+  "slug": "event-filter",
+  "sourceHash": "3a507a5877bbc28a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event filter icon for automation triggers",
+  "description": "A funnel with a bolt below its stem, the event filter icon marks the rule that lets only matching events reach a trigger.",
+  "overview": "An event filter is the rule that decides which incoming events reach a trigger and which are dropped. In an automation builder it sits between the event source and the trigger, so a run starts only when the event matches. The icon shows a funnel with a bolt below its stem, which reads as filtering down to the event that fires.",
+  "useCases": [
+    "The condition step in an automation builder, between the event source and the trigger",
+    "A trigger settings panel where the event matching rule is chosen",
+    "The run history entry that shows an event was dropped by the filter"
+  ],
+  "faqs": [
+    {
+      "q": "What does the event filter icon mean?",
+      "a": "It represents a rule that lets only matching events pass through to a trigger, shown as a funnel with a bolt below its stem. Events that do not match are dropped before they reach the trigger."
+    },
+    {
+      "q": "When should I use the event filter icon instead of a plain filter icon?",
+      "a": "Use it where the filter decides which events start an automation, as in a filtered trigger. A plain filter icon suits list or table filtering, where nothing is triggered."
+    }
+  ]
+}

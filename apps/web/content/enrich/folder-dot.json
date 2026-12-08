@@ -1,0 +1,24 @@
+{
+  "slug": "folder-dot",
+  "sourceHash": "db1474d36b6f4825",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder dot icon for unread or changed files",
+  "description": "The folder dot icon marks a folder holding something new, unread or changed, and it appears in file lists and navigation trees.",
+  "overview": "For a product team, the folder dot icon answers a question users ask constantly: which folder holds something I have not seen yet. It separates a folder that has new or changed contents from one that is quiet, so people can scan a list and go straight to what needs attention. It shows up in file browsers, sidebar trees and anywhere folders are listed.",
+  "useCases": [
+    "The folder row in a file browser when new files have arrived since the last visit",
+    "A sidebar tree in a document tool marking a folder with unread items",
+    "The changed state on a folder in a shared project workspace"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dot on the folder mean?",
+      "a": "It signals that the folder holds something new, unread or changed, so the folder stands out from the ones with nothing to review."
+    },
+    {
+      "q": "Where should a folder dot icon appear in an interface?",
+      "a": "In any list or tree where folders are shown, such as a file browser or sidebar, next to the folder that has new or unread contents."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "database",
+  "sourceHash": "ab5a013cf909dcba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Database icon for records and SQL storage",
+  "description": "The database icon marks where records are stored, indexed and queried, and it appears wherever a product shows its system of record.",
+  "overview": "For anyone building a product, the database icon marks the system of record: the place records are stored, indexed and queried. It shows up in admin panels, query tools and connection settings, and it is the usual marker for anything backed by SQL or another datastore.",
+  "useCases": [
+    "The storage section of an admin panel listing each datastore behind the app",
+    "A query editor toolbar button that runs SQL against the selected table",
+    "The connection settings screen where a team points the app at its database"
+  ],
+  "faqs": [
+    {
+      "q": "What does the database icon represent in an interface?",
+      "a": "It stands for the system of record behind an app, the place where records are stored, indexed and queried. Interfaces use it to mark storage, SQL and datastore areas."
+    },
+    {
+      "q": "When should a team use the database icon instead of a table icon?",
+      "a": "Use it when the subject is the datastore as a whole, such as a connection or a storage section. A table icon fits a single table of records inside that datastore."
+    }
+  ]
+}

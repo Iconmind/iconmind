@@ -1,0 +1,24 @@
+{
+  "slug": "pin-fact",
+  "sourceHash": "1d05470b2ff794e5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pin fact icon for pinned memory in AI context",
+  "description": "A pin fact icon marks a fact that stays in memory whatever else is dropped, shown in context panels and memory lists.",
+  "overview": "For anyone building an AI product, a pin fact is a piece of information the system keeps available even when other context is dropped. It shows up in memory panels, context settings and chat sidebars where users decide what the assistant should always remember. People also search for this as pinned memory, and the icon marks exactly that state.",
+  "useCases": [
+    "The memory list in an assistant's settings, next to each fact marked to stay",
+    "A context panel showing which facts survive when the conversation is trimmed",
+    "The pin control on a saved fact in a chat sidebar"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pin fact icon mean?",
+      "a": "It stands for a fact that stays in memory whatever else is dropped, so it marks information the system keeps available when other context is removed."
+    },
+    {
+      "q": "Where should a pin fact icon appear in an interface?",
+      "a": "In memory lists, context panels and chat sidebars, next to facts a user has chosen to keep, so the pinned state is visible at a glance."
+    }
+  ]
+}

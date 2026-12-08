@@ -1,0 +1,24 @@
+{
+  "slug": "safety-category",
+  "sourceHash": "0ef2cd1543d0538f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Safety category icon for harm labels",
+  "description": "The safety category icon marks the label a piece of content is filed under, such as the kind of harm a moderation system records.",
+  "overview": "A safety category is the label a moderation system attaches to content to record the kind of harm it falls under. Teams building review tools use it to group flagged items, filter queues and report on what was found. It appears wherever content is classified, from an AI safety dashboard to a single flagged message.",
+  "useCases": [
+    "The harm category field on a flagged content review panel",
+    "Filtering a moderation queue by safety category",
+    "A summary chart of content categories on an AI safety dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a safety category mean in content moderation?",
+      "a": "It is the label a piece of content is filed under, naming the kind of harm it involves. Moderators and safety teams use it to group, filter and report on flagged content."
+    },
+    {
+      "q": "Is a safety category the same as a harm category?",
+      "a": "The terms are used for the same idea: the class of harm a piece of content is assigned to. People also search for it as content category or moderation class."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "scale-to-zero",
+  "sourceHash": "7a68bae54fce72db",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scale to zero icon for idle workloads",
+  "description": "Use the Scale to zero icon where an idle service stops running and stops billing, on serverless and infrastructure screens.",
+  "overview": "Scale to zero describes a service that shuts down completely when no requests arrive, so no compute runs and no cost accrues. For teams building on serverless or infrastructure tooling, it is the state to show when a workload is idle rather than failed. It shows up in dashboards and service lists wherever an instance count can read zero.",
+  "useCases": [
+    "The instance count column of a serverless service list, showing zero running",
+    "A service detail panel where the current state reads idle with no active requests",
+    "The billing breakdown screen that shows no charge for a dormant function"
+  ],
+  "faqs": [
+    {
+      "q": "What does scale to zero mean for a running service?",
+      "a": "It means the service has no active instances because no requests arrived. Nothing runs and nothing is billed until traffic returns and the service starts again."
+    },
+    {
+      "q": "When should I use the scale to zero icon instead of a warning?",
+      "a": "Use it for the expected idle state of a serverless workload, where zero instances is normal. A warning suits an error or outage, not a service that simply has no traffic."
+    }
+  ]
+}

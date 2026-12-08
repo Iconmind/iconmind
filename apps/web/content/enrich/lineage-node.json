@@ -1,0 +1,24 @@
+{
+  "slug": "lineage-node",
+  "sourceHash": "c8da1f060fcbca2b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lineage node icon for data provenance chains",
+  "description": "A lineage node icon marks one table as a step in the chain that produced it, used in data catalog and pipeline views.",
+  "overview": "For anyone building data platforms, a lineage node represents one table as a single step in the chain that produced it, so people can trace where data came from and what depends on it. It shows up in catalog and pipeline views where upstream and downstream relationships are drawn between steps.",
+  "useCases": [
+    "The column detail panel in a data catalog, marking the table as one step in its chain",
+    "A pipeline graph where each upstream and downstream table is drawn as a node",
+    "The provenance section of a data quality report, linking a table to its sources"
+  ],
+  "faqs": [
+    {
+      "q": "What does a lineage node represent?",
+      "a": "It represents one table as a step in the chain that produced it, so viewers can see its place between upstream sources and downstream consumers."
+    },
+    {
+      "q": "Where does the lineage node icon belong in an interface?",
+      "a": "In data catalog and pipeline views that draw provenance, such as a graph of upstream and downstream tables or a table detail panel showing its chain."
+    }
+  ]
+}

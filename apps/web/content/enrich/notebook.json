@@ -1,0 +1,24 @@
+{
+  "slug": "notebook",
+  "sourceHash": "89d28d9208513270",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Notebook icon for Jupyter cells",
+  "description": "The notebook icon marks a file of code cells run one at a time, as in Jupyter, and appears in file trees, tabs and run controls.",
+  "overview": "A notebook is a file made of cells of code that you run one at a time, keeping the output beside each cell. Products that support this format use the icon wherever a notebook is opened, listed or run, so people can tell it apart from a plain script. It also fits run cell controls and the tab of an open notebook.",
+  "useCases": [
+    "The file tree entry for an .ipynb notebook in a data science workspace",
+    "The run cell button above the active cell in a notebook editor",
+    "A recent files list showing notebooks opened in the last session"
+  ],
+  "faqs": [
+    {
+      "q": "What does the notebook icon mean in a file list?",
+      "a": "It marks a notebook file, meaning a document of code cells that are run one at a time, as in Jupyter. It helps separate notebooks from plain scripts in a file tree or tab."
+    },
+    {
+      "q": "Where does a notebook icon belong in an editor?",
+      "a": "Common places are the tab of an open notebook, the file tree entry for an .ipynb file, and the run cell control that executes the current cell."
+    }
+  ]
+}

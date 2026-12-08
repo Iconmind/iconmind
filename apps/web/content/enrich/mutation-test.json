@@ -1,0 +1,24 @@
+{
+  "slug": "mutation-test",
+  "sourceHash": "b0f2154ddabc0b52",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mutation test icon for test quality checks",
+  "description": "The mutation test icon stands for breaking code on purpose to see whether the tests notice the change.",
+  "overview": "Mutation testing breaks the code on purpose, then checks that the tests notice the change. For a team building a product, it answers a question coverage numbers cannot: do the tests actually catch a seeded bug? It shows up in test quality reports, CI pipeline stages and review notes where a surviving mutant needs a new test.",
+  "useCases": [
+    "The test quality report that lists mutants the suite failed to catch",
+    "A CI pipeline stage that runs mutation testing after the unit tests",
+    "A code review note asking for a test that kills a surviving mutant"
+  ],
+  "faqs": [
+    {
+      "q": "What does a mutation test check?",
+      "a": "It breaks the code on purpose, for example by planting a seeded bug, and checks that the test suite notices the change. A mutant that survives points to a gap in the tests."
+    },
+    {
+      "q": "When would I use the mutation test icon in a pipeline view?",
+      "a": "Use it for the stage that runs mutation testing after the unit tests, and for any report or badge that shows how many mutants were caught."
+    }
+  ]
+}

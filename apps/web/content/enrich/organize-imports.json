@@ -1,0 +1,24 @@
+{
+  "slug": "organize-imports",
+  "sourceHash": "9a1628e569ad8db3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Organise imports icon for tidy code",
+  "description": "Organise imports icon covers sorting and tidying import statements. Developers reach for it from the editor's code actions.",
+  "overview": "Import blocks grow messy as a file changes: duplicates creep in, paths fall out of order, and unused lines linger. The organise imports action cleans that block in one step, sorting and deduplicating the statements. It shows up in editor menus, code action lists and save-time settings.",
+  "useCases": [
+    "The code action menu in an editor, next to quick fixes for the open file",
+    "A save-time setting that tidies import statements automatically",
+    "A review checklist item for files where the import block was reordered"
+  ],
+  "faqs": [
+    {
+      "q": "What does the organise imports icon mean?",
+      "a": "It marks the action that sorts, deduplicates and tidies the import statements at the top of a file, so the block reads in a consistent order."
+    },
+    {
+      "q": "Is it the same as sort imports or organize imports?",
+      "a": "Yes. Sort imports, organize imports and sort-imports all point to the same action: ordering and cleaning up the import statements in a file."
+    }
+  ]
+}

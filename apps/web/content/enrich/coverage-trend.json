@@ -1,0 +1,24 @@
+{
+  "slug": "coverage-trend",
+  "sourceHash": "0a1351b75e979e3a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Coverage trend icon for coverage history",
+  "description": "Coverage trend icon showing coverage over time, used on testing dashboards to track how much of the codebase is covered by tests.",
+  "overview": "Coverage trend covers the question every testing team asks after a release: is test coverage going up or down? The icon marks the chart or summary that plots coverage history across builds, so a drop is visible before it reaches a release. It appears on testing dashboards, in build reports and beside links to the longer coverage chart.",
+  "useCases": [
+    "The coverage summary card on a continuous integration dashboard",
+    "A build report row linking to the full coverage history chart",
+    "The testing metrics tab of a project settings screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the coverage trend icon mean?",
+      "a": "It stands for coverage over time: the chart or summary that plots test coverage across builds, so a team can see whether coverage is rising or falling."
+    },
+    {
+      "q": "When should I use the coverage trend icon instead of a plain coverage icon?",
+      "a": "Use it where the point is change across builds, such as a dashboard card or a link to coverage history. A plain coverage icon suits a single figure, like the current percentage for one build."
+    }
+  ]
+}

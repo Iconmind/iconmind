@@ -1,0 +1,24 @@
+{
+  "slug": "link-off",
+  "sourceHash": "1e18d5fe831c5412",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Unlink icon for broken or detached links",
+  "description": "Where a link comes apart, the unlink icon marks the action or state of two things no longer being joined.",
+  "overview": "Unlink covers the moment a connection is cut: a link that has come apart and is no longer joined to anything. In a product it marks the control that detaches one record from another, and the state that follows when a reference no longer resolves. It turns up in edit menus, relation panels and error pages, including the broken link a 404 response reports.",
+  "useCases": [
+    "The detach action in a record's linked items panel",
+    "A toolbar button that removes the association between two entries",
+    "The broken link notice shown on a 404 error page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the unlink icon mean?",
+      "a": "It shows a link broken apart, detached and no longer joined to anything. In an interface it stands for separating two items or for a reference that no longer resolves."
+    },
+    {
+      "q": "When should I use the unlink icon instead of a plain link icon?",
+      "a": "Use it when the action or state is separation: detaching a record, removing an association, or showing a broken link. A plain link icon implies joining or an intact connection."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "page-error",
+  "sourceHash": "99166e9326d2e2aa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Page error icon for failed to load screens",
+  "description": "A page error icon marks a window that failed to load or returned an error, shown on the screen where the request did not succeed.",
+  "overview": "A page error represents the state a user lands in when a window fails to load or a request returns an error. In a product it marks the screen that replaces the expected content, so the state reads as deliberate rather than broken. Designers pair it with a short message and a way to retry, and it often appears in empty states, offline notices and failed to load screens.",
+  "useCases": [
+    "The failed to load state of a dashboard after a request times out",
+    "An error screen shown when a document or report cannot be opened",
+    "The empty state of a list view after its data request returns an error"
+  ],
+  "faqs": [
+    {
+      "q": "What does a page error icon mean?",
+      "a": "It shows a window with an X inside, standing for a page that failed to load or returned an error. Use it to mark the screen a user sees when the expected content does not arrive."
+    },
+    {
+      "q": "When should I show a page error icon instead of a warning?",
+      "a": "Show it when the page itself did not load or came back with an error. A warning suits a problem the user can still act on within a page that loaded."
+    }
+  ]
+}

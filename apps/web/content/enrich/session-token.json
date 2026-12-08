@@ -1,0 +1,24 @@
+{
+  "slug": "session-token",
+  "sourceHash": "a313eea676081fdb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Session token icon for bearer auth",
+  "description": "The session token icon marks the opaque value that keeps a signed-in session going, used on cookie and bearer auth screens.",
+  "overview": "A session token is the opaque value a client sends back on each request so the server knows the session is still the same person. Teams building sign-in flows use it to talk about cookies, bearer headers and expiry without exposing the raw string. It turns up in auth settings, session lists and the debugging views where a stale token explains a logout.",
+  "useCases": [
+    "The cookie settings panel where a team sets session lifetime and renewal",
+    "A session list in account security showing where a user is signed in",
+    "The request inspector view that displays the bearer token sent with an API call"
+  ],
+  "faqs": [
+    {
+      "q": "What does a session token icon represent?",
+      "a": "It represents the opaque bearer or cookie value that proves a request still belongs to the signed-in user. The drawing is a single line symbol, so it labels auth concepts rather than showing a real token."
+    },
+    {
+      "q": "Where should a session token icon appear in an auth interface?",
+      "a": "Next to session and cookie settings, in lists of active sessions, and in request or header views where a bearer token is sent. It also fits expiry and renewal controls."
+    }
+  ]
+}

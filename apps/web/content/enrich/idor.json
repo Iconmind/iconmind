@@ -1,0 +1,24 @@
+{
+  "slug": "idor",
+  "sourceHash": "801f3b1278efd64b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "IDOR icon for insecure direct object reference",
+  "description": "The IDOR icon marks a request that reaches an object by guessing its id, shown in access reviews and threat write-ups.",
+  "overview": "IDOR stands for insecure direct object reference: a request reaches a record because its id can be guessed, not because the caller was allowed to see it. Teams use the icon when documenting the flaw, flagging an endpoint in a review, or marking the step where an authorisation check is missing.",
+  "useCases": [
+    "The finding row for a guessable id in an access control review",
+    "An endpoint detail panel that flags a missing authorisation check",
+    "The threat model note describing an object reference reached by guessing"
+  ],
+  "faqs": [
+    {
+      "q": "What does IDOR mean?",
+      "a": "Insecure direct object reference: a request reaches an object because its id can be guessed, rather than because the caller was granted access to it."
+    },
+    {
+      "q": "When should the IDOR icon be used?",
+      "a": "Use it wherever a guessable object reference is the subject: a security finding, an endpoint note, or a threat model entry about missing authorisation checks."
+    }
+  ]
+}

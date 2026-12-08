@@ -1,0 +1,24 @@
+{
+  "slug": "api-playground",
+  "sourceHash": "6a2db1c76d730ce5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "API playground icon for testing live requests",
+  "description": "Send a request against the live API and read what returns: the API playground icon labels that screen in developer tools and docs.",
+  "overview": "For teams building a product with a public API, the playground is where a developer sends a real request and sees the response before writing any code. It shows up in developer portals and interactive docs, often beside the endpoint reference or a try it action. The icon marks that entry point so people can find the live testing screen quickly.",
+  "useCases": [
+    "The try it button next to an endpoint in the interactive docs",
+    "A developer portal tab that opens the live request console",
+    "The empty state of an API explorer before a first call is sent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the API playground icon mean?",
+      "a": "It marks a screen where a request is sent against the live API and the response is shown, so developers can test an endpoint before writing code."
+    },
+    {
+      "q": "Where should the API playground icon go in developer docs?",
+      "a": "Place it next to the try it action for an endpoint, on the tab that opens the request console, or in an API explorer listed as interactive docs."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "daily-active",
+  "sourceHash": "0d41246175e5e9c7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Daily active icon for DAU metrics",
+  "description": "Daily active icon stands for the count of people who used a product on a given day, shown on dashboards and calendar views.",
+  "overview": "Daily active measures how many people used a product on a given day, a core signal of whether a service is part of its users' routine. Product teams watch it on analytics dashboards and calendar views to spot drops, spikes and long-term trends. It is also searched as the dau metric.",
+  "useCases": [
+    "The headline stat card on an analytics dashboard showing today's active users",
+    "A calendar view that shades each day by its daily active user count",
+    "The trend chart legend in a product metrics report"
+  ],
+  "faqs": [
+    {
+      "q": "What does the daily active icon represent?",
+      "a": "It represents daily active users: the count of people who used a product on a given day, often shown on a calendar so each day's figure is easy to compare."
+    },
+    {
+      "q": "When should I use the daily active icon instead of a general users icon?",
+      "a": "Use it when the figure is specifically the count of users active on a single day, such as a DAU stat card or a calendar view, rather than a total or registered user count."
+    }
+  ]
+}

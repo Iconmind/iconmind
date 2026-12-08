@@ -1,0 +1,24 @@
+{
+  "slug": "branch-git",
+  "sourceHash": "b8298ffd8b0ab2cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Branch icon for git forks and version control",
+  "description": "Split work into a separate line of changes: the branch icon labels that line in version control panels and repository views.",
+  "overview": "A branch lets a team make changes away from the main line of work and bring them back when they are ready. For anyone building a developer product, the branch icon is the shorthand for that split: it marks where a line of work begins and how it relates to the one it came from. It shows up wherever a repository's history or current working state is displayed.",
+  "useCases": [
+    "The branch picker at the top of a repository view, showing which line of work is checked out",
+    "A row in the branch list of a version control panel, next to the branch name and last commit",
+    "The merge request header that names the source branch and the branch it targets"
+  ],
+  "faqs": [
+    {
+      "q": "What does the branch icon mean in version control?",
+      "a": "It stands for a line of work split off from another so changes can be made in isolation, then merged back when ready. It is also searched as git-branch."
+    },
+    {
+      "q": "Where should a branch icon appear in a repository interface?",
+      "a": "Next to the current branch name, in a branch list or picker, and in merge request headers that name the source and target branches."
+    }
+  ]
+}

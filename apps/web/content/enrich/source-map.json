@@ -1,0 +1,24 @@
+{
+  "slug": "source-map",
+  "sourceHash": "852b1bc9d519b06f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Source map icon for original source lookup",
+  "description": "The source map icon marks the trace from compiled output back to the original source, used in stack traces and build tools.",
+  "overview": "A source map records where each line of compiled output came from in the original source, so a stack trace or debugger can point back to real code. For anyone building developer tools, the concept shows up wherever minified or transpiled output is inspected: build output views, error reports and debug panels. It is also searched as stack mapping, which is the job it does when a trace is resolved.",
+  "useCases": [
+    "The stack trace panel of an error reporting dashboard, linking a frame to its original source line",
+    "A build output viewer that toggles between compiled code and the source it came from",
+    "The debug settings screen where a project enables or disables source map generation"
+  ],
+  "faqs": [
+    {
+      "q": "What does a source map icon represent?",
+      "a": "It represents the mapping between a compiled line and the original source it came from, so a tool can trace minified or transpiled output back to the file a developer wrote."
+    },
+    {
+      "q": "Where does the source map icon appear in a developer tool?",
+      "a": "Common spots are stack trace panels, build output viewers and debug settings, anywhere a user needs to follow a compiled line back to its origin or turn source map generation on and off."
+    }
+  ]
+}

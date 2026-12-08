@@ -1,0 +1,24 @@
+{
+  "slug": "entity-relation",
+  "sourceHash": "943432a728f1954d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Entity relation icon for ERD links",
+  "description": "A one to many link between two tables, drawn as the entity relation icon. It sits on the connecting line in an ERD.",
+  "overview": "An entity relation shows how two tables connect, with one row on this side matching many rows on the other. For anyone building a product, it is the shorthand for cardinality in a data model, the detail that decides joins, foreign keys and how records are counted. It shows up on the connecting line in an ERD, in schema documentation and in modelling tools where the relationship between tables is defined.",
+  "useCases": [
+    "The connecting line between two tables in an ERD editor",
+    "A schema documentation page listing each foreign key and its cardinality",
+    "The relationship step of a data modelling canvas where a one to many link is set"
+  ],
+  "faqs": [
+    {
+      "q": "What does one to many mean on an entity relation?",
+      "a": "It means one row on this side of the line matches many rows on the other, so a single record can be referenced by several records in the related table."
+    },
+    {
+      "q": "When should I use the entity relation icon instead of a plain link?",
+      "a": "Use it where the diagram needs to state cardinality between two tables, such as an ERD or schema doc, rather than a general link between any two items."
+    }
+  ]
+}

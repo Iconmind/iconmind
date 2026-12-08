@@ -1,0 +1,24 @@
+{
+  "slug": "reminder-snooze",
+  "sourceHash": "44c61e784bcb159f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reminder snooze icon for delaying alerts",
+  "description": "The reminder snooze icon marks the control that pushes an alert back to a later time, used on notification banners and task lists.",
+  "overview": "Reminder snooze covers the moment a person decides an alert can wait and pushes it to a later time. In a product it appears wherever a reminder is shown with actions attached, so the user can clear the interruption without dismissing the task itself. The same action often shows up as remind me later on banners, to-do rows and calendar entries.",
+  "useCases": [
+    "The action button on a push notification banner that delays an alert until later in the day",
+    "A row action in a task list that postpones a due reminder to a chosen time",
+    "The dismiss menu on a calendar event reminder offering a snooze option"
+  ],
+  "faqs": [
+    {
+      "q": "What does the reminder snooze icon mean?",
+      "a": "It stands for postponing a reminder until later in the day, so the alert returns at a chosen time instead of being dismissed for good."
+    },
+    {
+      "q": "Where should a snooze reminder action appear in an interface?",
+      "a": "On notification banners, task list rows and calendar reminders, wherever an alert is shown with actions the user can take on it."
+    }
+  ]
+}

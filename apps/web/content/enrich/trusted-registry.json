@@ -1,0 +1,24 @@
+{
+  "slug": "trusted-registry",
+  "sourceHash": "da8cec6d943ea3ae",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Trusted registry icon for allowlists",
+  "description": "The trusted registry icon shows an approved source for container images. It sits in policy and pull settings.",
+  "overview": "A trusted registry is the allowlist a platform uses to decide which image sources are approved for pulls. For product teams, the concept matters wherever container images enter a build or deployment pipeline, because the policy has to be visible and editable. The icon appears in registry settings, admission policy screens and pull configuration panels.",
+  "useCases": [
+    "The allowlist editor in a container platform's registry policy settings",
+    "A pull configuration panel where an approved source is selected for a deployment",
+    "The policy summary on a cluster's image security settings page"
+  ],
+  "faqs": [
+    {
+      "q": "What does a trusted registry icon mean?",
+      "a": "It represents a registry that is on an allowlist, so the platform will pull container images only from approved sources. The shield above the shelf signals that the source has been vetted."
+    },
+    {
+      "q": "Where does a trusted registry icon appear in a product?",
+      "a": "Usually in registry policy settings, allowlist editors and pull configuration panels, wherever a team reviews or changes which image sources are approved."
+    }
+  ]
+}

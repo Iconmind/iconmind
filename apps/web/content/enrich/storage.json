@@ -1,0 +1,24 @@
+{
+  "slug": "storage",
+  "sourceHash": "81687588729611c1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Storage icon for persistent disk volumes",
+  "description": "Storage icon for the persistent disk that holds data at rest, shown in volume lists and storage settings.",
+  "overview": "Storage covers the persistent disk that keeps data after a process stops, so anything written to it survives a restart. In a product it appears wherever people manage volumes, check disk usage or confirm that data is held at rest rather than in memory.",
+  "useCases": [
+    "The volume list in a cloud console, next to each attached persistent disk",
+    "A disk settings panel where the at rest storage class is chosen",
+    "The empty state shown before any persistent volume has been created"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Storage icon mean?",
+      "a": "It marks persistent disk, the place where data stays when nothing is running. It is the counterpart to memory, which holds data only while a process is active."
+    },
+    {
+      "q": "When should I use the Storage icon instead of a database icon?",
+      "a": "Use it for the disk or volume itself, such as an attached persistent disk or a storage setting. A database icon points to the managed service that runs queries over that data."
+    }
+  ]
+}

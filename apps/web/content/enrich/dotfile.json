@@ -1,0 +1,24 @@
+{
+  "slug": "dotfile",
+  "sourceHash": "23c31736b5c6eca3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dotfile icon for hidden config and rc files",
+  "description": "A dotfile icon marks configuration files that stay hidden from normal directory listings, used in settings panels and file browsers.",
+  "overview": "A dotfile is a configuration file kept out of normal directory listings, usually because its name starts with a dot. For anyone building developer tooling, the concept matters when a product needs to show, edit or explain the hidden config a tool reads at startup. It shows up in file browsers, settings panels and setup guides that point people to an rc file.",
+  "useCases": [
+    "The hidden files toggle in a project file browser",
+    "A settings panel that lists the config files a tool reads",
+    "The setup step that asks you to edit an rc file by hand"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dotfile icon represent?",
+      "a": "It represents a hidden configuration file, the kind a tool reads at startup. The leading dot in the name keeps it out of ordinary directory listings."
+    },
+    {
+      "q": "Where should a dotfile icon appear in an interface?",
+      "a": "Anywhere hidden config is shown or edited: file trees with hidden files revealed, settings panels listing config files, and setup steps that point to an rc file."
+    }
+  ]
+}

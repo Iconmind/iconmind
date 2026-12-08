@@ -1,0 +1,24 @@
+{
+  "slug": "mail-clock",
+  "sourceHash": "55c2b617bd2b8ac4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mail clock icon for send later and queued mail",
+  "description": "A mail clock icon stands for a message set to go out at a chosen time, and it marks the scheduled send control in a compose window.",
+  "overview": "A mail clock tells the user that a message is not going out now: it is waiting for a set time or sitting in the outbox queue. Place it where people choose when to send, and beside any message already waiting, so the delay is visible before and after the send.",
+  "useCases": [
+    "The send later option in the compose window of a mail client",
+    "A queued badge on a message in the outbox list",
+    "The confirmation panel after a message is scheduled for a later time"
+  ],
+  "faqs": [
+    {
+      "q": "What does the mail clock icon mean?",
+      "a": "It shows an opened envelope with a clock in its pocket, standing for a scheduled send or a message waiting in the queue rather than one sent straight away."
+    },
+    {
+      "q": "Where should a mail clock icon appear in an email interface?",
+      "a": "Put it on the control that sets a later send time and beside any message already waiting in the outbox, so the user can tell a queued message from one already delivered."
+    }
+  ]
+}

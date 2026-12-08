@@ -1,0 +1,24 @@
+{
+  "slug": "segment-mask",
+  "sourceHash": "12ef3de87b03fa07",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Segmentation mask icon for object outlines",
+  "description": "A segmentation mask icon marks the exact outline of an object inside a frame, used in annotation tools and inference result views.",
+  "overview": "A segmentation mask records the exact outline of an object inside the frame rather than a bounding box around it. For teams building vision products, the concept separates precise region output from coarse detection, so it appears wherever masks are drawn, reviewed or returned by a model.",
+  "useCases": [
+    "The mask layer toggle in an image annotation workspace",
+    "A results panel showing the region a model returned for each object",
+    "The class label row in a segmentation dataset review screen"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a mask and a bounding box?",
+      "a": "A bounding box surrounds an object with a rectangle, while a segmentation mask follows the exact outline of the object inside the frame."
+    },
+    {
+      "q": "Where does a segmentation mask icon appear in a product?",
+      "a": "It labels controls and views where masks are drawn, toggled or reviewed, such as annotation tools, mask layer toggles and inference result panels."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "test-focus",
+  "sourceHash": "beae9ca17719f7eb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Focus test icon for running one test at a time",
+  "description": "A focus test icon stands for running only the selected test, used on run cards and test lists to show a narrowed scope.",
+  "overview": "A focus test narrows a run to a single case so a developer can watch one result without the rest of the suite. In a product it appears on the run card that carries that scope, and in the controls that set or clear it. Teams also search for this as the only flag, the marker that says just this test runs now.",
+  "useCases": [
+    "The run card of a test runner, showing that only the selected case will execute",
+    "A test list row where a developer sets the focus on one case before rerunning",
+    "The status line of a run that reports a narrowed scope to the rest of the team"
+  ],
+  "faqs": [
+    {
+      "q": "What does a focus test icon mean in a test runner?",
+      "a": "It marks a run card that executes only the selected test, so the rest of the suite is skipped for that run. Developers use it to check one case in isolation."
+    },
+    {
+      "q": "How is a focus test different from running the whole suite?",
+      "a": "A focus test limits the run to one chosen case, while a full run covers every test. The icon shows which scope the run card is set to."
+    }
+  ]
+}

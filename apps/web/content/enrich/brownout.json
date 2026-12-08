@@ -1,0 +1,24 @@
+{
+  "slug": "brownout",
+  "sourceHash": "209ecca718e733ee",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Brownout icon for graceful degradation states",
+  "description": "Brownout icon marking a service that is still on but running with less capacity, shown on status and capacity screens.",
+  "overview": "A brownout is a deliberate state where a service stays up by doing less, shedding load or capacity before an outage happens. Teams use the concept to describe partial degradation, so the icon fits status pages, capacity dashboards and runbooks that mark a component as reduced rather than down. It is also searched as graceful degradation.",
+  "useCases": [
+    "Status page entry marking a service as degraded rather than down",
+    "Capacity dashboard tile showing a component running at reduced power",
+    "Runbook step for shedding load during a brownout"
+  ],
+  "faqs": [
+    {
+      "q": "What does a brownout mean for a running service?",
+      "a": "The service is still on, just with less of it: capacity or features are reduced so the system stays up instead of failing completely."
+    },
+    {
+      "q": "How is a brownout different from an outage on a status page?",
+      "a": "An outage means the service is down. A brownout means it is still responding while running degraded, which is why it gets its own state and icon."
+    }
+  ]
+}

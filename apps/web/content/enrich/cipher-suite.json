@@ -1,0 +1,24 @@
+{
+  "slug": "cipher-suite",
+  "sourceHash": "44ab652236b1f19d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cipher suite icon for TLS ciphers",
+  "description": "The cipher suite icon marks the agreed algorithm set for a connection, as listed in TLS handshake and security settings views.",
+  "overview": "A cipher suite is the set of algorithms the two ends of a connection agreed to use. For anyone building a product, it is the detail that explains how a session is protected and what was negotiated during the handshake. It shows up in connection security panels, TLS configuration screens and audit views where the negotiated ciphers need to be read.",
+  "useCases": [
+    "The connection security panel that lists the negotiated ciphers for an active session",
+    "A TLS configuration screen where an administrator reviews allowed cipher suites",
+    "The handshake detail row in a network audit log showing the agreed algorithm set"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cipher suite icon represent?",
+      "a": "It represents a cipher suite, the set of algorithms the two ends agreed to use for a connection. The icon marks that agreed set wherever a product reports connection security."
+    },
+    {
+      "q": "Where should a cipher suite icon appear in an interface?",
+      "a": "Use it beside the negotiated ciphers in a connection security panel, in TLS configuration screens and in audit logs that record the handshake, so readers can tell which algorithm set was agreed."
+    }
+  ]
+}

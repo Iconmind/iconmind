@@ -1,0 +1,24 @@
+{
+  "slug": "goal-label",
+  "sourceHash": "e4b08da93602ce54",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Goal label icon for named targets in analytics",
+  "description": "Naming a target keeps it findable, and the goal label icon marks that saved entry. It sits in goal lists and metric pickers.",
+  "overview": "A goal label is the name attached to a target so people can find it again later. For a product team, that means every saved goal carries a clear label that shows up in reports, filters and settings. The icon marks those named goals wherever a user picks one or checks which target a chart tracks.",
+  "useCases": [
+    "The saved goals list in an analytics settings screen",
+    "A metric picker where a chart is pointed at one named target",
+    "The header of a report showing which goal it tracks"
+  ],
+  "faqs": [
+    {
+      "q": "What does a goal label icon mean?",
+      "a": "It stands for a goal that has been given a name so it can be found again. The label is what ties a saved target to the reports and screens that use it."
+    },
+    {
+      "q": "When should I use a goal label icon instead of a plain goal icon?",
+      "a": "Use it where the point is the name of the goal, such as a list of saved goals or a picker. A plain goal icon suits the target itself, like progress toward a number."
+    }
+  ]
+}

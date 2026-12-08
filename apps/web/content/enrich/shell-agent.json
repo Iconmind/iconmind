@@ -1,0 +1,24 @@
+{
+  "slug": "shell-agent",
+  "sourceHash": "1585583510e87448",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shell agent icon for CLI command runs",
+  "description": "The shell agent icon represents an agent entering commands at a terminal prompt, shown on run panels and execution logs.",
+  "overview": "A shell agent is the part of a system that types commands into a terminal and runs them on your behalf. When you build a product that executes commands, this icon marks the agent, its run history and the output it returns. People also find it under the search term cli agent.",
+  "useCases": [
+    "The agent selector on a task runner that executes shell commands",
+    "A run history row showing each command an agent typed",
+    "The terminal panel header where an agent's live output streams"
+  ],
+  "faqs": [
+    {
+      "q": "What does the shell agent icon mean?",
+      "a": "It stands for an agent that types commands at a terminal prompt and runs them, so it marks execution steps, run logs and terminal output in a product."
+    },
+    {
+      "q": "When should I use the shell agent icon instead of a terminal icon?",
+      "a": "Use it when the thing being shown is the agent doing the work, such as a run entry or an agent picker. A plain terminal icon fits the console itself."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "partition",
+  "sourceHash": "e2f78b14e4de8492",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Partition icon for shard and range keys",
+  "description": "A partition icon marks where a table is split into ranges or shards, shown in storage settings and schema diagrams.",
+  "overview": "Partitioning is how a table gets split into ranges or shards so it can scale across storage or nodes. For anyone designing a database tool, the partition concept shows up in schema views, storage settings and query plans where a range key or hash partition decides where rows land. It also appears wherever a split or shard needs a label in a data pipeline.",
+  "useCases": [
+    "The storage settings panel where a table's range key is chosen",
+    "A schema diagram node showing a table split into shards",
+    "The query plan step that lists which partitions were scanned"
+  ],
+  "faqs": [
+    {
+      "q": "What does a partition icon mean in a database tool?",
+      "a": "It stands for a table split into ranges or shards for scale. The same table is divided so rows land in separate parts, often by a range key or a hash partition."
+    },
+    {
+      "q": "When should I use the partition icon instead of a table icon?",
+      "a": "Use it when the point is the split itself: a shard, a range key or a hash partition. A plain table icon suits the whole table, while this one marks how it is divided."
+    }
+  ]
+}

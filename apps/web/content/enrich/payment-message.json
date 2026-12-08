@@ -1,0 +1,24 @@
+{
+  "slug": "payment-message",
+  "sourceHash": "2d498c010acfa43a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Payment message icon for sending money in chat",
+  "description": "Sending money in chat is what the payment message icon stands for, shown in message threads and transfer confirmations.",
+  "overview": "A payment message covers the case where money moves inside a conversation rather than through a separate checkout. For anyone building a chat or wallet product, it labels the action that attaches a transfer to a message and the entries that record it afterwards. It appears in message threads, transfer confirmations and payment request flows.",
+  "useCases": [
+    "The send money action in a chat composer, next to the attach button",
+    "A transfer bubble inside a direct message thread showing money sent",
+    "The payment request card a contact sends in a conversation"
+  ],
+  "faqs": [
+    {
+      "q": "What does the payment message icon mean?",
+      "a": "It shows a speech bubble with a coin inside, standing for a payment sent inside a conversation. Use it wherever money moves through chat rather than a separate checkout."
+    },
+    {
+      "q": "Where should a payment message icon go in an interface?",
+      "a": "Place it on the action that sends money in a chat composer, on transfer bubbles in a message thread, and on payment request cards, so the same symbol marks the action and its result."
+    }
+  ]
+}

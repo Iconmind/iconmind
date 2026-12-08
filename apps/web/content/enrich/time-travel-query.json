@@ -1,0 +1,24 @@
+{
+  "slug": "time-travel-query",
+  "sourceHash": "2e3d48834a8f4e70",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Time travel icon for as-of queries",
+  "description": "The time travel icon stands for reading a table as it stood at a past moment, used on snapshot and history controls.",
+  "overview": "Time travel lets someone query a table as it stood at a moment that has passed, rather than as it looks now. For a product team, the icon marks the control or view that switches a dataset back to that earlier state, so results can be checked against what was recorded then. It shows up wherever history, snapshots or audit trails are read.",
+  "useCases": [
+    "The as-of date picker on a table history panel",
+    "A snapshot query option in the SQL editor",
+    "The rewind control in a data versioning view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the time travel icon mean in a data tool?",
+      "a": "It marks a control for reading a table as it stood at a moment that has passed, which is often called an as-of query or a historical query."
+    },
+    {
+      "q": "When should I use the time travel icon instead of a plain history icon?",
+      "a": "Use it where the action queries data at a chosen past moment, such as a snapshot query, rather than simply listing past changes."
+    }
+  ]
+}

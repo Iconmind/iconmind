@@ -1,0 +1,24 @@
+{
+  "slug": "failure-taxonomy",
+  "sourceHash": "b22cf8362946cd1d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Failure taxonomy icon for error categories",
+  "description": "Sorting model failures into kinds is what the failure taxonomy icon marks on evaluation and analysis screens.",
+  "overview": "A failure taxonomy gives a product team a shared set of failure classes, so a bad output can be named, counted and compared instead of handled as a one-off. The concept shows up in evaluation reports, safety review queues and analysis dashboards where failures are grouped by kind. Teams often search for it as failure modes when they are building that breakdown.",
+  "useCases": [
+    "The failure modes breakdown on a model evaluation report",
+    "A safety review queue where each flagged output is tagged with an error category",
+    "The analysis dashboard that counts failures by class over a test run"
+  ],
+  "faqs": [
+    {
+      "q": "What does a failure taxonomy icon mean?",
+      "a": "It stands for sorting the ways a model fails into kinds, so each failure can be labelled with a class and reviewed alongside others of the same type."
+    },
+    {
+      "q": "Where does a failure taxonomy belong in an interface?",
+      "a": "It fits evaluation reports, safety review queues and analysis dashboards where failures are grouped by kind rather than listed one by one."
+    }
+  ]
+}

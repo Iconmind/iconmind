@@ -1,0 +1,24 @@
+{
+  "slug": "srm-check",
+  "sourceHash": "008eafc975ce2f8c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SRM check icon for ratio mismatch alarms",
+  "description": "When a sample ratio mismatch skews an experiment, this SRM check icon flags the split on the results screen.",
+  "overview": "For anyone running experiments, an SRM check signals that the traffic split does not match the ratio that was configured, so the results cannot be trusted as they stand. It shows up next to an experiment's name or its results view, usually as an alarm that asks someone to look at the assignment before drawing conclusions. Teams often search for it as sample ratio mismatch when they are reading a dashboard.",
+  "useCases": [
+    "The warning badge beside an experiment's name in a results table",
+    "A status column on the experiments list that marks a skewed split",
+    "The alert panel on a single experiment's results page"
+  ],
+  "faqs": [
+    {
+      "q": "What does an SRM check mean in an experiment?",
+      "a": "It means the split of traffic between variants is not the split that was requested. The mismatch is treated as an alarm because the results may not reflect the experiment as designed."
+    },
+    {
+      "q": "When should the SRM check alarm appear?",
+      "a": "It belongs on experiment results and lists, next to the affected experiment, so the skew is visible before anyone reads the outcome. It marks the split itself, not the metric."
+    }
+  ]
+}

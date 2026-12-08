@@ -1,0 +1,24 @@
+{
+  "slug": "billing-cycle",
+  "sourceHash": "14a2c9ba8aca0275",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Billing cycle icon for recurring invoices",
+  "description": "The billing cycle icon marks the period after which a bill comes round again, shown on subscription and invoice screens.",
+  "overview": "A billing cycle is the period after which a bill comes round again, so anyone building a subscription product needs a way to show it on screen. The icon appears wherever a customer checks when the next charge lands: plan details, invoice history and renewal settings. Searches for billing period or monthly billing usually land here.",
+  "useCases": [
+    "The plan summary panel that states when the next charge is due",
+    "Invoice history rows showing the period each charge covers",
+    "The renewal settings screen where a customer changes how often they are billed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the billing cycle icon mean?",
+      "a": "It stands for the period after which a bill comes round again, such as the interval between one charge and the next on a subscription."
+    },
+    {
+      "q": "Where should a billing cycle icon appear in a product?",
+      "a": "Next to the next charge date on a plan summary, in invoice history rows, or on the screen where a customer changes how often they are billed."
+    }
+  ]
+}

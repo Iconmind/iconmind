@@ -1,0 +1,24 @@
+{
+  "slug": "table-extract-ai",
+  "sourceHash": "dab765df2704d25c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Table extraction icon for image to cells",
+  "description": "Table extraction icon for turning a picture of a table into rows and cells you can work with in a document tool.",
+  "overview": "Table extraction covers the step where a photographed or scanned table becomes rows and cells a system can read. It appears in document tools and data pipelines that take a picture of a table and return structured content. Searchers also look for it as extract table from image.",
+  "useCases": [
+    "The upload step of a document tool that reads tables from scanned pages",
+    "A results panel showing rows and cells pulled from a photographed table",
+    "The processing state while a picture of a table is read into cells"
+  ],
+  "faqs": [
+    {
+      "q": "What does the table extraction icon mean?",
+      "a": "It stands for reading a picture of a table and returning its rows and cells as structured content, the step that turns a scan into data."
+    },
+    {
+      "q": "Where does a table extraction action belong in an interface?",
+      "a": "It fits on the control or step that starts reading a table from an image, and on the state that shows rows and cells once the picture has been processed."
+    }
+  ]
+}

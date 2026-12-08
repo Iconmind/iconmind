@@ -1,0 +1,24 @@
+{
+  "slug": "destination-weather",
+  "sourceHash": "ed32be4b7a3669fa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Weather there icon for destination forecasts",
+  "description": "The weather there icon marks the forecast for a destination, used on trip overviews and travel planning screens.",
+  "overview": "When someone plans a trip, the forecast at the other end shapes packing, clothing and daily plans. The weather there icon gives that forecast a fixed place in a travel product, so a destination's conditions can be checked without leaving the trip. It appears on trip overviews, itinerary headers and destination cards.",
+  "useCases": [
+    "The destination card on a trip overview showing the forecast for the arrival day",
+    "An itinerary header that opens the daily forecast for the city being visited",
+    "A packing checklist screen linking to conditions at the destination"
+  ],
+  "faqs": [
+    {
+      "q": "What does the weather there icon mean?",
+      "a": "It stands for the forecast at a destination, the conditions waiting at the other end of a trip rather than the weather where the user is now."
+    },
+    {
+      "q": "Where should a weather there icon go in a travel app?",
+      "a": "Place it beside the destination name on a trip overview or itinerary header, where it can open the forecast for that place."
+    }
+  ]
+}

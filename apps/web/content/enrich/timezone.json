@@ -1,0 +1,24 @@
+{
+  "slug": "timezone",
+  "sourceHash": "44ab40f8a865af84",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Timezone icon for local time in another place",
+  "description": "Use the timezone icon where a screen shows the time in another place, such as a meeting planner or a profile setting.",
+  "overview": "A timezone setting decides which local time an interface reads and displays, so a scheduled event, a message or a profile shows the hour people expect. It turns up in account settings, in meeting and booking screens, and beside any timestamp that follows the viewer rather than the server.",
+  "useCases": [
+    "The timezone field in account settings, where a person picks the local time their profile shows",
+    "The time zone selector on a meeting planner, next to the start and end times",
+    "A timestamp on a message or activity log, marked with the zone it was written in"
+  ],
+  "faqs": [
+    {
+      "q": "What does the timezone icon mean?",
+      "a": "It stands for the local time in another place. The dial with a pin on its face marks the setting or label that says which zone a clock or a timestamp is following."
+    },
+    {
+      "q": "When should I use the timezone icon instead of a clock?",
+      "a": "A plain clock marks a time or a history entry. The timezone icon belongs where the zone itself is chosen or shown, such as a field that sets the local time for a profile or a booking."
+    }
+  ]
+}

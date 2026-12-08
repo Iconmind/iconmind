@@ -1,0 +1,24 @@
+{
+  "slug": "agent-critic",
+  "sourceHash": "ece3d7b9fabc067a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Critic agent icon for review loops",
+  "description": "The critic agent icon marks the review step in a multi-agent flow, where one agent checks the work and reports what is wrong.",
+  "overview": "In a multi-agent setup, the critic agent reads what another agent produced and says what is wrong with it, so problems are caught before the work goes further. Teams building these flows use the icon to label the review step on an orchestration canvas, in a run log, or beside a list of findings. It is also searched as a reviewer agent, since the role is the same: check the work and report back.",
+  "useCases": [
+    "The review node on a multi-agent orchestration canvas, placed after the agent that drafts the work",
+    "A run log entry showing the critic agent returned findings on a generated draft",
+    "The findings panel in a review screen, where flagged issues are listed for a person to read"
+  ],
+  "faqs": [
+    {
+      "q": "What does the critic agent icon represent?",
+      "a": "It stands for the agent in a multi-agent flow that reviews work produced elsewhere and says what is wrong with it, shown as the agent ring with a check and a cross."
+    },
+    {
+      "q": "Where does a critic agent icon appear in an interface?",
+      "a": "It labels the review step on an orchestration canvas, marks a run log entry where findings were returned, and sits beside a panel listing the issues a reviewer agent flagged."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "outer-join",
+  "sourceHash": "975be92d049d243b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Outer join icon for unmatched row queries",
+  "description": "An outer join icon stands for keeping rows with no match, used in SQL editors and query result views to label the join type.",
+  "overview": "An outer join returns the rows that match across two tables and also the rows that found nothing on the other side, which is what separates it from an inner join. In a product, the icon marks the join type in a query builder, labels the result set, and flags rows kept only because the join was outer. Developers also search for it as full outer join when they need both sides preserved.",
+  "useCases": [
+    "The join type selector in a visual SQL query builder, next to inner and cross join",
+    "The column header of a result table showing rows kept without a match",
+    "A schema diagram edge labelled with the join between two related tables"
+  ],
+  "faqs": [
+    {
+      "q": "What does an outer join keep that an inner join does not?",
+      "a": "An outer join keeps the rows that found no match on the other side, while an inner join returns only the rows that match in both tables."
+    },
+    {
+      "q": "Does the outer join icon cover left, right and full joins?",
+      "a": "Yes. Left, right and full outer joins all keep unmatched rows, so the same icon labels the join type wherever a query builder offers those options."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "charge-level",
+  "sourceHash": "a77a170c52a3907d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Charge level icon for battery state of charge",
+  "description": "The charge level icon shows how much power is left in a battery, and it appears in status bars and device panels.",
+  "overview": "Charge level covers how much power is left in a battery, a reading people check before they set out or keep working. In a product it belongs wherever a device reports its state of charge, from a status bar to a settings panel. Searches for battery-level often lead here, since the reading is the same idea under another name.",
+  "useCases": [
+    "The battery readout in a phone or laptop status bar",
+    "A settings panel showing the state of charge for connected devices",
+    "A low battery warning shown before a long trip"
+  ],
+  "faqs": [
+    {
+      "q": "What does the charge level icon mean?",
+      "a": "It stands for the amount of power left in a battery. The drawing shows a battery filled part of the way, with its terminal, so it reads as a level rather than a full or empty cell."
+    },
+    {
+      "q": "Where should a charge level icon appear in an interface?",
+      "a": "Put it next to any reading of remaining battery power, such as a status bar, a device settings panel or a warning shown when the charge runs low."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "baggage",
+  "sourceHash": "5ab30e763972c13d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Baggage icon for span context propagation",
+  "description": "Baggage icon marking key-values that travel with every hop of a trace, shown in trace viewers and span detail panels.",
+  "overview": "Baggage carries key-values alongside a trace, so each service a request passes through can read the same context without passing it by hand. In a product it appears wherever that carried context is inspected: trace viewers, span detail panels and sampling or routing settings that read those values. Developers often search for it as otel baggage when wiring propagation into a service.",
+  "useCases": [
+    "The span detail panel in a trace viewer, listing the baggage entries attached to a request",
+    "A propagation settings screen where teams choose which baggage keys travel between services",
+    "The sampling rule editor that reads baggage values to decide which traces to keep"
+  ],
+  "faqs": [
+    {
+      "q": "What does baggage mean in a trace?",
+      "a": "Baggage is a set of key-values that rides along with every hop of a trace, so each service handling the request can read the same context."
+    },
+    {
+      "q": "Where does a baggage icon appear in an observability tool?",
+      "a": "It marks the carried key-values in trace viewers, span detail panels and settings that read baggage, such as sampling rules or propagation options."
+    }
+  ]
+}

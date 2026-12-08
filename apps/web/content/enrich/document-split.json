@@ -1,0 +1,24 @@
+{
+  "slug": "document-split",
+  "sourceHash": "4a066e305978b80b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document split icon for chunking and retrieval",
+  "description": "The document split icon shows one file divided into parts. It labels the step that separates a source into chunks.",
+  "overview": "Document split covers the point in a retrieval pipeline where a single source file is cut into smaller pieces so each one can be indexed and searched on its own. For anyone building a product, it names the dividing step that comes before embedding and retrieval, and it gives that step a visible marker in the interface. It shows up in ingestion screens, chunking settings and pipeline diagrams where a file is separated into segments.",
+  "useCases": [
+    "The chunk size control on a document ingestion settings panel",
+    "A pipeline diagram step where an uploaded file is divided into segments",
+    "The preview pane that shows one source document cut into separate parts"
+  ],
+  "faqs": [
+    {
+      "q": "What does the document split icon mean in a RAG pipeline?",
+      "a": "It marks the chunking step, where one document is cut into smaller pieces before those pieces are indexed and retrieved. It is the dividing stage that comes before embedding."
+    },
+    {
+      "q": "When should I use the document split icon instead of a plain file icon?",
+      "a": "Use it when the action or state is about dividing a document into parts, such as a chunking control or a pipeline step. A plain file icon says nothing about separating the file."
+    }
+  ]
+}

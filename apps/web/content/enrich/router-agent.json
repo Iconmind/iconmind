@@ -1,0 +1,24 @@
+{
+  "slug": "router-agent",
+  "sourceHash": "583809f25b0bb462",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Router agent icon for request dispatch",
+  "description": "A router agent icon marks the dispatcher that picks which agent or model handles a request, as seen in multi-agent setup screens.",
+  "overview": "A router agent is the part of a multi-agent system that reads an incoming request and hands it to the agent or model best placed to answer it. In a product it shows up wherever that decision is visible: routing rules, agent lists and the step where a request is delegated. Teams also call this step triage, since it sorts each request before any work begins.",
+  "useCases": [
+    "The routing rules panel where an incoming request is assigned to a specific agent",
+    "A run trace showing the dispatch step between the request and the chosen model",
+    "The agent list screen, marking the entry that handles delegation for the system"
+  ],
+  "faqs": [
+    {
+      "q": "What does a router agent do in a multi-agent system?",
+      "a": "It acts as the dispatcher: it takes the incoming request and decides which agent or model receives it, so the work goes to the handler suited to that request."
+    },
+    {
+      "q": "When should I use the router agent icon instead of a general agent icon?",
+      "a": "Use it where the screen is about choosing or delegating, such as routing rules or a dispatch step in a run trace. A general agent icon fits the agents themselves."
+    }
+  ]
+}

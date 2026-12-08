@@ -1,0 +1,24 @@
+{
+  "slug": "utilisation-rate",
+  "sourceHash": "925e2b236b98efb7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Utilisation rate icon for capacity used",
+  "description": "The utilisation rate icon marks the share of paid capacity that is actually used, as shown on cost and efficiency screens.",
+  "overview": "Utilisation rate tells you how much of what you pay for is actually being used, which matters when reserved capacity or committed spend goes unused. In a product it shows up on cost dashboards, capacity reports and efficiency summaries, often next to a tank or gauge that fills to the current level. People also search for it as how full a resource is when they want a quick read on capacity used.",
+  "useCases": [
+    "The capacity panel of a cloud cost dashboard, beside the share of reserved instances in use",
+    "A utilisation report row that compares committed spend with actual consumption",
+    "The empty state on an efficiency summary when no usage data has been collected yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the utilisation rate icon mean?",
+      "a": "It represents how much of what is paid for is actually used. The drawing shows a tank with three fill lines, so the icon reads as a level against a capacity."
+    },
+    {
+      "q": "Where should a utilisation rate icon go in an interface?",
+      "a": "Put it next to figures that compare committed capacity or spend with actual use, such as a cost dashboard panel, a capacity report row or an efficiency summary."
+    }
+  ]
+}

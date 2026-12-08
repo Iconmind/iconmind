@@ -1,0 +1,24 @@
+{
+  "slug": "alignment",
+  "sourceHash": "caeebfd813529194",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Alignment icon for RLHF and model steering",
+  "description": "Alignment icon: steering a model with human feedback so its output matches what people want. Used in training and evaluation screens.",
+  "overview": "Alignment covers the work of bringing a model round to what people actually want, steering it with feedback rather than leaving its behaviour to chance. For a product team it names the stage where human preferences, values and safety goals get folded back into training. It shows up in training dashboards, evaluation reports and review queues where feedback is collected and applied.",
+  "useCases": [
+    "The RLHF stage in a model training dashboard, next to the reward model settings",
+    "A preference review queue where annotators rank model responses",
+    "The evaluation report section that tracks how closely outputs match stated values"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Alignment icon mean in an AI training context?",
+      "a": "It stands for bringing a model round to what people actually want, steering it with feedback. Teams use it for RLHF, DPO and related work where human preferences shape the model's behaviour."
+    },
+    {
+      "q": "Where does an alignment icon belong in a training interface?",
+      "a": "Put it on the RLHF or DPO stage of a training pipeline, on preference review queues, and on evaluation views that compare model output against stated values and safety goals."
+    }
+  ]
+}

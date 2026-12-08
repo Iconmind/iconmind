@@ -1,0 +1,24 @@
+{
+  "slug": "cheque",
+  "sourceHash": "e7978507e45bdd6f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cheque icon for paper payment and bank drafts",
+  "description": "Use the cheque icon to mark a paper payment slip in a banking app, especially where a written cheque is recorded or tracked.",
+  "overview": "A cheque is a written order to pay a specific amount from a bank account. In a product, the cheque icon marks anything tied to paper payments: recording a cheque deposit, tracking a cheque number, or showing a payment method that is not instant. It appears in transaction lists, payment method pickers and deposit forms where a user needs to distinguish a cheque from a card or transfer. Also searched as check-payment, it fits any screen where a paper cheque is the subject.",
+  "useCases": [
+    "The payment method selector on a checkout form, next to card and bank transfer",
+    "The deposit type field in a banking app when recording a paper cheque",
+    "A transaction history row showing a cheque payment with its clearance status"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cheque icon mean in a banking interface?",
+      "a": "It marks a paper cheque: a written payment slip with a name and signature line. Use it wherever a user records, selects or tracks a cheque rather than a card or electronic transfer."
+    },
+    {
+      "q": "When should I use the cheque icon instead of a generic payment icon?",
+      "a": "Use it when the payment method is specifically a paper cheque, such as in a deposit form or a transaction row that names a cheque. A generic payment icon fits broader cases where the method is not yet chosen."
+    }
+  ]
+}

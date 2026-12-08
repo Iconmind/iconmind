@@ -1,0 +1,24 @@
+{
+  "slug": "prompt-cache-miss",
+  "sourceHash": "abc6052fcf136c9a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Prompt cache miss icon for cold prompt runs",
+  "description": "A cold prompt that was not in the cache shows the prompt cache miss icon. It marks uncached requests in LLM usage and cost screens.",
+  "overview": "For teams building on LLMs, a prompt cache miss means the context window was not found in the cache, so the request is computed from scratch. That usually costs more and takes longer than a hit. The icon marks those requests in logs, usage breakdowns and cost dashboards, so you can see where caching is not working.",
+  "useCases": [
+    "The request log of an LLM gateway, flagging rows where the prompt was not in the cache",
+    "A cost breakdown panel that separates cached tokens from uncached prompt tokens",
+    "The per-request detail view showing a cold prompt that was computed from scratch"
+  ],
+  "faqs": [
+    {
+      "q": "What does a prompt cache miss mean?",
+      "a": "It means the prompt's context window was not found in the cache, so the request is computed from scratch instead of reusing a stored result."
+    },
+    {
+      "q": "When should the prompt cache miss icon be shown?",
+      "a": "Show it on any request, log row or usage summary where the prompt was uncached, so readers can tell those runs apart from cached ones."
+    }
+  ]
+}

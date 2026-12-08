@@ -1,0 +1,24 @@
+{
+  "slug": "signature-media",
+  "sourceHash": "bfc360dee271a51d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Signed media icon for content provenance",
+  "description": "The signed media icon stands for content provenance. Place it next to media whose signature proves its source.",
+  "overview": "Signed media covers assets that carry a signature proving where they came from, so a viewer can tell an authentic file from an unverified one. In a product it shows up as a status marker on media, in provenance details for a file, and in review steps where origin matters. Developers and designers reach for it when content provenance has to be visible at a glance.",
+  "useCases": [
+    "A verified badge on an image in a media library",
+    "The provenance panel of an asset detail view",
+    "A signed state in a content review queue"
+  ],
+  "faqs": [
+    {
+      "q": "What does the signed media icon mean?",
+      "a": "It represents a picture with a signature beneath it, standing for media signed to prove where it came from. Use it to mark content provenance and authenticity."
+    },
+    {
+      "q": "Where should a signed media icon appear in an interface?",
+      "a": "Next to media whose signature has been checked, in a provenance panel, or as a status on an asset in a library or review queue."
+    }
+  ]
+}

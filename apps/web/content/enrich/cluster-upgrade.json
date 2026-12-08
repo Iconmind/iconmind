@@ -1,0 +1,24 @@
+{
+  "slug": "cluster-upgrade",
+  "sourceHash": "302cf36a2d62e6ce",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cluster upgrade icon for version rollouts",
+  "description": "A cluster upgrade icon marks moving a cluster to a newer version, shown beside rollout controls and node upgrade steps.",
+  "overview": "A cluster upgrade moves a running cluster from one version to the next, which for anyone building a product means planning the rollout, tracking which nodes have changed and knowing when the control plane is on the new release. The concept shows up in orchestration consoles, release notes and status panels where operators follow a version change from start to finish.",
+  "useCases": [
+    "The version column of a cluster list, marking which clusters are due for an upgrade",
+    "A rollout progress panel that tracks each node moving to the new version",
+    "The confirmation step before a control plane upgrade is applied"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cluster upgrade icon mean?",
+      "a": "It stands for moving a whole cluster to a newer version. The grid represents the cluster and the rising arrow shows the move to the next release."
+    },
+    {
+      "q": "When should I use a cluster upgrade icon instead of a plain arrow?",
+      "a": "Use it where the subject is a cluster changing version, such as a rollout panel or a version column. A plain arrow suits general navigation or direction."
+    }
+  ]
+}

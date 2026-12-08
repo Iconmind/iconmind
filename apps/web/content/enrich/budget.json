@@ -1,0 +1,24 @@
+{
+  "slug": "budget",
+  "sourceHash": "b11a716243c4e277",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Budget icon for spend limits and cost caps",
+  "description": "The Budget icon marks a cost cap and the spend measured against it, as seen in spend limit and quota views.",
+  "overview": "A budget is the cap on cost and the measure of what has been spent against it. For a product team it is the number that tells a user how much room is left before a limit is reached, so it belongs wherever spend, quota or allowance is tracked. It shows up in analytics dashboards, billing summaries and the settings where a cap is set.",
+  "useCases": [
+    "The spend against cap summary at the top of a billing dashboard",
+    "A quota row in account settings that shows remaining allowance",
+    "The cost limit field on a project budget form"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Budget icon mean?",
+      "a": "It represents a budget: what is spent against what is allowed, the cap on cost. Use it wherever a spend limit, allowance or quota is shown."
+    },
+    {
+      "q": "Where should a budget icon go in an interface?",
+      "a": "Place it next to spend figures, quota rows and limit settings, so the cap and the amount used against it read as one item in analytics and billing screens."
+    }
+  ]
+}

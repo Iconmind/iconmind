@@ -1,0 +1,24 @@
+{
+  "slug": "schema-version",
+  "sourceHash": "52f9d4fa8d938270",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Schema version icon for migration history",
+  "description": "The schema version icon marks which shape a table has and when it became that, shown in migration history and release notes.",
+  "overview": "A schema version tells you which shape a table has and when it became that shape, so anyone reading a database can see how far a migration has run. In a product it appears wherever people track structural change: migration logs, release notes and admin views of a data model. Teams also search for it as migration version, since the two move together.",
+  "useCases": [
+    "The migration history panel of a database admin tool, beside each applied revision",
+    "A release notes entry that records a table shape change",
+    "The header of a data model viewer showing the current revision stamp"
+  ],
+  "faqs": [
+    {
+      "q": "What does a schema version record?",
+      "a": "It records which shape a table has and when it became that shape, so a reader can tell which revision of the structure is in place."
+    },
+    {
+      "q": "Where does a schema version icon belong in a database tool?",
+      "a": "Next to migration history, release notes and data model views, anywhere a reader needs to see the revision a table is on and when it changed."
+    }
+  ]
+}

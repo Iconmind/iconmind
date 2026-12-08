@@ -1,0 +1,24 @@
+{
+  "slug": "agent-pin",
+  "sourceHash": "03440ac05181a229",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent pin icon for location and map tool use",
+  "description": "The agent pin icon marks an agent that works with places and maps, used in tool lists and map panels.",
+  "overview": "An agent pin represents an agent that works with places and maps, so people building a product can show which agent handles location tasks. It appears where agents and their tools are listed, and on map or place panels that a location agent reads or updates.",
+  "useCases": [
+    "The tool list on an agent settings screen, next to the map and place tools",
+    "A map panel that shows which agent is reading the current location",
+    "The agent picker in a workflow step that needs a place or address"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent pin icon mean?",
+      "a": "It stands for an agent that works with places and maps. The pin marks the location side of the agent's tool use, so the symbol reads as a location agent or map agent at a glance."
+    },
+    {
+      "q": "Where should the agent pin icon go in an interface?",
+      "a": "Put it where agents and their tools are listed, or on a map or place panel that the agent works with. It helps people tell a geo agent apart from agents that handle other kinds of tasks."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "segmented",
+  "sourceHash": "ce944a7544735c86",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Segmented icon for switching between options",
+  "description": "The Segmented icon shows a row of choices with one selected, marking the control that switches views or filters in a toolbar.",
+  "overview": "A segmented control lets people pick one option from a short set that sits side by side, and the pressed segment shows the current choice. In a product it usually marks a view switcher, a filter or a mode toggle placed near the content it changes. Designers also search for it as an option group when the choices are few enough to show at once.",
+  "useCases": [
+    "The view switcher above a list of records, toggling between table and card layouts",
+    "A filter row on a search results screen that narrows results by status",
+    "The mode toggle in a settings panel that sets how often a report is sent"
+  ],
+  "faqs": [
+    {
+      "q": "What does a segmented control icon represent?",
+      "a": "It represents a control that shows a few choices side by side with one pressed, so people can switch between options without opening a menu."
+    },
+    {
+      "q": "When should I use a segmented icon instead of a tabs icon?",
+      "a": "Use it when the choices are a short set shown together and one is selected, which is the same job a tab bar does at the top of a panel."
+    }
+  ]
+}

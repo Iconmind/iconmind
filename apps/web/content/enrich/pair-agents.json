@@ -1,0 +1,24 @@
+{
+  "slug": "pair-agents",
+  "sourceHash": "cba0cdf2d88109d0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pair agents icon for two agents on one task",
+  "description": "Pair agents icon: it marks two agents joined on one task, used in agent dashboards and collaboration views.",
+  "overview": "Pair agents represents two agents working the same task together rather than separately. In a product, it marks the places where a run involves a duo, so people can see at a glance that two agents are paired on one job. It appears in agent dashboards, run lists and configuration screens where a pair is set up or reviewed.",
+  "useCases": [
+    "The paired run entry in a multi-agent dashboard's run list",
+    "A collaboration panel showing two agents assigned to one task",
+    "The agent pairing step in a workflow configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pair agents icon mean?",
+      "a": "It stands for two agents joined corner to corner by a short bridge, a pair working the same task together. Use it wherever a product shows a duo of agents on one job."
+    },
+    {
+      "q": "When should I use the pair agents icon instead of a single agent icon?",
+      "a": "Use it when the run or setting involves two agents sharing a task, such as a paired run or a collaboration view. A single agent icon suits screens about one agent on its own."
+    }
+  ]
+}

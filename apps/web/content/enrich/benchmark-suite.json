@@ -1,0 +1,24 @@
+{
+  "slug": "benchmark-suite",
+  "sourceHash": "32784deb2bc9bd55",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Benchmark suite icon for model evaluation runs",
+  "description": "Benchmark suite icon: the collection of tests behind a model's score. It marks evaluation runs and results tables.",
+  "overview": "A benchmark suite is the group of tests a model's score is computed from, so the concept matters when you report how a model performed. In a product it appears wherever evaluation runs are listed, compared or opened, including the standard benchmarks such as MMLU that teams cite in results. The icon gives those screens a single mark for the whole set of tests.",
+  "useCases": [
+    "The evaluation runs table in a model safety dashboard",
+    "A run detail screen showing which tests produced a score",
+    "The benchmark picker in an experiment setup form"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Benchmark suite icon represent?",
+      "a": "It represents a benchmark suite: the set of tests a model's score comes from. The clipboard with bars on it stands for the collected evaluation tests rather than a single run."
+    },
+    {
+      "q": "Where should the Benchmark suite icon appear in an interface?",
+      "a": "Place it where evaluation runs are listed or opened, such as a results table, a run detail screen or a benchmark picker, so the set of tests behind a score is easy to identify."
+    }
+  ]
+}

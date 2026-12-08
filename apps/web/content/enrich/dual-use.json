@@ -1,0 +1,24 @@
+{
+  "slug": "dual-use",
+  "sourceHash": "79b964ebcd8724db",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dual use icon for tools with two edges",
+  "description": "Dual use icon: a capability that cures with one edge and cuts with the other, used where a tool's two edges need a warning.",
+  "overview": "Dual use describes a capability that cures with one edge and cuts with the other, so the same tool can help or cause harm depending on who holds it. Product teams surface the label in security reviews, risk registers and AI model documentation, where a capability's second edge needs to be stated before release.",
+  "useCases": [
+    "The risk register entry that flags a tool as dual use before release",
+    "A security review checklist item for capabilities with two edges",
+    "The AI model documentation section describing a capability's second edge"
+  ],
+  "faqs": [
+    {
+      "q": "What does dual use mean for a capability?",
+      "a": "It means the capability cures with one edge and cuts with the other: the same tool can be used to help or to cause harm, so teams flag it before release."
+    },
+    {
+      "q": "Where should a dual use label appear in a product?",
+      "a": "In security reviews, risk registers and AI model documentation, wherever a capability's two edges need to be stated for the people assessing it."
+    }
+  ]
+}

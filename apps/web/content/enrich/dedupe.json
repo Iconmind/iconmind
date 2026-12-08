@@ -1,0 +1,24 @@
+{
+  "slug": "dedupe",
+  "sourceHash": "5d9d644ed5669c5e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Deduplicate icon for removing repeated records",
+  "description": "Data cleanup screens use the deduplicate icon to show where repeated records are dropped and unique items are kept.",
+  "overview": "Deduplication is the step that removes repeated records before data is stored, indexed or sent to a model. For someone building a product, the concept covers both exact copies and near-duplicate entries that differ only slightly. It shows up in import wizards, chunking pipelines and search indexing jobs, where the count of unique items matters more than the raw total.",
+  "useCases": [
+    "The review step of a CSV import that lists repeated rows before they are merged",
+    "A chunking pipeline panel showing how many near-duplicate passages were dropped",
+    "The results header of a search index job that reports unique documents kept"
+  ],
+  "faqs": [
+    {
+      "q": "What does the deduplicate icon mean?",
+      "a": "It stands for removing repeated items from a set so that only unique entries remain. In a chunking or indexing pipeline it marks the stage where exact copies and near-duplicates are dropped."
+    },
+    {
+      "q": "Where should a deduplicate icon appear in an interface?",
+      "a": "Place it next to controls or status labels for cleanup steps: an import review screen, a chunking pipeline stage, or a job summary that reports how many distinct records were kept."
+    }
+  ]
+}

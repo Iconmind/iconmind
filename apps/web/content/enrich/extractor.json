@@ -1,0 +1,24 @@
+{
+  "slug": "extractor",
+  "sourceHash": "228f5d30cb4e3f34",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Extractor icon for parsed document output",
+  "description": "The Extractor icon stands for pulling the useful part out of a document and lifting it into structure, as in an ingestion pipeline.",
+  "overview": "Extraction is the point in an ingestion pipeline where a raw document stops being text and becomes fields you can query. For anyone building a product, the Extractor marks the step that parses a document and lifts the useful part into structured output, so the result can be stored, searched or reviewed. It shows up in pipeline builders, ingestion job lists and anywhere a user picks out values from a source file.",
+  "useCases": [
+    "The parse step of a document ingestion pipeline in a RAG builder",
+    "A field mapping panel where extracted values are checked before indexing",
+    "The job status row for a scrape that returns structured output"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Extractor icon mean?",
+      "a": "It represents pulling the useful part out of a document, parsed and lifted into structure. It marks extraction as a distinct step in an ingestion pipeline."
+    },
+    {
+      "q": "Where does an extractor icon belong in an interface?",
+      "a": "On the step or control that turns a source document into structured output, such as a parse stage in a pipeline builder or the settings where fields are picked out."
+    }
+  ]
+}

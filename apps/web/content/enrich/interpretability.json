@@ -1,0 +1,24 @@
+{
+  "slug": "interpretability",
+  "sourceHash": "bc886358b20db3d4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Interpretability icon for model explainability",
+  "description": "Interpretability icon: the lens goes inside the model to explain it, used on review screens that show how a result was reached.",
+  "overview": "Interpretability covers the work of opening a model and showing how it reached a result, so people reviewing its output can see the reasoning rather than guess at it. In a product it appears wherever a prediction or decision needs a supporting explanation, such as audit trails, review panels and model cards. Teams also search for this concept as explainability, and the icon gives that idea a single consistent mark across those screens.",
+  "useCases": [
+    "The explanation panel beside a model prediction in a review dashboard",
+    "An audit log entry recording that a decision was explained to a reviewer",
+    "The model card section that documents how outputs can be interpreted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the interpretability icon mean?",
+      "a": "It stands for opening a model up and explaining how it reached a result, so a reviewer can see the reasoning behind a prediction or decision."
+    },
+    {
+      "q": "Where does an interpretability icon belong in an interface?",
+      "a": "Next to explanation panels, audit entries and model documentation, marking the places where a model's reasoning is shown to the people reviewing it."
+    }
+  ]
+}

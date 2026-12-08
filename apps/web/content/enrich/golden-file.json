@@ -1,0 +1,24 @@
+{
+  "slug": "golden-file",
+  "sourceHash": "a3222253440c01b0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Golden file icon for snapshot test baselines",
+  "description": "A golden file icon marks the blessed output a test run is compared against, used in snapshot test results and review screens.",
+  "overview": "A golden file is the stored output a team has accepted as correct, so every later run can be compared against it. In a test suite it is the reference that turns a diff into a pass or a fail, and it is only replaced when someone reviews and accepts a new result. The icon marks that reference wherever a product shows snapshot results, baseline updates or the record of what was blessed.",
+  "useCases": [
+    "The baseline column of a snapshot test diff view",
+    "A review step where a changed output is accepted as the new golden file",
+    "The status badge on a test run that matched its blessed output"
+  ],
+  "faqs": [
+    {
+      "q": "What does a golden file mean in testing?",
+      "a": "It is the stored output a team has blessed as correct. Each run is compared against it, and a difference is reported as a change until someone reviews and accepts a new baseline."
+    },
+    {
+      "q": "When is a golden file updated?",
+      "a": "Only after a person reviews the new output and accepts it as the truth to compare against. Until then the existing golden file stays in place and the run is measured against it."
+    }
+  ]
+}

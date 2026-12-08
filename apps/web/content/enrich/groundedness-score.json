@@ -1,0 +1,24 @@
+{
+  "slug": "groundedness-score",
+  "sourceHash": "87d8584c1bcfe491",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Groundedness score icon for RAG answers",
+  "description": "A groundedness score icon stands for how far an answer is supported by its sources, used in retrieval and evaluation screens.",
+  "overview": "A groundedness score tells a reader how much of a generated answer is actually supported by the retrieved sources, rather than added by the model on its own. Teams building retrieval and evaluation tools use it to flag answers that drift from their evidence. It shows up next to chat responses, in review queues and in reports that compare answers against their citations.",
+  "useCases": [
+    "The score badge beside each answer in a retrieval-augmented chat panel",
+    "A review queue where low-scoring answers are checked against their sources",
+    "The summary row of an evaluation report comparing answers to citations"
+  ],
+  "faqs": [
+    {
+      "q": "What does a groundedness score measure?",
+      "a": "It measures how much of an answer rests on the sources it was given, so a high score means the response is supported by its citations and a low one means parts are not."
+    },
+    {
+      "q": "How is a groundedness score different from an attribution score?",
+      "a": "They describe the same idea under different names: how well an answer can be traced back to its sources. People also search for it as a faithfulness score."
+    }
+  ]
+}

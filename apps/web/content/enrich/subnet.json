@@ -1,0 +1,24 @@
+{
+  "slug": "subnet",
+  "sourceHash": "b6b9ed559cf2a3c7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Subnet icon for CIDR blocks and address ranges",
+  "description": "Network diagrams use the subnet icon to show a slice of a network with its own address range, as on CIDR and VPC settings.",
+  "overview": "A subnet is a fenced-off slice of a network with its own address range, so anyone building cloud or network tooling needs a clear way to mark one. The icon appears wherever address ranges are defined or reviewed: VPC and network configuration, CIDR entry fields, and topology diagrams that show how ranges are divided. It also reads as a private range or slice when space is tight in a table or list.",
+  "useCases": [
+    "The CIDR block field on a VPC creation form",
+    "A network topology diagram showing how address ranges are divided",
+    "The row for a private range in a cloud network list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the subnet icon represent?",
+      "a": "It represents a subnet: a fenced-off slice of a network with its own address range. The tags cidr, range and slice point to the same idea."
+    },
+    {
+      "q": "Where does a subnet icon belong in a cloud console?",
+      "a": "Next to CIDR block fields, in VPC network settings, and in topology diagrams or lists that show how a network is divided into address ranges."
+    }
+  ]
+}

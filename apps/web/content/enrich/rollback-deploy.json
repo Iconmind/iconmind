@@ -1,0 +1,24 @@
+{
+  "slug": "rollback-deploy",
+  "sourceHash": "7970e6ddf6c59abc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rollback deploy icon for undo rollout",
+  "description": "Release history rows use the rollback deploy icon to stand for undoing a rollout and restoring the revision that ran before.",
+  "overview": "A rollback deploy action returns a running deployment to the revision it ran before the latest rollout. Teams reach for it when a new release misbehaves and the fastest fix is to restore the earlier state. In a product it appears on release history lists, deployment detail panels and the confirmation step before the switch back, often labelled rollback deployment or undo rollout.",
+  "useCases": [
+    "The action button on a deployment detail panel that restores the previous revision",
+    "A row menu in the release history list offering to undo a rollout",
+    "The confirmation dialog shown before a rollback deploy is applied"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rollback deploy icon mean?",
+      "a": "It stands for returning a deployment to its previous revision, undoing the rollout that is currently live and restoring the state that ran before it."
+    },
+    {
+      "q": "Where does the rollback deploy icon appear in a release interface?",
+      "a": "It marks the rollback action on deployment detail panels and revision history lists, and it can label the confirmation step before the previous revision is restored."
+    }
+  ]
+}

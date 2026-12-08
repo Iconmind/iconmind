@@ -1,0 +1,24 @@
+{
+  "slug": "nightly-build",
+  "sourceHash": "ddee92a4fda2f1d4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Nightly build icon for overnight builds",
+  "description": "A nightly build icon marks the job that runs on a schedule while the team is away, shown in pipeline lists and build history rows.",
+  "overview": "A nightly build is the job a pipeline runs on a schedule, usually overnight, so the team starts the day with a fresh result. In a product it appears wherever scheduled runs are listed: pipeline configuration, build history and status badges. People also search for it as an overnight build when they set up the schedule.",
+  "useCases": [
+    "The schedule field in a pipeline settings form where a nightly run is configured",
+    "A build history row showing a scheduled run that finished overnight",
+    "The status badge on a repository page for the latest nightly build"
+  ],
+  "faqs": [
+    {
+      "q": "What does a nightly build icon mean?",
+      "a": "It marks a build that runs on a schedule rather than on every commit, typically overnight, so the result is ready when the team returns."
+    },
+    {
+      "q": "Where should a nightly build icon appear in a CI interface?",
+      "a": "Next to scheduled jobs in pipeline settings, in build history rows and on status badges, so people can tell a scheduled run from a triggered one."
+    }
+  ]
+}

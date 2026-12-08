@@ -1,0 +1,24 @@
+{
+  "slug": "distroless",
+  "sourceHash": "4fd45263b9f94b50",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Distroless icon for minimal container images",
+  "description": "The Distroless icon marks a slim container image with no shell or package manager, only the program it runs.",
+  "overview": "Distroless means a container image that ships the program and its runtime but leaves out the shell, the package manager and the rest of the usual base image contents. For someone building a product, that choice narrows what can run inside the container and what has to be patched. The concept turns up in image selection, container scanning results and deployment settings where a minimal image is picked over a fuller base.",
+  "useCases": [
+    "The base image picker when a service is set up to run without a shell",
+    "Container scan results that flag packages present in a fuller base image",
+    "The deployment settings panel where a slim image is chosen for a service"
+  ],
+  "faqs": [
+    {
+      "q": "What does a distroless image leave out?",
+      "a": "It leaves out the shell and the package manager, so the image holds nothing but the program and what it needs to run. That is what the box with a single dot stands for."
+    },
+    {
+      "q": "When would I pick a distroless image over a scratch image?",
+      "a": "A scratch image starts from nothing at all, while a distroless image still carries the runtime the program needs. The icon marks the minimal image choice in a picker or a scan result."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "inventory-sync",
+  "sourceHash": "b78454a6a109d4c9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Inventory sync icon for stock updates",
+  "description": "Stock counts stay matched across locations wherever the inventory sync icon appears, from warehouse lists to stock update screens.",
+  "overview": "Inventory sync covers the work of keeping the stock count the same in every place goods sit, so a sale or a delivery in one location does not leave another location showing the wrong number. In a merchant product it appears wherever counts are compared or reconciled: warehouse lists, stock update screens and the status shown after a sync runs.",
+  "useCases": [
+    "The stock update screen where a merchant corrects a count after a delivery",
+    "A warehouse list showing each location's count beside the shared total",
+    "The status row that reports the result of the last inventory sync"
+  ],
+  "faqs": [
+    {
+      "q": "What does the inventory sync icon mean?",
+      "a": "It stands for keeping the stock count the same in every place goods are held, so each location shows the same number after an update."
+    },
+    {
+      "q": "Where should an inventory sync icon go in a merchant product?",
+      "a": "Put it on screens where counts are compared or updated, such as warehouse lists, stock update forms and the status shown after a sync runs."
+    }
+  ]
+}

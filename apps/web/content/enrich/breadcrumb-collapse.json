@@ -1,0 +1,24 @@
+{
+  "slug": "breadcrumb-collapse",
+  "sourceHash": "e3bd87ea64663330",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Breadcrumb collapse icon for hidden path steps",
+  "description": "Breadcrumb collapse icon stands for a trail shortened to its last steps. Use it where long navigation paths need a compact control.",
+  "overview": "Long navigation paths take up room, so interfaces fold them into a single control that reveals the hidden steps on demand. The breadcrumb collapse icon marks that control in a header, file browser or settings page, telling people the trail continues beyond what they see.",
+  "useCases": [
+    "The overflow control in a file browser header where a deep folder path is shortened",
+    "A settings page breadcrumb that hides middle levels behind a reveal control",
+    "The collapsed trail shown on a narrow screen in a documentation site"
+  ],
+  "faqs": [
+    {
+      "q": "What does the breadcrumb collapse icon mean?",
+      "a": "It shows a breadcrumb trail reduced to its last steps, with an ellipsis and chevron standing in for the path levels that are hidden until someone expands them."
+    },
+    {
+      "q": "When should I use a collapsed breadcrumb instead of a full path?",
+      "a": "Use it when a path is too long for the space available, such as a narrow screen or a deep folder structure. The collapsed trail keeps the current location visible while the hidden steps stay one action away."
+    }
+  ]
+}

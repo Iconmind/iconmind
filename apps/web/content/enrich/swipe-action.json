@@ -1,0 +1,24 @@
+{
+  "slug": "swipe-action",
+  "sourceHash": "08844ea7e2997f96",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Swipe action icon for touch gestures",
+  "description": "A sideways gesture on a card or list row is what the swipe action icon stands for, shown in mobile lists and gesture settings.",
+  "overview": "Swipe actions let people move a list row or card sideways to reveal the controls behind it, such as delete or archive. The gesture is common on touch screens, where a long press or a visible button would take more room than the row allows. Use the icon wherever you explain that gesture: onboarding tips, gesture settings, or an empty state that tells someone how to act on a row.",
+  "useCases": [
+    "The gesture settings screen where a user turns swipe actions on or off",
+    "A first-run tip on a mobile list explaining how to reveal row controls",
+    "The empty state of an inbox that points to swiping a message to archive it"
+  ],
+  "faqs": [
+    {
+      "q": "What does the swipe action icon mean?",
+      "a": "It stands for a sideways gesture on a list item or card that reveals the controls behind it, such as delete or archive. The drawing shows a card sliding behind an arrow."
+    },
+    {
+      "q": "Where should a swipe action icon appear in an interface?",
+      "a": "Place it where the gesture is explained or configured: gesture settings, onboarding tips, or an empty state that tells someone to swipe a row to act on it."
+    }
+  ]
+}

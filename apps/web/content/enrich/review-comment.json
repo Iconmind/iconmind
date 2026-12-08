@@ -1,0 +1,24 @@
+{
+  "slug": "review-comment",
+  "sourceHash": "a61ca7d5633d54fd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Review comment icon for code review feedback",
+  "description": "A review comment icon marks a note left on a line of code, used in code review screens and diff views where feedback is attached.",
+  "overview": "A review comment is feedback attached to a specific line of code, so the note stays next to the change it concerns. In a product it appears in pull request threads, diff views and suggestion panels, where a reviewer leaves a remark or a proposed edit for the author to read and resolve.",
+  "useCases": [
+    "The comment thread beside a changed line in a pull request diff",
+    "A suggestion card in a code review panel waiting for the author to accept or dismiss it",
+    "The unresolved comments counter on a pull request summary screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a review comment icon mean?",
+      "a": "It marks a note left on a line of code, such as feedback in a code review or an inline comment attached to a change, so the remark stays next to the code it refers to."
+    },
+    {
+      "q": "When should I use an inline comment icon instead of a general comment icon?",
+      "a": "Use it when the note belongs to a specific line or change, as in a diff view or review thread. A general comment icon suits a conversation that is not tied to a particular line of code."
+    }
+  ]
+}

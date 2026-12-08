@@ -1,0 +1,24 @@
+{
+  "slug": "namespace-k8s",
+  "sourceHash": "e08b5a7363828f1f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Kubernetes namespace icon for tenant scope",
+  "description": "A Kubernetes namespace icon shows a fenced cluster scope for one tenant, used in scope pickers and workload lists.",
+  "overview": "A namespace is how a Kubernetes cluster is divided into fenced scopes, so one tenant's workloads stay apart from another's. For anyone building a product on top of Kubernetes, the concept shows up whenever a screen has to say which scope the user is looking at. Teams search for it as k8s namespace, and the icon labels that scope in pickers, filters and resource tables.",
+  "useCases": [
+    "The namespace dropdown at the top of a cluster dashboard",
+    "A scope column in a workload list showing which tenant owns each row",
+    "The empty state shown when a namespace has no deployments yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does a Kubernetes namespace represent?",
+      "a": "It is a fenced part of the cluster that gives one tenant its own scope, so resources inside it are kept apart from those in other namespaces."
+    },
+    {
+      "q": "Where should the namespace icon appear in a dashboard?",
+      "a": "Next to any control or label that names the current scope: namespace pickers, scope columns in resource tables, and empty states for a namespace with no workloads."
+    }
+  ]
+}

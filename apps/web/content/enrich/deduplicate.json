@@ -1,0 +1,24 @@
+{
+  "slug": "deduplicate",
+  "sourceHash": "38a2c5554ea08f52",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Deduplicate icon for merging duplicate rows",
+  "description": "Deduplicate icon: it stands for removing copies so each record appears once, and it sits on cleanup and merge controls in data views.",
+  "overview": "Deduplicate covers the step where two copies of a record become a single distinct row, which matters when a product has to show trustworthy counts or join data without doubling it. It shows up in data quality panels, merge steps and table toolbars where someone removes copies or confirms that rows are unique.",
+  "useCases": [
+    "The merge step of a data pipeline that combines two sources into distinct rows",
+    "A data quality panel listing duplicate records found in an imported table",
+    "The toolbar action that removes copies before a table is exported"
+  ],
+  "faqs": [
+    {
+      "q": "What does the deduplicate icon mean?",
+      "a": "It stands for two of the same becoming one: repeated records are collapsed into a single distinct row, so each entry appears once."
+    },
+    {
+      "q": "Where does a deduplicate icon belong in an interface?",
+      "a": "Next to actions and states that deal with repeated records, such as a merge step, a duplicate warning in a table, or a cleanup control in a data quality panel."
+    }
+  ]
+}

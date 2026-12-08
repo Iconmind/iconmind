@@ -1,0 +1,24 @@
+{
+  "slug": "spacer",
+  "sourceHash": "76c280ee2648816e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Spacer icon for layout gap and spacing control",
+  "description": "The spacer icon marks the gap between two edges in a layout. It labels spacing controls and gap fields in design and layout panels.",
+  "overview": "A spacer is the value that sets the distance between two edges in a layout, so anyone building an interface needs a clear mark for it. The icon appears wherever that gap is set or shown: spacing controls, gap fields and layout panels in design tools. Developers and designers also search for it as a spacing control when they need to label the setting that holds two elements apart.",
+  "useCases": [
+    "The gap field in a layout panel where the space between two columns is set",
+    "A spacing control in a design tool's inspector for the selected frame",
+    "The layout settings screen where default spacing between sections is chosen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a spacer icon mean in a layout?",
+      "a": "It marks the gap between two edges, the value that sets how far apart two elements sit in a layout. The double arrow between the edges shows the distance being measured."
+    },
+    {
+      "q": "Where should a spacer icon appear in an interface?",
+      "a": "Put it next to the control that sets the gap, such as a spacing field in an inspector, a layout panel or a settings screen for default spacing."
+    }
+  ]
+}

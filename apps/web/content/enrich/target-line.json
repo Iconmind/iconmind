@@ -1,0 +1,24 @@
+{
+  "slug": "target-line",
+  "sourceHash": "d5789d221280bb40",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Target line icon for metric goal tracking",
+  "description": "A target line icon marks the level a metric is meant to hold, used on charts and goal tracking panels.",
+  "overview": "A target line gives a metric a reference point: the level it is meant to hold over a period. For anyone building analytics screens, it separates a plain trend from a goal someone is accountable for, so a chart can show both the measured value and the objective. It shows up on dashboards, goal tracking panels and report charts where results are read against a set level.",
+  "useCases": [
+    "The goal tracking panel of an analytics dashboard, beside the metric it applies to",
+    "A chart legend entry that marks the objective line on a trend graph",
+    "The metric settings screen where a team sets the level a value should hold"
+  ],
+  "faqs": [
+    {
+      "q": "What does a target line icon represent?",
+      "a": "It represents the level a metric is meant to hold. The drawing shows axes with a line across them and a point sitting on it, which is how a goal appears on a chart."
+    },
+    {
+      "q": "When should I use the target line icon instead of a plain chart icon?",
+      "a": "Use it where the screen is about a goal or objective rather than a general trend, such as a goal tracking panel or a chart legend entry that marks the level a metric should reach."
+    }
+  ]
+}

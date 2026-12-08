@@ -1,0 +1,24 @@
+{
+  "slug": "wishlist-add",
+  "sourceHash": "450f9ce50fb413e6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Add to wishlist icon for saved products",
+  "description": "The add to wishlist icon marks the action that keeps a product on a saved list for later, shown on product cards and detail pages.",
+  "overview": "For a store, the wishlist is where a shopper parks a product they want but are not ready to buy. The add to wishlist icon is the control that puts an item there, so it needs to read clearly next to the buy button and stay visible on cards and detail pages. Shoppers also search for it as save item when they look for a way to keep something for a later visit.",
+  "useCases": [
+    "The save control on a product detail page, beside the add to cart button",
+    "A heart or basket toggle on each card in a category listing",
+    "The empty state of a shopper's wishlist page, prompting a first save"
+  ],
+  "faqs": [
+    {
+      "q": "What does the add to wishlist icon mean?",
+      "a": "It shows a basket with a bookmark in it, meaning the item is kept on a list rather than bought. It marks the action that saves a product for a later visit."
+    },
+    {
+      "q": "Where should the add to wishlist control sit on a product page?",
+      "a": "Next to the add to cart button, so a shopper can save the item instead of buying it now. The same control can appear on product cards in a listing."
+    }
+  ]
+}

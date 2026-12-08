@@ -1,0 +1,24 @@
+{
+  "slug": "sev-three",
+  "sourceHash": "625f4f3febe4e51e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sev 3 icon for minor incident severity levels",
+  "description": "The Sev 3 icon marks a minor incident that can be fixed in working hours, so it appears in severity pickers and incident lists.",
+  "overview": "Sev 3 marks a minor incident, one that gets fixed in working hours rather than pulling people out of bed. Teams use it to sort incoming reports by severity and to set expectations about response time. It appears in incident forms, triage queues and status boards, and is often searched as p3.",
+  "useCases": [
+    "The severity dropdown on a new incident form, set to Sev 3",
+    "A triage queue row that flags a minor incident fixed in working hours",
+    "The status badge on an incident detail page after downgrading to Sev 3"
+  ],
+  "faqs": [
+    {
+      "q": "What does a Sev 3 incident mean?",
+      "a": "Sev 3 is a minor incident, one that is fixed in working hours rather than treated as an urgent outage. The icon shows the incident machine with one chevron on a bar."
+    },
+    {
+      "q": "When should I use the Sev 3 icon instead of a higher severity?",
+      "a": "Use it when the incident is minor and can wait for working hours. Higher severities are for incidents that need attention outside that window."
+    }
+  ]
+}

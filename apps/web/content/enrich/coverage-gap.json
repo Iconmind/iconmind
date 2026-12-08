@@ -1,0 +1,24 @@
+{
+  "slug": "coverage-gap",
+  "sourceHash": "afe90cede82ec315",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Coverage gap icon for untested code",
+  "description": "The coverage gap icon marks lines no test reaches, shown beside a file in a coverage report or a diff view.",
+  "overview": "A coverage gap is the part of a codebase that no test exercises, so a change there can ship without anything checking it. Teams surface it in coverage reports, pull request checks and dashboards so reviewers can see which lines are untested before merging. The term also appears as uncovered lines or missing coverage in tooling output.",
+  "useCases": [
+    "The per-file breakdown in a coverage report, next to the percentage for each file",
+    "A pull request check that lists uncovered lines added by the change",
+    "The summary row of a testing dashboard showing files with missing coverage"
+  ],
+  "faqs": [
+    {
+      "q": "What does a coverage gap mean in a test report?",
+      "a": "It means a line or branch that no test reaches when the suite runs. Coverage tooling lists these as uncovered lines so you can decide whether to add a test or accept the gap."
+    },
+    {
+      "q": "When should I use the coverage gap icon instead of a general warning icon?",
+      "a": "Use it where the point is specifically untested code, such as a coverage report or a pull request check. A general warning icon fits errors and alerts that are not about test coverage."
+    }
+  ]
+}

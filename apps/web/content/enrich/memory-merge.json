@@ -1,0 +1,24 @@
+{
+  "slug": "memory-merge",
+  "sourceHash": "80073d20c9d52017",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory merge icon for merging stored memories",
+  "description": "Merging stored memories into a single record is the task this memory merge icon marks on a context management screen.",
+  "overview": "Memory merge covers the step where an assistant takes two records about the same thing and folds them into one, so context stays short and consistent. It appears in context management screens, review queues and settings where stored memories are listed, compared or cleaned up. Teams also search for this as deduplicate memories, the task of clearing repeated entries before they crowd the context window.",
+  "useCases": [
+    "The merge action in a memory review queue where two similar entries are shown side by side",
+    "A context settings panel listing stored memories with an option to consolidate duplicates",
+    "The confirmation step after an assistant folds two memories about the same preference into one"
+  ],
+  "faqs": [
+    {
+      "q": "What does the memory merge icon mean?",
+      "a": "It marks the act of joining two memories about the same thing into a single record, so an assistant keeps one entry instead of several that say the same."
+    },
+    {
+      "q": "When should I show a memory merge icon instead of a plain merge icon?",
+      "a": "Use it where the records being joined are stored memories rather than files or branches, such as a review queue or context settings screen."
+    }
+  ]
+}

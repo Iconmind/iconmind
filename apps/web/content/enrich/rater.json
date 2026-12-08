@@ -1,0 +1,24 @@
+{
+  "slug": "rater",
+  "sourceHash": "4651f64e59e4c070",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rater icon for human review and scoring",
+  "description": "A rater icon marks the person who reads answers carefully and assigns scores, used in review queues and annotation tools.",
+  "overview": "A rater is the person who reads an answer carefully and records a score, so the icon marks human judgement inside a scoring workflow. It appears in review queues, annotation tools and evaluation dashboards where scores come from people rather than a model. Teams often search for it as the human rater or annotator symbol when labelling that step.",
+  "useCases": [
+    "The reviewer column of a scoring queue, showing which answers still need a human score",
+    "An annotation tool header where a person labels model output",
+    "The score history panel that records who rated each answer"
+  ],
+  "faqs": [
+    {
+      "q": "What does the rater icon mean?",
+      "a": "It stands for a person who reads answers carefully and scores them, so it marks human review rather than an automated score."
+    },
+    {
+      "q": "Where should a rater icon appear in a review tool?",
+      "a": "Place it wherever a person records a score: the review queue, the annotation header or the score history, so the human step is easy to find."
+    }
+  ]
+}

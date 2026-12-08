@@ -1,0 +1,24 @@
+{
+  "slug": "tab-new",
+  "sourceHash": "2898abcc722d6261",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "New tab icon for opening another browser tab",
+  "description": "Opening another tab in the browser bar is what the new tab icon stands for. It labels the add control at the end of a tab strip.",
+  "overview": "For anyone building a browser or a web app with tabbed views, the new tab concept is the add action at the end of the tab strip. It tells people they can open another tab without closing the ones already there. The icon appears in tab bars, window headers and any tabbed panel where a new view can be started.",
+  "useCases": [
+    "The plus button at the end of a browser tab strip",
+    "A tabbed settings panel where users add another tab",
+    "The new tab action in a browser window header menu"
+  ],
+  "faqs": [
+    {
+      "q": "What does the new tab icon mean?",
+      "a": "It stands for opening another tab next to the ones already open in the browser bar. The plus in the drawing points to the add action at the end of a tab strip."
+    },
+    {
+      "q": "Where should a new tab icon sit in a tab bar?",
+      "a": "Place it at the end of the tab strip, after the last open tab, so the add action reads as the next tab in the row. Window header menus are another common spot."
+    }
+  ]
+}

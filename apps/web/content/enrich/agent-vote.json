@@ -1,0 +1,24 @@
+{
+  "slug": "agent-vote",
+  "sourceHash": "251d6e55ea7df827",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent vote icon for multi-agent ballots",
+  "description": "A ballot screen collects each agent's say, and the agent vote icon marks the control that records and counts it.",
+  "overview": "In a multi-agent system, several agents each produce a choice and the run has to settle on one outcome. The agent vote icon marks the point where an individual agent's say is recorded and counted, so a developer reading a run can see who has voted and how the tally stands. It appears in orchestration views, ballot controls and result summaries.",
+  "useCases": [
+    "The ballot control on a multi-agent orchestration screen where each agent casts its choice",
+    "A tally panel that counts votes across agents before the run settles on an outcome",
+    "The result summary of a majority vote, marking which agents had their say counted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent vote icon mean?",
+      "a": "It represents one agent's say being dropped into a slot and counted, used where a multi-agent run collects choices from several agents and tallies them."
+    },
+    {
+      "q": "Where does a ballot icon belong in a multi-agent interface?",
+      "a": "On the control that records an agent's choice, in the panel that counts votes across agents, and in the summary that shows the outcome of a majority vote."
+    }
+  ]
+}

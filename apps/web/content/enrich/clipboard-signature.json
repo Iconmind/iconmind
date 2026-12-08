@@ -1,0 +1,24 @@
+{
+  "slug": "clipboard-signature",
+  "sourceHash": "73687f8a874fc089",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Clipboard signature icon for signed forms",
+  "description": "A signed form and an agreement given: the clipboard signature icon marks approval steps in document and form interfaces.",
+  "overview": "A clipboard signature marks the moment a form stops being a draft and becomes an agreement: the fields are filled, the signature is in place, and the record can be filed. In a product it appears wherever someone confirms a document, from a consent form to a completed checklist that needs a sign off before it moves on.",
+  "useCases": [
+    "The approval column of a document review queue",
+    "A consent form step in an onboarding flow",
+    "The signed state badge on a completed request record"
+  ],
+  "faqs": [
+    {
+      "q": "What does the clipboard signature icon mean?",
+      "a": "It shows a clipboard with a signature on it, meaning a form has been signed off and agreement has been given."
+    },
+    {
+      "q": "Where should a signed form icon appear in an interface?",
+      "a": "Use it wherever a document is confirmed: approval queues, consent steps and completed records that carry a sign off."
+    }
+  ]
+}

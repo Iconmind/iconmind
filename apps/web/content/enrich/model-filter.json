@@ -1,0 +1,24 @@
+{
+  "slug": "model-filter",
+  "sourceHash": "b36e8435306e0208",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model filter icon for request routing",
+  "description": "A model filter icon stands for requests being filtered before they reach a model, and it appears in routing and inference settings.",
+  "overview": "For anyone building an inference product, a model filter is the step where incoming requests are screened or routed before a model handles them. It shows up in routing rules, request pipelines and inference configuration screens, where teams decide what reaches the model. People also search for it as pre-model routing.",
+  "useCases": [
+    "The routing rules panel where requests are screened before inference",
+    "A request pipeline diagram showing the filter stage ahead of the model",
+    "Inference settings that decide which requests reach a given model"
+  ],
+  "faqs": [
+    {
+      "q": "What does a model filter icon mean?",
+      "a": "It represents requests being filtered before they reach a model, so it marks routing and screening steps in an inference pipeline rather than the model itself."
+    },
+    {
+      "q": "Where does the model filter icon belong in an interface?",
+      "a": "It fits routing rule editors, request pipeline diagrams and inference settings, anywhere a user sets or reviews what reaches a model."
+    }
+  ]
+}

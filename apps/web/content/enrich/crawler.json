@@ -1,0 +1,24 @@
+{
+  "slug": "crawler",
+  "sourceHash": "787c23a7f1baefa5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Crawler icon for web fetch and indexing jobs",
+  "description": "A crawler icon marks the job that follows links and pulls pages in, shown on ingestion screens and crawl status panels.",
+  "overview": "A crawler is the part of a pipeline that walks links and pulls pages in, one at a time, so later steps have something to work on. In a product it appears wherever someone starts a crawl, watches its progress or checks which pages were reached. Teams often search for it as a spider or scrape icon when they are building the ingestion side of a search or RAG system.",
+  "useCases": [
+    "The start crawl button on an ingestion dashboard",
+    "A crawl status row showing pages fetched so far",
+    "The sitemap step where seed URLs are entered before a run"
+  ],
+  "faqs": [
+    {
+      "q": "What does a crawler icon represent?",
+      "a": "It represents the spider that goes and fetches web pages one link at a time, so it fits screens about fetching, scraping and indexing pages."
+    },
+    {
+      "q": "Where should a crawler icon go in an ingestion UI?",
+      "a": "Put it on controls and status areas tied to fetching pages: the start crawl action, the run progress row and the seed URL or sitemap step."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "feature-cross",
+  "sourceHash": "4a0870b4ecac5f6e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Feature cross icon for interaction terms",
+  "description": "Feature cross icon: two columns multiplied into a third, marking where interaction terms are built in a data pipeline.",
+  "overview": "A feature cross is the step where two columns are multiplied into a third so a model can learn how they interact. In a data pipeline it marks the transform that creates that interaction term, and it appears wherever feature engineering steps are listed or reviewed. Teams also search for it as an interaction term when documenting how a feature set was built.",
+  "useCases": [
+    "The feature engineering step list in a model training pipeline",
+    "A data quality check flagging a missing interaction term",
+    "The column transform editor where two fields are combined"
+  ],
+  "faqs": [
+    {
+      "q": "What does a feature cross represent?",
+      "a": "It represents two columns multiplied into a third, so the resulting column captures how the two original columns interact rather than each one alone."
+    },
+    {
+      "q": "Where does the feature cross icon appear in a data pipeline?",
+      "a": "It marks the transform step that builds an interaction term, so it shows up in feature engineering lists, column transform editors and data quality checks on those steps."
+    }
+  ]
+}

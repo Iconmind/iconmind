@@ -1,0 +1,24 @@
+{
+  "slug": "agent-supervisor",
+  "sourceHash": "c6db9e1fd6f51fad",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Supervisor agent icon for task handoff",
+  "description": "Use the supervisor agent icon where a parent agent hands out work and reviews what comes back, as in a multi-agent run view.",
+  "overview": "A supervisor agent sits above the other agents in a multi-agent setup: it splits work into tasks, assigns them, and checks the results before the run finishes. In a product this shows up in run views and orchestration panels, where the supervisor is drawn as the parent node of the agents it manages. People also search for it as the manager agent or orchestrator.",
+  "useCases": [
+    "The parent node of a multi-agent run diagram showing which agent assigned each task",
+    "A task assignment panel where the supervisor agent hands work to sub-agents",
+    "The review step of a run view where the supervisor checks results back in"
+  ],
+  "faqs": [
+    {
+      "q": "What does a supervisor agent do in a multi-agent system?",
+      "a": "It is the agent that hands out work to other agents and checks it back in. In a multi-agent setup it sits above them, assigns tasks and reviews the results before the run completes."
+    },
+    {
+      "q": "When should I use the supervisor agent icon instead of a single agent icon?",
+      "a": "Use it when the screen is about the agent that assigns tasks and reviews results, such as a parent node in a run diagram or an orchestration panel. A single agent icon fits screens about one agent doing its own work."
+    }
+  ]
+}

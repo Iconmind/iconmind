@@ -1,0 +1,24 @@
+{
+  "slug": "mesh-gen",
+  "sourceHash": "726154b6fdc9ba50",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mesh generation icon for text to 3D geometry",
+  "description": "Mesh generation icon for the step where a text prompt becomes a triangle wireframe, shown in 3D asset tools and generation pipelines.",
+  "overview": "Mesh generation covers the step where a written description is turned into a 3D surface built from joined triangles. For a product team it marks the handoff between a prompt and a usable geometry file, so users can tell when a model is still building the wireframe and when the result is ready to inspect. It appears in text to 3D tools, asset pipelines and preview panels.",
+  "useCases": [
+    "The generate button in a text to 3D tool, before the wireframe appears",
+    "A progress row in an asset pipeline showing geometry still building",
+    "The preview panel where a finished mesh can be rotated and checked"
+  ],
+  "faqs": [
+    {
+      "q": "What does the mesh generation icon mean?",
+      "a": "It stands for the step that turns a description into 3D geometry, drawn as a wireframe of joined triangles. It marks generation of a mesh rather than editing an existing one."
+    },
+    {
+      "q": "Where does a mesh generation icon belong in an interface?",
+      "a": "Next to the control that starts generation from a prompt, in a status row while the wireframe is built, and on the panel where the finished mesh is previewed."
+    }
+  ]
+}

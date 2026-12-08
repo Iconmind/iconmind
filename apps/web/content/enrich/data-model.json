@@ -1,0 +1,24 @@
+{
+  "slug": "data-model",
+  "sourceHash": "0d09a7386a57a1e5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data model icon for entity design",
+  "description": "A data model icon stands for the entities in a system and the lines between them, used on schema design screens and diagram tools.",
+  "overview": "A data model is the shape of the information a product keeps: the entities, what belongs to each one, and how they connect. Teams draw it before anything becomes a table, so the diagram is where naming and structure get settled. In a product it turns up on schema design screens, in diagramming tools and on any view that lists entities and their relationships.",
+  "useCases": [
+    "The entity diagram canvas in a schema design tool",
+    "A relationships panel listing each entity and what it links to",
+    "The empty state of a modelling workspace before any entities are added"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a data model and a database table?",
+      "a": "A data model describes the entities and the lines between them before any of it is a table. The table comes later, once the structure is settled."
+    },
+    {
+      "q": "When would I use a logical model instead of a conceptual one?",
+      "a": "A conceptual model names the entities and how they relate. A logical model goes further into attributes and keys while staying independent of any one database."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "slow-query",
+  "sourceHash": "7e88a5bb664e1ea8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Slow query icon for long running query latency",
+  "description": "A slow query icon marks a long running query that crossed the threshold, shown in slow logs and monitoring views.",
+  "overview": "For teams building database tooling, a slow query is the statement that ran past a set threshold, so it is the one worth finding and timing. The concept shows up in slow logs, query profilers and performance dashboards, where a statement is flagged for review. Developers searching for a slow log or long running query symbol use it to point at the statement that needs attention.",
+  "useCases": [
+    "The slow log table in a database monitoring dashboard, marking entries over the threshold",
+    "A query profiler panel that lists statements by time taken",
+    "The alert row on a performance screen when a long running query is detected"
+  ],
+  "faqs": [
+    {
+      "q": "What does a slow query icon mean?",
+      "a": "It represents a statement that ran past a set threshold and was found and timed, so the icon points to the query worth reviewing in a log or monitoring view."
+    },
+    {
+      "q": "Where does a slow query icon belong in an interface?",
+      "a": "Common places are slow log tables, query profiler panels and performance dashboards, wherever a statement over the threshold is listed or flagged."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "stock-out",
+  "sourceHash": "fb23613657a35f3d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Out of stock icon for sold out products",
+  "description": "Mark a product as sold out with the out of stock icon, a box crossed through to show no units remain in inventory.",
+  "overview": "When inventory runs out, the storefront needs a clear signal that an item cannot be bought right now. The out of stock icon gives that state a fixed mark, so a product card, a cart line or an inventory table reads the same way across the product. Teams also use it in admin views to flag items that are sold out before a restock.",
+  "useCases": [
+    "The availability badge on a product card in a storefront grid",
+    "A sold out label on a cart line where the quantity can no longer be added",
+    "The stock status column of an inventory table in an admin dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the out of stock icon mean?",
+      "a": "It stands for a product that has none left to sell. The drawing is a product box with a cross in it, so the mark reads as unavailable inventory rather than an error."
+    },
+    {
+      "q": "When should I show the out of stock icon instead of hiding the product?",
+      "a": "Show it when the item stays visible but cannot be bought, such as a product page kept live for reference. Use it on the product card and the cart line so the unavailable state stays consistent."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "bell-off",
+  "sourceHash": "3e70a7d8bb95284b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bell off icon for muting notifications",
+  "description": "A Bell off icon marks muted notifications. Place it on a toggle or status badge to show that alerts are silenced.",
+  "overview": "Muting notifications is a state a person chooses, and the interface has to show it clearly so nobody assumes alerts are still arriving. The Bell off icon marks that state wherever a product lets someone silence alerts, from a settings toggle to a status badge on a profile or channel. It is also searched as mute notifications, which is the action the icon represents.",
+  "useCases": [
+    "The notifications toggle in account settings, shown in its muted state",
+    "A status badge on a channel header confirming that alerts are silenced",
+    "The control that mutes notifications for a single conversation or thread"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Bell off icon mean?",
+      "a": "It shows a bell struck through, which stands for notifications that are muted or silenced. Use it wherever a product needs to show that alerts are switched off."
+    },
+    {
+      "q": "When should I use Bell off instead of a plain bell?",
+      "a": "Use Bell off to show the muted state, such as on a toggle that is switched off or a badge confirming alerts are silenced. A plain bell would suggest notifications are still active."
+    }
+  ]
+}

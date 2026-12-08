@@ -1,0 +1,24 @@
+{
+  "slug": "chaos-experiment",
+  "sourceHash": "c8c1c9a10dd9a7ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chaos experiment icon for resilience testing",
+  "description": "The chaos experiment icon stands for a deliberate failure injected on purpose, used in resilience and incident tooling.",
+  "overview": "A chaos experiment is a failure you introduce on purpose so you can watch how a system reacts before a real outage does. Teams that practice chaos engineering run these experiments to check that retries, fallbacks and alerts behave as expected. In a product, the concept shows up wherever experiments are defined, scheduled or reviewed, and wherever their results feed back into incident planning.",
+  "useCases": [
+    "The experiment list on a chaos engineering dashboard",
+    "A fault injection step in a resilience test run",
+    "The results panel after a deliberate failure drill"
+  ],
+  "faqs": [
+    {
+      "q": "What does a chaos experiment icon mean?",
+      "a": "It represents a failure injected on purpose, so a team can observe how a system responds. It is used in resilience and incident tooling rather than for errors that happened by accident."
+    },
+    {
+      "q": "Where does a chaos experiment icon belong in an interface?",
+      "a": "Places where experiments are created, scheduled or reviewed: a chaos engineering dashboard, a fault injection step in a test run, or the results of a failure drill."
+    }
+  ]
+}

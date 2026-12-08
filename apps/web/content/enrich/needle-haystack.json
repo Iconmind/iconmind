@@ -1,0 +1,24 @@
+{
+  "slug": "needle-haystack",
+  "sourceHash": "fa54f9de81fb200b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Needle in a haystack icon for recall tests",
+  "description": "Long-context recall tests use the needle in a haystack icon to show one point hidden among many lines of input.",
+  "overview": "For teams building on long-context models, the needle in a haystack test asks whether a single fact buried in a long input still gets found. It shows up in evaluation dashboards and benchmark reports that track recall across context length, and it gives a shared label for retrieval test results.",
+  "useCases": [
+    "The recall results panel of a long-context evaluation dashboard",
+    "A benchmark report row comparing retrieval test scores across input lengths",
+    "The empty state of a context test that has not been run yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the needle in a haystack test measure?",
+      "a": "It measures long-context recall: one point is hidden among many lines of input, and the test checks whether a model can find that fact again."
+    },
+    {
+      "q": "Where does this icon appear in an AI product?",
+      "a": "It marks retrieval test results, long-context evaluation screens and benchmark reports that track whether a model finds a hidden fact in a long input."
+    }
+  ]
+}

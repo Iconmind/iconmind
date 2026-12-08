@@ -1,0 +1,24 @@
+{
+  "slug": "world-model",
+  "sourceHash": "cc8c7413a5d867c9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "World model icon for agent environment state",
+  "description": "The world model icon stands for an agent's own picture of how things work, used in agent settings and debugging views.",
+  "overview": "A world model is the agent's own picture of how things work: the state it believes it is in and the environment it expects to act on. Product teams surface it when someone needs to check what an agent thinks before trusting its next step. It appears in agent settings, run inspectors and debugging views.",
+  "useCases": [
+    "The state panel of an agent run inspector showing the model the agent holds",
+    "A debugging view that compares the agent's internal model with the environment",
+    "The environment section of an agent configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the world model icon mean?",
+      "a": "It represents an agent's own picture of how things work: the internal model of state and environment that the agent uses to decide what to do next."
+    },
+    {
+      "q": "Where does a world model icon belong in an interface?",
+      "a": "In agent settings, run inspectors and debugging views, wherever someone needs to see or check the internal model an agent is working from."
+    }
+  ]
+}

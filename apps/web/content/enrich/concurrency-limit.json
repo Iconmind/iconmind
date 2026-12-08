@@ -1,0 +1,24 @@
+{
+  "slug": "concurrency-limit",
+  "sourceHash": "9d07eba0602b98c5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Concurrency limit icon for parallel caps",
+  "description": "The Concurrency limit icon marks a cap on how many tasks run at once, used where a trigger or job queue shows its parallel lanes.",
+  "overview": "For anyone building automation, a concurrency limit is the setting that keeps a trigger from starting more runs at once than the system can handle. It shows up in trigger configuration, queue monitoring and job settings, where a developer sets the cap or checks how many parallel lanes are in use.",
+  "useCases": [
+    "The parallel lanes field in an automation trigger's settings",
+    "A queue monitor showing runs against the concurrency cap",
+    "The job configuration panel where a max parallel value is set"
+  ],
+  "faqs": [
+    {
+      "q": "What does a concurrency limit mean in an automation trigger?",
+      "a": "It is a cap on how many runs can happen at once. The trigger starts only so many parallel lanes, and further runs wait until a slot frees up."
+    },
+    {
+      "q": "Where should the concurrency limit icon appear in a product?",
+      "a": "Next to the field where the cap is set, on a queue view that compares active runs with the limit, and on any job setting that controls parallel lanes."
+    }
+  ]
+}

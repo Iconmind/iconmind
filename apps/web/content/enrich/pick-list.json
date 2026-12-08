@@ -1,0 +1,24 @@
+{
+  "slug": "pick-list",
+  "sourceHash": "2693d55acd519f3a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pick list icon for warehouse order picking",
+  "description": "The pick list icon marks the checklist of items to collect for an order, shown on warehouse picking screens and parcel detail views.",
+  "overview": "A pick list is the record of what a warehouse worker has to collect from the shelves for a given parcel or order. In a product it appears wherever that work is assigned and tracked: order picking screens, task lists for staff, and the parcel detail view that shows what is inside. Teams also search for it as items to pick, so the icon needs to read clearly at small sizes next to counts and status labels.",
+  "useCases": [
+    "The picking task row on a warehouse worker's daily queue",
+    "A parcel detail panel listing the items to pick for an order",
+    "The status column of an order picking dashboard showing picked and pending"
+  ],
+  "faqs": [
+    {
+      "q": "What does a pick list icon mean?",
+      "a": "It represents the list of items a warehouse worker has to collect from the shelves for a parcel or order, with the parcel and its ticked list shown together."
+    },
+    {
+      "q": "Where should a picking list icon appear in a warehouse app?",
+      "a": "Next to picking tasks, on the parcel detail view, and in status columns that show which orders are picked and which are still pending."
+    }
+  ]
+}

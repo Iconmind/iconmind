@@ -1,0 +1,24 @@
+{
+  "slug": "migration-up",
+  "sourceHash": "c1c293659b4ac906",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Migration up icon for applied schema changes",
+  "description": "Migration up icon: the change applied and the schema moved forward. Used in migration lists and version steps.",
+  "overview": "A migration up represents the forward step in a database schema's history: the change has been applied and the schema now sits at the next version. For teams building data tooling, it is the marker for a completed or pending forward change in a migration run. It appears in migration lists, deploy screens and version histories where each step is tracked.",
+  "useCases": [
+    "The applied state in a migration history list",
+    "A deploy screen step showing the schema moved forward",
+    "The version column in a schema changes table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a migration up mean?",
+      "a": "It is the forward change that has been applied, moving the schema to its next version. The icon marks that step in a migration run or version history."
+    },
+    {
+      "q": "Where does the migration up icon appear in a tool?",
+      "a": "It belongs wherever forward changes are listed or run: migration history lists, deploy screens and schema version tables, marking a step as applied."
+    }
+  ]
+}

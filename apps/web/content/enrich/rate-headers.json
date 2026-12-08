@@ -1,0 +1,24 @@
+{
+  "slug": "rate-headers",
+  "sourceHash": "88547e65dbd95260",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rate limit headers icon for quota checks",
+  "description": "The rate limit headers icon marks the quota fields a response returns, shown on API client and monitoring screens.",
+  "overview": "Rate limit headers are the fields a response carries back so a client knows how much of its request budget is left. For anyone building an API client or a monitoring view, the concept covers reading those values and reacting before a 429 comes back. It shows up in response inspectors, quota dashboards and warning states that surface remaining calls.",
+  "useCases": [
+    "The response headers panel of an API client, next to the status code",
+    "A quota remaining meter on an API usage dashboard",
+    "A warning banner shown when a client nears its request budget"
+  ],
+  "faqs": [
+    {
+      "q": "What do rate limit headers tell a client?",
+      "a": "They report how much request budget the response says is left, so a client can slow down or wait before sending more calls and hitting a 429."
+    },
+    {
+      "q": "Where should a quota remaining value appear in an interface?",
+      "a": "Next to the request or response it belongs to, such as a headers panel or a usage meter, so the reader sees the remaining budget at the point of use."
+    }
+  ]
+}

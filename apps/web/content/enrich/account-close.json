@@ -1,0 +1,24 @@
+{
+  "slug": "account-close",
+  "sourceHash": "7eac47a050a5ff6b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Close account icon for ending a bank account",
+  "description": "On account settings screens, the close account icon labels the action that ends a bank account for good.",
+  "overview": "Closing an account is a final action, so the control that starts it needs a mark people read at a glance. The close account icon puts that meaning on the button or menu item that ends a bank account, and it also appears in the confirmation step that follows. Teams building banking products use it wherever a customer can terminate an account.",
+  "useCases": [
+    "The danger zone section of a bank account settings page",
+    "A confirmation dialog shown before an account closure is submitted",
+    "The account menu item that starts terminating a bank account"
+  ],
+  "faqs": [
+    {
+      "q": "What does the close account icon mean?",
+      "a": "It shows a bank with a cross between its columns, meaning the account has ended. It is used for actions that close or terminate a bank account."
+    },
+    {
+      "q": "Where should the close account icon appear in an interface?",
+      "a": "On the control that ends a bank account, such as a settings page button or an account menu item, and in the confirmation step that follows before the closure is submitted."
+    }
+  ]
+}

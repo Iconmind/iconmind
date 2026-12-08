@@ -1,0 +1,24 @@
+{
+  "slug": "cash-flow",
+  "sourceHash": "f9c7e0b3020a6851",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cash flow icon for money in and money out",
+  "description": "Money in and money out is what the cash flow icon stands for, so it fits on the screen that shows a running balance.",
+  "overview": "Cash flow covers the money coming into a business and the money leaving it, and the balance between the two over a period. For anyone building a finance or wallet product, it is the concept behind statements, running balances and forecasts. The icon marks the place where a user reviews inflow and outflow together, so it should sit on the entry point to those views rather than on a single transaction.",
+  "useCases": [
+    "The monthly summary card at the top of a business banking dashboard",
+    "A filter control that switches a transaction list between inflow and outflow",
+    "The empty state of a cash flow report before any accounts are connected"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cash flow icon mean?",
+      "a": "It stands for money in and money out: a slip with one arrow rising and one falling, showing inflow and outflow together rather than a single payment."
+    },
+    {
+      "q": "Where should the cash flow icon go in a finance app?",
+      "a": "Put it on the entry to reports, statements or summaries that show incoming and outgoing money side by side, not on individual transactions."
+    }
+  ]
+}

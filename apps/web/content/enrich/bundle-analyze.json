@@ -1,0 +1,24 @@
+{
+  "slug": "bundle-analyze",
+  "sourceHash": "65220090729e8658",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bundle analyze icon for bundle size treemap",
+  "description": "The bundle analyze icon stands for a treemap of what takes the space in a bundle, used on size inspection screens.",
+  "overview": "Bundle analyze covers the moment a team needs to see what is actually taking the space in a bundle, rather than guess from a total size number. The treemap view answers that by showing how the parts divide up the space. It appears in build and package tooling, usually next to a size report or a dependency list.",
+  "useCases": [
+    "The size report tab of a build dashboard, opened after a release build",
+    "A treemap panel that breaks down bundle size by package",
+    "The inspect action on a dependency row in a package tool"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bundle analyze icon mean?",
+      "a": "It stands for a treemap of what is actually taking the space in a bundle, so it marks a view that breaks the total size down by part."
+    },
+    {
+      "q": "Where does a bundle size treemap belong in a product?",
+      "a": "In build and package tooling, next to a size report or a dependency list, as the way into the view that shows what is big."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "recovery-code",
+  "sourceHash": "2b18edf815a5b9aa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Recovery code icon for backup sign-in",
+  "description": "Account security settings use the recovery code icon to mark the backup credential that gets you back in after a lost authenticator.",
+  "overview": "A recovery code is the spare credential a person keeps aside so they can still sign in after losing their authenticator or second device. In a product it belongs wherever account security is explained: the setup flow that hands out the codes, the settings page that lists them, and the login screen that offers them as a fallback. Someone searching for a backup code or lost authenticator will read this icon as the way back into an account.",
+  "useCases": [
+    "The step in MFA setup that shows the one-time recovery codes to save",
+    "The account security page listing remaining backup codes",
+    "The login screen link for signing in with a recovery code after a lost authenticator"
+  ],
+  "faqs": [
+    {
+      "q": "What does the recovery code icon mean?",
+      "a": "It marks the backup credential kept aside for signing in when the second factor is lost, such as a lost authenticator app or device."
+    },
+    {
+      "q": "Where should a recovery code icon appear in a login flow?",
+      "a": "Next to the option to sign in with a backup code, on the setup step that issues the codes, and in account security settings where they are listed."
+    }
+  ]
+}

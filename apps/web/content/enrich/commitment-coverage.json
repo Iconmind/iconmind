@@ -1,0 +1,24 @@
+{
+  "slug": "commitment-coverage",
+  "sourceHash": "aa8ac566428860e4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Commitment coverage icon for covered spend",
+  "description": "Commitment coverage icon showing a banknote with a shield, used where a cost dashboard reports how much spend a commitment covers.",
+  "overview": "Commitment coverage tells a team how much of its spend a commitment already covers, so the rest can be read as uncovered or on-demand usage. In a cloud cost product it appears next to coverage rates, reservation summaries and spend breakdowns, often beside the covered spend figure for a billing period.",
+  "useCases": [
+    "The coverage summary card at the top of a cloud cost dashboard",
+    "A reservation coverage column in the commitments table",
+    "The covered spend figure on a monthly billing report"
+  ],
+  "faqs": [
+    {
+      "q": "What does commitment coverage mean?",
+      "a": "It is the share of spend that a commitment covers. The icon pairs a banknote with a shield to stand for that covered portion of the bill."
+    },
+    {
+      "q": "Where does the commitment coverage icon appear in a cost tool?",
+      "a": "Next to coverage rates, covered spend totals and reservation summaries, and in tables that compare committed spend with the rest of the bill."
+    }
+  ]
+}

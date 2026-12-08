@@ -1,0 +1,24 @@
+{
+  "slug": "warm-start",
+  "sourceHash": "bcfda802ddce6d96",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Warm start icon for a prewarmed ready instance",
+  "description": "A warm start icon shows a request served by a prewarmed instance with no cold-start delay. It sits in scaling and capacity views.",
+  "overview": "A warm start means the instance handling a request was already running, so the request skips the setup that a cold start pays. For anyone building or operating a service, it is the state to aim for in autoscaling and pool settings. It shows up in serverless metrics, container pool views and latency breakdowns that separate warm requests from cold ones.",
+  "useCases": [
+    "The latency breakdown panel that splits warm starts from cold starts",
+    "A warm pool setting in an autoscaling configuration screen",
+    "Instance list rows showing which replicas are prewarmed and ready"
+  ],
+  "faqs": [
+    {
+      "q": "What does a warm start mean for a request?",
+      "a": "The instance that handles the request was already running and warm when the request landed, so no cold-start setup is paid and the response begins sooner."
+    },
+    {
+      "q": "How is a warm start different from a cold start?",
+      "a": "A cold start includes bringing an instance up before the request is served. A warm start skips that step because the instance was already warm and ready."
+    }
+  ]
+}

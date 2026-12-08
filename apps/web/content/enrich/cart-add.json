@@ -1,0 +1,24 @@
+{
+  "slug": "cart-add",
+  "sourceHash": "17c3d9607be9df0f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Add to cart icon for a buy button",
+  "description": "Shoppers press the add to cart icon to place a product in their basket. It appears on product pages and store listings.",
+  "overview": "For anyone building a store, the add to cart action is the step between browsing and checkout, so the icon needs to read clearly at a glance on product cards and detail pages. It marks the control that puts one more item into the basket, and it often appears again in a small confirmation or a running cart count. Searchers also look for it as add to basket or add item.",
+  "useCases": [
+    "The primary buy button on a product detail page",
+    "A quick add control on each card in a store listing grid",
+    "The confirmation toast shown after an item goes into the basket"
+  ],
+  "faqs": [
+    {
+      "q": "What does the add to cart icon mean?",
+      "a": "It shows a cart with a plus, standing for the action that puts one more item into a shopper's basket before checkout."
+    },
+    {
+      "q": "Where should the add to cart icon go on a product page?",
+      "a": "On the main buy button beside the product details, and on listing cards where shoppers add items without opening the full page."
+    }
+  ]
+}

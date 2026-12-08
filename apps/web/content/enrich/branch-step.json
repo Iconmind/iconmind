@@ -1,0 +1,24 @@
+{
+  "slug": "branch-step",
+  "sourceHash": "b3710554681db949",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Branch step icon for plan paths that split",
+  "description": "A branch step icon marks the point in a plan where one path splits into choices. It appears in agent flow diagrams and decision steps.",
+  "overview": "A branch step is the point where a plan stops being a single line and becomes a set of choices. For anyone mapping an agent's behaviour, it is the marker that says the next move depends on a condition, so the flow needs more than one path drawn from here. It shows up in flow diagrams, decision nodes and any view that lays out how a plan forks.",
+  "useCases": [
+    "The decision node in an agent flow diagram where the plan forks",
+    "A planning view that lists each alternative path from one step",
+    "The if condition row in a step editor for an automated workflow"
+  ],
+  "faqs": [
+    {
+      "q": "What does a branch step mean in a plan?",
+      "a": "It is the point where the path splits into choices, so the plan continues along more than one route depending on which option is taken."
+    },
+    {
+      "q": "Where does the branch step icon appear in an interface?",
+      "a": "It marks forks in agent flow diagrams, decision nodes and step editors, and it is also searched for as a split or fork marker."
+    }
+  ]
+}

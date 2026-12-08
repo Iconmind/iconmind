@@ -1,0 +1,24 @@
+{
+  "slug": "concurrent-session",
+  "sourceHash": "9b72b3142b1aebba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Concurrent sessions icon for session limits",
+  "description": "A concurrent sessions icon stands for one account signed in at two places at once, used in session and security screens.",
+  "overview": "Concurrent sessions are the number of places one account can be signed in at the same time. For anyone building auth into a product, this is the setting that decides whether a second login is allowed, replaces the first, or is refused. It shows up in account security pages, admin panels for shared accounts, and the warning a user sees when a new sign-in pushes out an old one.",
+  "useCases": [
+    "The active sessions list in a user's account security settings",
+    "An admin control that caps how many devices a shared account may use",
+    "The warning shown when a new sign-in ends an older session"
+  ],
+  "faqs": [
+    {
+      "q": "What does the concurrent sessions icon mean?",
+      "a": "It stands for one account signed in at two places at the same time, the situation a session limit rule is written to allow, restrict or report."
+    },
+    {
+      "q": "Where should a session limit icon appear in a product?",
+      "a": "On screens that list active sessions, on the control that sets how many sign-ins are allowed, and in the notice a user gets when an older session is ended."
+    }
+  ]
+}

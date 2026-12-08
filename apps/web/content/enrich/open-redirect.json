@@ -1,0 +1,24 @@
+{
+  "slug": "open-redirect",
+  "sourceHash": "e2ba66b8eb0bedfe",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Open redirect icon for redirect parameter risk",
+  "description": "The open redirect icon flags a link that sends users to a destination the app never checked, shown in URL parameter warnings.",
+  "overview": "An open redirect is a link that sends users to a destination the application never checked, so an attacker can point it at a phishing page. For anyone building a product, the concept matters wherever a URL parameter decides where a user lands after a click or a login. The icon marks those spots in security reviews, scanner reports and link handling settings.",
+  "useCases": [
+    "A finding row in a security scanner report about a redirect parameter",
+    "The warning banner on a login screen that forwards to an unchecked URL",
+    "A code review comment flagging a link that sends users off site"
+  ],
+  "faqs": [
+    {
+      "q": "What does an open redirect icon mean?",
+      "a": "It marks a link or URL parameter that sends users to a destination the application does not validate, which an attacker can use to point people at a phishing page."
+    },
+    {
+      "q": "Where should an open redirect warning appear in a product?",
+      "a": "Beside any link or parameter that decides where a user lands after a click or login, and in security scanner reports and code review notes that flag unvalidated redirects."
+    }
+  ]
+}

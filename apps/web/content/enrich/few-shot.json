@@ -1,0 +1,24 @@
+{
+  "slug": "few-shot",
+  "sourceHash": "36cd86ea84f6d5cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Few-shot icon for worked examples in a prompt",
+  "description": "Prompt editors use the few-shot icon to mark the section where worked examples are added ahead of the question.",
+  "overview": "Few-shot prompting means giving a model a few worked examples before the question you actually want answered, so it can follow the pattern you show. In a product, this concept appears wherever prompts are built or reviewed: example lists, prompt editors and settings that control how many demonstrations are sent. People also search for it as in-context learning, since the examples sit inside the prompt rather than in training.",
+  "useCases": [
+    "The example list in a prompt editor where worked demonstrations are added before the question",
+    "A prompt template settings panel that sets how many demonstrations are sent with each request",
+    "The documentation section explaining in-context learning with worked examples"
+  ],
+  "faqs": [
+    {
+      "q": "What does few-shot mean in a prompt?",
+      "a": "It means the prompt includes a few worked examples before the question, so the model can follow the pattern shown in them rather than relying on instructions alone."
+    },
+    {
+      "q": "How is few-shot different from giving instructions only?",
+      "a": "Instructions describe the task, while few-shot prompting shows it through examples. The demonstrations sit in the prompt alongside the question you want answered."
+    }
+  ]
+}

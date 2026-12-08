@@ -1,0 +1,24 @@
+{
+  "slug": "edge-model",
+  "sourceHash": "2b8bb70230330c85",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Edge model icon for on-device inference",
+  "description": "A model core tucked into the corner of a frame: the Edge model icon marks on-device inference that runs near the user.",
+  "overview": "An edge model runs close to the user instead of in a remote data centre, so a product team uses it when inference has to happen on the device or at the network edge. In a product it shows up wherever someone picks a deployment target, checks what runs locally, or reviews where inference happens. Searches for edge ai and on-device inference usually land on this same concept.",
+  "useCases": [
+    "The deployment target picker in a model settings screen, where edge is one option",
+    "A device panel that lists which models run locally on the hardware",
+    "The inference location row in an architecture or system diagram"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Edge model icon mean?",
+      "a": "It stands for a model that runs at the edge, near the user, rather than in a central data centre. The drawing shows a model core tucked into the corner of a frame."
+    },
+    {
+      "q": "Where should I use the Edge model icon in an interface?",
+      "a": "Use it wherever a product names a deployment target or shows where inference happens: model settings, device panels, and architecture diagrams that mark local or on-device inference."
+    }
+  ]
+}

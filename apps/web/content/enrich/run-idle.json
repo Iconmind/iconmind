@@ -1,0 +1,24 @@
+{
+  "slug": "run-idle",
+  "sourceHash": "fa0ca1f19af46c9b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Run idle icon for a runner with no jobs",
+  "description": "A run idle icon marks a runner that has nothing to do right now, shown on a pipeline or test dashboard while it waits for work.",
+  "overview": "A runner can sit with no jobs while the rest of a pipeline keeps moving, and teams need a way to see that at a glance. The run idle icon labels that state: a machine that is available but has nothing assigned to it. It appears in build and test dashboards, in runner lists and in status columns where someone checks why work is not starting.",
+  "useCases": [
+    "The runner status column on a CI pipeline dashboard",
+    "A queue view that shows which machines have no jobs assigned",
+    "The empty state of a test run history page while a runner waits"
+  ],
+  "faqs": [
+    {
+      "q": "What does the run idle icon mean?",
+      "a": "It marks a runner that has nothing to do right now. The run card and the Z together show a machine that is available but has no jobs assigned to it."
+    },
+    {
+      "q": "When should I show the run idle icon instead of a running state?",
+      "a": "Show it when a runner is online but has no jobs, for example in a runner list or status column. Once work is assigned, the state changes and the idle marker no longer applies."
+    }
+  ]
+}

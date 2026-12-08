@@ -1,0 +1,24 @@
+{
+  "slug": "underfit",
+  "sourceHash": "c90ab2a3474e729f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Underfit icon for high bias in model training",
+  "description": "Underfit icon: a line too simple for the shape it chases, showing high bias where a model misses the pattern.",
+  "overview": "Underfitting is what you see when a model is too simple to follow the shape of its data: high bias, and a pattern it keeps missing. In a training dashboard it shows up as a loss curve that never settles low, or a fit line that cuts across the trend. Use it wherever you flag a model that needs more capacity or better features.",
+  "useCases": [
+    "A training dashboard badge marking a run that is underfitting",
+    "The model evaluation screen where high bias is called out",
+    "A note on a fit chart showing a line too simple for the data"
+  ],
+  "faqs": [
+    {
+      "q": "What does underfitting mean for a model?",
+      "a": "Underfitting means the model is too simple to capture the pattern in the data, so it carries high bias and misses the trend rather than following it."
+    },
+    {
+      "q": "When should I use the underfit icon instead of overfit?",
+      "a": "Use it when the model is too simple and misses the pattern, not when it fits the noise too closely. The two point to opposite fixes: more capacity for underfit, more restraint for overfit."
+    }
+  ]
+}

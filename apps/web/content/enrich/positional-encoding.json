@@ -1,0 +1,24 @@
+{
+  "slug": "positional-encoding",
+  "sourceHash": "2b66eb4d682d978d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Positional encoding icon for token order",
+  "description": "The positional encoding icon marks the order signal that tells a model where each token sits in a sequence, used in attention views.",
+  "overview": "Positional encoding gives a model a way to tell where each token sits in a sequence, since attention alone carries no sense of order. In a product it appears wherever sequence structure is explained or inspected: architecture diagrams, embedding explorers and attention visualisations. Developers also search for it as position embedding when reading model documentation.",
+  "useCases": [
+    "The sequence diagram in a transformer architecture explainer",
+    "An embedding explorer panel that lists each token with its position index",
+    "The attention view that highlights token order across a long input"
+  ],
+  "faqs": [
+    {
+      "q": "What does positional encoding mean in a model?",
+      "a": "It is the signal added to token representations so the model can tell where each token sits in the sequence. Without it, attention treats the input as an unordered set."
+    },
+    {
+      "q": "When should I use the positional encoding icon instead of a token icon?",
+      "a": "Use it when the point is order rather than the token itself: sequence diagrams, position indexes and attention views. A token icon fits the item, this one fits its place in the sequence."
+    }
+  ]
+}

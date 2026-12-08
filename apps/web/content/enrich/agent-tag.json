@@ -1,0 +1,24 @@
+{
+  "slug": "agent-tag",
+  "sourceHash": "94d608ba7f3941c2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent tag icon for grouping agents by role",
+  "description": "The agent tag icon stands for the label that groups an agent by team, role or environment, shown in agent lists and detail panels.",
+  "overview": "An agent tag is the label that sorts an agent into a team, a role or an environment, so people can tell one from another at a glance. In a product it shows up wherever agents are listed, filtered or inspected, next to the agent name or in a detail panel. It is also the control people reach for when they need to edit that agent metadata.",
+  "useCases": [
+    "The label column in a table of agents grouped by team",
+    "A filter panel where agents are narrowed by role or environment",
+    "The metadata row of an agent detail page, beside the agent name"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent tag represent?",
+      "a": "It represents a label attached to an agent that records its team, role or environment, so the agent can be grouped and found by that value."
+    },
+    {
+      "q": "Where should an agent tag icon appear in an interface?",
+      "a": "Place it next to the tag value in agent lists, filter controls and detail panels, wherever the team, role or environment label is shown or edited."
+    }
+  ]
+}

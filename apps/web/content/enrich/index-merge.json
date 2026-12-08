@@ -1,0 +1,24 @@
+{
+  "slug": "index-merge",
+  "sourceHash": "ab0f8b357fe22ada",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Index merge icon for combining vector segments",
+  "description": "Index merge icon stands for compacting two segments into one larger index, shown where vector stores are maintained.",
+  "overview": "Index merge covers the maintenance step where two segments are compacted and combined into one bigger index. For anyone building a vector search product, it marks the operation that keeps a growing store tidy and the place where segment count drops. It shows up in admin views and job logs where merge segments or index compaction runs.",
+  "useCases": [
+    "The maintenance panel of a vector store admin screen, beside the control that starts a segment merge",
+    "A background job log row recording that two segments were compacted into one index",
+    "The storage summary card showing segment count before and after index compaction"
+  ],
+  "faqs": [
+    {
+      "q": "What does the index merge icon represent?",
+      "a": "It represents index merge, the operation where two segments are compacted and combined into one bigger index. The drawing shows the two segments joining into a single larger one."
+    },
+    {
+      "q": "Where does an index merge icon belong in a product?",
+      "a": "It fits wherever segment merging is triggered or reported: a vector store maintenance panel, a compaction job log, or a storage summary that shows segment counts before and after a merge."
+    }
+  ]
+}

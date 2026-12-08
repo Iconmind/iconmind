@@ -1,0 +1,24 @@
+{
+  "slug": "folder-up",
+  "sourceHash": "74e5000203196ec7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder up icon for uploading a whole directory",
+  "description": "Use the folder up icon where a whole directory is sent at once, such as an upload control or a transfer queue.",
+  "overview": "Folder up covers the case where a user sends an entire directory instead of one file. In a product it appears on upload controls, in file pickers and in transfer queues, so people can tell a folder-level action from a single-file one. It is also searched as upload folder, which is the label it usually carries.",
+  "useCases": [
+    "The upload button in a file picker that accepts a directory instead of one file",
+    "A transfer queue row showing a whole folder being sent to a server",
+    "The parent folder shortcut in a directory browser that moves one level up"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder up icon mean?",
+      "a": "It shows a folder with an arrow pointing up, and it stands for uploading or sending a whole directory rather than a single file."
+    },
+    {
+      "q": "When should I use the folder up icon instead of a plain folder icon?",
+      "a": "Use it when the action sends an entire directory, such as an upload control or a transfer queue. A plain folder icon marks the folder itself, not the upload."
+    }
+  ]
+}

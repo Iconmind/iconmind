@@ -1,0 +1,24 @@
+{
+  "slug": "container-network",
+  "sourceHash": "f9e6e9ba8f4466df",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Container network icon for service names",
+  "description": "A container network icon marks the bridge a container joins and the names it can reach. It fits network lists and DNS settings.",
+  "overview": "A container network is the bridge a container joins and the set of names it can resolve once attached. For anyone building a product, the icon marks where a container's connectivity is configured and inspected. It shows up in network lists, DNS settings and service name references.",
+  "useCases": [
+    "The network list in a container dashboard, showing each bridge a container can join",
+    "The DNS settings panel where service names resolve to container addresses",
+    "A service name reference in a compose or deployment configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the container network icon mean?",
+      "a": "It stands for the network a container joins and the names it can reach. The globe inside the crate shows that the container is attached to a bridge network and can resolve service names."
+    },
+    {
+      "q": "Where does a container network icon belong in an interface?",
+      "a": "Put it where a container's connectivity is set or checked: the network list in a container dashboard, the DNS settings panel, or a service name reference in a deployment configuration."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "fallback",
+  "sourceHash": "3ea329e9e375ac38",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fallback icon for backup paths and recovery",
+  "description": "The Fallback icon marks the backup path taken when the first route fails or times out, shown in status panels and route diagrams.",
+  "overview": "Fallback describes the alternate route a system takes when the first attempt fails or times out, so work continues instead of stopping. In a product it appears wherever a primary path can break: routing diagrams, recovery settings and status views that show which path ran.",
+  "useCases": [
+    "The recovery settings screen where an admin sets the backup path for a failed request",
+    "A status panel showing that a request timed out and the alternate route ran",
+    "The route diagram in an agent execution log that marks the path taken after a failure"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Fallback icon mean?",
+      "a": "It stands for the backup path taken when the first way fails or times out. Use it wherever an interface shows an alternate route or a recovery step after a failed attempt."
+    },
+    {
+      "q": "When should I use a Fallback icon instead of a retry icon?",
+      "a": "Use Fallback when the system switches to a different path after a failure. A retry icon means the same attempt runs again, so the two concepts read differently in a status view."
+    }
+  ]
+}

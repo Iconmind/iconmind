@@ -1,0 +1,24 @@
+{
+  "slug": "scheduled-run",
+  "sourceHash": "3413f2b42d8f8d67",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scheduled run icon for cron jobs and timers",
+  "description": "Automation screens use the scheduled run icon to label a job that fires on a timer. It suits cron job lists and timed execution rows.",
+  "overview": "A scheduled run is work a system starts on its own at a set time, rather than a person pressing start. Teams building automation features use this symbol to mark jobs that fire on a timer, so operators can tell them apart from runs someone triggered by hand. It shows up in cron job lists, pipeline schedules and job detail panels.",
+  "useCases": [
+    "The schedule column of a cron job list, marking entries that fire on a timer",
+    "A job detail panel showing the next run time for a timed execution",
+    "The empty state of a scheduler before any recurring job is added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a scheduled run icon mean?",
+      "a": "It stands for a run that starts on a schedule rather than being triggered by hand. The timer dial with a play on its face shows a job that begins at a set time, as in a cron job."
+    },
+    {
+      "q": "Where should a scheduled run icon appear in an interface?",
+      "a": "Place it next to anything that fires on a timer: rows in a cron job list, the schedule field of a job detail panel, or a status label that separates timed execution from manual runs."
+    }
+  ]
+}

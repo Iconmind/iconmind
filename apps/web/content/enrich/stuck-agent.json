@@ -1,0 +1,24 @@
+{
+  "slug": "stuck-agent",
+  "sourceHash": "6730baf05cddb66e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stuck agent icon for blocked progress",
+  "description": "The stuck agent icon represents an agent that keeps trying but makes no headway, shown where a run stalls against a wall.",
+  "overview": "A stuck agent is one that is still running but no longer making progress, held against a wall it cannot get past. For anyone building an agent product, the concept matters because a stalled run looks active in logs while producing nothing. It shows up in execution monitors, run status columns and alerting views where someone has to decide whether to retry or stop the agent.",
+  "useCases": [
+    "The run status column of an agent execution monitor showing a stalled run",
+    "An alert banner on a dashboard when a task reports blocked progress",
+    "The retry or stop prompt shown after an agent has stalled against a wall"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stuck agent mean?",
+      "a": "It describes an agent that is still trying to work but not moving forward, stalled against a wall. The icon marks that blocked state rather than a finished or failed run."
+    },
+    {
+      "q": "When should I show the stuck agent icon in a run list?",
+      "a": "Show it when a run is active but has stopped making progress, so someone can tell a stalled agent from one that is working normally or has already failed."
+    }
+  ]
+}

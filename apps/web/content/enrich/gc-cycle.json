@@ -1,0 +1,24 @@
+{
+  "slug": "gc-cycle",
+  "sourceHash": "bc043ebc321d31af",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "GC cycle icon for memory collection runs",
+  "description": "A GC cycle icon stands for the collector sweeping memory on its rounds, used in runtime and memory tooling.",
+  "overview": "A GC cycle is the pass a runtime makes to find memory no longer in use and reclaim it, so a program keeps running without leaking. In developer tooling it appears beside memory graphs, allocation counters and runtime logs where collection runs are listed. Searches for garbage collection or gc usually point here.",
+  "useCases": [
+    "The memory graph panel of a runtime profiler, marking each collection run",
+    "A log viewer row where a garbage collection pause is recorded",
+    "The allocation summary in a debugger, showing reclaimed memory after a sweep"
+  ],
+  "faqs": [
+    {
+      "q": "What does the GC cycle icon mean in a memory profiler?",
+      "a": "It marks a collection run: the point where the garbage collector makes its rounds and sweeps memory that is no longer referenced, freeing it for reuse."
+    },
+    {
+      "q": "Is a GC cycle the same as garbage collection?",
+      "a": "Yes. GC cycle is another way of naming garbage collection, the sweep a runtime performs to reclaim unused memory, so the icon fits either label."
+    }
+  ]
+}

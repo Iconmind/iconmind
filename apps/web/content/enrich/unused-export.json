@@ -1,0 +1,24 @@
+{
+  "slug": "unused-export",
+  "sourceHash": "d2ef3033564a2ea9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Unused export icon for dead code and cleanup",
+  "description": "Marking a module member nobody imports, the unused export icon appears in code review and cleanup lists.",
+  "overview": "An unused export is a module member that is offered to everyone and imported by no one, so it sits in the codebase as dead code. For a team building a product, flagging these members keeps a module's public surface honest and gives reviewers a clear signal that something can be removed. It shows up in lint reports, code review annotations and cleanup checklists.",
+  "useCases": [
+    "A lint warning beside an exported function that no file imports",
+    "The cleanup checklist in a pull request that removes dead code",
+    "A module overview panel listing exports with no importers"
+  ],
+  "faqs": [
+    {
+      "q": "What does an unused export mean in code?",
+      "a": "It is a module member that is offered to everyone and imported by no one, so nothing in the codebase depends on it and it counts as dead code."
+    },
+    {
+      "q": "When should I mark an export as unused?",
+      "a": "When no file imports it. Reviewers use that signal to decide whether to remove the member or keep it as part of the module's intended surface."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "model-tag",
+  "sourceHash": "e6923d836d3b26c5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model tag icon for grouping models by family",
+  "description": "A model tag icon marks a label that groups models by family or purpose, shown next to a model name in a list or picker.",
+  "overview": "A model tag is the label that sorts models into groups, by family or by what they are used for. In a product it appears beside a model name in a picker, a list or a detail panel, so people can tell which group a model belongs to before they choose it. Teams also use it when they tag models internally to keep a growing catalogue readable.",
+  "useCases": [
+    "The model picker in a chat or agent setup screen, beside each model name",
+    "A filter row on a model catalogue page that narrows results by family",
+    "The header of a model detail panel showing which group the model belongs to"
+  ],
+  "faqs": [
+    {
+      "q": "What does a model tag mean in a model list?",
+      "a": "It is a label attached to a model that groups it by family or purpose, so people scanning a list can see which group a model belongs to before choosing it."
+    },
+    {
+      "q": "When should I show a model tag instead of the full model name?",
+      "a": "Use the tag where space is tight, such as a picker row or a compact list, and keep the full model name in the detail view so the group and the model stay clear."
+    }
+  ]
+}

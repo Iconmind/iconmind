@@ -1,0 +1,24 @@
+{
+  "slug": "remove-checkpoint",
+  "sourceHash": "ec6eb1c2014b71a5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Remove checkpoint icon for pruning saves",
+  "description": "Training dashboards use the remove checkpoint icon to delete a saved model state from a run's list of saves.",
+  "overview": "Training runs leave behind saved model states, and teams need a clear way to clear out the ones they no longer want. The remove checkpoint icon marks that delete action wherever saved states are listed, so someone can drop a single save without touching the rest of the run. It also appears in cleanup flows where old saves are pruned in bulk.",
+  "useCases": [
+    "The delete button beside each saved state in a training run's checkpoint list",
+    "A cleanup dialog for pruning old saves before a new run starts",
+    "The row action menu in a model registry where a saved state is removed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the remove checkpoint icon mean?",
+      "a": "It stands for deleting a saved model state, so the icon marks the action that removes one checkpoint from a training run rather than the run itself."
+    },
+    {
+      "q": "When should I use a remove checkpoint icon instead of a trash can?",
+      "a": "Use it where the action deletes a saved model state specifically, since the flag and minus tie the control to checkpoints and keep it distinct from deleting a whole run."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "junk-dimension",
+  "sourceHash": "f59d9ebcfbf6ebc4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Junk dimension icon for leftover flags",
+  "description": "Gathering leftover flags into one table is what the junk dimension icon represents in a warehouse schema diagram.",
+  "overview": "A junk dimension collects the leftover flags and low-cardinality attributes that would otherwise clutter a fact table, gathering them into one small table. In a warehouse model it appears wherever a designer needs to show that these stray attributes have a defined home rather than being scattered across the schema. Look for it in modelling tools and schema diagrams, often labelled with the flags table or leftover attributes it holds.",
+  "useCases": [
+    "The modelling canvas where a designer groups leftover flags into a single dimension table",
+    "A schema diagram annotation marking the flags table joined to the fact table",
+    "A data dictionary entry describing where low-cardinality attributes are stored"
+  ],
+  "faqs": [
+    {
+      "q": "What does a junk dimension hold?",
+      "a": "It holds the leftover flags and low-cardinality attributes that would otherwise sit in the fact table, gathered together into one small dimension table."
+    },
+    {
+      "q": "Why is it called a garbage dimension?",
+      "a": "The name comes from gathering the leftover attributes that have no natural dimension of their own, so they are collected in one place instead of being scattered."
+    }
+  ]
+}

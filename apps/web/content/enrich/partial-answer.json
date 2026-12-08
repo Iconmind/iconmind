@@ -1,0 +1,24 @@
+{
+  "slug": "partial-answer",
+  "sourceHash": "58832dc49a0bd7c2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Partial answer icon for truncated model output",
+  "description": "The partial answer icon stands for truncated model output, used in chat transcripts and agent logs to flag a reply that stopped early.",
+  "overview": "A partial answer is model output that stops before it is finished, often trailing off into an ellipsis. For anyone building a chat or agent interface, the icon gives that state a visible marker so people can tell a cut-off reply from a complete one. It shows up in transcripts, run logs and streaming views where output may end early.",
+  "useCases": [
+    "The reply bubble in a chat transcript where the model stopped mid-sentence",
+    "A run log entry flagging a truncated response from an agent step",
+    "The streaming output panel when generation ends before the answer is complete"
+  ],
+  "faqs": [
+    {
+      "q": "What does a partial answer mean in model output?",
+      "a": "It is a reply that stopped early and trails off into an ellipsis, leaving the output incomplete. The icon marks that state so it reads differently from a finished answer."
+    },
+    {
+      "q": "Should truncated responses be shown to users?",
+      "a": "The icon lets an interface flag a truncated response rather than present it as complete. Showing the marker in a transcript or log makes the incomplete output visible to the people reading it."
+    }
+  ]
+}

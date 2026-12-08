@@ -1,0 +1,24 @@
+{
+  "slug": "test-shard",
+  "sourceHash": "83cf95bc83cce8cd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test shard icon for parallel CI test runs",
+  "description": "The test shard icon stands for a suite split across machines so CI finishes sooner, and it marks shard settings in a pipeline.",
+  "overview": "A test shard is one slice of a test suite that runs alongside the other slices, so a CI pipeline finishes sooner than a single sequential run. Teams building developer tools use the concept when they divide tests across runners and need to show which slice a job covers. It shows up in pipeline configuration, job lists and test reports that break results down by shard.",
+  "useCases": [
+    "The shard count field in a CI pipeline settings screen",
+    "A job list showing which test shard each runner picked up",
+    "The per-shard breakdown in a test results report"
+  ],
+  "faqs": [
+    {
+      "q": "What does a test shard mean in CI?",
+      "a": "It is one part of a test suite that is split several ways so the parts run in parallel and the pipeline finishes sooner. Each shard runs its share of the tests."
+    },
+    {
+      "q": "When should I use the test shard icon instead of a general test icon?",
+      "a": "Use it where the split across runners is the point, such as shard counts, parallel job lists or per-shard results. A general test icon suits a single test or suite."
+    }
+  ]
+}

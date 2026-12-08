@@ -1,0 +1,24 @@
+{
+  "slug": "agent-delegate",
+  "sourceHash": "dc2df56869c44564",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent delegate icon for sub-agent handoff",
+  "description": "Handing a piece of work down to a sub-agent is what the agent delegate icon stands for. It marks delegation steps in agent run views.",
+  "overview": "When a system splits a job and passes part of it to a smaller worker, that handoff needs a marker in the interface. The agent delegate icon labels that step, so a person reading a run can see where work was assigned rather than done in place. It turns up in orchestration views, task trees and logs that record which sub-agent picked up what.",
+  "useCases": [
+    "The step in an agent run timeline where a task is handed to a sub-agent",
+    "A task tree row showing which sub-agent was assigned a piece of work",
+    "The delegation entry in a run log that records a spawned worker"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent delegate icon mean?",
+      "a": "It represents handing a piece of work down from one agent to a smaller sub-agent, so the task is assigned rather than completed by the original agent."
+    },
+    {
+      "q": "Where should the agent delegate icon appear in an interface?",
+      "a": "Use it wherever delegation is recorded or shown: run timelines, task trees and logs that note which sub-agent took on a piece of work."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "refusal-rate",
+  "sourceHash": "565530353b77ef16",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Refusal rate icon for model safety metrics",
+  "description": "Refusal rate icon stands for the share of requests a model declines, used in evaluation reports and safety dashboards.",
+  "overview": "Refusal rate measures how often a model declines a request, a number teams track when tuning safety behaviour. It shows up in evaluation reports, model comparison tables and monitoring dashboards, often next to over-refusal so a team can see declines that were unnecessary.",
+  "useCases": [
+    "The safety summary panel of a model evaluation report",
+    "A chart legend comparing refusal rate across model versions",
+    "The alert threshold row in a monitoring dashboard for over-refusal"
+  ],
+  "faqs": [
+    {
+      "q": "What does the refusal rate icon represent?",
+      "a": "It stands for the share of requests a model declines. The drawing shows axes with three short bars, so it reads as a small chart of that metric."
+    },
+    {
+      "q": "Where does a refusal rate metric belong in a product?",
+      "a": "In evaluation reports, model comparison tables and safety dashboards, where teams watch how often a model declines and check over-refusal alongside it."
+    }
+  ]
+}

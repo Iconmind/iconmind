@@ -1,0 +1,24 @@
+{
+  "slug": "turn-left",
+  "sourceHash": "a8ea3c9b4f9b9104",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Turn left icon for route and direction prompts",
+  "description": "The turn left icon marks a left turn in a route or direction prompt, shown on a navigation screen or step list.",
+  "overview": "A turn left symbol tells someone following a route that the next move is a left turn. In a product it belongs wherever directions are shown: a navigation view, a list of route steps, or a prompt that updates as the user moves. The same mark works for a driver, a walker or anyone following a path on a map.",
+  "useCases": [
+    "The next step prompt in a turn by turn navigation view",
+    "A route summary list that names each left turn in order",
+    "The direction cue shown on a walking route map screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the turn left icon mean?",
+      "a": "It stands for a left turn: the road goes up and turns left, so the icon marks the next left turn in a route or a direction step."
+    },
+    {
+      "q": "When should I show a turn left icon instead of an arrow?",
+      "a": "Use it where the direction is a left turn in a route, such as a navigation prompt or a step list, so the user reads the next move as a turn rather than a general direction."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "workflow-template",
+  "sourceHash": "259fcfa80ad0f64e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Workflow template icon for a starter flow",
+  "description": "The workflow template icon shows a starter flow with blanks still in it, used when picking a pattern to fill in.",
+  "overview": "A workflow template is a starter flow with the blanks still in it, so a team can begin from a known pattern instead of an empty canvas. In a product it shows up in automation libraries, new flow dialogs and setup screens where someone picks a pattern and fills in the blanks. Searches for boilerplate and fill in often lead here.",
+  "useCases": [
+    "The template picker in an automation library, where a starter flow is chosen before any steps are added",
+    "A new flow dialog offering a blank pattern to fill in",
+    "The empty state of a workflow builder that links to starter templates"
+  ],
+  "faqs": [
+    {
+      "q": "What does a workflow template icon mean?",
+      "a": "It stands for a starter flow with the blanks still in it: a pattern a team can copy and fill in with its own steps rather than starting from nothing."
+    },
+    {
+      "q": "Where does a workflow template icon belong in an interface?",
+      "a": "In automation libraries, new flow dialogs and empty states of a workflow builder, wherever someone picks a pattern to fill in before adding steps."
+    }
+  ]
+}

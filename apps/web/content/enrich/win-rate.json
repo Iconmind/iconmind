@@ -1,0 +1,24 @@
+{
+  "slug": "win-rate",
+  "sourceHash": "27d86c03afbf9082",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Win rate icon for comparison and share metrics",
+  "description": "Win rate icon stands for the share of comparisons a model or option wins, shown in evaluation and leaderboard views.",
+  "overview": "Win rate expresses how much of the pie says yes: the share of head-to-head comparisons one option wins. Teams building evaluation tools or model leaderboards use it to turn raw matchup counts into a single ratio readers can scan. It appears next to scores, in comparison tables and in summary cards where a share of wins needs a quick visual anchor.",
+  "useCases": [
+    "The summary card on a model comparison dashboard showing each model's share of wins",
+    "A leaderboard column that ranks options by victory ratio across head-to-head tests",
+    "The results panel of an A/B evaluation screen, beside the share of comparisons won"
+  ],
+  "faqs": [
+    {
+      "q": "What does a win rate icon mean?",
+      "a": "It represents the share of comparisons an option wins, a ratio of victories to total matchups, rather than a raw count of wins."
+    },
+    {
+      "q": "Where should a win rate icon appear in an analytics interface?",
+      "a": "Place it beside the win rate figure in comparison tables, leaderboards and summary cards, so readers know the number is a share of wins."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "claim",
+  "sourceHash": "ef0ad07d5f4ecf23",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Claim icon for reporting a loss",
+  "description": "The claim icon stands for reporting a loss or an event under a policy, and it appears on insurance claim forms and status screens.",
+  "overview": "A claim is the record a policyholder files when something happens under their cover, so the concept carries both the event and the request for it to be handled. In a product it marks the entry point for reporting a loss, the form where details are captured, and the status a person checks while the case is open. Teams building insurance tools also search for it as an insurance-claim symbol when they label navigation and case lists.",
+  "useCases": [
+    "The start button on an insurance claim form where a policyholder reports a loss",
+    "A status column in a claims queue showing which cases are open and which are settled",
+    "The empty state of a claims list before a customer has filed anything"
+  ],
+  "faqs": [
+    {
+      "q": "What does a claim icon mean in an insurance interface?",
+      "a": "It marks a claim: an event reported under a policy, such as a loss, and the request for it to be handled. It usually labels the form or the case record rather than a payment."
+    },
+    {
+      "q": "When should I use the claim icon instead of a generic document icon?",
+      "a": "Use it where the action is reporting a loss or following a case under cover, such as a claim form or a claims queue. A document icon suits general paperwork that carries no policy event."
+    }
+  ]
+}

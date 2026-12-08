@@ -1,0 +1,24 @@
+{
+  "slug": "credit-note",
+  "sourceHash": "32a981b1d7338adf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Credit note icon for a negative invoice",
+  "description": "A credit note icon marks money owed back to a customer, set against the next bill, and appears in billing and invoice screens.",
+  "overview": "A credit note records money owed back to a customer and set against the next bill, so a billing product needs a way to mark it apart from an ordinary invoice. It shows up in invoice lists, account balance summaries and adjustment histories, where a negative amount has to read clearly. People also search for it as a refund credit, and the receipt with a minus carries that meaning at a glance.",
+  "useCases": [
+    "The credit memo row in a customer's invoice history, shown with a negative amount",
+    "An account balance summary that offsets a credit note against the next bill",
+    "The adjustment step of a billing workflow where a refund credit is issued"
+  ],
+  "faqs": [
+    {
+      "q": "What does a credit note icon mean in a billing interface?",
+      "a": "It marks money owed back to a customer, set against the next bill. It is used to tell a credit note apart from a standard invoice in lists and balance summaries."
+    },
+    {
+      "q": "When should I use the credit note icon instead of an invoice icon?",
+      "a": "Use it when the amount goes back to the customer rather than being charged, such as a refund credit or a negative invoice line in an account history."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "accessibility-test",
+  "sourceHash": "b971839ef6e8ee05",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Accessibility test icon for a11y checks",
+  "description": "Accessibility test icon, used in build and QA screens to mark the checks that confirm a product works for everyone who will use it.",
+  "overview": "An accessibility test is the check that a product works for everyone who will use it, including people on screen readers, keyboard only or other assistive setups. Teams run it as part of QA and continuous integration, so the result needs a clear marker in reports and dashboards. Searches for a11y or a WCAG check usually land here.",
+  "useCases": [
+    "The accessibility results column in a continuous integration build summary",
+    "A QA checklist row that flags pages failing a WCAG check",
+    "The empty state of an a11y audit panel before the first scan runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the accessibility test icon mean?",
+      "a": "It marks a check that a product works for everyone who will use it, covering a11y and WCAG checks run during testing."
+    },
+    {
+      "q": "Where should an accessibility test icon appear in a product?",
+      "a": "In test reports, CI build summaries and QA checklists, next to the result of an a11y or WCAG check."
+    }
+  ]
+}

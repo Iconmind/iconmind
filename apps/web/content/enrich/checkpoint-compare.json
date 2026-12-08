@@ -1,0 +1,24 @@
+{
+  "slug": "checkpoint-compare",
+  "sourceHash": "d76134b153dc4fcf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Checkpoint compare icon for model evals",
+  "description": "The checkpoint compare icon marks a side by side look at two saved training states, used when choosing which one to keep.",
+  "overview": "When a training run saves many states, someone has to decide which one to keep, and that decision means holding two saves up against each other. The checkpoint compare icon marks that moment: a saved state against another saved state, judged on the same evaluation. It shows up in training dashboards, evaluation tables and run history views where people review results per save before choosing one to promote.",
+  "useCases": [
+    "The evaluation table that lists each saved checkpoint with its score",
+    "A run history view where two saves are opened side by side",
+    "The promote step where a chosen checkpoint replaces the current one"
+  ],
+  "faqs": [
+    {
+      "q": "What does the checkpoint compare icon mean?",
+      "a": "It stands for comparing one saved training state against another, so you can judge them on the same evaluation and pick the better one."
+    },
+    {
+      "q": "Where does a checkpoint compare control appear in a training tool?",
+      "a": "Usually in evaluation views and run history, next to saved states, where someone reviews results per save and decides which checkpoint to keep."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "tool-chain",
+  "sourceHash": "0a7f2fbae457f34a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tool chain icon for sequential tool calls",
+  "description": "A tool chain icon shows one tool's result feeding the next. It labels ordered steps in an agent's tool-use view.",
+  "overview": "A tool chain is the arrangement where one tool's result becomes the input for the next, so an agent works through steps in a fixed order rather than calling tools at random. In a product it shows up wherever that order matters: pipeline editors, run logs and settings that define which tool follows which. People also search for it as a tool pipeline.",
+  "useCases": [
+    "The step list in an agent run log, showing each tool call and the result passed to the next",
+    "A pipeline editor where a user drags tools into a sequence and connects one output to the next input",
+    "The tool-use settings panel where an agent's ordered tool calls are defined"
+  ],
+  "faqs": [
+    {
+      "q": "What does a tool chain icon mean?",
+      "a": "It represents chained tools: one tool's result is fed into the next, so the tools run as an ordered sequence rather than independently."
+    },
+    {
+      "q": "Where should a tool chain icon appear in an interface?",
+      "a": "Use it wherever the order of tool calls is the point, such as a pipeline editor, a run log listing steps in sequence, or settings that define which tool follows which."
+    }
+  ]
+}

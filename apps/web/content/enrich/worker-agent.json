@@ -1,0 +1,24 @@
+{
+  "slug": "worker-agent",
+  "sourceHash": "a7c6c639a05fe8ab",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Worker agent icon for the task executor",
+  "description": "Worker agent icon: the member of a multi-agent setup that does the work. Use it to label the executor in a run view or agent list.",
+  "overview": "In a multi-agent system, the worker agent is the one that actually carries out the task while other agents plan or delegate. Use the icon to mark that role wherever a product shows which agent did the work, such as an agent list, a run timeline or a step detail panel. People also search for it as a task runner.",
+  "useCases": [
+    "The agent list in a multi-agent builder, marking which entries are executors",
+    "A run timeline step showing the worker agent that carried out the task",
+    "The role badge on an agent detail page for the doer in the setup"
+  ],
+  "faqs": [
+    {
+      "q": "What does the worker agent icon represent?",
+      "a": "It represents the worker agent, the member of a multi-agent setup that actually does the task. The icon marks the executor role, as opposed to agents that plan or delegate."
+    },
+    {
+      "q": "Where should the worker agent icon appear in an interface?",
+      "a": "Place it wherever the executor role is shown: agent lists, run timelines and step detail panels, so people can tell at a glance which agent carried out the work."
+    }
+  ]
+}

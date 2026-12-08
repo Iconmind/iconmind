@@ -1,0 +1,24 @@
+{
+  "slug": "lost-in-middle",
+  "sourceHash": "a7135ff00af1dcf8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lost in the middle icon for context skim",
+  "description": "The Lost in the middle icon marks the context a model skims past between the ends. Use it for position bias notes.",
+  "overview": "Models given a long context often attend to the start and the end and skim past what sits between them. The Lost in the middle icon names that gap, so teams can mark where position bias affects grounding and retrieval work. It appears in evaluation reports, prompt design notes and search quality reviews.",
+  "useCases": [
+    "A note in a prompt design doc flagging content that sits between the ends",
+    "The evaluation report row for position bias in long context tests",
+    "A search quality review slide on grounding when retrieved text is skimmed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Lost in the middle icon mean?",
+      "a": "It stands for the context a model skims past when it sits between the ends of a long input, a known effect in retrieval and grounding work often called position bias."
+    },
+    {
+      "q": "When should I use the Lost in the middle icon?",
+      "a": "Use it to mark notes, reports or review slides about position bias in long prompts, especially where retrieved context sits between the start and end and gets less attention."
+    }
+  ]
+}

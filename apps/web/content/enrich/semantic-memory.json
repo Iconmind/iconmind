@@ -1,0 +1,24 @@
+{
+  "slug": "semantic-memory",
+  "sourceHash": "c2b33349c4e48c25",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Semantic memory icon for agent knowledge",
+  "description": "Semantic memory icon: the facts and concepts an agent keeps, used where stored knowledge is listed or reviewed in an interface.",
+  "overview": "Semantic memory covers the facts and concepts an agent keeps and can draw on later, separate from the events of a single conversation. In a product it appears wherever that stored knowledge is listed, inspected or edited, such as a memory panel or a knowledge store view. Teams building agents use it to mark the boundary between what the model was trained on and what it has been given to remember.",
+  "useCases": [
+    "The knowledge store view where saved facts about a customer account are listed",
+    "A memory panel row showing a concept the agent has retained from earlier sessions",
+    "The review step where an editor confirms or removes a stored fact before it is kept"
+  ],
+  "faqs": [
+    {
+      "q": "What does semantic memory mean for an agent?",
+      "a": "It is the store of facts and concepts an agent keeps beyond a single exchange, so it can recall what it has learned about a topic or a user later on."
+    },
+    {
+      "q": "How is semantic memory different from factual memory?",
+      "a": "They describe the same idea: a knowledge store of facts and concepts the agent retains. The icon marks wherever that stored knowledge is shown or edited."
+    }
+  ]
+}

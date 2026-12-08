@@ -1,0 +1,24 @@
+{
+  "slug": "document-parse",
+  "sourceHash": "30c3f2b314b88d1c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document parse icon for OCR and layout",
+  "description": "The document parse icon marks reading structure from a file and converting it to usable data in an ingestion or search pipeline.",
+  "overview": "Document parsing takes a file and reads the structure out of it, turning pages, headings, tables and layout into data a pipeline can use. In a RAG or search product it sits at ingestion, where an uploaded document becomes chunks, records or markdown before anything is indexed. The same symbol marks the step that reads a file and the state where parsing is running or has failed.",
+  "useCases": [
+    "The upload step of a RAG ingestion pipeline, before a file is chunked and indexed",
+    "A parsed output panel showing extracted headings, tables and layout from a document",
+    "The failed state on a file that could not be read into structured data"
+  ],
+  "faqs": [
+    {
+      "q": "What does the document parse icon mean?",
+      "a": "It stands for reading the structure out of a file and converting it to usable data, such as headings, tables and layout turned into records or markdown for an ingestion pipeline."
+    },
+    {
+      "q": "Where does a document parse icon belong in an interface?",
+      "a": "At the ingestion stage: on the upload control, on the step that reads a file, and on the parsed output or error state once processing finishes."
+    }
+  ]
+}

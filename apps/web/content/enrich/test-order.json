@@ -1,0 +1,24 @@
+{
+  "slug": "test-order",
+  "sourceHash": "239556c36909bfc6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test order icon for sequenced test runs",
+  "description": "Test order icon stands for running tests in a fixed sequence, shown on run cards and test suite settings where the sequence matters.",
+  "overview": "Test order matters when a suite only passes if its tests execute in a set sequence, so the run card needs a mark that says so at a glance. Teams building test runners and CI dashboards use it to label ordered tests and to separate them from suites that can run in any order. It also fits settings screens where someone sets the sequence a run follows.",
+  "useCases": [
+    "The run card on a test dashboard that lists tests in a fixed sequence",
+    "A suite settings screen where the sequence of ordered tests is set",
+    "The pipeline step summary that flags a run as ordered tests"
+  ],
+  "faqs": [
+    {
+      "q": "What does the test order icon mean?",
+      "a": "It marks a run card for tests that execute in a fixed sequence, so the order of the tests is part of how the run works."
+    },
+    {
+      "q": "Where should the test order icon appear in a test tool?",
+      "a": "On run cards, suite settings and pipeline step summaries, anywhere a reader needs to know the tests run in order rather than in any order."
+    }
+  ]
+}

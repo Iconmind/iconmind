@@ -1,0 +1,24 @@
+{
+  "slug": "hazard",
+  "sourceHash": "c82a086d468d4d7b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hazard icon for risk and danger flags",
+  "description": "A hazard icon marks a risk or dangerous capability that needs attention, shown in security reviews and release checks.",
+  "overview": "A hazard mark tells people that something carries risk and should be checked before it goes further. In a product it appears wherever a dangerous capability or risky change is flagged, such as a security review queue or a release gate that holds a build back. Teams searching for a risk warning symbol use it to make that state hard to miss.",
+  "useCases": [
+    "The flagged findings list in an AI security review dashboard",
+    "A release gate that blocks a build with a dangerous capability",
+    "The risk column of a model capability assessment table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a hazard icon mean in a security interface?",
+      "a": "It marks a dangerous capability or risky item that has been flagged and needs attention before release, so reviewers can spot it quickly in a list or gate."
+    },
+    {
+      "q": "When should I use a hazard icon instead of a general warning?",
+      "a": "Use it when the risk is about danger or a dangerous capability being flagged before release, rather than a routine notice or informational message."
+    }
+  ]
+}

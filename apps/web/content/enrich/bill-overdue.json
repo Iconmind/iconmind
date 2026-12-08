@@ -1,0 +1,24 @@
+{
+  "slug": "bill-overdue",
+  "sourceHash": "a54c0313fa8e6952",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bill overdue icon for late payment reminders",
+  "description": "A bill overdue icon marks an invoice that has passed its due date, used in payment reminders and account balance screens.",
+  "overview": "A bill overdue icon gives a product a clear way to flag money that should already have been paid. Teams use it wherever an account balance, invoice list or reminder banner needs to show that a due date has passed. It also works as a filter label when someone sorts records by missed payment status.",
+  "useCases": [
+    "The reminder banner on a wallet home screen when a payment date has passed",
+    "An invoice list row showing an account with a late bill",
+    "The filter chip that narrows a billing table to overdue payment records"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bill overdue icon mean?",
+      "a": "It represents a bill that has passed its due date, so it signals a late or missed payment rather than a bill that is still within its payment window."
+    },
+    {
+      "q": "Where should a bill overdue icon appear in a billing interface?",
+      "a": "Common spots are reminder banners, invoice list rows and filter controls, anywhere a user needs to spot an unpaid amount that is past its due date."
+    }
+  ]
+}

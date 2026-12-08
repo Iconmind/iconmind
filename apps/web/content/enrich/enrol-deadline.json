@@ -1,0 +1,24 @@
+{
+  "slug": "enrol-deadline",
+  "sourceHash": "fe4a4934d9e9f7aa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Enrolment deadline icon for last day",
+  "description": "Course screens show the enrolment deadline icon next to the last day to sign up, so learners can see when registration closes.",
+  "overview": "The enrolment deadline is the last day a learner can sign up for a course, so a product that runs courses needs a clear way to show it. The icon marks that closing date on course listings, sign up forms and reminder messages, telling people when registration shuts. Searches for closing date or last day lead here.",
+  "useCases": [
+    "The closing date line on a course detail page, beside the sign up button",
+    "A reminder banner shown to learners who have not yet signed up",
+    "The date field on a course registration form that locks after the last day"
+  ],
+  "faqs": [
+    {
+      "q": "What does the enrolment deadline icon mean?",
+      "a": "It stands for the last day to sign up for a course. Use it wherever a screen shows when registration closes, such as a course listing or a sign up form."
+    },
+    {
+      "q": "When should I show this icon instead of a plain date?",
+      "a": "Show it when the date is the closing date for signing up, so the limit is clear at a glance. A plain date works for start dates and other schedule details."
+    }
+  ]
+}

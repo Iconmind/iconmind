@@ -1,0 +1,24 @@
+{
+  "slug": "toxicity",
+  "sourceHash": "0b882292d4f9a6d8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Toxicity icon for flagged abusive content",
+  "description": "Moderation screens use the toxicity icon to flag harmful or abusive content that should not have been said.",
+  "overview": "Toxicity covers harmful or abusive content that should not have been said, and the flag that marks it for review. For teams building moderation into a product, the icon labels the reports, comments and messages that need a person to look at them. It appears wherever flagged content is listed, reviewed or resolved, including hate speech and abuse reports.",
+  "useCases": [
+    "The flagged comments list in a community moderation dashboard",
+    "A safety review step that marks a message as harmful content",
+    "The abuse report row in an admin inbox waiting for a decision"
+  ],
+  "faqs": [
+    {
+      "q": "What does the toxicity icon mean?",
+      "a": "It represents harmful or abusive content that should not have been said, and the flagged state that marks it for moderation."
+    },
+    {
+      "q": "Where should a toxicity icon appear in a moderation tool?",
+      "a": "Next to flagged comments, messages and reports, and in the safety review screens where a moderator decides what to do with them."
+    }
+  ]
+}

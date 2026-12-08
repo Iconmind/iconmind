@@ -1,0 +1,24 @@
+{
+  "slug": "takeoff",
+  "sourceHash": "437ac3b40d4fa3d1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Take-off icon for departing flight status",
+  "description": "The take-off icon marks the moment a plane leaves the ground and climbs, used beside departure times and flight status rows.",
+  "overview": "Take-off covers the point where a plane leaves the ground and starts to climb, a state travellers check often on the day of a departing flight. In a product it appears wherever a flight moves from scheduled to airborne, so status labels and timelines can show the change at a glance.",
+  "useCases": [
+    "The departure column of an airport flight board showing flights that have left",
+    "A flight status timeline where the take-off step follows boarding",
+    "The climb indicator on a live flight tracking map"
+  ],
+  "faqs": [
+    {
+      "q": "What does the take-off icon mean?",
+      "a": "It shows a plane climbing away from the ground, so it stands for departure: the moment a flight leaves and begins its climb."
+    },
+    {
+      "q": "Where should a take-off icon appear in a travel app?",
+      "a": "Put it where a flight's state changes to airborne, such as a departure board, a status timeline or a live tracking view."
+    }
+  ]
+}

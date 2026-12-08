@@ -1,0 +1,24 @@
+{
+  "slug": "inner-join",
+  "sourceHash": "3470f76de6ff0e5a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Inner join icon for matching rows",
+  "description": "An inner join icon stands for the rows that match on both sides of a query. It marks the join step in a SQL editor or query builder.",
+  "overview": "An inner join returns only the rows that match on both sides of a query, so the result drops anything unmatched. In a product, the symbol marks the join step in a query builder or SQL editor, and it labels the result set that keeps only the intersection of two tables.",
+  "useCases": [
+    "The join step in a visual query builder where two tables are linked on a shared key",
+    "A SQL editor snippet that returns only rows present in both tables",
+    "The result set label on a data preview showing matched rows only"
+  ],
+  "faqs": [
+    {
+      "q": "What does an inner join return?",
+      "a": "Only the rows that match on both sides. Rows without a match in the other table are left out of the result, which is why the icon is also searched as intersection or matching rows."
+    },
+    {
+      "q": "Where does the inner join icon belong in a query tool?",
+      "a": "It fits on the join control in a visual query builder, next to the join type selector, and on any result label that shows only matched rows."
+    }
+  ]
+}

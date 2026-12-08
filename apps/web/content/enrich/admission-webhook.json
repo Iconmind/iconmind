@@ -1,0 +1,24 @@
+{
+  "slug": "admission-webhook",
+  "sourceHash": "1a7965de7acd3937",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Admission webhook icon for validation rules",
+  "description": "Admission webhook icon: the gate that inspects each object before it is admitted, shown in cluster policy settings.",
+  "overview": "An admission webhook is the gate a cluster calls to inspect an object before it is admitted, so a product that manages Kubernetes resources needs a clear mark for it. The icon shows up in policy configuration, webhook registration and the validation results a team reviews after a rejected request. People also reach this page searching for a validating webhook or an admission controller.",
+  "useCases": [
+    "The webhook registration form in a cluster settings page",
+    "A rejected request entry in the admission audit log",
+    "The policy rule list for a validating webhook"
+  ],
+  "faqs": [
+    {
+      "q": "What does an admission webhook do?",
+      "a": "It inspects each object before the cluster admits it, so a request can be validated or changed before it takes effect."
+    },
+    {
+      "q": "What is the difference between a validating and a mutating webhook?",
+      "a": "A validating webhook checks an object and can reject it, while a mutating webhook changes the object before it is admitted."
+    }
+  ]
+}

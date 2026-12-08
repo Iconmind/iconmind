@@ -1,0 +1,24 @@
+{
+  "slug": "container-run",
+  "sourceHash": "89bf0ef830b66024",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Container running icon for live service status",
+  "description": "The container running icon marks a container that is up and serving traffic, shown on dashboards and service lists.",
+  "overview": "For anyone building a product, a container that is up and live needs to be visible at a glance, so operators can tell a healthy service from one that has stopped. The container running state appears in dashboards, service lists and deployment views, where it sits beside the container name or row. It reads as started and serving traffic, which makes it a quick signal during a rollout or a check on a live environment.",
+  "useCases": [
+    "The status column of a container list on an operations dashboard",
+    "A deployment view row showing which services are up after a rollout",
+    "The health summary panel of a live environment page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the container running icon mean?",
+      "a": "It marks a container that is up and live, serving traffic. It is a state indicator, so it tells you the container has started and is running rather than stopped."
+    },
+    {
+      "q": "When should I show a container running icon instead of a label?",
+      "a": "Use it where space is tight and the state must be read quickly, such as a status column or a service row. A text label can sit beside it for anyone who needs the exact word."
+    }
+  ]
+}

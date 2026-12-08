@@ -1,0 +1,24 @@
+{
+  "slug": "contributing-factor",
+  "sourceHash": "c1211d286dcfe7f1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Contributing factor icon for incident reviews",
+  "description": "Contributing factor icon: a condition that helped an incident happen but was not its cause, shown in review notes and cause lists.",
+  "overview": "In incident work, a contributing factor is a condition that made an event more likely or worse without being the root cause. Teams record these alongside the main cause so a review shows the full picture, including things people searched for as made it worse. The icon marks those entries in timelines, cause lists and write-ups.",
+  "useCases": [
+    "The cause list in a post-incident review, next to a factor that is not the root cause",
+    "A timeline entry in an incident write-up noting a condition that made the outage worse",
+    "The summary panel of a retrospective, separating contributing factors from the main cause"
+  ],
+  "faqs": [
+    {
+      "q": "What does a contributing factor mean in an incident?",
+      "a": "It is a condition that helped an incident happen or made it worse without being the cause. Reviews list these next to the root cause so the full set of conditions is visible."
+    },
+    {
+      "q": "How is a contributing factor different from the root cause?",
+      "a": "The root cause is the underlying reason the incident happened. A contributing factor helped it along or made it worse, and on its own would not have caused the event."
+    }
+  ]
+}

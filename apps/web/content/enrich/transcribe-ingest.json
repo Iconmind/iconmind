@@ -1,0 +1,24 @@
+{
+  "slug": "transcribe-ingest",
+  "sourceHash": "e7ea5103abac6c45",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Transcribe icon for speech to text",
+  "description": "The Transcribe icon marks speech being written down as text before it enters a pipeline, used in upload and ingestion screens.",
+  "overview": "Transcribe covers the point where spoken audio becomes written text before it moves on into a pipeline. For a product team, that step sits between an upload and whatever consumes the text afterwards, so the label needs to read clearly at a glance. It shows up on ingestion screens, job lists and status rows where a recording is being converted.",
+  "useCases": [
+    "The audio upload step of a RAG ingestion screen",
+    "A job list row showing a recording being converted to text",
+    "Status badge on a file that has finished dictation"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Transcribe icon mean?",
+      "a": "It stands for speech written down as text on the way into a pipeline, so it labels the step where audio becomes a text transcript."
+    },
+    {
+      "q": "Where does a transcribe step sit in a pipeline?",
+      "a": "It comes after audio is uploaded and before the text is passed on, which is why the icon appears on ingestion screens and job rows."
+    }
+  ]
+}

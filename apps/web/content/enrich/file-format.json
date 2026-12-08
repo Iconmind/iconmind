@@ -1,0 +1,24 @@
+{
+  "slug": "file-format",
+  "sourceHash": "e87225d9d8e27b8d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "File format icon for on-disk table layout",
+  "description": "A file format icon marks the choice of how rows are written on disk, shown in table settings and storage pickers.",
+  "overview": "For anyone building a data product, the file format is the decision about how rows are written on disk, and it sets what a read costs later. It shows up wherever tables are created or configured, and in the settings that record which layout a dataset uses. People often arrive searching for parquet or csv, the two formats they are choosing between.",
+  "useCases": [
+    "The storage format picker when creating a new table in a data platform",
+    "A dataset settings panel that lists the on-disk layout for each table",
+    "The read cost estimate shown beside a table in a query planner"
+  ],
+  "faqs": [
+    {
+      "q": "What does a file format icon represent?",
+      "a": "It represents how rows are written on disk, the layout that decides what a read costs. It is used where a table's storage is chosen or shown."
+    },
+    {
+      "q": "Where does the file format icon belong in an interface?",
+      "a": "Next to controls for encoding and on-disk layout, such as a storage format picker, a table settings panel, or a list of datasets that records which format each one uses."
+    }
+  ]
+}

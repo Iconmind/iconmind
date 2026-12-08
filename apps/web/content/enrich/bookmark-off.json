@@ -1,0 +1,24 @@
+{
+  "slug": "bookmark-off",
+  "sourceHash": "8566ee6a9e81c1e3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bookmark off icon for unsave actions",
+  "description": "The Bookmark off icon marks the action that removes an item from a saved list, shown on a toggle or menu in reading and feed screens.",
+  "overview": "Bookmark off gives people a way back out of a saved state. When someone has bookmarked an article, a post or a record, this action removes it from the list, so the control usually appears as the second state of a bookmark toggle or as a row action in a saved items screen. Pair it with clear feedback so the item visibly leaves the list.",
+  "useCases": [
+    "The active state of a bookmark toggle on an article card, ready to unsave it",
+    "A remove from list action on each row of a saved items screen",
+    "The menu item that takes a post out of a reading list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Bookmark off icon mean?",
+      "a": "It stands for unsaving: the action that takes an item out of the bookmark list. It is the opposite state of a bookmark toggle, or a separate action in a menu or list row."
+    },
+    {
+      "q": "When should I show Bookmark off instead of a filled bookmark?",
+      "a": "Show it when the item is already saved and the next click removes it, so people can see the current state and the action in one control."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "soap-endpoint",
+  "sourceHash": "436d8bd429817ae7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SOAP endpoint icon for XML web service calls",
+  "description": "A SOAP endpoint icon marks the XML envelope, header and body that carry a web service request, used in API and integration screens.",
+  "overview": "For teams building integrations, a SOAP endpoint is the address a client posts an XML envelope to, with a header and a body inside it. The icon gives that request a single mark in API configuration screens, service lists and connection tests. People also search for it as a soap envelope when they mean the message itself rather than the address.",
+  "useCases": [
+    "The endpoint URL field in a SOAP service connection form",
+    "A service list row showing each WSDL-defined operation",
+    "The request body preview in an integration test panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does a SOAP endpoint icon represent?",
+      "a": "It represents a SOAP endpoint: the address that receives an XML envelope made of a header and a body. The icon is used wherever a product shows or configures that web service call."
+    },
+    {
+      "q": "Is the SOAP endpoint icon the same as a WSDL icon?",
+      "a": "They are related but not the same thing. WSDL is the description document that defines a service, while the endpoint is the address the XML envelope is sent to. The icon is tagged with both terms."
+    }
+  ]
+}

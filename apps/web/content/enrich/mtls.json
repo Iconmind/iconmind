@@ -1,0 +1,24 @@
+{
+  "slug": "mtls",
+  "sourceHash": "b43435c0f67ce2ce",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mutual TLS icon for two way authentication",
+  "description": "Mutual TLS icon stands for two way certificate checks. Place it on client cert and trust configuration screens.",
+  "overview": "Mutual TLS means both the client and the server present certificates, so each side verifies who the other is before any traffic flows. In a product it shows up wherever trust is configured: certificate stores, client credential settings and connection profiles that require proof from both ends.",
+  "useCases": [
+    "The client certificate field in a connection profile that requires two way authentication",
+    "A trust store screen listing the certificates a service accepts from callers",
+    "The status badge on a service showing that mutual authentication is enforced"
+  ],
+  "faqs": [
+    {
+      "q": "What does mutual TLS mean?",
+      "a": "Both ends of the connection prove who they are with certificates, not just the server. The client presents a certificate too, and each side verifies the other before traffic is exchanged."
+    },
+    {
+      "q": "Where should a mutual TLS icon appear in an interface?",
+      "a": "Next to client certificate settings, trust store lists and connection profiles that require two way authentication, so people can see at a glance that both sides must present credentials."
+    }
+  ]
+}

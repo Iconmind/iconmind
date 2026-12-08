@@ -1,0 +1,24 @@
+{
+  "slug": "trigger-manual",
+  "sourceHash": "053f31707bdf12bd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Manual trigger icon for run now controls",
+  "description": "A manual trigger icon shows a run kicked off by hand. Place it on run now buttons and start actions in automation and workflow tools.",
+  "overview": "A manual trigger is the action that starts a run by hand instead of waiting for a schedule or an event. In a product it shows up wherever someone needs to kick off a job on demand, such as a run now button on a workflow or a start control in an automation list. The icon tells users the action begins a run immediately.",
+  "useCases": [
+    "The run now button on a workflow detail page",
+    "A start action in an automation list, set to run by hand",
+    "The confirm step before a scheduled job is kicked off early"
+  ],
+  "faqs": [
+    {
+      "q": "What does the manual trigger icon mean?",
+      "a": "It marks a control that starts a run by hand rather than on a schedule or from an event. Users see it on run now and start actions in automation tools."
+    },
+    {
+      "q": "When should I use a manual trigger icon instead of a play icon?",
+      "a": "Use it where the point is that a person starts the run themselves, such as a run now button or a by-hand start control. A plain play icon reads as generic playback."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "snap-grid",
+  "sourceHash": "75d71ad596284146",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Snap to grid icon for precise placement",
+  "description": "Snap to grid icon stands for precise placement: release an object and it settles onto the nearest dot rather than between them.",
+  "overview": "Snap to grid covers the behaviour where a dragged object settles onto the nearest dot as soon as you let go, so layouts stay aligned without manual nudging. It shows up in design canvases, diagram editors and any layout tool with a toggle for grid snapping.",
+  "useCases": [
+    "The toggle in a design canvas toolbar that turns grid snapping on or off",
+    "A diagram editor's alignment panel where objects settle onto the nearest dot",
+    "The preferences screen of a layout tool, next to the grid spacing setting"
+  ],
+  "faqs": [
+    {
+      "q": "What does snapping to the grid actually do?",
+      "a": "It pulls an object onto the nearest dot when you release it, so the object lands exactly on the grid instead of between dots."
+    },
+    {
+      "q": "Where does a snap to grid control belong in an interface?",
+      "a": "Usually in a canvas toolbar or alignment panel, close to the grid spacing setting, so people can switch grid snapping on or off while they arrange objects."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "layer-lock",
+  "sourceHash": "93f28401c3133e92",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lock layer icon for fixed design objects",
+  "description": "A lock layer icon marks a layer that is fixed in place, shown in layer panels and design tools where an object must stay put.",
+  "overview": "Locking a layer keeps it fixed in place, so a stray drag or arrow key press cannot move it while the rest of the file is edited. In a product, the state appears in layer panels and object lists, where a small lock marks the items that are held and a click releases them. Designers and developers look for it when they need to know which objects are safe to leave alone.",
+  "useCases": [
+    "The layer panel row of an object that has been locked against accidental moves",
+    "A properties sidebar toggle that fixes the selected object in place",
+    "The locked state shown on a canvas element while other layers are edited"
+  ],
+  "faqs": [
+    {
+      "q": "What does a lock layer icon mean?",
+      "a": "It marks a layer that is fixed in place. The layer cannot be nudged by accident, so dragging or key presses elsewhere in the file leave it where it is."
+    },
+    {
+      "q": "When should a locked object be shown with this icon?",
+      "a": "Use it wherever the locked state needs to be visible, such as a layer panel row or an object list, so people can see which items are held and which can still be moved."
+    }
+  ]
+}

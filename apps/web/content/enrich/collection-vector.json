@@ -1,0 +1,24 @@
+{
+  "slug": "collection-vector",
+  "sourceHash": "1ab93d71bd836d61",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vector collection icon for a vector index",
+  "description": "A vector collection icon marks the stored vector set an index holds, shown on retrieval and search screens.",
+  "overview": "A vector collection is the set of vectors an index holds, so this icon marks the thing a retrieval feature reads from and writes to. It fits screens where someone picks a collection, checks what an index contains, or connects a search step to stored vectors. Developers also search for it as a vector set when naming the same object in code and docs.",
+  "useCases": [
+    "The collection picker on a retrieval search screen",
+    "An index detail panel listing the vectors a collection holds",
+    "The empty state shown before a vector set is created"
+  ],
+  "faqs": [
+    {
+      "q": "What does a vector collection mean in retrieval?",
+      "a": "It is the set of vectors an index holds. The icon marks that stored set wherever a product lets someone choose, inspect or query a collection."
+    },
+    {
+      "q": "Where should the vector collection icon appear in a search UI?",
+      "a": "Place it next to the control that selects which collection a search runs against, and on any panel that reports what an index holds."
+    }
+  ]
+}

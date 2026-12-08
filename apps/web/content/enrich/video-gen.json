@@ -1,0 +1,24 @@
+{
+  "slug": "video-gen",
+  "sourceHash": "0f474c93d9d97d84",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Video generation icon for text to video tools",
+  "description": "Video generation icon: a clip made by a model, used on the button or panel that turns a text prompt into moving pictures.",
+  "overview": "Video generation covers the step where a model turns a written prompt into a clip of moving pictures that were never filmed. For a product team it marks the output stage of a multimodal workflow, separate from the prompt field and the settings that shape the result. It shows up on generate buttons, output panels and history lists where finished clips sit.",
+  "useCases": [
+    "The generate button on a text to video prompt screen",
+    "The output panel where a finished clip plays after a run",
+    "The history list entry for each clip a model has produced"
+  ],
+  "faqs": [
+    {
+      "q": "What does the video generation icon mean?",
+      "a": "It stands for moving pictures made by a model rather than a camera, a clip that never happened. The tag line calls it motion, make, clip, and it marks the step that produces that output."
+    },
+    {
+      "q": "Where does a video generation icon belong in an interface?",
+      "a": "On the control that starts a run from a prompt, on the panel that shows the finished clip, and in any list of past results. It labels the output stage, not the prompt field or the settings around it."
+    }
+  ]
+}

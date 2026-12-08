@@ -1,0 +1,24 @@
+{
+  "slug": "order-return",
+  "sourceHash": "3a35607683cf5dbf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Return order icon for refund requests",
+  "description": "Use the return order icon on order history rows and returns forms where a customer sends an item back for a refund or exchange.",
+  "overview": "A return order is the record of goods a customer sends back, and the refund or exchange that follows. In a product it appears wherever a buyer reverses a purchase: the order history list, the returns request form, and the status view that tracks a parcel on its way back. Label those screens with this icon so the send back action is easy to find.",
+  "useCases": [
+    "The request return button on a delivered order in account order history",
+    "A returns form step where the customer picks the items to send back",
+    "The status row that shows a returned parcel is on its way to the warehouse"
+  ],
+  "faqs": [
+    {
+      "q": "What does the return order icon mean?",
+      "a": "It stands for goods sent back: a receipt with an arrow pointing back, used wherever a customer reverses a purchase and asks for a refund or exchange."
+    },
+    {
+      "q": "Where should a return order icon appear in a checkout flow?",
+      "a": "On order history rows, on the returns request form, and on the status view that tracks a returned parcel, so the send back action is easy to find."
+    }
+  ]
+}

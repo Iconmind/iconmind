@@ -1,0 +1,24 @@
+{
+  "slug": "ab-test",
+  "sourceHash": "f97d4987a562f375",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "A/B test icon for comparing two variants",
+  "description": "An A/B test icon marks the comparison of two versions shown to different users, used wherever a team sets up or reads an experiment.",
+  "overview": "An A/B test compares two versions of something by showing each to a different group of users, then measuring which one performs better. In a product, the concept turns up wherever teams set up a split, assign a control and a variant, and read the outcome before deciding what to ship. The icon marks those screens so the experiment is easy to spot in a menu or a report.",
+  "useCases": [
+    "The setup form where a product manager assigns traffic between a control and a variant",
+    "A results panel that shows which version of a page won the test",
+    "The experiment list in an analytics dashboard, filtered by cohort"
+  ],
+  "faqs": [
+    {
+      "q": "What does an A/B test icon mean?",
+      "a": "It represents a split test: two versions of a page or feature shown to different groups of users, with a measure of which one performed better."
+    },
+    {
+      "q": "When should I use the A/B test icon instead of a general chart icon?",
+      "a": "Use it where the screen is about setting up or reading a split between variants, such as an experiment list or a results panel, rather than for general reporting."
+    }
+  ]
+}

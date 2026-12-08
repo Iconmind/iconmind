@@ -1,0 +1,24 @@
+{
+  "slug": "trend-down",
+  "sourceHash": "070fcfe5d145d3ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Trend down icon for falling metrics and losses",
+  "description": "Use the trend down icon beside a falling metric to show decline or loss at a glance on a dashboard or report.",
+  "overview": "A trend down marker tells someone reading a dashboard that a value is falling over time, which is the signal behind decline and loss. It appears next to a metric, in a chart legend or in a summary row, so a drop is visible before anyone reads the number. People also search for it as down and to the right, the direction of a falling line.",
+  "useCases": [
+    "The revenue summary card on an analytics dashboard when the current period is lower than the last",
+    "A week over week change column in a metrics table, marking rows where the value has dropped",
+    "The header of a losses report that tracks a figure falling across several periods"
+  ],
+  "faqs": [
+    {
+      "q": "What does the trend down icon mean?",
+      "a": "It stands for a number falling over time: decline and losses. It is used to mark a metric that is going down rather than up."
+    },
+    {
+      "q": "When should I use a trend down icon instead of a trend up icon?",
+      "a": "Use it when the value has fallen compared with an earlier period, so the reader sees a decline or a loss. A rising value takes the opposite marker."
+    }
+  ]
+}

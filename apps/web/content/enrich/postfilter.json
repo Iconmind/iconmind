@@ -1,0 +1,24 @@
+{
+  "slug": "postfilter",
+  "sourceHash": "f1f957a7d721b1a4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Post-filter icon for narrowing search results",
+  "description": "Post-filter icon: search broadly first, then throw most of the results back. Use it wherever a retrieval step narrows what it returns.",
+  "overview": "Post-filtering means the search runs wide and the filtering happens afterwards, on the results that come back. For a product team building retrieval, that is a distinct stage in the pipeline, separate from the query itself, and it decides what the user ever sees. The icon marks that stage in diagrams, settings and logs.",
+  "useCases": [
+    "The retrieval stage diagram in a RAG pipeline editor, between search and response",
+    "A results settings panel where a team sets how many matches to keep",
+    "The log entry showing how many results a post-filter step discarded"
+  ],
+  "faqs": [
+    {
+      "q": "What does post-filter mean in a search pipeline?",
+      "a": "It means the search runs wide first and the results are trimmed afterwards, so most of what was retrieved is thrown back before the user sees anything."
+    },
+    {
+      "q": "How is post-filtering different from filtering the query?",
+      "a": "Post-filtering acts on the results after the search has run, rather than narrowing the query itself. The icon marks that later stage, where retrieved matches are dropped."
+    }
+  ]
+}

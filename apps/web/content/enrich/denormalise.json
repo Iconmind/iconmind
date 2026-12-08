@@ -1,0 +1,24 @@
+{
+  "slug": "denormalise",
+  "sourceHash": "f0852108d29afc11",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Denormalise icon for pre joined tables",
+  "description": "A denormalise icon marks joins done once and stored, so readers skip the work. It belongs in data modelling screens.",
+  "overview": "Denormalise means doing the joins once and storing the result, so anyone reading the data later never has to repeat them. For a team building a product, that is a deliberate trade: a wider stored table in exchange for simpler, faster reads. It shows up in modelling tools, transformation steps and documentation of how a warehouse table was built.",
+  "useCases": [
+    "The transformation step that writes a pre joined table into the warehouse",
+    "A modelling canvas where a normalised schema is widened for reporting",
+    "The lineage view showing where a flatten model replaced several joins"
+  ],
+  "faqs": [
+    {
+      "q": "What does denormalise mean in data modelling?",
+      "a": "It means the joins are done once and the result is stored, so a reader never has to do them again. The stored model is wider than the normalised one it came from."
+    },
+    {
+      "q": "When should a team denormalise a model?",
+      "a": "When reads matter more than storage and repeated joins cost too much. The joins are done once, stored, and the reader works from the wider table."
+    }
+  ]
+}

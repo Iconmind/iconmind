@@ -1,0 +1,24 @@
+{
+  "slug": "build-pass",
+  "sourceHash": "c08c60c6065d4215",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Build pass icon for passing CI checks",
+  "description": "A build pass icon marks a pipeline run that compiled and passed its tests, shown on CI status boards and merge checks.",
+  "overview": "A build pass is the state a pipeline reports when compilation succeeds and the tests agree with it. Teams watch for it on status boards and merge checks, where a green result means the change is clear to move on.",
+  "useCases": [
+    "The status badge on a pull request once all checks have finished",
+    "A pipeline run row in the CI dashboard showing a green result",
+    "The build summary header after a branch compiles and tests pass"
+  ],
+  "faqs": [
+    {
+      "q": "What does a build pass mean in CI?",
+      "a": "It means the pipeline compiled the code and the tests agreed, so the run finished successfully. A green result like this usually lets a change move past its merge checks."
+    },
+    {
+      "q": "When should I show a build pass icon instead of a build failure icon?",
+      "a": "Show the build pass icon when a run compiles and its tests succeed, and the failure icon when either step breaks. The two states sit side by side in pipeline status lists and pull request checks."
+    }
+  ]
+}

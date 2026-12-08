@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-schema-version",
+  "sourceHash": "0bde0482e245663b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Schema version icon for protocol revisions",
+  "description": "A schema version icon stands for the revision of the protocol a server speaks, used in server details and connection views.",
+  "overview": "A schema version is the revision of the protocol a server speaks, so a client can tell which revision it is talking to before it sends anything. In a product, the label shows up in server details, in connection setup and in any diagnostic view that reports what a server announced.",
+  "useCases": [
+    "The server details panel where the announced protocol revision is listed",
+    "A connection setup screen that checks the client and server revisions match",
+    "The diagnostic output of a failed handshake, reporting the version string received"
+  ],
+  "faqs": [
+    {
+      "q": "What does the schema version icon mean?",
+      "a": "It stands for the revision of the protocol a server speaks. The rack with a hash in it marks the version, so the icon labels a version string or a spec revision wherever one is reported."
+    },
+    {
+      "q": "Where should a schema version icon appear in a server UI?",
+      "a": "Beside the version string in server details, in connection setup where revisions are compared, and in handshake diagnostics that report what a server announced."
+    }
+  ]
+}

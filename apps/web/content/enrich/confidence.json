@@ -1,0 +1,24 @@
+{
+  "slug": "confidence",
+  "sourceHash": "5a4d7e9a49251e04",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Confidence icon for model certainty scores",
+  "description": "A certainty score for model answers: the Confidence icon labels the value that tells you how sure the model is.",
+  "overview": "When a model returns an answer, it can also return a score for how sure it is, and that certainty value needs a label wherever it appears. Teams use it to compare answers, set thresholds and decide when a response should be reviewed by a person. It shows up beside generated text, in evaluation tables and in logs of inference runs.",
+  "useCases": [
+    "The certainty score shown beside a generated answer in a chat transcript",
+    "A threshold setting that flags low confidence responses for human review",
+    "An evaluation table column comparing certainty across model runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does a confidence score mean for a model answer?",
+      "a": "It is a certainty score: a value that says how sure the model is about the answer it produced. It is often searched as probability, logprob or score, and it can be compared across answers."
+    },
+    {
+      "q": "Where should the confidence icon appear in an interface?",
+      "a": "Next to any place a certainty value is displayed: beside generated text, in evaluation tables and in inference logs. The icon labels the score so readers know the number is about how sure the model is."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-resource-template",
+  "sourceHash": "4a40b0bc2644b5b9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP resource template icon for URI patterns",
+  "description": "MCP resource template icon: a URI pattern with a placeholder to fill in, shown where clients browse parameterised resources.",
+  "overview": "An MCP resource template describes a family of resources as a URI pattern with a placeholder that a client fills in at request time. Builders show it wherever parameterised resources are listed or picked, so a client can tell a fixed URI from one that needs a value. Searchers also arrive via uri template and rfc 6570, the specification behind the pattern syntax.",
+  "useCases": [
+    "The resource list in an MCP client, marking entries that take a parameter",
+    "A template picker that prompts for the placeholder value before requesting",
+    "Documentation of a server's resource patterns, next to each URI example"
+  ],
+  "faqs": [
+    {
+      "q": "What does a placeholder in an MCP resource template mean?",
+      "a": "It marks the part of the URI pattern a client must fill in before requesting the resource. The pattern itself is not a resource; it describes the family of URIs that share it."
+    },
+    {
+      "q": "How is a resource template different from a fixed resource URI?",
+      "a": "A fixed URI points to one resource, while a template carries a placeholder that changes per request. Clients use the template to know which values they can supply."
+    }
+  ]
+}

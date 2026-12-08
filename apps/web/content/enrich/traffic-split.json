@@ -1,0 +1,24 @@
+{
+  "slug": "traffic-split",
+  "sourceHash": "193ae4d3db2bc9ba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Traffic split icon for weighted routing",
+  "description": "Traffic split icon stands for weighted routing between two versions, shown on a rollout panel or a routing rule row.",
+  "overview": "A traffic split sends most requests to one version and a small share to another, so a release can be checked before it takes the full load. In a product it appears on release and rollout screens, in routing rule lists and beside the control that shifts the share between versions. Teams also search for this as weighted routing.",
+  "useCases": [
+    "The rollout panel where a new version starts on a small share of requests",
+    "A routing rule row that sets how traffic is divided between two versions",
+    "The step in a deploy pipeline that shifts the share after checks pass"
+  ],
+  "faqs": [
+    {
+      "q": "What does a traffic split icon mean in a deploy interface?",
+      "a": "It marks a release that sends most traffic to one version and a small share to another, so the new version can be checked before it takes the full load."
+    },
+    {
+      "q": "Where does a traffic split icon belong on a rollout screen?",
+      "a": "Beside the control that sets the share between versions, on the routing rule that defines the split, or on the pipeline step that shifts traffic once checks pass."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "compose-stack",
+  "sourceHash": "8f4e55d43817c200",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Compose stack icon for grouped services",
+  "description": "Compose stack icon: several containers defined and started together as one application, shown where grouped services are listed.",
+  "overview": "A compose stack is how a team describes several containers that are defined and started together as one application. In a product, the icon marks the grouped services as a single unit rather than a list of separate containers. It appears wherever someone reviews or operates that group, from a services file to a running deployment.",
+  "useCases": [
+    "The services list of a deployment dashboard, grouping containers started together",
+    "A compose file editor, marking the block that defines several services",
+    "The stack detail panel showing each container in one application"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Compose stack icon mean?",
+      "a": "It stands for several containers defined and started together as one application, so the icon marks a group of services rather than a single container."
+    },
+    {
+      "q": "When should I use the Compose stack icon instead of a single container icon?",
+      "a": "Use it wherever the interface refers to containers started together as one application, such as a services file or a stack detail view, and keep single container icons for individual containers."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "rerank-window",
+  "sourceHash": "8d90c1586235a1b8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rerank window icon for search result rescoring",
+  "description": "The Rerank window icon stands for rescoring just the top results. It marks retrieval settings and result lists in a search pipeline.",
+  "overview": "A rerank window is the slice of top results a search pipeline sends back through a scoring model before showing them. Builders set that depth to balance result quality against the cost of rescoring. The concept shows up in retrieval settings, pipeline diagrams and result lists where candidates to rerank are chosen.",
+  "useCases": [
+    "The rerank depth field in a retrieval pipeline settings panel",
+    "A pipeline diagram node between the first search pass and the final result list",
+    "The candidate count label on a search results page showing how many hits were rescored"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rerank window control in a search pipeline?",
+      "a": "It sets how many of the top results from the first search pass are sent to the reranking model, so only those candidates are scored again before the final list is returned."
+    },
+    {
+      "q": "How is rerank top k different from the number of results shown?",
+      "a": "Rerank top k is the count of candidates rescored, which can be larger than the number of results displayed, since the rescored set is trimmed before it reaches the page."
+    }
+  ]
+}

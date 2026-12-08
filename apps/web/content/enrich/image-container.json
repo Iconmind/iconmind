@@ -1,0 +1,24 @@
+{
+  "slug": "image-container",
+  "sourceHash": "3630a31f6fd361aa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image container icon for media placeholders",
+  "description": "The image container icon stands for the frame a picture arrives in, used wherever a media slot waits for content in a layout.",
+  "overview": "An image container is the frame a picture arrives in, and the icon marks that frame in a layout before or after content loads. Product teams use it to show where a media box sits on a page, so a designer or developer can see the slot and its bounds while building the screen.",
+  "useCases": [
+    "The media box on a page template where a picture will load later",
+    "A placeholder frame in a layout editor before an image is chosen",
+    "The image field in a content entry form that has no file yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the image container icon mean?",
+      "a": "It stands for the frame a picture arrives in, a media placeholder. Use it wherever a layout needs to show the slot an image will occupy."
+    },
+    {
+      "q": "When should I use an image container icon instead of a picture?",
+      "a": "Use it while the slot is empty or the media has not loaded, so the frame and its bounds stay visible. Once a picture is in place, the image itself takes the slot."
+    }
+  ]
+}

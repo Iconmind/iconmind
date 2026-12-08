@@ -1,0 +1,24 @@
+{
+  "slug": "subject-claim",
+  "sourceHash": "4bb4fcafb3e9c91f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Subject claim icon for token identity fields",
+  "description": "The subject claim icon marks the field that names who a token is about, shown in token inspectors and auth settings.",
+  "overview": "The subject claim is the part of a token that says which user the token is about, usually carried as the sub value. In a product it appears wherever tokens are configured, decoded or reviewed, so support and security work can confirm who a session belongs to. Teams often search for it as the user id claim when reading a decoded token.",
+  "useCases": [
+    "The claims table in a token decoder, next to the sub value",
+    "The claim mapping fields when configuring an identity provider",
+    "A session detail panel showing which user a token was issued for"
+  ],
+  "faqs": [
+    {
+      "q": "What does the subject claim identify in a token?",
+      "a": "It carries the id of the user the token is about, so a service reading the token knows which account the request belongs to. It is commonly written as sub."
+    },
+    {
+      "q": "Where should a subject claim icon appear in an auth interface?",
+      "a": "Next to any field or row that shows the sub value: claim mapping settings, decoded token views and session detail panels where the account behind a token is displayed."
+    }
+  ]
+}

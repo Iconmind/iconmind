@@ -1,0 +1,24 @@
+{
+  "slug": "factuality-test",
+  "sourceHash": "5f01022b483ea413",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Factuality test icon for model claim checks",
+  "description": "The factuality test icon stands for putting a model's claims to the test, seen in eval dashboards and review queues.",
+  "overview": "Factuality testing is how a team checks whether a model's claims hold up, rather than only whether the answer reads well. In a product it appears in evaluation reports, review queues and safety dashboards, where someone marks a claim as supported or not. Searches for truthfulness and truthfulqa often land on the same concept.",
+  "useCases": [
+    "The results column of an evaluation report that scores model answers for supported claims",
+    "A review queue where a person marks each model claim as supported or unsupported",
+    "The safety dashboard tile that tracks factuality scores across model releases"
+  ],
+  "faqs": [
+    {
+      "q": "What does the factuality test icon mean?",
+      "a": "It stands for putting a model's claims to the test: checking whether what the model says holds up, which is the concern behind searches for truthfulness and truthfulqa."
+    },
+    {
+      "q": "Where should a factuality test icon appear in a product?",
+      "a": "Use it wherever claims are checked, such as evaluation reports, human review queues and safety dashboards that track factuality scores."
+    }
+  ]
+}

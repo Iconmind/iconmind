@@ -1,0 +1,24 @@
+{
+  "slug": "agent-persona",
+  "sourceHash": "dd9098e9f7bd5819",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent persona icon for agent character roles",
+  "description": "The agent persona icon marks the character and role an agent presents to the user, shown on profile and configuration screens.",
+  "overview": "An agent persona is the presented self a user meets: the character and role the agent takes on when it responds. For product teams, that means the persona is a setting to define and a profile to show, not just a label. It appears where an agent is configured, previewed or listed alongside other agents.",
+  "useCases": [
+    "The role field in an agent configuration panel, where the character is defined",
+    "A profile card on the agent directory, showing the presented self at a glance",
+    "The preview step before an agent is published to users"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent persona icon represent?",
+      "a": "It represents the character and role an agent presents to the user, the presented self that shapes how the agent comes across in a conversation."
+    },
+    {
+      "q": "Where should a persona icon appear in an agent product?",
+      "a": "Next to the role or character setting in configuration, on agent profile cards, and in previews where the presented self is shown before an agent goes live."
+    }
+  ]
+}

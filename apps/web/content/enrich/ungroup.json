@@ -1,0 +1,24 @@
+{
+  "slug": "ungroup",
+  "sourceHash": "3ba7144c3faeca53",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Ungroup icon for separating grouped objects",
+  "description": "On a design canvas, the ungroup icon marks the action that lets grouped objects become separate again so each can move on its own.",
+  "overview": "Grouping holds several objects together as one unit, and ungrouping reverses that so every object can be selected, moved and edited on its own again. In a product, the action usually sits next to group in the toolbar or context menu of a canvas, and it is the step people reach for when a group needs to be broken apart for individual edits.",
+  "useCases": [
+    "The arrange section of a design editor toolbar, beside the group action",
+    "Right-click context menu on a selected group in a diagramming canvas",
+    "Toolbar state shown after selecting a group that needs to be separated"
+  ],
+  "faqs": [
+    {
+      "q": "What does the ungroup icon mean?",
+      "a": "It marks the action that lets grouped objects be separate again, so each object can be selected and moved on its own instead of moving as one unit."
+    },
+    {
+      "q": "When should ungroup appear in an editor toolbar?",
+      "a": "It belongs where grouping is offered, such as a toolbar or context menu, and applies to the selected group so the objects inside can be edited individually."
+    }
+  ]
+}

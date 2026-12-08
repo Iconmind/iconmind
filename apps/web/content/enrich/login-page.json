@@ -1,0 +1,24 @@
+{
+  "slug": "login-page",
+  "sourceHash": "0a370212a29846a0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Login page icon for sign-in and auth screens",
+  "description": "The login page icon marks the screen where a returning user enters credentials. Place it on sign-in links and account menus.",
+  "overview": "A login page is the screen where a returning user types a username and password to open a session. Teams building an auth screen use this mark to label the route, the link that leads to it, or the step in a flow diagram. It also appears in design specs and handoff notes as shorthand for the sign-in view.",
+  "useCases": [
+    "The sign-in link in the header of a marketing site",
+    "A redirect notice shown when a session expires",
+    "The auth screen step in a sign-up flow diagram"
+  ],
+  "faqs": [
+    {
+      "q": "What does a login page icon mean in an interface?",
+      "a": "It labels the screen where a returning user enters credentials, such as a username and password, to open a session. Designers and developers use it to mark that route or step."
+    },
+    {
+      "q": "When should I use a login page icon instead of a generic account icon?",
+      "a": "Use it when the element leads to the credential entry screen itself, such as a sign-in link or a step in an auth flow. A generic account icon suits profile menus and settings."
+    }
+  ]
+}

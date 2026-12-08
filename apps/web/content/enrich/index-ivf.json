@@ -1,0 +1,24 @@
+{
+  "slug": "index-ivf",
+  "sourceHash": "d53ba4333e8c10b3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "IVF index icon for vector search clusters",
+  "description": "An IVF index icon marks the approximate search option, where a query checks the nearest clusters instead of every vector.",
+  "overview": "An IVF index groups vectors into clusters and answers a query by looking at the closest clusters rather than the whole collection. For anyone building a retrieval or search feature, it is the choice that keeps query latency down on large vector sets, at the cost of exact recall. It shows up where the index type is picked or described, such as a vector store configuration screen or a search pipeline diagram.",
+  "useCases": [
+    "The index type selector in a vector database connection form",
+    "A search pipeline diagram labelling the approximate retrieval step",
+    "The settings panel where a query probes a set number of clusters"
+  ],
+  "faqs": [
+    {
+      "q": "What does an IVF index do in vector search?",
+      "a": "It groups vectors into clusters and answers a query by checking the nearest clusters instead of every vector, so results are approximate and faster to return."
+    },
+    {
+      "q": "When should I pick an IVF index over an exact search?",
+      "a": "Pick it when the collection is large and query speed matters more than exact recall, since probing a few clusters skips most of the vectors."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "mapping",
+  "sourceHash": "d84928a2e7151b04",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mapping icon for one to one key translation",
+  "description": "Where two sets are matched item by item, the mapping icon marks the pairing step in a transform pipeline.",
+  "overview": "A mapping says how items in one set correspond to items in another: each key resolves to one value, and the translation runs both ways on paper before any code does. In a product it shows up wherever a developer defines those correspondences, such as pairing source columns to target fields, translating keys between systems, or checking that a set of pairs covers every entry.",
+  "useCases": [
+    "The field pairing step of a transform pipeline, where source columns are matched to target fields",
+    "A key translation table that maps incoming identifiers onto internal ones",
+    "The validation state that flags an entry with no counterpart in the other set"
+  ],
+  "faqs": [
+    {
+      "q": "What does a mapping icon mean in a data pipeline?",
+      "a": "It marks a step where each item in one set is matched to one item in another, such as source columns paired to target fields or incoming keys translated to internal ones."
+    },
+    {
+      "q": "When should I use the mapping icon instead of a transform icon?",
+      "a": "Use it when the task is defining which item corresponds to which, a one to one pairing between sets. A transform icon covers the change applied to the data itself."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "broadcast",
+  "sourceHash": "a9bb48574e8b7a95",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Broadcast icon for publish and fan-out",
+  "description": "Broadcast icon: send one message to every subscriber at once, used on compose screens and publish buttons.",
+  "overview": "Broadcast means one message goes out to every subscriber at once instead of to a single recipient. In a product it marks the control that publishes an announcement to the whole audience, so the action is distinct from a direct message. Teams building pubsub or fan-out features also use it to label the step that emits an event to all listeners.",
+  "useCases": [
+    "The publish button on a compose screen for a channel-wide announcement",
+    "A fan-out step in a pubsub pipeline diagram showing one event reaching all listeners",
+    "The notify all option in an admin panel before a release note goes out"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Broadcast icon mean?",
+      "a": "It stands for telling everyone at once: publishing a message to all subscribers in one go rather than sending it to a single recipient."
+    },
+    {
+      "q": "When should I use Broadcast instead of a direct message icon?",
+      "a": "Use it when the action reaches the whole audience, such as an announcement or a fan-out event. A direct message icon fits one-to-one sending."
+    }
+  ]
+}

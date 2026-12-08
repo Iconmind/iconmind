@@ -1,0 +1,24 @@
+{
+  "slug": "implicit-flow",
+  "sourceHash": "69efd60b7e591087",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Implicit flow icon for OAuth token grants",
+  "description": "The implicit flow icon marks the OAuth grant where the token comes back in the redirect, used in auth diagrams and flow pickers.",
+  "overview": "The implicit flow is the OAuth grant that returns an access token directly in the redirect fragment, skipping the authorization code exchange. Teams building or documenting auth still need a way to name it, especially when reading older integrations or marking a grant as legacy. The icon appears in flow diagrams, grant selectors and documentation that compares how tokens are issued.",
+  "useCases": [
+    "The grant type selector on an OAuth client configuration screen",
+    "A sequence diagram showing the token returned in the redirect fragment",
+    "A legacy flow warning banner in an auth migration guide"
+  ],
+  "faqs": [
+    {
+      "q": "What does the implicit flow icon represent?",
+      "a": "It represents the implicit grant, an OAuth flow where the access token is returned in the redirect fragment instead of being exchanged for a code."
+    },
+    {
+      "q": "Where would I use the implicit flow icon in an interface?",
+      "a": "In auth flow diagrams, grant type pickers and documentation that marks the implicit grant as a legacy option."
+    }
+  ]
+}

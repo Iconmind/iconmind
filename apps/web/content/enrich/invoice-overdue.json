@@ -1,0 +1,24 @@
+{
+  "slug": "invoice-overdue",
+  "sourceHash": "dc9de02ed6924c2d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Invoice overdue icon for late payment notices",
+  "description": "The invoice overdue icon marks a bill whose payment window has closed, shown on billing lists and account statements.",
+  "overview": "An invoice overdue icon marks a bill that was sent but whose payment window has closed. In a finance or accounting product it appears wherever a user tracks receivables and needs to spot accounts that have passed their due date. Teams also search for it as a late payment marker when building reminder flows.",
+  "useCases": [
+    "The receivables list row for a customer whose payment window has closed",
+    "A reminder email template sent when a bill passes its due date",
+    "The account statement line showing an unpaid invoice past its due date"
+  ],
+  "faqs": [
+    {
+      "q": "What does the invoice overdue icon mean?",
+      "a": "It represents a bill that was sent out and whose payment time has run out, the envelope with an hourglass on its note."
+    },
+    {
+      "q": "When should I use the invoice overdue icon instead of a plain invoice icon?",
+      "a": "Use it when the due date has passed and the bill is still unpaid, so the state reads as late rather than simply issued."
+    }
+  ]
+}

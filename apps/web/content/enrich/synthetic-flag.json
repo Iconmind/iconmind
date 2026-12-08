@@ -1,0 +1,24 @@
+{
+  "slug": "synthetic-flag",
+  "sourceHash": "7d2deb52fb86ba4e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Synthetic flag icon for generated data rows",
+  "description": "The synthetic flag icon labels rows a process created instead of collected, shown beside records in a data table or export preview.",
+  "overview": "A synthetic flag tells anyone reading a dataset that a row was generated rather than captured from a real source. Product teams use it in data quality work, where test fixtures, seeded demo records and anonymised samples sit alongside live data and need to be told apart. The marker usually appears as a small badge on the row itself, in a table column, or in an export preview before data leaves the system.",
+  "useCases": [
+    "A generated marker column in a test data table, shown beside each seeded record",
+    "The row detail panel of a data quality review, flagging records a script created",
+    "An export preview screen where sample rows are marked before the file is shared"
+  ],
+  "faqs": [
+    {
+      "q": "What does a synthetic flag mean on a data row?",
+      "a": "It marks a row that was generated rather than collected from a real source, so reviewers know the record is made up and should not be treated as live data."
+    },
+    {
+      "q": "Where should the generated marker appear in an interface?",
+      "a": "Put it where the row is read: a column in the data table, a badge in the row detail panel, or a note in the export preview before the file is shared."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "dataset",
+  "sourceHash": "9dd6d7cd769a243e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dataset icon for training data and samples",
+  "description": "The dataset icon stands for the examples and records a model learns from, shown on screens where training data is selected.",
+  "overview": "For a team building a model, a dataset is the body of examples, rows or documents that training and evaluation run on, so its size and contents shape what the model can learn. Products surface it wherever data is chosen, uploaded or reviewed before a training run, and the same label often covers a corpus of documents as well as a table of records.",
+  "useCases": [
+    "The data selection step of a model training setup, where a dataset is chosen before a run",
+    "A corpus browser listing the documents gathered for evaluation",
+    "The summary panel that reports how many samples a training run used"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dataset icon mean in a training interface?",
+      "a": "It marks the collection of examples, rows or documents that a model is trained and evaluated on, so it labels the data a run depends on rather than the model itself."
+    },
+    {
+      "q": "Is a dataset the same as a corpus?",
+      "a": "The terms overlap: a corpus usually means a body of documents, while a dataset can also be a table of rows or a set of samples. The icon covers both uses."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "anycast",
+  "sourceHash": "bf298bfe8be1d3d8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Anycast icon for nearest location routing",
+  "description": "One address answered by the nearest location is what the Anycast icon marks on network diagrams and routing maps.",
+  "overview": "Anycast means a single address is answered by whichever location is nearest to the client. For someone building a product, it is a way to describe how traffic reaches a close site without the user choosing one. It shows up in network diagrams, routing maps and documentation about how a service is reached.",
+  "useCases": [
+    "The routing map in a cloud network console that shows one address served from many sites",
+    "A DNS or traffic routing settings screen where a shared address is assigned across regions",
+    "Architecture documentation explaining how a request reaches the nearest point of presence"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Anycast icon mean in a network diagram?",
+      "a": "It marks an address that is answered by whichever location is nearest to the client, rather than by one fixed server."
+    },
+    {
+      "q": "When should I use the Anycast icon instead of a single server symbol?",
+      "a": "Use it when one address is served from many sites and the nearest one answers, which is the idea behind one IP many sites."
+    }
+  ]
+}

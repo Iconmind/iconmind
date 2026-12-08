@@ -1,0 +1,24 @@
+{
+  "slug": "subagent",
+  "sourceHash": "7b8ea9b676659df8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Subagent icon for a spawned child agent",
+  "description": "Use the subagent icon where a task is handed to a child agent. It fits agent trees, delegation panels and nested task lists.",
+  "overview": "A subagent is an agent spawned to work for another agent on a piece of the task, so the parent can hand off work and keep track of it. In a product, the concept shows up wherever that relationship is drawn: agent trees, delegation panels and nested task lists. People also search for it as a child agent or worker agent, and the icon gives that relationship a single mark.",
+  "useCases": [
+    "The child row of an agent tree showing which agent was spawned by which parent",
+    "A delegation panel where a parent agent hands one piece of the task to a worker agent",
+    "Nested task lists that group subtasks under the agent that spawned them"
+  ],
+  "faqs": [
+    {
+      "q": "What does the subagent icon mean?",
+      "a": "It stands for an agent spawned to work for another agent on a piece of the task. The parent agent delegates that part, and the subagent carries it out."
+    },
+    {
+      "q": "Where should a subagent icon appear in an interface?",
+      "a": "Anywhere the parent and child relationship is shown: agent trees, delegation panels and nested task lists. It marks the spawned agent rather than the parent that started it."
+    }
+  ]
+}

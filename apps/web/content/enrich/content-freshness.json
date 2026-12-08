@@ -1,0 +1,24 @@
+{
+  "slug": "content-freshness",
+  "sourceHash": "e5c9f7ec3e2e7bf0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Content freshness icon for reindex status",
+  "description": "The content freshness icon marks knowledge that is still current and updated, shown beside retrieved passages and index status.",
+  "overview": "Content freshness tells you whether the knowledge behind a result is still true and current, or has gone stale since it was last crawled. In a retrieval or search product it appears next to retrieved passages, source lists and index status views, so people can judge a result before trusting it. It also gives teams a way to flag entries that need reindexing.",
+  "useCases": [
+    "A freshness badge beside each retrieved passage in a search results panel",
+    "An index status column showing which documents are current and which are stale",
+    "A reindex prompt on a knowledge base entry that has not been updated"
+  ],
+  "faqs": [
+    {
+      "q": "What does content freshness mean for retrieved knowledge?",
+      "a": "It indicates whether the knowledge behind a result is still true and current, or has gone stale since it was last crawled. Use it to show the state of a passage or source before someone relies on it."
+    },
+    {
+      "q": "When should a stale knowledge indicator appear?",
+      "a": "Show it on entries that have not been updated or reindexed recently, in source lists and index status views. It helps teams find content that needs a refresh before it is served again."
+    }
+  ]
+}

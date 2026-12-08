@@ -1,0 +1,24 @@
+{
+  "slug": "agent-executor",
+  "sourceHash": "5072b264024d28a0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Executor agent icon for run and orchestration",
+  "description": "The executor agent icon marks the agent that runs the step in front of it, used in orchestration views and run logs.",
+  "overview": "In a multi-agent setup, the executor agent is the one that carries out the step in front of it rather than planning the work. Product teams use it to label the running party in orchestration views, run histories and step detail panels, so it is clear which agent acted. People also search for it as an execution agent.",
+  "useCases": [
+    "The agent column of a run history table, marking which agent carried out each step",
+    "A step detail panel that names the executor agent responsible for the current run",
+    "Orchestration graph nodes that show the agent running the plan at that point"
+  ],
+  "faqs": [
+    {
+      "q": "What does the executor agent icon mean?",
+      "a": "It stands for the agent that runs the step in front of it. The ring with a bar and a chevron marks the party doing the work, as opposed to the one planning it."
+    },
+    {
+      "q": "Where should an executor agent icon appear in a product?",
+      "a": "Use it wherever a step is tied to the agent that ran it: run histories, step detail panels and orchestration views. It helps readers tell the acting agent from the rest of the flow."
+    }
+  ]
+}

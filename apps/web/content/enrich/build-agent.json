@@ -1,0 +1,24 @@
+{
+  "slug": "build-agent",
+  "sourceHash": "518ac4184c568b74",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Build agent icon for CI build runners",
+  "description": "A build agent icon marks the machine or runner that executes your CI jobs, shown on pipeline settings and runner lists.",
+  "overview": "A build agent is the machine that carries out the jobs your pipeline hands it: it checks out the code, runs the steps and reports the result back. In a product it appears wherever people manage where builds run, such as runner configuration, job queues and the status of each machine. Teams that host their own hardware often call it a self-hosted runner, and the same icon covers that case.",
+  "useCases": [
+    "The runner list in a CI settings page, showing which build agents are online",
+    "A job detail panel naming the build agent that executed the run",
+    "The empty state for a project with no build agent configured yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does a build agent icon represent in a CI pipeline?",
+      "a": "It represents the machine or runner that executes build jobs. The pipeline defines the steps, and the agent is the environment where those steps actually run and report back."
+    },
+    {
+      "q": "Is a build agent the same as a self-hosted runner?",
+      "a": "Yes, the terms overlap. A self-hosted runner is a build agent that a team runs on its own hardware rather than on hosted infrastructure, so the same icon fits both."
+    }
+  ]
+}

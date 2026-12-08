@@ -1,0 +1,24 @@
+{
+  "slug": "document-audio",
+  "sourceHash": "a439ac05069f94c0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document audio icon for a saved recording file",
+  "description": "Saved recordings and tracks carry the document audio icon in file lists, so people can tell sound files apart from other documents.",
+  "overview": "A document audio icon gives a saved sound file a visual marker in a product, so a recording or track reads as audio before anyone opens it. It turns up wherever files are listed, attached or uploaded, and it helps people pick the right entry when a folder holds mixed formats. Developers also search for it as file-audio when they need a type marker for sound assets.",
+  "useCases": [
+    "The file type column of a recordings library, next to each saved track",
+    "An attachment picker where a user chooses an audio file to send",
+    "The empty state of a folder that holds only sound files"
+  ],
+  "faqs": [
+    {
+      "q": "What does the document audio icon mean?",
+      "a": "It represents an audio file saved to disk: a recording, a track or a sound clip stored as a document, rather than a player control or a microphone."
+    },
+    {
+      "q": "When should I use the document audio icon instead of a play button?",
+      "a": "Use it to label the file itself in lists, pickers and upload fields. A play button belongs on the control that starts playback, not on the entry that names the file."
+    }
+  ]
+}

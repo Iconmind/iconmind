@@ -1,0 +1,24 @@
+{
+  "slug": "coordinates",
+  "sourceHash": "a257ff637654f306",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Coordinates icon for exact position",
+  "description": "A coordinates icon marks a lat-long pair or grid reference on a map, used where a screen has to show an exact position.",
+  "overview": "Coordinates give a product a way to name one exact position rather than a vague area, so a saved place, a delivery point or a survey marker can be found again. In an interface they turn up wherever a map readout, a location field or a grid reference has to be shown or copied. People often search for it as lat-long, which is the same idea in the form most maps use.",
+  "useCases": [
+    "The lat-long readout under a pin on a map view",
+    "A grid reference field in a location entry form",
+    "The exact position row on a saved place detail panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does a coordinates icon mean?",
+      "a": "It stands for an exact position given as a pair of numbers, such as a lat-long pair or a grid reference, rather than a general area on a map."
+    },
+    {
+      "q": "When should I use the coordinates icon instead of a map pin?",
+      "a": "Use it where the numbers themselves matter, such as a readout, a copyable field or a grid reference, and keep the pin for marking a place on the map."
+    }
+  ]
+}

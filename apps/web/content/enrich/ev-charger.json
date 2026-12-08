@@ -1,0 +1,24 @@
+{
+  "slug": "ev-charger",
+  "sourceHash": "48aa48f93ae3905f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "EV charger icon for charging stations",
+  "description": "The EV charger icon marks an electric vehicle charging point on maps and in station lists, so drivers can find a place to plug in.",
+  "overview": "For anyone building a product for electric vehicle drivers, the EV charger icon is the standard way to mark a place where a car can plug in and charge. It appears on maps, in station lists and in route planners, and it also labels the charging status of a vehicle in an app. Some teams list it under charging-point or charge station in their own navigation.",
+  "useCases": [
+    "Map pins marking each charging point along a planned route",
+    "The charging status card in an electric vehicle companion app",
+    "A filter control for stations that fit the car's plug type"
+  ],
+  "faqs": [
+    {
+      "q": "What does the EV charger icon mean?",
+      "a": "It stands for an electric vehicle charging point: a post with a cable where a car plugs in to charge. Products use it to mark charging locations and charging status."
+    },
+    {
+      "q": "Where should a charging point icon appear in an app?",
+      "a": "Common places are map pins for charging locations, station lists and route planners, plus the status area that shows a vehicle is plugged in and charging."
+    }
+  ]
+}

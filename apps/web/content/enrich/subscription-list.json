@@ -1,0 +1,24 @@
+{
+  "slug": "subscription-list",
+  "sourceHash": "dfa146848ba88857",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Subscription list icon for recurring charges",
+  "description": "A subscription list icon marks the screen where a customer reviews recurring charges and the payment card behind them.",
+  "overview": "For a product team, a subscription list is the record of every charge that repeats each month against a customer's payment card. It gives support and billing screens a single symbol for recurring charges, so a customer can see what is being billed and when. People often reach it by searching for my subscriptions.",
+  "useCases": [
+    "The billing settings page where a customer reviews every recurring charge on their card",
+    "A row in the account menu that opens the list of active subscriptions",
+    "The empty state shown when a customer has no recurring charges yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the subscription list icon represent?",
+      "a": "It shows a payment card with a list under the band, standing for everything charged every month, so it fits screens about subscriptions and recurring charges."
+    },
+    {
+      "q": "Where should a subscription list icon appear in an app?",
+      "a": "Use it on billing settings, in the account menu entry that opens the subscription list, and in the empty state for a customer with no recurring charges."
+    }
+  ]
+}

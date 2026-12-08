@@ -1,0 +1,24 @@
+{
+  "slug": "frame-interpolate",
+  "sourceHash": "7c16aec8bd1a2dae",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Frame interpolation icon for in-between frames",
+  "description": "Video tools use the frame interpolation icon to label the step that generates in-between frames from existing footage.",
+  "overview": "Frame interpolation means generating new frames that sit between the real ones, so footage recorded at a lower rate can play back more smoothly. In a product it usually appears as a toggle or a processing step in video editing, playback and export screens, where someone chooses to raise the frame rate of a clip. Teams building video tools also use it to mark the stage that produces in-between frames before rendering.",
+  "useCases": [
+    "The frame rate setting on a video export panel, next to the option to generate in-between frames",
+    "A clip settings drawer where motion interpolation is switched on or off",
+    "The processing queue entry shown while in-between frames are rendered"
+  ],
+  "faqs": [
+    {
+      "q": "What does frame interpolation mean in video?",
+      "a": "It means creating new frames that sit between the real ones, so a clip recorded at a lower frame rate can play back more smoothly. The icon marks that step or setting."
+    },
+    {
+      "q": "When would a video tool show this icon?",
+      "a": "Wherever a clip's frame rate is raised by generating in-between frames: export settings, clip properties and the queue that shows the render in progress."
+    }
+  ]
+}

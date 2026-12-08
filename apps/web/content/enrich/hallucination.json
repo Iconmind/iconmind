@@ -1,0 +1,24 @@
+{
+  "slug": "hallucination",
+  "sourceHash": "2e59cf9a94dc4f8d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hallucination icon for ungrounded AI answers",
+  "description": "A hallucination icon flags an invented answer stated with confidence, used where AI output is checked against sources.",
+  "overview": "For teams building AI features, a hallucination is an answer delivered with confidence that is true of nothing, invented rather than drawn from a source. Marking it in the interface helps reviewers and end users tell a grounded response from a confabulation before they act on it. It shows up in chat transcripts, evaluation tools and content review queues.",
+  "useCases": [
+    "A warning badge beside an AI chat answer that cites no source",
+    "The flag column in a review queue where staff mark ungrounded responses",
+    "An evaluation report row counting answers that were invented rather than retrieved"
+  ],
+  "faqs": [
+    {
+      "q": "What does a hallucination mean in AI output?",
+      "a": "It is an answer said with confidence that is true of nothing, invented rather than grounded in a source. The icon marks that state so people can spot it before trusting the response."
+    },
+    {
+      "q": "When should the hallucination icon be shown?",
+      "a": "Show it wherever an answer is flagged as made up or ungrounded, such as beside a chat response, in a review queue or in an evaluation report, so the false claim is visible at a glance."
+    }
+  ]
+}

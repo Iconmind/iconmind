@@ -1,0 +1,24 @@
+{
+  "slug": "barrel-file",
+  "sourceHash": "4c0da1e3615081c1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Barrel file icon for index re-export setup",
+  "description": "The barrel file icon shows several imports feeding into one file. It marks the index re-export point in a module tree.",
+  "overview": "A barrel file collects the modules of a folder and re-exports them from one index, so other code can import from a single path. In a product, it shows up in module structure diagrams, import path documentation and code review notes about export changes.",
+  "useCases": [
+    "The index re-export node in a module dependency diagram",
+    "Import path documentation showing a single entry point for a folder",
+    "Code review comment about adding an export to the barrel file"
+  ],
+  "faqs": [
+    {
+      "q": "What does a barrel file do?",
+      "a": "It re-exports the modules of a folder from one index file, so other code can import from a single path instead of reaching into each file."
+    },
+    {
+      "q": "Is a barrel file the same as an index re-export?",
+      "a": "Yes. People search for both terms for the same pattern: an index file that gathers several imports and exports them again as one entry point."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "document-down",
+  "sourceHash": "7c4303e488ed2927",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document down icon for file downloads",
+  "description": "The document down icon marks the action that fetches a file to the user's disk, and it appears on download buttons and file rows.",
+  "overview": "Document down covers the moment a file leaves the product and lands on the user's disk. It belongs on the control that starts that transfer, and on the state that reports it is done. People also search for it as a download file symbol, so keep the meaning plain wherever it appears.",
+  "useCases": [
+    "The download button on a shared file preview page",
+    "A row action in a file list that fetches the document to disk",
+    "The completed state shown after a report finishes saving"
+  ],
+  "faqs": [
+    {
+      "q": "What does the document down icon mean?",
+      "a": "It shows a document with an arrow pointing down on it, and it stands for downloading or fetching a file to disk. Use it where the user starts or confirms that transfer."
+    },
+    {
+      "q": "When should I use document down instead of a plain arrow?",
+      "a": "Use document down when the thing being fetched is a file, so the document shape carries the meaning. A plain arrow leaves the object unclear on a file row or preview screen."
+    }
+  ]
+}

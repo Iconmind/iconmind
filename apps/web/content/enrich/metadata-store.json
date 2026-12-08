@@ -1,0 +1,24 @@
+{
+  "slug": "metadata-store",
+  "sourceHash": "684b05d0e23e47ff",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Metadata store icon for schema and registry",
+  "description": "Schema and registry details live in a metadata store icon. Use it on catalog screens where teams check what is known about a dataset.",
+  "overview": "A metadata store holds what is known about the data itself: its schema, registry entries, annotations and properties. For a team building a data product, it is the place where a dataset's definition is recorded and looked up rather than the data rows. It shows up in catalog browsing, schema views and anywhere a table or field carries annotations.",
+  "useCases": [
+    "The schema tab of a data catalog entry showing fields and their types",
+    "A registry list where each dataset links to its recorded properties",
+    "The annotations panel on a table view in a data engineering workspace"
+  ],
+  "faqs": [
+    {
+      "q": "What does a metadata store icon represent?",
+      "a": "It represents the record of what is known about the data, covering its schema, registry entries, annotations and properties, as opposed to the data itself."
+    },
+    {
+      "q": "Where should a metadata store icon appear in a data catalog?",
+      "a": "Place it on catalog entries, schema tabs and registry lists, so people can tell where the definition and annotations for a dataset are kept."
+    }
+  ]
+}

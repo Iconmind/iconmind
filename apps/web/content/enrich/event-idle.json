@@ -1,0 +1,24 @@
+{
+  "slug": "event-idle",
+  "sourceHash": "048356b6f36b423f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event idle icon for quiet automation triggers",
+  "description": "An event idle icon shows a trigger that has not fired in a while, used where automation conditions are listed.",
+  "overview": "Event idle covers the state of a trigger that has not fired in a while. For anyone building automation, that state matters as much as an active one: it tells a user the condition is still configured but nothing has come through. Expect it in condition lists, trigger status rows and monitoring views where quiet events are tracked.",
+  "useCases": [
+    "The trigger status row of an automation dashboard showing a condition with no recent events",
+    "A condition list in a workflow builder where one event has gone quiet",
+    "The monitoring panel of a scheduled job that has not fired recently"
+  ],
+  "faqs": [
+    {
+      "q": "What does the event idle icon mean?",
+      "a": "It represents an event card with a Z under its bolt: a trigger that has not fired in a while. Use it to mark a condition that is configured but quiet, rather than one that is active."
+    },
+    {
+      "q": "When should I show the event idle state instead of an active trigger?",
+      "a": "Show it when a trigger has not fired recently but is still set up. It keeps quiet events visible in condition lists and status rows, so users can tell a dormant trigger from one that is firing."
+    }
+  ]
+}

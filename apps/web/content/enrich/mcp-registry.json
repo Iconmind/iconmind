@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-registry",
+  "sourceHash": "014f5fb60001c258",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP registry icon for server discovery",
+  "description": "Browsing for a server starts at the MCP registry icon, the marker for a directory of listed servers in a developer tool.",
+  "overview": "A registry is the place a product sends people when they need to find a server rather than configure one they already know. For anyone building a developer tool, the concept covers the listing, the index and the browse view that sit behind a search box. It shows up wherever servers are catalogued and opened from a directory.",
+  "useCases": [
+    "The browse tab of a server directory inside a developer tool",
+    "An empty search result pointing people to the full catalogue of servers",
+    "The index page listing every server available to install"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP registry icon represent?",
+      "a": "It represents a registry: the directory where servers are listed and discovered. Use it for catalogue, index and discovery screens rather than for a single server's settings."
+    },
+    {
+      "q": "When should I use a registry icon instead of a search icon?",
+      "a": "Use the registry icon when the screen is the directory itself, where servers are listed and browsed. A search icon fits the field that queries it, not the catalogue behind it."
+    }
+  ]
+}

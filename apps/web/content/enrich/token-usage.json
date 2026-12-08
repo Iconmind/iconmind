@@ -1,0 +1,24 @@
+{
+  "slug": "token-usage",
+  "sourceHash": "2f31f93db4c50603",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Token usage icon for quota and spend",
+  "description": "Token usage icon stands for how many tokens have been spent. It marks the meter and consumption count on a billing or quota screen.",
+  "overview": "Token usage covers the question of how much of an allowance has been spent so far. In a product it appears wherever a team tracks consumption, such as a usage dashboard or a billing summary, and it gives the meter a fixed marker next to the running count. People also search for it as quota used, which is the same idea: a figure that moves as work is done.",
+  "useCases": [
+    "The usage summary panel of an account settings page, next to the tokens spent this month",
+    "A billing screen line item that counts tokens consumed per project",
+    "The quota used meter on a workspace dashboard, shown before the limit is reached"
+  ],
+  "faqs": [
+    {
+      "q": "What does the token usage icon mean?",
+      "a": "It stands for how many tokens have been spent. It marks the meter and the consumption count, so it fits billing summaries, quota screens and usage dashboards."
+    },
+    {
+      "q": "Where should a token usage icon go in an interface?",
+      "a": "Place it next to the running count of tokens spent, on a usage dashboard, a billing summary or a quota meter, so the figure reads as consumption rather than a plain number."
+    }
+  ]
+}

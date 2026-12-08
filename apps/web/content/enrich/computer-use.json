@@ -1,0 +1,24 @@
+{
+  "slug": "computer-use",
+  "sourceHash": "056459316f7863d4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Computer use icon for screen control agents",
+  "description": "The computer use icon marks an agent that clicks and types on the screen like a person, shown where screen control is enabled.",
+  "overview": "Computer use covers the case where an agent operates a graphical interface directly: it moves the pointer, clicks controls and types into fields the way a person would. For a product team this is the point where an agent stops returning text and starts acting on the desktop or a browser window. It shows up in tool-use settings, run logs and permission prompts that record what the agent did on screen.",
+  "useCases": [
+    "The permission prompt that grants an agent screen control for the first time",
+    "A run log entry recording each click and keystroke an agent made",
+    "The tool-use settings panel where desktop operation is switched on"
+  ],
+  "faqs": [
+    {
+      "q": "What does the computer use icon mean?",
+      "a": "It stands for an agent driving the screen itself, clicking and typing like a person rather than only returning text. The tags screen, control and click describe that action."
+    },
+    {
+      "q": "Where does a screen control icon belong in an interface?",
+      "a": "In places that record or grant agent control of a graphical interface: tool-use settings, permission prompts and run logs that list the clicks and keystrokes an agent performed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "script",
+  "sourceHash": "044ee4c4ca8efa4f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Script icon for saved commands and batch files",
+  "description": "Commands saved to a file so they can run again later: the script icon marks runnable files in a project tree or a terminal panel.",
+  "overview": "A script is a file of commands kept so they can run again later, which makes it a unit of repeatable work in a project rather than a one-off line typed at a prompt. In a product it shows up wherever files are listed or run: a project tree, a terminal panel, or a task list that points at a saved command file. People also search for it as a shell script, and the same drawing covers batch files on other platforms.",
+  "useCases": [
+    "The file row for a saved shell script in a project explorer",
+    "A run configuration that points at a batch file in a build tool",
+    "The terminal panel entry for a saved commands file before it runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does a script icon mean in a file tree?",
+      "a": "It marks a file that holds commands saved so they can run again later, which tells you the file is meant to be executed rather than read as ordinary content."
+    },
+    {
+      "q": "Does the script icon only stand for shell scripts?",
+      "a": "No. It covers any file of saved commands, including batch files, so the same icon can label a shell script or a batch file in a project tree or terminal."
+    }
+  ]
+}

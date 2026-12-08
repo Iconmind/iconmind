@@ -1,0 +1,24 @@
+{
+  "slug": "gpu",
+  "sourceHash": "75032daefee4752a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "GPU icon for accelerator and VRAM capacity",
+  "description": "A GPU icon marks the graphics card or accelerator that runs heavy matrix maths, shown in compute pickers and resource panels.",
+  "overview": "For anyone building a product, a GPU is the compute resource that does the heavy matrix maths behind AI work, so the icon usually stands for a capacity or a choice rather than a setting. It shows up wherever people pick hardware, watch usage or confirm what a job will run on, and it often sits beside VRAM figures and training status.",
+  "useCases": [
+    "The accelerator dropdown in a model training job setup form",
+    "A resource panel listing GPU capacity and VRAM per instance",
+    "The hardware column of a running jobs table"
+  ],
+  "faqs": [
+    {
+      "q": "What does the GPU icon represent in a compute interface?",
+      "a": "It stands for the graphics card or accelerator where the heavy matrix maths of AI runs, so it marks a hardware resource or a choice of hardware rather than a software setting."
+    },
+    {
+      "q": "When should I use the GPU icon instead of a general compute icon?",
+      "a": "Use it when the screen is about the accelerator itself, such as picking a card, checking VRAM or reading training load, and keep general compute icons for broader instance or server choices."
+    }
+  ]
+}

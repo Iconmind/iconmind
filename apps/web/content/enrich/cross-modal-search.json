@@ -1,0 +1,24 @@
+{
+  "slug": "cross-modal-search",
+  "sourceHash": "e4e19c02abc7114d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cross-modal search icon for clip search",
+  "description": "A cross-modal search icon signals one query that reaches text, images and audio, placed on search bars and retrieval panels.",
+  "overview": "Cross-modal search covers the case where a query in one form, such as typed text, returns results in another, such as images or audio. For a team building a product, it means one search entry point that reaches every media type a user has stored. It appears on search bars, retrieval settings and result panels in tools that index mixed content, including clip search over an image library.",
+  "useCases": [
+    "The main search bar of a media library that accepts a typed phrase and returns matching images",
+    "A retrieval settings panel where a team chooses which media types a query should reach",
+    "The empty state of a search screen explaining that text, images and audio can all be queried"
+  ],
+  "faqs": [
+    {
+      "q": "What does cross-modal search mean?",
+      "a": "It means searching across media types: a text query can return images or audio, and an image can return related text. The icon marks the control that runs that kind of retrieval."
+    },
+    {
+      "q": "Where should a cross-modal search icon sit in an interface?",
+      "a": "Put it on the search bar or button that runs the query, and on any panel where a user picks which media types to search, so the icon reads as one entry point across content types."
+    }
+  ]
+}

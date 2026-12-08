@@ -1,0 +1,24 @@
+{
+  "slug": "schema-evolve",
+  "sourceHash": "f7a2c754b07b1699",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Schema evolution icon for safe migrations",
+  "description": "A schema evolution icon marks the migration step where a table adds a column while everything that reads it stays compatible.",
+  "overview": "Schema evolution covers the work of changing a table's shape, here adding a column, while the queries and jobs already reading it keep running. It appears in migration tooling, pipeline configuration and release notes that describe a backwards compatible change. Teams also search for this under add column or migration when they need a visual marker for that step.",
+  "useCases": [
+    "The migration step in a data pipeline configuration that adds a column to a table",
+    "A release note entry describing a backwards compatible schema change",
+    "The column list in a table editor, marking a field added by migration"
+  ],
+  "faqs": [
+    {
+      "q": "What does the schema evolution icon mean?",
+      "a": "It represents a table gaining a column while the code that reads it keeps working, so the change is backwards compatible and needs no coordinated update from consumers."
+    },
+    {
+      "q": "When would I use a schema evolution icon instead of a migration icon?",
+      "a": "Use it when the change is specifically an added column that stays compatible with existing readers. A general migration icon suits moves, renames or other structural changes."
+    }
+  ]
+}

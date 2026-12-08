@@ -1,0 +1,24 @@
+{
+  "slug": "agent-pool",
+  "sourceHash": "cb5b914ac1b4fb95",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent pool icon for worker capacity",
+  "description": "Agent pool icon marks spare workers waiting to be assigned, used where a team checks capacity before dispatching tasks.",
+  "overview": "An agent pool is the reserve of ready workers a system keeps so incoming work can be handed out without waiting for a new agent to start. In a product it appears wherever someone checks how much spare capacity is left, assigns tasks to available agents, or watches the pool drain and refill during a busy period.",
+  "useCases": [
+    "The capacity panel of a dispatch dashboard, showing how many agents are ready to take work",
+    "A queue settings screen where the minimum number of warm agents is set",
+    "The idle state of a task router, listing workers waiting for an assignment"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent pool mean in a multi-agent system?",
+      "a": "It is the set of agents kept ready so work can be handed to them at once, rather than starting a new agent for every task. The pool is the spare capacity a system holds in reserve."
+    },
+    {
+      "q": "When should the agent pool icon appear in an interface?",
+      "a": "Use it wherever the number of ready workers matters: a capacity panel, a dispatch control that assigns tasks, or a queue screen where the minimum number of warm agents is set."
+    }
+  ]
+}

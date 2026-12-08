@@ -1,0 +1,24 @@
+{
+  "slug": "label-review",
+  "sourceHash": "44f438fdfb8ae1d6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Label review icon for annotation QA checks",
+  "description": "The Label review icon marks a second look at the name a row was given, used where tags are checked before they reach a dataset.",
+  "overview": "Label review covers the step where someone looks twice at the name a row was given before it counts. In a data product it appears beside tags waiting for a second reader, on queues of annotations to confirm, and in the state that shows a label was checked. Teams use it to separate tags nobody has reviewed from those that passed annotation QA.",
+  "useCases": [
+    "The review column of a tagging queue, marking rows that still need a second reader",
+    "A confirmation button on the panel where an annotator checks the name given to a row",
+    "The checked state shown on a tag after annotation QA has signed it off"
+  ],
+  "faqs": [
+    {
+      "q": "What does the label review icon mean?",
+      "a": "It stands for somebody looking twice at the name a row was given, the QA step on tags before a label is accepted."
+    },
+    {
+      "q": "Where should a label review icon appear in a tagging tool?",
+      "a": "Beside rows that still need a second reader, on the control that confirms a tag, and in the state that shows a label has passed its check."
+    }
+  ]
+}

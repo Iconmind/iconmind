@@ -1,0 +1,24 @@
+{
+  "slug": "grokking",
+  "sourceHash": "7717db0407ec0391",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Grokking icon for sudden generalisation",
+  "description": "Training curves often stay flat for a long stretch, and the Grokking icon marks the sudden climb where a model finally generalises.",
+  "overview": "Grokking names the delayed jump in a training run: loss sits flat for a long time, then the model starts to generalise and the curve climbs. Teams watching a run need a way to mark that phase change on a chart and in notes, so reviewers can tell a late improvement apart from ordinary noise. It shows up in experiment tracking, training logs and write-ups of what a run did.",
+  "useCases": [
+    "The run chart on an experiment tracking dashboard, marking where the curve leaves its flat stretch",
+    "A training log entry that records the step where generalisation began",
+    "The summary panel of a model card describing how a run moved from memorising to generalising"
+  ],
+  "faqs": [
+    {
+      "q": "What does grokking mean in model training?",
+      "a": "It is the delayed shift where a model that has been memorising the training data suddenly starts to generalise, which shows up as a curve that stays flat and then climbs."
+    },
+    {
+      "q": "When should the Grokking icon appear in an interface?",
+      "a": "Place it where a run is reviewed: beside the point on a training curve where generalisation begins, or in a log entry that records that step, so the phase change is easy to find."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "render-queue",
+  "sourceHash": "46b5e762963dc191",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Render queue icon for clips waiting to render",
+  "description": "Clips lined up for rendering are what the render queue icon stands for. It fits an export panel or a list of jobs waiting to encode.",
+  "overview": "A render queue holds finished edits that have not been encoded yet, so people can keep working while the machine catches up. For anyone building a video or multimodal product, the concept covers job order, status and what happens when a render finishes or fails. It shows up in export panels, job lists and status bars that report how many clips are still waiting to render.",
+  "useCases": [
+    "The export panel of a video editor, listing clips queued after the current render",
+    "A jobs table row showing an encode that is waiting to start",
+    "The status bar of a render dashboard, counting clips still in the queue"
+  ],
+  "faqs": [
+    {
+      "q": "What does the render queue icon mean?",
+      "a": "It stands for clips lined up and waiting their turn to be rendered. The camcorder with frames inside shows a batch of video jobs held in order until the encoder reaches them."
+    },
+    {
+      "q": "Where should a render queue icon appear in an app?",
+      "a": "Put it where queued work is shown: an export panel, a list of render jobs with their status, or a status bar counting clips still waiting to encode."
+    }
+  ]
+}

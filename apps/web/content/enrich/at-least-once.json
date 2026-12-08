@@ -1,0 +1,24 @@
+{
+  "slug": "at-least-once",
+  "sourceHash": "ff9634d1fe37bec8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "At least once icon for delivery retry logic",
+  "description": "A queue or integration panel uses the at least once icon to mark a delivery guarantee where messages arrive, possibly in duplicate.",
+  "overview": "At least once describes a delivery guarantee: a message will arrive, and retries may send it more than once. Teams building queues, webhooks or integrations use it to set expectations about duplicates and to decide where deduplication belongs. It shows up in delivery settings, retry policy screens and event logs.",
+  "useCases": [
+    "The retry policy section of a message queue configuration screen",
+    "Delivery guarantee options in an integration or webhook setup panel",
+    "An event log entry noting that a message was delivered more than once after retries"
+  ],
+  "faqs": [
+    {
+      "q": "What does at least once mean as a delivery guarantee?",
+      "a": "It means a message will arrive, but retries can deliver it more than once, so the receiving system may see duplicates and should handle them."
+    },
+    {
+      "q": "Where should the at least once icon appear in a product?",
+      "a": "Next to retry policy settings, in delivery guarantee choices for queues and webhooks, and in event logs that record a repeated delivery."
+    }
+  ]
+}

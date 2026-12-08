@@ -1,0 +1,24 @@
+{
+  "slug": "sd-card",
+  "sourceHash": "4bb32c87f4742703",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SD card icon for memory cards and storage",
+  "description": "Use the SD card icon wherever a screen lists removable storage, such as a camera import dialog or a file browser.",
+  "overview": "An SD card stands for storage you can take out of a device and carry elsewhere, which matters when a product reads camera footage, board logs or backup media. It shows up in file browsers, import dialogs and device panels as the entry for the card slot rather than internal storage. Developers searching for a memory card icon use it to label that removable volume.",
+  "useCases": [
+    "The import dialog that copies photos off a camera's card",
+    "A file browser entry for the mounted card next to internal storage",
+    "The device panel showing card capacity and free space on a board"
+  ],
+  "faqs": [
+    {
+      "q": "What does an SD card icon represent in an interface?",
+      "a": "It represents removable storage: a memory card you can insert, read and take out, as opposed to built-in storage that stays with the device."
+    },
+    {
+      "q": "When should I use an SD card icon instead of a general storage icon?",
+      "a": "Use it when the storage is a card the user inserts or removes, such as camera media or a board's card slot, so the entry reads as a distinct volume."
+    }
+  ]
+}

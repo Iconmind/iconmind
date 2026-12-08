@@ -1,0 +1,24 @@
+{
+  "slug": "annotate-screen",
+  "sourceHash": "32dcb621a7ce6271",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Annotate screen icon for markup on top",
+  "description": "Draw over a screen with the Annotate screen icon. It marks the control for markup on top of the interface, not text entered in it.",
+  "overview": "Annotation means markup laid over what is already on screen, so a reviewer can circle, draw or point at something without editing the underlying content. In a product it appears wherever people comment on a live view, such as a shared screen, a screenshot or a design preview. Searches for screen-annotation usually mean this same control.",
+  "useCases": [
+    "The draw control in a screen sharing toolbar during a review call",
+    "A markup button on a screenshot attached to a bug report",
+    "The annotation mode toggle in a design review session"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Annotate screen icon mean?",
+      "a": "It represents markup drawn over the screen rather than typed into it. The icon marks the control that lets someone draw on top of what is displayed to point something out."
+    },
+    {
+      "q": "When should I use an annotate screen control?",
+      "a": "Use it wherever someone needs to mark up a live view or a captured one, such as a shared screen, a screenshot or a design preview, so they can draw over the content without changing it."
+    }
+  ]
+}

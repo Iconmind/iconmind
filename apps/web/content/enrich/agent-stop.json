@@ -1,0 +1,24 @@
+{
+  "slug": "agent-stop",
+  "sourceHash": "454c736b249e5cbc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent stop icon for halting a running AI agent",
+  "description": "Halting a running agent mid task is what the agent stop icon stands for. It sits in run controls and live task views.",
+  "overview": "When an agent is running, people need a clear way to end it before it takes another step. The agent stop concept covers that halt action: cancel the current run and keep the agent from continuing. In a product it shows up on run panels, task monitors and any control bar where a live agent can be terminated.",
+  "useCases": [
+    "The halt control on a live agent run panel while a task is in progress",
+    "A cancel button in the task monitor that ends an agent mid run",
+    "The stop action in an agent detail view when a run needs to be aborted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent stop icon mean?",
+      "a": "It represents halting a running AI agent before it takes another step, so the current run ends and the agent does not continue."
+    },
+    {
+      "q": "Where should an agent stop control appear in an interface?",
+      "a": "Anywhere a live agent run is shown, such as a run panel, task monitor or agent detail view, so someone can cancel or terminate the run."
+    }
+  ]
+}

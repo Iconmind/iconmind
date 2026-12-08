@@ -1,0 +1,24 @@
+{
+  "slug": "dep-pin",
+  "sourceHash": "47f394d2b51c2705",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dependency pin icon for locked exact versions",
+  "description": "A dependency pin icon marks a package held to one exact version, shown in lockfiles and dependency lists where nothing should drift.",
+  "overview": "A dependency pin records that a package is held to one exact version, so installs stay the same across machines and over time. It appears wherever teams review or edit their lockfiles, and next to entries in a dependency list that should not drift. Readers searching for version-pin will recognise the same idea: one version, fixed.",
+  "useCases": [
+    "The locked entry in a project lockfile shown in a code review",
+    "A dependency list row marked as pinned to one exact version",
+    "The version field in a package settings panel set to a fixed release"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dependency pin mean?",
+      "a": "It means the package is locked to exactly one version, so installs resolve to that release and do not drift to a newer one."
+    },
+    {
+      "q": "When should a dependency be pinned?",
+      "a": "Pin a dependency when a build must stay on one exact version, and leave it unpinned when you want updates to arrive automatically."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "tool-error",
+  "sourceHash": "f89fab2a41e62c8d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tool error icon for failed agent calls",
+  "description": "A tool error icon marks the point where a tool broke instead of answering, shown in agent run logs and chat transcripts.",
+  "overview": "When an agent calls a tool and the tool breaks instead of answering, that call needs a visible marker in the run. The tool error icon stands for that outcome: an exception rather than a result. It appears in agent run logs, chat transcripts and debugging views where someone traces why a step did not complete.",
+  "useCases": [
+    "The failed step in an agent run timeline, next to the tool that raised an exception",
+    "A chat transcript row where a tool call broke instead of returning a result",
+    "The error count badge on a tool-use dashboard for a single agent session"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tool error icon mean?",
+      "a": "It marks a tool call that broke instead of answering, so the step produced an exception rather than a result. Use it wherever a run log or transcript shows that outcome."
+    },
+    {
+      "q": "When should I show a tool error icon instead of a warning?",
+      "a": "Show it when the tool itself failed and no answer came back, which covers a broken call or an exception. A warning suits a result that arrived but needs attention."
+    }
+  ]
+}

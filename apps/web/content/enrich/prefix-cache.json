@@ -1,0 +1,24 @@
+{
+  "slug": "prefix-cache",
+  "sourceHash": "6b4b0c25b93ff97b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Prefix cache icon for reused prompt context",
+  "description": "Where a prompt's opening is reused, the prefix cache icon shows the stored part that saves recomputation.",
+  "overview": "A prefix cache keeps the computed state of a prompt's opening so later requests that share it do not start from nothing. For anyone building on a model API, the concept explains why some requests return faster and cost less than others. It shows up in usage dashboards, request logs and billing breakdowns, where a cached prefix hit is reported next to token counts.",
+  "useCases": [
+    "The cache hit column in a model API usage table",
+    "A request detail panel showing which tokens came from the cached prefix",
+    "The latency breakdown chart that separates cached prompt tokens from new ones"
+  ],
+  "faqs": [
+    {
+      "q": "What does a prefix cache hit mean?",
+      "a": "It means the opening of a prompt matched context the system had already computed, so that part was reused rather than processed again."
+    },
+    {
+      "q": "Where should the prefix cache icon appear in an interface?",
+      "a": "Next to any figure that reports cached prompt tokens, such as a usage table, a request log entry or a cost breakdown."
+    }
+  ]
+}

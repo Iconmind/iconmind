@@ -1,0 +1,24 @@
+{
+  "slug": "scheduled-build",
+  "sourceHash": "d2cb15e1b424be5c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scheduled build icon for cron triggers",
+  "description": "A scheduled build icon marks a CI job that starts on a timer rather than a push, so it fits pipeline settings and run history views.",
+  "overview": "A scheduled build is a CI job that starts on a clock rather than on a code push, which is how teams run nightly tests, dependency checks and other recurring work. In a product it shows up wherever someone sets or reads that timing: pipeline configuration, run history and job status. Developers often search for it as a cron build when they need to mark a trigger that fires on a fixed schedule.",
+  "useCases": [
+    "The trigger setting on a pipeline configuration page where a timer replaces a push",
+    "A run history row that marks a job started by a schedule rather than a commit",
+    "The status badge on a nightly test job that runs on a fixed timer"
+  ],
+  "faqs": [
+    {
+      "q": "What does a scheduled build icon mean?",
+      "a": "It marks a build that runs on a timer rather than a push. The clock inside the build brick signals that a schedule, such as a cron expression, starts the job."
+    },
+    {
+      "q": "Where should a schedule trigger icon appear in a CI interface?",
+      "a": "Put it next to the trigger setting on pipeline configuration, on run history rows started by a timer, and on status badges for recurring jobs such as nightly tests."
+    }
+  ]
+}

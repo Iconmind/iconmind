@@ -1,0 +1,24 @@
+{
+  "slug": "zoom-selection",
+  "sourceHash": "9a25b7fe3c9790a5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Zoom to selection icon for zoom to fit",
+  "description": "Zoom to selection icon: it marks the control that fits the view to a selected area, found in canvas and map toolbars.",
+  "overview": "Zoom to selection means the viewport resizes so a chosen area fills the available space, which saves panning and manual zooming when you want to inspect one part of a large canvas. In a product it usually sits in the zoom group of a toolbar or a context menu, next to the controls for zooming in and out. Teams often list it as zoom to fit when they describe the same action.",
+  "useCases": [
+    "The zoom control group in a canvas editor toolbar, next to zoom in and zoom out",
+    "A right-click context menu on a selected shape in a diagramming tool",
+    "The map view controls that refit the frame around a drawn area"
+  ],
+  "faqs": [
+    {
+      "q": "What does zoom to selection mean?",
+      "a": "It is the action that resizes the view so the selected area fits the available space, so you can inspect that part of the canvas without panning or zooming by hand."
+    },
+    {
+      "q": "Is zoom to selection the same as zoom to fit?",
+      "a": "People search for both phrases for the same control. Zoom to fit usually refers to fitting the whole content in view, while zoom to selection fits the chosen area."
+    }
+  ]
+}

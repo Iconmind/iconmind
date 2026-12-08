@@ -1,0 +1,24 @@
+{
+  "slug": "confidence-interval",
+  "sourceHash": "702ed5b6d9ab14a9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Confidence interval icon for estimate ranges",
+  "description": "Charts and results tables use the confidence interval icon to mark the range an estimate is likely to fall within.",
+  "overview": "A confidence interval gives a range rather than a single number, so a reader can see how much an estimate might move. In a product it appears beside experiment results, survey figures and forecast charts, often as error bars on a line or bar. Teams building analytics views use it to show that a measured value sits somewhere on a line, not at one fixed point.",
+  "useCases": [
+    "Error bars on an A/B test results chart comparing two variants",
+    "The summary row of a survey report where a margin of error is shown",
+    "A forecast line chart where the shaded band marks the estimate range"
+  ],
+  "faqs": [
+    {
+      "q": "What does a confidence interval icon mean?",
+      "a": "It marks a range on a line where the true value of an estimate is likely to sit, rather than a single fixed number. It is often used for error bars on charts."
+    },
+    {
+      "q": "Where should error bars appear in an analytics interface?",
+      "a": "Place them on charts and result tables where a measured estimate has a margin of error, so readers can judge how much the value might shift."
+    }
+  ]
+}

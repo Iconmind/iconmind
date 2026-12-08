@@ -1,0 +1,24 @@
+{
+  "slug": "billing",
+  "sourceHash": "0b8ba79c9ef45770",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Billing icon for invoice and charge screens",
+  "description": "An invoice or charge screen uses the billing icon to label statements and amounts due. It also marks account payment records.",
+  "overview": "Billing covers the money side of an account: the invoices issued, the charges that make up each one, and the account they are billed to. In a product it marks the area where customers read a statement, check what they were charged and see the balance owed. Teams building cost or cloud tools often search for it as a statement or charges icon.",
+  "useCases": [
+    "The invoices list in an account's billing settings",
+    "A line item row showing a single charge on a statement",
+    "The payment history section of a customer account page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the billing icon represent?",
+      "a": "It stands for the invoice, the charges that make up the amount due, and the account those charges are billed to, so it fits screens about statements and payments."
+    },
+    {
+      "q": "Where should a billing icon go in a settings menu?",
+      "a": "Place it next to the entry that opens invoices, charges and payment history for the account, so people can find the money side of their account from the menu."
+    }
+  ]
+}

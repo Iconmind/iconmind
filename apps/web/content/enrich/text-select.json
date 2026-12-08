@@ -1,0 +1,24 @@
+{
+  "slug": "text-select",
+  "sourceHash": "6b076096b4257165",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Text select icon for highlighting text ranges",
+  "description": "Text select icon stands for text picked out to act on, and it appears beside selection controls and highlight actions in an editor.",
+  "overview": "Text selection is the state where a range of words is picked out so an action can be applied to it. In a product it shows up wherever people work with text: editors, note tools and forms that let someone mark a range before copying, highlighting or formatting it. Developers also search for it as text-selection when they need a marker for that state.",
+  "useCases": [
+    "The selection state in a rich text editor toolbar",
+    "A highlight action in a notes or documentation tool",
+    "The range marker on a form field where text is picked out"
+  ],
+  "faqs": [
+    {
+      "q": "What does the text select icon mean?",
+      "a": "It shows two lines inside corner brackets, a text selection: words picked out so an action can be applied to them. Use it wherever a range of text is selected."
+    },
+    {
+      "q": "Where should a text select icon appear in an interface?",
+      "a": "Put it next to selection and highlight controls, in editing toolbars, and in any state where a range of text has been picked out to act on."
+    }
+  ]
+}

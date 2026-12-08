@@ -1,0 +1,24 @@
+{
+  "slug": "stub-service",
+  "sourceHash": "c5d57fd9560247e6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stub icon for canned responses in test doubles",
+  "description": "Stub icon for a test double that returns a fixed value, shown wherever a test setup lists its canned responses.",
+  "overview": "A stub stands in for a real dependency during testing and answers every call with a fixed value you set in advance. Teams reach for it when they want a test to stay predictable and free of network calls. In a product, it appears in test setup screens and in the lists that show which canned responses a suite relies on.",
+  "useCases": [
+    "The canned response list in a test configuration panel",
+    "A test setup screen where a dependency is replaced by a fixed value",
+    "The badge on a test double entry in a suite overview"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stub icon mean in testing?",
+      "a": "It marks a test double that returns a fixed value instead of calling the real dependency, so a test can run against a predictable answer."
+    },
+    {
+      "q": "How is a stub different from a mock?",
+      "a": "A stub only supplies canned responses. A mock also records and checks how it was called, which is a separate concern from the fixed value a stub returns."
+    }
+  ]
+}

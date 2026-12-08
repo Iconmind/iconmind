@@ -1,0 +1,24 @@
+{
+  "slug": "warehouse",
+  "sourceHash": "9f225a719bcb371c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Warehouse icon for columnar data stores",
+  "description": "Warehouse icon: columnar storage that keeps data shelved and ready to query, shown in analytics and data engineering screens.",
+  "overview": "A warehouse in data engineering means columnar storage: data is shelved in a structure built for analytical queries rather than row by row lookups. Teams reach for this symbol when they map out where analytics data lives, from the storage layer up to the dashboards that read it. Searchers often arrive with terms like data warehouse or columnar, and the icon covers that ground.",
+  "useCases": [
+    "The storage layer of a data engineering diagram showing where analytics data is shelved",
+    "A connection settings screen for a columnar data warehouse",
+    "The empty state of an analytics dashboard before any warehouse table is queried"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Warehouse icon represent?",
+      "a": "It represents a warehouse in the data engineering sense: columnar storage where data is shelved and ready to query, which is why it sits in the storage category and carries analytics and columnar tags."
+    },
+    {
+      "q": "Where should a Warehouse icon appear in an interface?",
+      "a": "Common spots are data engineering diagrams, connection settings for a columnar store, and analytics dashboards that read from shelved tables. It signals the storage layer rather than the query or the chart."
+    }
+  ]
+}

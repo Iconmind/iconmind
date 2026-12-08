@@ -1,0 +1,24 @@
+{
+  "slug": "filter",
+  "sourceHash": "d084bac979ca21f8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Filter icon for narrowing a query or list",
+  "description": "The filter icon marks the control that narrows a list or query to matching results. It appears in toolbars and table headers.",
+  "overview": "Filtering is how a product lets someone cut a large list or query result down to the rows that match a condition. The control usually sits near a table, a search field or a results header, and it often shows how many conditions are active. Teams building data tools use it wherever a user needs to refine what is shown without changing the underlying data.",
+  "useCases": [
+    "The toolbar above a results table, opening a panel of conditions",
+    "A column header menu for narrowing rows by value",
+    "The active state chip that shows how many filters are applied"
+  ],
+  "faqs": [
+    {
+      "q": "What does a filter icon mean in an interface?",
+      "a": "It marks the control that narrows a list, query or stream of results to only what matches, so the user sees a smaller set without changing the data itself."
+    },
+    {
+      "q": "Where does a filter icon usually appear?",
+      "a": "Common places are toolbars above tables, column header menus and result headers, often next to a search field or a count of active conditions."
+    }
+  ]
+}

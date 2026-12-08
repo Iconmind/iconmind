@@ -1,0 +1,24 @@
+{
+  "slug": "safe-completion",
+  "sourceHash": "a81aa87deead44f7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Safe completion icon for guarded AI responses",
+  "description": "Safe completion icon marks an answer that stays within set limits, used where assistants show that a reply passed safety checks.",
+  "overview": "For teams building assistants, a safe completion is a response that stays within the limits you set: helpful, harmless and checked before it reaches the user. The concept shows up wherever a product reports on its own output, such as a review queue or a status label beside a generated reply. It gives reviewers and users a quick way to see that an answer was guarded rather than sent unchecked.",
+  "useCases": [
+    "A status label beside a generated reply in a chat transcript",
+    "The review queue where moderators approve or reject model output",
+    "A safety summary panel on an assistant's response detail screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a safe completion mean in an AI product?",
+      "a": "It is a model response that stays within the limits the product sets, so it is helpful and harmless. The icon marks output that was checked before it reached the user."
+    },
+    {
+      "q": "Where should the safe completion icon appear in an interface?",
+      "a": "Place it beside a generated reply, in a moderation queue or on a response detail screen, anywhere a person needs to see that an answer was guarded rather than sent unchecked."
+    }
+  ]
+}

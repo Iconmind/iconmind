@@ -1,0 +1,24 @@
+{
+  "slug": "catalogue-import",
+  "sourceHash": "d6feb1e7d6a3f362",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Catalogue import icon for bulk product uploads",
+  "description": "Catalogue import icon stands for products brought in from a file, used on merchant setup screens and bulk upload controls.",
+  "overview": "Catalogue import covers the moment a merchant moves a product list from a file into the store instead of typing each item by hand. It shows up in onboarding flows, bulk upload panels and anywhere a store owner adds many products at once. People often reach for it when they search for csv import or bulk upload.",
+  "useCases": [
+    "The file selection step of a merchant onboarding wizard",
+    "A bulk upload panel in the products section of an admin dashboard",
+    "The confirmation state after a product file finishes loading"
+  ],
+  "faqs": [
+    {
+      "q": "What does the catalogue import icon mean?",
+      "a": "It stands for products brought in from a file, so it marks any control where a merchant loads a product list into the store rather than adding items one at a time."
+    },
+    {
+      "q": "Where should a catalogue import icon appear in a merchant tool?",
+      "a": "Place it on the control or step that starts a file upload, such as a bulk upload button in the products section or the import step of a setup flow."
+    }
+  ]
+}

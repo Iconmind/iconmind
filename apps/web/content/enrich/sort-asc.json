@@ -1,0 +1,24 @@
+{
+  "slug": "sort-asc",
+  "sourceHash": "4480005d63d56f56",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sort ascending icon for A to Z list order",
+  "description": "Sort ascending icon: it orders a list from smallest to largest or from A to Z, and it sits in table headers and list toolbars.",
+  "overview": "Sort ascending tells a user that a list will be ordered from smallest to largest or from A to Z. It shows up in table headers, list toolbars and anywhere a column or collection can be reordered, often as the pair to a descending control.",
+  "useCases": [
+    "The clickable header of a data table column that reorders rows from low to high",
+    "A list toolbar control that arranges names from A to Z",
+    "The active state of a sort toggle after a user picks ascending order"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Sort ascending icon mean?",
+      "a": "It signals that a list or column will be ordered from smallest to largest or from A to Z, so a user can predict the result before clicking."
+    },
+    {
+      "q": "Where should a Sort ascending control sit in a table?",
+      "a": "In the column header or the list toolbar, next to the sort direction toggle, so the current order and the option to change it are both visible."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "key-revoked",
+  "sourceHash": "07bf8412d5ef7c3f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key revoked icon for cancelled access",
+  "description": "A Key revoked icon stands for a credential that has been cancelled, used in security and auth screens to flag an invalid key.",
+  "overview": "A revoked key is a credential that was once valid and has since been cancelled, so anything it used to open should now be refused. In a product, this state appears in security and auth screens where people review, manage or audit the keys tied to an account or service.",
+  "useCases": [
+    "The status column of a list of access keys, showing which ones are no longer valid",
+    "A confirmation step after an admin cancels a credential",
+    "The detail panel of a single key that has been revoked"
+  ],
+  "faqs": [
+    {
+      "q": "What does a revoked key mean in an interface?",
+      "a": "It means the credential was cancelled and no longer grants access. The Key revoked icon labels that state so people can tell an invalid key from one that still works."
+    },
+    {
+      "q": "When should I show the Key revoked icon instead of a plain key?",
+      "a": "Show it wherever the key's status matters: after an admin cancels a credential, or in a list where some keys are still active. A plain key suggests a working credential."
+    }
+  ]
+}

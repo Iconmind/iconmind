@@ -1,0 +1,24 @@
+{
+  "slug": "http3",
+  "sourceHash": "5c46c10ec86cb599",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "HTTP/3 icon for QUIC and UDP transport labels",
+  "description": "The HTTP/3 icon marks the version of HTTP that runs over QUIC rather than TCP, used in network panels and protocol selectors.",
+  "overview": "HTTP/3 keeps the same requests but carries them over QUIC instead of TCP, so a product that reports or configures connections needs a way to say which transport is in play. The icon appears in network panels, protocol selectors and status readouts, and people often reach it by searching for http over udp or h3.",
+  "useCases": [
+    "The protocol dropdown in a CDN or edge configuration form, where HTTP/3 sits beside older versions",
+    "A connection details panel that names QUIC as the transport under an active session",
+    "The transport column of a network monitoring table listing requests served over UDP"
+  ],
+  "faqs": [
+    {
+      "q": "What does the HTTP/3 icon mean?",
+      "a": "It labels the version of HTTP that carries the same requests over QUIC instead of TCP, so it marks a connection or setting as using that transport rather than the older one."
+    },
+    {
+      "q": "When should I use the HTTP/3 icon instead of a general network icon?",
+      "a": "Use it where the protocol version or transport is the point, such as a protocol selector, a connection readout or a transport column. A general network icon does not say which version is in use."
+    }
+  ]
+}

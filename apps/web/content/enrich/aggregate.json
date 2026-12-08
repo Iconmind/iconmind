@@ -1,0 +1,24 @@
+{
+  "slug": "aggregate",
+  "sourceHash": "d3d00df5ba42f6a3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Aggregate icon for roll-up sums and counts",
+  "description": "Roll-up steps in a query builder use the Aggregate icon to show that many rows become one sum, average or count.",
+  "overview": "Aggregate covers any step that turns many rows into one value: a sum, an average or a count. In a data product it marks the transform stage where detail rows are grouped and reduced before they reach a report or chart. Teams also search for it as a rollup or group by node when they build a pipeline.",
+  "useCases": [
+    "The transform step in a pipeline editor where rows are grouped and reduced to one value",
+    "A query builder block that sets a group by clause and picks sum, average or count",
+    "The summary row of a data preview table showing the rolled-up total"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Aggregate icon mean in a data pipeline?",
+      "a": "It marks a transform that rolls many rows up into one number, such as a sum, an average or a count, so the step is easy to spot in a pipeline diagram."
+    },
+    {
+      "q": "When should I use the Aggregate icon instead of a plain sum icon?",
+      "a": "Use it for any roll-up step, including group by and count, not only sums. A plain sum icon suits a single addition, while this one covers the whole reduce stage."
+    }
+  ]
+}

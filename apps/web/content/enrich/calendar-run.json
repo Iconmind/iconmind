@@ -1,0 +1,24 @@
+{
+  "slug": "calendar-run",
+  "sourceHash": "cbffbb70a86c1c54",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Calendar run icon for a scheduled job date",
+  "description": "A calendar run icon marks the day a scheduled job is set to happen, shown beside the date field in a job or automation editor.",
+  "overview": "When a product runs jobs on a schedule, people need to see the day each one is planned to happen. The calendar run icon marks that date in job lists, schedule editors and detail panels, so a planned run reads as a date rather than a status. It also fits filters and empty states where a job has no date set yet.",
+  "useCases": [
+    "The planned date column of a scheduled jobs table",
+    "A date picker in the automation editor where the next run is set",
+    "The empty state shown when a job has no planned date"
+  ],
+  "faqs": [
+    {
+      "q": "What does the calendar run icon mean?",
+      "a": "It marks the day a scheduled job is planned to happen, so the date reads as the run date rather than a general calendar entry."
+    },
+    {
+      "q": "When should I use it instead of a plain calendar icon?",
+      "a": "Use it wherever the date belongs to a job or automation, such as a schedule list or date field, so the planned run is clear."
+    }
+  ]
+}

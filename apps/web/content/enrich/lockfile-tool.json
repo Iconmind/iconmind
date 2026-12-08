@@ -1,0 +1,24 @@
+{
+  "slug": "lockfile-tool",
+  "sourceHash": "9862dc706589419f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lockfile icon for pinned dependency versions",
+  "description": "The lockfile icon stands for frozen dependency versions, used where a repository lists its package-lock or pnpm-lock file.",
+  "overview": "A lockfile records the exact dependency versions a project installs, so every machine resolves the same tree. For anyone building a product, it is the file that turns a loose version range into a fixed, repeatable install. It shows up in repository file lists, dependency and package views, and install or build logs that report which lockfile was read.",
+  "useCases": [
+    "The file list of a repository, next to package-lock.json or pnpm-lock.yaml",
+    "A dependency panel showing the pinned version of each installed package",
+    "A build log line reporting that the lockfile was used for the install"
+  ],
+  "faqs": [
+    {
+      "q": "What does a lockfile icon mean?",
+      "a": "It marks the file that records exact dependency versions, frozen so an install resolves the same packages every time."
+    },
+    {
+      "q": "Where does the lockfile icon appear in a developer tool?",
+      "a": "Beside lockfile entries in a repository file list, in dependency views that show pinned versions, and in install logs that name the lockfile used."
+    }
+  ]
+}

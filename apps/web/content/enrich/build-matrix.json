@@ -1,0 +1,24 @@
+{
+  "slug": "build-matrix",
+  "sourceHash": "882edd7fa89142f6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Build matrix icon for multi-version CI runs",
+  "description": "The build matrix icon represents one build per combination of versions, used where a CI pipeline lists its parallel jobs.",
+  "overview": "A build matrix lets a pipeline run the same build once for every combination of versions and settings, so a team sees results across the whole grid rather than a single run. It appears in CI configuration screens, pipeline run summaries and job lists where those combinations are defined or reported.",
+  "useCases": [
+    "The job grid on a CI pipeline run summary, listing each version combination",
+    "The matrix strategy block in a CI configuration file editor",
+    "A test matrix view showing pass or fail for every combination"
+  ],
+  "faqs": [
+    {
+      "q": "What does a build matrix mean in a CI pipeline?",
+      "a": "It means the same build runs once for each combination of versions and settings, so the pipeline covers the whole grid instead of a single configuration."
+    },
+    {
+      "q": "When should I use the build matrix icon?",
+      "a": "Use it wherever a CI interface defines or reports combinations of versions and settings, such as a matrix strategy block or a job grid on a run summary."
+    }
+  ]
+}

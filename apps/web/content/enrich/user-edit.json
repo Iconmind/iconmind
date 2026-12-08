@@ -1,0 +1,24 @@
+{
+  "slug": "user-edit",
+  "sourceHash": "401d1ed877ee7b85",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User edit icon for changing profile details",
+  "description": "Use the user edit icon on account screens where someone changes their own profile details, such as a name or contact field.",
+  "overview": "User edit covers the moment an existing person's record is changed rather than created. In a product it usually sits on an account settings page or an admin table row, next to the person it applies to, so the action is tied to one profile. Search terms like edit profile often lead here.",
+  "useCases": [
+    "The edit control on your own account settings page, beside the name and contact fields",
+    "A row action in an admin user table that opens one person's details for changes",
+    "The pencil button on a member profile card in a team management screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the user edit icon mean?",
+      "a": "It stands for editing an existing person's profile and details, such as their name or contact information. It is about changing a record that already exists, not adding a new user."
+    },
+    {
+      "q": "When should I use user edit instead of a plain edit icon?",
+      "a": "Use it when the thing being changed is a person's profile or account details, so the meaning is clear before the label is read. A plain edit icon suits generic content and settings that are not tied to a user."
+    }
+  ]
+}

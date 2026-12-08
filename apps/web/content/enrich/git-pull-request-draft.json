@@ -1,0 +1,24 @@
+{
+  "slug": "git-pull-request-draft",
+  "sourceHash": "2c1ca0b006925509",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Git pull request draft icon for WIP PRs",
+  "description": "A Git pull request draft icon marks a PR that is still being written and not yet open for review, shown in lists and branch views.",
+  "overview": "A draft pull request lets you open a PR before the work is finished, so the branch is visible and discussion can start while review stays blocked. In a product, this icon marks those PRs in lists, filters and detail headers so reviewers know the change is still a work in progress. It also fits any unfinished item a team wants to flag as not ready for review.",
+  "useCases": [
+    "The status column of a pull request list, marking PRs opened as drafts",
+    "A filter chip that shows only WIP PRs assigned to you",
+    "The header of a pull request detail page before it is marked ready for review"
+  ],
+  "faqs": [
+    {
+      "q": "What does a draft pull request mean?",
+      "a": "It is a pull request that is still being worked on. The dashed line shows it is not yet ready for review, so reviewers can see the branch without starting a formal review."
+    },
+    {
+      "q": "When should I use the draft pull request icon?",
+      "a": "Use it wherever a PR is shown as unfinished: in PR lists, filters, branch views and detail headers, so teammates can tell at a glance which changes are still WIP."
+    }
+  ]
+}

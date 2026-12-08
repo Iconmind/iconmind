@@ -1,0 +1,24 @@
+{
+  "slug": "warm-pool",
+  "sourceHash": "4aec01deba592b25",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Warm pool icon for standby instances",
+  "description": "A warm pool icon marks instances kept on standby so nobody waits. It fits capacity and scaling screens.",
+  "overview": "A warm pool is a set of instances started ahead of demand and kept on standby, so a request is served without a cold start. For anyone building a product, the concept is about trading idle capacity for faster response when traffic arrives. It shows up in compute dashboards, autoscaling settings and capacity planning views where teams watch how much is held in reserve.",
+  "useCases": [
+    "The capacity panel of a compute dashboard showing how many instances sit on standby",
+    "An autoscaling settings page where the minimum warm pool size is set",
+    "A scaling event log entry noting that a standby instance was moved into service"
+  ],
+  "faqs": [
+    {
+      "q": "What does a warm pool mean in cloud compute?",
+      "a": "It is a group of instances started early and kept on standby, so work can be routed to them without waiting for a cold start."
+    },
+    {
+      "q": "When should a warm pool icon appear in an interface?",
+      "a": "Wherever the product reports reserved capacity: capacity panels, autoscaling settings and scaling event logs that mention standby instances."
+    }
+  ]
+}

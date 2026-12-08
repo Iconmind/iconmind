@@ -1,0 +1,24 @@
+{
+  "slug": "multi-cloud",
+  "sourceHash": "6276f2b1cbb92e71",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Multi-cloud icon for hybrid provider setups",
+  "description": "The multi-cloud icon stands for workloads spread across several providers. It marks hybrid and portable cloud configurations.",
+  "overview": "Multi-cloud means a product or team runs workloads across more than one cloud provider at the same time. For people building software, the concept shows up wherever infrastructure is listed, compared or deployed across providers, including hybrid setups that mix clouds. The icon marks those places so a multi-provider arrangement is visible at a glance, and it is also searched as several providers or aws and gcp.",
+  "useCases": [
+    "The provider column of an infrastructure inventory that lists resources from several clouds",
+    "A deployment target picker where a release can be sent to more than one provider",
+    "The summary card on a hybrid cloud status page that counts workloads per provider"
+  ],
+  "faqs": [
+    {
+      "q": "What does the multi-cloud icon mean?",
+      "a": "It stands for more than one cloud provider in use at once, with workloads running across several clouds. It is used to mark hybrid and portable setups where a single provider is not the whole picture."
+    },
+    {
+      "q": "Where should the multi-cloud icon appear in an interface?",
+      "a": "Put it where provider scope matters: infrastructure lists, deployment target pickers and status summaries that cover several clouds or a hybrid arrangement."
+    }
+  ]
+}

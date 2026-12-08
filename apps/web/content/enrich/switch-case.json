@@ -1,0 +1,24 @@
+{
+  "slug": "switch-case",
+  "sourceHash": "a2685d631200ba57",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Switch icon for branch and case routing",
+  "description": "A switch icon stands for routing a value to one branch among several cases, and it appears in flow builders and rule editors.",
+  "overview": "A switch sends a value down one path chosen from several cases, so a flow can behave differently depending on what arrives. In a product it marks the branching step in automation builders, rule editors and dispatch logic, where each case leads somewhere else. People also search for it as a match or route symbol when they need to show that one input selects among many outcomes.",
+  "useCases": [
+    "The branching step in a visual automation builder where each case leads to a different action",
+    "A rule editor row that routes an incoming value to one of several handlers",
+    "The dispatch node in a workflow diagram that selects a path by case"
+  ],
+  "faqs": [
+    {
+      "q": "What does a switch icon mean in a workflow?",
+      "a": "It marks a point where one value is matched against several cases and sent down the path that fits, instead of a simple two-way decision."
+    },
+    {
+      "q": "When should I use a switch icon instead of a decision icon?",
+      "a": "Use it when there are more than two outcomes to choose from, such as a case or match step that routes to one of several branches."
+    }
+  ]
+}

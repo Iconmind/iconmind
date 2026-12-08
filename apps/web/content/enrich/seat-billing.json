@@ -1,0 +1,24 @@
+{
+  "slug": "seat-billing",
+  "sourceHash": "972ae7a596db8521",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Seat billing icon for per-user licence costs",
+  "description": "Seat billing icon: a price per person with access, shown on subscription and licence screens where seats are counted.",
+  "overview": "Seat billing means the customer pays for each person who gets access, so the number of licensed seats drives the invoice. In a product it turns up on subscription and licence screens, where admins add or remove people and see how the cost changes. Teams often search for it as per-seat pricing when they describe that model to buyers.",
+  "useCases": [
+    "The seat count row on a subscription plan summary",
+    "An admin screen for adding or removing licensed users",
+    "The per-user line on an invoice or cost breakdown"
+  ],
+  "faqs": [
+    {
+      "q": "What does the seat billing icon mean?",
+      "a": "It represents a banknote with a head on it: a price per person with access. Use it wherever a product charges for each licensed seat rather than a flat fee."
+    },
+    {
+      "q": "Where should a seat billing icon appear in an app?",
+      "a": "Put it next to seat counts, per-user pricing rows and licence screens where an admin adds or removes people, so the link between headcount and cost is clear."
+    }
+  ]
+}

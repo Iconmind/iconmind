@@ -1,0 +1,24 @@
+{
+  "slug": "agent-merge",
+  "sourceHash": "9d9a8abf3f200572",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent merge icon for joining parallel paths",
+  "description": "Use the agent merge icon where parallel agent paths join into one, such as the review step that combines their results.",
+  "overview": "When a product runs several agent paths at once, someone has to show where those paths come back together. The agent merge concept covers that joining step: parallel work is combined into one result that a person can read and act on. It appears in planning views, run summaries and review screens where combined output is checked before it moves on.",
+  "useCases": [
+    "The join step in a planning view that shows parallel agent paths meeting",
+    "A run summary panel listing the combined results of parallel agents",
+    "The review screen where merged agent output is checked before it is accepted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent merge icon mean?",
+      "a": "It represents parallel agent paths joining back into one line, so it marks the point where results from separate paths are combined into a single output."
+    },
+    {
+      "q": "Where should the agent merge icon appear in an interface?",
+      "a": "Put it where paths meet: a planning diagram, a run summary that lists combined results, or a review screen that checks merged output before it is accepted."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "clipboard",
+  "sourceHash": "f4455f9792d3830a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Clipboard icon for copy and paste actions",
+  "description": "A clipboard icon shows copied content waiting to be pasted. It belongs on paste buttons and clipboard menus.",
+  "overview": "A clipboard is the place copied content waits before it is pasted somewhere else. In a product, the icon signals that something has been copied and is ready to paste, so people can find the action without reading a label. It turns up in edit menus, toolbars and panels that list recent copies.",
+  "useCases": [
+    "The paste button in a document editor's toolbar",
+    "A clipboard panel listing recently copied items",
+    "The confirmation state shown after a copy action"
+  ],
+  "faqs": [
+    {
+      "q": "What does a clipboard icon mean in an interface?",
+      "a": "It stands for copied content held for pasting. The icon marks paste actions, clipboard panels and the state shown once something has been copied."
+    },
+    {
+      "q": "Where does the clipboard icon belong in a toolbar?",
+      "a": "Next to copy and cut controls, since it covers the paste step of the same flow. It also fits menus and panels that list what was copied."
+    }
+  ]
+}

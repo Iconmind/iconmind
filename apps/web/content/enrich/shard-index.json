@@ -1,0 +1,24 @@
+{
+  "slug": "shard-index",
+  "sourceHash": "eb707bb3cc70478f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sharded index icon for index sharding",
+  "description": "Splitting a search index across machines is what the sharded index icon marks on a storage or cluster settings screen.",
+  "overview": "A sharded index is an index divided into pieces so that many machines can hold it, which matters when one node can no longer store or serve the whole thing. In a product it appears wherever an index is split, sized or rebalanced, such as cluster settings, storage views and scaling controls. Developers searching for index sharding usually need a symbol for that split on a dashboard or configuration screen.",
+  "useCases": [
+    "The shard count field on a vector index configuration form",
+    "A cluster storage view listing each shard and the node that holds it",
+    "The rebalance step shown while an index is split across machines"
+  ],
+  "faqs": [
+    {
+      "q": "What does a sharded index mean?",
+      "a": "It is an index cut into pieces, called shards, so that many machines can each hold and serve part of it instead of one machine holding the whole index."
+    },
+    {
+      "q": "Where should the sharded index icon appear in an interface?",
+      "a": "On screens that deal with splitting or scaling an index: shard count settings, a storage view that lists shards by node, or a status panel during a rebalance."
+    }
+  ]
+}

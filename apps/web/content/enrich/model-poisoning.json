@@ -1,0 +1,24 @@
+{
+  "slug": "model-poisoning",
+  "sourceHash": "2c8e800d3c2ba445",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model poisoning icon for tainted training data",
+  "description": "Model poisoning icon stands for tainted data slipped into training on purpose, shown in security reviews and dataset audit screens.",
+  "overview": "Model poisoning covers the risk that someone slips tainted data into a training set on purpose, so the resulting model misbehaves in ways that are hard to trace. Teams building or reviewing AI systems use the concept when they audit datasets, check where training data came from, and record what was found. It also appears in threat models and incident write-ups as a named attack class.",
+  "useCases": [
+    "The dataset provenance check in an AI security review",
+    "A warning badge on a training run flagged for tainted input",
+    "The threat model entry for a backdoor in a shipped model"
+  ],
+  "faqs": [
+    {
+      "q": "What does model poisoning mean?",
+      "a": "It is the deliberate insertion of tainted data into a model's training set, so the trained model carries behaviour the builders did not intend."
+    },
+    {
+      "q": "How is model poisoning different from a backdoor?",
+      "a": "A backdoor is one result of poisoning: tainted training data that makes the model respond in a set way to a specific trigger."
+    }
+  ]
+}

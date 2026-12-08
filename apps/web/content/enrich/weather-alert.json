@@ -1,0 +1,24 @@
+{
+  "slug": "weather-alert",
+  "sourceHash": "434c93a81273c5fa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Weather alert icon for severe weather notices",
+  "description": "The weather alert icon marks a notice about severe or hazardous conditions, and it appears on forecast screens and in warning banners.",
+  "overview": "A weather alert tells someone that conditions in the forecast need attention before they plan travel, work outdoors or run an event. In a product it usually sits next to the affected forecast, as a banner above the forecast or as a badge on a saved location. The same mark can carry a heads up about a short notice change in conditions.",
+  "useCases": [
+    "A warning banner above a daily forecast when severe conditions are expected",
+    "The alert row in a saved locations list showing which place has an active notice",
+    "A heads up badge on a travel or outdoor planning screen before the trip"
+  ],
+  "faqs": [
+    {
+      "q": "What does the weather alert icon mean?",
+      "a": "It stands for a notice about weather that needs attention, such as a warning or severe weather notice. It is a status mark, not a forecast symbol for ordinary sun or rain."
+    },
+    {
+      "q": "When should a weather alert icon appear in an interface?",
+      "a": "Use it where a warning applies to a place or time, such as a banner above a forecast or a badge on a saved location. Keep it tied to the affected forecast so the notice is clear."
+    }
+  ]
+}

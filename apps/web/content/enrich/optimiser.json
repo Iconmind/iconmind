@@ -1,0 +1,24 @@
+{
+  "slug": "optimiser",
+  "sourceHash": "85e569a0a74c600f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Optimiser icon for loss minimum",
+  "description": "An optimiser icon stands for the training step that walks the loss downhill to a minimum, as with Adam or SGD.",
+  "overview": "An optimiser is the part of training that decides how far and in which direction to move the weights after each batch, so the loss keeps falling toward a minimum. For anyone building a training tool, it is a named choice with its own settings, such as the learning rate and the schedule. It shows up wherever a run is configured or compared, and in charts that track whether the loss is converging.",
+  "useCases": [
+    "The optimiser dropdown in a training run configuration form, listing Adam and SGD",
+    "A loss curve panel where the chosen optimiser is labelled above the chart",
+    "The hyperparameter summary card on a model experiment comparison screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the optimiser icon mean in a training interface?",
+      "a": "It marks the algorithm that updates the model weights during training, such as Adam or SGD, walking the loss downhill toward a minimum."
+    },
+    {
+      "q": "Is optimiser the same as gradient descent?",
+      "a": "Gradient descent is the general method of stepping downhill on the loss. An optimiser such as Adam or SGD is the specific rule that sets each step's size and direction."
+    }
+  ]
+}

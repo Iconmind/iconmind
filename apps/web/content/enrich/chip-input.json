@@ -1,0 +1,24 @@
+{
+  "slug": "chip-input",
+  "sourceHash": "4d2592aff42058bf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chip input icon for tag and token fields",
+  "description": "The chip input icon stands for a text field that turns each entry into a chip, used where people add tags or tokens to a form.",
+  "overview": "A chip input lets someone type an entry, confirm it, and see it become a chip inside the same field. For a product team this means multi-value entry stays visible and editable, so a user can review tags or tokens before submitting. It appears in forms and settings screens where several values belong to one field, such as labels on an item or recipients on a message.",
+  "useCases": [
+    "The tags field on a new article form, where each label becomes a chip",
+    "A settings screen for adding allowed email domains as tokens",
+    "The filter panel of a list view, where selected values show as removable chips"
+  ],
+  "faqs": [
+    {
+      "q": "What does a chip input do?",
+      "a": "It is a text field that turns each confirmed entry into a chip, so several values sit inside one field and can be reviewed or removed before the form is submitted."
+    },
+    {
+      "q": "When should I use a chip input instead of a plain text field?",
+      "a": "Use it when a field holds multiple separate values, such as tags or tokens, and each one should stay visible and removable rather than being typed as one string."
+    }
+  ]
+}

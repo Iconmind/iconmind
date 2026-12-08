@@ -1,0 +1,24 @@
+{
+  "slug": "stop-patience",
+  "sourceHash": "91a6eb0279cc81f6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Patience icon for early stopping",
+  "description": "Patience icon for the wait before early stopping ends a training run, shown on progress and plateau timer controls.",
+  "overview": "In training tools, patience is the number of epochs a run may sit on a plateau before early stopping ends it. The icon marks that setting wherever a user sets the wait or watches the timer count down, and it also fits status readouts that report a run is still waiting.",
+  "useCases": [
+    "The patience field in a training run's early stopping settings",
+    "A progress panel showing the plateau timer counting down",
+    "The status line that reports a run stopped after its patience ran out"
+  ],
+  "faqs": [
+    {
+      "q": "What does the patience icon mean in training?",
+      "a": "It stands for the wait a run is allowed on a plateau before early stopping ends it. The icon marks that setting and the timer that counts it down."
+    },
+    {
+      "q": "Where does the patience icon appear in a training tool?",
+      "a": "Next to the patience value in early stopping settings, on a progress panel that shows the plateau timer, and in status messages reporting that early stopping has ended a run."
+    }
+  ]
+}

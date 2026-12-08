@@ -1,0 +1,24 @@
+{
+  "slug": "leash-long",
+  "sourceHash": "2575469d57f2fb3b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Long leash icon for agents with wide latitude",
+  "description": "Autonomy settings use the long leash icon to mark an agent that can act widely before checking in with its post.",
+  "overview": "For a product team, the long leash is a way to describe how much room an agent has before it must report back. It shows up wherever autonomy is set or reviewed, from agent configuration to a run summary that records how far the agent went on its own. Teams also use it when discussing loose guardrails and the point at which an agent should check in.",
+  "useCases": [
+    "The autonomy level selector on an agent configuration screen",
+    "A run summary that records how far an agent acted before checking in",
+    "The guardrails panel where loose limits are chosen for a task"
+  ],
+  "faqs": [
+    {
+      "q": "What does the long leash icon mean for an agent?",
+      "a": "It shows an agent on a long tether from its post, meaning it has wide latitude to act before checking in. It is used to mark high autonomy and loose guardrails."
+    },
+    {
+      "q": "When should I use the long leash icon instead of a tighter limit?",
+      "a": "Use it where an agent is allowed to act widely before reporting back, such as an autonomy setting or a guardrails panel that records loose limits."
+    }
+  ]
+}

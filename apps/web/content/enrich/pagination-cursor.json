@@ -1,0 +1,24 @@
+{
+  "slug": "pagination-cursor",
+  "sourceHash": "6248902f4abf484f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cursor pagination icon for next page tokens",
+  "description": "A cursor pagination icon represents continuing a result list from the last item returned. It labels next page controls in API tools.",
+  "overview": "Cursor pagination lets a client ask for the rows that follow a known position instead of skipping a fixed number of records. That position travels as a next page token or similar marker, so the list stays stable while new rows arrive. In a product it shows up beside next page controls, token fields and API response viewers where a developer inspects the continuation value.",
+  "useCases": [
+    "The next page button under a paginated table in an API console",
+    "A response viewer that displays the returned next page token",
+    "The continuation control in a log or event stream browser"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cursor pagination icon mean?",
+      "a": "It represents continuing a list from the position where the previous page ended, rather than starting over or counting rows. The marker is often called a next page token or continuation."
+    },
+    {
+      "q": "Where should the cursor pagination icon appear in an API tool?",
+      "a": "Place it on the control that loads the next page of results and next to the field that shows or accepts a continuation token, so the link between the two is clear."
+    }
+  ]
+}

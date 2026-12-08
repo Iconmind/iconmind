@@ -1,0 +1,24 @@
+{
+  "slug": "close",
+  "sourceHash": "fb975d12225b86c4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Close icon for dismiss and cancel actions",
+  "description": "Dismissing a dialog or cancelling an action relies on the Close icon. It sits in the corner of modals and on removable chips.",
+  "overview": "For anyone building an interface, Close is the control that lets someone back out: it dismisses a dialog, cancels an action already started or removes a chip from a field. It shows up in the corner of modals and panels, on banners that can be cleared, and beside removable tags. Searches for cancel or dismiss usually land on the same symbol.",
+  "useCases": [
+    "The top corner of a modal dialog, as the control that dismisses it",
+    "A removable chip inside a multi-select field, clearing that one value",
+    "The cancel button of a confirmation prompt before a destructive action"
+  ],
+  "faqs": [
+    {
+      "q": "Does the Close icon mean cancel or dismiss?",
+      "a": "Both. The same X is used to dismiss a dialog, cancel an action in progress or remove a chip, so the label and context around it should make the outcome clear."
+    },
+    {
+      "q": "Where should a Close icon sit in a dialog?",
+      "a": "Convention places it in the top corner of the dialog, away from the primary action, so someone can leave without triggering the main button."
+    }
+  ]
+}

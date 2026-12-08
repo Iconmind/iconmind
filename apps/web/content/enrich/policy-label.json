@@ -1,0 +1,24 @@
+{
+  "slug": "policy-label",
+  "sourceHash": "43b79ed29ec46d81",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Policy label icon for tag-based access rules",
+  "description": "A policy label icon marks a tag that carries a security policy with it, used wherever access rules are attached to a resource.",
+  "overview": "A policy label is a tag that carries a security policy with it, so the rule travels with whatever it is attached to. In a product it appears wherever access rules are bound to resources: tagging a record, grouping items under one policy, or showing which tag a rule came from. Developers searching for a policy tag use it to make that link visible in the interface.",
+  "useCases": [
+    "The tag column of an access rules table, showing which policy a row belongs to",
+    "A resource detail panel where an admin attaches a policy tag to a record",
+    "The empty state of a policy list before any tags have been created"
+  ],
+  "faqs": [
+    {
+      "q": "What does a policy label represent?",
+      "a": "It represents a label with a shield inside: a tag that carries a security policy with it, so the rule stays attached to whatever the tag is applied to."
+    },
+    {
+      "q": "When should I use a policy tag instead of a plain tag?",
+      "a": "Use a policy tag when the tag is meant to carry access rules with it. A plain tag only groups or describes items, while a policy tag ties a security policy to the resource it marks."
+    }
+  ]
+}

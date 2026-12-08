@@ -1,0 +1,24 @@
+{
+  "slug": "mass-assignment",
+  "sourceHash": "6a237ab4cb074344",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mass assignment icon for over-posting risk",
+  "description": "Mass assignment icon marking where request fields are written straight to a model, used on API security and input validation screens.",
+  "overview": "Mass assignment means a request can set model fields the developer never meant to expose, because every submitted field is bound straight to the model. Teams building APIs watch for it during input handling and review. It shows up in security findings, request validation rules and code review notes about over-posting.",
+  "useCases": [
+    "A security finding row flagging an endpoint that binds request fields straight to a model",
+    "The request validation section of an API reference page",
+    "A code review comment warning about over-posting in a form handler"
+  ],
+  "faqs": [
+    {
+      "q": "What does mass assignment mean in an API?",
+      "a": "It is when fields sent in a request are written straight to a model, so a caller can set attributes the developer did not intend to expose."
+    },
+    {
+      "q": "Where does this icon belong in a security report?",
+      "a": "Next to a finding about unsafe binding or over-posting, and in request validation notes that list which fields a model may accept."
+    }
+  ]
+}

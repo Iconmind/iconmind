@@ -1,0 +1,24 @@
+{
+  "slug": "id-token",
+  "sourceHash": "eca1758eb6f4ac27",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "ID token icon for sign-in identity claims",
+  "description": "An ID token icon marks the signed claim naming the user who signed in. It appears beside identity results in auth flows.",
+  "overview": "An ID token is the signed claim a client receives after authentication, carrying the identity of the person who signed in. For anyone building auth into a product, it is the artifact that answers who the user is, separate from what they are allowed to do. It shows up in sign-in flows, token inspectors and account debugging views.",
+  "useCases": [
+    "The identity step of an OpenID Connect sign-in flow, shown beside the returned claims",
+    "A token inspector panel that decodes the ID token and lists its claims",
+    "The account debugging view where a support engineer checks who signed in"
+  ],
+  "faqs": [
+    {
+      "q": "What does an ID token tell my application?",
+      "a": "It carries the signed claims about the person who just authenticated, so the client can read who signed in. It is the identity result of the flow, not a permission grant."
+    },
+    {
+      "q": "How is an ID token different from an access token?",
+      "a": "The ID token states who signed in, while an access token is what the client presents to call an API. The identity token is meant for the client that ran the sign-in."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "otp",
+  "sourceHash": "ad59d5802650b8b9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "One-time password icon for expiring codes",
+  "description": "A one-time password icon labels entry of a six-digit code that works once and then expires, common on verification screens.",
+  "overview": "A one-time password is a six-digit code that works once and then expires, so a product shows it wherever a person proves identity a second time. Teams building sign-in and account security reach for this symbol when they need a clear marker for code entry, and it also fits recovery and authenticator setup screens.",
+  "useCases": [
+    "The code entry field on a two-factor sign-in screen",
+    "A verification step that asks for the six-digit code sent to a phone",
+    "The authenticator app setup screen where a TOTP code is confirmed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a one-time password icon represent?",
+      "a": "It represents a one-time password: a six-digit code that works once and then expires. The symbol marks places where someone enters that code to confirm identity."
+    },
+    {
+      "q": "Where should the one-time password icon appear in a sign-in flow?",
+      "a": "Put it beside the field where the six-digit code is typed, and on the screen that confirms the code has expired so the person knows to request a new one."
+    }
+  ]
+}

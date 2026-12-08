@@ -1,0 +1,24 @@
+{
+  "slug": "day-high",
+  "sourceHash": "4d0404491d001652",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Day's high icon for peak temperature",
+  "description": "The Day's high icon marks the maximum temperature reached in a forecast or a station reading, shown beside the current value.",
+  "overview": "For anyone building a weather product, the day's high is the number people check before deciding how to dress or when to go outside. It appears next to the current temperature in forecasts, in daily summaries and in station readouts, often paired with the low for the same day. Searches for max-temp and hottest usually land on this same reading.",
+  "useCases": [
+    "The daily forecast row in a weather app, beside the current temperature",
+    "A station summary panel listing the maximum temperature for the day",
+    "The header of an hourly forecast showing the peak expected later"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Day's high icon mean?",
+      "a": "It stands for the maximum temperature reached or expected during the day, the highest reading in a forecast or a station record."
+    },
+    {
+      "q": "Where should the Day's high icon sit next to the current temperature?",
+      "a": "Place it beside or just under the current reading in a forecast or summary, so the peak for the day is easy to compare with what it is now."
+    }
+  ]
+}

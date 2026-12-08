@@ -1,0 +1,24 @@
+{
+  "slug": "cheap-model",
+  "sourceHash": "ea734b9b70dd7bf2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cheap model icon for economy tier routing",
+  "description": "Route easy requests to the inexpensive model and mark that choice with the cheap model icon in a routing or cost view.",
+  "overview": "Routing easy requests to an inexpensive model keeps inference costs down, and this icon gives that choice a consistent mark in a product. It appears wherever a team picks a model tier, reviews where requests went, or compares spend across models. Builders also know the concept as the economy tier of low-cost inference.",
+  "useCases": [
+    "The model selector in a chat or API playground, on the low-cost tier",
+    "A routing rule editor that sends simple prompts to the cheap model",
+    "The cost breakdown panel of an inference dashboard, labelled economy tier"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cheap model icon mean?",
+      "a": "It stands for the inexpensive model you route easy requests to, the low-cost option chosen when a request does not need a larger model."
+    },
+    {
+      "q": "Where should the cheap model icon appear in a product?",
+      "a": "Anywhere a team chooses or reviews model tiers: model selectors, routing rule editors and cost breakdown panels that show which requests went to the economy tier."
+    }
+  ]
+}

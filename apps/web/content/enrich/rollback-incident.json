@@ -1,0 +1,24 @@
+{
+  "slug": "rollback-incident",
+  "sourceHash": "783c4785c650101a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rollback icon for reverting a change",
+  "description": "The rollback icon stands for undoing a change that caused trouble. Teams use it on deploy history and incident response screens.",
+  "overview": "A rollback is the step a team takes when a recent change is causing an outage: the deploy or configuration edit is reversed to return the system to its last known good state. In a product, the rollback action belongs on deploy history, release detail and incident response screens, close to the change it undoes and the state it restores.",
+  "useCases": [
+    "The action button on a failed deploy record in the release history list",
+    "A recovery step in the incident timeline while responders work the outage",
+    "The confirm dialog shown before a recent configuration change is reverted"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rollback icon mean?",
+      "a": "It marks the action that reverses a change, such as a deploy or configuration edit, to return a system to its previous state and stop an incident."
+    },
+    {
+      "q": "When should a rollback action appear in an interface?",
+      "a": "Next to a recent deploy or change that may need undoing, and in incident response views where responders decide how to recover the service."
+    }
+  ]
+}

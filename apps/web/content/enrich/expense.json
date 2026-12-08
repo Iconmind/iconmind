@@ -1,0 +1,24 @@
+{
+  "slug": "expense",
+  "sourceHash": "ecce67a1de955fb1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Expense icon for outgoing spend and money out",
+  "description": "An Expense icon marks money that went out of a wallet, used for spend and outgoing cost on a ledger row or budget line.",
+  "overview": "Expense covers money that went out: a recorded payment, a cost booked against a budget, a spend line in a report. For a product team it labels the side of the ledger where funds leave, so a user can tell a payment from a deposit at a glance. It shows up in transaction lists, budget breakdowns and spend summaries.",
+  "useCases": [
+    "The outgoing column of a transaction list, next to each recorded payment",
+    "A budget breakdown row that totals spend against a category",
+    "The spend summary card on a finance dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Expense icon mean?",
+      "a": "It shows a wallet with an arrow leaving it, meaning money that went out. Use it for spend, outgoing cost and recorded payments, as opposed to money coming in."
+    },
+    {
+      "q": "Where should an Expense icon go in a finance interface?",
+      "a": "Put it where outgoing money is listed or totalled: a transaction row, a budget line or a spend summary. It helps a user tell a payment from a deposit at a glance."
+    }
+  ]
+}

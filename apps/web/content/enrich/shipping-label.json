@@ -1,0 +1,24 @@
+{
+  "slug": "shipping-label",
+  "sourceHash": "fa3307d68362105d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shipping label icon for parcel address details",
+  "description": "A shipping label icon stands for the printed address slip fixed to a parcel, used in order tracking and dispatch screens.",
+  "overview": "A shipping label carries the delivery address for a parcel, so the concept covers both the printed slip and the step where that address is produced. In a product it appears wherever an order moves toward dispatch: order detail pages, fulfilment queues and tracking views. Searchers also reach it as an address label, the same slip under another name.",
+  "useCases": [
+    "The label preview panel on an order detail page before dispatch",
+    "A print label action in the fulfilment queue for a packed parcel",
+    "The address block on a shipment tracking screen after handover"
+  ],
+  "faqs": [
+    {
+      "q": "What does a shipping label icon represent?",
+      "a": "It represents the address slip attached to a parcel, showing where the parcel is going. In an interface it marks the label itself or the step where the delivery address is produced."
+    },
+    {
+      "q": "Where should a shipping label icon appear in an order flow?",
+      "a": "Common places are the order detail page, the fulfilment queue where parcels are packed, and the tracking screen. It fits any control that previews or prints the address slip."
+    }
+  ]
+}

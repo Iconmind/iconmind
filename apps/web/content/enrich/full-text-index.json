@@ -1,0 +1,24 @@
+{
+  "slug": "full-text-index",
+  "sourceHash": "516aa66149bcf073",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Full-text index icon for text search",
+  "description": "Full-text index icon marks words indexed for phrase lookup rather than exact value matching, as used in search and query screens.",
+  "overview": "A full-text index lets a database find words inside stored text, so a query matches a phrase rather than an exact value. For anyone building a product, it is the piece that makes search over documents, notes or messages return sensible results. It shows up in schema diagrams, query builders and search configuration screens.",
+  "useCases": [
+    "The search configuration panel where a column is marked for full-text indexing",
+    "A schema diagram showing the index that supports phrase queries on a text column",
+    "The query builder step where a text search condition is added to a report"
+  ],
+  "faqs": [
+    {
+      "q": "What does a full-text index do that a normal index does not?",
+      "a": "A normal index looks up a whole value, while a full-text index stores the words of a text so a phrase can be found inside it. That is why it is also searched as full text search."
+    },
+    {
+      "q": "When should I use the full-text index icon in a diagram?",
+      "a": "Use it wherever a text column is indexed for word or phrase lookup, such as a schema diagram, a search settings screen or a query plan, so readers can tell it apart from a value index."
+    }
+  ]
+}

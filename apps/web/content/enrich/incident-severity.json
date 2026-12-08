@@ -1,0 +1,24 @@
+{
+  "slug": "incident-severity",
+  "sourceHash": "4820a79bc03fd7be",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Incident severity icon for alert triage",
+  "description": "Incident severity icon: it stands for how bad one incident is, used where responders rank alerts and decide which to handle first.",
+  "overview": "Severity tells a responder how bad one incident is before they open it, which is the first thing triage needs. In a product it shows up as a marker on alert rows, on incident detail headers and in filters that narrow a queue to the most serious items. Teams also search for it as a severity level indicator when they build escalation rules.",
+  "useCases": [
+    "The severity column of an on-call alert queue, ranked from most to least serious",
+    "A filter control that narrows the incident list to one severity level",
+    "The header of an incident detail page, next to the current status"
+  ],
+  "faqs": [
+    {
+      "q": "What does incident severity mean on an alert?",
+      "a": "It records how bad one incident is, so responders can rank alerts and decide which to handle first. Severity is set per incident and shown beside it in queues and detail views."
+    },
+    {
+      "q": "How is severity different from priority?",
+      "a": "Severity describes how bad the incident itself is, while priority is the order responders choose to work in. The two are related, and people often search for this icon using either word."
+    }
+  ]
+}

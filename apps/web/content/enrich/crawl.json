@@ -1,0 +1,24 @@
+{
+  "slug": "crawl",
+  "sourceHash": "c55d9fd6500720aa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Crawl icon for spider and scrape jobs",
+  "description": "Crawl icon: a spider that follows every link it finds and scrapes page after page. It marks ingestion jobs that walk a whole site.",
+  "overview": "Crawl covers the ingestion stage where a spider follows every link it finds and scrapes page after page, so a single starting URL can turn into a full set of documents. In a product it shows up in ingestion pipelines, job lists and run details, where it tells people the step is still walking links rather than fetching one page. Searches for web crawler and scrape often land here.",
+  "useCases": [
+    "The source setup screen where a team enters a starting URL for a new ingestion job",
+    "The run detail view that lists pages found and scraped as the spider walks the site",
+    "A job status badge showing that link following is still in progress"
+  ],
+  "faqs": [
+    {
+      "q": "What does the crawl icon mean?",
+      "a": "It stands for a spider that follows every link it finds and scrapes page after page, the ingestion step that turns a site into a set of documents."
+    },
+    {
+      "q": "When should I use the crawl icon instead of a single-page fetch icon?",
+      "a": "Use it when the job follows links across a site and scrapes many pages. A single-page fetch covers one URL, while crawl covers the whole walk."
+    }
+  ]
+}

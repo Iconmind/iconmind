@@ -1,0 +1,24 @@
+{
+  "slug": "object-detect",
+  "sourceHash": "3f9b50b048a8fc77",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Object detection icon for labelled boxes",
+  "description": "Object detection icon marks the labelled bounding box drawn around a thing the model found in an image, used in vision result views.",
+  "overview": "Object detection covers the step where a model reports what it found and where: a labelled bounding box around each thing in an image. Teams building vision features use it to mark result views, review queues and confidence readouts, so a reviewer can see the box and its label together.",
+  "useCases": [
+    "The result view of a computer vision model that lists each labelled bounding box",
+    "A review queue where a person checks the label on each detected object",
+    "The inference output panel showing boxes drawn over an uploaded image"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bounding box mean in object detection?",
+      "a": "It is the rectangle drawn around the thing the model found, paired with a label naming that object. The icon shows this box and label as one result."
+    },
+    {
+      "q": "Where does the object detection icon belong in a vision tool?",
+      "a": "On result views, review queues and inference output panels, next to the boxes and labels a model returns for an image."
+    }
+  ]
+}

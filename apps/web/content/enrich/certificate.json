@@ -1,0 +1,24 @@
+{
+  "slug": "certificate",
+  "sourceHash": "d353c12320440904",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Certificate icon for signed proof and trust",
+  "description": "Certificate icon: signed proof that a site, a key or a person is what it claims to be, shown in security and compliance screens.",
+  "overview": "A certificate is signed proof that a site, a key or a person is what it claims to be, so the concept comes up whenever a product has to show that something is verified. In an interface it appears next to domains, keys and identities that carry a signature, and in the screens where teams review, renew or revoke that trust. Searches for x509 and attestation usually land here.",
+  "useCases": [
+    "The padlock and certificate details panel in a browser's site information view",
+    "A row in a TLS certificate inventory showing expiry and issuing authority",
+    "The verification badge on a signed build or release in a compliance log"
+  ],
+  "faqs": [
+    {
+      "q": "What does a certificate icon mean in a security interface?",
+      "a": "It marks signed proof that a site, a key or a person is what it claims to be, so people can tell a verified item from an unverified one at a glance."
+    },
+    {
+      "q": "When should I use a certificate icon instead of a padlock?",
+      "a": "Use it where the subject is the certificate itself, such as an x509 record, a signature or an attestation, and keep it for the places where that proof is shown or managed."
+    }
+  ]
+}

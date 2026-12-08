@@ -1,0 +1,24 @@
+{
+  "slug": "agent-pulse",
+  "sourceHash": "fc081982cc520621",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent pulse icon for keepalive signals",
+  "description": "The agent pulse icon stands for the periodic sign that a run is still alive, shown in execution monitors and status bars.",
+  "overview": "A pulse is the small recurring signal that tells you a run has not stalled or died quietly. For anyone building execution tooling, it is the difference between assuming an agent is working and knowing it. It shows up in run monitors, status bars and health checks where a stale heartbeat needs to be spotted quickly.",
+  "useCases": [
+    "The status bar of a run monitor, showing the last heartbeat received",
+    "A health check panel where a missing pulse flags a stalled agent",
+    "The run detail header, next to the elapsed time and current step"
+  ],
+  "faqs": [
+    {
+      "q": "What does a heartbeat mean for an agent run?",
+      "a": "It is the recurring sign that the run is still alive and responding. A gap in the pulse suggests the agent has stalled or stopped, so the run needs attention."
+    },
+    {
+      "q": "Where should a liveness signal appear in an interface?",
+      "a": "Anywhere someone watches a run: status bars, run detail headers and health check panels. The signal should be visible without opening a separate log view."
+    }
+  ]
+}

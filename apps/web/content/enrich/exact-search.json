@@ -1,0 +1,24 @@
+{
+  "slug": "exact-search",
+  "sourceHash": "fe89eaf95a4d4ce8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Exact search icon for precise term matching",
+  "description": "Exact search icon, used where a query must return the one precise match for the term rather than close results.",
+  "overview": "Exact search covers the case where a query has to return the one precise match for the term, not a list of close results. Product teams use it to mark a search mode, a filter or a result state where accuracy matters more than recall.",
+  "useCases": [
+    "Search mode toggle on a document lookup screen",
+    "Result badge on a query that returned one precise match",
+    "Filter option for exact match in a records search bar"
+  ],
+  "faqs": [
+    {
+      "q": "What does the exact search icon mean?",
+      "a": "It stands for a search that returns the one precise match for the exact term, rather than close or partial results."
+    },
+    {
+      "q": "When should I show the exact search icon?",
+      "a": "Show it wherever a query is limited to exact match, such as a search mode switch, a filter or a result state that confirms one precise hit."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "filtered-list",
+  "sourceHash": "8fea1b551a16f4ff",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Filtered list icon for filter results",
+  "description": "Use the filtered list icon where a table shows narrowed rows after a query, so people can tell the view is a subset of the full data.",
+  "overview": "A filtered list is what a table or report shows once a query has removed the rows that do not match. For anyone building analytics or admin screens, the concept is about making that narrowed state visible, so people know they are looking at results rather than the whole data set. It appears beside result counts, active filter chips and empty states.",
+  "useCases": [
+    "The result count above a data table once a filter is applied",
+    "An active filter chip showing which condition narrowed the rows",
+    "The empty state shown when no rows match the current filter"
+  ],
+  "faqs": [
+    {
+      "q": "What does a filtered list icon mean?",
+      "a": "It represents the rows that passed through a filter: the narrowed results a table or report shows after a query, rather than the full set of records."
+    },
+    {
+      "q": "When should I show a filtered list icon instead of a plain list icon?",
+      "a": "Show it once a filter is active and the table displays only matching rows. A plain list icon fits the unfiltered view, where every record is shown."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "debate",
+  "sourceHash": "030ac48d5221c757",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Debate icon for adversarial agent arguments",
+  "description": "The debate icon marks a step where two agents argue one question, common in multi-agent run logs and agent setup screens.",
+  "overview": "Debate covers the pattern where two agents take opposing sides of one question and argue it, so the answer that comes out has been tested rather than accepted first time. In a product it shows up wherever you configure or watch a multi-agent run: the step that pairs the agents, the transcript of their exchange, and the result that follows. People also reach for it under the phrase adversarial agents.",
+  "useCases": [
+    "The step in a multi-agent setup screen that pairs two agents to argue one question",
+    "A run log entry showing the exchange between the two sides before the answer",
+    "The result panel that presents the improved answer after the argument ends"
+  ],
+  "faqs": [
+    {
+      "q": "What does the debate icon mean in a multi-agent setup?",
+      "a": "It marks the pattern where two agents argue one question from opposing sides, and the better answer comes out at the end of that exchange."
+    },
+    {
+      "q": "When should I use the debate icon instead of a general agent icon?",
+      "a": "Use it when the step involves two agents arguing one question, such as the pairing step or the transcript, rather than a single agent working alone."
+    }
+  ]
+}

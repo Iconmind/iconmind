@@ -1,0 +1,24 @@
+{
+  "slug": "purge-cache",
+  "sourceHash": "049707db92885370",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Purge cache icon for clearing stored content",
+  "description": "Purge cache icon marks the action that flushes stored content so it is fetched fresh again, used on cache management screens.",
+  "overview": "Purging a cache means deliberately emptying stored content so the next request goes back to the source and fetches it fresh. For anyone building a product, the icon labels the action that does this, usually next to a cache entry, a zone or an entire environment. It also appears in confirmation dialogs and status rows where someone has just invalidated all.",
+  "useCases": [
+    "The flush button on a cache management screen listing stored entries",
+    "A confirmation dialog before invalidating all content for a site",
+    "The status row shown after a cache purge completes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the purge cache icon mean?",
+      "a": "It marks the action that flushes stored content on purpose so it is fetched fresh, and it is also used to show that a purge has happened."
+    },
+    {
+      "q": "When should I use the purge cache icon instead of a refresh icon?",
+      "a": "Use it for clearing stored content so it is fetched fresh, not for reloading a view. The flush, clear and evict tags point to that emptying action."
+    }
+  ]
+}

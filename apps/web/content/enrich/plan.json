@@ -1,0 +1,24 @@
+{
+  "slug": "plan",
+  "sourceHash": "737ec0611c620c10",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Plan icon for agent steps and task lists",
+  "description": "The plan icon marks the ordered steps an agent will take before acting, so it fits planning panels and run previews.",
+  "overview": "A plan is the ordered list of steps an agent intends to take before it acts, so anyone building an agent product needs a clear way to show that sequence to the user. The icon appears wherever that list is displayed or reviewed: a planning panel before a run starts, a step list attached to a task, or a checklist of actions the agent proposes. Teams also search for it as a todo or task list marker when the steps are shown as items to confirm.",
+  "useCases": [
+    "The planning panel that previews an agent's ordered steps before a run starts",
+    "A step list attached to a running task, showing which actions are done and which remain",
+    "The review screen where a user confirms or edits the proposed steps before the agent acts"
+  ],
+  "faqs": [
+    {
+      "q": "What does the plan icon represent in an agent interface?",
+      "a": "It represents the ordered list of steps an agent intends to take before it acts, which is why it labels planning panels, step lists and run previews."
+    },
+    {
+      "q": "Is the plan icon the same as a checklist or todo icon?",
+      "a": "It is often searched for as a todo, checklist, task list or roadmap marker, and it fits any screen that shows steps in order, whether proposed by an agent or listed for a user."
+    }
+  ]
+}

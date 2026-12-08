@@ -1,0 +1,24 @@
+{
+  "slug": "memory-index",
+  "sourceHash": "3d5246e0cb43ff51",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory index icon for AI memory lookup",
+  "description": "The memory index icon stands for the lookup that finds a stored memory by what it is about, shown in AI context and retrieval panels.",
+  "overview": "A memory index is the lookup layer that lets an AI product find a stored memory by what it is about rather than by when it was saved. Teams building assistants and agents use it to keep context retrievable as the store grows. It shows up in retrieval settings, memory browsers and indexing status views.",
+  "useCases": [
+    "The retrieval settings panel where an assistant's memory lookup is configured",
+    "A memory browser listing stored entries that can be searched by topic",
+    "The indexing status row in an AI context dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a memory index icon represent?",
+      "a": "It represents the index that finds a memory by what it is about, the lookup step between a stored memory and the moment a product needs it."
+    },
+    {
+      "q": "Where does memory indexing appear in an AI product?",
+      "a": "Memory indexing appears wherever stored context is prepared for retrieval, such as retrieval settings, memory browsers and status views that report how the index is built."
+    }
+  ]
+}

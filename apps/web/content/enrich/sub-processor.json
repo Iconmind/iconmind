@@ -1,0 +1,24 @@
+{
+  "slug": "sub-processor",
+  "sourceHash": "70d9c8b97808c2d8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sub-processor icon for vendor and GDPR lists",
+  "description": "A sub-processor icon marks a vendor that handles data on behalf of another processor, shown in compliance and vendor screens.",
+  "overview": "A sub-processor is a party a processor brings in to handle personal data, so the concept matters to anyone mapping data flows for GDPR work. In a product it appears wherever vendor relationships are recorded: a processor's own records, a customer-facing sub-processor list, and the review screens where those entries are approved.",
+  "useCases": [
+    "The sub-processor list a processor publishes for its customers",
+    "Vendor records that flag a downstream processor alongside its parent",
+    "The approval step before a new sub-processor is added to a data flow"
+  ],
+  "faqs": [
+    {
+      "q": "What does the sub-processor icon mean?",
+      "a": "It marks a party that processes personal data on behalf of another processor, rather than the controller. The drawing shows a machine frame with a line and one beneath it, a processor used by a processor."
+    },
+    {
+      "q": "Where should a sub-processor icon appear in a product?",
+      "a": "Use it on any screen that records vendor roles: a published sub-processor list, a vendor detail panel, or the review step where a downstream processor is added to a data flow."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "role-binding",
+  "sourceHash": "22dd1b9973a7488d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Role binding icon for namespace access control",
+  "description": "Grant role screens and RBAC summaries use the role binding icon to show which subject holds permissions in a namespace.",
+  "overview": "A role binding is the record that connects a subject, such as a user or group, to the permissions defined by a role inside a namespace. For anyone building access control into a product, it is the point where an identity meets a set of allowed actions, so it belongs on screens that list, create or audit grants. Teams searching for a grant role symbol will find it fits wherever bindings are shown next to their subjects.",
+  "useCases": [
+    "The subject column of a namespace access control table listing each binding",
+    "A grant role form where an admin picks a subject and a role to bind",
+    "The audit view that shows which permissions a user gained through a binding"
+  ],
+  "faqs": [
+    {
+      "q": "What does a role binding represent?",
+      "a": "It represents the link between a subject and the permissions granted in a namespace, showing who is bound to which role."
+    },
+    {
+      "q": "Where does the role binding icon belong in an interface?",
+      "a": "On access control screens: tables that list bindings, forms that grant a role to a subject, and audit views that review permissions."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "sli",
+  "sourceHash": "333cb331ac910b1c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SLI icon for measured service level indicators",
+  "description": "Use the SLI icon where a service level indicator is shown, such as a latency or error rate metric on a dashboard.",
+  "overview": "An SLI, or service level indicator, is the actual measurement you take from a running service, such as latency p99 or error rate. In a product, it appears wherever teams display or compare those measurements, from observability dashboards to service health summaries. The icon gives that measured value a consistent visual marker.",
+  "useCases": [
+    "The latency p99 tile on a service health dashboard",
+    "An error rate column in a metrics table",
+    "The measured value label in an SLO review screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does an SLI icon represent?",
+      "a": "It represents a service level indicator, the measured value such as latency or error rate that teams track to understand how a service is performing."
+    },
+    {
+      "q": "Where should the SLI icon appear in an interface?",
+      "a": "Place it next to any service level indicator shown in a dashboard, metrics table or review screen, so the measured value is easy to identify."
+    }
+  ]
+}

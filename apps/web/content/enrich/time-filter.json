@@ -1,0 +1,24 @@
+{
+  "slug": "time-filter",
+  "sourceHash": "b520dc0f05ffaf84",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Time filter icon for narrowing results by time",
+  "description": "A time filter icon represents narrowing results to a set window of time. It labels date range controls on dashboards and logs.",
+  "overview": "A time filter lets someone narrow a list, report or feed to a chosen window, such as the last day or a custom date range. In a product it marks the control that sets that window, so people can tell at a glance which period the data on screen covers. It shows up on dashboards, activity logs and search results where the date range changes what is listed.",
+  "useCases": [
+    "The date range picker at the top of an analytics dashboard",
+    "A control on the activity log that limits entries to the last week",
+    "The filter panel of a search results page, set to a custom time window"
+  ],
+  "faqs": [
+    {
+      "q": "What does a time filter icon mean?",
+      "a": "It stands for narrowing results to a window of time. The timer dial with a funnel shows that the control sets a date range, so the list or report on screen covers only the period chosen."
+    },
+    {
+      "q": "Where should a date range filter icon be placed?",
+      "a": "Put it on or beside the control that sets the window, such as a date range picker on a dashboard, a log or a search results page, so people can see which period the data covers."
+    }
+  ]
+}

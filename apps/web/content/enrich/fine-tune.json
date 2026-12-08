@@ -1,0 +1,24 @@
+{
+  "slug": "fine-tune",
+  "sourceHash": "c16436bf4ab65ff7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fine-tune icon for a small model adjustment",
+  "description": "Fine-tune icon: a small extra pass that adapts a model to a domain instead of retraining it from scratch.",
+  "overview": "Fine-tuning means taking a model that already works and giving it a small extra pass so it fits a particular domain or task, instead of retraining it from scratch. In a product, the concept shows up wherever teams prepare, run or review that extra pass, from a training job list to the settings that describe the data being used. People also search for it as a small adjustment or a nudge to an existing model.",
+  "useCases": [
+    "The training job list where a fine-tune run sits beside full training runs",
+    "A model settings panel that sets the data and scope of the extra pass",
+    "The review step after a tune, comparing the adapted model with its base"
+  ],
+  "faqs": [
+    {
+      "q": "What does fine-tuning mean compared with retraining?",
+      "a": "Fine-tuning gives a model a small extra pass so it adapts to a domain or task. Retraining builds the model again from the start, which is a larger job."
+    },
+    {
+      "q": "When would I use the Fine-tune icon in an interface?",
+      "a": "Use it wherever a small extra pass on an existing model is set up, run or reviewed, such as a training job list or a model settings panel."
+    }
+  ]
+}

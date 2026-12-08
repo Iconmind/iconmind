@@ -1,0 +1,24 @@
+{
+  "slug": "product-variant",
+  "sourceHash": "5d53bfb94d519317",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Product variant icon for options and SKUs",
+  "description": "Choosing between versions of one item: the product variant icon marks the option pickers on a product page.",
+  "overview": "A product variant is one item sold in more than one version, such as a size, colour or model. For a store team this means each version needs its own option, stock level and SKU, and the interface has to make that choice clear before someone adds the item to a cart. The icon shows up wherever those versions are listed or picked.",
+  "useCases": [
+    "The size and colour pickers on a product detail page",
+    "A stock table row that lists each SKU variant separately",
+    "The variant selector inside a quick add to cart panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the product variant icon mean?",
+      "a": "It stands for one product offered in more than one version. The box with two points in it shows the same item existing as several options, such as a size, colour or model."
+    },
+    {
+      "q": "When should I use the product variant icon instead of a plain product icon?",
+      "a": "Use it where the choice between versions matters, such as option pickers or a SKU list. A plain product icon suits a single item with no options to choose from."
+    }
+  ]
+}

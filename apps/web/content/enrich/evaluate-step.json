@@ -1,0 +1,24 @@
+{
+  "slug": "evaluate-step",
+  "sourceHash": "8e53354ef5ce673e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Evaluate step icon for verify and assert",
+  "description": "A flow pauses at an evaluate step to confirm the last action worked. The icon labels that check on run timelines and execution logs.",
+  "overview": "An evaluate step is the checkpoint in an execution flow where the result of the previous step is checked before the next one is allowed to run. For teams building agents or pipelines, it is the visible point where a run can stop, retry or continue. It shows up on run timelines, execution logs and gate checks in a flow editor.",
+  "useCases": [
+    "The checkpoint marker between steps on an agent run timeline",
+    "A gate check row in an execution log that shows the last step passed",
+    "The verify step node in a flow editor before the next action runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does an evaluate step mean in an agent flow?",
+      "a": "It is the point where the run checks whether the last step worked before taking the next one. If the check fails, the flow can stop or retry instead of continuing."
+    },
+    {
+      "q": "When should I use the Evaluate step icon instead of a plain checkmark?",
+      "a": "Use it where the check is a step in a sequence, such as a gate in a flow editor or a row in an execution log. A plain checkmark marks a finished item, not a decision point in a run."
+    }
+  ]
+}

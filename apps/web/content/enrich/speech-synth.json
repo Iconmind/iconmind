@@ -1,0 +1,24 @@
+{
+  "slug": "speech-synth",
+  "sourceHash": "c5b8e56a446b6a88",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Speech synthesis icon for voice output",
+  "description": "Speech synthesis icon, used where written text is converted into spoken audio, such as a read aloud button.",
+  "overview": "Speech synthesis covers any interface where written text becomes spoken audio. Teams building reading tools, assistants or accessibility features use it to mark the control that starts playback, so users know a block of text can be heard rather than read. It is also searched as text to speech.",
+  "useCases": [
+    "The read aloud button beside an article or document body",
+    "A voice selection control in a text to speech settings panel",
+    "The speak state shown while generated audio is playing"
+  ],
+  "faqs": [
+    {
+      "q": "What does the speech synthesis icon represent?",
+      "a": "It stands for text to speech: written lines being turned into sound waves, so a block of text can be heard as spoken audio."
+    },
+    {
+      "q": "Where should a text to speech control appear in an interface?",
+      "a": "Next to the text it reads, as a read aloud button, and in settings where users pick a voice or start playback of generated audio."
+    }
+  ]
+}

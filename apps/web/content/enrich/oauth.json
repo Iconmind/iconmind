@@ -1,0 +1,24 @@
+{
+  "slug": "oauth",
+  "sourceHash": "0f70dc5aaef5671c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "OAuth icon for delegated access and tokens",
+  "description": "OAuth icon for delegated access, used where an app asks a user to grant a third party limited access to an account.",
+  "overview": "OAuth covers the moment a user lets one application act on their behalf in another, without handing over a password. In a product it appears wherever access is granted, reviewed or revoked: consent screens, connected app lists and token settings. Developers also search for it as delegated access, the plain description of what the grant does.",
+  "useCases": [
+    "The consent screen where a user approves an app's request for access to their account",
+    "A connected apps list in account settings, with a revoke control per grant",
+    "The token section of an API dashboard showing scopes issued to a client"
+  ],
+  "faqs": [
+    {
+      "q": "What does the OAuth icon represent?",
+      "a": "A delegated grant of access: somebody else's key lent to you, so an application can act on a user's behalf with limits the user approves."
+    },
+    {
+      "q": "Where should an OAuth icon appear in an interface?",
+      "a": "On consent and authorisation screens, in connected app or token lists, and next to controls that review or revoke a grant."
+    }
+  ]
+}

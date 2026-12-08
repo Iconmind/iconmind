@@ -1,0 +1,24 @@
+{
+  "slug": "chart-heatmap",
+  "sourceHash": "8dcf314c5452b62d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Heatmap icon for density and intensity grids",
+  "description": "A heatmap icon stands for a grid of cells shaded by value density, used wherever a dashboard plots intensity across rows and columns.",
+  "overview": "A heatmap turns a table of numbers into a grid of shaded cells, so a viewer can spot dense clusters and quiet areas without reading each value. Product teams reach for it when the question is where activity concentrates, such as which days or regions carry the most load. The icon labels that view in a chart picker, a dashboard panel header or a report section.",
+  "useCases": [
+    "The chart type selector in an analytics dashboard, next to line and bar options",
+    "A weekly activity panel where each cell stands for one day of usage",
+    "The report builder step that lets a user switch a data table into a shaded grid"
+  ],
+  "faqs": [
+    {
+      "q": "What does a heatmap icon represent in a chart menu?",
+      "a": "It marks the option that draws a grid of cells shaded by value, so density and intensity across two dimensions can be read at a glance instead of as raw numbers."
+    },
+    {
+      "q": "When should I use a heatmap instead of a bar chart?",
+      "a": "Use it when values sit on a grid of two dimensions, such as day against hour, and the pattern of dense and sparse cells matters more than exact figures. A bar chart suits single comparisons."
+    }
+  ]
+}

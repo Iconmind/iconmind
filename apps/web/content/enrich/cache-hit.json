@@ -1,0 +1,24 @@
+{
+  "slug": "cache-hit",
+  "sourceHash": "391d6c8f1c4b57da",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cache hit icon for served from cache responses",
+  "description": "The cache hit icon stands for a request served from stored data. It marks fast path results in request logs and dashboards.",
+  "overview": "A cache hit means a request was answered from stored data without going back to the source, so the response comes back fast. For anyone building a product, it is a state worth surfacing: it tells a team how much traffic the cache absorbs and where a slow path still runs. It shows up in request logs, performance dashboards and cache status badges.",
+  "useCases": [
+    "The cache status column in a request log, marking responses served from cache",
+    "A performance dashboard tile counting cache hits against total requests",
+    "The response detail panel of an API request, showing a fast path result"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cache hit mean?",
+      "a": "A cache hit means the requested data was found in the cache and served from there, so the request did not have to ask the origin or another service for it."
+    },
+    {
+      "q": "When should a cache hit icon appear in an interface?",
+      "a": "Use it wherever a request or lookup was answered from stored data, such as a cache status column in a request log or a dashboard tile counting hits against total requests."
+    }
+  ]
+}

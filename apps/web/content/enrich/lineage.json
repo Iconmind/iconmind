@@ -1,0 +1,24 @@
+{
+  "slug": "lineage",
+  "sourceHash": "9aec8c3a8d58c169",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lineage icon for data provenance and upstream",
+  "description": "The Lineage icon represents where data came from and what was derived from it, and it appears in catalog and pipeline views.",
+  "overview": "Lineage answers a question that comes up whenever a dataset looks wrong or is about to change: where did this come from, and what was built on top of it. In a data catalog it shows up as a tab or panel beside a table, listing upstream sources and downstream dependents so an engineer can trace a value back or judge the impact of a change.",
+  "useCases": [
+    "The provenance tab on a dataset page in a data catalog",
+    "An impact analysis panel shown before a schema change is merged",
+    "The upstream sources column in a pipeline monitoring view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Lineage icon mean?",
+      "a": "It stands for data provenance: where a piece of data came from and what was derived from it. Teams use it to mark views that trace upstream sources and downstream dependents."
+    },
+    {
+      "q": "When should I use a lineage icon instead of a trace icon?",
+      "a": "Use it where the subject is the origin and derivation of data, such as a catalog panel or an impact analysis view. A trace icon suits request or error paths rather than data provenance."
+    }
+  ]
+}

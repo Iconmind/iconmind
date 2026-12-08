@@ -1,0 +1,24 @@
+{
+  "slug": "ci",
+  "sourceHash": "e3e81891e27cae2d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Continuous integration icon for CI pipelines",
+  "description": "Builds and tests run automatically as soon as a change lands, and the continuous integration icon shows that state in a pipeline view.",
+  "overview": "Continuous integration means every change is built and tested automatically as soon as it lands, so a team sees breakage early instead of at release time. In a product, the concept appears wherever a pipeline reports the result of a build or test run, and where a merge request shows its checks. People often reach for it when they search for a pipeline or build status symbol.",
+  "useCases": [
+    "The checks panel of a merge request showing whether the latest build passed",
+    "A CI dashboard row that reports the test result for each recent commit",
+    "The build stage column in a pipeline view of a deployment screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the continuous integration icon mean?",
+      "a": "It stands for every change being built and tested automatically as soon as it lands, which is the practice the icon is named after."
+    },
+    {
+      "q": "Where should a CI status icon appear in an interface?",
+      "a": "Next to the result of a build or test run, in a merge request checks panel or a pipeline view, so the current state of a change is visible at a glance."
+    }
+  ]
+}

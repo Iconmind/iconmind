@@ -1,0 +1,24 @@
+{
+  "slug": "saved-event",
+  "sourceHash": "30eefd75e63bc6ef",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Saved event icon for bookmarks and triggers",
+  "description": "A saved event icon marks an event kept for later, shown in lists and trigger settings where people bookmark what they want to revisit.",
+  "overview": "A saved event is an event someone has kept for later, so the icon pairs a bookmark with a bolt to signal both storage and a trigger. In a product it appears wherever events are listed or configured, letting people mark one to revisit or reuse without searching again. It also fits the bookmark event idea: a quick way to flag an event from a feed or history view.",
+  "useCases": [
+    "The bookmark control on each row of an event history list",
+    "A saved events section in the trigger configuration panel",
+    "The empty state shown when no events have been kept yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the saved event icon mean?",
+      "a": "It stands for an event kept for later. The bookmark and bolt together show that an event has been saved so it can be revisited or used again."
+    },
+    {
+      "q": "Where should a saved event icon appear in an interface?",
+      "a": "Use it on bookmark controls in event lists, in a saved events section of trigger settings, and in empty states where no events have been kept yet."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "treasure-chest",
+  "sourceHash": "93a354a5199954a2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Treasure icon for loot and reward states",
+  "description": "A treasure icon marks a chest with its lid up, the moment loot is found. It appears in game reward screens and collection panels.",
+  "overview": "For a game team, the treasure concept covers the moment a reward is claimed: a chest with its lid up signals that loot has been found. It belongs in the parts of a product where players collect what they earned, such as reward screens and inventory views. Some people search for it as found it, which matches the state the drawing shows.",
+  "useCases": [
+    "The reward summary at the end of a level, shown once the chest has been opened",
+    "An inventory slot that marks a collected item as loot",
+    "A quest log entry that reads found it after the player claims the reward"
+  ],
+  "faqs": [
+    {
+      "q": "What does the treasure icon mean?",
+      "a": "It shows a chest with its lid up, standing for treasure that has been found, so it reads as a reward or loot state rather than a closed container."
+    },
+    {
+      "q": "Where should a treasure icon go in a game interface?",
+      "a": "Put it where loot is claimed or listed: reward screens, inventory slots and quest entries that report a find. It signals the found state, not a locked or unopened chest."
+    }
+  ]
+}

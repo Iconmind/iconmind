@@ -1,0 +1,24 @@
+{
+  "slug": "user-back",
+  "sourceHash": "9ebc15bd03d72c7d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User back icon for returning users",
+  "description": "Use the user back icon for returning users and previous accounts. It belongs in account switchers and session lists.",
+  "overview": "User back covers two related ideas: a person who has returned to a product, and the action of handing a person back to a previous account or step. In a product it shows up in account switchers, session lists and sign-in flows where someone moves between profiles. Searches for returning user and previous user both point here.",
+  "useCases": [
+    "The account switcher menu in a workspace app, next to the option to return to a previous profile",
+    "A session list on an admin screen marking a returning user",
+    "The back control on a sign-in step that hands a person to their previous account"
+  ],
+  "faqs": [
+    {
+      "q": "What does the user back icon mean?",
+      "a": "It represents a returning user or the act of handing a person back to a previous account. The arrow beside the figure points back, so it reads as return rather than a new sign-up."
+    },
+    {
+      "q": "When should I use user back instead of a plain back arrow?",
+      "a": "Use user back when the action concerns a person or account, such as returning to a previous profile. A plain back arrow suits navigation between screens that are not tied to an identity."
+    }
+  ]
+}

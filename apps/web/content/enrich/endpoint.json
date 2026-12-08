@@ -1,0 +1,24 @@
+{
+  "slug": "endpoint",
+  "sourceHash": "e8d73f61967a5033",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Endpoint icon for API routes and request URLs",
+  "description": "An endpoint icon marks one URL or route a service answers on, used in API reference pages and request builders.",
+  "overview": "An endpoint is one URL or route that a service answers on for a request, so it is the unit developers look up when wiring a call. In an API product it appears in reference pages, route lists and request builders where a reader needs to confirm the address before sending anything. Searchers also arrive by the words route, path and handler, which name the same idea from the server side.",
+  "useCases": [
+    "The route column of an API reference table listing each URL a service answers on",
+    "A request builder panel where the developer enters the endpoint before sending a call",
+    "The handler list in a server framework's routing configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does an endpoint icon represent?",
+      "a": "It stands for one URL or route that a service answers on for a request. Use it wherever the address a call is sent to needs to be marked, such as a reference table or a request builder."
+    },
+    {
+      "q": "Is an endpoint the same as a route or path?",
+      "a": "People search for this icon as route, url, path and handler, and the drawing covers that same idea: one address a service answers on. Pick the label that matches your product's vocabulary."
+    }
+  ]
+}

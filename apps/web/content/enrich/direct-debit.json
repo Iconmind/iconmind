@@ -1,0 +1,24 @@
+{
+  "slug": "direct-debit",
+  "sourceHash": "e7f817cfd2c91f5d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Direct debit icon for auto debit",
+  "description": "Billing screens use the direct debit icon to show money taken from an account automatically. It sits beside saved payment methods.",
+  "overview": "A direct debit lets a company collect money from a customer's account on an agreed schedule, so the customer does not pay each time by hand. For a product team, the icon marks where that arrangement is set up, reviewed or cancelled, and it tells people which payment method is on file. It usually appears in billing settings, checkout and payment method lists.",
+  "useCases": [
+    "The payment method step of a checkout where the customer picks direct debit",
+    "A billing settings row showing the mandate on file and its next collection date",
+    "The confirmation screen after a customer sets up an automatic payment"
+  ],
+  "faqs": [
+    {
+      "q": "What does the direct debit icon mean?",
+      "a": "It stands for a payment the bank takes from an account automatically, often called auto debit or an automatic payment, rather than one the customer sends each time."
+    },
+    {
+      "q": "Where should a direct debit icon appear in a product?",
+      "a": "Put it wherever the payment method is chosen or shown: checkout, billing settings, saved payment methods and the screen that confirms a new debit mandate."
+    }
+  ]
+}

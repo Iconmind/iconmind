@@ -1,0 +1,24 @@
+{
+  "slug": "recurring-payment",
+  "sourceHash": "4df796961fd2f6b6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Recurring payment icon for monthly charges",
+  "description": "A recurring payment icon marks money that leaves a wallet on a schedule, used beside subscription rows and auto pay settings.",
+  "overview": "A recurring payment is money that leaves an account on a schedule rather than once, so the interface has to make the repetition clear wherever a charge is listed. The icon appears in subscription rows, auto pay settings and billing history, where a reader needs to tell a repeating charge from a single one at a glance.",
+  "useCases": [
+    "The subscription line in a billing history table, next to the amount and the next charge date",
+    "An auto pay toggle in account settings, showing that the saved card is charged each month",
+    "The plan summary panel on a checkout page, marking the total as a repeat payment"
+  ],
+  "faqs": [
+    {
+      "q": "What does the recurring payment icon mean?",
+      "a": "It marks a payment that repeats on a schedule, such as a monthly charge, rather than a one-off purchase. The two chevrons inside the wallet show the same money leaving again and again."
+    },
+    {
+      "q": "Where should a recurring payment icon appear in a billing screen?",
+      "a": "Place it next to any charge that repeats: subscription rows, auto pay settings and plan summaries. It helps people tell a scheduled charge apart from a single payment on the same list."
+    }
+  ]
+}

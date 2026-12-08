@@ -1,0 +1,24 @@
+{
+  "slug": "retrieval-fallback",
+  "sourceHash": "5315bbf6d63a0679",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retrieval fallback icon for fallback search",
+  "description": "Retrieval fallback icon: the second-pass search that runs when the first attempt returns nothing good. It marks retry controls.",
+  "overview": "Retrieval fallback covers the moment a search returns nothing worth showing and a plainer query takes over. For anyone building a product, it is a state to name in the interface, not just a behaviour behind the scenes: people should see that a broader search is running and why. It appears in search status rows, retry controls and result panels that report a second attempt.",
+  "useCases": [
+    "The status row shown while a broader search runs after a weak first result",
+    "A retry button on a search panel that returned nothing useful",
+    "The empty state explaining that a plainer query is being tried"
+  ],
+  "faqs": [
+    {
+      "q": "What does retrieval fallback mean in a search interface?",
+      "a": "It is the plainer search that runs when the first attempt finds nothing good. The icon marks that second pass so people can tell a broader query is running rather than seeing an empty result."
+    },
+    {
+      "q": "When should a fallback search be shown to the user?",
+      "a": "Show it whenever the first retrieval returns nothing worth displaying and a second, plainer query starts. A visible status row or retry control keeps the change of search clear instead of leaving a blank panel."
+    }
+  ]
+}

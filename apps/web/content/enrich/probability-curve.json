@@ -1,0 +1,24 @@
+{
+  "slug": "probability-curve",
+  "sourceHash": "67157a9454a09e53",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Probability curve icon for token likelihood",
+  "description": "A probability curve icon marks where belief sits across the possible next tokens, used in sampling and model output panels.",
+  "overview": "A probability curve shows where the mass of belief sits across the possible next tokens, so a reader can see how concentrated or spread out a model's choice is. In a product it appears wherever someone inspects or tunes inference: sampling settings, token likelihood views and the panels that explain why one continuation was picked over another. Developers also search for it as a softmax curve, since the softmax step turns raw scores into that distribution.",
+  "useCases": [
+    "The sampling settings panel where temperature and top-p reshape the next-token distribution",
+    "A token likelihood view that lists candidate continuations with their probabilities",
+    "The model output inspector that explains why one continuation was chosen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a probability curve mean in an LLM interface?",
+      "a": "It shows the distribution of belief across the possible next tokens, so you can see whether the model is confident about one token or spread across several."
+    },
+    {
+      "q": "Where does the softmax curve appear in a product?",
+      "a": "It belongs wherever raw model scores are turned into probabilities and shown to a user, such as sampling controls, token likelihood lists and output inspectors."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "video-lesson",
+  "sourceHash": "eb6db994fe205e47",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Video lesson icon for recorded course playback",
+  "description": "A video lesson icon stands for a recorded class learners can watch on demand, shown on course pages and lesson lists.",
+  "overview": "A video lesson is a recorded class that a learner plays back on demand rather than attending live. In a course product it labels the recorded item in a curriculum, so learners can tell a watchable lesson from a reading or a quiz. It also marks the play control that starts the recording.",
+  "useCases": [
+    "The play control on a recorded lesson page in a course player",
+    "A lesson list entry that marks an item as a recording to watch",
+    "The empty state of a course module that has no live session, only recordings"
+  ],
+  "faqs": [
+    {
+      "q": "What does the video lesson icon mean?",
+      "a": "It stands for a recorded lesson that a learner watches on demand, as opposed to a live class or a written item. The tags play and watch point to the same idea: the lesson is a recording you start yourself."
+    },
+    {
+      "q": "Where should a video lesson icon go in a course interface?",
+      "a": "Put it next to the play control on a recorded lesson page, and in a curriculum list to show which items are recordings. It helps learners tell a video lesson apart from a reading or a quiz before they open it."
+    }
+  ]
+}

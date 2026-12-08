@@ -1,0 +1,24 @@
+{
+  "slug": "user-provisioning",
+  "sourceHash": "89a383f1944a76f5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User provisioning icon for new account access",
+  "description": "User provisioning icon: a person with a plus, marking an account created and given its first access in admin and identity screens.",
+  "overview": "User provisioning covers the moment an account is created and given its first access, which is the start of the identity lifecycle for anyone building admin or auth tooling. It shows up in admin consoles, identity dashboards and setup flows where an operator adds a person and assigns initial permissions. Teams often search for it as provision user when they need a marker for that step.",
+  "useCases": [
+    "The add user button in an admin console that creates an account and assigns a first role",
+    "The onboarding checklist step where a new hire's access is granted",
+    "The identity dashboard row showing an account that was just provisioned"
+  ],
+  "faqs": [
+    {
+      "q": "What does the user provisioning icon represent?",
+      "a": "It represents an account being created and given its first access, which is the first step of the identity lifecycle."
+    },
+    {
+      "q": "Where does a provisioning icon belong in an admin interface?",
+      "a": "Next to actions and states that create an account or grant initial access, such as an add user button, an onboarding step or a newly created account row."
+    }
+  ]
+}

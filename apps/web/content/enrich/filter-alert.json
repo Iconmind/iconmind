@@ -1,0 +1,24 @@
+{
+  "slug": "filter-alert",
+  "sourceHash": "12c726cf9b502fd8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Filter alert icon for hidden warnings",
+  "description": "The filter alert icon marks a filter that is hiding something important, shown where active filters sit above a list.",
+  "overview": "A filter alert tells someone building a product that the current filter is hiding something that needs attention, such as a warning or a result that would otherwise be missed. It appears near filter controls or in a status area so people can see that what they are viewing is incomplete. Searchers also look for it as filter warning or hidden by filter.",
+  "useCases": [
+    "The active filter bar above a results list, flagging that a warning is hidden",
+    "A status line on a dashboard showing that filtered-out alerts exist",
+    "The filter control on a log viewer where hidden entries include errors"
+  ],
+  "faqs": [
+    {
+      "q": "What does the filter alert icon mean?",
+      "a": "It shows a funnel with an alert below its stem: a filter that hides something important. Use it to tell people that the current filter is concealing a warning or result."
+    },
+    {
+      "q": "When should I show a filter alert instead of a plain filter icon?",
+      "a": "Show it when the active filter is hiding something that needs attention, such as a warning or an error entry. A plain filter icon only shows that filtering is available."
+    }
+  ]
+}

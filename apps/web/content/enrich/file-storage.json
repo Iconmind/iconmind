@@ -1,0 +1,24 @@
+{
+  "slug": "file-storage",
+  "sourceHash": "b9b32a8cd5fbe87f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "File storage icon for buckets and blob stores",
+  "description": "A file storage icon marks files kept with room for them, in a bucket or a blob store, and shows up in upload and archive screens.",
+  "overview": "File storage covers the place files sit once they are uploaded: a bucket or a blob store with room to hold them. Teams building a product use the concept when they show where uploads land, how much space is taken and which objects are kept. Searches for blob-storage and object storage usually point to the same idea.",
+  "useCases": [
+    "The storage section of a cloud console listing buckets and the objects inside them",
+    "An upload panel that names the bucket a file is written to",
+    "A settings page showing how much space stored files take up"
+  ],
+  "faqs": [
+    {
+      "q": "What does the file storage icon mean?",
+      "a": "It stands for files kept somewhere with room for them, a bucket or a blob store. Use it wherever an interface shows where uploaded files are held."
+    },
+    {
+      "q": "When should I use it instead of a plain file icon?",
+      "a": "Use it when the point is the place files are kept, such as a bucket or object storage, rather than a single document. A plain file icon suits one document."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "retrieval-depth",
+  "sourceHash": "5e0bff4067f0ec9c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retrieval depth icon for top-k search results",
+  "description": "Retrieval depth icon showing how far down a ranking a search reads, used in settings where teams set top-k and candidate counts.",
+  "overview": "Retrieval depth describes how far down a ranked list a search looks before it returns candidates. In a product it appears wherever someone tunes top-k, ef search or the number of candidates fetched, so the setting reads clearly next to a slider or number field.",
+  "useCases": [
+    "The top-k slider on a search configuration panel",
+    "A retrieval settings screen showing how many candidates are fetched",
+    "The advanced options row beside an ef search value"
+  ],
+  "faqs": [
+    {
+      "q": "What does retrieval depth mean in a search interface?",
+      "a": "It is how far down the ranking the search reads, so it sets the number of candidates pulled back before results are filtered or ranked again."
+    },
+    {
+      "q": "Where does the retrieval depth icon belong on a settings screen?",
+      "a": "Next to the control that sets top-k or the candidate count, so people can see which value changes how deep the search looks."
+    }
+  ]
+}

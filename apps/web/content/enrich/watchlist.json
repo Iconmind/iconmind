@@ -1,0 +1,24 @@
+{
+  "slug": "watchlist",
+  "sourceHash": "2c8f8a3a4e8862c8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Watchlist icon for tracking shares you follow",
+  "description": "The watchlist icon marks a share a user has chosen to keep an eye on, shown in portfolio screens and stock tables.",
+  "overview": "A watchlist is the short list of shares someone has chosen to follow without owning them yet. In a product it sits between search and the portfolio: a place to park a ticker so it stays visible while the user waits for a reason to buy. The candle with a bookmark in it reads as a share that has been saved, so the control is easy to find in a stock table or on a quote page.",
+  "useCases": [
+    "The add to watchlist button on a stock quote page",
+    "A saved column in a market screener results table",
+    "The empty state of a user's watch list before any share is added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a watchlist icon mean in a trading app?",
+      "a": "It marks a share the user has chosen to follow. Selecting it adds the ticker to a personal list that can be checked later, separate from shares the user owns."
+    },
+    {
+      "q": "How is a watchlist different from a portfolio?",
+      "a": "A portfolio holds positions the user owns. A watchlist holds shares the user only tracks, so the icon belongs on quote pages and stock tables rather than on holdings screens."
+    }
+  ]
+}

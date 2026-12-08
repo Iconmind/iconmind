@@ -1,0 +1,24 @@
+{
+  "slug": "access-deny",
+  "sourceHash": "e5ce6f4283ea2339",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Access denied icon for refused permission",
+  "description": "The access denied icon marks a refused request, showing a user that permission was not granted and the page or action stays closed.",
+  "overview": "When a request is refused, the interface needs a clear signal that the user may not proceed. The access denied concept covers that moment: a page that returns a 403, an action the account is not allowed to take, or a resource kept closed to the current role. It appears on error pages, in permission dialogs and beside locked controls so people understand the block comes from authorisation, not a fault.",
+  "useCases": [
+    "The 403 error page shown when a signed-in user opens a page outside their role",
+    "A permission dialog that appears after a refused action on a shared record",
+    "The locked state beside a control the current account is not allowed to use"
+  ],
+  "faqs": [
+    {
+      "q": "What does the access denied icon mean?",
+      "a": "It stands for a refused request: the user may not come through and permission was not granted. It is used where a page or action is blocked by authorisation rather than by a fault."
+    },
+    {
+      "q": "When should I show it instead of a general error icon?",
+      "a": "Show it when the request was understood but refused, such as a 403 response or a role that lacks permission. A general error icon fits failures where the cause is not authorisation."
+    }
+  ]
+}

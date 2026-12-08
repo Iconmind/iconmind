@@ -1,0 +1,24 @@
+{
+  "slug": "status-update",
+  "sourceHash": "49de0016d773f5c3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Status update icon for incident progress notes",
+  "description": "A status update icon marks a posted note on how an incident is going, shown beside the latest message on an incident page.",
+  "overview": "A status update is the note a team posts to say how an incident is going, so people following the response do not have to ask. In a product it appears on incident detail pages, in update timelines and next to the field where the next note is written. Searchers also look for it as an incident update.",
+  "useCases": [
+    "The update timeline on an incident detail page, marking each posted note",
+    "The composer where an on-call engineer writes the next update in",
+    "A status banner on a public status page showing the latest incident note"
+  ],
+  "faqs": [
+    {
+      "q": "What does the status update icon mean?",
+      "a": "It stands for a posted note on how an incident is going, the kind of message a team adds to an incident page so others can follow the response."
+    },
+    {
+      "q": "Where should the status update icon go on an incident page?",
+      "a": "Place it beside the latest posted note or the field where the next update is written, so readers can tell a progress note apart from the incident title and timeline entries."
+    }
+  ]
+}

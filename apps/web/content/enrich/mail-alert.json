@@ -1,0 +1,24 @@
+{
+  "slug": "mail-alert",
+  "sourceHash": "3a2959cbf7b65494",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mail alert icon for failed or urgent messages",
+  "description": "A mail alert icon marks an opened message that needs attention, such as a failed send or an urgent note waiting in an inbox.",
+  "overview": "Mail alert covers the moment a message needs a person's attention: a send that failed, a delivery problem, or a note marked urgent. In a product it appears next to the affected message or in the notification area, so someone can spot the problem without opening every thread. Searches for mail-warning usually land on this same idea of mail that needs a second look.",
+  "useCases": [
+    "The failed send state on an outbox row in a mail client",
+    "A warning badge beside an urgent message in the inbox list",
+    "The delivery problem notice in a notification panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the mail alert icon mean?",
+      "a": "It shows an opened envelope with an alert in its pocket, standing for mail that needs attention, such as a failed send or an urgent message."
+    },
+    {
+      "q": "When should I use the mail alert icon instead of a plain mail icon?",
+      "a": "Use it when the message itself needs attention, for example a failed delivery or an urgent note. A plain mail icon suits a normal inbox entry with nothing wrong."
+    }
+  ]
+}

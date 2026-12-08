@@ -1,0 +1,24 @@
+{
+  "slug": "baseline-approve",
+  "sourceHash": "a33d0b774533a7d0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Approve baseline icon for accepting snapshots",
+  "description": "Approve baseline icon stands for accepting current output as the reference, used on snapshot review screens.",
+  "overview": "Approving a baseline means accepting the current output of a test as the reference that future runs compare against. In a product, it appears on snapshot review screens where a developer confirms that a changed result is correct and should become the new normal. Teams also search for this as update baseline when a deliberate change makes the old reference out of date.",
+  "useCases": [
+    "The approve button on a snapshot diff review screen",
+    "A confirmation dialog for updating the stored baseline",
+    "The status label shown after a snapshot is accepted as the new reference"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Approve baseline icon mean?",
+      "a": "It represents accepting the current output as the reference point that later test runs compare against, so a changed result becomes the new normal."
+    },
+    {
+      "q": "When should I use the Approve baseline icon instead of a plain check?",
+      "a": "Use it where the action is specifically accepting a snapshot or updating the stored reference, such as a diff review screen, so it reads differently from a general confirm action."
+    }
+  ]
+}

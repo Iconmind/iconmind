@@ -1,0 +1,24 @@
+{
+  "slug": "agent-goal",
+  "sourceHash": "c559d88b5f864cd6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent goal icon for target outcomes",
+  "description": "An agent goal icon stands for the target outcome an agent works toward. It marks planning and objective screens in an agent interface.",
+  "overview": "An agent goal is the target outcome an agent is working toward, and this icon marks where that objective is set, reviewed or tracked. In a product it shows up on planning screens, in run summaries and beside any control that names what the agent should achieve. Searchers also look for it as an objective or target outcome marker.",
+  "useCases": [
+    "The objective field on an agent planning screen, where the target outcome is entered",
+    "A run summary panel showing the goal an agent was given and how far it got",
+    "The goal column of a task list that tracks several agents and their objectives"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent goal icon mean?",
+      "a": "It shows an agent beside a target, standing for the goal an agent is working toward. Use it wherever an interface names the objective an agent should reach."
+    },
+    {
+      "q": "Where should an agent goal icon appear in a product?",
+      "a": "Place it next to the field where a goal is set, on summaries of an agent run, and in lists that compare objectives across agents."
+    }
+  ]
+}

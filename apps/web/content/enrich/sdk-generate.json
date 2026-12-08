@@ -1,0 +1,24 @@
+{
+  "slug": "sdk-generate",
+  "sourceHash": "8c18d2f3a15d48c7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SDK generate icon for client codegen",
+  "description": "Build pipelines use the SDK generate icon to label the step that turns an API spec into a client library.",
+  "overview": "SDK generate covers the step that turns an API's own specification into a client library your team can call. In a product it appears wherever that work is triggered or reported: build configuration, codegen runs and the generated client itself. Teams often search for it as sdk generation when they are wiring the step into a release pipeline.",
+  "useCases": [
+    "The codegen step in a CI pipeline that builds the client from the OpenAPI spec",
+    "A build settings panel where the generated client output path is set",
+    "The empty state shown before a first sdk generation run has completed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the SDK generate icon mean?",
+      "a": "It represents client code produced straight from an API's own spec, so it marks the codegen step rather than the API itself."
+    },
+    {
+      "q": "Where should the SDK generate icon appear in a product?",
+      "a": "Use it on build configuration screens, codegen run logs and any place that reports the generated client, so the step is easy to find."
+    }
+  ]
+}

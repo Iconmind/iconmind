@@ -1,0 +1,24 @@
+{
+  "slug": "data-mart",
+  "sourceHash": "6d9c4229d34cec46",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data mart icon for departmental reporting",
+  "description": "A data mart icon marks one team's curated slice of the warehouse, used on reporting screens and data catalogue entries.",
+  "overview": "A data mart is a curated slice of the warehouse, scoped to one team and shaped around the questions that team asks. In a product it shows up wherever people browse or document data: catalogue entries, lineage views and the headers of departmental reports. Searchers also call it a subject area or a departmental warehouse, and the icon gives that scope a single mark.",
+  "useCases": [
+    "The subject area field on a data catalogue entry",
+    "A lineage diagram node showing a departmental warehouse",
+    "The header of a team's recurring revenue report"
+  ],
+  "faqs": [
+    {
+      "q": "What does a data mart icon represent?",
+      "a": "It represents a data mart: one team's slice of the warehouse, shaped for the questions that team asks. The icon marks that scoped collection wherever it is listed or documented."
+    },
+    {
+      "q": "Where should a data mart icon appear in a data tool?",
+      "a": "Common places are data catalogue entries, lineage diagrams and report headers, so people can tell a departmental slice apart from the full warehouse at a glance."
+    }
+  ]
+}

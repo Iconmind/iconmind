@@ -1,0 +1,24 @@
+{
+  "slug": "subquery",
+  "sourceHash": "2925516ba8e0d175",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Subquery icon for inline views and nesting",
+  "description": "The subquery icon marks a query nested inside another, used in SQL editors and data tools to label derived tables and inline views.",
+  "overview": "A subquery is a query nested inside the one that uses its answer, so the outer statement reads from a result built on the fly. In a product, the concept appears wherever people write or inspect SQL: query editors, execution plans and schema browsers. The icon marks nested query blocks, inline views and derived tables so a reader can see which part runs first.",
+  "useCases": [
+    "The nested query block highlighted in a SQL editor",
+    "A derived table listed in the schema browser",
+    "The inline view step shown in an execution plan"
+  ],
+  "faqs": [
+    {
+      "q": "What does the subquery icon represent?",
+      "a": "It represents a subquery, a query nested inside the one that uses its answer. You will see it next to inline views and derived tables in SQL editors and data tools."
+    },
+    {
+      "q": "When should I use the subquery icon instead of a plain query icon?",
+      "a": "Use it when you need to point at a query that sits inside another query, such as a nested block or a derived table, rather than at a top-level statement."
+    }
+  ]
+}

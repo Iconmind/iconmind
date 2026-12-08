@@ -1,0 +1,24 @@
+{
+  "slug": "pressure-falling",
+  "sourceHash": "4e1a47959efc085c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pressure falling icon for dropping barometer",
+  "description": "Pressure falling icon showing a dial needle swung to the left, used on weather screens to mark a barometer reading that is dropping.",
+  "overview": "Pressure falling marks the moment a barometer reading drops, the signal people watch when unsettled weather is on the way. In a weather product it sits beside the current reading or trend line, so someone can see at a glance that the needle has swung left. Searches for storm coming and barometer down usually land here.",
+  "useCases": [
+    "The trend column of a weather dashboard, next to the current barometer reading",
+    "A station detail panel showing pressure dropping over the last few hours",
+    "The alert row on a marine forecast screen warning of unsettled weather"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pressure falling icon mean?",
+      "a": "It shows a dial with its needle swinging to the left, the direction a barometer moves when pressure drops. Use it wherever a reading is falling rather than steady or rising."
+    },
+    {
+      "q": "When should I use this instead of a steady pressure icon?",
+      "a": "Use it when the reading is dropping, as on a barometer down or storm coming forecast. A steady or rising reading needs a different state, so the trend stays clear at a glance."
+    }
+  ]
+}

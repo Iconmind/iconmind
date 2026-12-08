@@ -1,0 +1,24 @@
+{
+  "slug": "data-owner",
+  "sourceHash": "a733c1a36e420267",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data owner icon for responsible stewards",
+  "description": "A data owner icon marks the person accountable for a table or dataset, shown on catalog entries and ownership fields.",
+  "overview": "In a data catalog, every table or dataset needs a named person who answers for its quality and access. The data owner is that steward, and this icon marks the field or badge that carries their name. Teams also search for it as the steward or accountable contact on a dataset record.",
+  "useCases": [
+    "The owner field on a data catalog entry for a table",
+    "A steward badge beside a dataset name in a governance view",
+    "The accountable contact shown on a dataset detail panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the data owner icon mean?",
+      "a": "It represents the steward responsible for a table or dataset, the person named as accountable for that data in a catalog or governance tool."
+    },
+    {
+      "q": "Where should a data owner icon appear in a catalog?",
+      "a": "Place it next to the owner or steward field on a dataset record, and on badges that show who is accountable for a table."
+    }
+  ]
+}

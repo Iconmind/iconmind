@@ -1,0 +1,24 @@
+{
+  "slug": "alert-silence",
+  "sourceHash": "51feb1b93a48aacc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Alert silence icon for muting notifications",
+  "description": "On-call screens use the alert silence icon to show a bell muted for a while, so a known issue stops paging anyone.",
+  "overview": "Alert silence covers the state where a notification is muted for a set period rather than switched off for good. In a monitoring or analytics product it appears next to an alert that someone has acknowledged and parked, so the rest of the team can see the bell is quiet on purpose. Showing that state clearly keeps people from re-checking an issue that is already being handled.",
+  "useCases": [
+    "The mute control on an alert row in a monitoring dashboard",
+    "A silenced badge beside an acknowledged incident on the on-call view",
+    "The snooze option in an alert notification settings panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does a silenced alert mean?",
+      "a": "It means the alert is muted for a while, so it stops sending notifications even though the underlying condition may still be active. The bell with a cross marks that muted state."
+    },
+    {
+      "q": "When should I use the alert silence icon instead of a mute icon?",
+      "a": "Use it when the mute is temporary, as with a snooze on a known issue. A plain mute icon fits a setting that stays off until someone changes it."
+    }
+  ]
+}

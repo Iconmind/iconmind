@@ -1,0 +1,24 @@
+{
+  "slug": "user-heart",
+  "sourceHash": "5dfac46844d1b737",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User heart icon for a favourite user",
+  "description": "A user heart icon shows a favourite, followed or starred person, used next to a name in a member list or profile header.",
+  "overview": "A user heart marks one person out of many as a favourite, followed or starred. Product teams use it where a single account needs to stand out from the rest of a list, so the state has to read at a glance next to a name or avatar. It usually appears in member lists, profile headers and account menus, and it can sit on a row or act as the control that toggles the state.",
+  "useCases": [
+    "The followed badge beside a name in a team member list",
+    "A starred person marker in the results of an account search",
+    "The toggle on a profile header that marks an account as a favourite"
+  ],
+  "faqs": [
+    {
+      "q": "What does the user heart icon mean?",
+      "a": "It shows a person with a heart beside them, standing for a favourite user, someone followed or starred. The heart carries the state and the person shape says it applies to an account rather than an item."
+    },
+    {
+      "q": "When should I use a user heart instead of a plain heart?",
+      "a": "Use the user heart when the thing being favourited, followed or starred is a person, such as in a member list or on a profile. A plain heart reads as liking content, so pairing it with a person shape keeps the meaning clear."
+    }
+  ]
+}

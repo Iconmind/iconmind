@@ -1,0 +1,24 @@
+{
+  "slug": "pull-refresh",
+  "sourceHash": "a587a7b032335feb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pull to refresh icon for feed reload gestures",
+  "description": "Pull to refresh icon stands for the gesture that reloads a feed when you drag its top down, used in mobile lists and timelines.",
+  "overview": "Pull to refresh covers the gesture a user makes by dragging the top of a feed downward to load newer content. In a product it appears wherever a list or timeline can be reloaded in place, so people learn the motion without a visible button. It is also the state shown while the refresh is running.",
+  "useCases": [
+    "The loading row at the top of a mobile timeline while a drag is in progress",
+    "An empty feed state that tells the user to pull down to check for new posts",
+    "The onboarding tip that introduces the refresh gesture on a first visit"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pull to refresh icon mean?",
+      "a": "It represents the gesture of dragging the top of a feed downward to reload it, and it often appears as the indicator shown while that reload runs."
+    },
+    {
+      "q": "Where should a pull to refresh indicator go on screen?",
+      "a": "At the top of the list or feed it reloads, revealed as the user drags down, so the gesture and its result stay in the same place."
+    }
+  ]
+}

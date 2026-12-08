@@ -1,0 +1,24 @@
+{
+  "slug": "tool",
+  "sourceHash": "2024e58bbc66f7a5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tool icon for agent capability and tool use",
+  "description": "Tool icon: a capability an agent can pick up and use, shown beside the controls that enable or inspect it.",
+  "overview": "In an agent product, a tool is a capability the agent can pick up and call on, such as a function or a piece of equipment it reaches for. The tool icon marks where that capability is listed, switched on or inspected, so people can see what the agent is able to do. It also fits settings and logs where each capability is named.",
+  "useCases": [
+    "The capability list in an agent's settings panel, beside each tool the agent can call",
+    "A tool-use entry in the run log, showing which capability the agent picked up",
+    "The toggle that enables or disables a function for an agent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tool icon mean in an agent interface?",
+      "a": "It stands for a capability an agent can pick up and use, such as a function or a piece of equipment. It marks the places where that capability is listed, enabled or inspected."
+    },
+    {
+      "q": "Where should a tool icon appear in a product?",
+      "a": "Put it where capabilities are named: the list of tools an agent can call, the toggle that enables one, or a run log entry showing which capability was used."
+    }
+  ]
+}

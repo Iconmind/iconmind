@@ -1,0 +1,24 @@
+{
+  "slug": "alert",
+  "sourceHash": "d701723e19dc6f2f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Alert icon for notifications and on-call pages",
+  "description": "Use the alert icon where a notification is raised or a page goes out. It fits incident feeds, status bars and on-call dashboards.",
+  "overview": "An alert is what a system raises when a condition needs attention, and it is often what wakes someone on call. In a product it shows up wherever firing states are listed or counted: incident feeds, status bars, notification settings and on-call schedules. Teams searching for paged or fired states can use the same symbol to mark a notification that has gone out.",
+  "useCases": [
+    "The firing state badge on an incident list row in an observability dashboard",
+    "A notification settings panel where a user turns alert delivery on or off",
+    "The on-call schedule view marking a page that was sent to the current responder"
+  ],
+  "faqs": [
+    {
+      "q": "What does the alert icon mean?",
+      "a": "It represents an alert: something fired, a notification was raised or a page was sent out. It is used in DevOps and observability interfaces to mark those events."
+    },
+    {
+      "q": "Where should an alert icon appear in an interface?",
+      "a": "Places where a firing state or a sent page is shown: incident lists, status bars, notification settings and on-call schedules. It marks the event, not a general warning."
+    }
+  ]
+}

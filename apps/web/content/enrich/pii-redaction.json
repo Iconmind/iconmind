@@ -1,0 +1,24 @@
+{
+  "slug": "pii-redaction",
+  "sourceHash": "5010fc6a9fc1bda5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "PII redaction icon for masking personal data",
+  "description": "Covered-over personal details are what the PII redaction icon stands for, used on screens where records are anonymised before release.",
+  "overview": "Personal details in a record often need to be covered over before that record leaves the team that holds it. A redaction marker tells reviewers and readers that the covered parts were removed on purpose, not lost. It shows up in review queues, export settings and audit views where scrubbed documents are checked.",
+  "useCases": [
+    "The preview pane of a document export where masked fields are shown before release",
+    "A review queue listing records that still need personal data scrubbed",
+    "The audit log entry recording that a record was anonymised before sharing"
+  ],
+  "faqs": [
+    {
+      "q": "What does the PII redaction icon mean?",
+      "a": "It stands for personal details that have been covered over so privacy is kept. Use it wherever a record has been masked, anonymised or blacked out before it is shared."
+    },
+    {
+      "q": "Where should a redaction marker appear in a product?",
+      "a": "Place it next to any field or document where personal data has been removed, such as export previews, review queues and audit entries, so readers know the gap was deliberate."
+    }
+  ]
+}

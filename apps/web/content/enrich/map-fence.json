@@ -1,0 +1,24 @@
+{
+  "slug": "map-fence",
+  "sourceHash": "bc55afff5a7e2a8b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Geofence icon for a watched map area",
+  "description": "The geofence icon marks a watched area drawn on a map, the boundary that triggers an alert when crossed.",
+  "overview": "A geofence is a boundary you draw on a map so the product can tell when a device or vehicle enters or leaves it. Teams building location features use the concept to set watched areas and decide what happens on each crossing, such as a notification or a logged event. It shows up wherever those areas are drawn, listed or reviewed.",
+  "useCases": [
+    "The boundary drawing tool in a delivery zone editor, where a dispatcher sets the watched area on the map",
+    "A location alerts settings screen listing saved geofences and the entry and exit rules for each",
+    "The map view in a fleet dashboard where a vehicle crossing a watched area is flagged"
+  ],
+  "faqs": [
+    {
+      "q": "What does a geofence icon mean on a map?",
+      "a": "It marks the boundary of a watched area drawn on the map. The area is what the product monitors, so it can react when a device or vehicle enters or leaves it."
+    },
+    {
+      "q": "When should I use the geofence icon instead of a pin?",
+      "a": "Use it for an area with a boundary that is watched, not a single point. A pin marks one location; the geofence icon marks the ring around an area and the alerts tied to crossing it."
+    }
+  ]
+}

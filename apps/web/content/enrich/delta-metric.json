@@ -1,0 +1,24 @@
+{
+  "slug": "delta-metric",
+  "sourceHash": "e21dc50b397236aa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delta metric icon for a change value",
+  "description": "A delta metric icon marks a change since the last reading. Place it on a stat tile or a trend row where the difference is the point.",
+  "overview": "A delta metric reports how much a value moved since the last reading, so a dashboard can show direction and size of change instead of a running total. It appears on stat tiles, trend rows and comparison views where the difference between two readings is the number a reader needs. Teams that track delta temporality use it to keep the change value distinct from the cumulative figure.",
+  "useCases": [
+    "The change value on a stat tile beside the current total",
+    "A trend row comparing this reading with the previous one",
+    "The increment column in a metrics table showing movement since the last sample"
+  ],
+  "faqs": [
+    {
+      "q": "What does a delta metric icon mean?",
+      "a": "It marks the change since the last reading, not the total. Use it wherever a value shows movement between two readings, such as a stat tile or a comparison row."
+    },
+    {
+      "q": "How is a delta different from a cumulative total?",
+      "a": "A delta reports only the change since the last reading, while a cumulative total keeps adding up. The icon labels the change value so readers do not mistake it for the running total."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "receipt-email",
+  "sourceHash": "3204a35c0a484ed2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Email receipt icon for order confirmations",
+  "description": "The email receipt icon stands for an order confirmation delivered to the shopper's inbox, shown on checkout and order status screens.",
+  "overview": "An email receipt is the copy of a purchase that reaches the shopper in their inbox rather than on paper. In a product it marks the point where the order summary leaves the checkout and becomes a message the customer can keep, forward or search for later. Teams building commerce flows use it wherever a receipt is sent, resent or checked.",
+  "useCases": [
+    "The confirmation step of a checkout, next to the option to email the receipt",
+    "An order status page showing that the e-receipt was delivered to the shopper",
+    "The resend control in a support tool when a customer cannot find their receipt"
+  ],
+  "faqs": [
+    {
+      "q": "What does the email receipt icon mean?",
+      "a": "It represents a receipt sent to the shopper's inbox instead of printed on paper. The envelope on the receipt shows the copy travels by email, so the icon fits order confirmations and resend actions."
+    },
+    {
+      "q": "Where should I place an email receipt icon in a checkout flow?",
+      "a": "Put it where the receipt is sent or confirmed: on the order confirmation step, on the order status page, or beside a resend control in a support tool. It labels the inbox copy, not the payment itself."
+    }
+  ]
+}

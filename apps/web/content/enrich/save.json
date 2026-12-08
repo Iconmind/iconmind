@@ -1,0 +1,24 @@
+{
+  "slug": "save",
+  "sourceHash": "9df2d7cb171ed43c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Save icon for writing changes to disk",
+  "description": "The Save icon marks the control that writes your changes to disk so they are not lost. It sits on toolbars and file menus.",
+  "overview": "Save means keeping the work you have done by writing it to disk, so an edit survives a closed tab or a restart. In a product it marks the control that commits current changes, and it often carries a state, such as unsaved or saving, so people know where their work stands. Developers and designers also search for it as write or persist.",
+  "useCases": [
+    "The primary button in a document editor that writes the current draft to disk",
+    "A toolbar control that stays disabled until the form has unsaved changes",
+    "The menu item in a settings panel that commits edits before the panel closes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Save icon mean?",
+      "a": "It stands for keeping the changes you made, writing them to disk so they are not lost. It marks the action that commits current edits rather than discarding them."
+    },
+    {
+      "q": "When should the Save control be disabled?",
+      "a": "When there is nothing new to write, such as a document with no unsaved changes. Enabling it only after an edit tells people their work still needs storing."
+    }
+  ]
+}

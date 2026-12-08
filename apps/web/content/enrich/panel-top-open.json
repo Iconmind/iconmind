@@ -1,0 +1,24 @@
+{
+  "slug": "panel-top-open",
+  "sourceHash": "3a3b3fec2449c82b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Panel top open icon for expanding a header bar",
+  "description": "The panel top open icon shows a collapsed header that can be expanded. Place it on the control that opens a top panel.",
+  "overview": "A top panel is a bar that sits above the main content and can be collapsed to give the page more room. The panel top open icon marks the control that brings that bar back, so people know the header or toolbar is hidden rather than gone. It appears in layout editors, settings screens and any product where a top bar can be folded away.",
+  "useCases": [
+    "The expand control on a collapsed header in a layout editor",
+    "A settings screen where the top toolbar is hidden by default",
+    "The chevron button that reopens a folded top panel above a document"
+  ],
+  "faqs": [
+    {
+      "q": "What does the panel top open icon mean?",
+      "a": "It stands for opening a top panel: a bar across the top of a window that is currently collapsed. The chevron pointing down shows the direction the panel will move when it opens."
+    },
+    {
+      "q": "When should I use the panel top open icon instead of a plain chevron?",
+      "a": "Use it when the control opens a header or toolbar rather than a menu or list. The window shape makes clear that a whole top bar is being shown again, which a bare chevron does not."
+    }
+  ]
+}

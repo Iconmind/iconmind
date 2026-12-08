@@ -1,0 +1,24 @@
+{
+  "slug": "canonicalize",
+  "sourceHash": "6a4ccfd25d795379",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Canonicalise icon for one standard form",
+  "description": "On a data quality screen, the canonicalise icon marks the step that turns variant spellings into one standard form.",
+  "overview": "Canonicalise covers the step where variant spellings of the same value are reduced to one standard form, so records that mean the same thing can be compared and joined. In a data quality product it appears beside the rule that rewrites values, in the results of a profiling run, and in the log of changes applied to a column.",
+  "useCases": [
+    "The rule builder step that rewrites variant spellings to one standard form",
+    "A profiling result row showing how many values were canonicalised",
+    "The change log entry for a column whose values were normalised"
+  ],
+  "faqs": [
+    {
+      "q": "What does canonicalise mean for a dataset?",
+      "a": "It means reducing all the spellings of a value to one standard form, so entries that mean the same thing match when records are compared or merged."
+    },
+    {
+      "q": "Is canonicalise the same as normalize values?",
+      "a": "Yes, people search for it as canonicalise, canonicalize or normalize values, and all of these describe bringing variant spellings to a single standard form."
+    }
+  ]
+}

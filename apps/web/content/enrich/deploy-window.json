@@ -1,0 +1,24 @@
+{
+  "slug": "deploy-window",
+  "sourceHash": "5038d09ecf30e2f2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Deploy window icon for release scheduling",
+  "description": "The Deploy window icon marks the hours in which a release is allowed to go out, shown on scheduling screens and change calendars.",
+  "overview": "A deploy window is the span of hours a team agrees a release may go out, so scheduling screens, change calendars and approval flows need a symbol for it. The icon shows a pipe with a bracketed span inside, matching the idea of a bounded period in a delivery pipeline. It appears wherever release timing is set, reviewed or blocked.",
+  "useCases": [
+    "The allowed hours field on a release scheduling form",
+    "A change calendar entry marking the approved deploy window",
+    "The blocked state shown when a release falls outside its window"
+  ],
+  "faqs": [
+    {
+      "q": "What does a deploy window mean in a release process?",
+      "a": "It is the span of hours in which a deploy is allowed, so a release scheduled outside those hours is held or flagged. The icon shows that bounded span as a pipe with a bracket in it."
+    },
+    {
+      "q": "When should I use the Deploy window icon instead of a clock?",
+      "a": "Use it when the point is the permitted release period rather than a time of day: scheduling forms, change calendars and approval states. A clock reads as a timestamp, while this icon reads as an allowed span."
+    }
+  ]
+}

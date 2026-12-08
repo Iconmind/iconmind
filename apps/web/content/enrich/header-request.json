@@ -1,0 +1,24 @@
+{
+  "slug": "header-request",
+  "sourceHash": "673f7e55e95b3a77",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Request headers icon for HTTP header fields",
+  "description": "Request headers icon: the metadata block sent ahead of a request body, shown in HTTP clients and API debugging panels.",
+  "overview": "Request headers carry the metadata that travels with an HTTP call: content type, auth tokens, caching rules and other fields the server reads before the body. For anyone building an API client, proxy or debugging tool, the icon marks the place where those fields are listed and edited. It also appears wherever a captured request is broken into its parts.",
+  "useCases": [
+    "The headers tab of an API client next to the request body editor",
+    "A row in a proxy log that expands to show the header fields of a captured call",
+    "The advanced section of a webhook setup form where custom header fields are added"
+  ],
+  "faqs": [
+    {
+      "q": "What do request headers mean in an HTTP call?",
+      "a": "They are the header fields sent at the top of a request, ahead of the body. They carry metadata such as content type and auth details that the server reads first."
+    },
+    {
+      "q": "Where should a request headers icon appear in an API tool?",
+      "a": "Put it on the tab or panel that lists the header fields of a request, and on any view that breaks a captured call into headers and body."
+    }
+  ]
+}

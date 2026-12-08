@@ -1,0 +1,24 @@
+{
+  "slug": "workspace-share",
+  "sourceHash": "b702c043e484aa40",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shared workspace icon for build file handoff",
+  "description": "A shared workspace icon marks the place in a pipeline where one job passes its files on to the next.",
+  "overview": "A shared workspace is the area where one build job leaves files and the next job picks them up, so work does not start from nothing at every step. In a pipeline view it appears on the stage or job that persists output, and on the handoff between jobs that depend on each other.",
+  "useCases": [
+    "The job detail panel that lists the files persisted from a previous stage",
+    "A pipeline graph edge showing files passed between two dependent jobs",
+    "The workspace step in a CI configuration editor where output paths are declared"
+  ],
+  "faqs": [
+    {
+      "q": "What does a shared workspace mean in a CI pipeline?",
+      "a": "It is the place where files from one job are kept so a later job can use them. The icon marks that handoff, so you can see where build output is passed on rather than rebuilt."
+    },
+    {
+      "q": "When should I use the shared workspace icon instead of a folder icon?",
+      "a": "Use it when the point is passing files between jobs, not storing them. A folder icon reads as plain storage, while this one shows that one job hands its output to the next."
+    }
+  ]
+}

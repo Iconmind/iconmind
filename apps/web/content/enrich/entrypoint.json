@@ -1,0 +1,24 @@
+{
+  "slug": "entrypoint",
+  "sourceHash": "3644f45fd4177bb2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Entrypoint icon for container start commands",
+  "description": "Entrypoint icon stands for the command a container runs on start, shown in container config forms and runtime panels.",
+  "overview": "For anyone building container tooling, the entrypoint is the command that runs as soon as a container starts, so it sits at the centre of how an image actually launches. It shows up in image configuration forms, container detail panels and runtime inspection views, where teams check or edit that start command.",
+  "useCases": [
+    "The command field in a container image configuration form",
+    "A runtime detail panel listing the start command of a running container",
+    "The setup step where a new container's entrypoint is reviewed before launch"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Entrypoint icon mean in a container context?",
+      "a": "It represents the command a container runs the moment it starts. The drawing shows an arrow arriving inside the crate, matching the idea of a start command that takes effect as the container begins."
+    },
+    {
+      "q": "Where should the Entrypoint icon appear in a container interface?",
+      "a": "Put it next to fields and panels that deal with the start command: image configuration forms, runtime detail views and the setup step before a container launches. It labels the command that runs on start, not general container settings."
+    }
+  ]
+}

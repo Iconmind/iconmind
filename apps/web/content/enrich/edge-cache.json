@@ -1,0 +1,24 @@
+{
+  "slug": "edge-cache",
+  "sourceHash": "4f4422a5eb7cf162",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Edge cache icon for CDN cached copies",
+  "description": "The edge cache icon stands for a copy of content kept near users, as seen on CDN and cache status screens.",
+  "overview": "An edge cache is a copy of content kept out at the edge, close to the people requesting it, so requests are served without going back to the origin. For a product team, the concept covers where that copy lives, how long it stays valid through its TTL, and when it needs a purge. It shows up in CDN configuration panels, cache status readouts and regional distribution settings.",
+  "useCases": [
+    "The cache status column of a CDN dashboard showing which regions hold a copy",
+    "A purge control on the edge cache settings page after a content release",
+    "The TTL field in a distribution rule for a regional copy of assets"
+  ],
+  "faqs": [
+    {
+      "q": "What does an edge cache icon represent?",
+      "a": "It represents a copy of content kept out at the edge near users, the cached at edge layer that serves requests without reaching the origin."
+    },
+    {
+      "q": "Where does the edge cache icon appear in a product?",
+      "a": "It marks CDN configuration panels, cache status readouts and purge controls, anywhere a team manages the regional copy of content and its TTL."
+    }
+  ]
+}

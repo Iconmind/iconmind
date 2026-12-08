@@ -1,0 +1,24 @@
+{
+  "slug": "limit-order",
+  "sourceHash": "bf7ad68942fc12c2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Limit order icon for buy limit orders",
+  "description": "Set a buy limit with the limit order icon, used on order entry forms and price alert settings in trading apps.",
+  "overview": "A limit order lets someone buying an asset name the most they will pay, so the trade only fills at that price or lower. In a trading product the concept shows up wherever a user sets a limit price, reviews a pending order or checks whether an order is still open. Developers often label that control with the search term buy limit so the field reads clearly next to market orders.",
+  "useCases": [
+    "The limit price field on a buy order ticket in a brokerage app",
+    "A pending orders list showing orders that have not filled yet",
+    "The confirmation step before a buy limit order is submitted"
+  ],
+  "faqs": [
+    {
+      "q": "What does a limit order icon mean in a trading interface?",
+      "a": "It marks the control or label for a buy instruction that only fills at a set price or lower, so users can tell it apart from a market order that fills at the current price."
+    },
+    {
+      "q": "When should I use the limit order icon instead of a general order icon?",
+      "a": "Use it where the user sets or reviews a limit price, such as the price field on an order form or a pending order row, and keep a general order icon for order types that carry no price cap."
+    }
+  ]
+}

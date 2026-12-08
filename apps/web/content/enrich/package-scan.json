@@ -1,0 +1,24 @@
+{
+  "slug": "package-scan",
+  "sourceHash": "49407173db6b2ea9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Package scan icon for parcel tracking",
+  "description": "A package scan icon marks each point where a parcel's barcode is read, shown on tracking timelines and scan event lists.",
+  "overview": "A package scan records the moment a parcel's barcode is read, so the concept covers every hand a shipment passes through. In a shipping product it appears on tracking timelines, scan event lists and parcel detail screens, where each read is logged with a time and place. Developers building that flow use the icon to label scan events and to separate a barcode read from other status changes.",
+  "useCases": [
+    "The scan event list on a parcel tracking page, one row per barcode read",
+    "A barcode scan step in a warehouse receiving workflow",
+    "The parcel detail screen showing the latest scan event and its location"
+  ],
+  "faqs": [
+    {
+      "q": "What does a package scan mean in tracking?",
+      "a": "It marks the point where a parcel's barcode was read as the shipment moved through a hand, such as a depot or carrier checkpoint, and is usually logged with a time and place."
+    },
+    {
+      "q": "When should I use the package scan icon instead of a shipping icon?",
+      "a": "Use it where the subject is a barcode read, such as a scan event row or a receiving step. A general shipping icon suits the shipment as a whole rather than one read."
+    }
+  ]
+}

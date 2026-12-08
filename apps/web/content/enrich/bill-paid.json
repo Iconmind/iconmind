@@ -1,0 +1,24 @@
+{
+  "slug": "bill-paid",
+  "sourceHash": "c47f018d426f6084",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bill paid icon for settled payment records",
+  "description": "A bill paid icon marks an invoice or slip that has been settled, and it appears on payment history rows and receipt screens.",
+  "overview": "For anyone building billing or wallet features, the bill paid concept is the state that closes a transaction: the money is in and nothing further is owed. It shows up wherever a record needs to say settled at a glance, such as invoice lists, payment history and receipt views. Developers also search for it as payment made when labelling a confirmed entry.",
+  "useCases": [
+    "The status column of a payment history table, marking rows that are settled",
+    "A receipt screen shown after a wallet payment is confirmed",
+    "The invoice list in a billing dashboard, next to entries already paid"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bill paid icon mean?",
+      "a": "It stands for a bill that has been settled. The drawing is a slip with a check on it, so the icon reads as a confirmed payment rather than an amount still due."
+    },
+    {
+      "q": "Where should a bill paid icon appear in an interface?",
+      "a": "Use it wherever a record is confirmed as settled: payment history rows, invoice lists and receipt screens. It tells the user the transaction is closed and no balance remains."
+    }
+  ]
+}

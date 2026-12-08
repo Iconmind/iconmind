@@ -1,0 +1,24 @@
+{
+  "slug": "cpu",
+  "sourceHash": "78f8407379d93bd6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "CPU icon for processor and compute resources",
+  "description": "A CPU icon stands for the processor that runs general computation, used in instance details and capacity views.",
+  "overview": "For anyone building a cloud or infrastructure product, the CPU is the default place work runs before it is handed to accelerators. The icon labels that resource wherever users check what an instance has, compare machine types or read capacity. It also fits monitoring screens where processor usage is reported, and teams often search for it as a chip or processor symbol.",
+  "useCases": [
+    "The machine type column in a compute instance list, showing which processor each row uses",
+    "The resource summary panel on an instance details page, next to the processor count",
+    "A capacity chart on a monitoring dashboard that reports processor usage over time"
+  ],
+  "faqs": [
+    {
+      "q": "What does the CPU icon mean in a cloud console?",
+      "a": "It marks the processor where general computation runs, as opposed to accelerators that take on specialised work. You will see it beside instance details, machine types and capacity figures."
+    },
+    {
+      "q": "When should I use a CPU icon instead of a chip or processor symbol?",
+      "a": "Use it when the label refers to the processor as a compute resource, such as in instance lists or capacity views. Chip and processor are the same concept, so pick one symbol and keep it consistent across the interface."
+    }
+  ]
+}

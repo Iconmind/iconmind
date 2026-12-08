@@ -1,0 +1,24 @@
+{
+  "slug": "pane-right",
+  "sourceHash": "a03d651fbe960113",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Right pane icon for right sidebar layouts",
+  "description": "A right pane icon stands for a sidebar on the right of the layout that holds the details. It marks panel toggles and layout choices.",
+  "overview": "A right pane is the sidebar on the right of a layout, where details sit beside the main content instead of replacing it. For a product team, the concept covers any panel that opens on the right to show context for what the user selected. It shows up in layout pickers, panel toggles and settings that decide which side the sidebar takes.",
+  "useCases": [
+    "The layout picker in a dashboard builder, offering a right sidebar beside the main content",
+    "A panel toggle in the header that opens details on the right of the screen",
+    "The sidebar position setting in workspace preferences, set to the right"
+  ],
+  "faqs": [
+    {
+      "q": "What does a right pane icon mean in a layout?",
+      "a": "It stands for a sidebar placed on the right of the layout, holding details next to the main content rather than replacing it. It is used wherever a product lets you choose or toggle that panel."
+    },
+    {
+      "q": "When should I use a right pane icon instead of a left sidebar one?",
+      "a": "Use it when the details panel sits on the right of the layout, such as a sidebar showing context for a selection. A left sidebar icon would point to the opposite side and mislead the user."
+    }
+  ]
+}

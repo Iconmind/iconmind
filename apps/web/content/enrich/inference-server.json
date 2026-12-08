@@ -1,0 +1,24 @@
+{
+  "slug": "inference-server",
+  "sourceHash": "3ca7f89f910b5ad3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Inference server icon for model serving racks",
+  "description": "Serving a model in production means a rack answering requests, and the inference server icon marks that endpoint in a dashboard.",
+  "overview": "An inference server is the machine that takes incoming model requests and returns answers in production. Teams building or operating a model endpoint use it to tell serving infrastructure apart from training jobs and storage. In a product it appears on infrastructure maps, capacity views and status pages, where the rack that handles live traffic needs to be recognisable at a glance.",
+  "useCases": [
+    "The serving node on an infrastructure map of a model deployment",
+    "A capacity panel showing request load on the model endpoint",
+    "Status page entry for the rack that answers live inference traffic"
+  ],
+  "faqs": [
+    {
+      "q": "What does an inference server icon represent?",
+      "a": "It represents the rack that answers model requests in production, as opposed to the machines that train models or store data."
+    },
+    {
+      "q": "Where does an inference server icon belong in an interface?",
+      "a": "On screens that show serving infrastructure: deployment maps, load and capacity panels, and status pages for a model endpoint."
+    }
+  ]
+}

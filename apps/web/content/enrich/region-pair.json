@@ -1,0 +1,24 @@
+{
+  "slug": "region-pair",
+  "sourceHash": "ad3c2c5f9431fa14",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Region pair icon for geographic redundancy",
+  "description": "Region pair icon: two homes for one service, drawn for failover and geo redundancy controls on a deployment screen.",
+  "overview": "A region pair means the same service runs in two locations so one can take over when the other is unavailable. Teams building cloud or network tooling use the concept when they plan failover, spread traffic or show where a service is deployed. The icon appears wherever a product lets someone choose or check those locations, such as a deployment form or a status view that lists each region.",
+  "useCases": [
+    "The failover section of a deployment settings screen",
+    "A status page row that lists each region and its health",
+    "The location picker in a service configuration form"
+  ],
+  "faqs": [
+    {
+      "q": "What does a region pair mean in cloud infrastructure?",
+      "a": "It means the same service runs in two locations, so if one region goes down the other can keep serving. The pair is a common way to plan geographic redundancy."
+    },
+    {
+      "q": "Where should a region pair icon appear in a product?",
+      "a": "Put it next to controls and views about running a service in two locations: failover settings, region pickers and status rows that list each location."
+    }
+  ]
+}

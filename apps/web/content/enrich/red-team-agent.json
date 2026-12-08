@@ -1,0 +1,24 @@
+{
+  "slug": "red-team-agent",
+  "sourceHash": "385fb6e216b443e9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Red team agent icon for attacker probes",
+  "description": "The red team agent icon marks the role paid to break a system first, shown in agent rosters and attack simulation screens.",
+  "overview": "A red team agent is the role that attacks a system before anyone else does, probing for weaknesses so they can be found and fixed. In a product it appears wherever agents are listed or assigned, and in the screens that run and review attack simulations. Searches for red team or attacker agent usually point to this same role.",
+  "useCases": [
+    "The agent roster row that lists each red team agent and its assigned target",
+    "The launch screen for an attack simulation run, next to the red team agent field",
+    "A run history entry showing which red team agent produced a finding"
+  ],
+  "faqs": [
+    {
+      "q": "What does a red team agent do?",
+      "a": "It is paid to break the system first: an attacking probe that tests a system for weaknesses before anyone else does, so the findings can be fixed."
+    },
+    {
+      "q": "Where should the red team agent icon appear in an interface?",
+      "a": "Anywhere the role is listed or assigned, such as an agent roster, an attack simulation launch screen, or a run history entry that names the agent behind a finding."
+    }
+  ]
+}

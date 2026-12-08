@@ -1,0 +1,24 @@
+{
+  "slug": "gpu-util",
+  "sourceHash": "85862a4a43296042",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "GPU utilisation icon for load and usage meters",
+  "description": "GPU utilisation icon stands for how much of the card is actually working, shown on monitoring dashboards and capacity panels.",
+  "overview": "GPU utilisation tells you how much of a graphics card is actually working, so a team can see load at a glance and decide when to add capacity or move work elsewhere. It shows up in monitoring dashboards, capacity panels and infrastructure views that track usage over time.",
+  "useCases": [
+    "The load column of a GPU monitoring dashboard",
+    "A capacity panel showing usage across a cluster of cards",
+    "The efficiency readout on a training job summary screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the GPU utilisation icon mean?",
+      "a": "It represents how much of the graphics card is actually working, its load, so the icon marks usage and efficiency readouts in monitoring and capacity views."
+    },
+    {
+      "q": "Where should a GPU utilisation icon appear in a dashboard?",
+      "a": "Next to a live load figure, in a capacity panel, or on a job summary that reports usage, so the reading is tied to the card it describes."
+    }
+  ]
+}

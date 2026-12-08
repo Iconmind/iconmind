@@ -1,0 +1,24 @@
+{
+  "slug": "bias-audit",
+  "sourceHash": "cdead545d5dd1ae7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bias audit icon for model fairness checks",
+  "description": "A bias audit icon marks the review that compares how a model treats two groups, used in fairness reports and model review screens.",
+  "overview": "A bias audit is the review step that checks whether a model gives comparable outcomes to two groups. Teams reach for it when a model goes through safety review before release, and when a fairness report has to be attached to a model card. It also appears in monitoring views where a disparity check runs again after a model is updated.",
+  "useCases": [
+    "The fairness section of a model card, next to the results for each group",
+    "A review checklist step before a model is approved for release",
+    "The alert row in a monitoring dashboard when a disparity check fails"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bias audit check?",
+      "a": "It compares how a model treats two groups under one line, so reviewers can see whether outcomes differ between them."
+    },
+    {
+      "q": "When should a bias audit run?",
+      "a": "Before a model is approved for release, and again after an update, so the fairness results on record match the model in use."
+    }
+  ]
+}

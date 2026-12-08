@@ -1,0 +1,24 @@
+{
+  "slug": "quantization",
+  "sourceHash": "98427fbf30ceee8b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Quantization icon for reduced model precision",
+  "description": "Choosing lower bit weights to shrink a model is what the quantization icon represents in a model settings panel.",
+  "overview": "Quantization means storing a model's weights in fewer bits on purpose, so the model takes less space and runs faster. In a product it appears wherever a team picks a precision level, such as int8 or int4, before exporting or deploying a model. Use it to label the step where that trade-off is made.",
+  "useCases": [
+    "The precision selector on a model export screen, listing int8 and int4 options",
+    "A deployment settings panel where a smaller quantized build is chosen",
+    "The compression step of a training pipeline view, marked with this symbol"
+  ],
+  "faqs": [
+    {
+      "q": "What does the quantization icon mean?",
+      "a": "It marks the step where a model's weights are stored in fewer bits on purpose, so the model runs smaller and faster at some cost to precision."
+    },
+    {
+      "q": "Where should a quantization icon appear in a product?",
+      "a": "Next to controls for choosing a precision level such as int8 or int4, and on the export or deployment screens where a quantized model is produced."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-search",
+  "sourceHash": "daea304664522c15",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent search icon for research tasks",
+  "description": "Agent search icon: a helper that looks things up and researches on your behalf, shown in chat and tool panels.",
+  "overview": "An agent search icon represents a helper that looks things up and researches on your behalf, rather than a person doing the searching. In a product it marks the tool or mode where an agent runs a query, gathers sources and returns findings, which teams also call deep research.",
+  "useCases": [
+    "The tool picker in an assistant where an agent is set to search the web",
+    "A research agent panel showing a query in progress and its gathered sources",
+    "The status row on a chat message where an agent reports what it found"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent search icon mean?",
+      "a": "It shows an agent with a magnifying glass, standing for a helper that searches and researches on your behalf rather than a manual search box."
+    },
+    {
+      "q": "Where should I place an agent search icon in an interface?",
+      "a": "Use it wherever an agent runs a query or reports findings: the tool picker, a research panel, or the status of a message where the agent returns sources."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-key",
+  "sourceHash": "343dbe94a81952c9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent key icon for delegated access",
+  "description": "Agent key icon: a credential issued to an agent so it can act on your behalf, shown in setup and access screens.",
+  "overview": "An agent key is the credential an agent is issued so it can act on your behalf, which makes it the thing to show wherever someone grants, checks or revokes that access. In a product it turns up in agent setup flows, credential lists and permission screens, and it is often what people mean when they search for an agent credential or an agent API key.",
+  "useCases": [
+    "The credential step of an agent setup wizard, where the key is issued",
+    "A list of active agent keys with the access each one grants",
+    "The confirmation dialog shown before an agent key is revoked"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent key represent?",
+      "a": "It represents the credential an agent is issued to act on your behalf. The icon pairs an agent with a key so the access it carries is clear at a glance."
+    },
+    {
+      "q": "Where should an agent key icon appear in an interface?",
+      "a": "Anywhere a credential is issued, reviewed or removed: agent setup steps, lists of active keys and the dialogs that confirm revoking delegated access."
+    }
+  ]
+}

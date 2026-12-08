@@ -1,0 +1,24 @@
+{
+  "slug": "dependency",
+  "sourceHash": "6cffbcbd07774826",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dependency icon for required packages",
+  "description": "A dependency icon marks a package or library that code needs before it will run, shown in install lists and manifest files.",
+  "overview": "A dependency is a package or library that a project needs before it will run, so this icon marks the required side of that link. It appears wherever a product names what code pulls in: install output, manifest files and dependency trees. People also search for it as requires, since the entry states what the code requires to work.",
+  "useCases": [
+    "The install output line that names each package a project pulls in",
+    "A manifest file row listing a required library and its version",
+    "The dependency tree panel that shows a transitive package under its parent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dependency icon mean?",
+      "a": "It marks a package or library that the code needs in order to work, as opposed to one the project itself provides."
+    },
+    {
+      "q": "Where does a dependency icon appear in a developer tool?",
+      "a": "In install output, manifest files and dependency trees, next to entries that name a required package, including transitive ones."
+    }
+  ]
+}

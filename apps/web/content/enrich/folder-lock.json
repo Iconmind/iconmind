@@ -1,0 +1,24 @@
+{
+  "slug": "folder-lock",
+  "sourceHash": "c08b4f6d86d24f62",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder lock icon for a private directory",
+  "description": "The folder lock icon marks a directory whose contents stay closed to everyone else, shown on file browsers and sharing dialogs.",
+  "overview": "A folder lock signals that a directory is private or restricted, so its contents are not open to everyone with access to the surrounding files. In a product it appears wherever people browse or share storage: file trees, permission settings and sharing dialogs. It tells a user at a glance that opening or changing the folder needs extra rights.",
+  "useCases": [
+    "The row for a private directory in a shared file browser",
+    "A permission setting that restricts a folder to selected team members",
+    "The sharing dialog where a folder is marked as locked to others"
+  ],
+  "faqs": [
+    {
+      "q": "What does a folder lock icon mean?",
+      "a": "It marks a folder whose contents are kept from everyone else. The padlock shows the directory is locked, private or restricted, so access needs the right permissions."
+    },
+    {
+      "q": "Where should a locked folder icon appear in a file interface?",
+      "a": "Place it next to the folder name in file trees and lists, in sharing dialogs and in permission settings, so people can see the folder is restricted before they try to open it."
+    }
+  ]
+}

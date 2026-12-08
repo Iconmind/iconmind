@@ -1,0 +1,24 @@
+{
+  "slug": "registry-pull",
+  "sourceHash": "0eba11921a600757",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Registry pull icon for image downloads",
+  "description": "Registry pull icon marks the step where an image is fetched from a registry, as seen in deploy and build pipeline screens.",
+  "overview": "For teams shipping containers, a registry pull is the moment an image leaves the registry and lands on the machine that will run it. The icon marks that fetch step wherever a product shows image sources, deployment progress or pipeline stages, so people can tell a download apart from a push. Developers often search for it as docker pull when they want the action on a button or log line.",
+  "useCases": [
+    "The image source step of a deployment wizard, next to the registry and tag fields",
+    "A build pipeline stage showing the image being fetched before the container starts",
+    "The action button on a container detail page that fetches the latest image"
+  ],
+  "faqs": [
+    {
+      "q": "What does the registry pull icon mean?",
+      "a": "It represents fetching a container image down from a registry, the download side of the push and pull pair. Use it wherever an interface shows an image being retrieved."
+    },
+    {
+      "q": "Where should a registry pull icon appear in a pipeline view?",
+      "a": "On the stage or log line where the image is fetched from the registry, before the container starts. It helps separate that download step from build and push steps."
+    }
+  ]
+}

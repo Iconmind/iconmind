@@ -1,0 +1,24 @@
+{
+  "slug": "presenter",
+  "sourceHash": "604cc431f0f746ee",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Presenter icon for presentation mode and talks",
+  "description": "The presenter icon marks the person giving a talk beside the board, used in meeting and presentation-mode controls.",
+  "overview": "Presenter covers the person at the front of the room, standing beside the board and giving the talk. In a product it marks the speaker role rather than the audience, so it fits meeting layouts, talk listings and the controls that switch a screen into presentation-mode.",
+  "useCases": [
+    "The speaker label on a meeting participant list",
+    "A presentation-mode toggle in a video call toolbar",
+    "The host column on a conference schedule"
+  ],
+  "faqs": [
+    {
+      "q": "What does a presenter icon mean in a meeting app?",
+      "a": "It marks the person giving the talk beside the board, separating the speaker from the audience in participant lists and call layouts."
+    },
+    {
+      "q": "When should I use the presenter icon instead of a screen share icon?",
+      "a": "Use it for the person giving the talk, and keep screen share for the act of sending a display to the room."
+    }
+  ]
+}

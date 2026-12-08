@@ -1,0 +1,24 @@
+{
+  "slug": "attack-surface",
+  "sourceHash": "fba453c7e7a68a96",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Attack surface icon for exposed entry points",
+  "description": "Attack surface icon: a marker for the parts of a system an attacker can reach, used on exposure and entry point screens.",
+  "overview": "Every system exposes something an attacker can reach, and teams track that exposure before it becomes a breach. The attack surface concept covers the entry points, services and interfaces that are open to outside contact. It shows up in security dashboards, risk registers and review screens where someone needs to see what is reachable and what has been closed off.",
+  "useCases": [
+    "The exposure summary panel of a security dashboard",
+    "An entry point list on a threat modelling review screen",
+    "The surface reduction checklist in a risk register"
+  ],
+  "faqs": [
+    {
+      "q": "What does the attack surface icon mean?",
+      "a": "It stands for everything an attacker can touch: the entry points, services and interfaces a system exposes. Teams use it to mark exposure views and entry point lists."
+    },
+    {
+      "q": "Where should an attack surface icon appear in a security product?",
+      "a": "On screens that show what is reachable from outside, such as an exposure summary, a threat modelling review or a surface reduction checklist."
+    }
+  ]
+}

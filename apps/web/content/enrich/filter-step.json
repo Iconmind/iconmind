@@ -1,0 +1,24 @@
+{
+  "slug": "filter-step",
+  "sourceHash": "2ecf89e333dd95ad",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Filter step icon for automation conditions",
+  "description": "Use the filter step icon where a condition narrows a set and only matching items continue down the flow.",
+  "overview": "A filter step is the point in a flow where a condition is checked and only some of the items continue. For anyone building an automation or rule editor, it is the visual marker that tells a user the set is being narrowed here, before anything downstream runs. It shows up in flow canvases, step lists and rule builders, often next to the branch that carries the matching items onward.",
+  "useCases": [
+    "The condition node in a visual automation builder, placed between a trigger and the action that follows",
+    "A step list in a rule editor where a filter step narrows the records passed to the next stage",
+    "The empty state of a filtered list, explaining that only matching items are shown"
+  ],
+  "faqs": [
+    {
+      "q": "What does a filter step icon mean in an automation flow?",
+      "a": "It marks the stage where a condition is applied and only the items that meet it pass through. Everything downstream receives just the matching items, not the full set."
+    },
+    {
+      "q": "When should I use the filter step icon instead of a general condition icon?",
+      "a": "Use it when the step narrows a set of items and passes only some of them on. A general condition icon suits a branch or check that does not filter a collection."
+    }
+  ]
+}

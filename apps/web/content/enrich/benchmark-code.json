@@ -1,0 +1,24 @@
+{
+  "slug": "benchmark-code",
+  "sourceHash": "ec634d9e1654df54",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Benchmark icon for performance test results",
+  "description": "A benchmark icon marks the timing and compare step of a performance test, where measured speed is checked.",
+  "overview": "A benchmark is a measurement of how fast code runs, taken under conditions that let two results be compared fairly. For a product team, the concept covers the run itself, the timing it records, and the comparison that follows. It shows up in test dashboards, results tables and reports where ops per second or elapsed time are read next to a baseline.",
+  "useCases": [
+    "The results table of a performance test dashboard, next to ops per second",
+    "A compare view that puts a new run beside the baseline timing",
+    "The run control on a benchmark suite before results are recorded"
+  ],
+  "faqs": [
+    {
+      "q": "What does a benchmark icon mean?",
+      "a": "It stands for measuring how fast code runs, with timing taken fairly so results can be compared. It is used for performance test runs, results and comparisons."
+    },
+    {
+      "q": "Where should a benchmark icon appear in a test dashboard?",
+      "a": "Place it on the run control, on results columns such as ops per second, and on any compare view that sets one timing against another."
+    }
+  ]
+}

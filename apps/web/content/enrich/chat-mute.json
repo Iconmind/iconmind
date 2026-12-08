@@ -1,0 +1,24 @@
+{
+  "slug": "chat-mute",
+  "sourceHash": "272ef03098a04b93",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat mute icon for silenced conversations",
+  "description": "Chat mute icon for silencing a conversation: a speech bubble with a slash, used where a thread stops sending notifications.",
+  "overview": "Muting a conversation keeps it in the list while stopping its notifications, which suits busy threads a person wants to check on their own terms. The chat mute icon marks that state in a message list, a thread header or a settings row, and it also appears as the action that silences a chat.",
+  "useCases": [
+    "The mute toggle in a group chat header",
+    "A muted badge beside a conversation in the message list",
+    "The action that silences a thread from its options menu"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chat mute icon mean?",
+      "a": "It shows a speech bubble with a slash: a conversation muted so it no longer notifies. It marks a thread set to silence rather than one that was deleted or archived."
+    },
+    {
+      "q": "Where does a chat mute icon appear in an interface?",
+      "a": "It appears in a message list beside a silenced thread, in a chat header as a toggle, and in an options menu as the action that silences notifications for that conversation."
+    }
+  ]
+}

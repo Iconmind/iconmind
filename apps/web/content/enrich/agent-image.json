@@ -1,0 +1,24 @@
+{
+  "slug": "agent-image",
+  "sourceHash": "51db2b572b3b4eac",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent image icon for vision agent tasks",
+  "description": "The agent image icon marks a vision agent that looks at and understands pictures, shown where an assistant reads uploaded images.",
+  "overview": "A vision agent is an assistant that looks at and understands images rather than only text, so it needs a marker that reads as both an agent and a picture. In a product it appears wherever a user hands an image to an assistant: upload fields, result panels and settings that turn image understanding on. People also search for it as a vision agent, which is the same idea under another name.",
+  "useCases": [
+    "The image upload field on a chat panel where an assistant accepts a picture",
+    "A results panel showing what the agent found in a submitted photo",
+    "The settings row that switches on image understanding for an agent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent image icon mean?",
+      "a": "It stands for a vision agent, an agent that looks at and understands images. The drawing pairs an agent with a picture to show that the assistant works with images, not only text."
+    },
+    {
+      "q": "When should I use the agent image icon instead of a plain image icon?",
+      "a": "Use it when the subject is an agent that reads pictures, such as an upload field or a result panel for image understanding. A plain image icon suits general media and file actions."
+    }
+  ]
+}

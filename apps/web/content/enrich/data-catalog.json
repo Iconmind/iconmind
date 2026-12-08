@@ -1,0 +1,24 @@
+{
+  "slug": "data-catalog",
+  "sourceHash": "a078d4c0062ac812",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data catalogue icon for metadata inventory",
+  "description": "The data catalogue icon marks an inventory of what data exists and where it lives, used on discovery and registry screens.",
+  "overview": "A data catalogue records what data an organisation holds and where each asset lives, so people can find a dataset before they build on it. In a product it appears wherever that inventory is browsed, searched or maintained, from a discovery page to a metadata store. Teams often treat it as the entry point to a glossary of defined terms.",
+  "useCases": [
+    "The asset list on a data discovery page where analysts search for datasets by name",
+    "A registry entry showing the owner, location and description of a single table",
+    "The metadata store section of an admin screen where stewards record new assets"
+  ],
+  "faqs": [
+    {
+      "q": "What does a data catalogue icon represent?",
+      "a": "It represents an inventory of what data there is and where it lives. The icon marks places where that inventory is browsed, searched or maintained, such as a discovery page or a metadata store."
+    },
+    {
+      "q": "Where should a data catalogue icon appear in an interface?",
+      "a": "Use it on navigation entries and headings for the inventory itself, on search and browse screens for data assets, and on registry or glossary pages that describe each dataset."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "tokens-used",
+  "sourceHash": "ced02c86808a8c78",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tokens used icon for token usage and counts",
+  "description": "The tokens used icon marks the count of tokens a request consumed, so a usage panel or message footer can show the figure at a glance.",
+  "overview": "For anyone building an AI product, tokens used is the running measure of what each request consumed, and it is the number teams watch when they track cost or set limits. The icon marks that figure wherever it is displayed: beside a chat reply, in a usage meter, or on an account summary. Developers also search for it as token usage when they want a compact way to label the count.",
+  "useCases": [
+    "The footer under each assistant reply in a chat interface, showing the tokens consumed by that message",
+    "A usage meter on the account settings page that totals tokens used across a billing period",
+    "The per-request row in an API activity log, where each call lists its token count"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tokens used icon mean?",
+      "a": "It represents the count of tokens a request consumed. The pill holds three tokens, and the number beside it gives the figure for that request or period."
+    },
+    {
+      "q": "Where should a token usage count appear in an interface?",
+      "a": "Common places are the footer of a chat reply, a usage meter on an account page, and the row for each call in an activity log, so the count sits next to the request it belongs to."
+    }
+  ]
+}

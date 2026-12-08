@@ -1,0 +1,24 @@
+{
+  "slug": "breach",
+  "sourceHash": "cb6aff0311657d8e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Breach icon for a system compromise",
+  "description": "A breach icon marks the moment attackers got in: a compromised system or leaked data, shown on incident and alert screens.",
+  "overview": "A breach means attackers got in, whether through a compromised system or data that leaked out. For a product team it marks the most serious state a security screen can show, so it belongs where someone has to notice and act. Searches for threat, incident and leaked all lead here.",
+  "useCases": [
+    "The top banner of a security incident dashboard once a compromise is confirmed",
+    "An alert row in the threat feed marking a system that was penetrated",
+    "The status field on a data leak report showing exposed records"
+  ],
+  "faqs": [
+    {
+      "q": "What does the breach icon mean?",
+      "a": "It stands for a breach: attackers got in, a compromise of the system or a leak of data. It is a security and threat symbol, not a general warning."
+    },
+    {
+      "q": "When should I use the breach icon instead of a warning icon?",
+      "a": "Use it when a compromise or leak has actually happened, such as a confirmed incident or exposed data. A plain warning suits a risk that has not turned into an incident."
+    }
+  ]
+}

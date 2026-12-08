@@ -1,0 +1,24 @@
+{
+  "slug": "sequence-db",
+  "sourceHash": "b99e4be6dc7928fc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sequence icon for next number and id generator",
+  "description": "A Sequence icon stands for the generator that returns the next number on request, as seen in identity column and nextval settings.",
+  "overview": "A sequence is the database object that hands out the next number whenever something asks for one, so a developer working with identity columns and nextval calls needs a symbol for it. In a product it shows up in schema browsers, table definition forms and the panels where a counter or id generator is configured.",
+  "useCases": [
+    "The id generator field in a table definition form",
+    "A schema browser row that lists sequences next to tables",
+    "The counter settings panel for an identity column"
+  ],
+  "faqs": [
+    {
+      "q": "What does a sequence icon mean in a database tool?",
+      "a": "It marks the generator that hands out the next number on request, the object behind identity columns and nextval calls."
+    },
+    {
+      "q": "Where should the sequence icon appear in a schema editor?",
+      "a": "Place it next to the id generator field, in the list of sequences beside tables, and on the panel where a counter is configured."
+    }
+  ]
+}

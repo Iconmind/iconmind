@@ -1,0 +1,24 @@
+{
+  "slug": "sandbox-escape-alert",
+  "sourceHash": "af5c180286871aed",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sandbox escape icon for containment breach",
+  "description": "Sandbox escape icon: a containment breach alert for agent execution screens, where a run has left its box and the box reports it.",
+  "overview": "A sandbox escape means a process has left the boundary meant to hold it, and the box itself is reporting that. For a team building agent or code execution features, that is a state worth surfacing clearly: it is not a routine warning but a breach of containment. The icon appears wherever runs are monitored, such as execution logs, security dashboards and incident views, so the moment stands out from ordinary errors.",
+  "useCases": [
+    "The alert banner on an agent execution dashboard when a run leaves its sandbox",
+    "A row in the security incident list marking a containment breach",
+    "The status badge on a run detail page that has moved outside the box"
+  ],
+  "faqs": [
+    {
+      "q": "What does a sandbox escape mean in an agent execution context?",
+      "a": "It means a process has moved outside the box meant to contain it. The icon marks that breach of containment, so the alert reads as more serious than a normal run error."
+    },
+    {
+      "q": "Where should a sandbox escape alert appear in a product?",
+      "a": "On the screens where runs are watched: the execution dashboard, the incident list and the run detail page. Putting it there lets people see the breach next to the run that caused it."
+    }
+  ]
+}

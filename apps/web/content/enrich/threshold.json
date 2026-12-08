@@ -1,0 +1,24 @@
+{
+  "slug": "threshold",
+  "sourceHash": "42763e705cd051f5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Threshold icon for alert levels and SLA limits",
+  "description": "A threshold icon marks the line a value must not cross before an alert fires. It appears in metric dashboards and SLA monitors.",
+  "overview": "A threshold defines the line a value must not cross before something happens, such as an alert or a breach. In a product, it appears wherever teams set alert levels, SLA limits or trigger points for metrics, so the moment a value crosses the line is clear.",
+  "useCases": [
+    "The alert level field on a metric monitor configuration screen",
+    "An SLA breach warning shown beside a service uptime chart",
+    "The trigger point marker drawn on a latency graph in an analytics dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a threshold icon represent in a monitoring interface?",
+      "a": "It represents the limit a value must not cross before an alert or breach occurs, such as an alert level or SLA ceiling. Use it to label the setting where that line is defined."
+    },
+    {
+      "q": "When should I use the threshold icon instead of a warning icon?",
+      "a": "Use the threshold icon when the subject is the limit itself, such as an alert level or trigger point. A warning icon signals that a limit has already been crossed."
+    }
+  ]
+}

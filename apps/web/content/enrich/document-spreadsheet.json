@@ -1,0 +1,24 @@
+{
+  "slug": "document-spreadsheet",
+  "sourceHash": "db1955f620e4fca5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document spreadsheet icon for data files",
+  "description": "A document spreadsheet icon marks files that store tabular data, appearing in file lists, attachment previews and download links.",
+  "overview": "A document spreadsheet icon represents a file whose contents are a grid of cells, so people can tell a table apart from a plain document at a glance. It appears in file browsers, attachment lists and upload steps wherever a sheet file is listed or chosen.",
+  "useCases": [
+    "The attachment row of an email that carries a sheet file",
+    "The file type column in a project's document library",
+    "An upload drop zone that accepts csv and xlsx files"
+  ],
+  "faqs": [
+    {
+      "q": "What does a document spreadsheet icon mean?",
+      "a": "It stands for a file made of rows and columns of cells, such as a csv or xlsx export. The grid on the document makes the file type readable at a glance in a list."
+    },
+    {
+      "q": "When should I use a spreadsheet file icon instead of a generic file icon?",
+      "a": "Use it when the file's contents are tabular, so people can spot a sheet among other attachments. A generic file icon says nothing about what is inside."
+    }
+  ]
+}

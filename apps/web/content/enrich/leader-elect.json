@@ -1,0 +1,24 @@
+{
+  "slug": "leader-elect",
+  "sourceHash": "f1328e1239ac2d97",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Leader election icon for a chosen node",
+  "description": "The leader election icon marks the node picked to coordinate a group, used in status panels that show which agent currently leads.",
+  "overview": "In a group of agents or nodes, leader election is the step that picks one member to coordinate the rest. The crown marks the member that currently holds that role, so people watching the system can tell at a glance which one is in charge. It appears in cluster status views, agent dashboards and run logs where the elected agent and its term are recorded.",
+  "useCases": [
+    "The node status row in a cluster dashboard that marks the elected agent",
+    "A run log entry recording which agent was chosen to lead the group",
+    "The role badge on an agent detail panel showing it holds the crown for now"
+  ],
+  "faqs": [
+    {
+      "q": "What does the leader election icon mean?",
+      "a": "It stands for the process of choosing one node or agent to lead a group, and for the member that currently holds that role, marked here by a crown."
+    },
+    {
+      "q": "When should I show this icon in an interface?",
+      "a": "Use it wherever the interface reports which agent leads the group: cluster status rows, role badges on agent detail panels, and run logs that record an election."
+    }
+  ]
+}

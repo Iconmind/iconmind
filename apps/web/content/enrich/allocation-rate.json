@@ -1,0 +1,24 @@
+{
+  "slug": "allocation-rate",
+  "sourceHash": "37b34004f2425d4b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Allocation rate icon for heap growth",
+  "description": "Allocation rate icon: the measure of how quickly memory is being allocated over time, shown in profiling views and heap charts.",
+  "overview": "Allocation rate tells you how quickly a program is claiming memory, which matters when you are chasing heap growth or garbage collection cost. In a product it appears wherever memory behaviour is reported: profiler timelines, heap charts and the summary panels of an observability dashboard. Developers also search for it as bytes per second when they compare allocation figures across runs.",
+  "useCases": [
+    "The memory timeline in a profiler, labelled with the allocation rate for the selected time range",
+    "A heap summary panel that pairs allocation rate with garbage collection pauses",
+    "The row for a single service in a runtime metrics table, showing allocation rate over the last hour"
+  ],
+  "faqs": [
+    {
+      "q": "What does the allocation rate icon represent?",
+      "a": "It stands for how fast memory is being allocated, a memory metric read from profiling and runtime data rather than a fixed value."
+    },
+    {
+      "q": "Where does an allocation rate figure appear in a dashboard?",
+      "a": "Usually in profiler timelines, heap charts and runtime metric tables, often next to garbage collection figures so the two can be read together."
+    }
+  ]
+}

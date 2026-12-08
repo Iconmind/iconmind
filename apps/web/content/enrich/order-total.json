@@ -1,0 +1,24 @@
+{
+  "slug": "order-total",
+  "sourceHash": "5b95f4eb55a7e1b2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Order total icon for checkout and amount due",
+  "description": "The order total icon marks the final amount a customer pays, shown at the end of a checkout summary or receipt.",
+  "overview": "The order total is the figure a customer owes once every line item, discount and fee has been counted. In a product it appears at the end of a cart or checkout summary, on a receipt, and in order history, where people check what they were charged. Teams also search for it as the grand total when they need a label for that closing line.",
+  "useCases": [
+    "The summary panel at the end of a checkout flow, beside the amount due",
+    "The footer of a printed or emailed receipt showing the grand total",
+    "The order history row where a past purchase shows its total price"
+  ],
+  "faqs": [
+    {
+      "q": "What does the order total icon mean?",
+      "a": "It stands for the final amount of an order, the sum a customer pays after line items and adjustments, and it labels that figure in a summary or receipt."
+    },
+    {
+      "q": "Where should the order total icon go in a checkout?",
+      "a": "Place it next to the closing amount in the order summary, below the line items, so the amount due reads as the last figure before the payment step."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "eval-dataset",
+  "sourceHash": "38f57a1c5fe89b3b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Eval dataset icon for evaluation and test sets",
+  "description": "An eval dataset icon stands for the held-out examples behind a score, shown on evaluation setup and results screens.",
+  "overview": "An eval dataset is the fixed set of examples a score is measured on, kept apart from the data a model was trained on so the result means something. Teams building AI products point to it whenever they compare runs, check a change or report a number. The icon marks that folder of examples in evaluation setup and results views.",
+  "useCases": [
+    "The dataset picker on an evaluation run setup form",
+    "A results table row naming the held-out data used for a score",
+    "The test set step of a model comparison workflow"
+  ],
+  "faqs": [
+    {
+      "q": "What does an eval dataset icon represent?",
+      "a": "It represents a folder of examples that a score is measured on, kept as a fixed set so results from one run can be compared with another."
+    },
+    {
+      "q": "When should I use the eval dataset icon instead of a plain folder?",
+      "a": "Use it where the folder holds the examples a score is measured on, such as evaluation setup or results screens, so the held-out data is distinct from general files."
+    }
+  ]
+}

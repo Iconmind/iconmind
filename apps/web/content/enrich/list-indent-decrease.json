@@ -1,0 +1,24 @@
+{
+  "slug": "list-indent-decrease",
+  "sourceHash": "68cb020ae5f4b93f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "List indent decrease icon to outdent items",
+  "description": "The List indent decrease icon stands for outdenting a line one level, and it appears in editor toolbars and outline panels.",
+  "overview": "List indent decrease marks the control that moves a line one level up in a hierarchy, making a nested item shallower. In an editor or outline panel it sits beside the indent control, so people can move items left and right without retyping them. It also appears in settings that manage nested lists and in bulk actions that unnest several items at once.",
+  "useCases": [
+    "The toolbar of a document editor, next to the indent control for nested lists",
+    "An outline panel where a selected sub-item is lifted one level up",
+    "A bulk edit menu that unnests several selected list items at once"
+  ],
+  "faqs": [
+    {
+      "q": "What does the List indent decrease icon mean?",
+      "a": "It means outdent: move the current line or item one level up in the hierarchy so it becomes shallower, the reverse of increasing the indent."
+    },
+    {
+      "q": "When should I show the outdent control instead of the indent one?",
+      "a": "Show it when the selected line is nested and can move up a level. If the line is already at the top level, the outdent action has nothing to do."
+    }
+  ]
+}

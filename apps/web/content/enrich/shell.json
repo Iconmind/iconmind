@@ -1,0 +1,24 @@
+{
+  "slug": "shell",
+  "sourceHash": "8f2a9143e8cb619a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shell icon for command line and console",
+  "description": "The Shell icon marks the command line where you type commands and read output. It labels terminal tabs and prompt settings.",
+  "overview": "A shell is the text interface between a person and the machine: you type a command, the shell runs it and prints the result. In a product, the shell icon labels the spot where that conversation happens, so people know a terminal or console is behind it. Searches for bash, zsh and command line all point here.",
+  "useCases": [
+    "The terminal tab in an editor's bottom panel",
+    "A console button in a deployment or server dashboard",
+    "The prompt settings screen for choosing a shell such as bash or zsh"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a shell and a terminal?",
+      "a": "The terminal is the window or emulator you look at, and the shell is the program inside it that reads your commands and runs them. The icon covers both readings, which is why it is searched as bash, zsh and console."
+    },
+    {
+      "q": "When should a shell icon be used instead of a generic code icon?",
+      "a": "Use it where the user types commands and reads text output, such as a terminal panel or console tab. A code icon fits source files and editing, while the shell icon points to the prompt itself."
+    }
+  ]
+}

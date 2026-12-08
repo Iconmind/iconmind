@@ -1,0 +1,24 @@
+{
+  "slug": "snapshot-agent",
+  "sourceHash": "5df67e6ff71eb549",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent snapshot icon for saved agent state",
+  "description": "The agent snapshot icon marks a saved record of everything an agent holds at one moment, used in run history and restore controls.",
+  "overview": "An agent snapshot is a saved record of everything an agent holds at one moment, kept as it was so a team can return to it later. In a product it appears where runs are listed, inspected or restored, and where a capture is triggered before a change. Developers also search for it as capture state, meaning the act of taking that record.",
+  "useCases": [
+    "The run history list in an agent dashboard, marking entries that hold a saved state",
+    "A restore action in the run detail panel that returns an agent to an earlier record",
+    "The capture control in a debugging toolbar, taken before a prompt or tool change"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent snapshot represent?",
+      "a": "It represents a look taken at everything the agent holds, kept as it was. The ring with an eye in it stands for that captured state, so the icon marks a saved record rather than a live view."
+    },
+    {
+      "q": "Where should the agent snapshot icon appear in an interface?",
+      "a": "Put it where saved states are listed, opened or restored: run history entries, run detail panels and capture controls. It helps people tell a stored record apart from the agent's current state."
+    }
+  ]
+}

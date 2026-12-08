@@ -1,0 +1,24 @@
+{
+  "slug": "quote-reply",
+  "sourceHash": "6f7ad2c87560eeb0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Quote reply icon for quoted chat messages",
+  "description": "A Quote reply icon shows replying to one message with its text carried along, used in chat threads and comment lists.",
+  "overview": "Quote reply covers the moment a user answers one message rather than the whole conversation, carrying the original text along so the thread stays readable. In a product it usually sits in a message menu or hover toolbar, and the same symbol labels the quoted block that appears above the response.",
+  "useCases": [
+    "The message action menu in a team chat thread, next to copy and forward",
+    "The quoted block shown above a reply so readers see which message is being answered",
+    "A comment list on a document or ticket where each reply can quote an earlier note"
+  ],
+  "faqs": [
+    {
+      "q": "What does the quote reply icon mean?",
+      "a": "It stands for replying to a specific message while keeping that message's text visible, so the answer is tied to one message instead of the whole conversation."
+    },
+    {
+      "q": "Where does a quote reply action usually appear?",
+      "a": "On a message in a chat thread or comment list, often in a hover toolbar or action menu, and the same symbol marks the quoted text shown above the reply."
+    }
+  ]
+}

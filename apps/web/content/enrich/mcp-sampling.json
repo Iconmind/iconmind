@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-sampling",
+  "sourceHash": "3489cbc7bfa05899",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP sampling icon for server to model requests",
+  "description": "A server asking the model to think is what the MCP sampling icon stands for, the reverse completion shown in tool and agent screens.",
+  "overview": "MCP sampling covers the case where a server asks the model to think, a completion that runs in reverse of the usual direction. In a product it shows up wherever a tool or agent hands a request back to the model and waits for the answer, so the screen needs a marker for that round trip. Developers often find it under sampling/createMessage, the request name behind the reverse call.",
+  "useCases": [
+    "The request log entry for a sampling/createMessage call made by a connected server",
+    "A tool settings panel where the server is allowed to ask the model for a completion",
+    "The pending state shown while a server waits for the model's answer"
+  ],
+  "faqs": [
+    {
+      "q": "What does MCP sampling mean in a server?",
+      "a": "It means the server asks the model to think, sending a request for a completion rather than receiving one. The direction is reversed from a normal call, which is why it is also called a reverse call."
+    },
+    {
+      "q": "When does a server use sampling instead of answering itself?",
+      "a": "When the server needs the model to reason about something before it can continue. The request goes out as sampling/createMessage, and the server waits for the model's reply before finishing its work."
+    }
+  ]
+}

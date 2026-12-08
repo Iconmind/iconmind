@@ -1,0 +1,24 @@
+{
+  "slug": "priority",
+  "sourceHash": "e25a36d891990618",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Priority icon for urgent first in queue items",
+  "description": "The priority icon marks an item that must be handled before the rest of the queue, used in task lists and triage views.",
+  "overview": "Priority tells the people using a product which item to handle first, ahead of everything else waiting. It appears in task lists, triage queues and alert tables, often as a chevrons-up marker next to a row that has jumped the queue. Teams also search for it as chevrons-up when they need a small symbol for the urgent state.",
+  "useCases": [
+    "The top row of a triage queue where the most urgent ticket sits",
+    "A sort control that moves priority items above the rest of the list",
+    "The alert table column that marks which incident to handle first"
+  ],
+  "faqs": [
+    {
+      "q": "What does the priority icon mean?",
+      "a": "It marks the one item that comes before the others: urgent, ahead of the queue, and meant to be handled first."
+    },
+    {
+      "q": "Where should a priority icon appear in a list?",
+      "a": "Next to the row it applies to, so the reader can see at a glance which item is ahead of the rest without reading the whole list."
+    }
+  ]
+}

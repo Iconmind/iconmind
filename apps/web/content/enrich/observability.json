@@ -1,0 +1,24 @@
+{
+  "slug": "observability",
+  "sourceHash": "477b0b404708168d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Observability icon for system monitoring",
+  "description": "Use the observability icon where logs, metrics and traces are shown, such as a monitoring dashboard.",
+  "overview": "Observability means being able to see what a system is doing through logs, metrics and traces. For a product team, it is the evidence behind questions about health, performance and failures. The icon marks the area of a tool where that evidence lives, from a monitoring dashboard to a tracing view.",
+  "useCases": [
+    "The monitoring section of a developer platform's main navigation",
+    "A dashboard header that combines logs, metrics and traces for one service",
+    "The empty state of a telemetry view before any data arrives"
+  ],
+  "faqs": [
+    {
+      "q": "What does the observability icon represent?",
+      "a": "It represents being able to see what a system is doing through logs, metrics and traces, the three signals teams use to watch a running service."
+    },
+    {
+      "q": "Where should the observability icon go in a product?",
+      "a": "Place it on navigation entries, page headers and empty states for monitoring, telemetry and tracing views, so the section reads as the place to watch system health."
+    }
+  ]
+}

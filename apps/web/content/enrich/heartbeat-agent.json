@@ -1,0 +1,24 @@
+{
+  "slug": "heartbeat-agent",
+  "sourceHash": "0a2effefc9e01772",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent heartbeat icon for agent liveness",
+  "description": "Use the agent heartbeat icon wherever a running agent reports its pulse, such as a liveness check or a status row.",
+  "overview": "A long-running agent can stall without failing outright, so a heartbeat is the signal that it is still working. Teams watch that pulse in health panels, status rows and alerting rules, and a missed beat is what triggers a liveness check. The agent heartbeat icon labels the reading itself, so the state is recognisable at a glance.",
+  "useCases": [
+    "The status row of an agent detail page, showing when the last pulse arrived",
+    "A liveness check column in the fleet health table",
+    "The alert rule that fires when an agent misses its expected heartbeat"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent heartbeat icon mean?",
+      "a": "It represents the pulse a long-running agent emits to show it is still alive. The icon labels that signal in status rows, health panels and liveness checks."
+    },
+    {
+      "q": "When should I show a heartbeat instead of an error state?",
+      "a": "Show the heartbeat while an agent is running and reporting its pulse. A missed beat is what a liveness check looks for, so the heartbeat reading is the evidence that the agent is still alive."
+    }
+  ]
+}

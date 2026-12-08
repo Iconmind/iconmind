@@ -1,0 +1,24 @@
+{
+  "slug": "n-plus-one",
+  "sourceHash": "0b8c3a4bc83c1fc3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "N+1 queries icon for repeated query loops",
+  "description": "The N+1 queries icon stands for one query for a list plus one more per row. It flags repeated queries in a loop.",
+  "overview": "N+1 queries describes the anti-pattern where a screen loads a list with one query and then issues another query for every row in it. For someone building a product, it is a signal to look at how related records are fetched and to batch the work instead of repeating it. It shows up in query logs, performance panels and code review notes about loops that hit the database.",
+  "useCases": [
+    "A query count badge on a slow list screen in an application performance dashboard",
+    "The warning row in a query log where the same statement repeats once per record",
+    "A code review comment flagging a select N+1 inside a loop over related rows"
+  ],
+  "faqs": [
+    {
+      "q": "What does N+1 queries mean?",
+      "a": "It is the anti-pattern of running one query to get a list, then one more query for every row in that list, so the total grows with the number of records instead of staying fixed."
+    },
+    {
+      "q": "When should the N+1 queries icon appear in a tool?",
+      "a": "Where a query log or performance panel shows the same statement repeating once per row, or where a code review flags a query inside a loop over related records."
+    }
+  ]
+}

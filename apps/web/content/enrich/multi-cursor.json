@@ -1,0 +1,24 @@
+{
+  "slug": "multi-cursor",
+  "sourceHash": "3a1abe0944026a2a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Multi-cursor icon for simultaneous edits",
+  "description": "The multi-cursor icon marks a mode where one keystroke edits several carets at once, shown in an editor toolbar.",
+  "overview": "Multi-cursor means a developer can place several carets in a file and type once to change every spot at the same time. In a product it appears wherever editing modes are switched, such as an editor toolbar or a command palette entry, and it tells people that the next keystroke will land in more than one place. Searches for multiple cursors or column edit usually point to this same control.",
+  "useCases": [
+    "The editing mode toggle in a code editor toolbar",
+    "A command palette entry that adds a caret to the next match",
+    "The status bar indicator shown while several carets are active"
+  ],
+  "faqs": [
+    {
+      "q": "What does the multi-cursor icon mean in an editor?",
+      "a": "It marks a mode where more than one caret is active, so a single keystroke is applied in several places at once. The icon usually sits on the control that turns that mode on or off."
+    },
+    {
+      "q": "When would I use a multi-cursor instead of a find and replace?",
+      "a": "Use it when the edits differ per spot or you want to see each change as you type. Find and replace suits one repeated string; multiple carets suit several places edited together."
+    }
+  ]
+}

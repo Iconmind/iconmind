@@ -1,0 +1,24 @@
+{
+  "slug": "token-limit",
+  "sourceHash": "8c9f6d959cbe74a7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Token limit icon for request caps and quotas",
+  "description": "A token limit icon stands for the hard cap on a request, a model or a budget. Place it next to max token inputs and quota readouts.",
+  "overview": "A token limit is the ceiling a request, a model or a budget is not allowed past. In a product it shows up wherever someone sets max tokens, checks a remaining quota or sees that a response was cut short. The icon gives that ceiling a fixed place in settings panels, usage meters and truncation notices.",
+  "useCases": [
+    "The max tokens field in a model configuration panel",
+    "A usage meter that shows how much of the quota is left",
+    "The warning shown when a response is truncated at the cap"
+  ],
+  "faqs": [
+    {
+      "q": "What does the token limit icon mean?",
+      "a": "It represents a ceiling on tokens: the point a request, a model or a budget is not allowed past. Teams use it wherever a max token value or quota is set or displayed."
+    },
+    {
+      "q": "When should I show a token limit icon next to a field?",
+      "a": "Show it beside any input that sets max tokens or a hard cap, and on the notice that appears when a response is truncated because the limit was reached."
+    }
+  ]
+}

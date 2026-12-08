@@ -1,0 +1,24 @@
+{
+  "slug": "prompt-template",
+  "sourceHash": "77e844156b33201c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Prompt template icon for placeholder variables",
+  "description": "Prompt template icon: a reusable prompt with placeholders filled in by variables, used in prompt editors and AI tooling.",
+  "overview": "A prompt template is a prompt written once with placeholders that get filled in with variables each time it runs. For anyone building an AI feature, the icon marks the saved, parameterised version of a prompt rather than a one-off string typed into a chat box. It appears in prompt editors, template libraries and the settings where variables are mapped to values.",
+  "useCases": [
+    "The template list in a prompt management tool, next to each saved prompt",
+    "A variable mapping panel where placeholders are bound to input fields",
+    "The empty state of a prompt library before any templates are saved"
+  ],
+  "faqs": [
+    {
+      "q": "What does a prompt template icon represent?",
+      "a": "It represents a reusable prompt with placeholders that are filled in with variables, so the same prompt can run with different values."
+    },
+    {
+      "q": "When should I use the prompt template icon instead of a chat icon?",
+      "a": "Use it where prompts are saved and parameterised, such as a template library or variable mapping screen, and a chat icon where a prompt is typed and sent once."
+    }
+  ]
+}

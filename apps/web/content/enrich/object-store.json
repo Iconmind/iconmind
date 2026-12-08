@@ -1,0 +1,24 @@
+{
+  "slug": "object-store",
+  "sourceHash": "3a2d1200cb0c65a7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Object store icon for keyed bucket storage",
+  "description": "An object store icon stands for keeping files under key names in a flat bucket, used on storage dashboards and bucket browsers.",
+  "overview": "An object store keeps files under key names in a flat bucket, so a lookup goes straight to the key rather than walking a folder path. Teams building storage consoles, bucket browsers or upload flows use the icon to mark where keyed blobs are listed, opened or removed.",
+  "useCases": [
+    "The bucket browser screen that lists every stored object by key",
+    "A storage console row showing the key a file is saved under",
+    "The empty state of a flat namespace with no objects uploaded yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does an object store icon mean in a storage interface?",
+      "a": "It marks storage kept by key name in a flat bucket rather than by folder place, so the icon usually sits next to bucket lists, keyed files and upload actions."
+    },
+    {
+      "q": "When should I use the object store icon instead of a folder icon?",
+      "a": "Use it where files are addressed by key in a flat namespace, such as a bucket browser or keyed blob list. A folder icon suggests a nested path, which an object store does not have."
+    }
+  ]
+}

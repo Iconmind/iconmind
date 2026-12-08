@@ -1,0 +1,24 @@
+{
+  "slug": "sparse-vector",
+  "sourceHash": "917d393dbecad958",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sparse vector icon for keyword search and BM25",
+  "description": "A sparse vector icon marks a vector that is mostly zeros, used where keyword search and BM25 scoring appear in a retrieval interface.",
+  "overview": "A sparse vector is mostly zeros, with values only at the positions that matter, which is how keyword style retrieval such as BM25 is represented. In a product, the sparse vector concept appears wherever a team chooses or inspects a retrieval method, so the icon marks the sparse option next to dense embeddings. It also fits places that report which vectors were stored or matched during a search.",
+  "useCases": [
+    "The retrieval method picker where a sparse embedding is chosen over a dense one",
+    "A search settings panel that switches scoring to BM25 keyword matching",
+    "The index summary row that reports how many sparse vectors were stored"
+  ],
+  "faqs": [
+    {
+      "q": "What does a sparse vector mean in retrieval?",
+      "a": "It is a vector that is mostly zeros, with values only at a few positions. In retrieval it stands for keyword style representations such as BM25, where most terms in the vocabulary do not appear in a given document."
+    },
+    {
+      "q": "When should I show the sparse vector icon instead of a dense one?",
+      "a": "Show it wherever the interface names the sparse option: a retrieval method picker, a BM25 scoring setting, or an index summary that counts stored sparse vectors. It labels the sparse choice, not the search results themselves."
+    }
+  ]
+}

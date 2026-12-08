@@ -1,0 +1,24 @@
+{
+  "slug": "bell-check",
+  "sourceHash": "530d99ff27101812",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bell check icon for notifications enabled",
+  "description": "The bell check icon marks notifications that are switched on and alerts that have been confirmed, shown in settings and status areas.",
+  "overview": "For a product team, a bell check means the alert path is switched on and the user has confirmed it. It belongs where people check that notifications will reach them, such as a settings panel or a status row, so the state is clear at a glance.",
+  "useCases": [
+    "The notifications row in an account settings panel, showing alerts are switched on",
+    "A confirmation banner after a user turns on email or push alerts",
+    "The status column of an alert list, marking alerts that have been confirmed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bell check icon mean?",
+      "a": "It shows notifications that are enabled and working, or alerts that have been confirmed. The check inside the bell signals the on, confirmed state rather than a new or unread alert."
+    },
+    {
+      "q": "When should I use a bell check instead of a plain bell?",
+      "a": "Use the bell check when the point is the state of the setting, such as alerts switched on or confirmed. A plain bell usually stands for the notification area itself or for unread messages."
+    }
+  ]
+}

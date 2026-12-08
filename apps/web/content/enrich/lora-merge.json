@@ -1,0 +1,24 @@
+{
+  "slug": "lora-merge",
+  "sourceHash": "1b9abb85debdbe70",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "LoRA merge icon for folding adapters",
+  "description": "The LoRA merge icon marks the point where an adapter is folded back into the base weights and baked in.",
+  "overview": "For a team shipping fine-tuned models, a LoRA merge is the step that turns a separate adapter into one combined set of weights. It shows up in training pipelines and model management screens, at the point where an adapter is folded back into the base and saved as a single checkpoint. People also search for this step as bake weights, since the adapter stops being a separate file once it is merged.",
+  "useCases": [
+    "The merge step of a fine-tuning pipeline, after an adapter finishes training",
+    "A model version card showing that an adapter has been folded into the base weights",
+    "The confirmation dialog before baking an adapter into a saved checkpoint"
+  ],
+  "faqs": [
+    {
+      "q": "What does merging a LoRA adapter actually do?",
+      "a": "It folds the adapter back into the base weights, so the change it learned is baked into one model instead of living in a separate file."
+    },
+    {
+      "q": "When would I use the LoRA merge icon in an interface?",
+      "a": "Use it wherever an adapter is combined with a base model: the merge step of a training pipeline, a checkpoint card, or the dialog that confirms the fold."
+    }
+  ]
+}

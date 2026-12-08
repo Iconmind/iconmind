@@ -1,0 +1,24 @@
+{
+  "slug": "resource",
+  "sourceHash": "4f0dc83fdae9da36",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Resource icon for URI and addressable things",
+  "description": "The resource icon stands for an addressable thing, the item a URI resolves to. It labels entries in resource lists and pickers.",
+  "overview": "A resource is any addressable thing a URI can point at, so this symbol gives a product a way to label entries that carry an address. It appears in lists, pickers and detail headers where people choose or inspect a named thing rather than a file or a folder.",
+  "useCases": [
+    "The resource list in an MCP client, each row tagged with its URI",
+    "A picker for choosing an addressable thing before a request is sent",
+    "The detail header of a resource view showing the URI it resolves to"
+  ],
+  "faqs": [
+    {
+      "q": "What does the resource icon represent?",
+      "a": "It represents a resource: a thing with an address, something a URI points at. The tags uri, addressable and thing describe the same idea."
+    },
+    {
+      "q": "When should I use the resource icon instead of a file icon?",
+      "a": "Use it when the item is identified by a URI rather than a path on disk. A file icon suggests storage, while this one says the thing is addressable and can be referenced."
+    }
+  ]
+}

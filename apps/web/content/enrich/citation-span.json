@@ -1,0 +1,24 @@
+{
+  "slug": "citation-span",
+  "sourceHash": "e32652be77fa58d3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Citation span icon for cited passages",
+  "description": "A citation span icon marks the exact stretch of a source page that an answer rests on, used in retrieval results and answer panels.",
+  "overview": "When a product answers from retrieved documents, users need to see which words the answer rests on, not just which page it came from. A citation span marks that stretch of text, so a reader can check the claim against the source. It shows up in answer panels, source previews and evidence lists where a cited passage is highlighted.",
+  "useCases": [
+    "The source preview panel that highlights the cited passage behind an answer",
+    "Evidence lists under a generated response, each entry linking to its supporting span",
+    "A document viewer that marks the stretch of text a search result was taken from"
+  ],
+  "faqs": [
+    {
+      "q": "What does a citation span show that a source link does not?",
+      "a": "A source link points to a whole document. A citation span marks the exact stretch of text the answer rests on, so a reader can check the specific words rather than scan the full page."
+    },
+    {
+      "q": "When should a citation span icon appear in a RAG interface?",
+      "a": "Place it wherever a cited passage is shown or linked: beside source references under an answer, in evidence lists, and in previews that highlight the supporting span in the original document."
+    }
+  ]
+}

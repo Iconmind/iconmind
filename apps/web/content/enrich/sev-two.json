@@ -1,0 +1,24 @@
+{
+  "slug": "sev-two",
+  "sourceHash": "6e3e7986ce2756f8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sev 2 icon for major incident severity labels",
+  "description": "A Sev 2 icon marks a serious incident handled by the team on call, used on triage lists and alert badges.",
+  "overview": "Sev 2 names a serious incident, one that needs the team on call rather than a single responder. Product teams use it on triage lists, alert badges and status pages so everyone agrees on how urgent a problem is. People also search for it as p2 or major incident.",
+  "useCases": [
+    "The severity column of an on-call triage list, marking tickets that page the team",
+    "An alert badge on a status page entry for a serious outage",
+    "The incident detail header where a responder sets severity to Sev 2"
+  ],
+  "faqs": [
+    {
+      "q": "What does a Sev 2 incident mean?",
+      "a": "It is a serious incident, one handled by the team on call rather than a single person. The icon marks that severity level wherever incidents are listed or triaged."
+    },
+    {
+      "q": "Where should the Sev 2 icon appear in an incident tool?",
+      "a": "Put it beside the severity label on triage lists, alert badges and incident detail headers, so responders can see at a glance that the team on call owns the problem."
+    }
+  ]
+}

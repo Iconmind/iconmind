@@ -1,0 +1,24 @@
+{
+  "slug": "race-condition-sec",
+  "sourceHash": "be6f722fdb623573",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Race condition icon for concurrent requests",
+  "description": "Two requests arriving close enough to skip a check: the race condition icon flags timing flaws in a threat model or review.",
+  "overview": "A race condition is a timing flaw: two requests arrive so close together that a check is skipped, and the outcome depends on which one lands first. For a team building a product, it is the kind of issue that shows up in threat models, security review notes and bug trackers rather than in a normal feature flow. The same idea covers TOCTOU and double spend, where the gap between checking and acting is what an attacker uses.",
+  "useCases": [
+    "Threat model diagram entry for a check-then-act flaw in a payment flow",
+    "Security review note flagging concurrent requests that skip a balance check",
+    "Bug tracker label for a double spend report on a checkout endpoint"
+  ],
+  "faqs": [
+    {
+      "q": "What does a race condition mean in security?",
+      "a": "It means two requests arrive so close together that a check is skipped, so the result depends on timing. Attackers use that gap to act between the check and the change."
+    },
+    {
+      "q": "Where does the race condition icon belong in a product?",
+      "a": "In threat models, security review notes and bug tracker labels, wherever a team records timing flaws such as TOCTOU or double spend."
+    }
+  ]
+}

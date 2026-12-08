@@ -1,0 +1,24 @@
+{
+  "slug": "user-lock",
+  "sourceHash": "8a97fb1b2d7dddf5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User lock icon for a locked account",
+  "description": "The user lock icon stands for a locked or suspended account, shown on sign-in screens and in admin user lists.",
+  "overview": "A user lock tells people that an account is held shut: the person is there, but access is blocked until someone unlocks it. Product teams use it wherever an account can be locked or suspended, so the state reads the same on a sign-in screen, in an admin list and on a profile page. Searches for a suspended user often land here.",
+  "useCases": [
+    "The error state on a sign-in form when the account is locked",
+    "An admin user list row showing a suspended user",
+    "The account status badge on a member profile page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the user lock icon mean?",
+      "a": "It stands for a locked or suspended account: a person whose sign-in is held until the account is unlocked. The padlock beside the person carries the locked state."
+    },
+    {
+      "q": "When should I show a user lock instead of a plain user icon?",
+      "a": "Show it when the account is locked or suspended and access is blocked. A plain user icon suits a normal profile, while the lock makes the held state clear on sign-in screens and admin lists."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "chat-lock",
+  "sourceHash": "f82c75d66737c380",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat lock icon for secure messaging",
+  "description": "Chat lock icon labels an end-to-end encrypted conversation, shown next to private threads and secure messaging options.",
+  "overview": "Chat lock stands for an end-to-end encrypted conversation, the state where only the people in the thread can read the messages. Product teams use it to show that a chat is private, so people know before they type. It turns up in messaging apps and support tools wherever a thread is secured.",
+  "useCases": [
+    "The header of an end-to-end encrypted thread in a messaging app",
+    "A lock badge next to a contact in the conversation list",
+    "The secure messaging section of an account privacy settings screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chat lock icon mean?",
+      "a": "It marks a conversation that is end-to-end encrypted, meaning the messages are protected so only the participants can read them. It is also searched as message-square-lock or encrypted chat."
+    },
+    {
+      "q": "When should I show a chat lock icon in a messaging interface?",
+      "a": "Show it wherever a thread is end-to-end encrypted: in the conversation header, beside the contact in a list, or in privacy settings, so people can tell a private conversation from a regular one."
+    }
+  ]
+}

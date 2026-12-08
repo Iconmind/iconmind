@@ -1,0 +1,24 @@
+{
+  "slug": "catch-block",
+  "sourceHash": "eba28af5ec838e84",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Catch block icon for exception handling paths",
+  "description": "The catch block icon marks the place where a failure is caught and handled, used on error handling steps and workflow branches.",
+  "overview": "A catch block is where a failure stops being a failure and becomes something the product handles. For anyone building a workflow or automation tool, the icon marks the branch that runs when a step fails: retries, fallbacks, alerts or a clean stop. It shows up in flow editors, run logs and error settings, often next to the exception it is meant to catch.",
+  "useCases": [
+    "The error branch of a workflow editor, drawn as the fallback path after a failing step",
+    "A run log entry showing which exception was caught and handled",
+    "The exception settings panel where a user picks what happens when a step fails"
+  ],
+  "faqs": [
+    {
+      "q": "What does a catch block icon mean?",
+      "a": "It marks the point where a failure is caught and handled, the safety net that runs after something goes wrong rather than letting the error pass through."
+    },
+    {
+      "q": "When should I use the catch block icon instead of a plain error icon?",
+      "a": "Use it when the screen is about handling a failure, such as a fallback branch or an exception rule. A plain error icon suits a warning or failed state with no handling step."
+    }
+  ]
+}

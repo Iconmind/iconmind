@@ -1,0 +1,24 @@
+{
+  "slug": "context-overflow",
+  "sourceHash": "3f87dba0630e0135",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context overflow icon for truncated prompts",
+  "description": "Context overflow icon marks the point where input is longer than the window allows, so part of it is cut off before the model sees it.",
+  "overview": "Context overflow happens when the text sent to a model is longer than the window it accepts, so the excess is dropped before processing. For anyone building retrieval or chat features, the icon marks the moment content is cut and the answer may lose part of its source. It appears in token counters, input warnings and retrieval debug views where a prompt is checked against the limit.",
+  "useCases": [
+    "Warning next to a prompt field when the token count exceeds the window",
+    "Retrieval debug panel showing which chunks were dropped from a long query",
+    "Badge on a chat message that was truncated before it reached the model"
+  ],
+  "faqs": [
+    {
+      "q": "What does context overflow mean?",
+      "a": "It means the input holds more tokens than the window will accept, so the part that does not fit is truncated and never reaches the model."
+    },
+    {
+      "q": "When should the context overflow icon appear?",
+      "a": "Show it when a prompt, document or retrieved set exceeds the window, and wherever a truncation has already happened, so people can see what was dropped."
+    }
+  ]
+}

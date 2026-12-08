@@ -1,0 +1,24 @@
+{
+  "slug": "cherry-pick",
+  "sourceHash": "61d4d3b684278d4e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cherry-pick icon for copying one commit",
+  "description": "A cherry-pick icon stands for taking one commit and applying it somewhere else, shown in git history views and branch menus.",
+  "overview": "Cherry-pick means applying a single commit from one branch onto another without merging everything else that branch contains. Teams reach for it to carry a hotfix back to a release line or move one change between branches. In a product it appears in commit lists, branch menus and conflict dialogs, and developers often search for it as git cherry-pick.",
+  "useCases": [
+    "The commit actions menu in a git history view, next to revert and copy hash",
+    "A branch toolbar button for moving one fix onto a release branch",
+    "The conflict resolution dialog shown after a selective merge fails"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cherry-pick icon mean in a git tool?",
+      "a": "It marks the action that takes one commit from a branch and applies it onto another, so a single change moves across without the rest of the branch coming with it."
+    },
+    {
+      "q": "When would a developer pick a commit instead of merging?",
+      "a": "When only one change is wanted on the target branch, such as a hotfix that has to reach a release line while the rest of the work stays where it is."
+    }
+  ]
+}

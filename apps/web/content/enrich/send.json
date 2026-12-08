@@ -1,0 +1,24 @@
+{
+  "slug": "send",
+  "sourceHash": "e827b31f47688539",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Send icon for submit and post message actions",
+  "description": "A Send icon marks the control that submits or posts a message away to the recipient. It sits on compose and reply controls.",
+  "overview": "Send covers the moment a user commits what they have written and pushes it to someone else. In a product it belongs on the control that posts a message, submits a form or delivers a reply, so the action reads as one clear step. Searchers also reach it through submit and paper plane.",
+  "useCases": [
+    "The submit button at the end of a contact form",
+    "The paper plane control in a chat compose bar that posts the typed message",
+    "A reply field's send action in a support inbox"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Send icon mean?",
+      "a": "It stands for the action of submitting or posting something away to a recipient, such as a message, a form entry or a reply. The drawing shows it leaving, off it goes."
+    },
+    {
+      "q": "When should I use a Send icon instead of a text label?",
+      "a": "Use it where the action is obvious from context, like a compose bar or a reply field, and keep a text label where the user needs to be sure what happens on click, such as a form submit."
+    }
+  ]
+}

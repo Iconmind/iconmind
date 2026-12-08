@@ -1,0 +1,24 @@
+{
+  "slug": "upsert",
+  "sourceHash": "b77581c434df390d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Upsert icon for insert or update writes",
+  "description": "Upsert icon: a single write that updates an existing row or inserts a new one. Used on merge steps, sync settings and load jobs.",
+  "overview": "Upsert covers the write that keeps a table in step with its source: an existing row is updated, a missing one is inserted, and running the same load twice leaves the same result. In a product it appears on pipeline steps, sync configuration and any control that loads records into a table.",
+  "useCases": [
+    "The merge step of a scheduled load job in a pipeline editor",
+    "A sync setting that decides how incoming records match existing rows",
+    "The row count summary after an idempotent write completes"
+  ],
+  "faqs": [
+    {
+      "q": "What does an upsert do to a row that already exists?",
+      "a": "It updates that row with the incoming values. If no matching row is found, the same operation inserts a new one, so one step covers both cases."
+    },
+    {
+      "q": "Why is an upsert called an idempotent write?",
+      "a": "Running the same upsert again with the same data leaves the table in the same state: matched rows are updated to the same values and no duplicate row is added."
+    }
+  ]
+}

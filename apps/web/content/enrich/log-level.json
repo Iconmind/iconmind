@@ -1,0 +1,24 @@
+{
+  "slug": "log-level",
+  "sourceHash": "53fce47f2d065e55",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Log level icon for log severity and verbosity",
+  "description": "Log level icon: it represents how severe a log entry is, from debug to error, and appears on the controls that filter a log stream.",
+  "overview": "Log levels tell a reader how serious each entry is, so a stream of messages can be scanned for the ones that need attention first. In a product, the concept appears wherever logs are shown or configured: severity filters above a log table, a level selector on a query form, and badges beside individual entries.",
+  "useCases": [
+    "Severity filter controls above a live log stream in an observability dashboard",
+    "Level selector on a log query form, set to warn or error",
+    "Badge beside each entry in a log table showing its severity"
+  ],
+  "faqs": [
+    {
+      "q": "What do the debug, info, warn and error levels mean?",
+      "a": "They are the four severities the icon stands for: debug for detailed diagnostic messages, info for routine events, warn for something that may need attention, and error for a failure."
+    },
+    {
+      "q": "Where should a log level icon appear in an interface?",
+      "a": "Next to severity filters, on a level selector in a log query form, or as a badge on individual log entries, so the severity of each message is clear at a glance."
+    }
+  ]
+}

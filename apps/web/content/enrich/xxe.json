@@ -1,0 +1,24 @@
+{
+  "slug": "xxe",
+  "sourceHash": "3c4a5d89ea43f0bb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "XXE icon for XML external entity attacks",
+  "description": "Security reviews use the XXE icon to flag XML external entity injection, a risk that shows up wherever untrusted XML is parsed.",
+  "overview": "XXE, or XML external entity injection, is a threat that appears wherever a product parses XML from an untrusted source. The parser follows entity declarations in the document, and a crafted one can point at files or resources it should never reach. Teams mark the finding with this icon in security reports and parser configuration screens.",
+  "useCases": [
+    "The finding row for an XML external entity in a security review report",
+    "A parser settings screen where external entity resolution is turned off",
+    "The vulnerability summary of a penetration test covering XML endpoints"
+  ],
+  "faqs": [
+    {
+      "q": "What does XXE stand for?",
+      "a": "XXE stands for XML external entity. It names an attack where a crafted XML document declares an entity that makes the parser read files or resources outside the document."
+    },
+    {
+      "q": "Where does XML external entity injection show up?",
+      "a": "It shows up anywhere a product parses XML from an untrusted source, such as an upload endpoint, a SOAP service or a document import step. Security reviews list it as a finding."
+    }
+  ]
+}

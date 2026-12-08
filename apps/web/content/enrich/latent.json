@@ -1,0 +1,24 @@
+{
+  "slug": "latent",
+  "sourceHash": "3908c18cd55c8dff",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Latent icon for hidden space",
+  "description": "A Latent icon marks the hidden bottleneck where an encoder passes a compressed representation to a decoder in a model view.",
+  "overview": "A latent is the compressed representation a model keeps between its encoder and decoder, the narrow point where input is reduced to what matters for the next step. In a product it appears wherever people inspect or reason about that middle stage, such as architecture diagrams, model cards and debugging views of an embedding. Teams also label it as the latent space or hidden representation when documenting how a model is structured.",
+  "useCases": [
+    "The bottleneck stage in a model architecture diagram, drawn between encoder and decoder",
+    "A model card section describing the latent space a network learns",
+    "An inspection panel showing the hidden representation passed to a decoder"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Latent icon mean in a model diagram?",
+      "a": "It marks the compressed latent space at the narrow waist between an encoder and a decoder, the point where the input has been reduced to a hidden representation."
+    },
+    {
+      "q": "Is a latent the same as a hidden representation?",
+      "a": "Yes, in this context the latent is the hidden representation a model holds between encoding and decoding, and the icon shows that bottleneck stage."
+    }
+  ]
+}

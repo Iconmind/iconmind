@@ -1,0 +1,24 @@
+{
+  "slug": "break-glass",
+  "sourceHash": "8ce5e8006bb51faf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Break glass icon for emergency override",
+  "description": "A break glass icon stands for emergency access, the override a team keeps sealed until normal sign-in fails and someone needs it.",
+  "overview": "Break glass access is the route a team holds back for the moment normal sign-in stops working: an override that stays sealed until someone genuinely needs it. In a product it marks the control that opens that route, so people can find it under pressure without meeting it by accident. Search results often call it emergency override, and the icon carries both readings.",
+  "useCases": [
+    "The emergency access panel in an admin console, next to the control that opens a sealed override",
+    "A confirmation dialog that asks an operator to state a reason before an override is granted",
+    "The audit log row that records when emergency access was used and by whom"
+  ],
+  "faqs": [
+    {
+      "q": "What does a break glass icon mean in an interface?",
+      "a": "It marks emergency access: an override kept sealed until normal sign-in fails and someone needs a way in. The icon labels the control that opens that route, not routine sign-in."
+    },
+    {
+      "q": "Where should break glass access appear in a product?",
+      "a": "Place it in admin and security screens, on the control that grants the override and in the confirmation step before it is used. The audit log entry that records the event is another natural spot."
+    }
+  ]
+}

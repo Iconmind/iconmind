@@ -1,0 +1,24 @@
+{
+  "slug": "subtask",
+  "sourceHash": "6c8511ed8e9ddf33",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Subtask icon for nested task breakdowns",
+  "description": "A subtask icon marks a piece of work nested inside a larger task, used in planning boards and task lists where items are broken down.",
+  "overview": "A subtask is a piece of work nested inside a larger task, so a team or an agent can break a job into steps that are tracked on their own. In a product it appears wherever work is split up: planning boards, task detail views and checklists that show a parent item with its children indented beneath it. Use it to label the child level so people can tell a breakdown step apart from the main task it belongs to.",
+  "useCases": [
+    "The indented rows under a parent task in a planning board",
+    "A task detail view listing the steps that make up a larger job",
+    "The checklist inside an agent run that shows each nested work item"
+  ],
+  "faqs": [
+    {
+      "q": "What does a subtask icon mean in a task list?",
+      "a": "It marks a piece of work nested inside a bigger task, so the item is a child of the parent task rather than a separate job at the top level."
+    },
+    {
+      "q": "When should a breakdown step get the subtask icon?",
+      "a": "Use it wherever a task is split into smaller items, such as indented rows in a planning board or the steps listed inside a task detail view."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "bucket-data",
+  "sourceHash": "c6c1177bb16ba5d1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bucket icon for binning and grouping data",
+  "description": "The bucket icon marks where values are routed into bins for grouping, as seen in data quality panels and histogram setup screens.",
+  "overview": "Bucketing, also called binning, is how a pipeline assigns each value to a range so records can be counted and compared in groups. A bucket icon marks those steps in a data quality tool, from defining the ranges to reviewing how the counts land. It also appears where analysts set up histogram bins before a chart is drawn.",
+  "useCases": [
+    "The binning step of a data quality pipeline configuration screen",
+    "Histogram bins settings in a chart builder panel",
+    "A grouping control on a data profiling dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bucket icon mean in a data tool?",
+      "a": "It marks binning, the step where every value is routed into its bin so the data can be grouped, counted and compared by range."
+    },
+    {
+      "q": "Where does a bucket icon appear in an interface?",
+      "a": "It shows up on controls for defining bins, on histogram setup panels and on the grouping steps of a data quality pipeline."
+    }
+  ]
+}

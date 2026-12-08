@@ -1,0 +1,24 @@
+{
+  "slug": "mail-open",
+  "sourceHash": "d8624aa5f656e748",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mail open icon for read and opened messages",
+  "description": "The mail open icon marks a message that has already been read, so inbox and notification lists can separate new mail from opened mail.",
+  "overview": "Mail open represents a message the reader has already opened, which matters anywhere a product tracks unread state. It appears in inbox rows, notification lists and message detail headers, often next to a bold unread marker that clears once the item is viewed. Teams building mail or messaging features use it to make the difference between new and read mail visible at a glance.",
+  "useCases": [
+    "The status column of an inbox list, beside messages the reader has already opened",
+    "A notification centre entry that switches from unread to read after it is clicked",
+    "The header of a message detail view confirming the conversation has been viewed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the mail open icon mean?",
+      "a": "It shows an envelope with its flap lifted, standing for a message that has been opened and read. It is used to mark read state rather than delivery or sending."
+    },
+    {
+      "q": "When should I use mail open instead of a closed envelope?",
+      "a": "Use mail open for items the reader has already viewed, and a closed envelope for unread or newly arrived mail. The pair keeps read and unread states distinct in a list."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "tag-search",
+  "sourceHash": "f8388b8d663ac794",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tag search icon for filtering items by label",
+  "description": "Finding items by their label is what tag search covers, so the icon sits in filter bars and pickers where a tag narrows the list.",
+  "overview": "Tag search covers looking up items by the label attached to them rather than by name or date. In a product it appears wherever a person narrows a list by tag: a filter bar above a table, a picker in a form, or a search field that accepts labels as the query. Someone building that flow can use the icon to signal that the field searches tags, not full text.",
+  "useCases": [
+    "The tag field in a filter bar above a results table",
+    "A picker in an issue form that finds labels by typing part of a name",
+    "The empty state of a saved list that prompts a search by tag"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tag search icon mean?",
+      "a": "It stands for searching for items by their tag, a label attached to them, rather than by their title or date. The drawing pairs a label with a magnifying glass to make that link clear."
+    },
+    {
+      "q": "Where should a tag search icon go in an interface?",
+      "a": "Put it on the control that runs the lookup: a search field that accepts tags, a filter bar button, or a tag picker in a form. It tells people the field matches labels, not full text."
+    }
+  ]
+}

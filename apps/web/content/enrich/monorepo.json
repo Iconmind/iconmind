@@ -1,0 +1,24 @@
+{
+  "slug": "monorepo",
+  "sourceHash": "bd6c730383168fc4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Monorepo icon for single repository workspaces",
+  "description": "Monorepo icon for repository views where all projects sit under one root. It appears in workspace and package navigation.",
+  "overview": "A monorepo keeps every project in one repository under a single root, so teams track shared code and packages in one place. The icon marks that arrangement in version-control and developer tooling interfaces, from repository listings to workspace switchers. People also search for it as one repo when they want a single root for all their packages.",
+  "useCases": [
+    "The repository list in a version-control dashboard, marking a repo that holds several packages",
+    "A workspace switcher that moves between projects kept under one root",
+    "The folder tree of a code host, showing packages together under a single repository"
+  ],
+  "faqs": [
+    {
+      "q": "What does the monorepo icon mean?",
+      "a": "It stands for a monorepo: every project in one repository under a single root. The icon labels that layout wherever a tool lists repositories, workspaces or packages."
+    },
+    {
+      "q": "Where should a monorepo icon appear in a developer tool?",
+      "a": "Use it in repository lists, workspace switchers and folder trees to mark a single root that holds several projects. It helps people tell one repo with many packages from separate repositories."
+    }
+  ]
+}

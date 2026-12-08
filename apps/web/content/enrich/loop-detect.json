@@ -1,0 +1,24 @@
+{
+  "slug": "loop-detect",
+  "sourceHash": "3ba5788ade7cc788",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Loop detection icon for stuck agent cycles",
+  "description": "The loop detection icon marks the moment an agent is caught going round in circles, shown in run logs and status panels.",
+  "overview": "For anyone building agent tooling, loop detection is the check that notices an agent repeating the same steps and stops it before it wastes a run. It shows up in execution logs, run status panels and alerts that flag a stuck agent for review.",
+  "useCases": [
+    "The run status badge that flags an agent caught in a cycle",
+    "An alert row in the execution log when loop detection fires",
+    "The review queue entry for a stuck agent that needs a manual stop"
+  ],
+  "faqs": [
+    {
+      "q": "What does the loop detection icon mean?",
+      "a": "It marks the point where an agent going round in circles has been caught, so a run can be stopped or reviewed instead of repeating the same steps."
+    },
+    {
+      "q": "When should loop detection appear in a run log?",
+      "a": "When the agent repeats a cycle of steps and the check catches it, the log entry and status panel show this icon to mark the run as stuck."
+    }
+  ]
+}

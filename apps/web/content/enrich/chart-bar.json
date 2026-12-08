@@ -1,0 +1,24 @@
+{
+  "slug": "chart-bar",
+  "sourceHash": "6ebe4d1c60d778c5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bar chart icon for category comparisons",
+  "description": "Use the bar chart icon on tabs and panels where values are compared side by side across categories or time periods.",
+  "overview": "A bar chart lets people compare quantities side by side, whether across categories or across time periods. In a product it usually appears as a view option or a panel label, so a reader can tell at a glance that the numbers are meant to be read against each other rather than as a single total. Searches for a column chart or a histogram often land on the same symbol.",
+  "useCases": [
+    "The view switcher on an analytics dashboard, next to the table and line options",
+    "A report section header where monthly totals are compared across regions",
+    "The empty state of a metrics screen before any data has been loaded"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bar chart icon mean?",
+      "a": "It stands for a view that compares quantities side by side, either across categories or across time periods. The bars are drawn as a single-colour line so the symbol reads clearly at small sizes."
+    },
+    {
+      "q": "When should I use a bar chart icon instead of a line chart icon?",
+      "a": "Use it when the values are separate categories or distinct periods that people compare against each other. A line chart suits a continuous trend, while bars keep each quantity as its own item."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "geofence",
+  "sourceHash": "07e1ee1844f15041",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Geofence icon for location-based access rules",
+  "description": "A geofence icon marks a rule that allows access only inside a set geographic boundary, shown on map and policy screens.",
+  "overview": "A geofence limits access to a place: a request or a person is allowed only while inside a set geographic boundary. Teams building location-based access need a clear mark for that rule on map views, policy lists and the settings where the boundary is drawn. The geofence icon gives that rule one consistent symbol across the product.",
+  "useCases": [
+    "The map view where an admin draws the boundary for a location-based access rule",
+    "A policy list row that states access is allowed only inside a set region",
+    "The error state shown when a sign-in attempt comes from outside the boundary"
+  ],
+  "faqs": [
+    {
+      "q": "What does a geofence icon mean in an access control screen?",
+      "a": "It marks a rule that allows access only inside a set geographic boundary. A location pin beside a shield signals that the check combines where the request comes from with who is making it."
+    },
+    {
+      "q": "When should I show the geofence icon instead of a plain location pin?",
+      "a": "Use the geofence icon when the point is the access rule tied to a boundary, such as a policy row or a blocked sign-in. A plain pin fits a place on a map with no restriction attached."
+    }
+  ]
+}

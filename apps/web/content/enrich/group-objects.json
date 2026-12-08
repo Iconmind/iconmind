@@ -1,0 +1,24 @@
+{
+  "slug": "group-objects",
+  "sourceHash": "f57c2101c0342014",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Group objects icon for moving layers together",
+  "description": "The group objects icon marks the action that bundles selected elements into one set, seen in layer panels and editing toolbars.",
+  "overview": "Grouping keeps several elements acting as one, so a move, a resize or a selection applies to the whole set rather than to a single item. In a product this shows up in layer panels, editing toolbars and selection controls, where people combine what they picked into one entry they can handle together. It is the action developers and designers reach for when they search for group layers or grouped selection.",
+  "useCases": [
+    "The layer panel button that turns a multi selection into one entry",
+    "A toolbar action in a design editor for combining picked elements",
+    "The context menu item that bundles selected shapes before a move"
+  ],
+  "faqs": [
+    {
+      "q": "What does the group objects icon mean?",
+      "a": "It stands for bundling two or more selected elements into one set, drawn as two objects inside a single set of selection corners, so they move together."
+    },
+    {
+      "q": "When should a group objects icon appear in an interface?",
+      "a": "Wherever a selection can be combined into one set: a layer panel, an editing toolbar or a context menu, usually shown once more than one element is selected."
+    }
+  ]
+}

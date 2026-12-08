@@ -1,0 +1,24 @@
+{
+  "slug": "conformed-dimension",
+  "sourceHash": "763b1ce17c187617",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Conformed dimension icon for shared marts",
+  "description": "The shared dimension behind every mart gets a conformed dimension icon. Use it where teams need consistent labels across reports.",
+  "overview": "A conformed dimension keeps one meaning for a dimension, such as customer or product, in every mart that uses it. For a modelling team this is what stops two dashboards from counting the same thing differently. It shows up in data model diagrams, in warehouse documentation and beside shared lookup tables that several marts reference.",
+  "useCases": [
+    "The shared lookup table section of a warehouse data model diagram",
+    "A data catalogue entry marking a dimension used by several marts",
+    "The join step in a report spec where two marts must agree on labels"
+  ],
+  "faqs": [
+    {
+      "q": "What does a conformed dimension mean in a data model?",
+      "a": "It is one dimension with the same meaning in every mart that uses it, so shared labels and values stay consistent wherever the dimension is joined."
+    },
+    {
+      "q": "Where should the conformed dimension icon appear in documentation?",
+      "a": "Beside shared lookup tables, in model diagrams and in catalogue entries, so readers can see which dimension is reused across marts."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "read-progress",
+  "sourceHash": "af3c3225a26e6294",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "How far in icon for reading progress bars",
+  "description": "The How far in icon stands for the share of a book or article already read, and it appears beside a progress bar in a reading view.",
+  "overview": "For anyone building a reading product, how far in is the measure a reader checks without leaving the page: how much of the text is behind them and how much is left. It shows up as a bar that fills as the reader scrolls, usually paired with a percent read figure. The How far in icon labels that bar wherever it sits in a reading view.",
+  "useCases": [
+    "The progress bar at the top of an article or chapter reading view",
+    "A percent read figure in the header of an e-reader screen",
+    "The resume point shown on a library shelf when a reader returns to a book"
+  ],
+  "faqs": [
+    {
+      "q": "What does the How far in icon mean?",
+      "a": "It represents reading progress: the bar filling as you read, showing how far into a text the reader has got and how much remains."
+    },
+    {
+      "q": "Where should a reading progress bar go?",
+      "a": "Place it where the reader can check position without leaving the text, such as the top of the reading view, and pair it with a percent read figure."
+    }
+  ]
+}

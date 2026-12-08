@@ -1,0 +1,24 @@
+{
+  "slug": "hot-reload",
+  "sourceHash": "4e8d361638f48bcc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hot reload icon for live code updates",
+  "description": "The hot reload icon marks live code updates that reach a running app without a restart, keeping the session in place as changes land.",
+  "overview": "Hot reload means code changes reach an app that is already running, so the session and its state stay in place while the new code takes over. For a product team it is the difference between a quick edit and a full restart during development. In an interface it usually appears as a toggle, a status label or a toolbar action in a development server or editor panel.",
+  "useCases": [
+    "The toggle in a development server panel that applies code changes without a restart",
+    "A status label in an editor's run panel showing that live updates are on",
+    "The toolbar action in a preview window that pushes the latest edit to the running app"
+  ],
+  "faqs": [
+    {
+      "q": "What does hot reload mean?",
+      "a": "It means the app keeps running while the code changes underneath it, so the current session stays in place and the new code is applied without a restart."
+    },
+    {
+      "q": "Is hot reload the same as live reload?",
+      "a": "People search for both terms, and the icon is also used for HMR and instant update. The idea it marks is code changes reaching an app that is already running."
+    }
+  ]
+}

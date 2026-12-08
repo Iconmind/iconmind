@@ -1,0 +1,24 @@
+{
+  "slug": "find-checkpoint",
+  "sourceHash": "de8fbf2b27e23605",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Find checkpoint icon for model search",
+  "description": "Searching a list of saved states is where the Find checkpoint icon appears, helping a run resume from the right point.",
+  "overview": "When a training run saves states at intervals, someone has to pick the right one to resume from. The Find checkpoint icon marks the search and lookup control that narrows a long list of saved states down to the one a run needs. It shows up in training dashboards and run history views where saved states are listed and compared.",
+  "useCases": [
+    "The search field above a list of saved states in a training dashboard",
+    "A run history table where each row links to its checkpoint",
+    "The resume dialog that asks which saved state to load"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Find checkpoint icon mean?",
+      "a": "It stands for locating a saved model state, the search and lookup step that comes before resuming a training run from a stored checkpoint."
+    },
+    {
+      "q": "Where should a find checkpoint control appear?",
+      "a": "Next to a search field or lookup action in any view that lists saved states, such as a training dashboard or a run history table."
+    }
+  ]
+}

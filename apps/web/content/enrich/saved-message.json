@@ -1,0 +1,24 @@
+{
+  "slug": "saved-message",
+  "sourceHash": "12a5c97779026a28",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Saved message icon for kept chat messages",
+  "description": "The Saved message icon marks a chat reply kept for later, and it appears in message menus and saved lists.",
+  "overview": "Saving a message keeps a reply around after the conversation moves on, so people can return to it without scrolling back. The icon marks the action that stores a message and the place where stored messages are listed. Searches for bookmark message usually point here.",
+  "useCases": [
+    "The save action in the menu that opens on a chat message",
+    "The saved messages list in a messaging sidebar",
+    "A bookmark toggle on a pinned reply in a thread"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Saved message icon mean?",
+      "a": "It shows a speech bubble with a bookmark inside, standing for a message saved for later. Use it for the action that stores a message and for the list where stored messages appear."
+    },
+    {
+      "q": "Where does a saved message icon belong in a chat interface?",
+      "a": "Put it on the save action in a message menu and on the entry in the saved messages list. A bookmark toggle on a reply in a thread can carry it too."
+    }
+  ]
+}

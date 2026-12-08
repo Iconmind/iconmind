@@ -1,0 +1,24 @@
+{
+  "slug": "wind-warning",
+  "sourceHash": "b9ef4b768ed6795b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Wind warning icon for gale alerts",
+  "description": "The wind warning icon signals an alert about strong wind. Place it wherever a weather app or forecast screen flags a gale warning.",
+  "overview": "A wind warning tells someone that strong or damaging wind is expected, so the symbol needs to read as an alert at a glance. It appears in weather apps, forecast screens and status panels where a gale warning or wind alert has to stand apart from ordinary conditions.",
+  "useCases": [
+    "The alert banner on a weather app when a gale warning is issued",
+    "A forecast screen row marking days with high wind",
+    "The status panel of an outdoor events dashboard showing a wind alert"
+  ],
+  "faqs": [
+    {
+      "q": "What does the wind warning icon mean?",
+      "a": "It represents an alert about strong or damaging wind, such as a gale warning or high wind warning. The triangle with wind lines inside signals danger rather than a routine breeze."
+    },
+    {
+      "q": "When should I show a wind warning instead of a general weather icon?",
+      "a": "Show it when wind itself is the hazard being reported, for example a gale warning or wind alert. A general weather icon describes conditions, while this one marks a warning that needs attention."
+    }
+  ]
+}

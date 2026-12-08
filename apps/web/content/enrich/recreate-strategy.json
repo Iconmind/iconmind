@@ -1,0 +1,24 @@
+{
+  "slug": "recreate-strategy",
+  "sourceHash": "fb1568e97607e83d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Recreate strategy icon for downtime deploys",
+  "description": "The recreate strategy icon marks a rollout that stops every old pod before the new ones start, shown in deployment settings.",
+  "overview": "The recreate strategy is a rollout approach where every old pod is stopped before any new pod starts, so the service is down for the gap between the two. Teams pick it when a clean swap matters more than staying available, such as when two versions cannot run side by side. In a product it appears in deployment strategy pickers, rollout summaries and restart controls.",
+  "useCases": [
+    "The strategy dropdown on a deployment form, where recreate is chosen over a rolling update",
+    "A rollout summary panel that warns the service will be unavailable during the swap",
+    "The restart action on a workload, showing old pods stop before new ones start"
+  ],
+  "faqs": [
+    {
+      "q": "What does the recreate strategy do to running pods?",
+      "a": "It stops every old pod first, then starts the new ones. Nothing from the old version runs while the new pods come up, so the service has a gap with no pods serving."
+    },
+    {
+      "q": "When would a team choose a recreate rollout over keeping pods running?",
+      "a": "When old and new versions cannot run at the same time, a stop then start swap keeps them from overlapping. The cost is downtime for the length of the restart."
+    }
+  ]
+}

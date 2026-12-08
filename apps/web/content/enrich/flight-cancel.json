@@ -1,0 +1,24 @@
+{
+  "slug": "flight-cancel",
+  "sourceHash": "15331a2f2940a2fc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Flight cancelled icon for a grounded trip",
+  "description": "The flight cancelled icon stands for a grounded departure, shown beside a booking in a travel app or on a boarding pass screen.",
+  "overview": "A cancelled flight is a trip that will not depart, and travellers need to recognise that state without reading a status line. In a booking app or airline site, the flight cancelled icon sits beside the affected booking, on the boarding pass view and in any alert that tells someone their trip is grounded. It reads as a clear stop on a travel document rather than a general warning.",
+  "useCases": [
+    "The status badge on a booking row in a travel app once the airline marks the trip as off",
+    "The boarding pass screen that replaces the gate details with a cancellation notice",
+    "An alert banner on the trips list when a grounded flight needs rebooking"
+  ],
+  "faqs": [
+    {
+      "q": "What does the flight cancelled icon mean?",
+      "a": "It shows a boarding pass with a cross on it, meaning the departure is not going ahead. Use it wherever a trip is marked as cancelled, off or grounded."
+    },
+    {
+      "q": "Where should a cancelled flight icon appear in a travel app?",
+      "a": "Put it beside the booking in a trips list, on the boarding pass screen and in any alert about a grounded flight, so the state is clear before someone opens the details."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "search-trend",
+  "sourceHash": "fbb94647db035975",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Search trend icon for rising query volume",
+  "description": "The search trend icon marks a query whose volume keeps climbing, used on analytics panels and discovery screens.",
+  "overview": "A search trend signals that a term is being looked up more often over time, so a team can see which queries are gaining ground. It appears in search analytics dashboards, discovery lists and admin views where query volume is tracked. People also find it under trending searches when they want the terms rising fastest.",
+  "useCases": [
+    "The trending searches list on a discovery page, beside each term gaining volume",
+    "A search analytics chart tracking query volume over the past month",
+    "An admin dashboard row that flags terms with rising lookups"
+  ],
+  "faqs": [
+    {
+      "q": "What does a search trend icon mean?",
+      "a": "It stands for a search term that people look up more and more over time, so it marks rising query volume rather than a single lookup."
+    },
+    {
+      "q": "Where should a search trend icon appear in a product?",
+      "a": "Anywhere rising query volume is reported: trending searches lists, search analytics charts and admin views that track popular terms."
+    }
+  ]
+}

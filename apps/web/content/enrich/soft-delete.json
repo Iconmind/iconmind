@@ -1,0 +1,24 @@
+{
+  "slug": "soft-delete",
+  "sourceHash": "97fb24fb705260eb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Soft delete icon for hidden records and flags",
+  "description": "The soft delete icon marks records that are flagged as gone but kept in storage. Reach for it on screens that manage hidden rows.",
+  "overview": "Soft delete means a record is flagged as gone while its data stays in the table, so related history and downstream reports keep their context. In a data model it appears as a deleted flag or status column rather than a destructive removal. Teams reach for it when they need a tombstone row that hides an entry from normal views without erasing what happened.",
+  "useCases": [
+    "The deleted flag column in a table schema editor",
+    "A row action that hides a record from the default list view",
+    "The status filter on an admin screen for archived records"
+  ],
+  "faqs": [
+    {
+      "q": "What does a soft delete icon mean in a data model?",
+      "a": "It stands for a row that is marked as gone but kept in storage, usually through a deleted flag or status column, so nothing downstream loses its history."
+    },
+    {
+      "q": "When should I use a soft delete instead of removing a row?",
+      "a": "Use it when related records or reports depend on the row still being there. The entry is hidden from normal views while the stored data and its history remain intact."
+    }
+  ]
+}

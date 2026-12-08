@@ -1,0 +1,24 @@
+{
+  "slug": "scratch-file",
+  "sourceHash": "380f7207b23d6c12",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scratch file icon for agent working notes",
+  "description": "The scratch file icon marks the working notes an agent writes to while it thinks, shown in agent run views and memory panels.",
+  "overview": "A scratch file is the place an agent writes its working notes before it produces an answer. Teams building agent products use the icon to mark that intermediate store, so people can tell a draft from a finished result. It appears in run views, memory panels and logs where the agent's thinking is kept.",
+  "useCases": [
+    "The working notes panel in an agent run view",
+    "A memory section listing scratch files kept between steps",
+    "The draft state shown while an agent is still thinking"
+  ],
+  "faqs": [
+    {
+      "q": "What does the scratch file icon mean?",
+      "a": "It stands for the scratch file an agent thinks in before it answers: the working notes it writes and keeps while working through a task, separate from the final output."
+    },
+    {
+      "q": "Where should a scratch file icon appear in an agent interface?",
+      "a": "Put it next to the working notes an agent keeps during a run, in a memory panel or run log, so people can tell those notes apart from finished answers."
+    }
+  ]
+}

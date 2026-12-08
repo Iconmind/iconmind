@@ -1,0 +1,24 @@
+{
+  "slug": "export-report",
+  "sourceHash": "4cd5c0e3fa2f9683",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Export report icon for CSV and file downloads",
+  "description": "Saving a dashboard's numbers as a CSV or a download is what the export report icon stands for in an analytics toolbar.",
+  "overview": "Export report covers the moment a user wants the numbers outside the product: a CSV to open in a spreadsheet or a file to keep. It usually appears in the toolbar of an analytics or dashboard screen, next to filters and date ranges, and it tells people the view they are reading can leave with them. Search results often list it as export csv or download report.",
+  "useCases": [
+    "The toolbar of a dashboard where users pull the current view out as a CSV",
+    "A row action in a reports list that downloads a single report file",
+    "The confirmation state after a file is generated, showing where it was saved"
+  ],
+  "faqs": [
+    {
+      "q": "What does the export report icon mean?",
+      "a": "It marks the control that takes the numbers shown in a dashboard or report out of the product, as a CSV or a download, so the user can keep or reuse them."
+    },
+    {
+      "q": "Where should an export report icon go on a dashboard?",
+      "a": "Place it in the toolbar near filters and date ranges, so it reads as an action on the current view, or on a row in a reports list to download that single report."
+    }
+  ]
+}

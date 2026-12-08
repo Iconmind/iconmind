@@ -1,0 +1,24 @@
+{
+  "slug": "id-card",
+  "sourceHash": "4f82733aebd57010",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "ID card icon for identity and account records",
+  "description": "The ID card icon marks a person's identity record or a service account, shown in profile panels and admin tables.",
+  "overview": "An ID card represents a stored identity: a person's record or a service account that a system holds and checks. In a product it marks the place where that identity is shown or managed, such as a profile panel, an account list or an access review. People also search for it as an identity badge, so it fits wherever a record is tied to a named holder.",
+  "useCases": [
+    "The profile panel that shows a signed-in user's stored identity details",
+    "An admin table row for a service account and the access it holds",
+    "The identity check step in a sign-in or onboarding flow"
+  ],
+  "faqs": [
+    {
+      "q": "What does an ID card icon mean in a security context?",
+      "a": "It stands for a stored identity, either a person's record or a service account, and marks where that identity is shown, checked or managed in the interface."
+    },
+    {
+      "q": "Where should an ID card icon appear in an admin panel?",
+      "a": "Next to account entries, profile summaries and access review lists, so each row or panel reads as a named identity rather than a generic record."
+    }
+  ]
+}

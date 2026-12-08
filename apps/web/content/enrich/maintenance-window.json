@@ -1,0 +1,24 @@
+{
+  "slug": "maintenance-window",
+  "sourceHash": "c2693392d4dc8032",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Maintenance window icon for planned downtime",
+  "description": "A maintenance window icon stands for a set period reserved for planned work, used on status pages and change schedules.",
+  "overview": "A maintenance window is a span of time a team agrees on in advance for planned work, so everyone knows when a service may be unavailable or a change goes out. In a product it appears wherever that time needs to be visible: release calendars, status pages and change schedules. Teams often call the same slot a change window or scheduled downtime.",
+  "useCases": [
+    "The scheduled maintenance block on a public status page",
+    "A change window entry in the release calendar",
+    "The downtime notice shown in an admin panel before a deploy"
+  ],
+  "faqs": [
+    {
+      "q": "What does a maintenance window icon mean?",
+      "a": "It stands for an agreed span of time reserved for planned work, the slot a team schedules in advance so people know when a service may be unavailable or a change is going out."
+    },
+    {
+      "q": "Where should a maintenance window icon appear in an interface?",
+      "a": "Anywhere the scheduled span needs to be visible: on a status page announcing planned downtime, in a release calendar, or in an admin panel notice ahead of a deploy."
+    }
+  ]
+}

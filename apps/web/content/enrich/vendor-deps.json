@@ -1,0 +1,24 @@
+{
+  "slug": "vendor-deps",
+  "sourceHash": "06e26deb83e887e5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vendor dependencies icon for offline builds",
+  "description": "The vendor dependencies icon marks third-party packages copied into your own tree, seen in build settings and dependency panels.",
+  "overview": "Vendoring means taking the external packages a project relies on and keeping a copy inside the repository, so a build no longer reaches out to a registry. For a team building a product, that is a decision about reproducibility and control over what ships. The concept turns up in build configuration, dependency lists and setup docs that explain how a project resolves its packages.",
+  "useCases": [
+    "The dependency settings screen where a team switches a package to a local copy",
+    "A build log line reporting that packages were resolved from the vendor directory",
+    "Setup documentation explaining how to run a build with no registry access"
+  ],
+  "faqs": [
+    {
+      "q": "What does vendoring dependencies mean?",
+      "a": "It means copying external packages into your own project tree so the build uses those copies instead of fetching them from a registry over the network."
+    },
+    {
+      "q": "When would a project use a vendor directory?",
+      "a": "When a build has to run offline or stay pinned to exact package contents, the vendor directory holds the copied dependencies the build reads from."
+    }
+  ]
+}

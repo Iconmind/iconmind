@@ -1,0 +1,24 @@
+{
+  "slug": "tag",
+  "sourceHash": "c0a5c114c72d3d27",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tag icon for labels, categories and price tags",
+  "description": "The tag icon marks labelling and categorising items, and it shows up on filter chips, product badges and price labels.",
+  "overview": "A tag is how a product names and groups things: a category on a record, a label on a note, a price on an item. For someone building an interface, the tag icon is the small marker that says this piece of content belongs to a set, so it turns up on filter chips, category badges and anywhere a user assigns or reads a label. Searches for label and price tag usually land on the same drawing.",
+  "useCases": [
+    "Filter chips above a product list, showing the active category",
+    "The label field on a note or record, where a user assigns a category",
+    "Price tag badge on a product card in a storefront grid"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tag icon mean?",
+      "a": "It represents a label attached to an item, so it stands for tagging, labelling and grouping things into categories, and for the price tag on a product."
+    },
+    {
+      "q": "When should I use a tag icon instead of a filter icon?",
+      "a": "Use the tag icon when the action assigns or shows a label or category on an item. A filter icon suits narrowing a list, while the tag points at the label itself."
+    }
+  ]
+}

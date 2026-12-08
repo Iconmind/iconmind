@@ -1,0 +1,24 @@
+{
+  "slug": "folder-remove",
+  "sourceHash": "5cd45b6a6a1182cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder remove icon for deleting a directory",
+  "description": "The folder remove icon stands for dropping a folder and what it holds, shown beside a directory in a file tree or list.",
+  "overview": "Folder remove covers the action of taking a directory out of a file tree, a project sidebar or a storage list, along with everything inside it. Because the result affects more than one file, the icon usually sits next to a confirmation step rather than acting on a single click. Developers and designers reach for it when building file managers, repository browsers and admin screens where directories can be dropped.",
+  "useCases": [
+    "The delete option in the context menu of a folder in a file manager sidebar",
+    "A confirmation dialog asking the user to confirm removing a directory and its contents",
+    "The remove folder button on a storage admin screen listing project directories"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder remove icon mean?",
+      "a": "It shows a folder with a minus on it, meaning the folder is taken out, dropped along with what it holds. It is used for delete directory actions in file and project interfaces."
+    },
+    {
+      "q": "When should I use folder remove instead of a plain delete icon?",
+      "a": "Use it when the action targets a whole directory rather than a single file, so the user can see that the folder and its contents are what gets dropped."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "audio-denoise",
+  "sourceHash": "4fc40fdb13ebf5e1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Audio denoise icon for cleaning up recordings",
+  "description": "Audio denoise icon for the step where a recording's background hiss is stripped out, shown in editing and transcription tools.",
+  "overview": "Audio denoise covers the step where a recording's background noise is stripped out so the speech or music underneath comes through clearly. In a product it usually appears as a toggle or action on a clip, next to playback and export, and it signals that the file will be cleaned before anything else runs on it.",
+  "useCases": [
+    "The cleanup toggle in an audio editor's clip settings",
+    "A noise removal action beside a file in a transcription queue",
+    "The processing step shown while a recording is being cleaned"
+  ],
+  "faqs": [
+    {
+      "q": "What does the audio denoise icon mean?",
+      "a": "It stands for removing noise from an audio recording, the point where a clip's background hiss is stripped out so the remaining sound is clean."
+    },
+    {
+      "q": "When should I use the audio denoise icon instead of a general audio icon?",
+      "a": "Use it when the action is specifically noise removal or cleaning a recording, not for plain playback, volume or recording controls."
+    }
+  ]
+}

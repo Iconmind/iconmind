@@ -1,0 +1,24 @@
+{
+  "slug": "context-recall",
+  "sourceHash": "50c4ab75de26f28d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context recall icon for RAG retrieval coverage",
+  "description": "Context recall icon, marking the check that retrieval fetched everything the answer needed, used in RAG evaluation views.",
+  "overview": "Context recall asks a simple question of a retrieval system: did it fetch everything that mattered for the answer? Teams building RAG and search products use it to judge coverage, separate from how relevant the returned passages are. It appears in evaluation dashboards and test reports where retrieval quality is scored.",
+  "useCases": [
+    "The retrieval coverage score on a RAG evaluation dashboard",
+    "A test report row showing which passages retrieval missed",
+    "The recall check in a search quality review before release"
+  ],
+  "faqs": [
+    {
+      "q": "What does context recall measure in a RAG pipeline?",
+      "a": "It measures whether retrieval fetched everything that mattered for the answer. A low score means passages the answer depended on were left out of the retrieved context."
+    },
+    {
+      "q": "How is context recall different from retrieval relevance?",
+      "a": "Recall is about coverage: did retrieval find all the passages that mattered. Relevance is about how well each returned passage fits the question, so a system can score well on one and poorly on the other."
+    }
+  ]
+}

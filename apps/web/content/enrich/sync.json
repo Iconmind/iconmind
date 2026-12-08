@@ -1,0 +1,24 @@
+{
+  "slug": "sync",
+  "sourceHash": "819ad2038aa4af6b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sync icon for two-way data replication",
+  "description": "Two-way replication is what the sync icon stands for, and it labels mirror and refresh controls across a data pipeline screen.",
+  "overview": "Sync means two copies of the same data end up matching, whichever side changed first. In a product it marks the control that pushes changes both ways, and the state that reports whether the two sides still agree. Teams building pipelines use it wherever a source and a target have to be reconciled, including the mirror step that keeps a replica current.",
+  "useCases": [
+    "The refresh control on a pipeline run that copies changes both ways",
+    "A status badge showing that a replica and its source match",
+    "The mirror step settings where a target database is kept in step"
+  ],
+  "faqs": [
+    {
+      "q": "What does the sync icon mean in a data pipeline?",
+      "a": "It stands for two-way replication: changes move in both directions so the source and the target end up the same. It is also used for refresh actions that bring a copy back in line."
+    },
+    {
+      "q": "When should I use sync instead of a plain refresh icon?",
+      "a": "Use sync when both sides can change and have to end up matching. A plain refresh suggests one side is reloaded from the other, which is a one-way copy rather than a mirror."
+    }
+  ]
+}

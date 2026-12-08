@@ -1,0 +1,24 @@
+{
+  "slug": "service-mesh",
+  "sourceHash": "ed96bb9644964080",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Service mesh icon for sidecar proxy traffic",
+  "description": "The service mesh icon represents services routed through a shared sidecar layer. It appears beside mesh traffic and mTLS settings.",
+  "overview": "A service mesh puts a sidecar next to each service so all traffic between them passes through one shared layer. For a platform team, that layer is where mTLS, routing rules and east-west traffic policy are configured and observed. The icon marks those mesh settings and the traffic views that show services talking through their sidecars.",
+  "useCases": [
+    "The mesh configuration panel in a Kubernetes platform console",
+    "A traffic policy editor for east-west traffic between services",
+    "The mTLS status column in a service inventory table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a service mesh icon represent?",
+      "a": "It stands for the sidecar layer that every service talks through, the shared path where traffic between services is routed, secured and observed."
+    },
+    {
+      "q": "Where does the service mesh icon appear in a platform console?",
+      "a": "It labels mesh configuration screens, east-west traffic policy editors and mTLS status views, and it can mark the sidecar entries in a service inventory."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "graphql",
+  "sourceHash": "085fa972c9b36f56",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "GraphQL icon for API schema and query fields",
+  "description": "A query language where you request only the fields you want: the GraphQL icon labels schema and resolver views in a developer tool.",
+  "overview": "GraphQL lets a client ask for exactly the fields it wants instead of receiving a fixed response, so the schema becomes the contract between client and server. In a product, this concept shows up wherever developers inspect types, write queries or trace how a field is resolved. Teams often search for it under query language or resolver when they need a marker for that part of their tooling.",
+  "useCases": [
+    "The schema browser tab in an API development tool",
+    "A query editor panel where a developer writes a request for specific fields",
+    "The resolver detail view on a GraphQL endpoint dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the GraphQL icon represent?",
+      "a": "It represents a query language where the client asks for exactly the fields it wants, rather than receiving a fixed set of data back from the server."
+    },
+    {
+      "q": "Where would I use a GraphQL icon in an interface?",
+      "a": "Common places are a schema browser, a query editor or a resolver view, where the icon marks the part of the tool that deals with GraphQL queries and types."
+    }
+  ]
+}

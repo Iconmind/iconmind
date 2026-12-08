@@ -1,0 +1,24 @@
+{
+  "slug": "f1",
+  "sourceHash": "6ade22634714db0b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "F1 score icon for precision and recall balance",
+  "description": "The F1 score icon marks the harmonic mean of precision and recall, used where a classifier's balance is reported.",
+  "overview": "The F1 score combines precision and recall into one harmonic number, so a model that scores well on only one of them cannot look strong overall. Teams building or reviewing classifiers use it to compare runs and to report a single balanced figure. It shows up in evaluation dashboards, experiment tracking and model comparison tables, often labelled as f1 or the harmonic mean.",
+  "useCases": [
+    "The metrics row of a model evaluation dashboard, next to precision and recall",
+    "A column in an experiment tracking table comparing classifier runs",
+    "The summary card on a report page for a completed training job"
+  ],
+  "faqs": [
+    {
+      "q": "What does the F1 score actually measure?",
+      "a": "It is the harmonic mean of precision and recall, forced to agree in one number. A high F1 score means a classifier does well on both, not just one of them."
+    },
+    {
+      "q": "Why use the harmonic mean instead of a plain average?",
+      "a": "The harmonic mean pulls the result toward the lower of the two values, so a model with strong precision and weak recall cannot post a high F1 score. This keeps the balanced score honest."
+    }
+  ]
+}

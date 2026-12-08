@@ -1,0 +1,24 @@
+{
+  "slug": "percentile-rank",
+  "sourceHash": "f79602fc89f2c569",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Percentile rank icon for where you stand",
+  "description": "A percentile rank icon shows how far up a scale a value sits compared with everyone else. Use it next to scores and benchmark rows.",
+  "overview": "Percentile rank tells a reader how a single value compares with the rest of a group: a score at the 90th percentile beats 90 percent of the others on the scale. Products use it to turn a raw number into a position people can read at a glance. It shows up beside benchmark results, model evaluation scores and any dashboard row where a value needs context.",
+  "useCases": [
+    "The score column of a model evaluation table, next to each result",
+    "A benchmark summary card that places a run against the rest of the group",
+    "The tooltip on a latency chart point that explains where the value stands"
+  ],
+  "faqs": [
+    {
+      "q": "What does a percentile rank icon mean?",
+      "a": "It marks a value's position on a scale relative to everyone else: the rank shows how much of the group the value is better than."
+    },
+    {
+      "q": "Where should a percentile rank icon go in a dashboard?",
+      "a": "Next to the score or benchmark value it describes, so the reader sees the position on the scale alongside the raw number."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "graphql-schema",
+  "sourceHash": "ae16ea161806d30f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "GraphQL schema icon for type system and SDL",
+  "description": "The GraphQL schema icon represents the type system a query is written against, shown in API docs and developer tools.",
+  "overview": "A GraphQL schema defines the types and fields a query can select, so anyone reading API documentation needs to find it quickly. The icon marks schema references, type listings and SDL files inside developer tools and docs. Developers also search for it as the type system, the layer that describes what a graph query may ask for.",
+  "useCases": [
+    "The schema reference section of a GraphQL API documentation site",
+    "A type browser panel listing object types and their fields",
+    "The SDL file entry in a project's file tree or code explorer"
+  ],
+  "faqs": [
+    {
+      "q": "What does a GraphQL schema icon represent?",
+      "a": "It stands for the type system a graph query is written against: the types and fields that define what can be queried."
+    },
+    {
+      "q": "Where should a GraphQL schema icon appear in developer docs?",
+      "a": "Next to schema references, type listings and SDL files, so readers can tell type definitions apart from queries and mutations."
+    }
+  ]
+}

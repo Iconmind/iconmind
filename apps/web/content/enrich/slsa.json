@@ -1,0 +1,24 @@
+{
+  "slug": "slsa",
+  "sourceHash": "2a23a8e6fdfc4a34",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SLSA level icon for build integrity",
+  "description": "Build provenance screens use the SLSA level icon to show how much of the supply chain a build can vouch for.",
+  "overview": "For teams shipping software, SLSA level communicates how much of a build's supply chain can be vouched for, so reviewers can judge provenance at a glance. It shows up where build and artifact records are reviewed, such as release pages and security dashboards. People often search for build integrity when they want to know what a given level covers.",
+  "useCases": [
+    "The provenance column of an artifact list, showing the level recorded for each build",
+    "A release page summary that states the supply chain level a build reached",
+    "The security review checklist step where a build's provenance is confirmed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a SLSA level indicate about a build?",
+      "a": "It shows how much of the supply chain a build can vouch for. A higher level means more of the build process is covered by that guarantee."
+    },
+    {
+      "q": "Where should the SLSA level icon appear in a product?",
+      "a": "Beside build and artifact records, such as provenance columns, release summaries and security review screens, so the level is visible where provenance is checked."
+    }
+  ]
+}

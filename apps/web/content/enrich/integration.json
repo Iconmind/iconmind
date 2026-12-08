@@ -1,0 +1,24 @@
+{
+  "slug": "integration",
+  "sourceHash": "272ef03b5eeb5f96",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Integration icon for two systems sharing data",
+  "description": "An Integration icon marks two systems that share data. It sits in connector lists and sync settings.",
+  "overview": "Integration means two systems are joined so each knows about the other and data moves between them. For a product team it marks the places where a service links to another one: setup screens, connection lists and the status of a sync. Searchers also look for it as a connector or plugin symbol.",
+  "useCases": [
+    "The connector settings screen where a user links an outside service to the product",
+    "A sync status row showing that data is moving between two systems",
+    "The integrations directory page listing third party services a team can add"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Integration icon mean?",
+      "a": "It shows two systems connected so they know about each other and share data. The icon marks a link between your product and another service, not a single standalone feature."
+    },
+    {
+      "q": "When should I use the Integration icon instead of a plain link icon?",
+      "a": "Use it where two systems are joined and data passes between them, such as a connector setup screen or a sync status row. A plain link icon suits a simple reference or URL, not a data connection."
+    }
+  ]
+}

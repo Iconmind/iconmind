@@ -1,0 +1,24 @@
+{
+  "slug": "hotkey",
+  "sourceHash": "f63559fbbd4aa26d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hotkey icon for keyboard shortcut hints",
+  "description": "A hotkey icon marks a keyboard shortcut in menus, tooltips and help panels, so people can see the keys that trigger an action.",
+  "overview": "A hotkey is a key combination that triggers an action without a trip through the menus, and this icon gives that combination a visible marker. Product teams use it wherever a shortcut needs to be discoverable: menu rows, tooltips, command palettes and keyboard settings. It also works as a generic stand-in for a shortcut key or modifier when the exact keys are not known yet.",
+  "useCases": [
+    "The right-hand column of a menu row that shows the shortcut key for each command",
+    "A tooltip on a toolbar button that names the hotkey that runs the same action",
+    "The keyboard shortcuts section of an app's settings screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the hotkey icon represent?",
+      "a": "It represents a keyboard shortcut, a key or key combination that triggers an action. The icon is a single-colour line drawing and carries no specific keys of its own."
+    },
+    {
+      "q": "Where should a hotkey icon appear in an interface?",
+      "a": "Next to menu commands, in tooltips for toolbar buttons, in command palettes and in shortcut reference lists, anywhere a user needs to learn which keys run an action."
+    }
+  ]
+}

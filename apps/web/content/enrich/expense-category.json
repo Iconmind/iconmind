@@ -1,0 +1,24 @@
+{
+  "slug": "expense-category",
+  "sourceHash": "4a7b40b79404431a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Expense category icon for cost types",
+  "description": "An expense category icon marks the step where a cost is filed under a type, so reports can group spending by kind.",
+  "overview": "An expense category is the label that tells a finance tool what kind of cost a line represents, such as travel or software. Products use it wherever spending is recorded or reviewed, so totals can be grouped by type instead of listed as one sum. People often search for it as expense type when they are setting up a form or a report filter.",
+  "useCases": [
+    "The category picker on a new expense entry form",
+    "A report filter that groups spending by expense type",
+    "The tag column in an exported expense list"
+  ],
+  "faqs": [
+    {
+      "q": "What does an expense category mean in a finance tool?",
+      "a": "It is the label attached to a cost that records what kind of spending it was, so entries can be grouped and totalled by type rather than kept as one undifferentiated list."
+    },
+    {
+      "q": "When should I use the expense category icon instead of a tag icon?",
+      "a": "Use it where a cost is being filed under a type, as on an entry form or a spending report. A tag icon suits general labelling, while this one points to the cost classification itself."
+    }
+  ]
+}

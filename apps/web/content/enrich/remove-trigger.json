@@ -1,0 +1,24 @@
+{
+  "slug": "remove-trigger",
+  "sourceHash": "2f43eda2f8096b20",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Remove trigger icon for automation events",
+  "description": "The remove trigger icon marks the action that deletes an event from an automation, shown on trigger lists and event settings.",
+  "overview": "Automations are built from triggers, and each one can be taken out when a workflow changes or an event no longer applies. The remove trigger icon gives that action a single mark, so people editing an automation can tell it apart from pausing or editing the same event. It appears wherever triggers are listed or inspected, including the settings for one event.",
+  "useCases": [
+    "The row action that deletes a trigger from an automation's trigger list",
+    "A confirm dialog shown after someone chooses to delete trigger",
+    "The event settings panel where a single trigger can be removed"
+  ],
+  "faqs": [
+    {
+      "q": "Does the remove trigger icon mean disable or delete?",
+      "a": "It stands for deleting a trigger from the automation. Disabling an event is a different action, so the icon is not used for pausing a trigger that stays in place."
+    },
+    {
+      "q": "Where does the remove trigger icon appear in an automation tool?",
+      "a": "It shows up on trigger lists and in the settings for a single event, next to the action that takes that trigger out of the automation."
+    }
+  ]
+}

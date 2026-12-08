@@ -1,0 +1,24 @@
+{
+  "slug": "scrape-target",
+  "sourceHash": "cb64f0bc82b76607",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scrape target icon for metrics endpoints",
+  "description": "A scrape target icon marks the endpoint a monitoring system polls for metrics, shown in service and configuration screens.",
+  "overview": "A scrape target is the endpoint a monitoring system polls to collect metrics, so the icon marks where data for a chart or dashboard comes from. Teams building observability tools use it to point at a service, exporter or job that supplies readings. Searchers often look for it as a metrics endpoint or /metrics path, and it appears wherever scrape jobs are listed or edited.",
+  "useCases": [
+    "The scrape jobs list in a monitoring configuration screen",
+    "A service detail panel showing the endpoint polled for metrics",
+    "The target status column on an observability dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a scrape target mean in monitoring?",
+      "a": "It is the endpoint a monitoring system polls on a schedule to collect metrics, such as a service or exporter that exposes readings for charts and alerts."
+    },
+    {
+      "q": "Where should the scrape target icon appear in a product?",
+      "a": "Use it next to any control or row that names an endpoint being polled, such as a scrape jobs list, a target status table or a service configuration form."
+    }
+  ]
+}

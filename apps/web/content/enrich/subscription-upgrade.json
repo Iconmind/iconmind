@@ -1,0 +1,24 @@
+{
+  "slug": "subscription-upgrade",
+  "sourceHash": "e576ca73a0fa2609",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Upgrade subscription icon for plan changes",
+  "description": "The upgrade subscription icon stands for moving an account to a higher plan, and it appears on billing and plan settings screens.",
+  "overview": "An upgrade subscription action takes an account from its current plan to a higher tier, usually with a new price and more capacity. In a product it shows up wherever someone reviews their plan, compares tiers or confirms a change to billing. Teams building account and billing screens use the icon to label that path clearly, so a move up a tier reads as a deliberate step rather than an accidental click.",
+  "useCases": [
+    "The change plan button on the account billing settings page",
+    "A confirmation dialog before an account moves to a higher plan",
+    "The plan comparison table row that starts an upgrade request"
+  ],
+  "faqs": [
+    {
+      "q": "What does the upgrade subscription icon mean?",
+      "a": "It represents moving a subscription to a higher plan. The ticket and rising chevrons show an account being taken up to a bigger tier."
+    },
+    {
+      "q": "Where should an upgrade plan icon appear in a product?",
+      "a": "On billing and plan settings screens, next to the control that starts a plan change, and in any confirmation step before the new tier takes effect."
+    }
+  ]
+}

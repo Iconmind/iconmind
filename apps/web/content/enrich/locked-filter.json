@@ -1,0 +1,24 @@
+{
+  "slug": "locked-filter",
+  "sourceHash": "50ff697ff4144317",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Locked filter icon for enforced filter rules",
+  "description": "A locked filter icon shows a filter that cannot be removed or changed, used in filter bars and settings panels.",
+  "overview": "A locked filter tells someone building a product that a filter is applied and stays applied: the user can see it but cannot remove or change it. It shows up in filter bars, settings panels and admin views where a rule is enforced by the product rather than chosen by the user.",
+  "useCases": [
+    "The filter bar of a dashboard where an admin has fixed a required filter",
+    "A settings panel listing filters that users cannot remove or change",
+    "An admin view showing an enforced filter applied to all accounts"
+  ],
+  "faqs": [
+    {
+      "q": "What does a locked filter icon mean?",
+      "a": "It marks a filter that is applied and cannot be removed or changed by the user. The padlock on the funnel signals that the filter is enforced rather than optional."
+    },
+    {
+      "q": "When should I use a locked filter icon instead of a plain filter icon?",
+      "a": "Use it when the filter is fixed by the product or an admin and the user cannot remove or change it. A plain filter icon suits filters the user can adjust."
+    }
+  ]
+}

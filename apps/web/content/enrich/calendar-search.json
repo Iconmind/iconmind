@@ -1,0 +1,24 @@
+{
+  "slug": "calendar-search",
+  "sourceHash": "c9237b4ee3bc468b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Calendar search icon for event lookup",
+  "description": "The calendar search icon marks a lookup of a date or an event in a calendar. It belongs on search fields and scheduling screens.",
+  "overview": "Calendar search covers the moment someone needs to locate a particular date or event inside a schedule rather than browse the whole month. In a product it usually sits on a search field, a filter control or a lookup action near the calendar view. Teams building scheduling tools also use it for finding an event by name across a busy agenda.",
+  "useCases": [
+    "The search field above a month view where someone types an event name",
+    "A lookup action in a scheduling tool that jumps to a specific date",
+    "The empty state shown when a calendar search returns no matching events"
+  ],
+  "faqs": [
+    {
+      "q": "What does the calendar search icon mean?",
+      "a": "It shows a calendar with a magnifying glass on it, meaning find a date or an event in the calendar. Use it for lookup actions rather than for adding or editing entries."
+    },
+    {
+      "q": "Where should a calendar search icon go in an interface?",
+      "a": "Place it on the control that opens or runs a search across events and dates, such as a search field in a scheduling screen or a lookup action beside a calendar view."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "infinite-scroll",
+  "sourceHash": "b3819e2dd185ca5b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Infinite scroll icon for endless feeds",
+  "description": "Endless feeds and load more controls use the infinite scroll icon, shown where a list keeps adding rows as the reader moves down.",
+  "overview": "Infinite scroll describes a list that adds more rows as the reader moves toward the end, so a feed never shows a hard stop. In a product it appears at the bottom of a feed or search results, on a load more button, and in any setting that turns continuous loading on or off. People also search for it as load-more when they want a control that fetches the next batch instead of loading automatically.",
+  "useCases": [
+    "The footer of an activity feed that fetches the next batch of rows as the reader scrolls",
+    "A load more button under a set of search results that stops short of the full list",
+    "The settings row that switches a list between continuous loading and paged results"
+  ],
+  "faqs": [
+    {
+      "q": "What does the infinite scroll icon mean?",
+      "a": "It stands for a list that keeps adding rows as the reader moves down the page, or for a load more control that fetches the next batch on request."
+    },
+    {
+      "q": "Where should the icon sit in a feed?",
+      "a": "Place it at the point where more rows arrive, such as the end of the loaded list or on the load more button, so the reader can see that the feed continues."
+    }
+  ]
+}

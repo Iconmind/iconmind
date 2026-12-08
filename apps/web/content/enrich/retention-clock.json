@@ -1,0 +1,24 @@
+{
+  "slug": "retention-clock",
+  "sourceHash": "e12a163aa962d5ff",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retention clock icon for retention periods",
+  "description": "A retention clock icon shows how long a record is kept before it goes, used beside retention schedule settings.",
+  "overview": "Retention sets how long a record stays before it is deleted, and the retention clock gives that rule a visible marker in a product. It shows up wherever teams set or review a retention period, from a storage policy form to the schedule attached to a folder. People also search for it as a retention schedule, so it fits any control that states when data is removed.",
+  "useCases": [
+    "The retention period field on a data storage policy form",
+    "A folder settings panel that shows when its records are deleted",
+    "The compliance dashboard row listing each record type and its schedule"
+  ],
+  "faqs": [
+    {
+      "q": "What does the retention clock icon mean?",
+      "a": "It stands for how long a record is kept before it goes. The folder with a clock shows that a retention period or schedule applies to the stored records."
+    },
+    {
+      "q": "When should I use the retention clock icon instead of a plain clock?",
+      "a": "Use it where the subject is stored records and their schedule, such as a retention period field or a folder's delete after setting. A plain clock suits general timing."
+    }
+  ]
+}

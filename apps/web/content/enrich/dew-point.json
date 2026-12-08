@@ -1,0 +1,24 @@
+{
+  "slug": "dew-point",
+  "sourceHash": "10681d59e3804036",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dew point icon for condensation readings",
+  "description": "Dew point icon marking the temperature at which air gives up its water as condensation, shown beside humidity and forecast readings.",
+  "overview": "Dew point names the temperature at which air can no longer hold its water, so condensation begins. In a product it marks the reading that tells people how close the air is to giving up moisture, which matters for forecasts, sensor dashboards and building climate controls.",
+  "useCases": [
+    "The humidity and dew point row of a weather forecast screen",
+    "A greenhouse sensor panel showing when dew forms on leaves",
+    "The overnight condensation reading on a building climate dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dew point icon mean?",
+      "a": "It marks the dew point, the temperature at which air gives up its water as condensation. It appears next to humidity and temperature values so people can read how close the air is to condensing."
+    },
+    {
+      "q": "Where does a dew point icon belong in an interface?",
+      "a": "Beside any reading that shows when dew forms: a forecast detail row, a greenhouse or sensor dashboard, or a building climate panel that tracks overnight condensation."
+    }
+  ]
+}

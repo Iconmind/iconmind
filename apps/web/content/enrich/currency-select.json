@@ -1,0 +1,24 @@
+{
+  "slug": "currency-select",
+  "sourceHash": "0c8f11c4f6ad8b9a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Select currency icon for checkout payments",
+  "description": "Choosing the money to pay in happens at the select currency icon, a control placed on checkout and payment screens.",
+  "overview": "When a product accepts payment in more than one currency, the buyer needs a clear control to say which money the amount will be charged in. This icon marks that control, so the choice sits next to the card details rather than being buried in settings. It appears on checkout pages, in account payment settings and wherever a price can be shown in another currency.",
+  "useCases": [
+    "The currency picker beside the total on a checkout payment step",
+    "A card details form where the buyer sets the currency before paying",
+    "Account billing settings where the default currency is changed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the select currency icon mean?",
+      "a": "It marks the control that sets which currency a payment is made in. The card shape ties it to payment, and the chevrons up and down show that the value can be switched."
+    },
+    {
+      "q": "Where should a currency picker sit on a checkout page?",
+      "a": "Place it near the amount due and the card fields, so the buyer can see and change the currency before confirming payment. A currency switch hidden in account settings is easy to miss at the point of paying."
+    }
+  ]
+}

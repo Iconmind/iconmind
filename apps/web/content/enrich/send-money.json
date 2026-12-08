@@ -1,0 +1,24 @@
+{
+  "slug": "send-money",
+  "sourceHash": "f785de9f68247b56",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Send money icon for payments and transfers",
+  "description": "A transfer form or checkout screen uses the send money icon to mark the step where a payment goes out to someone else.",
+  "overview": "For a product team, the send money concept covers the moment a payment leaves the user's account and goes to another person. It turns up on transfer forms, payout screens and confirmation steps, and it is often paired with the amount and the recipient. People also search for it as make a payment, so the label should read clearly next to the action it triggers.",
+  "useCases": [
+    "The recipient step of a peer to peer transfer form",
+    "A payout row in a payments dashboard, next to the amount sent",
+    "The confirmation screen shown after a payment is submitted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the send money icon mean?",
+      "a": "It shows a banknote with an arrow on it, standing for sending a payment to someone else. Use it wherever funds leave the user's account for another person."
+    },
+    {
+      "q": "Where should the send money icon go in a payments flow?",
+      "a": "Place it on the action that starts or confirms the transfer, such as a transfer form, a payout row or a confirmation screen, so the direction of the payment is clear."
+    }
+  ]
+}

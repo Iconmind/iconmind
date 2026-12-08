@@ -1,0 +1,24 @@
+{
+  "slug": "document-lock",
+  "sourceHash": "5a506e90bcc95873",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document lock icon for protected files",
+  "description": "The document lock icon marks a file that is locked, read-only or encrypted at rest in a file list or permission panel.",
+  "overview": "A document lock tells people that a file cannot be changed, opened without a key, or read by everyone. Teams building file managers, document editors and admin consoles use it to flag protected documents before someone tries to edit or share them. It also covers the read only state that appears when a file is opened without write access.",
+  "useCases": [
+    "The file name row in a document list where the file is marked read-only",
+    "The permissions panel of a shared folder, next to documents restricted to certain members",
+    "A banner above an encrypted document that asks for a key before it opens"
+  ],
+  "faqs": [
+    {
+      "q": "What does a document lock icon mean?",
+      "a": "It shows that the file is locked, read-only or encrypted at rest. People see it next to a file name or in permission settings, so they know the document cannot be edited or opened freely."
+    },
+    {
+      "q": "When should a file list show the document lock icon instead of a plain file icon?",
+      "a": "Use it when the file is locked, read-only or encrypted at rest, and keep the plain document icon for files anyone with access can edit. The lock state is the difference the icon has to carry."
+    }
+  ]
+}

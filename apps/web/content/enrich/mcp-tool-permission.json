@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-tool-permission",
+  "sourceHash": "8073dce0083b3c82",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP tool permission icon for tool consent",
+  "description": "Show where a tool needs consent with the MCP tool permission icon, used on approval and trust screens.",
+  "overview": "A consent gate answers a single question before a tool runs: is this allowed? For teams building MCP-based products, that gate is a real interface element, shown wherever a person reviews a tool call and grants or withholds permission. The icon marks those approval moments and the trust state that follows.",
+  "useCases": [
+    "The approval prompt shown before an MCP tool call executes",
+    "A consent step in a tool settings screen where a person grants or revokes permission",
+    "The trust indicator on a tool listing that shows whether it is allowed to run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP tool permission icon mean?",
+      "a": "It represents the consent gate around an MCP tool: whether that tool is allowed to run. Use it where a person approves or declines a tool before it acts."
+    },
+    {
+      "q": "Where should a consent or approval gate be shown in an interface?",
+      "a": "At the point where a tool call is about to happen and a person must decide. The icon also fits tool settings and trust indicators that show the current permission state."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "keep-alive",
+  "sourceHash": "f5885f0acdc1248e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Keep-alive icon for connection reuse",
+  "description": "A keep-alive icon marks a connection kept open between requests. It appears in server configuration and connection status views.",
+  "overview": "Keep-alive means a connection stays open after a request finishes, so the next request reuses it instead of paying for a new handshake. In a product it shows up wherever connection behaviour is configured or observed, such as server settings, client configuration and status views that report how long an idle link is held.",
+  "useCases": [
+    "The connection reuse setting in a server configuration panel",
+    "An idle timeout field on a client network settings screen",
+    "A status view showing how long a connection has been held open"
+  ],
+  "faqs": [
+    {
+      "q": "What does a keep-alive icon mean?",
+      "a": "It represents a connection held open between requests, so the next request costs nothing to start. The related terms persistent connection and connection reuse describe the same behaviour."
+    },
+    {
+      "q": "When should I use the keep-alive icon in an interface?",
+      "a": "Use it where connection behaviour is set or reported: server configuration, client network settings, or a status view showing how long an idle connection stays open."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "namespace",
+  "sourceHash": "82f9da59db0ff33d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Namespace icon for scoped groups and isolation",
+  "description": "A namespace icon stands for a named scope that keeps its contents apart from everything else, used in cluster and tenant views.",
+  "overview": "A namespace is a named scope that holds a set of things and keeps them apart from everything outside it. In a product, it gives people a way to group resources, separate tenants and reason about what belongs together. You see it wherever a scope is chosen or displayed: cluster views, tenant pickers and resource lists.",
+  "useCases": [
+    "The scope selector at the top of a Kubernetes cluster dashboard",
+    "A tenant picker in an admin console that switches between isolated groups",
+    "The grouping label on a resource list showing which scope an item belongs to"
+  ],
+  "faqs": [
+    {
+      "q": "What does a namespace icon mean?",
+      "a": "It represents a named scope that things belong to, kept isolated from the rest. The icon is used where a product groups resources or separates tenants."
+    },
+    {
+      "q": "Where does a namespace icon belong in an interface?",
+      "a": "Anywhere a scope is chosen or shown: a cluster dashboard's scope selector, a tenant picker in an admin console, or the label on a resource list."
+    }
+  ]
+}

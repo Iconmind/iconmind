@@ -1,0 +1,24 @@
+{
+  "slug": "safety-check",
+  "sourceHash": "f0e7e3591d808172",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Safety check icon for screened model output",
+  "description": "The safety check icon marks output that has been looked at and screened before it goes out, used in review queues and approval steps.",
+  "overview": "A safety check stands for a gate between generated output and the people who receive it: something was looked at and screened first. In a product it shows up wherever output waits for review, such as a queue of drafts, an approval step before sending, or a status label on a result that passed. Teams also search for it as a safety gate, since the icon marks the point where output is held back until someone has checked it.",
+  "useCases": [
+    "The approval step before a generated draft is sent to a customer",
+    "A status label on model output that has already been screened",
+    "The review queue where flagged output waits for a person to check it"
+  ],
+  "faqs": [
+    {
+      "q": "What does the safety check icon mean?",
+      "a": "It stands for output that has been looked at and screened before it goes out. The tags screen, gate and reviewed point to the same idea: a check sits between the output and its release."
+    },
+    {
+      "q": "Where should a safety check icon appear in an interface?",
+      "a": "Put it where output is held for review: an approval step, a review queue, or a status label on a result that passed screening. It tells people the output was checked before release."
+    }
+  ]
+}

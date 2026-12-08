@@ -1,0 +1,24 @@
+{
+  "slug": "school-timetable",
+  "sourceHash": "c8280b4e3d96a41b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Timetable icon for weekly lesson periods",
+  "description": "The week with lessons blocked out is what a timetable icon stands for, and it labels the view where a class schedule is read.",
+  "overview": "A timetable is the week laid out with lessons blocked into periods, so anyone can see what is on when without asking. In a school product it belongs wherever a student or teacher needs the weekly picture: a class page, a personal dashboard, or a printed handout for the term. The schedule-grid view is the usual place it leads to.",
+  "useCases": [
+    "The weekly view on a student dashboard that lists each lesson by period",
+    "A class page header linking to the term's schedule grid",
+    "The empty state shown before a new term's lessons are added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a timetable icon mean in a school app?",
+      "a": "It stands for the week with lessons blocked out. The icon marks the screen or link that opens the weekly schedule, where each period shows which lesson is on."
+    },
+    {
+      "q": "Should the timetable icon open a week view or a single day?",
+      "a": "The icon shows a whole week with lessons blocked into periods, so it fits a weekly schedule-grid view. A single day is usually reached from within that week."
+    }
+  ]
+}

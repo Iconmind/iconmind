@@ -1,0 +1,24 @@
+{
+  "slug": "data-contract",
+  "sourceHash": "e0c2dffdb1907530",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data contract icon for agreed schema",
+  "description": "The Data contract icon stands for the schema both producer and consumer agreed on. It marks agreed interfaces in data quality views.",
+  "overview": "A data contract is the schema both producer and consumer agreed on, so it marks the boundary where data quality is promised. In a product it shows up wherever teams check that a published dataset still matches what downstream users expect. Look for it in schema agreement views and producer consumer handoffs.",
+  "useCases": [
+    "The schema agreement check on a data quality dashboard",
+    "A producer consumer handoff step in a pipeline review",
+    "The agreed schema badge on a dataset detail page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Data contract icon mean?",
+      "a": "It stands for the schema both producer and consumer agreed on, a promise that the data's shape is fixed and shared."
+    },
+    {
+      "q": "Where should a data contract icon appear?",
+      "a": "Use it where schema agreement is shown: data quality dashboards, dataset detail pages, and producer consumer handoff steps."
+    }
+  ]
+}

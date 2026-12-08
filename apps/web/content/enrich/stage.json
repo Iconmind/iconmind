@@ -1,0 +1,24 @@
+{
+  "slug": "stage",
+  "sourceHash": "e496eafbd456f068",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stage icon for pipeline phases and gates",
+  "description": "A stage icon marks one stop on the way to shipped, such as a phase or a gate in a pipeline. It labels each step in a deployment view.",
+  "overview": "A stage is one stop on the way to shipped: a phase or a gate that work passes through before release. For anyone building a delivery product, it gives that step a name and a place in the sequence. It shows up in pipeline views, release checklists and status boards where each stop needs to be told apart from the next.",
+  "useCases": [
+    "The phase column of a CI/CD pipeline view, one row per stage",
+    "A release checklist where each gate must be marked as passed",
+    "The status badge on a deployment stage card in a dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stage mean in a CI/CD pipeline?",
+      "a": "It is one stop on the way to shipped: a phase or a gate that a build passes through before release. Each stage groups the work and checks that happen at that point."
+    },
+    {
+      "q": "When should I use the stage icon instead of a step icon?",
+      "a": "Use it for a named phase or gate in the pipeline, such as a deployment stage. A step icon suits the smaller actions inside that phase."
+    }
+  ]
+}

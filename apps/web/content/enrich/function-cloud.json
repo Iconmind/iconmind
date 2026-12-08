@@ -1,0 +1,24 @@
+{
+  "slug": "function-cloud",
+  "sourceHash": "0027b766d7e369d8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cloud function icon for lambda handlers",
+  "description": "Where a handler runs on demand, the cloud function icon labels it in a serverless console, so a lambda is easy to spot.",
+  "overview": "A cloud function is one small piece of code that runs on demand, without a server you manage. For anyone building a product, the concept covers the handler, lambda or FaaS unit that a trigger invokes. It shows up in serverless consoles, function lists and the settings panels where a single handler is configured.",
+  "useCases": [
+    "The function list in a serverless console, where each lambda and handler is listed",
+    "The trigger settings panel for a single cloud function",
+    "An invoke test screen showing the result of running one handler"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cloud function icon represent?",
+      "a": "It represents one small piece of code run on demand, the unit often called a lambda, handler or FaaS function. It marks that single function rather than a whole service or deployment."
+    },
+    {
+      "q": "When should I use the cloud function icon instead of a general cloud icon?",
+      "a": "Use it when the thing you are labelling is a single handler or lambda that runs on demand, such as an entry in a function list or a trigger setting. A general cloud icon suits storage or infrastructure instead."
+    }
+  ]
+}

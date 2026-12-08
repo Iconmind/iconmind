@@ -1,0 +1,24 @@
+{
+  "slug": "model-registry-entry",
+  "sourceHash": "10d5020caa635bae",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model registry entry icon for model versions",
+  "description": "On a model catalog screen, a model registry entry icon marks one versioned model listed as a record in the inventory.",
+  "overview": "A model registry entry is one record in a catalog of models, carrying its version so a team can tell one build from another. In a product it appears wherever models are listed, opened or compared, such as an inventory table or a detail panel. Developers also search for it as a catalog entry when they need a marker for a single artifact in that list.",
+  "useCases": [
+    "The model inventory table row that opens a single version's details",
+    "A version history panel showing each model build in the registry",
+    "The empty state of a model catalog before any entry is added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a model registry entry icon represent?",
+      "a": "It represents one model on the shelf: a single record in a model registry, versioned and picked out from the rest of the catalog."
+    },
+    {
+      "q": "When should I use a model registry entry icon instead of a general model icon?",
+      "a": "Use it when the interface points at one specific versioned record in a catalog, such as a row in an inventory or a version in a history list, rather than models in general."
+    }
+  ]
+}

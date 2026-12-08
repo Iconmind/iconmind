@@ -1,0 +1,24 @@
+{
+  "slug": "search-run",
+  "sourceHash": "2c6aed2041cd7bbe",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Search run icon for executing a saved search",
+  "description": "The search run icon stands for executing a saved search or query now, shown on toolbars and saved search lists.",
+  "overview": "For a product team, search run covers the moment a stored search or query is executed again rather than edited. It shows up wherever saved searches are listed, on query toolbars and in reporting screens, giving people a clear control to start the search and get current results.",
+  "useCases": [
+    "The run control on a saved searches list in an admin console",
+    "A query toolbar button that executes the current search and refreshes results",
+    "The action that re-runs a stored report query after its filters change"
+  ],
+  "faqs": [
+    {
+      "q": "What does the search run icon mean?",
+      "a": "It stands for running a saved search or executing a query now, as opposed to editing or creating one. The magnifying glass and play button together signal that the search will start."
+    },
+    {
+      "q": "When should I use the search run icon instead of a plain search icon?",
+      "a": "Use it where a search already exists and the action is to execute it again, such as a saved search list or query toolbar. A plain search icon suits opening or starting a new search."
+    }
+  ]
+}

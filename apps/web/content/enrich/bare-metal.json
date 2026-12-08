@@ -1,0 +1,24 @@
+{
+  "slug": "bare-metal",
+  "sourceHash": "dd0d35ce49bd2aec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bare metal icon for dedicated physical servers",
+  "description": "Bare metal icon marks a dedicated physical server in hosting and compute screens, where a machine is not shared with anyone else.",
+  "overview": "Bare metal means a whole physical server is reserved for one customer instead of being split into virtual slices. Teams choose it when they need direct access to the hardware, predictable performance or their own rack space. In a product it appears in hosting plan pickers, server inventories and provisioning flows, often next to colocation and dedicated hardware options.",
+  "useCases": [
+    "The plan comparison table on a hosting provider's order page",
+    "A server inventory row that shows a machine as dedicated hardware",
+    "The provisioning step where a customer picks a physical machine over a virtual one"
+  ],
+  "faqs": [
+    {
+      "q": "What does bare metal mean for a server?",
+      "a": "It means the machine is a real physical server given to one customer, not a share of a larger host. The icon marks that dedicated hardware in plans, lists and provisioning screens."
+    },
+    {
+      "q": "When should a product show the bare metal icon?",
+      "a": "Use it wherever a user is choosing or identifying dedicated hardware, such as a hosting plan picker, a server inventory or a colocation option, so the physical machine is easy to tell apart from shared compute."
+    }
+  ]
+}

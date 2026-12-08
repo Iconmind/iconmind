@@ -1,0 +1,24 @@
+{
+  "slug": "throttle-network",
+  "sourceHash": "146b62c0fd9dd15d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Throttle icon for network rate limiting",
+  "description": "Network settings use the throttle icon to show where traffic is deliberately slowed to keep a link usable.",
+  "overview": "Throttling means traffic is deliberately slowed so a link stays usable instead of being saturated. In a product it shows up wherever someone sets or reads a bandwidth limit: network settings, connection details, and status panels that report a link is being shaped. Developers also reach for it when a client or API is being rate limited and the interface needs to say so plainly.",
+  "useCases": [
+    "The bandwidth cap field in a cloud network settings panel",
+    "A connection status row showing that a link is being shaped",
+    "The rate limiting section of an API gateway configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the throttle icon mean?",
+      "a": "It stands for throttling: traffic is deliberately slowed so the link stays usable. The same idea is often called traffic shaping or rate limiting network traffic."
+    },
+    {
+      "q": "Where should a throttle icon appear in an interface?",
+      "a": "Put it next to bandwidth caps, rate limiting settings and any status that reports a link is being slowed, so people can tell a limit apart from a fault."
+    }
+  ]
+}

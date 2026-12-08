@@ -1,0 +1,24 @@
+{
+  "slug": "conflict",
+  "sourceHash": "78e24ea093da1c28",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Conflict icon for merge conflict states",
+  "description": "A conflict icon marks a merge conflict, where two changes cannot both apply to the same lines and someone has to resolve them.",
+  "overview": "A conflict happens when two changes touch the same lines and cannot both apply, so the merge stops until someone decides which version to keep. In a version-control product it appears next to files, branches and pull requests that need attention before the merge can finish. People also search for it as a clash or a both changed state, and the icon gives that status a consistent mark across the interface.",
+  "useCases": [
+    "The file list of a pull request where both branches edited the same lines",
+    "A merge dialog that stops and asks which version of a hunk to keep",
+    "The status badge on a branch that cannot merge until the clash is resolved"
+  ],
+  "faqs": [
+    {
+      "q": "What does a conflict icon mean in version control?",
+      "a": "It marks a merge conflict: two changes that cannot both apply to the same lines, so the merge waits until someone resolves them."
+    },
+    {
+      "q": "When should I show the conflict icon instead of a warning?",
+      "a": "Use it when the problem is two competing edits to the same lines, such as a file marked as both changed in a merge, rather than a general warning."
+    }
+  ]
+}

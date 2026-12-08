@@ -1,0 +1,24 @@
+{
+  "slug": "chart-line",
+  "sourceHash": "b5328c37bb9efc43",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Line chart icon for trend over time",
+  "description": "A line chart icon stands for a metric tracked as a continuous series over time, used on analytics screens and report cards.",
+  "overview": "A line chart shows how a single metric moved across a period, drawn as one continuous series rather than separate bars. For a product team it signals a trend view: a value read over time, where direction and change matter more than a single total. It appears on analytics dashboards, report cards and anywhere a time series is summarised or opened.",
+  "useCases": [
+    "The trend card on an analytics dashboard that summarises weekly active users",
+    "A report header where a metric is switched from a table to a time series view",
+    "The empty state of a monitoring panel before any data points are recorded"
+  ],
+  "faqs": [
+    {
+      "q": "What does a line chart icon mean?",
+      "a": "It stands for a metric shown as a continuous series over time, so the viewer reads direction and change across a period rather than a single value."
+    },
+    {
+      "q": "When should I use a line chart icon instead of a bar chart icon?",
+      "a": "Use it when the data is a time series and the point is the trend across that period. A bar chart suits separate categories or totals compared side by side."
+    }
+  ]
+}

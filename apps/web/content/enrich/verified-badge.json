@@ -1,0 +1,24 @@
+{
+  "slug": "verified-badge",
+  "sourceHash": "e27b1f3484e4481b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Verified icon for account confirmation",
+  "description": "Verified icon marks a profile that has been checked and confirmed. It sits beside a name after review.",
+  "overview": "Verified signals that an account or profile has been checked and confirmed, so people can tell a reviewed identity from an unconfirmed one. Product teams place it beside names, handles and profile headers, and it often appears in account settings where confirmation status is shown.",
+  "useCases": [
+    "Beside a display name on a public profile header",
+    "Account settings row showing confirmation status",
+    "Search results list marking checked profiles"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Verified icon mean?",
+      "a": "It shows that an account or profile has been checked and confirmed. The tick in the scalloped badge is the common shorthand for that confirmed status, so people read it as a reviewed identity."
+    },
+    {
+      "q": "Where should a verified badge appear in an interface?",
+      "a": "Place it next to the name or handle it applies to, such as a profile header or a search result. Keep it close enough that the badge clearly belongs to that account and not to a neighbouring one."
+    }
+  ]
+}

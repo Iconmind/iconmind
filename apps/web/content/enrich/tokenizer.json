@@ -1,0 +1,24 @@
+{
+  "slug": "tokenizer",
+  "sourceHash": "6dce7f2383b81141",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tokenizer icon for text splitting into tokens",
+  "description": "A tokenizer icon stands for splitting text into the subword tokens a model reads, used beside prompt input and token counts.",
+  "overview": "A tokenizer turns raw text into the subword pieces a language model actually reads, so the count and the boundaries of those pieces matter when you build around a model. In a product it shows up wherever text is prepared or measured: prompt editors, usage meters and encoding previews. Developers often search for it as BPE, the scheme many tokenizers use to build their vocab.",
+  "useCases": [
+    "The prompt input field of a chat interface, marking where text is split before it is sent",
+    "A token usage meter that shows how many pieces a pasted passage becomes",
+    "The encoding preview panel where a developer checks how a string splits into subwords"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tokenizer icon mean?",
+      "a": "It stands for the step that splits text into the subword tokens a language model reads and counts, so it marks anything that prepares or measures text for a model."
+    },
+    {
+      "q": "Where should a tokenizer icon go in an interface?",
+      "a": "Put it beside controls and readouts tied to splitting or counting text, such as a prompt field, a token usage meter or an encoding preview."
+    }
+  ]
+}

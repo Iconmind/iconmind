@@ -1,0 +1,24 @@
+{
+  "slug": "barcode",
+  "sourceHash": "26e5af0109b5c600",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Barcode icon for scan and SKU lookup",
+  "description": "A Barcode icon marks the scan action on product and stock screens, standing for the code a scanner reads to identify an item.",
+  "overview": "A barcode is the striped code printed on packaging that a scanner reads to identify a product, so the symbol carries a clear meaning: point a device at a code and get the item back. In a product interface it usually sits on a control that starts a scan, or labels the field where a scanned UPC or EAN value lands.",
+  "useCases": [
+    "The scan button on a stock room app that opens the camera to read a product code",
+    "A field on an order entry form where a scanned UPC or EAN value is filled in",
+    "The empty state of a product lookup screen before any barcode has been read"
+  ],
+  "faqs": [
+    {
+      "q": "What does a barcode icon mean in an app?",
+      "a": "It marks an action or field tied to reading a product code. The striped symbol tells people a scanner or camera will read the barcode, often a UPC or EAN, and return the matching item."
+    },
+    {
+      "q": "When should I use a barcode icon instead of a camera icon?",
+      "a": "Use the barcode icon when the task is identifying a product by its printed code, such as a stock lookup or a till screen. A camera icon suits general photo capture, while the barcode symbol names the scan of a code."
+    }
+  ]
+}

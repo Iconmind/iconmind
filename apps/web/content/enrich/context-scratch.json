@@ -1,0 +1,24 @@
+{
+  "slug": "context-scratch",
+  "sourceHash": "f5fb675b78531dec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context scratch icon for scratchpad notes",
+  "description": "A context scratch icon stands for scratch space held in the context window, shown beside prompt editors and token budget controls.",
+  "overview": "When a model works through a task, some of the context window can be set aside for notes the model writes to itself. The context scratch icon labels that reserved space, so people building prompts can tell working notes apart from the instructions and data around them. It shows up in prompt editors, inference settings and token budget readouts.",
+  "useCases": [
+    "The reserved notes area of a prompt editor, set apart from the system instructions",
+    "A token budget readout that shows how much of the context window scratch space takes",
+    "The inference settings panel where a developer turns scratch space on or off"
+  ],
+  "faqs": [
+    {
+      "q": "What does the context scratch icon mean?",
+      "a": "It marks scratch space inside the context window, a place for working notes kept apart from the main prompt. The scribble between brackets is the drawing used for it."
+    },
+    {
+      "q": "Where would I use a context scratch icon in an interface?",
+      "a": "Next to any control or readout that concerns working notes in the context window, such as a prompt editor field, a token budget display or an inference settings toggle."
+    }
+  ]
+}

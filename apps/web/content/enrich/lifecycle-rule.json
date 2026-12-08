@@ -1,0 +1,24 @@
+{
+  "slug": "lifecycle-rule",
+  "sourceHash": "d0d9a1fcd6b86d9b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lifecycle rule icon for archive policy",
+  "description": "Storage settings screens use the lifecycle rule icon to mark the schedule that moves data down tiers toward archive.",
+  "overview": "A lifecycle rule is the policy that decides when stored data leaves a fast tier, moves down to colder storage and finally lands in an archive. In a product it appears wherever retention is configured: bucket settings, cost planning views and audit screens that show what happens to objects over time. Developers searching for storage tiers or an archive policy use it to label those controls.",
+  "useCases": [
+    "The retention section of a storage bucket settings page",
+    "A cost planning table that lists each tier and its transition age",
+    "The archive policy row in an object details panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does a lifecycle rule icon mean in a storage interface?",
+      "a": "It marks the policy that moves stored data from one storage tier to the next on a schedule, ending in an archive, so users can tell retention settings apart from access controls."
+    },
+    {
+      "q": "Where should the lifecycle rule icon sit next to tier settings?",
+      "a": "Place it beside the control that sets transition age or archive timing, and in any list or audit view that reports which policy applies to a bucket or object."
+    }
+  ]
+}

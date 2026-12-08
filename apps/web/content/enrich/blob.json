@@ -1,0 +1,24 @@
+{
+  "slug": "blob",
+  "sourceHash": "25aeded7e21672f3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Blob icon for opaque binary data storage",
+  "description": "Where a record holds opaque bytes, the Blob icon labels the field so readers know the content has no promised shape.",
+  "overview": "A blob is a value kept as raw bytes, with no schema or promised shape attached, so a product stores it as is and lets the reader decide what it means. It appears in storage and data engineering work wherever a record, object or column carries opaque binary data: file listings, record detail views and schema browsers. Developers searching for binary object or unstructured payloads often meet it in object storage consoles.",
+  "useCases": [
+    "The payload column of a record detail view in a database browser",
+    "A file listing in an object storage console, marking entries stored as raw bytes",
+    "The field type selector when defining a column that holds opaque bytes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Blob icon mean?",
+      "a": "It stands for bytes with no promised shape: opaque binary data stored as is, without a schema or format the product can interpret."
+    },
+    {
+      "q": "When should a blob icon appear in an interface?",
+      "a": "Wherever a record, object or column holds raw bytes, such as a payload field, a stored file entry or a column type, so readers know the content is opaque."
+    }
+  ]
+}

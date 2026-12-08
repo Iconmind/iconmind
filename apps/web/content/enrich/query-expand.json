@@ -1,0 +1,24 @@
+{
+  "slug": "query-expand",
+  "sourceHash": "dad42641a401552c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Query expand icon for broader search coverage",
+  "description": "A search screen uses the query expand icon to stand for one question broadened into several searches.",
+  "overview": "Query expansion takes a single question and turns it into several searches, so a retrieval step can cover more of what the person meant. Teams building search or retrieval features use the concept when they tune how a query is broadened before results are fetched. It appears wherever that setting is configured or reviewed.",
+  "useCases": [
+    "The retrieval settings panel where a query is broadened before results are fetched",
+    "A search configuration screen listing the variants generated from one question",
+    "Debugging view that shows each broadened search run for a single query"
+  ],
+  "faqs": [
+    {
+      "q": "What does the query expand icon mean?",
+      "a": "It stands for query expansion: one question broadened into several searches, so a retrieval step can look for more than the original wording."
+    },
+    {
+      "q": "Where would I use a query expand icon in a search interface?",
+      "a": "On retrieval settings, on a screen that lists the variants generated from one question, or in a debugging view that shows each broadened search."
+    }
+  ]
+}

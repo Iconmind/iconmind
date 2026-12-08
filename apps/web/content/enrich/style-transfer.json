@@ -1,0 +1,24 @@
+{
+  "slug": "style-transfer",
+  "sourceHash": "d16a50b6eb3dc897",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Style transfer icon for neural style",
+  "description": "Style transfer icon: a picture painted in another image's style. It labels the control that applies a chosen look to a photo.",
+  "overview": "Style transfer means taking the look of one image, such as a painting, and applying it to another image while keeping the second image's content. In a product it appears wherever a user picks a style and runs it over a photo, and it also marks the results and history of those runs.",
+  "useCases": [
+    "The style picker in an image generation tool, where a user chooses which painting to apply",
+    "The run button that starts a neural style pass on an uploaded photo",
+    "The results panel that shows the restyled image beside the original"
+  ],
+  "faqs": [
+    {
+      "q": "What does the style transfer icon mean?",
+      "a": "It stands for applying one image's style to another image, so the second image keeps its content but takes on the first image's look. The brushstroke across the picture shows that repainting."
+    },
+    {
+      "q": "Where does a style transfer icon belong in an interface?",
+      "a": "Next to the control that applies a chosen style to an image, and on the panels that show the restyled result. It can also mark the history of past runs."
+    }
+  ]
+}

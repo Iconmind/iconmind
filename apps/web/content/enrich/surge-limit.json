@@ -1,0 +1,24 @@
+{
+  "slug": "surge-limit",
+  "sourceHash": "153815e6276bb690",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Max surge icon for rolling update headroom",
+  "description": "Rollout settings use the max surge icon to show how many extra pods may run above the desired count during an update.",
+  "overview": "Max surge sets how many extra pods a rollout may run above the desired count, so a deployment can start new pods before old ones go away. Teams tune it to trade spare capacity for a faster, safer update. It shows up in rollout strategy settings, deployment forms and capacity planning views.",
+  "useCases": [
+    "The strategy section of a deployment form, next to the rolling update fields",
+    "A rollout progress panel that compares running pods with the desired count",
+    "The capacity headroom line on a cluster planning screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does max surge mean in a rolling update?",
+      "a": "It is the number of extra pods a rollout may run above the desired count. The scheduler starts those pods before old ones are removed, so the update can proceed without dropping below the target."
+    },
+    {
+      "q": "How is max surge different from a surge limit?",
+      "a": "They describe the same setting: the cap on extra pods above the desired count during a rollout. Max surge is the usual name in deployment strategy fields, and surge limit is the same value seen as a ceiling."
+    }
+  ]
+}

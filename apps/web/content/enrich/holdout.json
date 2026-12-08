@@ -1,0 +1,24 @@
+{
+  "slug": "holdout",
+  "sourceHash": "b08941233f27382c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Holdout icon for reserved evaluation data",
+  "description": "The holdout icon marks reserved data held back from training, used in dataset split settings and evaluation reports.",
+  "overview": "A holdout is the portion of a dataset kept away from training so a model can be judged on rows it has never seen. For anyone building a data pipeline, the icon marks where that separation is defined and where the reserved rows are reported. It appears in split configuration screens, dataset quality checks and evaluation results, often labelled as the holdout set or eval split.",
+  "useCases": [
+    "The train and test split panel where the holdout percentage is set",
+    "A dataset quality report listing reserved rows held back from training",
+    "The evaluation summary that scores a model on the holdout set"
+  ],
+  "faqs": [
+    {
+      "q": "What does a holdout mean in a dataset?",
+      "a": "It is the set of rows fenced off from training so the model never sees them until evaluation, which gives a cleaner measure of how it performs on unseen data."
+    },
+    {
+      "q": "When should the holdout icon appear in an interface?",
+      "a": "Use it wherever reserved data is defined or reported: split settings, dataset quality checks and evaluation results that score a model on the eval split."
+    }
+  ]
+}

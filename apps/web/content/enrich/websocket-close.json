@@ -1,0 +1,24 @@
+{
+  "slug": "websocket-close",
+  "sourceHash": "397ed44e007539d5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "WebSocket close icon for socket disconnect",
+  "description": "A WebSocket close icon stands for a socket disconnect, shown in connection status panels and close frame details.",
+  "overview": "When a WebSocket connection ends, the close frame carries a code that says why the two-way channel shut. This icon marks that event in a product, so a developer can tell a clean disconnect from an error at a glance. It shows up in connection logs, live status panels and the detail view of a single socket.",
+  "useCases": [
+    "The connection status panel of a realtime dashboard, showing a socket that has closed",
+    "A close frame detail row in a WebSocket debugger, listing the code and reason",
+    "The event log of a chat backend, marking each socket disconnect with its code"
+  ],
+  "faqs": [
+    {
+      "q": "What does the WebSocket close icon mean?",
+      "a": "It represents a WebSocket connection that has shut, together with the close code that says why the two-way channel ended."
+    },
+    {
+      "q": "Where should a close frame icon appear in a network tool?",
+      "a": "Next to a closed socket in a connection list, in the detail view of the close frame, and in event logs that record each disconnect."
+    }
+  ]
+}

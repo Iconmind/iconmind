@@ -1,0 +1,24 @@
+{
+  "slug": "pin-start",
+  "sourceHash": "18f4ec73e36ddfef",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Start point icon for route origins",
+  "description": "The Start point icon marks the origin of a route on a map or in a trip planner, so people can see where a journey begins.",
+  "overview": "A start point tells someone where a journey begins, which matters when a route has several stops and the order is not obvious. In a product it appears on map views and trip planners, usually as the first pin in a sequence, and it often pairs with a destination marker at the other end. Use it wherever a route needs a clear origin, such as a saved trip or a set of directions.",
+  "useCases": [
+    "The origin pin on a route map in a trip planner",
+    "A saved journey card that lists the first stop and the destination",
+    "The starting location field in a directions form"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Start point icon mean?",
+      "a": "It marks the origin of a journey: the place where a route begins. It is used on maps and in trip planners to label the first stop, separate from the destination."
+    },
+    {
+      "q": "When should I use a Start point icon instead of a plain pin?",
+      "a": "Use it when the pin marks where a route starts and the order of stops matters, such as the first stop in a set of directions. A plain pin suits a single location with no route attached."
+    }
+  ]
+}

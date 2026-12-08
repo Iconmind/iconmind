@@ -1,0 +1,24 @@
+{
+  "slug": "memory-load",
+  "sourceHash": "3828e8c90b2af02b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory load icon for reading stored notes",
+  "description": "Memory load icon stands for an agent reading stored notes, used where a session pulls earlier context back in.",
+  "overview": "Memory load covers the moment an agent reads stored notes back into its working session, so earlier context is available again. In a product it appears wherever memory is listed, inspected or pulled into a run, and it helps people tell a read apart from a write. Developers often search for it as load from memory when they need a marker for that step.",
+  "useCases": [
+    "The memory panel of an agent settings screen, beside each stored note",
+    "A run log entry showing context recalled at the start of a session",
+    "The recall action in a chat toolbar that pulls earlier notes into the thread"
+  ],
+  "faqs": [
+    {
+      "q": "What does the memory load icon mean?",
+      "a": "It shows an arrow leaving stored notes, standing for an agent loading something from memory. Use it wherever a session reads stored notes back in rather than writing new ones."
+    },
+    {
+      "q": "When should I use it instead of a save or write icon?",
+      "a": "Use it for the read direction: recalling, reading or loading notes into a session. Saving or writing memory is the opposite action and needs a different marker."
+    }
+  ]
+}

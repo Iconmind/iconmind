@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-server-metric",
+  "sourceHash": "f4f6c16d6d10b10c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Server metric icon for call counts and latency",
+  "description": "Monitoring screens use the server metric icon to label call counts and latency per tool, so operators can read load at a glance.",
+  "overview": "A server metric is the reading an operator checks to see how much work a server is doing, whether that is call counts or latency per tool. In a product, the server metric icon labels the panel or tab where those readings live, so the numbers sit under a mark people recognise. It also works as a status cue beside a single server row when usage needs to be watched.",
+  "useCases": [
+    "The usage summary panel at the top of a server monitoring dashboard",
+    "A latency per tool column in the table of connected servers",
+    "The status badge on a server row that shows elevated call counts"
+  ],
+  "faqs": [
+    {
+      "q": "What does the server metric icon mean?",
+      "a": "It represents measured load on a server, covering usage such as call counts and latency per tool. Use it wherever those readings are shown or linked."
+    },
+    {
+      "q": "Where should the server metric icon go in an admin console?",
+      "a": "Place it on the monitoring panel, the tab that holds usage figures, or beside a server row that reports call counts and latency, so the numbers have a clear label."
+    }
+  ]
+}

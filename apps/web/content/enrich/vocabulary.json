@@ -1,0 +1,24 @@
+{
+  "slug": "vocabulary",
+  "sourceHash": "41d1035ef3b17d0b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vocabulary icon for token vocab lists",
+  "description": "The Vocabulary icon stands for the full list of token pieces a model can say, and it marks the vocabulary view in a model inspector.",
+  "overview": "A vocabulary is the complete set of token pieces a model can say, so anyone inspecting a model needs a way to open that full list and read it. The Vocabulary icon marks the entry point to it, usually beside a token count or a list of pieces. Searches for vocab or token vocab lead to the same view of every token piece the model can produce.",
+  "useCases": [
+    "The vocabulary tab of a model inspector that lists every token piece",
+    "A token count readout beside the link that opens the full vocabulary list",
+    "The tokenizer detail panel where a selected token piece is checked against the vocabulary"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Vocabulary icon mean?",
+      "a": "It stands for the full list of token pieces a model can say. The icon marks the view where that complete vocabulary is shown, usually in a model inspector."
+    },
+    {
+      "q": "Is the Vocabulary icon the same as a token list icon?",
+      "a": "Yes. The vocabulary is the full list of token pieces the model can produce, so the icon covers both the token list and the model vocabulary view."
+    }
+  ]
+}

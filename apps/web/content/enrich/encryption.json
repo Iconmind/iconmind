@@ -1,0 +1,24 @@
+{
+  "slug": "encryption",
+  "sourceHash": "a15d6e7176bd46bb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Encryption icon for cipher and key security",
+  "description": "Encryption icon for screens and settings where data is scrambled with a key, so only the holder can read it again.",
+  "overview": "Encryption turns readable data into cipher text that only someone holding the key can turn back. In a product it appears wherever people decide how their data is stored or sent, from a security settings page to a status label on a connection. It is also the marker teams look for when they check that data at rest and in transit is protected.",
+  "useCases": [
+    "The security settings page where a team turns on encryption for stored files",
+    "A status label beside a connection that shows traffic is encrypted in transit",
+    "The key management screen where an admin rotates the cipher keys"
+  ],
+  "faqs": [
+    {
+      "q": "What does the encryption icon mean in a settings screen?",
+      "a": "It marks a control or status tied to data being made unreadable without the key, such as storage encryption or an encrypted connection."
+    },
+    {
+      "q": "When should I use the encryption icon instead of a shield?",
+      "a": "Use it when the point is the cipher itself, the key or the locked data. A shield reads as general protection and does not say how the data is protected."
+    }
+  ]
+}

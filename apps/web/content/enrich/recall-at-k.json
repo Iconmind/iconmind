@@ -1,0 +1,24 @@
+{
+  "slug": "recall-at-k",
+  "sourceHash": "e6d86229558077ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Recall@k icon for retrieval quality checks",
+  "description": "Recall@k icon stands for the share of relevant items that appear in the top results, a figure shown on retrieval evaluation screens.",
+  "overview": "Recall@k measures how much of what should be found is present in the top k results a retrieval system returns. For teams building search or RAG pipelines, it is the number that says whether the right documents are reaching the model at all. It appears on evaluation dashboards, experiment comparison tables and retrieval quality reports, often written as recall at k.",
+  "useCases": [
+    "The retrieval quality panel of a RAG evaluation dashboard, next to precision and hit rate",
+    "A results column in an experiment comparison table for two search configurations",
+    "The summary card on a search analytics report showing top results coverage"
+  ],
+  "faqs": [
+    {
+      "q": "What does recall@k measure?",
+      "a": "It measures how much of what should be found is in the top results: the share of relevant items that appear within the first k results returned for a query."
+    },
+    {
+      "q": "Where does the recall@k icon appear in a product?",
+      "a": "It labels the metric on retrieval evaluation dashboards, experiment comparison tables and search quality reports, usually beside related figures such as precision."
+    }
+  ]
+}

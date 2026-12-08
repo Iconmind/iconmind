@@ -1,0 +1,24 @@
+{
+  "slug": "bring-front",
+  "sourceHash": "19d3c13d9208528d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bring to front icon for stacking order",
+  "description": "Bring to front icon, used to move the selected object above the other layers in a stack, as in a design canvas or a layout editor.",
+  "overview": "When several objects overlap, someone has to decide which one sits on top, and that order is the z-order of the stack. A bring to front control moves the selected object above everything else so it can be seen and clicked without hunting through layers. It appears in design canvases, layout editors and any tool where objects can overlap.",
+  "useCases": [
+    "The arrange menu of a design canvas, next to send to back and bring forward",
+    "Right-click context menu on an overlapping shape in a layout editor",
+    "Layer panel toolbar when a selected element is hidden behind another"
+  ],
+  "faqs": [
+    {
+      "q": "What does bring to front do to the z-order?",
+      "a": "It moves the selected object to the top of the stack, above the other layers, so it is drawn in front of them and can be seen and selected."
+    },
+    {
+      "q": "When should I use bring to front instead of bring forward?",
+      "a": "Bring to front sends the object above every other layer in one step, while bring forward moves it up a single position in the stack."
+    }
+  ]
+}

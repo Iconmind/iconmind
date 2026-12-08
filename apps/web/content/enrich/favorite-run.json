@@ -1,0 +1,24 @@
+{
+  "slug": "favorite-run",
+  "sourceHash": "b7a23a88c813d678",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Favourite run icon for starred jobs",
+  "description": "The favourite run icon marks a run configuration you keep coming back to, so it stays one click away in a testing dashboard.",
+  "overview": "A favourite run is a run configuration someone keeps coming back to, so the interface needs a way to mark it and bring it back without rebuilding it. The symbol appears next to run entries in a testing dashboard, on a heart toggle beside a run card, and in the list of saved configurations a team shares.",
+  "useCases": [
+    "The heart toggle on a run card in a testing dashboard",
+    "The saved runs list in a continuous integration tool",
+    "A pinned run shortcut on a developer's project home screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a favourite run mean in a testing tool?",
+      "a": "It marks a run configuration you keep coming back to, so the tool can list it separately from the runs you set up once and leave behind."
+    },
+    {
+      "q": "Is a starred job the same as a favourite run?",
+      "a": "Yes, people search for both terms. A starred job and a pinned run both describe a saved run configuration kept close at hand, and the heart under the play on the run card shows it."
+    }
+  ]
+}

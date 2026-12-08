@@ -1,0 +1,24 @@
+{
+  "slug": "workflow-add",
+  "sourceHash": "571cd8e8fe65236b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "New workflow icon for starting an empty canvas",
+  "description": "New workflow icon: it stands for beginning a flow from scratch on an empty canvas. Find it on builder toolbars and first-run screens.",
+  "overview": "Building an automation product means giving people a clear way to start with nothing. The new workflow action opens an empty canvas where a flow is assembled step by step, so it belongs on builder toolbars, empty states and first-run screens. Searches for create workflow or begin from scratch usually point here.",
+  "useCases": [
+    "The primary button on an empty automation dashboard before any flow exists",
+    "A toolbar action in the workflow builder that clears the canvas for a fresh flow",
+    "The first-run screen of a new account, offering a blank canvas alongside templates"
+  ],
+  "faqs": [
+    {
+      "q": "What does the new workflow icon mean?",
+      "a": "It stands for starting a flow from nothing: an empty canvas where the user adds steps to build an automation. It marks the create action rather than an existing flow."
+    },
+    {
+      "q": "Where should a new workflow icon go in a builder?",
+      "a": "Place it on the toolbar or empty state where someone begins a flow from scratch. Pair it with a label such as New workflow so the blank canvas action is clear next to template options."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "folder-code",
+  "sourceHash": "74e81048b1dcfb26",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder code icon for a code directory",
+  "description": "A folder code icon marks a source directory in a file tree or repository view, pointing to where the code lives.",
+  "overview": "A source folder is where a project keeps the code that gets built and run, apart from assets, configuration and generated files. In a file tree or repository browser, a folder code icon makes that directory easy to spot at a glance, so people scanning a project know where the code starts.",
+  "useCases": [
+    "The src directory at the top of a project file tree in a code editor",
+    "A folder row in a repository browser that opens the source directory",
+    "The directory picker step when choosing where a new project's code is stored"
+  ],
+  "faqs": [
+    {
+      "q": "What does a folder code icon mean?",
+      "a": "It marks a source folder: a directory that holds the code for a project, often named src, as opposed to assets, configuration or build output."
+    },
+    {
+      "q": "When should I use the folder code icon instead of a plain folder icon?",
+      "a": "Use it when the directory specifically holds source code and you want that clear in a file tree or repository view. A plain folder icon suits any directory, including ones that hold no code."
+    }
+  ]
+}

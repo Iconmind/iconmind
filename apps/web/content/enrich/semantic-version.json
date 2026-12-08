@@ -1,0 +1,24 @@
+{
+  "slug": "semantic-version",
+  "sourceHash": "37bbb6b179ccfde0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Semantic version icon for release tag numbers",
+  "description": "Release screens use the semantic version icon to label a tag as major, minor and patch, so teams read a version number at a glance.",
+  "overview": "Semantic versioning gives a release tag three parts, major, minor and patch, so a number like 1.2.3 tells a reader what kind of change shipped. For a product team this means a version label can carry meaning without extra explanation. The icon appears wherever those tags are shown: package listings, release notes and deployment history.",
+  "useCases": [
+    "The version column of a package registry listing, next to each published tag",
+    "A release notes header that states which major, minor and patch numbers changed",
+    "The deployment history row in a CI/CD dashboard showing the tag that shipped"
+  ],
+  "faqs": [
+    {
+      "q": "What do the three bars in the semantic version icon mean?",
+      "a": "They stand for the three parts of a release tag: major, minor and patch. Together they form a version number such as 1.2.3."
+    },
+    {
+      "q": "Where should a semantic version icon appear in a release workflow?",
+      "a": "Next to any tag a reader needs to interpret: package listings, release notes headers and deployment history rows in a CI/CD dashboard."
+    }
+  ]
+}

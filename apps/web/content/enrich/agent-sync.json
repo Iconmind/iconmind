@@ -1,0 +1,24 @@
+{
+  "slug": "agent-sync",
+  "sourceHash": "39d30b5ca1f87e16",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent sync icon for two-way state exchange",
+  "description": "The agent sync icon marks two-way state exchange between agents, as seen in a sync log or a peer connection list.",
+  "overview": "Agent sync covers the moment two agents share state in both directions, so each side knows what the other holds. In a product it appears wherever peers are paired or kept in step: connection lists, sync logs, and status rows that report whether the exchange is current.",
+  "useCases": [
+    "The peer connection list in an agent dashboard, marking a pair that exchanges state",
+    "A sync status row that reports whether two agents are in step",
+    "The state exchange step of an agent setup flow"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent sync icon mean?",
+      "a": "It stands for two agents syncing state with each other, drawn as an agent beside two arrows going both ways. Use it wherever a product shows a two-way exchange between peers."
+    },
+    {
+      "q": "Where should an agent sync icon go in an interface?",
+      "a": "Put it on connection lists, sync status rows and setup steps where two agents exchange state. It reads as a state exchange marker rather than a one-way transfer."
+    }
+  ]
+}

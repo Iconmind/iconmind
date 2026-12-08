@@ -1,0 +1,24 @@
+{
+  "slug": "mute-user",
+  "sourceHash": "605f6d75865cf892",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mute icon for silence and no notifications",
+  "description": "Silencing a person or a channel is what the mute icon stands for. It shows up in chat member lists and in sound controls.",
+  "overview": "Mute means sound or notifications from a person, channel or device are turned off while everything else carries on. In a product it usually appears as a toggle next to a name or a speaker, so people can silence a chatty channel or a single participant without leaving. The state needs to read clearly, since a muted item still exists and may still receive messages.",
+  "useCases": [
+    "The per-person toggle in a group call participant list",
+    "A notification settings row for a channel or conversation",
+    "The speaker button on a video player when audio is turned off"
+  ],
+  "faqs": [
+    {
+      "q": "What does the mute icon mean?",
+      "a": "It marks a state where sound or notifications are turned off for a person, channel or device. The item stays in place, but it no longer makes noise or sends alerts."
+    },
+    {
+      "q": "When should a mute icon be shown instead of a crossed-out bell?",
+      "a": "Use the mute icon when the control is about sound or a person being silenced, such as in a call participant list. A bell usually stands for alerts and notifications settings."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "chargeback",
+  "sourceHash": "6abf6fad00233e19",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chargeback icon for cost allocation",
+  "description": "A chargeback icon marks the cost billed back to the team that caused it, used in cloud cost dashboards and internal billing reports.",
+  "overview": "A chargeback is how a shared platform bills a cost back to the team that caused it, so each team sees the spend it owns. In a product, the concept appears in cost allocation reports, internal billing statements and the screens where a platform team assigns shared cloud spend to a department.",
+  "useCases": [
+    "The cost allocation table that assigns shared cloud spend to each team",
+    "An internal billing statement listing the charges recovered from a department",
+    "The row in a cloud cost dashboard that shows spend billed back to the owning team"
+  ],
+  "faqs": [
+    {
+      "q": "What does a chargeback icon mean in a cloud cost dashboard?",
+      "a": "It marks a cost that is billed back to the team that caused it, rather than absorbed by a central budget, so the spend appears against the team that owns it."
+    },
+    {
+      "q": "When should I use the chargeback icon instead of a general cost icon?",
+      "a": "Use it where a cost is recovered from a specific team or department, such as an internal billing statement or an allocation report, and keep a general cost icon for spend that is not billed back."
+    }
+  ]
+}

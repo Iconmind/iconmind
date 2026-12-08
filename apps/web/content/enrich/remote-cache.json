@@ -1,0 +1,24 @@
+{
+  "slug": "remote-cache",
+  "sourceHash": "4109a3a98640d850",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Remote cache icon for shared builds",
+  "description": "Builds that reuse output from a shared cache server are marked with the remote cache icon in pipeline settings and job logs.",
+  "overview": "A remote cache lets a build reuse output that another machine already produced, which cuts repeated work across a team and across CI runners. In a product it appears wherever a pipeline connects to a cache server: settings for the cache endpoint, job logs that report a cache hit or miss, and status views that show how much of a build was restored rather than rebuilt.",
+  "useCases": [
+    "The cache server endpoint field in a pipeline configuration screen",
+    "A job log line reporting a remote cache hit or miss",
+    "The shared cache status panel on a CI build summary"
+  ],
+  "faqs": [
+    {
+      "q": "What does a remote cache icon mean in a CI pipeline?",
+      "a": "It marks a build cache reached over the network and shared between machines, so build output saved by one job or runner can be reused by another instead of being rebuilt."
+    },
+    {
+      "q": "How is a remote cache different from a local cache?",
+      "a": "A local cache sits on the machine running the build. A remote cache is reached over the network and shared, so several machines or CI runners can read the same stored build output."
+    }
+  ]
+}

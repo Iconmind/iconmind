@@ -1,0 +1,24 @@
+{
+  "slug": "share-cart",
+  "sourceHash": "f593ff2bf0a8bdbe",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Share cart icon for sending a basket link",
+  "description": "The share cart icon marks the action that sends a filled basket to someone else, placed on the cart page and in the cart summary.",
+  "overview": "A share cart action lets a shopper hand a filled basket to another person, usually by sending a link they can open themselves. In a product it appears on the cart page and in the cart summary, next to the controls that copy or send the basket. The label should make clear that the basket travels, not the order, since nothing is bought yet.",
+  "useCases": [
+    "The send control beside the cart total on a basket page",
+    "A share menu item in the cart summary panel",
+    "The confirmation state after a cart link is copied"
+  ],
+  "faqs": [
+    {
+      "q": "What does the share cart icon mean?",
+      "a": "It stands for sending a cart to someone else. The arrow leaving the cart shows the basket going out, so the icon marks the action that passes a filled basket on rather than the checkout step."
+    },
+    {
+      "q": "When should I use a share cart icon instead of a plain link icon?",
+      "a": "Use it where the thing being sent is a basket, such as the cart page or the cart summary. A plain link icon suits copying any address, while this one names the cart as the object being shared."
+    }
+  ]
+}

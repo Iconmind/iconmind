@@ -1,0 +1,24 @@
+{
+  "slug": "repository",
+  "sourceHash": "ad1c166704ccb894",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Repository icon for code and git history",
+  "description": "Repository icon: it stands for a codebase and its history, and appears in project lists and clone dialogs across developer tools.",
+  "overview": "A repository is the home of a codebase and its history, so this symbol marks wherever a project is stored, opened or cloned. In developer tools it labels project lists, repository pickers and version control panels, and it helps people tell a repo apart from a branch, a file or a build.",
+  "useCases": [
+    "The project list in a code hosting dashboard, next to each repo name",
+    "A clone dialog where a developer picks the source repository",
+    "The header of a version control panel showing history for one repo"
+  ],
+  "faqs": [
+    {
+      "q": "What does a repository icon mean in a developer tool?",
+      "a": "It stands for a repository: the place where source code lives together with its history. Interfaces use it to label projects, clone dialogs and version control panels."
+    },
+    {
+      "q": "Is a repository icon the same as a git or repo icon?",
+      "a": "Yes. People search for it as repo, git, github, source, project or monorepo, and the same line symbol is used for any of these to mean a stored codebase and its history."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "rebase",
+  "sourceHash": "261891ad343eedeb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rebase icon for moving a branch's commits",
+  "description": "The rebase icon stands for replaying commits on a new base, used where a team rewrites branch history.",
+  "overview": "Rebase means taking the commits on a branch and replaying them on top of a different base, so the work sits on the latest history instead of a stale point. For a team building version-control tooling, the icon marks that action wherever a developer can rewrite a branch. It appears in Git menus, history panels and merge request screens where someone chooses between merging and rebasing.",
+  "useCases": [
+    "The action menu on a branch in a Git client, next to merge and cherry-pick",
+    "A history panel showing a linear log after commits were replayed",
+    "The conflict resolution step when a rebase stops on a commit"
+  ],
+  "faqs": [
+    {
+      "q": "What does the rebase icon mean in a Git tool?",
+      "a": "It marks the action that replays a branch's commits on top of a different base, moving the branch to a new starting point instead of merging the two histories."
+    },
+    {
+      "q": "When would a developer choose rebase over merge?",
+      "a": "When they want a linear history, the commits are replayed onto the new base so the log reads as one straight line rather than a merge commit joining two branches."
+    }
+  ]
+}

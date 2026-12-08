@@ -1,0 +1,24 @@
+{
+  "slug": "rolling-summary",
+  "sourceHash": "cd7f53e4ada46a1c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rolling summary icon for conversation memory",
+  "description": "The rolling summary icon stands for memory kept short as a conversation goes on, used in AI chat context controls.",
+  "overview": "A rolling summary keeps a long conversation usable by rewriting its summary as the exchange continues, so older turns stay represented without being resent in full. In an AI product it appears wherever context is managed: a memory panel, a context settings row, or a status line showing that the running summary was updated.",
+  "useCases": [
+    "The memory panel of an AI assistant, next to the current rolling summary",
+    "A context settings row where the summary buffer length is set",
+    "A status line in a long chat showing the running summary was updated"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rolling summary mean in an AI chat product?",
+      "a": "It is a summary that is rewritten as the conversation goes on, so the context stays short while earlier turns remain represented. The icon marks the memory or summary control that manages it."
+    },
+    {
+      "q": "When should the rolling summary icon appear in an interface?",
+      "a": "Use it wherever the running summary is shown or changed: a memory panel, a context settings row, or a status line noting that the summary buffer was updated."
+    }
+  ]
+}

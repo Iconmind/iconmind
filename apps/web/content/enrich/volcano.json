@@ -1,0 +1,24 @@
+{
+  "slug": "volcano",
+  "sourceHash": "bfc3c4d5eb52d8cb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Volcano icon for eruption and lava alerts",
+  "description": "A volcano icon marks eruption and lava content, such as a hazard notice or a map layer showing volcanic activity.",
+  "overview": "Volcano covers the hazard side of a weather or storm product: a notice that an eruption is under way, a map layer for volcanic activity, or a status line in a monitoring view. Teams building alerting or mapping tools use it wherever a reader needs to tell an eruption apart from other severe events at a glance.",
+  "useCases": [
+    "The eruption warning banner at the top of a weather app",
+    "A volcanic activity layer in a map legend",
+    "The lava flow status row in a hazard monitoring feed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the volcano icon mean?",
+      "a": "It stands for a volcano and the hazards that come with it, namely an eruption and lava. Products in the weather and storm category use it to label that kind of event."
+    },
+    {
+      "q": "When should I use the volcano icon instead of a storm icon?",
+      "a": "Use it when the content is about an eruption, lava or volcanic activity rather than wind, rain or lightning, so readers can tell a volcanic hazard apart from other severe weather."
+    }
+  ]
+}

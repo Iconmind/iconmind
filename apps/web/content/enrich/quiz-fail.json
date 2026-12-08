@@ -1,0 +1,24 @@
+{
+  "slug": "quiz-fail",
+  "sourceHash": "a9819f1e31658d05",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Failed icon for wrong quiz answers",
+  "description": "The Failed icon marks a quiz question answered incorrectly, so learners can see at a glance which items they got wrong.",
+  "overview": "For anyone building a course or quiz tool, the Failed icon gives a clear marker for a question the learner got wrong. It appears on results screens and review lists, separating missed items from correct ones so people know what to revisit. Teams also search for it as the incorrect icon when labelling answer states.",
+  "useCases": [
+    "The question review list after a learner submits a quiz",
+    "A results summary showing how many answers were incorrect",
+    "The per-question status badge in a graded assessment"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Failed icon mean?",
+      "a": "It shows a quiz with a cross on it, standing for a question that was answered incorrectly or missed."
+    },
+    {
+      "q": "When should I use the Failed icon instead of a checkmark?",
+      "a": "Use it on results and review screens to mark answers the learner got wrong, keeping those items distinct from correct ones."
+    }
+  ]
+}

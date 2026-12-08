@@ -1,0 +1,24 @@
+{
+  "slug": "vlan",
+  "sourceHash": "0421c532605bc3dc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "VLAN icon for tagged network segmentation",
+  "description": "A VLAN icon stands for separate networks sharing one physical link, used in switch port settings and trunk configuration screens.",
+  "overview": "A VLAN lets one physical link carry several networks that stay isolated from each other, with tags deciding which traffic belongs where. In a product, the concept appears wherever someone configures a port, a trunk or a segment, so the icon needs to read as separation on a shared wire rather than as a plain connection.",
+  "useCases": [
+    "The port mode selector on a managed switch configuration page",
+    "A trunk link row in a network topology view",
+    "The segment assignment field when adding a device to a virtual lan"
+  ],
+  "faqs": [
+    {
+      "q": "What does a VLAN icon represent?",
+      "a": "It represents a virtual lan: one wire carrying several networks that cannot see each other, kept apart by tags such as those defined in 802.1q."
+    },
+    {
+      "q": "When should I use the VLAN icon instead of a general network icon?",
+      "a": "Use it when the point is separation or tagging on a shared link, for example on a switch port setting or a trunk row, rather than a simple connection between two devices."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "firewall",
+  "sourceHash": "e17965dab3d0be46",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Firewall icon for network traffic rules",
+  "description": "The firewall icon marks the point where traffic is allowed or blocked. It appears beside access rules in a network policy screen.",
+  "overview": "A firewall is the boundary that decides which traffic may enter or leave a network, so the icon marks where those decisions are configured or reported. In a product it shows up next to rule lists, connection status and anything that reports a blocked request. If your users search for ingress, egress or an ACL, this is the symbol that names that layer.",
+  "useCases": [
+    "The rule list in a network security settings page, beside each allow or block entry",
+    "A connection status panel showing that a request was stopped at the perimeter",
+    "The empty state of an access control list before any rules are added"
+  ],
+  "faqs": [
+    {
+      "q": "What does the firewall icon mean in a network settings screen?",
+      "a": "It marks the layer that decides which traffic is allowed through. You will see it beside rules for ingress and egress, and beside any status that reports traffic being blocked."
+    },
+    {
+      "q": "When should I use the firewall icon instead of a general security icon?",
+      "a": "Use it when the subject is traffic filtering at a boundary: allow and block rules, an ACL, or a request stopped at the perimeter. A general security icon suits broader topics like accounts or permissions."
+    }
+  ]
+}

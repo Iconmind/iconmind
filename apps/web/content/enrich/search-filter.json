@@ -1,0 +1,24 @@
+{
+  "slug": "search-filter",
+  "sourceHash": "0774a27c5524d8f7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Search filter icon for narrowing down results",
+  "description": "The search filter icon represents narrowing a set of results down to what matters, and it appears beside search bars and result lists.",
+  "overview": "Search filter stands for the step after typing a query, when someone trims a broad set of matches down to the ones that matter. In a product it shows up beside search fields, in toolbars above result lists, and on the controls that let people add or remove facets such as category, status or date. The phrase faceted search describes the same idea when several filters apply at once.",
+  "useCases": [
+    "The filter button beside the search bar on a results page",
+    "A faceted search panel on a product listing screen",
+    "The active filters row above a filtered list of records"
+  ],
+  "faqs": [
+    {
+      "q": "What does the search filter icon mean?",
+      "a": "It shows a magnifying glass beside a funnel, meaning the results of a search are being filtered. It marks the control that narrows a set of matches down to a chosen subset."
+    },
+    {
+      "q": "When should I use it instead of a plain filter icon?",
+      "a": "Use it where filtering applies to search results, such as a results page or a faceted search panel. A plain filter icon suits lists that are not tied to a query."
+    }
+  ]
+}

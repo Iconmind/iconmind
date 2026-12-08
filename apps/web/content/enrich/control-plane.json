@@ -1,0 +1,24 @@
+{
+  "slug": "control-plane",
+  "sourceHash": "ddfc501aaa6f14b9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Control plane icon for master node diagrams",
+  "description": "The control plane icon marks the layer that decides where every pod goes, shown in cluster diagrams and admin views.",
+  "overview": "For anyone building or documenting a cluster, the control plane is the layer that decides where every pod goes. It shows up in architecture diagrams, node inventories and admin views where the API server and controller manager are listed. Teams also label it on topology maps so the difference between the master node and the workers stays visible.",
+  "useCases": [
+    "The architecture diagram in cluster documentation, labelling the layer above the node line",
+    "A node inventory table that separates the master node from the worker rows",
+    "The admin view listing API server and controller manager health"
+  ],
+  "faqs": [
+    {
+      "q": "What does the control plane icon represent in a cluster diagram?",
+      "a": "It marks the layer that decides where every pod goes, drawn as one hub on a wire above the node line so it reads as separate from the nodes it schedules onto."
+    },
+    {
+      "q": "When should I use the control plane icon instead of a node icon?",
+      "a": "Use it when the label refers to the deciding layer, such as the API server or controller manager, and keep node icons for the machines that run the pods."
+    }
+  ]
+}

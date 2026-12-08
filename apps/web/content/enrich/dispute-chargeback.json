@@ -1,0 +1,24 @@
+{
+  "slug": "dispute-chargeback",
+  "sourceHash": "9b19aa87bed2a294",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chargeback icon for disputed card charges",
+  "description": "A chargeback icon signals a disputed charge being pulled back by the bank. Place it beside payment status and dispute entries.",
+  "overview": "A chargeback is what happens when a cardholder disputes a payment and the bank pulls the money back from the merchant. For product teams, the concept shows up in payment records, order timelines and merchant dashboards, where a reversal needs to be visible next to the original charge. The icon gives that state a clear marker so support and finance staff can spot a disputed charge at a glance.",
+  "useCases": [
+    "The payment status column of a merchant dashboard showing a reversed card charge",
+    "An order timeline entry where a card dispute has been opened",
+    "A finance report row flagging a chargeback that is still being reviewed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a chargeback icon mean?",
+      "a": "It represents a card payment that the bank reverses after a dispute, often labelled a payment reversal or disputed charge. The card with an exclamation under the band shows money being pulled back from the merchant."
+    },
+    {
+      "q": "Where should a chargeback icon appear in a payment interface?",
+      "a": "Put it beside the payment or order it affects, such as in a status column, a transaction timeline or a dispute record, so the reversal is visible next to the original charge."
+    }
+  ]
+}

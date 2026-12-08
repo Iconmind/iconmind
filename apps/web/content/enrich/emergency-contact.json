@@ -1,0 +1,24 @@
+{
+  "slug": "emergency-contact",
+  "sourceHash": "a739cdc850ad75f9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Emergency contact icon for next-of-kin details",
+  "description": "The emergency contact icon marks the person to call first, used beside a saved next-of-kin record in a patient or employee profile.",
+  "overview": "An emergency contact is the person to call first when something goes wrong, so the details need to be easy to find and easy to fill in. In a product, the icon labels the field or record that holds that person's name and number, and it can also mark the action that reaches them. Teams building health and care tools use it wherever a next-of-kin entry has to stand out from ordinary contact details.",
+  "useCases": [
+    "The next-of-kin section of a patient intake form in a clinic app",
+    "A saved contact card on an employee profile in a workplace safety tool",
+    "The call action shown on a care record when staff need to reach the first contact"
+  ],
+  "faqs": [
+    {
+      "q": "What does the emergency contact icon mean?",
+      "a": "It stands for the person to call first, the next of kin or first contact whose details are kept on file. It labels the field or record that holds that person's name and number."
+    },
+    {
+      "q": "Where should the emergency contact icon appear in an interface?",
+      "a": "Put it beside the next-of-kin field on intake forms and profiles, and on the action that calls that person. It helps staff find who to call without reading through other contact details."
+    }
+  ]
+}

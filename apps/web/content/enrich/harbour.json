@@ -1,0 +1,24 @@
+{
+  "slug": "harbour",
+  "sourceHash": "09220ca689573842",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Harbour icon for marina and anchor labels",
+  "description": "The Harbour icon stands for a marina or anchor point, and it marks berth and dock entries in a travel or transit interface.",
+  "overview": "Harbour covers the places boats tie up: a marina, a berth, an anchorage. In a travel or transit product it labels those spots on a map, in a list of stops, or on a route that ends at the water. The anchor drawing makes the meaning clear at 24px, so a dock entry reads as a dock entry without a caption.",
+  "useCases": [
+    "Map pins for marina and anchorage locations on a coastal transit map",
+    "The berth details panel in a ferry or boat trip booking flow",
+    "A saved places list entry for a harbour the user returns to"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Harbour icon mean?",
+      "a": "It shows an anchor and stands for a harbour, marina or anchorage, so it labels places where boats dock or tie up."
+    },
+    {
+      "q": "When should I use the Harbour icon instead of a general location pin?",
+      "a": "Use it when the place is specifically a marina or anchor point, such as a berth on a ferry route, so the marker says more than a plain pin."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "speech-align",
+  "sourceHash": "793d5e65e94364c8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Speech alignment icon for transcript timing",
+  "description": "Speech alignment icon for matching a transcript to its audio, used in caption editors and transcription tools.",
+  "overview": "Speech alignment covers matching a written transcript to the exact moments each word is spoken in the audio. Teams building transcription, captioning or voice tools use it to label the step that produces word-level timing. It also appears as a status or action wherever a transcript is synced to its recording.",
+  "useCases": [
+    "The align transcript action in a transcription editor after an audio file is uploaded",
+    "A word timing panel in a captioning tool showing each word against the waveform",
+    "The processing state shown while forced alignment runs on a finished transcript"
+  ],
+  "faqs": [
+    {
+      "q": "What does speech alignment mean?",
+      "a": "It means matching each word of a transcript to the moment it is spoken in the audio, so the text and the recording line up word by word."
+    },
+    {
+      "q": "When would I use a speech alignment icon?",
+      "a": "Use it to label the action or status that syncs a transcript to its audio, such as an align transcript button or a processing step in a captioning tool."
+    }
+  ]
+}

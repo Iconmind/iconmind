@@ -1,0 +1,24 @@
+{
+  "slug": "stock-in",
+  "sourceHash": "54c90719563b7e44",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "In stock icon for available inventory",
+  "description": "Product pages and inventory lists use the in stock icon, a box with an arrow dropping in, to show there is some to sell.",
+  "overview": "For a store or inventory tool, in stock tells a buyer or an operator that a product can be sold right now. The icon carries that state at a glance, so it belongs wherever availability is decided: product pages, warehouse counts and order screens. Shoppers also search for it as available, and the same meaning applies when an item is ready to ship.",
+  "useCases": [
+    "The availability badge beside the price on a product detail page",
+    "A stock column in the warehouse inventory table",
+    "The status shown on an order line once picking is confirmed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the in stock icon mean?",
+      "a": "It shows a product box with an arrow dropping into it, meaning there is some of the item to sell. Use it wherever availability needs to read at a glance."
+    },
+    {
+      "q": "When should I show the in stock icon instead of a text label?",
+      "a": "Use it in tight spaces such as product cards, table rows and status chips, where a short visual state is faster to scan than a sentence."
+    }
+  ]
+}

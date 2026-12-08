@@ -1,0 +1,24 @@
+{
+  "slug": "shield-ellipsis",
+  "sourceHash": "7a070113bdc5aa41",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shield ellipsis icon for pending protection",
+  "description": "The shield ellipsis icon stands for protection that is still being confirmed, shown where a scan or policy check has not finished yet.",
+  "overview": "A shield ellipsis tells people that protection is under way but not yet confirmed. In a product it appears wherever a scan, policy evaluation or verification step has started and the result is still pending, so the state reads as active rather than failed or complete. Use it to set expectations while a check runs, then swap it for a resolved state once the result arrives.",
+  "useCases": [
+    "The status badge on a device row while its security scan is still running",
+    "A policy check panel that lists rules awaiting evaluation",
+    "The pending state beside an account whose protection setup is not confirmed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a shield with three dots mean?",
+      "a": "It shows protection in progress: a security check is running or a policy result has not come back yet. The three dots stand in for the wait, so the shield reads as pending rather than passed or failed."
+    },
+    {
+      "q": "When should I use this instead of a plain shield?",
+      "a": "Use the ellipsis version while a scan, verification or policy evaluation is still under way. Switch to a plain shield or another resolved state once the check finishes and the result is known."
+    }
+  ]
+}

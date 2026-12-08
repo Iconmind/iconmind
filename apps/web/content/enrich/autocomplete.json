@@ -1,0 +1,24 @@
+{
+  "slug": "autocomplete",
+  "sourceHash": "82ffafbd6dc4a9d1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Autocomplete icon for code hints",
+  "description": "Editors and search boxes use the Autocomplete icon to mark the suggestion of what it thinks you meant to type.",
+  "overview": "Autocomplete covers the moment a tool offers the word or line it thinks you meant to type, before you finish typing it. In a product it shows up beside suggestion lists, inline hints and the settings that switch them on or off. Developers also search for it as intellisense when they want the same idea for code.",
+  "useCases": [
+    "The inline hint that appears while typing in a code editor",
+    "A search box showing suggested queries below the field",
+    "The settings toggle that turns suggestion hints on or off"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Autocomplete icon represent?",
+      "a": "It represents the suggestion of what it thinks you meant to type, the hint that appears before you finish a word or line. Editors and search fields use it to mark that behaviour."
+    },
+    {
+      "q": "Where does an autocomplete hint appear in an editor?",
+      "a": "It appears as you type, offering the word or line the tool expects next. The icon marks that suggestion, whether it shows inline or in a list below the field."
+    }
+  ]
+}

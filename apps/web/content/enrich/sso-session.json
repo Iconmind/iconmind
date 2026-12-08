@@ -1,0 +1,24 @@
+{
+  "slug": "sso-session",
+  "sourceHash": "1abc89467a4993fa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SSO session icon for one login across apps",
+  "description": "An SSO session icon stands for one sign-in that opens several apps, shown in account menus and session status rows.",
+  "overview": "An SSO session is the signed-in state a person gets after one authentication and then carries into connected applications. For anyone building a product, it is the thing to show when a user needs to know which apps their current login already covers and when that access ends. It appears in account settings, admin consoles and session lists, often next to a sign-out or revoke control.",
+  "useCases": [
+    "The active sessions list in an account security settings page",
+    "An admin console row showing which apps a user's single sign-on session covers",
+    "A sign-out prompt that ends the shared session across connected apps"
+  ],
+  "faqs": [
+    {
+      "q": "What does an SSO session icon mean?",
+      "a": "It represents a single sign-on session: one sign-in that opens several apps, so the user stays authenticated across the connected applications tied to that login."
+    },
+    {
+      "q": "Where should a single sign-on session icon appear in an interface?",
+      "a": "Place it where the login state is shown, such as an account menu, a session list or an admin view of which apps a user can reach without signing in again."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "blue-team-agent",
+  "sourceHash": "51991a537e27c212",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Blue team agent icon for a defending guard",
+  "description": "The blue team agent icon marks the defending role paid to keep a system standing, used in agent lists and security dashboards.",
+  "overview": "A blue team agent is the defending side of a security setup: a role paid to keep the system standing rather than to break it. In a product it appears wherever agents are listed or assigned, so people can tell a guard apart from an attacker at a glance. Teams building agent tooling use it to mark defensive roles and the screens that track them.",
+  "useCases": [
+    "The agent roster on a security operations dashboard, marking each defending role",
+    "A role picker when assigning a guard to a monitored system",
+    "The status row for an active defender agent during an incident review"
+  ],
+  "faqs": [
+    {
+      "q": "What does a blue team agent mean?",
+      "a": "It is the defending role in a security setup, an agent paid to keep the system standing. The icon marks that guard role wherever agents are listed or assigned."
+    },
+    {
+      "q": "When should I use the blue team agent icon instead of a shield?",
+      "a": "Use it when the thing being labelled is an agent, a role that defends the system. A shield on its own reads as general protection, not as a named defending agent."
+    }
+  ]
+}

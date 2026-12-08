@@ -1,0 +1,24 @@
+{
+  "slug": "cordon",
+  "sourceHash": "688f565231dc911e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cordon icon for marking a node unschedulable",
+  "description": "Cordon icon: a node that keeps its current workloads but takes nothing new. Used in cluster node lists and drain steps.",
+  "overview": "Cordon describes a node that stays up and keeps running what it already has, while scheduling stops placing new work on it. Teams reach for it before maintenance or a drain, so existing pods finish undisturbed and nothing fresh lands on the machine. In a cluster dashboard it shows up as a node state, a toggle on the node row and a marker beside nodes that are unschedulable.",
+  "useCases": [
+    "The node status column in a cluster dashboard, showing which nodes are unschedulable",
+    "A cordon toggle on the node detail panel, set before a drain begins",
+    "The confirmation step that holds a node back from receiving new pods during maintenance"
+  ],
+  "faqs": [
+    {
+      "q": "What does cordoning a node actually do?",
+      "a": "The node keeps running what it has but takes nothing new. Existing workloads stay in place, and the scheduler stops placing new pods on that node."
+    },
+    {
+      "q": "How is a cordoned node different from a drained one?",
+      "a": "Cordon only blocks new work from arriving. Draining goes further and moves the existing workloads off the node, so cordon is often the state set just before a drain."
+    }
+  ]
+}

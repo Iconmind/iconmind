@@ -1,0 +1,24 @@
+{
+  "slug": "affected-projects",
+  "sourceHash": "5bdbfb620da17469",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Affected projects icon for changed packages",
+  "description": "The affected projects icon marks the list of packages a change touches, shown in a CI run summary and in monorepo build output.",
+  "overview": "When a change lands in a repository, only some of its projects need rebuilding. Affected projects is the computed set of those projects, the answer to only build what changed, and it drives which jobs a pipeline runs. It shows up in CI run summaries, in monorepo build output and in dependency graph views that highlight the nodes a change reaches.",
+  "useCases": [
+    "The changed packages list at the top of a CI run summary",
+    "A dependency graph view that highlights the nodes a change reaches",
+    "The build scope selector before a monorepo pipeline starts"
+  ],
+  "faqs": [
+    {
+      "q": "What does affected projects mean in a monorepo?",
+      "a": "It means the subset of projects that a change actually touches, worked out from the dependency graph, so a pipeline can build and test those instead of the whole repository."
+    },
+    {
+      "q": "Where does an affected projects icon appear in CI?",
+      "a": "It labels the list of changed packages in a run summary, marks the highlighted nodes in a dependency graph view, and sits on the control that sets build scope before a pipeline starts."
+    }
+  ]
+}

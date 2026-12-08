@@ -1,0 +1,24 @@
+{
+  "slug": "key-share",
+  "sourceHash": "4993f7ccb43052a6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key share icon for credential handoff",
+  "description": "A key share icon marks the action that sends a credential to another person, as on a sharing dialog or a handoff step.",
+  "overview": "Key share covers the moment a credential leaves one person's hands and goes to another: an API key, an access token or a password passed to a teammate or a client. In a product it appears wherever access changes hands, such as a sharing dialog, a handoff step or a list of people who have been sent a key.",
+  "useCases": [
+    "The send action in a dialog that passes an API key to a teammate",
+    "A handoff step in an onboarding flow where an admin gives a new user a credential",
+    "The row action that sends an access token to a named recipient in a key list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Key share icon mean?",
+      "a": "It shows an upright key with an arrow in its bow, and it stands for sharing a credential with someone else, such as sending a key or access token to another person."
+    },
+    {
+      "q": "When should I use the Key share icon instead of a plain key icon?",
+      "a": "Use it for the action that sends a credential to another person, such as a share or send control, and keep a plain key icon for settings that only manage the key itself."
+    }
+  ]
+}

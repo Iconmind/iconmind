@@ -1,0 +1,24 @@
+{
+  "slug": "hnsw",
+  "sourceHash": "313b86746cfdb395",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "HNSW icon for vector graph index layers",
+  "description": "Search tuning screens use the HNSW icon to mark the layered graph index that speeds up nearest neighbour lookups.",
+  "overview": "HNSW describes a layered graph index that lets a search find nearest neighbours quickly instead of scanning every vector. For anyone building a retrieval product, it is the structure behind fast similarity lookups, and it shows up wherever index type, graph layers or search speed are configured. Developers also meet it as an ann index choice when they set up a vector collection.",
+  "useCases": [
+    "The index type selector in a vector collection setup screen",
+    "A search settings panel where the graph index is chosen for fast lookups",
+    "The retrieval tuning page of a RAG pipeline, next to the nearest neighbour step"
+  ],
+  "faqs": [
+    {
+      "q": "What does HNSW mean in a vector search index?",
+      "a": "It is a layered graph index built so a search can reach nearest neighbours quickly, rather than comparing a query against every stored vector."
+    },
+    {
+      "q": "Where does the HNSW icon appear in a search product?",
+      "a": "It marks the index type or graph index option in collection setup, search settings and retrieval tuning screens, wherever the nearest neighbour structure is chosen."
+    }
+  ]
+}

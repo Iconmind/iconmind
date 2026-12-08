@@ -1,0 +1,24 @@
+{
+  "slug": "vector-memory",
+  "sourceHash": "d052a83c8d2cf7c7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vector memory icon for semantic recall",
+  "description": "Vector memory icon: an arrow over a tray, standing for memories kept as vectors and retrieved by nearness in an AI context panel.",
+  "overview": "Vector memory covers the part of an AI product where past context is kept as embeddings and looked up by nearness rather than exact match. It shows up wherever a team inspects or configures that store: retrieval settings, context panels and debugging views for semantic recall.",
+  "useCases": [
+    "The retrieval settings panel where an assistant's embedding store is configured",
+    "A context inspector showing which stored memories a prompt pulled in",
+    "The empty state of a semantic recall list before any embeddings are saved"
+  ],
+  "faqs": [
+    {
+      "q": "What does the vector memory icon represent?",
+      "a": "It stands for memories stored as vectors and found by nearness, the retrieval step behind semantic recall in an AI or LLM context."
+    },
+    {
+      "q": "Where does a vector memory icon belong in an interface?",
+      "a": "Anywhere a team works with an embedding store: retrieval settings, a context panel, or a view that lists which stored memories a query matched."
+    }
+  ]
+}

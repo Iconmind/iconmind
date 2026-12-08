@@ -1,0 +1,24 @@
+{
+  "slug": "playground",
+  "sourceHash": "3e64430fe247b743",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Playground icon for trying a model by hand",
+  "description": "The playground icon stands for trying a model by hand, the screen where a prompt is typed and the reply read before any code.",
+  "overview": "A playground is the place where someone building a product tries a model by hand before committing to an integration. It usually sits beside the API keys and model settings, so a developer can type a prompt, read the reply and adjust the wording without writing code. The model playground also gives designers and product leads a shared screen for testing an idea.",
+  "useCases": [
+    "The prompt playground tab in a model dashboard, where a developer types a test input",
+    "An empty state on the experiments screen, prompting the first trial run of a model",
+    "The sandbox link in a model settings panel, opened before an API key is created"
+  ],
+  "faqs": [
+    {
+      "q": "What does the playground icon mean in a model dashboard?",
+      "a": "It marks the screen where you try a model by hand: you type a prompt, read the reply and adjust the wording before the call is written into code."
+    },
+    {
+      "q": "Where does a prompt playground sit in an AI product?",
+      "a": "Usually next to model settings and API keys, as a separate tab or sandbox where a prompt is tested before it is used in a build."
+    }
+  ]
+}

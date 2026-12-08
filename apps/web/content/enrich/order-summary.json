@@ -1,0 +1,24 @@
+{
+  "slug": "order-summary",
+  "sourceHash": "fdf5713773a6266d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Order summary icon for order details review",
+  "description": "The order summary icon stands for a receipt listing every item in a purchase, used on the review step before payment.",
+  "overview": "An order summary gathers the items a customer has chosen into one list so they can check the basket before paying. In a checkout flow it usually sits at the top of the review step or beside the payment form, giving people a place to confirm quantities and spot anything missing. Developers also use it as a label for order details in account and confirmation screens.",
+  "useCases": [
+    "The review step of a checkout flow, above the payment button",
+    "An order details panel in a customer account page",
+    "The confirmation screen shown after an order is placed"
+  ],
+  "faqs": [
+    {
+      "q": "What does an order summary icon mean?",
+      "a": "It marks a receipt style list of the items in an order, so people can review what they are buying before they pay or check what they bought afterwards."
+    },
+    {
+      "q": "Where should the order summary icon go in a checkout?",
+      "a": "Place it next to the heading of the review step or the collapsible items panel, so the list of items ordered is easy to find before the customer confirms payment."
+    }
+  ]
+}

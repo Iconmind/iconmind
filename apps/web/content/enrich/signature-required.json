@@ -1,0 +1,24 @@
+{
+  "slug": "signature-required",
+  "sourceHash": "e554a0ba835d675d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Signature required icon for proof of delivery",
+  "description": "Signature required icon marks a parcel that needs a signature on handover, shown on delivery tracking pages and checkout steps.",
+  "overview": "Some parcels cannot simply be left at the door: the carrier needs a signature on handover as proof of delivery. Products that sell or track shipments use this symbol to warn buyers before checkout and to show the requirement on tracking pages, so nobody is surprised when a courier asks for a signature.",
+  "useCases": [
+    "The shipping options list at checkout, next to a signed for delivery method",
+    "The tracking page for a parcel that is out for delivery",
+    "A carrier's proof of delivery record after handover"
+  ],
+  "faqs": [
+    {
+      "q": "What does the signature required icon mean?",
+      "a": "It marks a parcel that has to be signed for when it is handed over, rather than left unattended. The signature acts as proof of delivery."
+    },
+    {
+      "q": "Where should a signature required icon appear in a delivery flow?",
+      "a": "Use it wherever the requirement matters to the buyer or carrier: the shipping choice at checkout, the tracking page for the parcel, and the proof of delivery record."
+    }
+  ]
+}

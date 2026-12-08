@@ -1,0 +1,24 @@
+{
+  "slug": "git-commit-vertical",
+  "sourceHash": "96a69d2be2309582",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Git commit vertical icon for commit nodes",
+  "description": "The Git commit vertical icon marks a single change on a vertical history line, used in log and graph views.",
+  "overview": "For anyone building version-control tooling, a commit is one recorded change in the history, and this icon gives that single change a mark you can place on a line. It fits log views, history panels and graph layouts where commits are drawn top to bottom, and it reads as a commit node even when the surrounding list is dense.",
+  "useCases": [
+    "The commit list in a repository history panel, one row per change",
+    "A node on the vertical graph in a branch and merge view",
+    "The selected state of a single commit in a log timeline"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Git commit vertical icon represent?",
+      "a": "It represents one commit, a single change in the history, drawn as a node on a vertical line that runs top to bottom."
+    },
+    {
+      "q": "Where does a vertical commit icon belong in an interface?",
+      "a": "In history and log views where commits are listed or graphed vertically, such as a repository history panel or a branch graph."
+    }
+  ]
+}

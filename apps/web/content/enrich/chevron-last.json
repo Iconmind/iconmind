@@ -1,0 +1,24 @@
+{
+  "slug": "chevron-last",
+  "sourceHash": "1921a45e2e550a72",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chevron last icon for the end of a list",
+  "description": "The chevron last icon marks the final item in a run, used on pagination controls and list toolbars to jump to the end.",
+  "overview": "Chevron last gives people a way to leave a sequence at its final entry, so a table, carousel or pager needs a control that reads as the end of the run. It appears beside first, previous and next controls in pagination rows, and at the edge of carousels and step-through panels. Search results and log viewers also use it when a user wants the last item rather than the next one.",
+  "useCases": [
+    "The pagination row under a search results table, as the control that jumps to the final page",
+    "A carousel control that moves the viewer to the last slide in the set",
+    "The toolbar of a log viewer, next to the control that scrolls to the newest entry"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chevron last icon mean?",
+      "a": "It stands for the very last item in a run: the end of a list, the final page or the last slide. The chevron points right at a line to show the sequence stops there."
+    },
+    {
+      "q": "When should I use chevron last instead of a next arrow?",
+      "a": "Use it when the action jumps to the final item, as in go to last page or end of list. A plain next arrow moves one step at a time, so the two controls sit together in a pager."
+    }
+  ]
+}

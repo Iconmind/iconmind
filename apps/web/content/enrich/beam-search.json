@@ -1,0 +1,24 @@
+{
+  "slug": "beam-search",
+  "sourceHash": "a066d9f763619afd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Beam search icon for keeping candidates alive",
+  "description": "Beam search icon for decoding screens where several candidate sequences stay alive and the best path is chosen at the end.",
+  "overview": "Beam search keeps several candidate sequences alive at each step instead of committing to one, then picks the best path at the end. For anyone building inference tooling, the icon marks where that behaviour is configured or reported, such as a beam width setting or an n-best results list.",
+  "useCases": [
+    "The beam width field in a text generation settings panel",
+    "An n-best results list showing the candidate sequences kept for a prompt",
+    "The decoding strategy selector on a model playground page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the beam search icon represent?",
+      "a": "It stands for keeping several candidate sequences alive during decoding and choosing the best path at the end, the behaviour the beam width setting controls."
+    },
+    {
+      "q": "Where should the beam search icon appear in an interface?",
+      "a": "Next to controls or readouts for decoding: a beam width input, an n-best candidate list, or a strategy selector that includes beam search."
+    }
+  ]
+}

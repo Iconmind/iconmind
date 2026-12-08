@@ -1,0 +1,24 @@
+{
+  "slug": "checkpoint-save",
+  "sourceHash": "8bc153ca0bdb7b0c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Checkpoint save icon for saving training state",
+  "description": "Checkpoint save icon marks the point where training state is written down before the run continues, used on save and resume controls.",
+  "overview": "A checkpoint save is the moment a training run writes its state to storage so work can continue from that point later. For anyone building model tooling, the concept covers saving weights and run state at intervals, then offering a resume point when a job stops or moves. It appears in training dashboards and job controls, next to actions that save a snapshot or restart from the last saved state.",
+  "useCases": [
+    "The save action in a training job control panel, next to the current step count",
+    "A resume prompt shown after a run stops, offering the last saved state",
+    "The checkpoint column of a run history table, marking where state was written"
+  ],
+  "faqs": [
+    {
+      "q": "What does a checkpoint save mean in model training?",
+      "a": "It means writing the training state down to storage before the run goes on, so the work can be resumed from that point instead of starting over."
+    },
+    {
+      "q": "When should a save checkpoint control appear in a training interface?",
+      "a": "Wherever a run can be paused or resumed: on the job control panel, in a resume prompt after a stop, and in the run history beside each saved state."
+    }
+  ]
+}

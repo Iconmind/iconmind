@@ -1,0 +1,24 @@
+{
+  "slug": "departure-board",
+  "sourceHash": "a0d5cefb9fe37f2c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Departure board icon for leaving times",
+  "description": "The departure board icon marks the screen where leaving times are listed, from station platforms to airport terminals.",
+  "overview": "A departure board gathers the times for everything leaving a place into rows, so a traveller can scan what goes next. In a product it appears wherever leaving times need to be listed and read at a glance, such as a station screen or a flight board. People also search for it as a flight board when the setting is an airport.",
+  "useCases": [
+    "The departures tab of a station or airport app, listing each service and its time",
+    "A live flight board on an airline or airport website showing leaving times",
+    "The empty state shown when no departures are listed for the day"
+  ],
+  "faqs": [
+    {
+      "q": "What does a departure board icon mean?",
+      "a": "It stands for the board that lists the times of everything leaving a place, so it is used wherever departures are shown as rows of times."
+    },
+    {
+      "q": "When should I use a departure board icon instead of a clock?",
+      "a": "Use it when the screen lists leaving times for several services, as a station or flight board does. A clock suits a single time, not a list of departures."
+    }
+  ]
+}

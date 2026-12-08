@@ -1,0 +1,24 @@
+{
+  "slug": "session-cookie",
+  "sourceHash": "757e41736d4648c2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Session cookie icon for browser login state",
+  "description": "A session cookie icon stands for the small token a browser sends back to show it is still you, shown in auth and privacy settings.",
+  "overview": "A session cookie is the small piece of state a browser holds and sends back so a server knows the request comes from the same signed-in person. In a product it shows up wherever teams explain or control that state: login flows, cookie consent banners, and security settings for httponly and secure cookie flags.",
+  "useCases": [
+    "The cookie consent banner shown on a first visit to a web app",
+    "A security settings row for the httponly cookie flag",
+    "The signed-in state indicator in a browser session panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does a session cookie icon represent?",
+      "a": "It represents the small token the browser stores and sends back with each request so the server can tell it is still the same signed-in user."
+    },
+    {
+      "q": "Where should a session cookie icon appear in a product?",
+      "a": "Common places are cookie consent banners, account security settings, and any panel that lists or explains the cookies a site sets."
+    }
+  ]
+}

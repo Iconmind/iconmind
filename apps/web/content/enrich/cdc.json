@@ -1,0 +1,24 @@
+{
+  "slug": "cdc",
+  "sourceHash": "71ab436696ca1d03",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "CDC icon for change data capture streams",
+  "description": "Change data capture, shown by the CDC icon, marks the point where every change is streamed out as it happens in a pipeline.",
+  "overview": "Change data capture is the pattern where every change in a source system is streamed out as it happens, so downstream systems stay current without full reloads. Teams building pipelines use it to move inserts, updates and deletes into warehouses, search indexes or other services. In a product it appears wherever a stream, replication or sync is configured and monitored.",
+  "useCases": [
+    "The source connector step when setting up a change data capture stream",
+    "A replication status panel showing changes captured and streamed",
+    "The stream changes toggle in a data pipeline settings screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does CDC mean on this icon?",
+      "a": "CDC stands for change data capture: every change in a source is streamed out as it happens, rather than being copied in bulk at intervals."
+    },
+    {
+      "q": "Where does a change data capture icon belong in an interface?",
+      "a": "It fits pipeline and replication screens: connector setup, stream status panels and settings where changes are captured and sent downstream."
+    }
+  ]
+}

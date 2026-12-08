@@ -1,0 +1,24 @@
+{
+  "slug": "sort-desc",
+  "sourceHash": "d78ba534c0429b39",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sort descending icon for Z to A list order",
+  "description": "A sort descending icon stands for ordering items from high to low or Z to A. It sits in column headers and sort menus.",
+  "overview": "Sort descending lets a user flip a list into reverse order, from the highest value down to the lowest or from Z to A. It usually appears as a clickable column header in a data table or as an option in a sort menu, often paired with its ascending counterpart. Searchers also look for it as arrow-down-wide-narrow or high to low.",
+  "useCases": [
+    "The clickable header of a data table column showing prices or counts",
+    "A sort menu option that reorders a results list from high to low",
+    "The list toolbar control that switches a name list into Z to A order"
+  ],
+  "faqs": [
+    {
+      "q": "What does the sort descending icon mean?",
+      "a": "It represents ordering a list from largest to smallest or from Z to A, the reverse of the default ascending order. It is an action icon, so it usually sits on a control that reorders the visible items."
+    },
+    {
+      "q": "When should I show it instead of sort ascending?",
+      "a": "Show it when the current or default order runs high to low or Z to A. If the list is already sorted that way, the icon can indicate the active direction, and a click typically switches to ascending."
+    }
+  ]
+}

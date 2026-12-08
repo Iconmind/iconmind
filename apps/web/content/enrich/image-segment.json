@@ -1,0 +1,24 @@
+{
+  "slug": "image-segment",
+  "sourceHash": "530275a14821f0bb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image segmentation icon for pixel labels",
+  "description": "Image segmentation icon for labelling every pixel in a photo, used in vision tools and annotation screens.",
+  "overview": "Image segmentation assigns every pixel in a photo to the object or region it belongs to, so a model can tell a road from a car or a tumour from tissue. In a product it appears wherever masks, regions or pixel labels are drawn, reviewed or exported, including annotation queues and model evaluation views.",
+  "useCases": [
+    "The mask drawing step of an image annotation tool",
+    "A pixel label review panel in a vision dataset",
+    "The segmentation output tab of a model evaluation dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the image segmentation icon represent?",
+      "a": "It represents giving every pixel in a photo to the thing it belongs to, which is the task of semantic segmentation and pixel labelling in computer vision."
+    },
+    {
+      "q": "Where does an image segmentation icon belong in an interface?",
+      "a": "It belongs wherever masks or pixel labels are created, checked or shown, such as annotation tools, dataset review panels and model output views."
+    }
+  ]
+}

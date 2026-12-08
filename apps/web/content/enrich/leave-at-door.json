@@ -1,0 +1,24 @@
+{
+  "slug": "leave-at-door",
+  "sourceHash": "fd557efa1cb87252",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Leave at door icon for safe place delivery",
+  "description": "A delivery option for parcels left on the doorstep without a signature. The Leave at door icon appears in checkout and tracking views.",
+  "overview": "Leave at door tells a courier that a parcel can be dropped on the step without a signature or a person present. In a product it appears wherever a shopper sets delivery instructions, and wherever tracking shows what the courier was told. It also fits admin views where support staff read the safe place note on an order.",
+  "useCases": [
+    "The delivery instructions step of checkout, where a shopper picks a safe place for the parcel",
+    "The tracking screen line that confirms the courier was told to leave the order at the door",
+    "An order detail panel in support tools showing the safe place note attached to a shipment"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Leave at door option mean for a delivery?",
+      "a": "It tells the courier to drop the parcel on the step without a signature, so no one needs to be in when it arrives. The check on the parcel marks the drop as agreed."
+    },
+    {
+      "q": "When should a shopper choose leave at door instead of leave with neighbour?",
+      "a": "Leave at door keeps the parcel at the address, while leave with neighbour sends it to someone nearby. Both are safe place options a shopper can set at checkout."
+    }
+  ]
+}

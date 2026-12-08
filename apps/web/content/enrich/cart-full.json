@@ -1,0 +1,24 @@
+{
+  "slug": "cart-full",
+  "sourceHash": "c70f42d9041fe19c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Full cart icon for cart contents",
+  "description": "The full cart icon stands for a cart that already holds items, shown wherever a basket count or cart contents need a quick visual cue.",
+  "overview": "A full cart tells a shopper that items are already waiting, so the state of the cart is visible before checkout. In a store interface it sits in the header next to the cart count, on the cart contents screen and in the confirmation that an item was added. People also search for it as items in cart.",
+  "useCases": [
+    "The header cart button on a store page, showing a count above zero",
+    "The empty state of the cart contents screen once items have been added",
+    "The confirmation banner shown after a shopper adds an item to the cart"
+  ],
+  "faqs": [
+    {
+      "q": "What does the full cart icon mean?",
+      "a": "It shows a cart with lines filling it, a cart with plenty in it. In a store interface it signals that the cart already holds items rather than sitting empty."
+    },
+    {
+      "q": "Where should a full cart icon appear in a store?",
+      "a": "Common places are the header cart button when the count is above zero, the cart contents screen and the confirmation shown after an item is added."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-tool-allow",
+  "sourceHash": "9ce57760857fb2da",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tool allowed icon for allowlist entries",
+  "description": "The Tool allowed icon marks a tool an agent is permitted to call, shown in permission lists and allowlist settings.",
+  "overview": "For anyone building an agent, a tool allowed state records that a given tool is on the list the agent may call. It appears in permission and allowlist settings, where each tool is listed with its current access state, and in run logs that record which tools were available. People also search for this state as an allowlist tool entry.",
+  "useCases": [
+    "The allowlist section of an agent's tool permission settings",
+    "A tool row in the configuration panel showing which calls are permitted",
+    "The access summary on an agent profile listing the tools it may call"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Tool allowed icon mean?",
+      "a": "It marks a tool that the agent is permitted to call. The plug shows the tool, and the chevron let into it signals that the call is allowed rather than blocked."
+    },
+    {
+      "q": "Where does a tool allowed state appear in an agent product?",
+      "a": "It shows up wherever tool access is set or reviewed: permission settings, allowlist screens and run logs that record which tools were available to the agent."
+    }
+  ]
+}

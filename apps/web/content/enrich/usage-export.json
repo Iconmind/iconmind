@@ -1,0 +1,24 @@
+{
+  "slug": "usage-export",
+  "sourceHash": "4b3e26647dd7e395",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Usage export icon for billing and cost reports",
+  "description": "Billing and cost screens use the usage export icon to mark the control that hands usage data over as a file.",
+  "overview": "Usage export covers the moment a team takes its billing and cost data out of a product and into a file it can keep or pass on. In a product it usually sits on a billing or cost report screen, next to the control that produces that file. People often reach for it when they need a cost and usage report for a review or an internal chargeback.",
+  "useCases": [
+    "The download button on a billing dashboard that produces a usage file",
+    "An export row in a cost and usage report table for a chosen billing period",
+    "The confirmation state shown after a usage export finishes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the usage export icon mean?",
+      "a": "It stands for usage data handed over as a file. The receipt in the drawing refers to billing, and the arrow rising out of it refers to the data leaving the product as an export."
+    },
+    {
+      "q": "Where should a usage export control sit in a billing interface?",
+      "a": "Place it on the billing or cost report screen, near the table or summary it exports, so the file matches what the person is looking at when they start the export."
+    }
+  ]
+}

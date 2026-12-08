@@ -1,0 +1,24 @@
+{
+  "slug": "dns-record",
+  "sourceHash": "30ff7e4eb50d796b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "DNS record icon for zone entries",
+  "description": "Rows in a DNS management table use the DNS record icon to mark a single zone entry, the answer a resolver returns for a queried name.",
+  "overview": "A DNS record is one line of the answer a resolver gives back: an entry in a zone that maps a name to the data a query returns. For anyone building network or hosting tools, it is the unit shown in record lists, lookup results and zone editors, so the icon needs to read as a single entry rather than the whole zone. Searches for zone record or resource record usually mean the same thing.",
+  "useCases": [
+    "A row in a DNS management table listing the records of a zone",
+    "The result panel of a resolver lookup tool showing the answer for a name",
+    "The zone editor screen where an administrator adds or edits one entry"
+  ],
+  "faqs": [
+    {
+      "q": "What does a DNS record icon represent?",
+      "a": "It represents a single DNS record: one entry in a zone, the line of the answer a resolver gives back when a name is queried."
+    },
+    {
+      "q": "When should I use the DNS record icon instead of a server icon?",
+      "a": "Use it for a single entry in a zone, such as a row in a record list or a lookup result. A server icon suits the host or resolver itself."
+    }
+  ]
+}

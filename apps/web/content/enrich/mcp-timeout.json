@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-timeout",
+  "sourceHash": "4427b3cc85b3240f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP timeout icon for expired request deadlines",
+  "description": "The MCP timeout icon marks a request that did not answer before its deadline expired, shown in client status panels and error states.",
+  "overview": "When a client calls an MCP server, it sets a deadline, and the call fails if no answer arrives in time. This icon marks that outcome: the request expired, the wait ended, and the client has to decide whether to retry or report the failure. It appears in connection status views, request logs and error notices where a developer needs to tell a timeout apart from a refusal or a bad response.",
+  "useCases": [
+    "The error row of an MCP client request log when a call passes its deadline",
+    "A connection status panel showing a server that stopped answering in time",
+    "The retry prompt after a tool call expires without a response"
+  ],
+  "faqs": [
+    {
+      "q": "What does an MCP timeout mean?",
+      "a": "It means the client set a deadline for a request to an MCP server and no answer arrived before that deadline expired, so the call ended without a result."
+    },
+    {
+      "q": "Is a timeout the same as a failed request?",
+      "a": "A timeout is one kind of failure: the request expired because the answer came too slow or not at all. A refusal or an invalid response is a different failure and needs its own state."
+    }
+  ]
+}

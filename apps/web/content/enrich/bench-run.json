@@ -1,0 +1,24 @@
+{
+  "slug": "bench-run",
+  "sourceHash": "1167266e9cf35c0c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Benchmark run icon for timed speed measurement",
+  "description": "Timed against a baseline, a benchmark run icon marks the results panel where a test suite reports how fast each run went.",
+  "overview": "A benchmark run records how fast something goes, timed and measured against a baseline, so a result means something only next to the number it is compared with. In a product it appears wherever a team tracks performance over time: test reports, build summaries and history views that show a run beside its baseline. Developers often search for it as a perf test marker when labelling those results.",
+  "useCases": [
+    "The results panel of a test suite, showing each run's time next to its baseline",
+    "A build summary row that flags a run slower than the recorded baseline",
+    "The history view where a team compares timed runs across releases"
+  ],
+  "faqs": [
+    {
+      "q": "What does a benchmark run icon mean?",
+      "a": "It stands for a timed measurement taken against a baseline: how fast something goes, recorded so the result can be compared with a reference point."
+    },
+    {
+      "q": "Where should a benchmark run icon appear in an interface?",
+      "a": "Next to any timed result that is measured against a baseline, such as a test report row, a build summary or a history chart of past runs."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "timeout-flow",
+  "sourceHash": "accec005f8728a6e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Timeout branch icon for expired steps",
+  "description": "The timeout branch icon marks the path a flow takes when a step runs past its deadline and control moves elsewhere.",
+  "overview": "In an automation or workflow editor, a timeout branch is the route a flow follows when a step runs past its deadline instead of finishing. Use it to label the connector or node that handles expired steps, so people reading the diagram can see where control goes when time runs out.",
+  "useCases": [
+    "The timeout connector on a workflow step that runs past its deadline",
+    "A branch node in an automation editor labelled as the deadline path",
+    "The expired state shown on a step that took too long to finish"
+  ],
+  "faqs": [
+    {
+      "q": "What does the timeout branch icon mean in a workflow?",
+      "a": "It marks the path a flow takes when a step runs past its deadline. The branch shows where control moves once the step expires rather than finishing normally."
+    },
+    {
+      "q": "When should I use a timeout branch instead of a normal path?",
+      "a": "Use it on the route that handles a step taking too long, such as an expired deadline that sends the flow to a fallback. A normal path covers steps that finish within their time."
+    }
+  ]
+}

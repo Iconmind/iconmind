@@ -1,0 +1,24 @@
+{
+  "slug": "mileage-claim",
+  "sourceHash": "2ac2d41c406012af",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mileage claim icon for travel expenses",
+  "description": "Log miles driven and claim them back: the mileage claim icon marks travel expense entry, receipt upload and reimbursement review.",
+  "overview": "A mileage claim is how someone records the miles driven for work and asks to be paid back for them, usually with a receipt to back it up. In a product, the concept turns up wherever travel expenses are entered, attached to a receipt or checked before reimbursement. Teams building finance and wallet tools use it to mark the mileage expense path apart from other claim types.",
+  "useCases": [
+    "The travel expense form where an employee enters miles driven for a trip",
+    "The receipt upload step attached to a mileage expense line",
+    "A reimbursement review screen listing travel claims waiting for approval"
+  ],
+  "faqs": [
+    {
+      "q": "What does a mileage claim icon mean?",
+      "a": "It represents miles driven that someone claims back as a travel expense, shown as a receipt with a pin on it. Use it wherever that kind of expense is recorded or reviewed."
+    },
+    {
+      "q": "When should I use the mileage claim icon instead of a general receipt icon?",
+      "a": "Use it when the expense is specifically about distance travelled and the claim back for those miles. A general receipt icon suits any purchase, while this one names the travel claim itself."
+    }
+  ]
+}

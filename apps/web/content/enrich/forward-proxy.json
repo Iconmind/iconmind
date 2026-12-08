@@ -1,0 +1,24 @@
+{
+  "slug": "forward-proxy",
+  "sourceHash": "a00a6bc994b6ec53",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Forward proxy icon for outbound client traffic",
+  "description": "The forward proxy icon marks outbound traffic that leaves through one shared door, as seen in client-side network settings.",
+  "overview": "A forward proxy sits between clients and the outside network, so outbound requests leave through one shared exit instead of going out directly. Product teams use the concept when they configure egress rules, route client traffic through a gateway, or explain how many clients share one outbound door.",
+  "useCases": [
+    "The egress settings panel where outbound client traffic is routed through a proxy",
+    "A network topology diagram showing many clients leaving through one outbound gateway",
+    "The client configuration screen where a forward proxy address is entered"
+  ],
+  "faqs": [
+    {
+      "q": "What does a forward proxy icon mean?",
+      "a": "It stands for client-side egress: many clients leaving through one door on the way out. Use it where outbound traffic is routed through a shared proxy or gateway."
+    },
+    {
+      "q": "When should I use the forward proxy icon instead of a general proxy icon?",
+      "a": "Use it when the point is outbound traffic from clients, such as an egress proxy or outbound gateway. A general proxy icon does not say which side of the connection is being proxied."
+    }
+  ]
+}

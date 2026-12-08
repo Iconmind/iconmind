@@ -1,0 +1,24 @@
+{
+  "slug": "trace-id",
+  "sourceHash": "5d15c82f55ea0fcd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Trace ID icon for distributed request lookup",
+  "description": "The Trace ID icon stands for the identifier that names a whole distributed trace, shown in request lookup and log correlation views.",
+  "overview": "A trace identifier names one request as it moves through several services, so a team can follow that request end to end. In a product it appears wherever a trace is looked up, linked or pasted into a support ticket, and where logs are matched back to the request they came from. Developers also search for it as traceid when they need to jump from an error to the full trace.",
+  "useCases": [
+    "The trace lookup field on an observability dashboard where an engineer pastes an id",
+    "A copy button beside the trace identifier in a span detail panel",
+    "Log correlation view that matches log lines to the trace they belong to"
+  ],
+  "faqs": [
+    {
+      "q": "What does a trace ID identify?",
+      "a": "It names one whole trace, the full path of a request as it passes through several services, so every span in that request can be found and read together."
+    },
+    {
+      "q": "Where should a trace ID appear in an interface?",
+      "a": "Show it where a trace is opened or shared: the lookup field, the span detail panel, and any log view that links log lines back to the request they came from."
+    }
+  ]
+}

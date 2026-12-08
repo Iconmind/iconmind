@@ -1,0 +1,24 @@
+{
+  "slug": "diffusion-model",
+  "sourceHash": "f88b3970e16e9ac1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Diffusion model icon for image generation",
+  "description": "The diffusion model icon represents a model that denoises random noise into a picture. It labels model choices in generation tools.",
+  "overview": "A diffusion model generates images by starting from noise and removing it step by step until a picture forms. For anyone building an AI product, the concept covers model choice, generation settings and the pipeline behind each output. It shows up in model selectors, generation panels and settings screens where a user picks how an image is produced. People often search for it as stable diffusion when they look for this kind of model.",
+  "useCases": [
+    "The model dropdown in an image generation tool, listing diffusion options",
+    "A generation settings panel where the denoising steps are adjusted",
+    "The pipeline diagram on a model documentation page"
+  ],
+  "faqs": [
+    {
+      "q": "What does a diffusion model icon represent?",
+      "a": "It represents a generative model that begins with scattered noise and denoises it step by step until an image appears. The icon is used wherever that kind of model is chosen or configured."
+    },
+    {
+      "q": "Where should a diffusion model icon appear in an interface?",
+      "a": "It fits model selectors, generation settings panels and documentation of the image pipeline, marking the point where a user chooses or tunes the model that produces an image."
+    }
+  ]
+}

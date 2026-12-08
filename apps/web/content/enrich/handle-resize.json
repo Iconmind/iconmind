@@ -1,0 +1,24 @@
+{
+  "slug": "handle-resize",
+  "sourceHash": "394af585c459650f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Resize handle icon for draggable panel corners",
+  "description": "The resize handle icon marks a draggable corner on a panel. It signals that a window or sidebar can be stretched to a new size.",
+  "overview": "A resize handle tells someone building an interface where a panel can be grabbed and pulled to a new size. It shows up on floating windows, sidebars and preview panes that users are free to stretch. People often search for it as a drag corner, since the handle sits at the edge and follows the pointer.",
+  "useCases": [
+    "The bottom right corner of a floating properties panel in a design editor",
+    "A draggable divider between the file tree and the code editor",
+    "The corner of a resizable preview window in a dashboard builder"
+  ],
+  "faqs": [
+    {
+      "q": "What does a resize handle icon mean?",
+      "a": "It marks a corner that can be pulled so the box around it follows to a new size. The icon tells users the panel, window or frame is adjustable by dragging."
+    },
+    {
+      "q": "Where should a resize handle icon be placed?",
+      "a": "Put it at the corner or edge users drag, such as the bottom right of a floating panel or the divider between two panes, so the grab point matches the icon."
+    }
+  ]
+}

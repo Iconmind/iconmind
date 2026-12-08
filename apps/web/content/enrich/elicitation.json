@@ -1,0 +1,24 @@
+{
+  "slug": "elicitation",
+  "sourceHash": "22b353b9e7275b57",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Elicitation icon for a mid-flow input request",
+  "description": "The server pauses mid-flow to ask for input, and the elicitation icon marks that request in the interface.",
+  "overview": "Elicitation covers the moment a running session pauses so the server can ask the user for input, and the interface has to show that request clearly. You will see it wherever a mid-session prompt appears, from a form request raised during a tool call to a question the person has to answer before work continues.",
+  "useCases": [
+    "The prompt shown when a server pauses mid-flow to ask the user for input",
+    "A mid-session form request raised during a running tool call",
+    "The pending question state in a chat panel waiting on the user's answer"
+  ],
+  "faqs": [
+    {
+      "q": "What does the elicitation icon mean in an MCP interface?",
+      "a": "It marks the point where the server stops mid-flow to ask the user for input, so the person knows a response is needed before the session continues."
+    },
+    {
+      "q": "When should I show an elicitation prompt?",
+      "a": "Show it when a running session pauses for a server question, such as a form request or a mid-session ask, and keep it visible until the user answers."
+    }
+  ]
+}

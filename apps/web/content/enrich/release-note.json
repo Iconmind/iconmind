@@ -1,0 +1,24 @@
+{
+  "slug": "release-note",
+  "sourceHash": "1fece8cd475a4e95",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Release note icon for changelog entries",
+  "description": "A release note icon marks the entry that records what changed in a version, used on changelog pages and what's new panels.",
+  "overview": "A release note records what changed in a version and who it affects, so people using the product can see the difference without digging through commits. In an interface it usually marks a changelog entry, a what's new panel or a link to the full history. Teams also search for it as changes in this version when they want the entry that summarises a single update.",
+  "useCases": [
+    "The changelog entry that lists what changed in the latest version",
+    "A what's new panel shown after a product update",
+    "The link to the full release history on a version page"
+  ],
+  "faqs": [
+    {
+      "q": "What does a release note icon represent?",
+      "a": "It represents a written record of what changed in a version, aimed at the people who use the product rather than the people who build it."
+    },
+    {
+      "q": "When should a release note icon appear in an interface?",
+      "a": "Use it wherever a reader can open or link to the changes in a version: a changelog entry, a what's new panel, or a version page that lists past updates."
+    }
+  ]
+}

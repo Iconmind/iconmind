@@ -1,0 +1,24 @@
+{
+  "slug": "rollup-metric",
+  "sourceHash": "0e6d27864e1bc3c5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rollup icon for aggregated metrics and totals",
+  "description": "Rollup icon marks where detailed values are combined into one total, as on summary rows and aggregation controls.",
+  "overview": "A rollup takes many fine-grained values and combines them into one coarser figure, so a reader sees a total rather than every point. In a product it appears wherever detail is summarised: table footers, time range pickers and report headers. Developers often search for it as a coarse aggregate, meaning the same idea of many points reduced to one.",
+  "useCases": [
+    "The totals row at the bottom of a metrics table that sums each column",
+    "A time range control that switches a chart from daily points to monthly totals",
+    "Report headers showing a summarised figure for the selected period"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rollup mean in a metrics interface?",
+      "a": "It means several detailed values are combined into one coarser figure, such as daily counts summed into a monthly total, so the reader sees the aggregate rather than each point."
+    },
+    {
+      "q": "When should I use the Rollup icon instead of a plain chart icon?",
+      "a": "Use it where the action or label combines detail into a total, such as a summary row or an aggregation control. A chart icon suits the display of data, not the step that reduces it."
+    }
+  ]
+}

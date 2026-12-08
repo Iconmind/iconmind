@@ -1,0 +1,24 @@
+{
+  "slug": "date-range",
+  "sourceHash": "331fc5c6444d1047",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Date range icon for period filters",
+  "description": "A date range icon marks the span between two dates, used on filter bars and report headers where a start and end date are chosen.",
+  "overview": "A date range is the span between a start date and an end date, and it is how most products let people ask for a slice of time rather than a single day. The icon shows up wherever that span is chosen or displayed: filter bars, report headers, booking forms and analytics dashboards. Searches for calendar-range and between dates usually point to the same control.",
+  "useCases": [
+    "The date filter at the top of an analytics dashboard",
+    "The start and end fields of a booking or reservation form",
+    "A report header stating the period the figures cover"
+  ],
+  "faqs": [
+    {
+      "q": "What does the date range icon mean?",
+      "a": "It represents a period from one day to another, the span between two dates rather than a single date. Tags for it include period, between and span."
+    },
+    {
+      "q": "Where should a date range icon be used instead of a calendar icon?",
+      "a": "Use it when the control or label covers two dates, such as a report period or a from and to filter. A single calendar icon suits picking one day."
+    }
+  ]
+}

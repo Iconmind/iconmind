@@ -1,0 +1,24 @@
+{
+  "slug": "dependency-arrow",
+  "sourceHash": "b4388828a50f51e4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dependency arrow icon for task and gantt links",
+  "description": "Use the Dependency arrow icon to show a task dependency on a timeline, where one bar waits on the next before it can begin.",
+  "overview": "A dependency arrow marks the link between two items on a timeline, where one task cannot start until another finishes. For anyone building scheduling or project tools, it is the visual cue that a plan has an order and that moving one bar affects the rest. It shows up on gantt charts, task detail panels and any view that lists what a task is blocked by.",
+  "useCases": [
+    "The connector drawn between two bars on a gantt chart",
+    "A blocked by field in a task detail panel",
+    "The dependency column of a project timeline list"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dependency arrow mean on a timeline?",
+      "a": "It shows that one task depends on another: the elbow connector runs from one task bar to the next, so the later item waits on the earlier one before it can proceed."
+    },
+    {
+      "q": "When should I use a dependency arrow instead of a plain link icon?",
+      "a": "Use the dependency arrow when the relationship is about order on a timeline, such as a gantt link or a blocked by state. A plain link icon suits general references between items, not scheduling order."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "typing-indicator",
+  "sourceHash": "d8567d44d93e7e23",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Typing indicator icon for chat reply status",
+  "description": "A typing indicator icon marks the moment a chat reply is being written, shown in message threads and live chat windows.",
+  "overview": "A typing indicator tells people in a conversation that another person is writing a reply, so the wait feels accounted for. In a product it appears in message threads, direct messages and support chat, usually at the end of the conversation where the next message will land. It is also searched as is typing, the phrase many chat interfaces show next to the dots.",
+  "useCases": [
+    "The bottom of a direct message thread while the other person writes",
+    "A support chat window where an agent is composing a response",
+    "The last line of a group conversation before a new message arrives"
+  ],
+  "faqs": [
+    {
+      "q": "What does the typing indicator icon mean in a chat?",
+      "a": "It shows that someone is typing a reply and it is on its way, so the other person knows a message is being written before it appears in the thread."
+    },
+    {
+      "q": "Where should a typing indicator appear in a conversation?",
+      "a": "Place it where the next message will appear, such as the end of a message thread or the bottom of a live chat window, so the signal reads as part of the exchange."
+    }
+  ]
+}

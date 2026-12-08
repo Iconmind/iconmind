@@ -1,0 +1,24 @@
+{
+  "slug": "bug-bounty",
+  "sourceHash": "7a72380fa7034888",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bug bounty icon for reported flaws",
+  "description": "A bug bounty icon marks the reward a researcher earns for a reported flaw, shown on program listings and submission status rows.",
+  "overview": "A bug bounty is a reward a product team pays when someone reports a flaw the right way, through the agreed channel rather than in public. In a product it shows up wherever those programs are run: the page that lists open bounties, the record of a submission and its payout, and the badge on a researcher's profile. Teams also search for it as a bounty program when they describe the scheme to contributors.",
+  "useCases": [
+    "The open programs list on a security team's bounty portal",
+    "A submission status row showing a reward approved after triage",
+    "The payout history table on a researcher's profile page"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bug bounty icon represent?",
+      "a": "It stands for a reward given for a flaw reported the right way, so it suits program pages, submission records and payout entries rather than general security warnings."
+    },
+    {
+      "q": "Where should a bug bounty icon go in an interface?",
+      "a": "Place it next to the program name, the reward amount or the submission status, so readers can tell a bounty record apart from a plain vulnerability report."
+    }
+  ]
+}

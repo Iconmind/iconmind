@@ -1,0 +1,24 @@
+{
+  "slug": "document-config",
+  "sourceHash": "0bb5b572f7e9cc97",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document config icon for settings files",
+  "description": "Document config icon: a configuration file and the settings that shape a program. It marks the place where those options are edited.",
+  "overview": "A configuration file holds the values that shape how a program runs, from sliders and toggles to plain key and value pairs. Teams building a product use this symbol to point at the file itself, or at the settings screen that edits it, so the difference between code and configuration stays visible. It also fits repositories where a dotfile or yaml file sits beside the source.",
+  "useCases": [
+    "The settings file row in a project file browser",
+    "A configuration editor panel with sliders and option fields",
+    "The dotfile entry in a repository tree view"
+  ],
+  "faqs": [
+    {
+      "q": "What does a document config icon mean?",
+      "a": "It shows a document with sliders on it, standing for a configuration file: the settings that shape a program. It marks the file itself or the screen where those options are edited."
+    },
+    {
+      "q": "When should I use a document config icon instead of a settings icon?",
+      "a": "Use it when the thing being opened or edited is a file, such as a config file, dotfile or yaml file. A plain settings icon fits an options screen better."
+    }
+  ]
+}

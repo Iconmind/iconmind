@@ -1,0 +1,24 @@
+{
+  "slug": "delete-vector",
+  "sourceHash": "b3329e00a16dc87c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delete vector icon for dropping an embedding",
+  "description": "Use the delete vector icon on the control that removes an embedding from the index, as on a vector list row or a cleanup step.",
+  "overview": "Deleting a vector means the embedding is dropped from the index, so later searches no longer return it. Teams building retrieval features need a clear marker for that action on index management screens, where someone reviews stored vectors and removes the ones that are stale, duplicated or no longer wanted.",
+  "useCases": [
+    "The row action menu in a vector index browser, next to each stored embedding",
+    "A confirmation dialog shown before an embedding is removed from the index",
+    "The cleanup step of a reindexing job that drops vectors no longer in use"
+  ],
+  "faqs": [
+    {
+      "q": "What does the delete vector icon mean?",
+      "a": "It marks the action that removes a vector from the index, so the embedding is no longer part of the searchable set. It is the removal counterpart to adding or updating a vector."
+    },
+    {
+      "q": "Where should a delete vector control sit in a retrieval interface?",
+      "a": "Put it on the row action for each embedding in an index list, and repeat it in the confirmation dialog before removal, so the action is clear at the point where someone decides to drop a vector."
+    }
+  ]
+}

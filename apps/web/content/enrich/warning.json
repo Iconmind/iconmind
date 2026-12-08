@@ -1,0 +1,24 @@
+{
+  "slug": "warning",
+  "sourceHash": "cbfb94a05b63963a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Warning icon for alerts and caution states",
+  "description": "A warning icon stands for caution or an alert, used on validation messages and banners that ask someone to check something first.",
+  "overview": "A warning icon gives people a quick signal that something needs a look before they continue. In a product it appears beside validation errors, caution banners and confirmation dialogs where an action could cause trouble. Teams also search for it as an alert or attention marker, so keep its meaning consistent wherever it shows up.",
+  "useCases": [
+    "The inline message under a form field when a value fails validation",
+    "A caution banner above a delete action in a settings screen",
+    "The alert row in a dashboard listing items that need review"
+  ],
+  "faqs": [
+    {
+      "q": "What does the warning icon mean?",
+      "a": "It stands for a caution or an alert: something needs a look before you continue. It is a general attention marker, not tied to one specific error type."
+    },
+    {
+      "q": "When should I use a warning icon instead of an error icon?",
+      "a": "Use the warning icon for caution and attention states where someone should check something before continuing. The input does not define a separate error icon, so keep the meaning clear from the message text beside it."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "favorite-add",
+  "sourceHash": "4ede8b3de9479108",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Add favorite icon for saving and liking items",
+  "description": "The Add favorite icon marks the action that saves an item to a liked or saved list, and it appears on cards, detail pages and lists.",
+  "overview": "Add favorite covers the moment someone decides to keep an item: it saves the thing to a liked or saved list so it can be found again. In a product it sits on cards, detail pages and lists, where a single tap records the choice. People often search for it as heart-add when they want the heart symbol for that action.",
+  "useCases": [
+    "The save button on a product card in a shopping list",
+    "A like control beside an article in a reading queue",
+    "The add to favorites action in a media detail page header"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Add favorite icon mean?",
+      "a": "It stands for the action that saves or likes an item, keeping it where the heart keeps things so it can be found again later."
+    },
+    {
+      "q": "Where should an add favorite control appear?",
+      "a": "On cards, detail pages and lists, wherever someone decides to keep an item, with the icon showing the saved or liked state after the tap."
+    }
+  ]
+}

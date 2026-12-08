@@ -1,0 +1,24 @@
+{
+  "slug": "root-cause",
+  "sourceHash": "d31c3fced17bb7d2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Root cause icon for incident analysis",
+  "description": "The root cause icon marks the underlying reason an incident happened, used in postmortem write-ups and analysis views.",
+  "overview": "For a team building incident tooling, root cause is the field that records why something failed, not just what failed. It shows up in postmortem documents, analysis views and review checklists where the underlying reason is written down and agreed on. People also search for it as RCA, or root cause analysis, when they want the step that turns a timeline into a fix.",
+  "useCases": [
+    "The findings section of a postmortem document where the underlying reason is recorded",
+    "An RCA review checklist that walks the team through the five whys",
+    "The summary panel of an incident report, next to the timeline of what happened"
+  ],
+  "faqs": [
+    {
+      "q": "What does the root cause icon mean?",
+      "a": "It stands for the underlying reason an incident happened, the thing that, once fixed, stops it happening again. It is used where that reason is recorded and reviewed."
+    },
+    {
+      "q": "Where does a root cause icon belong in an incident tool?",
+      "a": "In postmortem write-ups, RCA review checklists and incident summary panels, wherever the team names the underlying reason rather than the symptom."
+    }
+  ]
+}

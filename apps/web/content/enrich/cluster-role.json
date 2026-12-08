@@ -1,0 +1,24 @@
+{
+  "slug": "cluster-role",
+  "sourceHash": "5f8c07f21856a866",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cluster role icon for RBAC access",
+  "description": "The cluster role icon marks permissions that reach across every namespace, as shown in an access control list or a role binding form.",
+  "overview": "A cluster role describes permissions that apply across the whole cluster rather than a single namespace, so the concept turns up wherever access is defined and reviewed. In a product, it appears in RBAC settings, role binding forms and permission tables that show who can act on what. Teams often search for it as cluster-wide RBAC when they need a mark for access that spans namespaces.",
+  "useCases": [
+    "The role binding form where a cluster role is attached to a user or group",
+    "A permissions table listing which subjects hold cluster-wide access",
+    "The RBAC settings screen where cluster roles are reviewed and edited"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cluster role mean in RBAC?",
+      "a": "It is a set of permissions that applies across the whole cluster instead of one namespace, so the access it grants is not limited to a single project or team space."
+    },
+    {
+      "q": "When should I use the cluster role icon instead of a namespaced role icon?",
+      "a": "Use it when the permissions reach every namespace, such as on a role binding form or permissions table that assigns cluster-wide access rather than access scoped to one namespace."
+    }
+  ]
+}

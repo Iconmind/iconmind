@@ -1,0 +1,24 @@
+{
+  "slug": "dashboard-row",
+  "sourceHash": "6edec88aa677ad1c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dashboard row icon for panel layout",
+  "description": "A window holding one wide band of panels: the dashboard row icon marks a collapsible section in an analytics layout.",
+  "overview": "A dashboard row is a horizontal band of panels that a product can collapse into a single strip, so a dense analytics screen stays readable. Builders use it where sections of a dashboard need to be grouped and folded away, keeping the layout under the user's control. People often reach for it when they search for a collapsible row or a panel row.",
+  "useCases": [
+    "The collapse control on a section header in an analytics dashboard",
+    "A layout editor where panels are grouped into rows and reordered",
+    "The collapsed state of a metrics band on a reporting screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dashboard row icon represent?",
+      "a": "It represents a window with one wide band in it: a row of panels that collapses together. In a product it marks a section of a dashboard that can be folded into one row."
+    },
+    {
+      "q": "When should I use a dashboard row icon instead of a general layout icon?",
+      "a": "Use it when the thing being labelled is a row of panels within a dashboard, especially one that collapses. A general layout icon does not carry that meaning of a grouped, foldable band."
+    }
+  ]
+}

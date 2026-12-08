@@ -1,0 +1,24 @@
+{
+  "slug": "profile-edit",
+  "sourceHash": "f6f5ac78bd238995",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Edit profile icon for changing account details",
+  "description": "The edit profile icon points to the control that opens a form for changing account details such as a name or photo.",
+  "overview": "For anyone building an account area, the edit profile icon marks the way back into a form where a person changes their own name, photo or other details. It usually sits beside the current values on a profile page or in a settings menu, so the action reads as a change to what is already shown rather than a new step.",
+  "useCases": [
+    "The header of a user's own profile page, next to the current name and photo",
+    "A settings menu row that opens the form for changing account details",
+    "The empty state shown when a profile has no photo yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the edit profile icon mean?",
+      "a": "It marks the control that opens a form for changing account details, such as a name, photo or other information shown on a profile."
+    },
+    {
+      "q": "Where should the edit profile icon go on a profile page?",
+      "a": "Place it beside the details it changes, usually next to the name and photo at the top of the profile, so the action is tied to the values shown."
+    }
+  ]
+}

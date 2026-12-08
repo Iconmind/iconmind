@@ -1,0 +1,24 @@
+{
+  "slug": "record-link",
+  "sourceHash": "7c14c0f782f41ea2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Record link icon for paired records",
+  "description": "A record link icon marks two rows that describe the same story across sources, shown where a data quality view pairs records.",
+  "overview": "Record linkage is the work of deciding that two rows from different sources describe the same thing, and keeping that pairing visible. In a product it appears wherever a data team reviews matches, merges duplicates or traces a joined record back to its sources. People also search for it as linked records.",
+  "useCases": [
+    "The match review queue of a data quality dashboard, where a reviewer confirms or rejects a pair",
+    "A join step in a pipeline editor that combines rows from two sources",
+    "The linked records panel on a record detail page, listing the source it was paired with"
+  ],
+  "faqs": [
+    {
+      "q": "What does the record link icon mean?",
+      "a": "It stands for two rows that are the same story, paired across sources. Use it where a product shows that a record from one source has been matched to a record from another."
+    },
+    {
+      "q": "When should I use a record link icon instead of a plain join icon?",
+      "a": "Use it when the point is the pairing of records that describe the same story, as in match review or linked records. A plain join icon suits the pipeline step that combines rows."
+    }
+  ]
+}

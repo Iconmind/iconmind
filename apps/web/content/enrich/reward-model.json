@@ -1,0 +1,24 @@
+{
+  "slug": "reward-model",
+  "sourceHash": "f0724695681bf1c6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reward model icon for scoring model answers",
+  "description": "A reward model icon stands for the model that judges and scores another model's answers. It labels evaluation output in the interface.",
+  "overview": "A reward model scores another model's answers as a judge, so teams building AI products use it to turn generated output into a comparable value. In a product it appears where evaluation results are shown, where scoring runs are configured, and where a preference model's output is reviewed. Developers often search for it as a scoring model when wiring up an evaluation screen.",
+  "useCases": [
+    "The score column of an evaluation results table comparing model answers",
+    "The judge settings panel where a scoring model is selected for a run",
+    "A review screen showing the value a preference model assigned to each answer"
+  ],
+  "faqs": [
+    {
+      "q": "What does a reward model icon represent?",
+      "a": "It represents the reward model, the model that scores another model's answers as a judge. The icon marks places in an interface where that scoring happens or where its output is shown."
+    },
+    {
+      "q": "Where should the reward model icon appear in an evaluation tool?",
+      "a": "Use it next to scoring controls, on evaluation result views, and anywhere a judge's score is displayed, so the scoring step is easy to tell apart from generation."
+    }
+  ]
+}

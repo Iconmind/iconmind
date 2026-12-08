@@ -1,0 +1,24 @@
+{
+  "slug": "deploy-approve",
+  "sourceHash": "389544ec396c67f1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Approve deploy icon for release approval",
+  "description": "Release gates and pipeline approval steps use the approve deploy icon to show a deploy has been given the go.",
+  "overview": "An approval gate holds a pipeline until someone signs off, and this icon marks that moment in a CI/CD interface. Teams use it wherever a release needs a person to confirm before the deploy moves on, so the state of the gate is visible at a glance. It also appears in notifications and audit trails that record who cleared a deploy.",
+  "useCases": [
+    "The approval step in a pipeline run view, waiting on a release manager",
+    "A deployment dashboard row showing a release that has been approved",
+    "The notification sent to a team channel when a deploy is cleared to run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the approve deploy icon mean?",
+      "a": "It stands for a deploy that has been given the go: the pipe with a check in it marks a pipeline stage where approval has been granted and the release can continue."
+    },
+    {
+      "q": "When should I use it instead of a plain check icon?",
+      "a": "Use it where the approval applies to a deploy or release gate, since the pipe in the drawing ties the check to a pipeline stage rather than to a general task."
+    }
+  ]
+}

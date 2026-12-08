@@ -1,0 +1,24 @@
+{
+  "slug": "compass",
+  "sourceHash": "1734da10725da484",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Compass icon for bearing and direction",
+  "description": "A compass icon stands for bearing and direction, and it appears in map tools, navigation panels and orientation controls.",
+  "overview": "A compass stands for bearing: which way is north and which way a person or a route is facing. In a product it shows up wherever orientation matters, such as a map that can be rotated or a heading readout. People also search for it as which way is north, so it suits controls that reset or report the current heading.",
+  "useCases": [
+    "The reset north control on a rotatable map view",
+    "A heading readout in a navigation or survey panel",
+    "The orientation toggle in a route planning screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a compass icon mean in an interface?",
+      "a": "It stands for bearing and direction. Use it where a screen reports which way is north or which way the user is facing, such as a map that can be rotated."
+    },
+    {
+      "q": "When should I use a compass icon instead of an arrow?",
+      "a": "An arrow usually points at a single action or a next step. A compass icon refers to bearing and orientation, so it fits controls that reset north or show a heading."
+    }
+  ]
+}

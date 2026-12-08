@@ -1,0 +1,24 @@
+{
+  "slug": "file-code",
+  "sourceHash": "de078e5b62dea44f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Code file icon for source and script files",
+  "description": "The code file icon stands for source code saved as a script or module, and it marks file entries and tabs in a code editor.",
+  "overview": "A code file is source code saved on disk as a script or a module, the unit a developer opens, edits and runs. In a product it appears wherever files are listed or opened: editor tabs, project trees, recent-file lists and attachment rows that hold code.",
+  "useCases": [
+    "The file tree of a project explorer, next to a .ts or .py entry",
+    "A tab in a code editor showing an open script or module",
+    "The attachment row of a task that carries a source file"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a code file and a script file?",
+      "a": "A script file is one kind of code file: source code saved in a file that is run as a script. The same icon covers modules and other source files, which is why people also search for module or source file."
+    },
+    {
+      "q": "When should I use the code file icon instead of a folder icon?",
+      "a": "Use it for a single source file, such as a .ts or .py script or module, in a file tree, tab or attachment row. A folder icon marks a container that holds files, not the code itself."
+    }
+  ]
+}

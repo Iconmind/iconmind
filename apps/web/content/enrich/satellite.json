@@ -1,0 +1,24 @@
+{
+  "slug": "satellite",
+  "sourceHash": "393793a0b0c896f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Satellite icon for dish uplink links",
+  "description": "A satellite icon stands for the dish and ground station end of a link, used in network diagrams and connection settings.",
+  "overview": "A satellite link connects a site to the network through a dish rather than a cable, so the ground station end is what most products need to draw. You see it in network topology views, connection type pickers and status panels where a site reports its uplink. Searches for satellite-dish or ground station usually mean this same dish-on-a-mount symbol.",
+  "useCases": [
+    "The connection type picker when a site links through a dish instead of fibre",
+    "A network topology diagram marking the ground station end of an uplink",
+    "Status panel showing the dish link as up or down for a remote site"
+  ],
+  "faqs": [
+    {
+      "q": "What does the satellite icon represent?",
+      "a": "It shows a dish on its mount, the ground station end of a satellite link. Use it wherever a connection runs through a dish rather than a cable."
+    },
+    {
+      "q": "When should I use the satellite icon instead of a network icon?",
+      "a": "Use it when the link is a dish or uplink to a ground station, and keep general network icons for wired or ordinary connections."
+    }
+  ]
+}

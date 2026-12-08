@@ -1,0 +1,24 @@
+{
+  "slug": "ping-host",
+  "sourceHash": "18085a6188acf773",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Ping icon for checking if a host answers",
+  "description": "Network tools use the ping icon to show reachability and round trip time. It marks the action that tests whether a host answers.",
+  "overview": "A ping is the smallest test of a network path: one packet goes out, and the reply, or its absence, tells you whether the far end is reachable and how long the round trip took. In a product it shows up wherever someone checks a host, a server or a device before trusting it with real traffic.",
+  "useCases": [
+    "The run ping action on a host details panel in a network monitoring tool",
+    "A reachability status column in a list of servers or devices",
+    "The latency readout on a connection test screen before a deploy"
+  ],
+  "faqs": [
+    {
+      "q": "What does the ping icon mean?",
+      "a": "It represents a packet sent only to see whether anything answers, and how fast. The reply, or the silence, shows reachability and round trip time."
+    },
+    {
+      "q": "When should I use the ping icon instead of a general network icon?",
+      "a": "Use it for the specific action or reading of a reachability check, such as a run ping button or a round trip time value. A general network icon covers the wider connection."
+    }
+  ]
+}

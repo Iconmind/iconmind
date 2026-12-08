@@ -1,0 +1,24 @@
+{
+  "slug": "rebalance",
+  "sourceHash": "f7efdcc64017ee7a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rebalance icon for portfolio allocation",
+  "description": "Rebalance icon: a portfolio brought back to its target allocation. It marks the adjust action on an investing dashboard.",
+  "overview": "Rebalancing is the step where a portfolio is brought back to its target allocation, usually by adjusting the weight of each holding. In a product it marks the control or status that shows a portfolio has drifted and can be restored to its intended split. People also search for it as rebalance portfolio.",
+  "useCases": [
+    "The rebalance action button on a portfolio summary screen",
+    "An alert state showing a portfolio has drifted from its target allocation",
+    "The adjust allocation step in an investing app's settings flow"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Rebalance icon mean?",
+      "a": "It stands for bringing a portfolio back to balance by adjusting its allocation, shown as a pair of scales with a weight in each pan."
+    },
+    {
+      "q": "Where should a rebalance action appear in an investing interface?",
+      "a": "On the portfolio summary, next to a drift alert, or in a settings flow where the user adjusts allocation back to target."
+    }
+  ]
+}

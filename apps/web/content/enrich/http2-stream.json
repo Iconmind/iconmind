@@ -1,0 +1,24 @@
+{
+  "slug": "http2-stream",
+  "sourceHash": "e81d8941128b91e4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "HTTP/2 stream icon for multiplexed requests",
+  "description": "HTTP/2 stream icon representing one request among many sharing a single connection, used in network panels and connection inspectors.",
+  "overview": "An HTTP/2 stream is one request travelling alongside many others on a single connection, so a client can keep several exchanges open at once. In a product, the concept appears wherever a connection is broken down into its concurrent parts, such as a network inspector or a protocol debug view. Developers often search for it as multiplexing or a stream id when they need to point at one exchange within a shared connection.",
+  "useCases": [
+    "The stream list in a network inspector showing concurrent requests on one connection",
+    "A protocol debug panel labelling each exchange with its stream id",
+    "The connection detail view that breaks a single session into parallel requests"
+  ],
+  "faqs": [
+    {
+      "q": "What does an HTTP/2 stream represent?",
+      "a": "It represents one request and response exchange carried over a shared HTTP/2 connection, running alongside other streams rather than waiting for its turn."
+    },
+    {
+      "q": "How is a stream id used in HTTP/2?",
+      "a": "Each stream on a connection is given an id so both ends can tell the exchanges apart. The icon marks that individual stream within the shared connection."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-prompt-template",
+  "sourceHash": "99ac2e40e0f9ff97",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Prompt template icon for fill in the blanks",
+  "description": "The prompt template icon marks a saved prompt whose blanks are still to be filled, used where a server takes arguments before it runs.",
+  "overview": "A prompt template is a saved prompt with named arguments that someone fills in before it runs. For a product team, the icon marks the point where a user supplies those values instead of sending a fixed prompt. It appears in server prompt lists, argument forms and previews of the finished prompt.",
+  "useCases": [
+    "The prompt list of an MCP server, beside each entry that expects arguments",
+    "The argument form shown after a user picks a templated prompt",
+    "A preview panel that fills the blanks and shows the finished prompt"
+  ],
+  "faqs": [
+    {
+      "q": "What does a prompt template icon mean?",
+      "a": "It stands for a prompt with blanks still to fill. The rack and brackets show a prompt that takes arguments, so a user supplies values before the prompt runs."
+    },
+    {
+      "q": "Where should a prompt with arguments be marked?",
+      "a": "Mark it wherever a user picks or fills a prompt: the server's prompt list, the argument form, and any preview of the finished prompt."
+    }
+  ]
+}

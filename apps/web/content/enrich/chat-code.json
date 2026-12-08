@@ -1,0 +1,24 @@
+{
+  "slug": "chat-code",
+  "sourceHash": "1b1dd531d3473c33",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat code icon for code block in chat",
+  "description": "The chat code icon marks a message that carries a code block, used in team chat and support threads where a snippet is shared.",
+  "overview": "When a message carries a code block, the chat code icon gives that content a label a reader can scan for. It appears in team chat, support threads and comment fields where developers paste a snippet for someone else to read or run. People also search for it as a code message, which fits the same use.",
+  "useCases": [
+    "A message bubble in team chat that holds a pasted code snippet",
+    "The comment field on a support ticket where a developer shares a fix",
+    "A thread reply in a code review channel that quotes a block of code"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chat code icon mean?",
+      "a": "It represents a code block sent inside a conversation: a speech bubble holding angle brackets, so the message is marked as code rather than plain text."
+    },
+    {
+      "q": "When should I use the chat code icon instead of a plain message icon?",
+      "a": "Use it when the message contains a snippet or code block, and keep the plain message icon for ordinary conversation text so readers can tell the two apart."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-hierarchy",
+  "sourceHash": "84584cfaf44d7ed2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent hierarchy icon for supervisor trees",
+  "description": "The agent hierarchy icon marks a tree of supervisors and workers, used on org charts and team structure screens.",
+  "overview": "An agent hierarchy describes who reports to whom: a tree of supervisors and workers, with levels running from the top down. In a product it appears wherever people or agents are grouped into teams, so a viewer can trace a reporting line or see how a group is organised. Teams building multi-agent tools also use it to show which agent directs the others.",
+  "useCases": [
+    "The org chart panel that maps supervisors to their direct reports",
+    "A team structure screen showing levels from lead down to worker",
+    "The reporting line field on a profile for a single agent or person"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent hierarchy icon mean?",
+      "a": "It stands for a tree of supervisors and workers: the reporting lines that show who answers to whom, arranged in levels from the top down."
+    },
+    {
+      "q": "Where does a hierarchy icon belong in an interface?",
+      "a": "On org chart views, team structure screens and any panel where a reporting line or supervisor tree is listed, so the grouping reads at a glance."
+    }
+  ]
+}

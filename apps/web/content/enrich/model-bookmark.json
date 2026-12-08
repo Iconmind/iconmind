@@ -1,0 +1,24 @@
+{
+  "slug": "model-bookmark",
+  "sourceHash": "58c5a9947fef9bcb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model bookmark icon for saved model shortlists",
+  "description": "A saved model you can come back to. The Model bookmark icon marks shortlist entries in model pickers and saved model views.",
+  "overview": "Saving a model to come back to is how people narrow a long list down to the few they actually want to try. The bookmark keeps that choice visible, so a saved model can be found again without searching the whole catalogue. It shows up in model pickers, saved model lists and anywhere a shortlist is shown.",
+  "useCases": [
+    "The save control on each row of a model picker",
+    "The saved model list in a workspace sidebar",
+    "A shortlist of models kept beside a prompt editor"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Model bookmark icon mean?",
+      "a": "It stands for a model saved to come back to. The bookmark beside a model core shows that a model has been added to a shortlist rather than selected for use."
+    },
+    {
+      "q": "When should I use the Model bookmark icon instead of a star?",
+      "a": "Use it where the action is saving a model to return to later, such as a shortlist in a model picker. A star usually reads as a rating, which is a different meaning."
+    }
+  ]
+}

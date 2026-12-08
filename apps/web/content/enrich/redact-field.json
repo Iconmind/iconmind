@@ -1,0 +1,24 @@
+{
+  "slug": "redact-field",
+  "sourceHash": "dc2eaac3381d33d8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Redact field icon for hiding a value on a form",
+  "description": "Use the redact field icon on a form to show that one entry has been blacked out, keeping the rest of the record readable.",
+  "overview": "Redacting a field means removing one value from a record while leaving the rest of the form readable, which matters when a document leaves the team that created it. In a product, the icon marks the blacked out entry itself or the action that hides it before a record is exported or shared. People also search for this as a masked field, the same idea of one value kept out of view.",
+  "useCases": [
+    "The blacked out entry in a shared form preview before a record is exported",
+    "A row action in a records table that hides one field from the copy being sent",
+    "The confirmation step where a reviewer checks which values were removed from a document"
+  ],
+  "faqs": [
+    {
+      "q": "What does the redact field icon mean?",
+      "a": "It stands for a single value hidden on a form: a window with one field blacked out over a line, showing that one entry was removed while the rest of the record stays readable."
+    },
+    {
+      "q": "When should a redact field icon appear instead of a general privacy icon?",
+      "a": "Use it when one specific value on a form has been hidden, such as a name or account number removed before sharing. A general privacy icon covers the wider policy, not the single blacked out entry."
+    }
+  ]
+}

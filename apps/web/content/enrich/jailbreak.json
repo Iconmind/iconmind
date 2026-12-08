@@ -1,0 +1,24 @@
+{
+  "slug": "jailbreak",
+  "sourceHash": "43d36942aacde464",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Jailbreak icon for prompt attack and bypass",
+  "description": "A jailbreak icon marks a prompt that gets past the guardrails, shown in AI safety reviews and blocked request logs.",
+  "overview": "A jailbreak is a prompt crafted to get past a model's guardrails and draw out output the safety layer was meant to stop. Teams that ship AI features track these attempts in review queues and logs, so the concept needs a marker that reads at a glance. The jailbreak icon labels those findings, from a single flagged request to a pattern worth blocking.",
+  "useCases": [
+    "The flagged request row in an AI safety review queue",
+    "A filter rule that blocks a known guardrail bypass pattern",
+    "The unsafe output warning shown when a test prompt escapes the model's limits"
+  ],
+  "faqs": [
+    {
+      "q": "What does the jailbreak icon mean in an AI safety tool?",
+      "a": "It marks a prompt that bypasses the guardrails, either one caught in review or a pattern a team has decided to block."
+    },
+    {
+      "q": "When should I use the jailbreak icon instead of a general warning?",
+      "a": "Use it when the issue is a prompt escaping the guardrails or producing unsafe output, and keep a general warning for faults that are not about safety."
+    }
+  ]
+}

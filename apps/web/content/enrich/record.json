@@ -1,0 +1,24 @@
+{
+  "slug": "record",
+  "sourceHash": "3a3817be4733a9ca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Record icon for live audio and video capture",
+  "description": "Record icon: the control that starts writing live audio or video down as it happens, found in recorder panels and media toolbars.",
+  "overview": "Record stands for capture as it happens: live audio or video written down while it plays. In a product, the control that starts a take needs to read instantly, so people know a session is being saved before they speak or perform. It shows up in recorder panels, media toolbars and anywhere a live take is started or stopped.",
+  "useCases": [
+    "The main capture button in a voice memo recorder panel",
+    "A start control on the toolbar of a live video capture screen",
+    "The state toggle that shows a take is running in a recording list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Record icon mean?",
+      "a": "It stands for capture as it happens: starting a live audio or video take so it is written down while it plays."
+    },
+    {
+      "q": "When should I use a Record icon instead of a play icon?",
+      "a": "Use it where the action starts capturing live audio or video, such as a recorder panel or media toolbar. Play controls playback of something already captured."
+    }
+  ]
+}

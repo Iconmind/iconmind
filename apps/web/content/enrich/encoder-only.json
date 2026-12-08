@@ -1,0 +1,24 @@
+{
+  "slug": "encoder-only",
+  "sourceHash": "a02e3865016ad9d9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Encoder-only icon for model architecture",
+  "description": "The Encoder-only icon marks a model that reads input and builds a representation of it, used in architecture diagrams and model cards.",
+  "overview": "An encoder-only model reads its input and builds a representation of it rather than generating output text. Teams use the icon in architecture diagrams, model cards and documentation to mark that part of a system, often next to a BERT architecture reference.",
+  "useCases": [
+    "The architecture diagram in a model card that shows the encoder-only stage",
+    "A model comparison table listing encoder-only and other architectures",
+    "The system overview page where a representation model is described"
+  ],
+  "faqs": [
+    {
+      "q": "What does an encoder-only model do?",
+      "a": "It reads the input and produces a representation of it. The icon shows an arrow entering a model core, standing for that read and represent step."
+    },
+    {
+      "q": "Where does the encoder-only icon belong in documentation?",
+      "a": "In architecture diagrams, model cards and comparison tables, wherever a reader needs to see which part of the system reads input and represents it."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "permission-grant",
+  "sourceHash": "7d5ca57614e187f3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Grant permission icon for access approval",
+  "description": "A grant permission icon marks the moment access is approved and allowed from then on, shown in admin panels and consent dialogs.",
+  "overview": "Grant permission covers the point where a request stops waiting and becomes allowed. For anyone building a product, it marks the state after review: the account, role or request now has access from that moment on. It shows up in admin panels, approval queues and consent dialogs, often next to a button that confirms the decision.",
+  "useCases": [
+    "The approve button in an admin panel reviewing pending access requests",
+    "A consent dialog asking a user to allow an app to read their account",
+    "The status badge on a team member row that reads access granted"
+  ],
+  "faqs": [
+    {
+      "q": "What does a grant permission icon mean?",
+      "a": "It represents access allowed and approved, the state where a request has been accepted and the person may proceed from that point on."
+    },
+    {
+      "q": "When should I use the grant permission icon instead of a plain checkmark?",
+      "a": "Use it where the action is specifically about giving access or approving a request, such as an admin approval queue or a consent prompt, so the meaning stays tied to authorisation."
+    }
+  ]
+}

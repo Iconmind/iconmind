@@ -1,0 +1,24 @@
+{
+  "slug": "key-list",
+  "sourceHash": "8485bf9ba9797de6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key list icon for issued credentials",
+  "description": "A key list icon marks where issued credentials are listed, such as the API keys screen or the credential inventory in an account.",
+  "overview": "A key list represents the credentials issued to an account, gathered in one place so they can be reviewed and managed. In a product it marks the screen where API keys and other tokens are listed, and it helps a developer or designer point to the credential inventory without spelling it out.",
+  "useCases": [
+    "The API keys screen in an account settings area",
+    "A credential inventory table listing each issued key and its status",
+    "The empty state shown before an account has issued any keys"
+  ],
+  "faqs": [
+    {
+      "q": "What does the key list icon mean?",
+      "a": "It stands for the credentials issued to an account: an upright key with list rows in its bow, used wherever those credentials are listed and managed."
+    },
+    {
+      "q": "Where does a key list icon belong in an interface?",
+      "a": "On the API keys screen, in a credential inventory table, or in the empty state before an account has issued any keys."
+    }
+  ]
+}

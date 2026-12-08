@@ -1,0 +1,24 @@
+{
+  "slug": "agent-quota",
+  "sourceHash": "d46b709244231824",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent quota icon for seat limits",
+  "description": "A cap on agent seats or concurrent agents is what the agent quota icon marks. It fits settings panels where an admin sets the maximum.",
+  "overview": "An agent quota sets a ceiling on how many agents a team can run or how many seats it can fill. For anyone building a multi-agent product, that ceiling is a product rule that has to be visible and adjustable, not a hidden default. The icon turns up in admin settings, plan and billing summaries, and any state that warns a team it has reached its cap.",
+  "useCases": [
+    "The seat limit field in a team admin settings panel",
+    "A warning banner shown when a workspace hits its max agents",
+    "The concurrency cap row in an agent configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent quota icon mean?",
+      "a": "It represents a cap on agents: a fixed maximum number of agents or seats that a team or workspace is allowed to use at one time. It is a limit marker, not a count of agents currently running."
+    },
+    {
+      "q": "Where should the agent quota icon appear in an interface?",
+      "a": "Next to any control or readout that states a maximum, such as a seat limit field, a concurrency cap setting, or a banner telling a team it has reached its allowed number of agents."
+    }
+  ]
+}

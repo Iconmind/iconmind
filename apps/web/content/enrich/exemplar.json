@@ -1,0 +1,24 @@
+{
+  "slug": "exemplar",
+  "sourceHash": "8be6cf927998afc2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Exemplar icon for the trace behind a metric",
+  "description": "The Exemplar icon marks a single real trace chosen to stand for a metric bucket, so a chart point can link to the request behind it.",
+  "overview": "An exemplar is one real trace kept alongside a metric, so a spike or a slow bucket can be opened and read as an actual request rather than an average. For teams building observability tooling, it is the link between a chart and the trace that explains it. It appears wherever a metric is shown with a sample attached: dashboards, alert detail and query results.",
+  "useCases": [
+    "The tooltip on a latency chart point that opens the trace behind that bucket",
+    "A span detail panel showing the pinned trace kept as the bucket's exemplar",
+    "The sample trace link beside a metric in an alert's detail view"
+  ],
+  "faqs": [
+    {
+      "q": "What is an exemplar in a metric?",
+      "a": "It is one real trace picked to stand for a metric's bucket. Instead of only an aggregate value, the bucket keeps a sample you can open and read as an actual request."
+    },
+    {
+      "q": "When should the exemplar icon appear next to a metric?",
+      "a": "Wherever a metric bucket has a sample trace attached, such as a chart tooltip, a span detail panel or an alert's detail view, so the reader can open the trace behind the value."
+    }
+  ]
+}

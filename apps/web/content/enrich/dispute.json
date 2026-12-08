@@ -1,0 +1,24 @@
+{
+  "slug": "dispute",
+  "sourceHash": "f5f13003fdf54c77",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dispute icon for a buyer claim",
+  "description": "A dispute icon stands for a buyer and seller who disagree. Use it on order pages and claims lists to open the complaint record.",
+  "overview": "A dispute is what a product records when a buyer and a seller disagree about an order, such as a missing item or a charge the buyer questions. The icon gives that record a fixed marker in lists, filters and detail pages, so support staff and buyers can find open cases without reading every row. It is also the natural label for the action that starts a claim.",
+  "useCases": [
+    "The status column of a merchant order list, marking orders with an open dispute",
+    "A filter chip on the claims queue that shows only buyer disputes",
+    "The header of a case detail page where a seller responds to a complaint"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dispute icon mean?",
+      "a": "It marks a disagreement between a buyer and a seller, drawn as a speech bubble with a not-equals sign. Products use it for complaint and claim records tied to an order."
+    },
+    {
+      "q": "When should I use the dispute icon instead of a warning icon?",
+      "a": "Use it where the record is a disagreement between two parties, such as an open buyer dispute on an order. A warning icon fits a general alert that has no counterparty."
+    }
+  ]
+}

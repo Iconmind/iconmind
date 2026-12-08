@@ -1,0 +1,24 @@
+{
+  "slug": "throughput-metric",
+  "sourceHash": "1ee948bdcc219a20",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Throughput icon for rate and volume metrics",
+  "description": "The throughput icon marks the rate at which requests or data pass through a system, used on performance and capacity dashboards.",
+  "overview": "Throughput measures how much work or data a system handles in a unit of time, so teams watch it to see whether a service keeps up with demand. It appears on performance dashboards, capacity reports and status panels, often next to a requests per second figure. Use it wherever a rate needs a quick visual label.",
+  "useCases": [
+    "The requests per second figure on a service performance dashboard",
+    "A capacity planning report comparing load across several services",
+    "The live traffic panel on a system status page"
+  ],
+  "faqs": [
+    {
+      "q": "What does a throughput icon represent?",
+      "a": "It represents the amount of work or data that passes through a system in a unit of time, such as requests per second or queries per second."
+    },
+    {
+      "q": "Where should a throughput icon appear in a dashboard?",
+      "a": "Place it beside the rate metric it labels, for example on a performance chart, a capacity report or a live traffic panel, so the figure is clear at a glance."
+    }
+  ]
+}

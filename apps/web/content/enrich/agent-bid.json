@@ -1,0 +1,24 @@
+{
+  "slug": "agent-bid",
+  "sourceHash": "4d316f5b426ae7c3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent bid icon for task bidding",
+  "description": "The agent bid icon marks an offer from an agent to take on a task, shown in orchestration views and task assignment screens.",
+  "overview": "In a multi-agent system, an agent bid is how one agent offers to take a task, and the orchestrator compares the offers before assigning the work. The concept comes from contract net bidding, where agents submit proposals and one is chosen. In a product it appears wherever tasks are handed out: the queue of open jobs, the list of offers per job, and the state that shows which agent won.",
+  "useCases": [
+    "The offers list on a task detail panel in a multi-agent console",
+    "A queue row showing how many agents have bid for an open job",
+    "The assigned state after the orchestrator picks a winning offer"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent bid mean in a multi-agent system?",
+      "a": "It is an agent's offer to take on a task. The orchestrator collects the offers, compares them, and assigns the work to one agent, a pattern known as contract net bidding."
+    },
+    {
+      "q": "When should the agent bid icon appear in an interface?",
+      "a": "Use it where offers are shown or counted: the offers list for a task, a queue row with a bid count, or the state after an agent wins the assignment."
+    }
+  ]
+}

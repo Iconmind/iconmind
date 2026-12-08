@@ -1,0 +1,24 @@
+{
+  "slug": "auth-bypass",
+  "sourceHash": "4c3da3a1219a61ed",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Auth bypass icon for skipped login steps",
+  "description": "Skipped login and broken authentication are what the auth bypass icon stands for, and it appears in security findings and access logs.",
+  "overview": "Auth bypass means a request or session reaches protected content without completing the login step. For anyone building a product, it is the failure to catch in access reviews and security findings, because the check that should stop the request never runs. The icon shows up in vulnerability lists, audit reports and access logs where a skipped login has to be flagged.",
+  "useCases": [
+    "A finding row in a security audit report describing broken authentication",
+    "The access log entry where a session reaches a protected route with no login",
+    "A warning banner on an admin screen when a request skips the login step"
+  ],
+  "faqs": [
+    {
+      "q": "What does the auth bypass icon mean?",
+      "a": "It stands for a login step that is skipped altogether: an open lock with an arrow walking through it, used to mark requests or sessions that reach protected content without authentication."
+    },
+    {
+      "q": "When should I use the auth bypass icon instead of a login icon?",
+      "a": "Use it when the point is the missing check, such as a finding, an alert or a log entry about broken authentication. A login icon marks the normal sign-in step, not the one that was skipped."
+    }
+  ]
+}

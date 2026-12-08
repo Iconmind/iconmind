@@ -1,0 +1,24 @@
+{
+  "slug": "authorisation-code",
+  "sourceHash": "5e2d9d9c4981515b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Authorisation code icon for the code grant",
+  "description": "The authorisation code icon marks the step where a client trades a short code for a token, as seen in OAuth settings and login logs.",
+  "overview": "An authorisation code is the short value a client receives after a user signs in and then exchanges for an access token. Teams building sign-in and API access see it in OAuth client settings, redirect handling and the logs that trace a code grant. The icon marks that exchange step wherever it is configured, reviewed or debugged.",
+  "useCases": [
+    "The redirect handling step of an OAuth client setup screen",
+    "A token exchange log entry showing a code redeemed for an access token",
+    "The callback configuration field in a third-party sign-in integration"
+  ],
+  "faqs": [
+    {
+      "q": "What does an authorisation code represent in OAuth?",
+      "a": "It is the short code a client gets back after the user approves access, which the client then trades for an access token."
+    },
+    {
+      "q": "How is an authorisation code different from an access token?",
+      "a": "The code is a short-lived value handed back at sign-in and exchanged once, while the token is what the client uses to call the API."
+    }
+  ]
+}

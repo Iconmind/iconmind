@@ -1,0 +1,24 @@
+{
+  "slug": "two-phase",
+  "sourceHash": "9a6f8aed94d8fa12",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Two-phase icon for atomic commit in workflows",
+  "description": "Use the two-phase icon where a commit needs every party to agree first, such as the prepare and commit stages of a workflow.",
+  "overview": "Two-phase commit means every participant says ready before anyone says go, so a change either lands everywhere or nowhere. For a product team this marks the steps where a workflow pauses to collect confirmations and only then applies the change. It shows up in automation builders, transaction logs and status views that track each participant's readiness.",
+  "useCases": [
+    "The prepare step of an automation builder, where each participant reports ready",
+    "A transaction status view listing which nodes have confirmed and which have not",
+    "The commit stage of a workflow run, shown only after every party has agreed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the two-phase icon mean?",
+      "a": "It represents two-phase commit, where every participant says ready before anyone says go. The icon marks the prepare and commit stages of a change that must stay atomic."
+    },
+    {
+      "q": "Where should a two-phase commit icon appear in a workflow UI?",
+      "a": "Put it on the steps that collect readiness from each participant and on the commit stage that follows, plus any status view that shows which parties have confirmed."
+    }
+  ]
+}

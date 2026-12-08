@@ -1,0 +1,24 @@
+{
+  "slug": "active-passive",
+  "sourceHash": "ab564a83b6e5f4db",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Active-passive icon for hot standby pairs",
+  "description": "Active-passive icon stands for a primary site serving while a spare waits its turn, shown in failover and redundancy views.",
+  "overview": "Active-passive describes a setup where one site handles the work and a second stays ready to take over if the first stops. For anyone building or documenting infrastructure, the icon marks that relationship on architecture diagrams, status pages and failover runbooks, so readers can see which node is live and which is the spare. It also appears wherever a hot standby or primary secondary pair is named.",
+  "useCases": [
+    "The failover section of a high-availability architecture diagram",
+    "A status page row showing the standby region as ready",
+    "The runbook step that promotes the spare site during an outage"
+  ],
+  "faqs": [
+    {
+      "q": "What does active-passive mean in a system diagram?",
+      "a": "One site serves traffic while the other waits as a spare. The spare takes over only when the active site stops, so the pair keeps the service available."
+    },
+    {
+      "q": "When should I use the active-passive icon instead of a single server node?",
+      "a": "Use it when a diagram needs to show that a standby site exists and is ready to take over. A single node shows one site with no spare waiting."
+    }
+  ]
+}

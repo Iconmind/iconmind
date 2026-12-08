@@ -1,0 +1,24 @@
+{
+  "slug": "stack-trace",
+  "sourceHash": "efe35d7e580f28f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stack trace icon for call stack frames",
+  "description": "A stack trace icon labels the call list behind a crash, helping developers find where it broke in an error report.",
+  "overview": "A stack trace records which call was inside which when a program crashed, so a developer can follow the path down to the failing frame. In a product it appears wherever errors surface: crash reports, exception logs and debug panels that list frames. People also search for it as a traceback when they want the ordered calls behind a failure.",
+  "useCases": [
+    "The error detail view of a crash reporting dashboard, beside the list of frames",
+    "A debug panel that expands each call stack frame down to the failing line",
+    "The exception log in an issue tracker, marking entries that carry a traceback"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stack trace icon represent?",
+      "a": "It stands for the stack trace: the record of which call was inside which when the program crashed, listed as frames from the outermost call down to where it broke."
+    },
+    {
+      "q": "Where should a stack trace icon appear in a debug interface?",
+      "a": "Put it next to the call list in crash reports, exception logs and debug panels, so readers know the frames below show the path that led to the failure."
+    }
+  ]
+}

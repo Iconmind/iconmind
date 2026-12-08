@@ -1,0 +1,24 @@
+{
+  "slug": "agent-core",
+  "sourceHash": "a084c3de07333503",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent core icon for the agent's engine",
+  "description": "Agent core icon: the model at the centre of an agent, its engine. It labels the part of an agent setup that does the reasoning.",
+  "overview": "An agent is more than its tools and prompts: at the centre sits a model that reads the situation and decides what happens next. The agent core icon marks that engine, so people building a product can point to the part of an agent that does the reasoning rather than the parts that wrap it. It shows up in agent configuration screens, runtime diagrams and anywhere a team separates the core model from the surrounding loop.",
+  "useCases": [
+    "The model selection field in an agent configuration screen",
+    "A runtime diagram that separates the core model from its tools",
+    "The header of an agent detail page listing the engine in use"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent core icon represent?",
+      "a": "It represents the agent core: the model at the centre of an agent, its engine. The icon marks the part of an agent that does the reasoning, as distinct from the tools and prompts around it."
+    },
+    {
+      "q": "Where does the agent core icon belong in an interface?",
+      "a": "Use it wherever a product names the engine behind an agent: the model field on a configuration screen, a runtime diagram, or the header of an agent detail page. It also fits labels for the inner loop."
+    }
+  ]
+}

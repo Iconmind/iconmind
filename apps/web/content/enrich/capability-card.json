@@ -1,0 +1,24 @@
+{
+  "slug": "capability-card",
+  "sourceHash": "6a6b8f2b9daf1016",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Capability card icon for agent skill discovery",
+  "description": "A capability card icon marks the card an agent shows to advertise its skills. It appears in agent directories and A2A manifest views.",
+  "overview": "A capability card is what an agent publishes so other agents and tools can see what it can do before they call it. In a product it shows up wherever agents are listed or inspected: a directory of available agents, a detail panel for one agent, or a view of the manifest it advertises. The phrase agent card is often used for the same thing.",
+  "useCases": [
+    "The agent directory row that lists each agent's advertised skills",
+    "A detail panel showing the manifest an agent publishes for discovery",
+    "The empty state shown before any agent card has been registered"
+  ],
+  "faqs": [
+    {
+      "q": "What does a capability card icon represent?",
+      "a": "It represents the card an agent shows to advertise what it can do, as in A2A. The card carries the agent's skills so other agents and tools can find them."
+    },
+    {
+      "q": "Where does a capability card appear in an interface?",
+      "a": "Anywhere agents are listed or inspected: a directory of available agents, a detail panel for a single agent, or a view of the manifest an agent publishes for discovery."
+    }
+  ]
+}

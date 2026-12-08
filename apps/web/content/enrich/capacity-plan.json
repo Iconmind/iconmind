@@ -1,0 +1,24 @@
+{
+  "slug": "capacity-plan",
+  "sourceHash": "8a0fd1d3ea708a54",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Capacity plan icon for growth against a limit",
+  "description": "A capacity plan icon stands for the point where demand meets a fixed limit, shown on forecast and trend screens.",
+  "overview": "A capacity plan answers a plain question: at the current rate, how long until this resource runs out. Teams building analytics products use it wherever a measured value is compared against a fixed limit, so the reader sees the gap closing rather than a single number. It appears on forecast views, trend charts and alerts about runway and time to exhaustion.",
+  "useCases": [
+    "The forecast tab of a usage dashboard, plotting growth against a fixed quota",
+    "A trend chart card that projects when storage or seats reach their limit",
+    "An alert row warning that runway drops below the next planning cycle"
+  ],
+  "faqs": [
+    {
+      "q": "What does a capacity plan icon mean?",
+      "a": "It represents a resource running out at its current rate: a line climbing toward a ceiling. Use it where a product compares growth with a fixed limit."
+    },
+    {
+      "q": "When should I use it instead of a plain chart icon?",
+      "a": "Use it when the screen is about a limit and the time left before it is reached, such as runway or time to exhaustion. A plain chart icon suits general reporting."
+    }
+  ]
+}

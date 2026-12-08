@@ -1,0 +1,24 @@
+{
+  "slug": "regularise",
+  "sourceHash": "d1169fd77c4c9cec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Regularise icon for dropout and weight decay",
+  "description": "Training screens use the regularise icon for the settings that keep a model from memorising, including dropout and a penalty.",
+  "overview": "Regularisation covers the settings that stop a model from fitting its training data too closely, usually through dropout or a penalty on large weights. In a training tool it marks the section where those values are set before a run starts, and it can flag a run whose settings were changed. Developers also search for it as weight decay or dropout when they are tuning a model.",
+  "useCases": [
+    "The regularisation section of a training configuration form, next to the dropout rate field",
+    "A run summary panel that lists the penalty term applied during training",
+    "The settings drawer where weight decay is turned on or off before a run starts"
+  ],
+  "faqs": [
+    {
+      "q": "What does the regularise icon mean in a training tool?",
+      "a": "It marks the settings that hold a model back from memorising its training data, such as dropout or a penalty on large weights."
+    },
+    {
+      "q": "Is regularise the same as dropout or weight decay?",
+      "a": "Dropout and weight decay are two forms of regularisation, so the icon can stand for either one or for the group of settings as a whole."
+    }
+  ]
+}

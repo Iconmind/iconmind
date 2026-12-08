@@ -1,0 +1,24 @@
+{
+  "slug": "table-extract",
+  "sourceHash": "5e4fdfff1bdc8836",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Table extract icon for parse table tasks",
+  "description": "Table extract icon stands for pulling a table out of a page with its rows intact, used in ingestion steps and parse table actions.",
+  "overview": "Table extract covers the step where a table found inside a page is pulled out whole, rows and structure kept together. For anyone building ingestion or search pipelines, it marks the point where a document turns into structured data that later steps can read. It shows up in ingestion settings, parse results and anywhere a user reviews what was taken from a page.",
+  "useCases": [
+    "The parse results panel where a user checks the rows taken from an uploaded page",
+    "An ingestion pipeline step that lists tables found in a document before indexing",
+    "The structured data preview shown after a table is pulled from a page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the table extract icon mean?",
+      "a": "It stands for pulling the table found inside a page out whole, with its rows kept together, so the result can be read as structured data."
+    },
+    {
+      "q": "Where does a table extract icon appear in a product?",
+      "a": "It marks ingestion and parse table actions, such as the step that lists tables found in a document or the preview of rows taken from a page."
+    }
+  ]
+}

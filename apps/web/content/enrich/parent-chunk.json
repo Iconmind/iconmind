@@ -1,0 +1,24 @@
+{
+  "slug": "parent-chunk",
+  "sourceHash": "de3d69aa2e2ff1cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Parent chunk icon for context hierarchy",
+  "description": "The parent chunk icon stands for the larger context behind a small retrieved chunk. It marks the source a result is grouped under.",
+  "overview": "In retrieval systems, small chunks are often fetched on their own but belong to a bigger piece of context. The parent chunk is that larger piece, the container the small results came from. In a product it shows up where search results are grouped under their source, and in settings that control how chunks are grouped. Teams also describe this as small-to-big retrieval.",
+  "useCases": [
+    "The results list in a search interface, grouping each small retrieved chunk under its parent chunk",
+    "A chunking settings panel where the parent document size is set",
+    "The source panel beside a retrieved passage, showing the larger context it came from"
+  ],
+  "faqs": [
+    {
+      "q": "What does the parent chunk icon mean?",
+      "a": "It stands for the parent chunk: the big piece of context the small retrieved chunks came from. It is used to show that a small result belongs to a larger source."
+    },
+    {
+      "q": "How is a parent chunk different from a small retrieved chunk?",
+      "a": "The small chunk is what a search retrieves. The parent chunk is the larger piece of context it came from, which is why the same idea is also searched as small-to-big."
+    }
+  ]
+}

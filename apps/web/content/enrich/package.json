@@ -1,0 +1,24 @@
+{
+  "slug": "package",
+  "sourceHash": "ab76fb6c5c817f41",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Package icon for a module or dependency",
+  "description": "Package icon: a library or module built, wrapped and versioned for others to install, shown beside dependency entries in a project.",
+  "overview": "A package is a library or module that is built, wrapped and versioned so other people can install it. For a team building a product, the concept covers both the packages you publish and the dependencies you pull in, so the icon turns up wherever a project lists what it relies on. Searches for module or dependency usually land on the same idea.",
+  "useCases": [
+    "The dependencies list in a project settings screen, beside each installed package",
+    "A registry search result row showing a published library and its version",
+    "The install step of a setup wizard where a module is added to a project"
+  ],
+  "faqs": [
+    {
+      "q": "What does the package icon mean in a dependency list?",
+      "a": "It marks an entry that is a library or module built, wrapped and versioned for others to install, so a reader can tell a dependency apart from other items in the list."
+    },
+    {
+      "q": "Is a package the same as a module or dependency?",
+      "a": "The terms overlap in practice: a package is a library or module that is built, wrapped and versioned for others to install, and it becomes a dependency once a project relies on it."
+    }
+  ]
+}

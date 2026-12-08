@@ -1,0 +1,24 @@
+{
+  "slug": "kube-context",
+  "sourceHash": "7b19f09d3d1e63ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Kube context icon for the current cluster",
+  "description": "The kube context icon marks the cluster your kubectl commands are pointed at, shown in a switcher or status bar.",
+  "overview": "A kube context ties a kubeconfig entry to one cluster, user and namespace, so the context you select decides where every kubectl command lands. Teams show it in a context switcher or status bar to make the active cluster visible before anyone applies a change.",
+  "useCases": [
+    "The context switcher in a Kubernetes dashboard header",
+    "A status bar showing the active cluster before a deploy",
+    "The kubeconfig editor row for the current context"
+  ],
+  "faqs": [
+    {
+      "q": "What does a kube context represent?",
+      "a": "It names the combination of cluster, user and namespace that kubectl uses, so the selected context sets where your commands run."
+    },
+    {
+      "q": "Where should the current cluster be shown in an interface?",
+      "a": "Put it in a context switcher or a persistent status bar, so the active cluster stays visible while you work and before you apply changes."
+    }
+  ]
+}

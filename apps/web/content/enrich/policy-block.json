@@ -1,0 +1,24 @@
+{
+  "slug": "policy-block",
+  "sourceHash": "7772854edede7037",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Policy block icon for denied requests",
+  "description": "The Policy block icon stands for a request a ruleset has denied. It shows the call stopped before it runs.",
+  "overview": "A policy block is the point where a ruleset reads a request and answers no, so the call is stopped before it runs. For anyone building a product, that is a decision to record and show: which rule fired, what was blocked, and that nothing executed. It shows up in security and AI security screens, from policy management pages to request logs.",
+  "useCases": [
+    "The request log entry where a denylist rule stopped a call before it ran",
+    "A policy management page listing rules that deny requests",
+    "The blocked state on an AI security dashboard after a ruleset returns no"
+  ],
+  "faqs": [
+    {
+      "q": "What does a policy block mean?",
+      "a": "It means a ruleset read the request and returned no, so the request was stopped before it ran. The concept covers deny rules and denylist policies that prevent a call from executing."
+    },
+    {
+      "q": "When should I use the Policy block icon instead of a general warning?",
+      "a": "Use it when the stop came from a policy decision, such as a deny rule or denylist match, rather than from an error or failure. The icon stands for the ruleset answering no."
+    }
+  ]
+}

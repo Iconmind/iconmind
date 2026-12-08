@@ -1,0 +1,24 @@
+{
+  "slug": "click-and-collect",
+  "sourceHash": "9979109bdf66c750",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Click and collect icon for pickup orders",
+  "description": "The click and collect icon marks an order placed online and picked up in person, shown on checkout and order screens.",
+  "overview": "Click and collect covers the path from an online order to a pickup in person. For a product team it means a delivery option that sits beside shipping, with its own steps: choosing a store, waiting for a ready notice, and confirming the handover. The icon appears wherever that option is offered or tracked, from the cart through to the order status page.",
+  "useCases": [
+    "The delivery method choice at checkout, next to standard shipping",
+    "A store selector where the buyer picks the branch for in-store pickup",
+    "The ready for pickup state on an order tracking page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the click and collect icon mean?",
+      "a": "It stands for an order placed online and collected in person at a store. The storefront with an arrow dropping in shows the two halves of the process: the online order and the pickup."
+    },
+    {
+      "q": "Where should in-store pickup be shown in a checkout flow?",
+      "a": "Show it as a delivery option beside shipping, then again when the buyer chooses a store and when the order is ready to collect. The same symbol keeps the option recognisable across those screens."
+    }
+  ]
+}

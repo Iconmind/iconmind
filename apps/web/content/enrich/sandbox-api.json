@@ -1,0 +1,24 @@
+{
+  "slug": "sandbox-api",
+  "sourceHash": "636f9ebe97a7bb6f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sandbox API icon for test mode requests",
+  "description": "A sandbox API icon marks a test mode where requests run against fake data, so teams can try integrations before real money moves.",
+  "overview": "A sandbox API lets a team send requests through a real integration while no real money moves, so a checkout or payment flow can be tried before it goes live. In a product it usually marks the switch between live and test mode, and it labels the keys, endpoints and sample data that belong to that test environment.",
+  "useCases": [
+    "The live and test mode toggle in an API key settings page",
+    "A banner on a checkout screen warning that the sandbox environment is active",
+    "The sample request panel in developer docs for trying an endpoint with fake data"
+  ],
+  "faqs": [
+    {
+      "q": "What does a sandbox API icon mean?",
+      "a": "It marks a test environment where requests are handled for real but no real money moves, so an integration can be tried with fake data before going live."
+    },
+    {
+      "q": "Where should the sandbox API icon appear in an interface?",
+      "a": "Next to the control that switches an integration between live and test mode, and on any screen or sample request that belongs to the sandbox environment."
+    }
+  ]
+}

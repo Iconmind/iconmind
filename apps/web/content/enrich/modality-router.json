@@ -1,0 +1,24 @@
+{
+  "slug": "modality-router",
+  "sourceHash": "4b4bb8ab04d97b04",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Modality router icon for model routing",
+  "description": "Route by input type with the modality router icon, shown in model settings and request pipeline diagrams.",
+  "overview": "A modality router decides which model receives a request based on the kind of input it carries, so text goes to one model and images go to another. In a product it appears wherever teams configure or inspect that dispatch, from model settings to request pipeline diagrams. Developers also search for it as route by input type when they need to label the branching step in a flow.",
+  "useCases": [
+    "The model settings screen where each input type is assigned to a handling model",
+    "A request pipeline diagram marking the branch where input is dispatched by kind",
+    "The routing rule list in an AI gateway console, next to the text or image condition"
+  ],
+  "faqs": [
+    {
+      "q": "What does a modality router do?",
+      "a": "It sends each input to the model that handles its kind, so a text request and an image request can reach different models from one entry point."
+    },
+    {
+      "q": "When should I use the modality router icon instead of a plain router icon?",
+      "a": "Use it when the routing decision depends on the kind of input, such as text or image, rather than on load or cost."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "attention",
+  "sourceHash": "4dfc47b6bdb10f7d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Attention icon for transformer focus weights",
+  "description": "Attention icon stands for the weighting that decides which inputs a model focuses on for each output, used in architecture diagrams.",
+  "overview": "Attention decides how much each input contributes to a given output, so anyone mapping a model's behaviour needs a way to mark that step. It appears in architecture diagrams, inference traces and panels that show which inputs a model weighted most. Developers often search for it as self-attention when they mean the variant that weighs a sequence against itself.",
+  "useCases": [
+    "The architecture diagram in a model card, labelling the attention step between encoder and decoder",
+    "An inference trace panel showing which input tokens a model weighted for one output",
+    "A transformer block diagram in internal documentation, marking where attention sits"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Attention icon represent?",
+      "a": "It stands for the mechanism that weighs which inputs a model focuses on for each output. The tags focus, weights and converge describe that role."
+    },
+    {
+      "q": "Where does an attention icon belong in a diagram?",
+      "a": "Anywhere a model's weighting step is drawn: architecture diagrams, transformer block layouts and inference traces that show which inputs a model focused on for a given output."
+    }
+  ]
+}

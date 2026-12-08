@@ -1,0 +1,24 @@
+{
+  "slug": "refresh-rotation",
+  "sourceHash": "f00c062eaeb5edc5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Refresh rotation icon for token rotation",
+  "description": "The refresh rotation icon represents a refresh token being replaced each time it is used, shown in auth settings and session screens.",
+  "overview": "Refresh rotation keeps a session alive without letting one long-lived token stay valid forever: each time the token is used, it is replaced with a new one. For teams building auth, the concept covers issuing the replacement, retiring the old token and noticing when a retired token is presented again. It appears in token settings, session management screens and security documentation.",
+  "useCases": [
+    "The token settings panel where rotation is switched on for an application",
+    "A session management screen listing refresh tokens and their last rotation",
+    "The reuse detection alert shown when an already rotated token is presented again"
+  ],
+  "faqs": [
+    {
+      "q": "What does refresh token rotation mean?",
+      "a": "It means a refresh token is replaced each time it is used, so the token that was just exchanged stops being valid and a new one takes its place."
+    },
+    {
+      "q": "What is reuse detection in refresh rotation?",
+      "a": "When a token that has already been rotated is presented again, that reuse is a signal something is wrong, and the auth system can respond by revoking the session."
+    }
+  ]
+}

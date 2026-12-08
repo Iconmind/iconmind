@@ -1,0 +1,24 @@
+{
+  "slug": "integration-test",
+  "sourceHash": "ae967f93eb50dc77",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Integration test icon for connected components",
+  "description": "Integration test icon for a component that checks modules working together, shown in test pipeline views and coverage reports.",
+  "overview": "An integration test checks that separate parts of a system work correctly once they are wired up, catching problems that unit tests on isolated pieces cannot see. In a product it shows up wherever test results are grouped, from a pipeline stage to a coverage report, so a team can tell joined-up checks apart from single-piece ones. Developers also search for it as components together, the idea the drawing carries.",
+  "useCases": [
+    "The integration test stage in a CI pipeline view, next to the unit test stage",
+    "A filter chip on a test results dashboard that limits the list to integration checks",
+    "The coverage summary panel in a build report, showing passing and failing joined-up tests"
+  ],
+  "faqs": [
+    {
+      "q": "What does an integration test icon mean?",
+      "a": "It marks integration testing, where separate components are checked as they work with each other rather than on their own. It labels those results in test suites, pipelines and reports."
+    },
+    {
+      "q": "When should I use the integration test icon instead of a unit test icon?",
+      "a": "Use it where the interface shows checks between wired up pieces, such as a pipeline stage or a report row for tests that run two or more modules together. Unit test marks belong with checks on a single piece in isolation."
+    }
+  ]
+}

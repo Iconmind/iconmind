@@ -1,0 +1,24 @@
+{
+  "slug": "quantile",
+  "sourceHash": "ecf3098faf774875",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Quantile icon for quartiles and medians",
+  "description": "The Quantile icon marks the cut points that divide a distribution into equal shares, used on charts and metric panels.",
+  "overview": "A quantile is a cut point that divides a distribution into equal shares, and the median and quartiles are the versions people meet most often. For anyone building an analytics product, the concept matters when a single average hides the spread of a metric. It shows up on distribution charts, percentile readouts and summary panels that report median and quartile values.",
+  "useCases": [
+    "The percentile readout on a latency distribution chart",
+    "A summary panel reporting median and quartile values for a metric",
+    "The axis markers on a distribution split view in an analytics dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a quantile and a quartile?",
+      "a": "A quartile is one kind of quantile: the three cut points that split a distribution into four equal shares. Quantile is the general term for any cut point that divides a distribution into equal shares."
+    },
+    {
+      "q": "Where should a quantile icon appear in an analytics interface?",
+      "a": "Put it next to percentile readouts, median and quartile summaries, or the axis markers on a distribution chart, so the cut points are easy to tell apart from the raw values."
+    }
+  ]
+}

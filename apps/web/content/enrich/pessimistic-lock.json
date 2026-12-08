@@ -1,0 +1,24 @@
+{
+  "slug": "pessimistic-lock",
+  "sourceHash": "9e37ddb965478897",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pessimistic lock icon for blocking row locks",
+  "description": "Locking a row before you touch it is what the pessimistic lock icon marks in query editors and transaction logs.",
+  "overview": "Pessimistic locking means a transaction takes the lock first and holds it, so no other session can read or change the same row until it commits or rolls back. Teams building database tooling use the symbol next to lock hints, held rows and sessions waiting on a blocking lock. It reads as a deliberate choice to queue access rather than resolve conflicts after the fact.",
+  "useCases": [
+    "The lock hint column in a query editor showing which statements use select for update",
+    "A transaction monitor listing rows held by an open session",
+    "The waiting state on a session blocked by another transaction's row lock"
+  ],
+  "faqs": [
+    {
+      "q": "What does pessimistic locking mean in a database?",
+      "a": "A transaction takes the lock on a row or table before reading or writing it, so other sessions wait until it commits or rolls back. Nothing is decided after the fact."
+    },
+    {
+      "q": "When would a query use select for update?",
+      "a": "When the code needs to read a row and then change it without another session altering it in between. The statement takes the lock first and holds it for the rest of the transaction."
+    }
+  ]
+}

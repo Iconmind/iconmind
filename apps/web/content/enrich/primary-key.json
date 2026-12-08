@@ -1,0 +1,24 @@
+{
+  "slug": "primary-key",
+  "sourceHash": "557ff18c57d1c6f4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Primary key icon for unique row identifiers",
+  "description": "A primary key icon stands for the unique column that identifies each row in a table, shown in schema diagrams and table editors.",
+  "overview": "A primary key is the unique column that identifies which row is which, so a table can tell its records apart. For anyone building a product, it is the anchor for lookups, joins and record edits. It shows up in schema diagrams, table editors and data model documentation, often labelled as the unique key or id column.",
+  "useCases": [
+    "The column list of a table editor, marking the field that identifies each row",
+    "A schema diagram in a data modelling tool, labelling the unique key on a table",
+    "The record detail panel of an admin screen, showing the id column for the open row"
+  ],
+  "faqs": [
+    {
+      "q": "What does a primary key icon mean in a data model?",
+      "a": "It marks the column that uniquely identifies each row in a table, so no two records share the same value. Schema diagrams and table editors use it to show which field is the unique key."
+    },
+    {
+      "q": "Is a primary key the same as a unique key or id column?",
+      "a": "People often search for it as a unique key, id column, identity or pk. All of these point to the same idea: the column whose value identifies which row is which in a table."
+    }
+  ]
+}

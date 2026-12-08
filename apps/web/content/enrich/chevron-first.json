@@ -1,0 +1,24 @@
+{
+  "slug": "chevron-first",
+  "sourceHash": "bcc337844fea0db2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chevron first icon for the first item",
+  "description": "A pager or player uses the Chevron first icon to jump back to the start of the run, ahead of the single-step arrow.",
+  "overview": "Chevron first covers the jump back to the beginning of a sequence, one step beyond moving to the previous item. Product teams place it at the left end of pagination bars, carousels and media players, where it pairs with a plain previous arrow. It is also the control people look for when they want to go to the first item after scrolling deep into a list.",
+  "useCases": [
+    "The leftmost button in a pagination bar that returns to page one",
+    "A media player transport row, beside the previous-track control",
+    "The start control on a carousel of screenshots at the end of a long run"
+  ],
+  "faqs": [
+    {
+      "q": "How is Chevron first different from a plain previous arrow?",
+      "a": "A previous arrow moves back one step, while Chevron first jumps to the very first item in the run. Interfaces often show both, with the first-item control at the outer left edge."
+    },
+    {
+      "q": "Where should the Chevron first control sit in a pager?",
+      "a": "Put it at the left end of the pagination bar, outside the previous arrow, so the order reads first, previous, page numbers, next. That placement matches how people scan for the start of a list."
+    }
+  ]
+}

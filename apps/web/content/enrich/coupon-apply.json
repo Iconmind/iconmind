@@ -1,0 +1,24 @@
+{
+  "slug": "coupon-apply",
+  "sourceHash": "ae57d4127644a51a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Apply coupon icon for entering a discount code",
+  "description": "Entering a discount code at checkout is the task this apply coupon icon stands for, shown beside the field and its confirm button.",
+  "overview": "For anyone building a checkout, the apply coupon action is the moment a shopper puts a discount code against the order and waits to see if it is accepted. It shows up beside the code field, on the button that confirms the code, and in the cart summary once a code has been entered. Searchers also look for it as use coupon, so the symbol needs to read clearly at the point where the code is typed.",
+  "useCases": [
+    "The discount code field on the checkout page, next to the button that confirms the code",
+    "The cart summary line that shows a coupon applied to the order total",
+    "The empty state of a promotions panel when no code has been entered yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the apply coupon icon mean?",
+      "a": "It stands for putting a discount code against an order. The drawing is a ticket with an arrow dropping into it, which is the coupon being entered and confirmed at checkout."
+    },
+    {
+      "q": "Where should the apply coupon icon appear in a checkout flow?",
+      "a": "Place it beside the field where the shopper types the code, on the button that confirms it, and in the cart summary once a coupon applied state is shown."
+    }
+  ]
+}

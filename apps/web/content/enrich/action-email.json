@@ -1,0 +1,24 @@
+{
+  "slug": "action-email",
+  "sourceHash": "74d6c8f1f143b0e6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Email action icon for send and notify steps",
+  "description": "The Email action icon marks the workflow step that sends a message or a notification, used in automation builders and rule editors.",
+  "overview": "In an automation builder, the email action is the step that sends a message or a notification once the earlier steps have run. Teams place it in rule editors and workflow canvases to show where a send happens, and label it with the template or recipient it targets.",
+  "useCases": [
+    "The send step in a workflow canvas, after a trigger and a condition",
+    "The action picker in a rule editor, where a notification step is chosen",
+    "A step summary in an automation run log that reports the message was sent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Email action icon mean in an automation?",
+      "a": "It marks the workflow step that sends a message or a notification. In a sequence of steps it shows where the send happens, after the trigger and any conditions that come before it."
+    },
+    {
+      "q": "When should I use the Email action icon instead of a plain mail icon?",
+      "a": "Use it when the meaning is a step in a workflow that sends something, such as an outbound notification in a rule. A plain mail icon suits reading or composing messages rather than an automated send."
+    }
+  ]
+}

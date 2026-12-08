@@ -1,0 +1,24 @@
+{
+  "slug": "run-label",
+  "sourceHash": "0147814b8408ebb8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Run label icon for naming a test or build run",
+  "description": "Naming a run in a CI pipeline: the run label icon marks the field or tag that identifies which build or test pass is which.",
+  "overview": "A run label is the name attached to one run of a build or test suite, so a team can refer to that run later instead of a bare ID. In a product it shows up wherever runs are listed or compared: history tables, result pages and the header of a single run. It also marks the control for naming a run, or the tag that groups runs under a shared name.",
+  "useCases": [
+    "The name field on a new test run form in a CI dashboard",
+    "Run history table column showing the label beside each build",
+    "Header of a single run page where the label can be edited"
+  ],
+  "faqs": [
+    {
+      "q": "What does a run label mean?",
+      "a": "It is a name attached to one run of a build or test suite, so the run can be found and discussed by that name rather than by an ID."
+    },
+    {
+      "q": "When should a run be given a label?",
+      "a": "When someone will need to refer to that run later, such as a release build or a test pass whose results are compared with other runs."
+    }
+  ]
+}

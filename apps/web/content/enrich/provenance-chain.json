@@ -1,0 +1,24 @@
+{
+  "slug": "provenance-chain",
+  "sourceHash": "2f838954e42eb526",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Provenance chain icon for chain of custody",
+  "description": "Tracking who handled an item and when, the provenance chain icon marks the linked history shown in audit logs and asset records.",
+  "overview": "A provenance chain records every hand an item passed through, linked in order, so a team can trace where it came from and who touched it. In a product it shows up wherever custody matters: audit logs, asset detail pages and verification steps. People also search for it as chain of custody when they need to confirm an item's linked history.",
+  "useCases": [
+    "The custody history panel on an asset detail page",
+    "An audit log entry showing each handler in sequence",
+    "The verification step for a signed media file in a review tool"
+  ],
+  "faqs": [
+    {
+      "q": "What does a provenance chain icon represent?",
+      "a": "It represents a linked history: every hand an item passed through, shown in order, so the chain of custody stays visible from origin to the current holder."
+    },
+    {
+      "q": "Where should the provenance chain icon appear in an interface?",
+      "a": "Place it next to custody histories, audit log entries and verification steps, so people can tell that a record traces an item's linked history rather than a single event."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "dense-search",
+  "sourceHash": "4cdb4080090a9303",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dense search icon for vector retrieval",
+  "description": "Dense search icon stands for retrieval by embedding vector rather than word matching, shown in search configuration panels.",
+  "overview": "Dense search covers retrieval that compares embedding vectors instead of matching words, so results follow meaning rather than shared terms. In a product it appears wherever a team configures or inspects retrieval, from search settings to the step that fetches context for a model. Developers often reach for it when they set up an ANN or vector index behind a search feature.",
+  "useCases": [
+    "The retrieval settings panel where a team switches a search feature to embedding search",
+    "A pipeline step that fetches context passages for a model before it answers",
+    "The index status row of a vector index management screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does dense search mean in retrieval?",
+      "a": "It means finding results by comparing embedding vectors rather than by matching words, so a query can match passages that share meaning without sharing terms."
+    },
+    {
+      "q": "When should a search interface show the dense search icon?",
+      "a": "Show it wherever retrieval is configured or inspected, such as a search settings panel, a retrieval pipeline step, or a vector index status row."
+    }
+  ]
+}

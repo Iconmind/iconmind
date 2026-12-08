@@ -1,0 +1,24 @@
+{
+  "slug": "llm-firewall",
+  "sourceHash": "651033865edb7055",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "LLM firewall icon for model output guardrails",
+  "description": "Guardrails for model output are what the LLM firewall icon stands for. It is used in policy and moderation screens.",
+  "overview": "An LLM firewall is the guard that decides what a model is not allowed to say, so teams can enforce output policy without changing the model itself. In a product it shows up wherever model responses are reviewed, filtered or blocked, such as moderation queues and AI security settings. People also search for it as guardrails or an output filter.",
+  "useCases": [
+    "The policy rules panel in an AI security settings screen",
+    "A moderation queue where blocked model responses are reviewed",
+    "The guardrails toggle on a model configuration page"
+  ],
+  "faqs": [
+    {
+      "q": "What does an LLM firewall icon represent?",
+      "a": "It represents the guard that decides what a model is not allowed to say, covering output filtering and policy enforcement rather than the model itself."
+    },
+    {
+      "q": "Where should the LLM firewall icon appear in an interface?",
+      "a": "Use it wherever output policy is set or checked: moderation dashboards, guardrail settings and any screen where blocked responses are listed."
+    }
+  ]
+}

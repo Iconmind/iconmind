@@ -1,0 +1,24 @@
+{
+  "slug": "pin-off",
+  "sourceHash": "e2bb45d27ec76101",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Unpin icon for releasing pinned items",
+  "description": "The unpin icon stands for releasing an item so it no longer stays on top, and it appears in menus and toolbars next to a pinned entry.",
+  "overview": "Pinning keeps a note, tab or message at the top of a list, and unpinning releases it so it returns to its normal place. Products show the unpin action in the same menu or toolbar spot where the pin control sat, so the toggle reads as one action. It also appears on hover over a pinned row and in the settings of any saved view that holds items in place.",
+  "useCases": [
+    "The context menu of a pinned note in a notes list, offering to release it",
+    "A hover control on a pinned tab in a project board column",
+    "The toggle beside a saved filter that keeps matching items at the top"
+  ],
+  "faqs": [
+    {
+      "q": "What does the unpin icon mean?",
+      "a": "It shows the action that releases an item so it no longer stays on top. It is the reverse of pinning, and it usually sits where the pin control was."
+    },
+    {
+      "q": "Where does an unpin action appear in an interface?",
+      "a": "Common spots are the context menu of a pinned row, a hover control on a pinned item, and the settings of a saved view that holds items in place."
+    }
+  ]
+}

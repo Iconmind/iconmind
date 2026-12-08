@@ -1,0 +1,24 @@
+{
+  "slug": "workflow",
+  "sourceHash": "f694a1a56d6c3314",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Workflow icon for steps that run in sequence",
+  "description": "Steps that run in order without supervision: the workflow icon marks automation and sequence settings in a product.",
+  "overview": "A workflow is a set of steps that run in order automatically, without anyone watching them. For a product team, that means showing users where a sequence is defined, how its steps are ordered, and whether it is currently running unattended. People also search for this concept as orchestration, and the icon marks the places where that sequencing is set up and monitored.",
+  "useCases": [
+    "The automation settings screen where a sequence of steps is defined",
+    "A run history list showing which unattended jobs finished and which failed",
+    "The step order panel in a DAG editor, where each stage is placed in sequence"
+  ],
+  "faqs": [
+    {
+      "q": "What does the workflow icon mean?",
+      "a": "It stands for steps that run in order automatically, without anyone watching them. The icon marks automation and sequence settings, so it appears wherever a product defines or monitors an ordered set of steps."
+    },
+    {
+      "q": "When should I use the workflow icon instead of a flow or sequence icon?",
+      "a": "Use it where the point is unattended automation: a sequence that runs on its own. A flow or sequence icon suits places where the order of steps is the subject, such as a DAG editor or a step list."
+    }
+  ]
+}

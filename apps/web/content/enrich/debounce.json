@@ -1,0 +1,24 @@
+{
+  "slug": "debounce",
+  "sourceHash": "202141162e59eb5c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Debounce icon for throttling event bursts",
+  "description": "The Debounce icon marks a trigger that fires once after a burst of events settles, as seen in automation settings.",
+  "overview": "Debounce means a burst of rapid firings is collapsed into one call once the input stops changing. For anyone building automation or event handling, it is the setting that keeps a noisy source from starting the same job dozens of times. It shows up in trigger configuration, rate limit controls and anywhere a stream of events needs to settle before work begins.",
+  "useCases": [
+    "The trigger delay field in an automation rule builder",
+    "A rate limit control on a webhook or event source",
+    "The settling option in a search box that fires on typing"
+  ],
+  "faqs": [
+    {
+      "q": "What does debounce mean in an automation trigger?",
+      "a": "It means many rapid firings are collapsed into one, so the trigger runs only once things settle instead of on every event in the burst."
+    },
+    {
+      "q": "When should I use the Debounce icon instead of a plain trigger icon?",
+      "a": "Use it where the setting controls how a burst of events is coalesced or throttled, such as a delay field or a rate limit control, rather than the trigger itself."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-timeout",
+  "sourceHash": "dcd4a3b955f9571d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent timeout icon for stopped or expired runs",
+  "description": "The agent timeout icon marks a run that was stopped for taking too long, shown on run status badges and execution logs.",
+  "overview": "For anyone building agent tooling, a timeout is the state where a run is stopped because it exceeded its allowed time. The icon gives that state a consistent mark, so a stopped run reads differently from a failed or finished one. It appears wherever run status is shown, including execution logs and history views, and covers what people search for as a wall clock limit.",
+  "useCases": [
+    "The status column of a run history table, marking runs that hit the time limit",
+    "A run detail panel showing why an execution ended early",
+    "The filter chip for timed-out runs in an agent execution log"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent timeout icon mean?",
+      "a": "It marks a run that was stopped because it took too long, shown as the agent ring with an hourglass between two lines."
+    },
+    {
+      "q": "When should I show this icon instead of a failure icon?",
+      "a": "Use it when a run ended because it reached its time limit, so the stop reads as a timeout rather than a failure or a normal finish."
+    }
+  ]
+}

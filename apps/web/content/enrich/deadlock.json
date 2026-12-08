@@ -1,0 +1,24 @@
+{
+  "slug": "deadlock",
+  "sourceHash": "1495c9ec5c4a2739",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Deadlock icon for stuck thread states",
+  "description": "A deadlock icon stands for stuck threads: each one waits for the other to move, so nothing progresses in the run.",
+  "overview": "A deadlock means two or more threads each hold something the other needs, so every one of them waits and none can move. For a product team this is a state to surface clearly rather than leave buried in logs. It shows up in debugger thread views, concurrency reports and run status panels where a stalled process needs to be spotted quickly.",
+  "useCases": [
+    "The thread state column of a debugger, marking rows caught in a mutual wait",
+    "A run summary panel that flags a stalled process before it reaches the user",
+    "The status badge on a job queue entry where stuck threads block progress"
+  ],
+  "faqs": [
+    {
+      "q": "What does a deadlock mean for threads?",
+      "a": "Each thread is waiting for another to move, and because the wait goes both ways, none of them can continue. The state stays stuck until something outside breaks the cycle."
+    },
+    {
+      "q": "Where should a deadlock icon appear in a debugger?",
+      "a": "Put it next to the thread or process that is stuck, in a state column or status badge, so the stalled entry stands out from threads that are still running."
+    }
+  ]
+}

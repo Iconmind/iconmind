@@ -1,0 +1,24 @@
+{
+  "slug": "locked-block",
+  "sourceHash": "ced5620fed45d438",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Locked block icon for read-only code",
+  "description": "The Locked block icon stands for a section of code that cannot be edited. It marks read-only regions in a code editor or diff view.",
+  "overview": "A locked block tells anyone reading a file that a region is protected and will not accept edits. In a product, it appears wherever code is shown but not changed: generated files, vendored dependencies, or sections owned by another team. Showing the lock next to the block saves people from trying to type into lines that reject input, and it explains why a diff or form field is disabled.",
+  "useCases": [
+    "The gutter marker on a generated file in a code editor",
+    "A disabled editing pane for a protected region in a review tool",
+    "The status label on a vendored dependency shown in a file tree"
+  ],
+  "faqs": [
+    {
+      "q": "What does a locked block mean in code?",
+      "a": "It marks a region that is read-only, such as generated code or a protected section, so readers know the lines cannot be edited in place."
+    },
+    {
+      "q": "When should a locked block icon appear in an editor?",
+      "a": "Show it beside any region that rejects edits, including generated files and protected sections, so people do not try to change lines that are read-only."
+    }
+  ]
+}

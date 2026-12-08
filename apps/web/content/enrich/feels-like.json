@@ -1,0 +1,24 @@
+{
+  "slug": "feels-like",
+  "sourceHash": "c5100a44d0e77715",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Feels like icon for apparent temperature",
+  "description": "The Feels like icon stands for apparent temperature, the reading a forecast shows to describe how the air feels on the skin.",
+  "overview": "Feels like describes the gap between the measured air temperature and what a person actually notices outside, which wind, humidity and sun can shift in either direction. In a product it appears wherever a forecast is shown, usually as a second reading under the main temperature or as a line in an hourly breakdown. People search for it as real feel when they want to know how a day will land before they leave the house.",
+  "useCases": [
+    "The secondary reading under the current temperature on a weather app home screen",
+    "An hourly forecast row that pairs each measured temperature with its apparent value",
+    "The daily summary card in a forecast widget, shown beside the high and low"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Feels like icon mean in a weather app?",
+      "a": "It labels the apparent temperature, the reading that says how the air feels on the skin rather than what the thermometer measures. Forecasts show it next to the actual temperature."
+    },
+    {
+      "q": "When should I use the Feels like icon instead of a plain thermometer?",
+      "a": "Use it wherever the screen reports apparent temperature or real feel, and keep the plain thermometer for the measured air temperature so the two readings stay distinct."
+    }
+  ]
+}

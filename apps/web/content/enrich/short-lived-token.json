@@ -1,0 +1,24 @@
+{
+  "slug": "short-lived-token",
+  "sourceHash": "a30e887e100b5a3d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Short-lived token icon for temporary auth",
+  "description": "Auth screens use the short-lived token icon to show credentials that expire after a set time on purpose.",
+  "overview": "A short-lived token is a credential built to stop working after a set span, often just minutes. For anyone building auth, the concept shapes how sessions renew, how expiry is shown to users, and how a client handles a rejected token. It shows up in security settings, session lists and API credential screens, where people need to see that access is temporary.",
+  "useCases": [
+    "The token expiry field on an API credential settings page",
+    "Session management screens listing credentials that lapse after minutes",
+    "An auth error state shown when a short-lived token has expired"
+  ],
+  "faqs": [
+    {
+      "q": "What does a short-lived token mean?",
+      "a": "It is a credential that is valid only for a set span, often minutes, and then expires. The expiry is intentional, so a leaked token stops being useful soon after it is issued."
+    },
+    {
+      "q": "Where should the short-lived token icon appear in a UI?",
+      "a": "Use it next to token lifetime fields, in session or credential lists, and in messages that explain an expired token, so people can tell temporary access apart from long-lived keys."
+    }
+  ]
+}

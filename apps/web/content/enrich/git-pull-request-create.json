@@ -1,0 +1,24 @@
+{
+  "slug": "git-pull-request-create",
+  "sourceHash": "baab0199a8e383a8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Git pull request create icon for new PRs",
+  "description": "Git pull request create icon stands for opening a new pull request from a branch. It appears in repository toolbars and compare views.",
+  "overview": "Opening a pull request is how a branch moves from local work into review, so the action needs a clear entry point in any repository view. The Git pull request create icon marks that step: it starts a new pull request from the branch you are on. Teams also search for it as create pull request when they build branch pages, compare views and review queues.",
+  "useCases": [
+    "The create button on a branch page after a push, where the next step is opening a pull request",
+    "A compare view action that starts a new pull request between two branches",
+    "The empty state of a review queue, prompting the user to open a first pull request"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Git pull request create icon mean?",
+      "a": "It stands for opening a new pull request from the current branch. The plus above the pull request marks it as the create action rather than an existing request."
+    },
+    {
+      "q": "Where should a create pull request action appear in a repository interface?",
+      "a": "Place it where a branch is ready for review: on the branch page after a push, in a compare view, or in the empty state of a review queue. It should read as starting a new request, not viewing one."
+    }
+  ]
+}

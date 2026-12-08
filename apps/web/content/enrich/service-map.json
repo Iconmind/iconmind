@@ -1,0 +1,24 @@
+{
+  "slug": "service-map",
+  "sourceHash": "968105ec47b3d74d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Service map icon for service topology views",
+  "description": "The service map icon stands for a view of which services call which, used in observability dashboards and architecture screens.",
+  "overview": "A service map answers the question of who calls whom across a running system, so teams can trace a slow request or a failing dependency back to its source. It appears in observability dashboards, architecture diagrams and incident views where the connections between services matter as much as the services themselves.",
+  "useCases": [
+    "The topology view in an observability dashboard showing how requests flow between services",
+    "An incident review screen where responders trace a failing dependency back to its caller",
+    "The architecture diagram tab of a service catalogue, with nodes joined corner to corner"
+  ],
+  "faqs": [
+    {
+      "q": "What does a service map icon represent?",
+      "a": "It represents a view of service topology: four nodes joined corner to corner, showing which services talk to which. Use it wherever the connections between services are the point."
+    },
+    {
+      "q": "When should I use a service map icon instead of a general map icon?",
+      "a": "Use it for screens about service topology, call graphs or who calls whom in a distributed system. A general map icon suggests geography or navigation, which is not what these views show."
+    }
+  ]
+}

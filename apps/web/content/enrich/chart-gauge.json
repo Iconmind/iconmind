@@ -1,0 +1,24 @@
+{
+  "slug": "chart-gauge",
+  "sourceHash": "94f5e5e095cf028d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Gauge chart icon for KPI and score dials",
+  "description": "A gauge chart icon marks one number shown as a needle on a dial, the form used for KPI panels and score readouts.",
+  "overview": "A gauge chart shows one number against the range it belongs to, so a reader can judge where a value sits without reading a table. Product teams use it when a single figure matters more than a trend, such as a health score, a quota reached or a speed reading. It appears on dashboards, in summary cards and in report headers, often as the link to a fuller meter or KPI view.",
+  "useCases": [
+    "The KPI summary card at the top of an analytics dashboard",
+    "A score readout on a customer health panel",
+    "The meter view in a monitoring report header"
+  ],
+  "faqs": [
+    {
+      "q": "What does a gauge chart icon mean?",
+      "a": "It stands for a gauge chart: one number shown as a needle against its range on a dial. Use it to label a view or link that presents a single value in that form."
+    },
+    {
+      "q": "When should I use a gauge chart instead of a line chart?",
+      "a": "Use a gauge when one value and its range are the point, such as a score or a meter reading. A line chart suits change over time, which a dial does not show."
+    }
+  ]
+}

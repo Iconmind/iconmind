@@ -1,0 +1,24 @@
+{
+  "slug": "transfer-impact",
+  "sourceHash": "ed95490708f87161",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Transfer impact assessment icon",
+  "description": "Use the transfer impact assessment icon where teams record and review cross-border data transfer risk.",
+  "overview": "A transfer impact assessment is the check a team runs before personal data leaves for another country, weighing what could go wrong and what safeguards apply. In a product it marks the record of that review, so privacy and security teams can find it later and show their reasoning. People often reach it through the search term tia.",
+  "useCases": [
+    "The transfer risk register in a privacy compliance dashboard",
+    "A review step in the workflow for approving a new data processor",
+    "The detail panel of a saved assessment for a third country transfer"
+  ],
+  "faqs": [
+    {
+      "q": "What does a transfer impact assessment cover?",
+      "a": "It covers the risks of moving personal data to another country: what the destination's legal position means for the data and which safeguards the transfer relies on."
+    },
+    {
+      "q": "When should a team run a transfer impact assessment?",
+      "a": "Before personal data is sent to a third country, and again when the destination, the data or the safeguards change, so the recorded reasoning stays current."
+    }
+  ]
+}

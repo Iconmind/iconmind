@@ -1,0 +1,24 @@
+{
+  "slug": "type-agent",
+  "sourceHash": "1209730d1de83108",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Typing agent icon for computer-use automation",
+  "description": "A typing agent icon marks keyboard automation by a computer-use agent. It fits a control that lets an agent type into an app.",
+  "overview": "A typing agent is a computer-use agent that enters text into real applications rather than an API. For a product team, the concept covers the moment an agent takes over the keyboard: filling a field, completing a form or drafting text inside software a person would otherwise type in. It shows up in agent activity logs, permission prompts and run timelines where someone needs to see that typing was part of the task.",
+  "useCases": [
+    "The permission prompt that asks before an agent types into a desktop app",
+    "An activity log entry showing a computer-use agent filled a form field",
+    "The step list of an agent run where keyboard automation is the current action"
+  ],
+  "faqs": [
+    {
+      "q": "What does a typing agent icon mean?",
+      "a": "It stands for a computer-use agent that types into real applications, so the icon marks keyboard automation rather than an API call."
+    },
+    {
+      "q": "Where should a typing agent icon appear in an interface?",
+      "a": "Places where someone reviews or allows agent typing: permission prompts, run timelines and activity logs that record a field being filled."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "smoke-test",
+  "sourceHash": "96f0de5150a2d2df",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Smoke test icon for a quick check",
+  "description": "The smoke test icon stands for the fast check that a thing runs at all. It appears beside a pipeline stage or a deploy status.",
+  "overview": "A smoke test is the first check after a build or deploy: does the service start, and does the main path respond at all? In a product it shows up as a pipeline stage, a deploy status row or a health badge, so a team can see quickly that a release came up before deeper tests run.",
+  "useCases": [
+    "The first stage of a CI pipeline, before the full test suite runs",
+    "A deploy status row that reports whether the new build came up",
+    "A health badge on a service dashboard after a release"
+  ],
+  "faqs": [
+    {
+      "q": "What does a smoke test check?",
+      "a": "It is the quick check that the thing runs at all: the build starts and the main path responds. Deeper tests come after it."
+    },
+    {
+      "q": "When should the smoke test icon appear in a pipeline view?",
+      "a": "Place it on the stage that runs right after a build or deploy, so the quick check reads as the first gate before the full test suite."
+    }
+  ]
+}

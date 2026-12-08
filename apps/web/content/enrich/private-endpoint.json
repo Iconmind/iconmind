@@ -1,0 +1,24 @@
+{
+  "slug": "private-endpoint",
+  "sourceHash": "4799dd21d1e180de",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Private endpoint icon for internal VPC routes",
+  "description": "Network diagrams use the private endpoint icon to show a route that ends inside the VPC at a lock, never on the public internet.",
+  "overview": "A private endpoint keeps traffic inside the VPC, so a connection ends at a lock rather than on the public internet. Teams building cloud networks use it to mark routes and services that stay internal. It shows up in network topology diagrams, endpoint configuration screens and security reviews. People also search for it as a VPC endpoint when they want to confirm a service has no public IP.",
+  "useCases": [
+    "The endpoint list on a VPC network settings page, marking which routes stay internal",
+    "A network topology diagram showing a service reached through a private link",
+    "The connection details panel for a database that has no public IP"
+  ],
+  "faqs": [
+    {
+      "q": "What does a private endpoint icon mean in a network diagram?",
+      "a": "It marks a route that ends inside the VPC at a lock, so the connection never reaches the public internet. It is used to show that a service is reached internally."
+    },
+    {
+      "q": "When should I use the private endpoint icon instead of a general network icon?",
+      "a": "Use it when the point you are labelling is the internal end of a route, such as a VPC endpoint or a private link. A general network icon does not say the route stays off the public internet."
+    }
+  ]
+}

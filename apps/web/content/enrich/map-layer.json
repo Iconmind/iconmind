@@ -1,0 +1,24 @@
+{
+  "slug": "map-layer",
+  "sourceHash": "fee8c3fc32a8eba9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Map layers icon for overlay and layer controls",
+  "description": "The map layers icon stands for stacked map content, used where a map screen lets people turn overlays on or off.",
+  "overview": "Map layers covers the idea that a map can carry more than one set of content at a time: the base map, plus overlays drawn on top. In a product, it marks the place where someone chooses which of those sets to show, so a map screen can stay readable while extra detail is available on demand. Searches for layer control and map style layers usually land here.",
+  "useCases": [
+    "The layer control button in the corner of a full screen map view",
+    "A settings panel where a user switches overlays such as routes or labels on and off",
+    "The map style layers list in an admin tool for configuring a base map"
+  ],
+  "faqs": [
+    {
+      "q": "What does the map layers icon mean?",
+      "a": "It stands for two sheets over one another, the map and what is drawn on top of it, so it signals a control for choosing which overlays appear on a map."
+    },
+    {
+      "q": "When should I use the map layers icon instead of a plain menu icon?",
+      "a": "Use it where the choice is specifically about what is drawn over the map, such as an overlay toggle or a layer control, so people can tell it apart from a general options menu."
+    }
+  ]
+}

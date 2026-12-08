@@ -1,0 +1,24 @@
+{
+  "slug": "scrollbar",
+  "sourceHash": "66635210edfec882",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scrollbar icon for scroll thumb and overflow",
+  "description": "Scrollbar icon: a thumb along the right edge of content, used to show scroll position and how much of a long view is left to read.",
+  "overview": "A scrollbar tells a reader where they are in a view that runs past the edge of the screen, and how much is left below. For anyone building a product, it is the small piece of interface that makes overflow legible, so panels, side sheets and long forms do not feel endless. It shows up beside scroll settings, in layout previews and wherever a designer needs to mark the scroll thumb as part of a screen.",
+  "useCases": [
+    "The scroll position indicator on a long settings panel",
+    "A layout preview that marks the scroll thumb along the right edge",
+    "Overflow controls in a design tool's panel properties"
+  ],
+  "faqs": [
+    {
+      "q": "What does a scrollbar icon mean in an interface?",
+      "a": "It stands for the thumb that rides along the right edge of content, showing how far a reader has moved through a long view and how much remains below."
+    },
+    {
+      "q": "When should I use a scrollbar icon instead of a plain arrow?",
+      "a": "Use it when the point is position within overflowing content, such as a scroll thumb setting or a layout preview, rather than the act of moving up or down."
+    }
+  ]
+}

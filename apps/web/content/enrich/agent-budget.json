@@ -1,0 +1,24 @@
+{
+  "slug": "agent-budget",
+  "sourceHash": "aeec7bb153dd267a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent budget icon for run spend limits",
+  "description": "The agent budget icon marks the spend a run has used against its cap, shown on run detail and cost panels.",
+  "overview": "A run costs money as it works, and the agent budget concept gives that spend a ceiling. Product teams show it wherever someone watches a run: a meter of what has been used against what may be spent, so a run can be paused or stopped before it goes past the cap. It also appears in settings where the token allowance for a run is set.",
+  "useCases": [
+    "The cost summary panel on a single agent run detail page",
+    "A settings field where the spend limit for a run is entered",
+    "A warning state on the run list when spend nears the cap"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent budget icon mean?",
+      "a": "It stands for what a run has spent so far against what it may spend. The ring and bars show used against allowed, so the icon marks spend tracking and the cap that limits a run."
+    },
+    {
+      "q": "Where should a spend limit icon appear in an agent tool?",
+      "a": "Put it where spend is set or watched: the run detail cost panel, the field that sets a token allowance, and any run list state that flags a run close to its cap."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "heap-snapshot",
+  "sourceHash": "c54eb34d533c9e59",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Heap snapshot icon for memory capture",
+  "description": "Capture memory at a moment in time with the heap snapshot icon, which marks the control that records what a running app still holds.",
+  "overview": "A heap snapshot records what is in memory at one moment, so you can compare captures and find what is still holding on. In a product, it marks the action that takes the capture and the list of captures already taken. Developers often search for it as a memory snapshot when they are chasing a leak.",
+  "useCases": [
+    "The capture button on a memory profiler panel",
+    "A list of saved heap snapshots in a debug session",
+    "The empty state shown before the first memory snapshot is taken"
+  ],
+  "faqs": [
+    {
+      "q": "What does a heap snapshot actually capture?",
+      "a": "It records what is in memory at one moment, so you can see which objects are still held and compare that against a later capture."
+    },
+    {
+      "q": "When would I use a heap snapshot instead of a profile?",
+      "a": "Use it when you need to see what is still held in memory at a point in time, such as when tracking down something that is not being released."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "query-embed",
+  "sourceHash": "2eaa68889179b678",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Query embedding icon for question vectors",
+  "description": "A query embedding icon labels the point where a user question becomes a vector for retrieval against an index.",
+  "overview": "A query embedding is what a search system produces when it converts a typed question into a vector, so the question can be matched against stored vectors. In a retrieval product it shows up around search inputs, encoder settings and index configuration, wherever teams check how a question is prepared before it is compared.",
+  "useCases": [
+    "The search box on a retrieval dashboard, where a typed question is encoded before matching",
+    "Encoder settings panel for choosing which model turns the query into a vector",
+    "Debug view showing the vector produced from a user question before it reaches the index"
+  ],
+  "faqs": [
+    {
+      "q": "What does a query embedding represent?",
+      "a": "It is the vector a search system builds from a user question, so the question can be compared against vectors already stored in an index."
+    },
+    {
+      "q": "Where should the query embedding icon appear in a product?",
+      "a": "Next to search inputs, encoder settings and any debug view that shows the vector built from a question before retrieval runs."
+    }
+  ]
+}

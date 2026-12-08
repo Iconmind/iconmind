@@ -1,0 +1,24 @@
+{
+  "slug": "serverless",
+  "sourceHash": "c9a1906fe79f06d8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Serverless icon for managed functions and FaaS",
+  "description": "Deploying a function without a server to manage: the Serverless icon marks the place in a product where managed code runs.",
+  "overview": "Serverless means code runs as managed functions, so a team ships logic without owning or maintaining a machine. In a product it appears wherever functions are listed, deployed or watched, and the term also covers FaaS and edge function setups. Use it to label the area where managed code runs and to set it apart from resources a team provisions itself.",
+  "useCases": [
+    "The function list in a cloud console where deployed serverless functions are shown",
+    "A deploy step that publishes a function without a machine to manage",
+    "An edge function settings panel for code that runs close to the request"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Serverless icon mean?",
+      "a": "It stands for code that runs as managed functions, with no machine you own or maintain. The icon marks the places in an interface where those functions are deployed, listed or configured."
+    },
+    {
+      "q": "Where does a serverless icon belong in a cloud console?",
+      "a": "Put it on the function list, the deploy step and any settings panel for managed or edge functions, so people can tell managed code apart from resources they provision themselves."
+    }
+  ]
+}

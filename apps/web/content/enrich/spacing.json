@@ -1,0 +1,24 @@
+{
+  "slug": "spacing",
+  "sourceHash": "8eae4a4e673058cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Spacing icon for gaps and margins",
+  "description": "The spacing icon marks gaps, margins and padding in a layout, and it shows up in design tools and layout settings panels.",
+  "overview": "Spacing covers the distance between elements: the gaps, margins and padding that decide how a layout breathes. In a product it appears wherever someone sets or inspects that distance, from a design tool's alignment panel to a settings screen for layout density. Designers and developers search for it as the distance between things when they need a control that names the gap directly.",
+  "useCases": [
+    "The gap control in a design tool's alignment panel",
+    "A layout settings screen for margin and padding values",
+    "The spacing token section of a design system reference"
+  ],
+  "faqs": [
+    {
+      "q": "Does the spacing icon mean margin or padding?",
+      "a": "It covers both, plus gaps: the icon stands for the distance between things in a layout, so it suits any control that sets margin, padding or the gap between elements."
+    },
+    {
+      "q": "Where should the spacing icon sit in an interface?",
+      "a": "Put it next to the control that sets or inspects distance, such as a gap field in an alignment panel or a margin and padding section in layout settings."
+    }
+  ]
+}

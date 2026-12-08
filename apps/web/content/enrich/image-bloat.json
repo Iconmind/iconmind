@@ -1,0 +1,24 @@
+{
+  "slug": "image-bloat",
+  "sourceHash": "b16769674b9bd309",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image bloat icon for large image size",
+  "description": "Build and registry screens use the image bloat icon to flag a container image that is far larger than it needs to run.",
+  "overview": "Image bloat means a container image carries far more than the workload needs to run, so it takes longer to move and store. Teams watch for it on build output, registry listings and deploy checks, where a size figure next to an image is the first sign. Also searched as large image, it marks the point where someone should look at what went into the build.",
+  "useCases": [
+    "The size column of a container registry listing that flags oversized images",
+    "A build pipeline summary showing which image grew past its usual size",
+    "The deploy review step where an engineer checks image size before release"
+  ],
+  "faqs": [
+    {
+      "q": "What does image bloat mean?",
+      "a": "It describes a container image that is far larger than what it needs to run, usually because more was packed into it than the workload requires."
+    },
+    {
+      "q": "Where should an image bloat icon appear in a product?",
+      "a": "Next to size figures on build output, registry listings and deploy checks, so a large image or a slim image target is easy to spot at a glance."
+    }
+  ]
+}

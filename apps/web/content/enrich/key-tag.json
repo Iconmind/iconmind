@@ -1,0 +1,24 @@
+{
+  "slug": "key-tag",
+  "sourceHash": "f679c16b6b6030d5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key tag icon for labelled key names",
+  "description": "The key tag icon stands for a named credential, the label that tells one key apart from another in a key list.",
+  "overview": "A key tag gives a credential a name, so a person can tell one key from another when several are in play. In a product it shows up wherever keys are listed, renamed or picked for a task, such as credential settings or a key management screen. Developers often search for it as a labelled key.",
+  "useCases": [
+    "The key name field in a credential settings form",
+    "Each row of a key management list, beside the label that identifies the key",
+    "The picker where a user chooses which named credential to attach to a request"
+  ],
+  "faqs": [
+    {
+      "q": "What does the key tag icon mean?",
+      "a": "It stands for a labelled key: a credential with a name attached, so it can be told apart from other keys in a list or settings screen."
+    },
+    {
+      "q": "When should I use a key tag instead of a plain key icon?",
+      "a": "Use the key tag when the point is the name or label that identifies a credential, such as a key list or a key name field. A plain key icon suits a general key or access action."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "special-token",
+  "sourceHash": "e13f00a88eb0ab99",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Special token icon for control markers",
+  "description": "A special token icon stands for a control marker in a sequence that is not a word, shown in tokenizer and prompt tooling.",
+  "overview": "A special token is a control marker a model reads as part of a sequence even though it is not a word. Teams that build tokenizer views, prompt editors or inference logs use it to flag these markers apart from ordinary text, so a reviewer can see where a control boundary sits. It also appears in documentation as control-token.",
+  "useCases": [
+    "The token list in a tokenizer inspection panel, marking entries that are not words",
+    "A prompt editor showing where a control marker is inserted in the sequence",
+    "Inference log rows that separate control markers from generated text"
+  ],
+  "faqs": [
+    {
+      "q": "What does a special token mean in a model sequence?",
+      "a": "It is a control marker that the model reads as part of the sequence but that is not a word. Tokenizer views and prompt tools use it to mark boundaries and instructions apart from ordinary text."
+    },
+    {
+      "q": "When should I use the special token icon instead of a text icon?",
+      "a": "Use it when the item you are labelling is a control marker rather than readable content, such as a boundary or instruction token in a tokenizer list, a prompt editor or an inference log."
+    }
+  ]
+}

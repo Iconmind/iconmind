@@ -1,0 +1,24 @@
+{
+  "slug": "test-agent",
+  "sourceHash": "a3599f2364154a54",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test agent icon for automated test suite runs",
+  "description": "Running the test suite on its own is what the test agent icon stands for. It sits in build and QA screens.",
+  "overview": "A test agent takes the test suite off people's hands: it runs the checks so nobody has to remember to start them. In a product it shows up wherever automated verification is configured or reported, such as a pipeline step, an agent list or a run history. Teams that search for a testing agent or qa agent use it to label the component that executes those checks.",
+  "useCases": [
+    "The agent list on a CI settings page, marking the entry that runs the test suite",
+    "A pipeline step card showing that automated checks have started",
+    "The run history row where a completed test pass is recorded"
+  ],
+  "faqs": [
+    {
+      "q": "What does the test agent icon mean?",
+      "a": "It stands for an agent that runs the test suite so nobody has to remember to start it. Use it wherever automated checks are configured or reported."
+    },
+    {
+      "q": "Where should a test agent icon appear in an interface?",
+      "a": "Put it on the screen that lists agents, on the pipeline step that triggers the checks, or beside a run result so people can see the suite was executed."
+    }
+  ]
+}

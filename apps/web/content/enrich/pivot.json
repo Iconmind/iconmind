@@ -1,0 +1,24 @@
+{
+  "slug": "pivot",
+  "sourceHash": "3bcb1e3a36f29101",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pivot icon for long to wide table data",
+  "description": "The Pivot icon marks the step that turns rows into columns, so a long table becomes a wide one in a data pipeline or report builder.",
+  "overview": "Pivoting changes a long table, where each row holds one value, into a wide table where those values become columns. For a product team this is the transform step that makes data readable in a report or ready for a model. It shows up in pipeline builders and in table tools that let someone reshape data before it is charted.",
+  "useCases": [
+    "The transform step in a pipeline builder where a long table is reshaped into a wide one",
+    "A column layout control in a report builder that turns row values into headers",
+    "The preview panel of a data quality check showing a table before and after a pivot"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Pivot icon mean?",
+      "a": "It stands for rows turning into columns: the reshape step that takes a long table and makes it wide, often called long to wide."
+    },
+    {
+      "q": "Where would a pivot table icon appear in a tool?",
+      "a": "Next to a transform step in a pipeline builder, a column layout control in a report builder, or a preview that compares a table before and after reshaping."
+    }
+  ]
+}

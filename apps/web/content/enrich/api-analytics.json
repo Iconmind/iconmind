@@ -1,0 +1,24 @@
+{
+  "slug": "api-analytics",
+  "sourceHash": "5c5d1e8e120ffa54",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "API analytics icon for endpoint metrics",
+  "description": "The API analytics icon marks screens that report request volume and usage breakdown across endpoints in a service.",
+  "overview": "API analytics covers the numbers behind a running service: which endpoints are hit, by whom, and how hard. Teams building a product use it to watch request volume, spot the endpoints that carry the most traffic, and read a usage breakdown before changing an API. It shows up on monitoring dashboards and in developer portals where endpoint metrics are reviewed.",
+  "useCases": [
+    "The traffic panel of an API dashboard showing request counts per endpoint",
+    "A usage breakdown view that ranks endpoints by how often they are called",
+    "The metrics summary on a developer portal page for a single API key"
+  ],
+  "faqs": [
+    {
+      "q": "What does the API analytics icon mean?",
+      "a": "It represents the reporting side of an API: request volume per endpoint, who is calling, and how hard each one is hit. It is used where endpoint metrics and usage breakdowns are shown."
+    },
+    {
+      "q": "Where should an API analytics icon appear in a dashboard?",
+      "a": "Place it on the navigation entry or panel that opens request counts and usage breakdowns, so people can tell the reporting view apart from settings, keys or documentation."
+    }
+  ]
+}

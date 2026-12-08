@@ -1,0 +1,24 @@
+{
+  "slug": "budget-exceeded",
+  "sourceHash": "07f757a7db876f7e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Budget exceeded icon for overspent accounts",
+  "description": "The budget exceeded icon marks the moment spending passes the amount that was set, shown on an account or project summary.",
+  "overview": "Budget exceeded signals that spending has gone past the amount someone set, so the interface needs to make that clear without hiding the numbers. It appears on account summaries, project headers and alert rows where a limit has been crossed. People also search for over-budget when they want to mark an account that has gone past its cap.",
+  "useCases": [
+    "The alert row on an account summary where spending has passed the set limit",
+    "A project header badge that switches on when the budget is overspent",
+    "The warning state on a monthly spending report that has gone over its cap"
+  ],
+  "faqs": [
+    {
+      "q": "What does the budget exceeded icon mean?",
+      "a": "It marks the state where more has been spent than was set, using the budget envelope with an exclamation on its note. Use it wherever an account or project has gone over its limit."
+    },
+    {
+      "q": "When should I show the over-budget icon instead of a plain warning?",
+      "a": "Show it when the specific problem is spending past a set amount, not a general warning. The exclamation on the note ties the alert to the budget itself, so the reason for the warning stays clear."
+    }
+  ]
+}

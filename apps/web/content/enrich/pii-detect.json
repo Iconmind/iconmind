@@ -1,0 +1,24 @@
+{
+  "slug": "pii-detect",
+  "sourceHash": "9d714fd910e6f9e8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "PII detection icon for privacy scanning tools",
+  "description": "PII detection icon: it labels the control that finds personal data in text so a reviewer can check or redact it.",
+  "overview": "PII detection covers the work of finding personal data, such as names, addresses or account numbers, inside text a product handles. Teams building privacy or compliance tools use it to mark scanning steps, flag results and route documents to a reviewer. It also appears in data mapping screens where records are checked before export or sharing.",
+  "useCases": [
+    "The scan results panel of a privacy review tool, next to each flagged passage of text",
+    "A data mapping table column that marks records containing personal data",
+    "The confirmation dialog shown before a document is exported to an outside party"
+  ],
+  "faqs": [
+    {
+      "q": "What does the PII detection icon mean?",
+      "a": "It stands for finding personal data inside a stream of text. The eye over a pupil shows a scanner spotting the parts of a document that identify a person, so a reviewer can check or remove them."
+    },
+    {
+      "q": "Where should a PII scanner icon appear in an interface?",
+      "a": "Place it on the control or screen that starts or reports a scan for personal data, such as a review panel, a results list or a warning shown before a document leaves the product."
+    }
+  ]
+}

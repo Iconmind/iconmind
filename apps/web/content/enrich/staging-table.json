@@ -1,0 +1,24 @@
+{
+  "slug": "staging-table",
+  "sourceHash": "1cc6e3f6d782fe83",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Staging table icon for raw data landing zones",
+  "description": "The staging table icon stands for the raw landing area in a data pipeline, shown wherever loaded records wait before transformation.",
+  "overview": "In a data pipeline, the staging table is the first stop: loaded records land there unchanged before cleaning, joining or modelling happens. Teams building or documenting a warehouse use the symbol to mark that raw layer on diagrams, so it is clear where source data arrives and where transformation starts. Also searched as a landing zone, it keeps the boundary between raw and processed data visible.",
+  "useCases": [
+    "The raw layer box in a warehouse architecture diagram",
+    "A pipeline monitoring screen showing rows landed but not yet transformed",
+    "The source-to-target mapping sheet where the landing table is named"
+  ],
+  "faqs": [
+    {
+      "q": "What does a staging table icon represent in a data pipeline?",
+      "a": "It marks the raw landing point where loaded data sits before any cleaning or transformation. It shows where source records arrive and where processing begins."
+    },
+    {
+      "q": "Is a staging table the same as a landing zone?",
+      "a": "People often use the terms together: the landing zone is the raw area where data first arrives, and the staging table is the table that holds those records before transformation."
+    }
+  ]
+}

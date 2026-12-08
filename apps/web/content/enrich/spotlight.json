@@ -1,0 +1,24 @@
+{
+  "slug": "spotlight",
+  "sourceHash": "db047bffc8ffada8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Spotlight icon for quick search overlays",
+  "description": "Spotlight icon: a search overlay that opens over the current screen so a few typed letters bring up a record or action.",
+  "overview": "Spotlight covers the pattern where a search field opens on top of whatever screen a person is on, and a few typed letters bring back a matching record or command. Product teams use it to give keyboard users a fast route to anything in the app without leaving the page. It shows up in headers, keyboard shortcut hints and empty states that invite a quick find.",
+  "useCases": [
+    "The search field in a header that opens a quick find overlay over the current page",
+    "A keyboard shortcut hint in a menu listing the command palette search",
+    "The empty state of a records list inviting a quick find across the workspace"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Spotlight icon mean in an interface?",
+      "a": "It marks a quick search overlay: a field that opens above the current screen so someone can type a few letters and see a matching record or command appear."
+    },
+    {
+      "q": "When should I use a Spotlight icon instead of a plain search icon?",
+      "a": "Use it where search opens as an overlay on top of the page, as with a command palette search or quick find, rather than a search field built into the page layout."
+    }
+  ]
+}

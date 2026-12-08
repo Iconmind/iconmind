@@ -1,0 +1,24 @@
+{
+  "slug": "trace-span",
+  "sourceHash": "c06fd6f039630271",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Trace span icon for timing a single call",
+  "description": "The trace span icon stands for the bar that shows how much time one call took, and it appears in traces and latency views.",
+  "overview": "A trace span is the unit that records how long one call took inside a request, so a developer reading a trace can see where time went. In an observability product, the span bar shows up in trace waterfalls, latency breakdowns and per-call detail panels. People also search for it as a span bar, which is the horizontal shape that carries the duration.",
+  "useCases": [
+    "The span bar in a trace waterfall, showing how long each call took",
+    "A latency breakdown panel that lists every call in a request",
+    "The per-call detail view opened from a slow trace"
+  ],
+  "faqs": [
+    {
+      "q": "What does the trace span icon represent?",
+      "a": "It represents a trace span, the bar that shows how much of the time one call took. Use it wherever a trace or latency view needs to mark a single call's duration."
+    },
+    {
+      "q": "Where does a span bar belong in a trace view?",
+      "a": "Place it beside the call it measures, as in a waterfall or latency breakdown, so the bar lines up with the duration it reports."
+    }
+  ]
+}

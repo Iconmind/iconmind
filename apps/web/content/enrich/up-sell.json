@@ -1,0 +1,24 @@
+{
+  "slug": "up-sell",
+  "sourceHash": "e5ae59397d088b49",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Upsell icon for upgrade offer prompts",
+  "description": "An upsell icon marks the prompt that offers a bigger version of what a user already has, such as a higher tier or added capacity.",
+  "overview": "An upsell is the moment a product puts a larger or higher tier in front of someone who is already choosing or buying. For a team building a storefront or a subscription flow, the icon labels that prompt so it reads as an offer rather than a warning or an error. It appears on pricing tables, in checkout summaries and in account screens where a plan can be raised.",
+  "useCases": [
+    "The suggested plan card on a pricing table, set beside the tier the visitor picked",
+    "Checkout order summary, next to the option to move up to a larger bundle",
+    "Account billing screen, on the button that opens available upgrade offers"
+  ],
+  "faqs": [
+    {
+      "q": "What does the upsell icon mean?",
+      "a": "It marks a prompt that offers a bigger version of a product, such as a higher tier or a premium version, next to the option the user is already considering."
+    },
+    {
+      "q": "When should an upsell icon be shown instead of a plain button?",
+      "a": "Use it where an upgrade offer sits beside a lower tier, so the choice reads as a suggested better option and stays distinct from the main purchase action."
+    }
+  ]
+}

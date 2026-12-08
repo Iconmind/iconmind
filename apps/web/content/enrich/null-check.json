@@ -1,0 +1,24 @@
+{
+  "slug": "null-check",
+  "sourceHash": "9714fb70959038ef",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Null check icon for empty or missing values",
+  "description": "The null check icon marks a test for empty, missing or blank values in a record, shown in data quality panels and validation steps.",
+  "overview": "A null check answers a simple question about a record: is anything missing, empty or blank here? For teams building data pipelines and quality tooling, it labels the rule or result that catches absent values before they reach a report or a model. It shows up in validation settings, data quality summaries and column profiling views.",
+  "useCases": [
+    "The validation rule list on a data quality dashboard, next to a check for empty cells",
+    "A column profile panel showing how many rows are blank or missing",
+    "The review step of an import, flagging records with empty required fields"
+  ],
+  "faqs": [
+    {
+      "q": "What does a null check mean in data quality?",
+      "a": "It is a test that looks for empty, missing or blank values in a record or column, so those gaps can be caught and handled before the data is used."
+    },
+    {
+      "q": "When should I use the null check icon instead of a general warning?",
+      "a": "Use it where the concern is specifically empty or missing values, such as a validation rule or a column profile, rather than a general error state."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "list-tree",
+  "sourceHash": "cd8fc8a2eff25e68",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "List tree icon for nested hierarchy views",
+  "description": "The list tree icon marks nested items shown under a parent, as in file browsers and outline panels that expand.",
+  "overview": "A list tree represents content arranged as parents and children, where each level sits indented under the one above it. In a product it marks the control or panel that opens this structure, so people can read the shape of a hierarchy at a glance and drill into a branch. It appears wherever nested data needs a compact entry point, from file browsers to outline panels.",
+  "useCases": [
+    "The sidebar toggle that opens a nested file browser in a code editor",
+    "An outline panel in a document editor that expands headings into sub-headings",
+    "The settings screen where categories expand into sub-categories"
+  ],
+  "faqs": [
+    {
+      "q": "What does a list tree icon mean?",
+      "a": "It stands for items arranged as a hierarchy, with children indented under their parent, so the icon points to a nested list or outline rather than a flat one."
+    },
+    {
+      "q": "When should I use a list tree icon instead of a plain list icon?",
+      "a": "Use it when the list has levels that expand and collapse, such as a tree view or outline. A flat list with no nesting is better served by a plain list icon."
+    }
+  ]
+}

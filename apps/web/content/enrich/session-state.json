@@ -1,0 +1,24 @@
+{
+  "slug": "session-state",
+  "sourceHash": "5550307524888e84",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Session state icon for per-session variables",
+  "description": "A session state icon marks data tied to a single session, like the variables an agent holds during one conversation.",
+  "overview": "Session state covers the values that belong to one running session and no other, such as the variables and conversation state an agent keeps while it works. In a product it marks the screens and controls where that per-session data is set, shown or cleared, so people can tell it apart from anything stored across sessions.",
+  "useCases": [
+    "The session variables panel in an agent debugging view",
+    "A conversation state indicator on a chat session header",
+    "The settings row where a session is reset or cleared"
+  ],
+  "faqs": [
+    {
+      "q": "What does session state mean in an AI product?",
+      "a": "It is the data that applies to one session and no other, such as the variables and conversation state an agent holds while that session runs."
+    },
+    {
+      "q": "When should I use the session state icon instead of a general settings icon?",
+      "a": "Use it where the value belongs to a single session, like a per-session variable or the conversation state of one chat, so it is not confused with settings that apply across sessions."
+    }
+  ]
+}

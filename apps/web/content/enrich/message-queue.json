@@ -1,0 +1,24 @@
+{
+  "slug": "message-queue",
+  "sourceHash": "b35efd477a8ef5d6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Message queue icon for FIFO backlog",
+  "description": "Queued messages wait their turn in a first-in, first-out backlog, and the message queue icon marks that state in a pipeline view.",
+  "overview": "For anyone building a pipeline, a message queue is where messages sit in order until a consumer picks them up. The icon marks that holding state, so a dashboard can show a backlog growing or draining without extra labels. Teams working with Kafka or SQS often use it beside a topic or queue name to show what is waiting.",
+  "useCases": [
+    "The backlog panel of a streaming dashboard, showing how many messages are waiting",
+    "A queue detail row in a job monitor, marking messages held in first-in, first-out order",
+    "The consumer lag indicator on an operations screen when processing falls behind"
+  ],
+  "faqs": [
+    {
+      "q": "What does the message queue icon mean?",
+      "a": "It stands for messages waiting their turn in a first-in, first-out backlog, the state a queue holds before a consumer processes each message."
+    },
+    {
+      "q": "Where should a message queue icon go in a dashboard?",
+      "a": "Place it beside a queue or topic name, on a backlog count, or on a consumer status row, so the waiting state reads at a glance."
+    }
+  ]
+}

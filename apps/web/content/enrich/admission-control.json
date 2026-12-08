@@ -1,0 +1,24 @@
+{
+  "slug": "admission-control",
+  "sourceHash": "b137dc8ce6ea9dd5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Admission control icon for load gating",
+  "description": "The admission control icon marks the point where requests wait for room, shown on screens that set and watch load limits.",
+  "overview": "Admission control decides whether a new request is let in or made to wait, so a service is not handed more work than it can take. In a product it appears wherever teams set those limits and watch how often traffic is turned away. The barrier stays down until there is room for more, which is the idea the drawing carries.",
+  "useCases": [
+    "The limits panel in a service configuration screen where request thresholds are set",
+    "A dashboard tile counting requests held back or rejected during a traffic spike",
+    "The gate step in a deployment pipeline that checks capacity before releasing traffic"
+  ],
+  "faqs": [
+    {
+      "q": "What does the admission control icon mean?",
+      "a": "It stands for the gate that keeps requests out until there is room for more, so a service is only given work it can handle. The barrier staying down is the idea behind the drawing."
+    },
+    {
+      "q": "Where does an admission control icon belong in an interface?",
+      "a": "Anywhere teams set or watch request limits: a threshold field in a service config, a count of held or rejected requests, or a gate step that checks capacity before traffic is released."
+    }
+  ]
+}

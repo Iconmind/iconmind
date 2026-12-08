@@ -1,0 +1,24 @@
+{
+  "slug": "block-alert",
+  "sourceHash": "7f6d8f6cef9daf57",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Block alert icon for flagged code warnings",
+  "description": "A block alert icon flags a section of code that needs attention, used in review panels and build logs.",
+  "overview": "A block alert marks a section of code that has been flagged and needs someone to look at it. In a product it appears wherever code is reviewed or built, so a developer can spot the flagged block without reading every line. Teams also search for it as a code warning, which is the same idea: a block held apart and called out.",
+  "useCases": [
+    "The inline warning shown beside a flagged block in a code review panel",
+    "A build log row where a code warning points to one block of source",
+    "The list of flagged blocks in a static analysis results screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the block alert icon mean?",
+      "a": "It stands for a block of code that needs attention. The alert mark sits between brackets, so the warning is tied to one block rather than to a whole file."
+    },
+    {
+      "q": "When should I use a block alert instead of a general alert icon?",
+      "a": "Use it when the warning belongs to a specific block of code, such as a flagged block in a review or a build log. A general alert icon fits warnings that are not tied to code."
+    }
+  ]
+}

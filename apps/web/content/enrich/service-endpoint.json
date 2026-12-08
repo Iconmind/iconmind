@@ -1,0 +1,24 @@
+{
+  "slug": "service-endpoint",
+  "sourceHash": "b1c3ff1806233086",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Service endpoint icon for private sockets",
+  "description": "A service endpoint icon marks the private socket through which a service is reached, shown in network and cloud configuration screens.",
+  "overview": "A service endpoint is the private socket a service is reached through, so the icon marks the point where traffic enters rather than the service itself. Teams building network and cloud tooling use it to label that connection point in configuration screens and topology views. It is also searched as a private socket, which matches how the symbol reads at small sizes.",
+  "useCases": [
+    "The connection settings panel where a private socket address is entered",
+    "A network topology diagram showing where each service is reached",
+    "The endpoint row in a cloud service inventory table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a service endpoint icon represent?",
+      "a": "It represents a service endpoint, the private socket in the wall that a service is reached through, so it marks the connection point rather than the service running behind it."
+    },
+    {
+      "q": "When should I use the service endpoint icon instead of a server icon?",
+      "a": "Use it when the screen is about the private socket a service is reached through, such as a connection setting or a topology link, and keep server symbols for the machines themselves."
+    }
+  ]
+}

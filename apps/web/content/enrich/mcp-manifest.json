@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-manifest",
+  "sourceHash": "a7e90e8f046600f3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP manifest icon for server metadata",
+  "description": "Server info and declared config are what the MCP manifest icon represents, shown in registry listings and version details.",
+  "overview": "An MCP manifest is what a server declares about itself: its metadata and config, the details a client or registry reads before connecting. In a product it appears wherever a server is listed or inspected, from a registry entry to a version detail view. Developers searching for server info or a declaration view can use it to label that surface.",
+  "useCases": [
+    "The server info panel of an MCP registry entry",
+    "A version detail row on a server listing page",
+    "The config summary shown before a client connects to a server"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP manifest icon represent?",
+      "a": "It represents an MCP manifest, the metadata and config a server declares about itself, so it marks places where that declaration is shown or read."
+    },
+    {
+      "q": "Where should the MCP manifest icon appear in a registry?",
+      "a": "On registry entries and server info panels, next to version details, and anywhere the declared config of a server is displayed for review."
+    }
+  ]
+}

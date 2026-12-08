@@ -1,0 +1,24 @@
+{
+  "slug": "hold-at-depot",
+  "sourceHash": "b7a9b5f243704be1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hold at depot icon for held shipments",
+  "description": "Use the Hold at depot icon where an order waits at a facility for collection, such as a tracking status or a delivery choice.",
+  "overview": "A held shipment sits at a facility instead of going out for delivery, waiting until the recipient or someone else collects it. For a product team this is a distinct delivery state, separate from in transit and delivered, and it usually needs its own label and its own next step. It appears wherever a customer checks a parcel's progress or chooses how an order should arrive.",
+  "useCases": [
+    "The delivery status row on a parcel tracking page when an order is held at a facility",
+    "A checkout delivery option for collecting an order from a depot",
+    "The order detail panel where support staff see a shipment waiting for pickup"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Hold at depot icon mean?",
+      "a": "It stands for a shipment kept at a depot or facility rather than sent out, held there until someone collects it. The warehouse roof over a pause shows the parcel waiting at the facility."
+    },
+    {
+      "q": "When would a tracking page show this icon?",
+      "a": "When an order is held at a facility for pickup, the tracking page can show this icon next to the status so the recipient knows the parcel is waiting to be collected rather than moving."
+    }
+  ]
+}

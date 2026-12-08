@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-resource-read",
+  "sourceHash": "c3c708bd9eaab2d0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP resource read icon for fetching content",
+  "description": "MCP resource read icon: it marks the action that fetches the contents of a resource the server is offering.",
+  "overview": "When a client needs the contents of something a server is offering, the MCP resource read icon marks the action that fetches it. It gives that fetch a single, recognisable symbol, so people can tell loading a resource apart from listing what is available. It shows up wherever a resource can be opened or retrieved, from a resource browser to a detail panel.",
+  "useCases": [
+    "The action button that loads a selected resource's contents into the client",
+    "A resource browser row, marking the control that retrieves the item",
+    "The empty state of a resource panel, offering to fetch the content now"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP resource read icon mean?",
+      "a": "It stands for fetching the contents of a resource the server is offering, so it marks the action that loads that content rather than the one that lists resources."
+    },
+    {
+      "q": "Where should I place the MCP resource read icon?",
+      "a": "Put it on the control that retrieves a resource's contents, such as a load button in a resource browser or the action that fetches an item into a detail panel."
+    }
+  ]
+}

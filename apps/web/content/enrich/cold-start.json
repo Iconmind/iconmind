@@ -1,0 +1,24 @@
+{
+  "slug": "cold-start",
+  "sourceHash": "8d8739f0afd5c915",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cold start icon for first request latency",
+  "description": "The cold start icon stands for the latency a function pays when it wakes on the first call, useful in traces and dashboards.",
+  "overview": "A cold start is the first call to a function that has to wake up before it can run, so that call carries extra latency the later ones do not. Teams building on serverless watch for it in request traces and latency charts, and some keep functions warm to avoid it. The term also appears as cold-boot or lambda cold start in logs and incident notes.",
+  "useCases": [
+    "The latency chart on a serverless function's monitoring page, flagging the first request after idle",
+    "A request trace where one span is longer because the function had to wake up",
+    "An alert rule that fires when cold start latency passes a threshold on a production function"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cold start mean for a serverless function?",
+      "a": "It is the first call after the function has been idle, and that call pays the latency of waking the function up before it can run. Later calls reuse the running instance and skip that cost."
+    },
+    {
+      "q": "Why do people search for lambda cold start or cold-boot?",
+      "a": "Those are other names for the same idea: the first request that has to wake a function, and the boot step it waits on. The icon marks that first call in traces and latency charts."
+    }
+  ]
+}

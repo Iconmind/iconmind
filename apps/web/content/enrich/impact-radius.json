@@ -1,0 +1,24 @@
+{
+  "slug": "impact-radius",
+  "sourceHash": "c23f2b32c919ffaf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Impact radius icon for incident blast radius",
+  "description": "Use the impact radius icon to label the scope of an incident, showing which services and systems the blast radius reaches.",
+  "overview": "When something breaks in production, the first question is how far the damage reaches. The impact radius concept answers that: it marks the boundary around a failure and the systems that fall inside it. In a product it appears on incident detail pages, status dashboards and postmortem notes, wherever the scope of impact needs a quick visual label.",
+  "useCases": [
+    "The scope summary panel on an incident detail page",
+    "A status dashboard row listing affected systems",
+    "The blast radius field in a postmortem template"
+  ],
+  "faqs": [
+    {
+      "q": "What does the impact radius icon mean?",
+      "a": "It represents how far an incident spreads from its origin, marking the affected systems that fall inside the blast radius."
+    },
+    {
+      "q": "Where should the impact radius icon appear in an incident tool?",
+      "a": "On incident detail pages, status dashboards and postmortem notes, next to any field that names the scope of impact or the affected systems."
+    }
+  ]
+}

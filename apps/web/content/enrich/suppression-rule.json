@@ -1,0 +1,24 @@
+{
+  "slug": "suppression-rule",
+  "sourceHash": "f5f950e61bc22b42",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Suppression rule icon for held back alerts",
+  "description": "A suppression rule icon marks the setting that holds alerts back on purpose, shown on rule lists and maintenance windows.",
+  "overview": "A suppression rule records why certain alerts are held back instead of paging someone. Teams building alerting tools use it to mark rules that mute notifications during planned maintenance or known noise, so responders can tell a deliberate silence from a broken check. It appears in rule lists, maintenance window settings and alert detail views.",
+  "useCases": [
+    "The rule list on an alerting settings page, marking entries that mute notifications",
+    "A maintenance window form where an engineer sets which alerts are held back",
+    "The alert detail panel showing that a notification was suppressed by a rule"
+  ],
+  "faqs": [
+    {
+      "q": "What does a suppression rule icon mean in an alerting tool?",
+      "a": "It marks a rule that holds alerts back on purpose, for example during a maintenance window, so a missing notification is understood as deliberate rather than a failure."
+    },
+    {
+      "q": "When should I use the suppression rule icon instead of a mute icon?",
+      "a": "Use it where the reason for holding alerts back matters, such as a rule list or maintenance window. A plain mute icon suits a simple on or off control without a stated cause."
+    }
+  ]
+}

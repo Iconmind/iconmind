@@ -1,0 +1,24 @@
+{
+  "slug": "unload-data",
+  "sourceHash": "35bbbbec07e4d2ca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Unload icon for exporting a table to files",
+  "description": "Exporting a table to files a system outside can read is what the Unload icon stands for, shown on pipeline steps and export controls.",
+  "overview": "Unload covers the step in a data pipeline that takes a finished table and writes it back out as files another system can read. Teams building modelling or data engineering tools use it to label export tasks, so a run log or job list shows clearly when data leaves the warehouse for a stage or an external reader. It also appears wherever someone triggers an extract by hand.",
+  "useCases": [
+    "The export task row in a pipeline run log, marking the step that writes the table out",
+    "A job detail panel showing the write to stage as the final step before handoff",
+    "The action button that runs an extract of a modelled table to files"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Unload icon mean in a data pipeline?",
+      "a": "It marks the step that writes a table back out to files a system outside can read, so it labels export tasks and the point where data leaves for an external reader."
+    },
+    {
+      "q": "Where does an unload step appear in a modelling tool?",
+      "a": "Usually as a task in a pipeline run log or job detail panel, and as the control that starts an extract of a table to files."
+    }
+  ]
+}

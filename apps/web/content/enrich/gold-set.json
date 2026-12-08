@@ -1,0 +1,24 @@
+{
+  "slug": "gold-set",
+  "sourceHash": "0704b62460fe5d19",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Gold set icon for ground truth data",
+  "description": "A gold set icon marks the examples whose correct answers are already known, used to score a model or check a test run.",
+  "overview": "A gold set is the group of examples whose correct answers are already established, so a team can compare a model's output against them. It gives an evaluation a fixed reference point when results need to be trusted. In a product it appears wherever evaluation data is curated, reviewed or reported.",
+  "useCases": [
+    "The dataset review screen where labelled examples are confirmed as ground truth",
+    "A model evaluation report showing scores against the gold standard",
+    "The data curation queue where new golden examples are added to the set"
+  ],
+  "faqs": [
+    {
+      "q": "What does a gold set mean in model evaluation?",
+      "a": "It is the collection of examples whose correct answers are known, used as the reference when scoring a model's output."
+    },
+    {
+      "q": "How is a gold set different from a training set?",
+      "a": "A gold set holds examples with confirmed answers for checking results, while a training set is the data a model learns from."
+    }
+  ]
+}

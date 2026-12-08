@@ -1,0 +1,24 @@
+{
+  "slug": "memory-namespace",
+  "sourceHash": "3ca5fce6915edf02",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory namespace icon for scoped agent memory",
+  "description": "The memory namespace icon marks where stored memories are kept apart by agent or user, as on a settings screen for memory scope.",
+  "overview": "When a product stores memories for several agents or users, each set has to stay separate so one does not read another's context. A memory namespace marks that boundary, and the icon labels the setting, list or filter where the boundary is chosen or reviewed. Developers building agent tools also use it for scoped memory, where each agent keeps its own store.",
+  "useCases": [
+    "The memory scope selector in an agent's settings panel",
+    "A per-user memory list in an admin console, grouped by account",
+    "The namespace field on a form that creates a new memory store"
+  ],
+  "faqs": [
+    {
+      "q": "What does a memory namespace mean in an AI product?",
+      "a": "It is the boundary that keeps stored memories apart by the agent or user they belong to, so each set is read only within its own scope."
+    },
+    {
+      "q": "When should the memory namespace icon appear in an interface?",
+      "a": "Beside any control that sets, filters or reviews which agent or user a stored memory belongs to, such as a scope selector or a grouped memory list."
+    }
+  ]
+}

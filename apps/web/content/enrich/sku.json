@@ -1,0 +1,24 @@
+{
+  "slug": "sku",
+  "sourceHash": "20719449726269d2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SKU icon for product and item codes",
+  "description": "A stock keeping unit is the code stock is counted by, and the SKU icon marks it in catalogue and inventory screens.",
+  "overview": "A SKU is the identifier a merchant assigns to one distinct item so stock can be counted, looked up and reordered. In a product record it appears as a short code next to the name, and it carries through order lines, stock counts and supplier lists. The icon marks the field where that code is entered or shown.",
+  "useCases": [
+    "The product code field on a merchant's add item form",
+    "Order line rows in a stock report, beside each item name",
+    "The barcode label preview on a stock keeping unit record"
+  ],
+  "faqs": [
+    {
+      "q": "What does a SKU mean in a product catalogue?",
+      "a": "It is the stock keeping unit, the code a merchant assigns to one distinct item so that stock can be counted and the item identified in orders and inventory records."
+    },
+    {
+      "q": "Where should the SKU icon appear in a merchant interface?",
+      "a": "Next to any field or column that holds the item code: the product record, order lines, stock counts and supplier lists, so the code is easy to tell apart from the product name."
+    }
+  ]
+}

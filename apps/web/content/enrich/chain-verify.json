@@ -1,0 +1,24 @@
+{
+  "slug": "chain-verify",
+  "sourceHash": "2d8f20767ea3bff0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chain verification icon for step checks",
+  "description": "Chain verification icon: a clipboard with two checks in a row, standing for each step of the reasoning checked in turn.",
+  "overview": "Chain verification covers the idea that a model's reasoning is checked one step at a time, not just at the final answer. Teams building AI products use it to mark the screens where a reasoning trace is reviewed and each step is confirmed, so a reviewer can see where a chain of thought was accepted or questioned.",
+  "useCases": [
+    "The review panel where a reasoning trace is confirmed step by step",
+    "A status badge on a model run that passed its step checks",
+    "The audit view listing each reasoning step and its verification state"
+  ],
+  "faqs": [
+    {
+      "q": "What does chain verification mean for a model's output?",
+      "a": "It means each step of the reasoning is checked in turn rather than only the final answer, so a reviewer can see which steps were confirmed and which were not."
+    },
+    {
+      "q": "Where does a chain verification icon belong in an AI product?",
+      "a": "On the screen or status label that shows a reasoning trace being reviewed, such as a step list where each check marks a confirmed step."
+    }
+  ]
+}

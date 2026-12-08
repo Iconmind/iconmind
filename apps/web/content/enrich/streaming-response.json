@@ -1,0 +1,24 @@
+{
+  "slug": "streaming-response",
+  "sourceHash": "ef88748b475c4114",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Streaming response icon for live model output",
+  "description": "A streaming response icon stands for incremental output, where the answer arrives token by token as it is written.",
+  "overview": "For teams building on a model API, a streaming response means the answer reaches the client incrementally rather than in one block at the end. The icon marks that live state wherever output is shown or configured, so people can tell a response still arriving from one already complete. Searches for SSE and token by token usually land here.",
+  "useCases": [
+    "The status line of a chat panel while the model is still writing its answer",
+    "A toggle in API settings that switches a request between streaming and a single response",
+    "The live output view of an inference log showing tokens as they arrive"
+  ],
+  "faqs": [
+    {
+      "q": "What does a streaming response mean in an AI interface?",
+      "a": "It means the model's answer is sent back incrementally, token by token, as it is written, rather than waiting for the whole answer to finish before anything appears."
+    },
+    {
+      "q": "When should the streaming response icon be shown?",
+      "a": "Show it while output is still arriving, for example in a chat panel or an inference log, so the state reads as live rather than complete."
+    }
+  ]
+}

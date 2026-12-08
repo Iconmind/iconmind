@@ -1,0 +1,24 @@
+{
+  "slug": "wishlist-share",
+  "sourceHash": "5f6f9182194eab9b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Share wishlist icon for a public wishlist",
+  "description": "The share wishlist icon stands for passing a basket of saved items to another person, and it appears beside the send wishlist action.",
+  "overview": "A wishlist is a private basket until someone else can see it. The share wishlist icon marks the moment that changes: it is the control that produces a wishlist link or sends the list to a friend, so the saved items become something another person can open and act on. It turns up on wishlist pages, on the basket itself and in the confirmation step after a list is sent.",
+  "useCases": [
+    "The send button on a saved wishlist page that produces a public wishlist link",
+    "A share action in the row menu of each item in a gift registry basket",
+    "The confirmation screen after a wishlist has been sent, offering to share it again"
+  ],
+  "faqs": [
+    {
+      "q": "What does the share wishlist icon mean?",
+      "a": "It marks the action that sends a saved basket of items to someone else, either as a wishlist link or as a direct message, so the list becomes visible to another person."
+    },
+    {
+      "q": "When should a share wishlist icon appear instead of a plain share icon?",
+      "a": "Use it where the thing being shared is a saved list of items, such as the wishlist page or the basket, so the control reads as sending that list rather than sharing the page."
+    }
+  ]
+}

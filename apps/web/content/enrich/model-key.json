@@ -1,0 +1,24 @@
+{
+  "slug": "model-key",
+  "sourceHash": "5e456d62893722ac",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model key icon for API access credentials",
+  "description": "Where a product asks for an API key to reach a model, the model key icon labels the field and the saved credential.",
+  "overview": "A model key is the credential a client presents to reach a model, so the interface has to make it clear where that key is created, stored and entered. The icon marks those moments: an empty key field during setup, a saved credential in account settings, and the state where access is missing or revoked. Searchers also look for it as a model access key.",
+  "useCases": [
+    "The API key field on a first-run setup screen for a model integration",
+    "The saved credentials list in an account settings page",
+    "The warning state shown when a request fails because no model key is set"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model key icon represent?",
+      "a": "It stands for the API key that unlocks a model: the credential a client sends to gain access, as shown by a model core beside a key."
+    },
+    {
+      "q": "Where should a model key icon appear in an interface?",
+      "a": "On the field where a key is entered, in the list of saved credentials, and in any state that tells the user access is missing or has been revoked."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "kill-switch",
+  "sourceHash": "9c665004998de459",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Kill switch icon for emergency stop controls",
+  "description": "A kill switch icon marks the emergency stop control, placed where a shutdown must be reachable at once.",
+  "overview": "A kill switch is the single control that ends activity right now, so the icon has to read as final and unmistakable wherever it appears. In a product it turns up on admin panels, security settings and monitoring dashboards, usually next to the state it would stop. People also search for it as an emergency stop, which is the same idea: one action, no confirmation steps beyond what safety requires.",
+  "useCases": [
+    "The emergency stop button on an admin panel that halts a running job",
+    "A shutdown control in the security settings of a connected device",
+    "The confirmation dialog shown before a live process is stopped"
+  ],
+  "faqs": [
+    {
+      "q": "What does a kill switch icon mean in an interface?",
+      "a": "It marks the one emergency control that ends activity immediately. The icon signals that the action is final and should be set apart from routine controls."
+    },
+    {
+      "q": "Where should a kill switch icon appear?",
+      "a": "On the screen where the running process or device is managed, next to its current state, so the shutdown control is found without searching through menus."
+    }
+  ]
+}

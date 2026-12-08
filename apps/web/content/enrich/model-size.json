@@ -1,0 +1,24 @@
+{
+  "slug": "model-size",
+  "sourceHash": "26b98d6c0d51a43f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model size icon for parameter count",
+  "description": "The model size icon stands for parameter count and memory footprint, and it marks the field where a model's scale is recorded.",
+  "overview": "Model size covers how large a model is in parameters and the footprint it takes up. For anyone building a product around models, that number decides what hardware a model runs on and what has to be downloaded. It appears in model catalogues, comparison tables and the hardware check before a model is loaded.",
+  "useCases": [
+    "The spec row of a model catalogue that lists parameter count",
+    "A comparison table column showing footprint next to context length",
+    "The VRAM fit check shown before a model is loaded locally"
+  ],
+  "faqs": [
+    {
+      "q": "What does model size measure?",
+      "a": "It covers the parameter count of a model and the footprint it occupies, so the same label can sit beside a 7b figure or a memory estimate."
+    },
+    {
+      "q": "Where should a model size icon appear in a UI?",
+      "a": "Next to the parameter count in a model catalogue, in a comparison table, or at the VRAM fit check before a model is loaded."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "injection-flaw",
+  "sourceHash": "face2fa7788b90d3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Injection flaw icon for unsafe input handling",
+  "description": "The injection flaw icon marks places where untrusted input is handled as an instruction, such as a query or command field in a form.",
+  "overview": "An injection flaw is a security weakness where input a user supplies is handled as an instruction by the system behind it, so a query or command field can change what the software does. Teams mark it in threat models, scan results and code review notes so the finding is easy to spot and fix. It is one of the common entries in the OWASP A03 category, which groups injection risks together.",
+  "useCases": [
+    "A finding row in a static analysis report listing an injection flaw in a query builder",
+    "The threat model diagram node for a form field that reaches a database command",
+    "A code review comment flagging unsafe input handling in a search endpoint"
+  ],
+  "faqs": [
+    {
+      "q": "What does an injection flaw mean in a security review?",
+      "a": "It means input supplied by a user is handled as an instruction by the system, so a field meant for data can change the query or command that runs."
+    },
+    {
+      "q": "Where does the injection flaw icon belong in a product?",
+      "a": "It fits scan reports, threat model diagrams and code review notes, marking the input path or finding that needs a fix before release."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "date-span",
+  "sourceHash": "c9866fd76be1826d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Date span icon for multi-day events and ranges",
+  "description": "A calendar with a bar across several days, the date span icon marks multi-day events and ranges in scheduling and booking screens.",
+  "overview": "A date span covers more than one day, so a product needs a way to show that a booking, event or filter runs from one date to another. The icon gives that state a single mark, distinct from a one-day entry. It appears in date pickers, booking forms and calendar views where a start and end date are set or displayed.",
+  "useCases": [
+    "The start and end fields of a booking form that reserves several nights",
+    "A calendar month view where a multi-day event is drawn as one bar",
+    "The date filter on a report that limits results to a chosen range"
+  ],
+  "faqs": [
+    {
+      "q": "What does the date span icon mean?",
+      "a": "It stands for a range of dates rather than a single day: a calendar with a bar stretching across several days, as used for a multi-day event or a start and end date."
+    },
+    {
+      "q": "When should I use it instead of a plain calendar icon?",
+      "a": "Use it where the choice or display covers more than one day, such as a booking with a start and end date or a multi-day event on a calendar. A plain calendar suits a single date."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "weather-now",
+  "sourceHash": "f44e312e8b57e32b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Weather now icon for current conditions",
+  "description": "The Weather now icon stands for the conditions at this minute, shown on a home screen or a forecast header.",
+  "overview": "Weather now covers the reading a person checks before leaving the house: what the sky is doing at this minute in one place. In a product it sits at the top of a forecast view or a location panel, where the current conditions are separated from the hourly and daily outlook. Searches for current weather often lead here.",
+  "useCases": [
+    "The summary card at the top of a forecast screen, above the hourly list",
+    "A location panel that shows the conditions for a saved city",
+    "The header of a weather app when the user opens it to check right now"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Weather now icon mean?",
+      "a": "It stands for the conditions at this minute, as opposed to a forecast for later in the day. The cloud with a clock under it carries that meaning."
+    },
+    {
+      "q": "When should I use the Weather now icon instead of a forecast icon?",
+      "a": "Use it where the screen reports the current conditions for a place, such as a summary card or a location panel. Forecast icons belong on the hourly and daily outlook."
+    }
+  ]
+}

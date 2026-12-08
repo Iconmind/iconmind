@@ -1,0 +1,24 @@
+{
+  "slug": "agent-blocked",
+  "sourceHash": "e326bbc6f0ca2cb1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent blocked icon for stalled agent runs",
+  "description": "Show the Agent blocked icon where an agent cannot go on. It fits run status badges and waiting alerts.",
+  "overview": "When an agent cannot go on, it is stuck waiting on something it does not have. The Agent blocked icon gives that state a clear mark in a product, so people scanning a list can tell a halted run from one still working. It shows up in run status columns, agent detail headers and alerts that ask someone to clear the block.",
+  "useCases": [
+    "The status column of an agent runs table, marking a run that is stuck",
+    "The header of an agent detail page when the run cannot continue",
+    "An alert banner asking an operator to clear a blocked agent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Agent blocked icon mean?",
+      "a": "It marks an agent that cannot go on because it is stuck waiting on something it does not have. The tags stuck, waiting and barred describe that state."
+    },
+    {
+      "q": "Where should I place the Agent blocked icon in an interface?",
+      "a": "Put it beside a run in a status column, in the header of an agent detail page, or in an alert that asks someone to clear the block."
+    }
+  ]
+}

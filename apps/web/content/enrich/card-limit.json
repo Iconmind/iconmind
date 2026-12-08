@@ -1,0 +1,24 @@
+{
+  "slug": "card-limit",
+  "sourceHash": "9dbcdc9a18bcbd79",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Card limit icon for spending caps",
+  "description": "The card limit icon marks the maximum a payment card can spend or hold, shown in settings, account summaries and card controls.",
+  "overview": "A card limit is the ceiling a product sets on what a payment card can spend or hold, and users need to see it clearly when they manage their money. The icon appears wherever that ceiling is set, checked or reached: card controls, account summaries and alerts when a transaction comes close to the limit. People also search for it as a spending limit or credit limit, so it suits any screen where a maximum is defined or displayed.",
+  "useCases": [
+    "The spending limit field in a card controls settings screen",
+    "An account summary row showing the remaining credit limit",
+    "The warning state when a transaction nears the daily limit"
+  ],
+  "faqs": [
+    {
+      "q": "What does the card limit icon mean?",
+      "a": "It represents the maximum a payment card can spend or hold, drawn as a card with a chevron rising to a line, showing how far the card can go."
+    },
+    {
+      "q": "Where should a card limit icon appear in an app?",
+      "a": "Use it wherever a ceiling is set or shown: card controls, account summaries, limit fields and alerts when spending approaches the maximum."
+    }
+  ]
+}

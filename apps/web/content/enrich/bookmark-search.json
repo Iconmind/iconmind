@@ -1,0 +1,24 @@
+{
+  "slug": "bookmark-search",
+  "sourceHash": "1ab74917b3f2c8ed",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bookmark search icon for finding saved items",
+  "description": "Use the bookmark search icon where people filter their saved items, such as a saved list toolbar or a search field above bookmarks.",
+  "overview": "Bookmark search covers the moment someone has saved enough items that scanning the list stops working, so they need to query what they kept. In a product it shows up as a search field above a saved list, a filter control in a bookmarks panel, or an empty state that offers to search instead of browse. People also reach it when they search bookmarks by title or tag rather than scrolling.",
+  "useCases": [
+    "The search field at the top of a saved items panel",
+    "A filter control in the bookmarks toolbar of a reading app",
+    "The empty state shown when a saved list has no matching results"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bookmark search icon mean?",
+      "a": "It stands for searching through saved items: a magnifying glass combined with a bookmark, used where people look for something they kept earlier rather than browsing the whole list."
+    },
+    {
+      "q": "Where should the bookmark search icon go in an interface?",
+      "a": "Put it on the control or field that queries saved items, such as a search box above a bookmarks list or a filter in a saved items panel, so the action reads as finding a saved item."
+    }
+  ]
+}

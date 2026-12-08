@@ -1,0 +1,24 @@
+{
+  "slug": "quantize-4bit",
+  "sourceHash": "a75a5a189a18f07d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Quantize icon for 4-bit and int8 model weights",
+  "description": "The Quantize icon marks the step where model weights are compressed to fewer bits, shown in settings and build screens.",
+  "overview": "Quantize covers the step where a model's weights are compressed to fewer bits, trading some precision for a smaller footprint. It turns up in export dialogs, build logs and model settings where a team picks a bit width such as 4-bit or int8. Searchers also reach it through quantization and gguf.",
+  "useCases": [
+    "The bit-width selector in a model export dialog",
+    "Build log lines reporting a compressed weights file",
+    "Model settings panel listing int8 and 4-bit variants"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Quantize icon mean?",
+      "a": "It marks the step where smooth weight values are rounded to a coarser step, so the model is stored in fewer bits. The tags compress, steps and bits point at the same idea."
+    },
+    {
+      "q": "Where does a quantize control belong in a model tool?",
+      "a": "Put it next to the choice of bit width, in export dialogs, build logs or settings panels where someone selects 4-bit, int8 or another precision before the weights are written out."
+    }
+  ]
+}

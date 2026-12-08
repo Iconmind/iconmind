@@ -1,0 +1,24 @@
+{
+  "slug": "pii-mask",
+  "sourceHash": "57b55566757d59da",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "PII mask icon for hiding personal data",
+  "description": "PII mask icon stands for personal data hidden before anyone reads it. It appears beside masked records and privacy controls.",
+  "overview": "Personal data usually reaches a screen before anyone decides who should see it. A PII mask marks the point where names, numbers and addresses are hidden so a record can be shared or reviewed without exposing the person behind it. Teams building compliance features put it beside masked fields, privacy toggles and audit logs.",
+  "useCases": [
+    "The privacy settings panel where an admin turns masking on for a data field",
+    "Masked rows in a customer records table, shown beside the hidden value",
+    "The audit log entry that records when personal data was hidden from a viewer"
+  ],
+  "faqs": [
+    {
+      "q": "What does a PII mask icon mean?",
+      "a": "It stands for personal data hidden before anyone reads it. The eye with a bar across it signals that a field, record or view has been masked so the underlying personal details are not shown."
+    },
+    {
+      "q": "Where should I place a PII mask icon in an interface?",
+      "a": "Put it next to any field or record where personal data is hidden, and on the controls that turn masking on or off. It also fits audit entries that note when data was masked, so reviewers can see the state at a glance."
+    }
+  ]
+}

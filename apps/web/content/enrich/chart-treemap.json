@@ -1,0 +1,24 @@
+{
+  "slug": "chart-treemap",
+  "sourceHash": "865762da97eb1056",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Treemap icon for proportional hierarchy charts",
+  "description": "Treemap icon: a chart of nested blocks whose area shows quantity. It marks chart type options and analytics widgets.",
+  "overview": "A treemap shows quantity through area: each nested block takes up space in proportion to its value, so a hierarchy fits in one view. Product teams use it when part-to-whole comparison matters more than exact numbers, such as spend by department or storage by folder. It appears in chart type pickers, dashboard widgets and report builders.",
+  "useCases": [
+    "The chart type picker in an analytics report builder",
+    "A dashboard widget showing spend broken down by department",
+    "The drill-down panel for a folder hierarchy in a storage report"
+  ],
+  "faqs": [
+    {
+      "q": "What does a treemap icon represent?",
+      "a": "It represents a treemap, a chart made of nested blocks whose area shows quantity: the bigger the block, the larger the value it stands for."
+    },
+    {
+      "q": "When should I use a treemap instead of another chart?",
+      "a": "Use it to compare parts of a whole across a hierarchy, where the relative size of each block matters more than reading exact values."
+    }
+  ]
+}

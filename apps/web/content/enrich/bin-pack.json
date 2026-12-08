@@ -1,0 +1,24 @@
+{
+  "slug": "bin-pack",
+  "sourceHash": "aa16e0cdb55824bc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bin pack icon for scheduling and placement",
+  "description": "The bin pack icon stands for placing jobs into the fewest machines, and it appears in scheduling and capacity screens.",
+  "overview": "Bin packing is the problem of fitting every job into the fewest machines, so capacity is used well and nothing is left waiting for a slot. In a product it turns up on scheduling and placement screens, where operators check utilization and move work between machines. Teams also search for it as bin packing when they describe the same idea in capacity planning docs.",
+  "useCases": [
+    "The capacity panel of a cluster dashboard, next to the utilization figure",
+    "A scheduling form where jobs are assigned to machines before a run",
+    "The empty state of a placement view when no jobs are queued yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bin pack icon mean?",
+      "a": "It stands for bin packing: every job placed into the fewest machines, which is efficient scheduling and good utilization of the hardware you already run."
+    },
+    {
+      "q": "Where should a bin pack icon appear in an interface?",
+      "a": "Put it on scheduling and placement screens, near capacity or utilization figures, and on controls that assign jobs to machines, so the concept is clear at a glance."
+    }
+  ]
+}

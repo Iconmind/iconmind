@@ -1,0 +1,24 @@
+{
+  "slug": "action-notify",
+  "sourceHash": "ef2a98daa6d3e50f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Notify action icon for workflow message steps",
+  "description": "The Notify action icon marks the workflow step that sends a message to a person, used in automation builders and alert rules.",
+  "overview": "A Notify action is the point in an automated flow where the system tells a person something happened, by message or ping. In a product it appears as a step type in a workflow builder and as the action on alert rules, so people can see at a glance that a run will send word to someone rather than change data.",
+  "useCases": [
+    "The action picker in a workflow builder, where a step is set to notify a channel",
+    "The alert rule editor, on the action that sends a message when a threshold is crossed",
+    "A run log entry showing that the notify step fired and who received it"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Notify action icon mean in a workflow?",
+      "a": "It marks the step that tells somebody about something, a ping or a message sent to a person or channel. It is an action step, not a condition or a trigger."
+    },
+    {
+      "q": "When should I use the Notify action icon instead of a plain message icon?",
+      "a": "Use it where the step itself is the action being configured or logged, such as a workflow builder or an alert rule. A plain message icon suits places where the content of a message is the subject."
+    }
+  ]
+}

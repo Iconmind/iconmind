@@ -1,0 +1,24 @@
+{
+  "slug": "long-term",
+  "sourceHash": "d7723d71df678939",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Long-term memory icon for saved context",
+  "description": "The long-term memory icon marks saved context that outlives a session. It labels durable records in agent and memory views.",
+  "overview": "Long-term memory covers what an agent keeps after a session ends: saved context, stored facts and records that persist across sessions. In a product it marks the places where that durable state is written, reviewed or cleared, so people can tell what will still be there next time from what is only held for the current run.",
+  "useCases": [
+    "The saved context list in an agent's memory settings",
+    "A badge on stored facts that persist across sessions",
+    "The durable records section of a memory management screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the long-term memory icon mean?",
+      "a": "It stands for what survives a session: persistent, durable context that an agent keeps and can reuse later, rather than state that is dropped when the session ends."
+    },
+    {
+      "q": "Where should the long-term memory icon appear in an interface?",
+      "a": "Use it wherever saved context and durable records are shown or managed, such as memory settings, saved context lists and screens where stored facts are reviewed or cleared."
+    }
+  ]
+}

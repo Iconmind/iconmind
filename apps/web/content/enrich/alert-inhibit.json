@@ -1,0 +1,24 @@
+{
+  "slug": "alert-inhibit",
+  "sourceHash": "9d1dcd0d53c62b1b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Alert inhibit icon for held back alerts",
+  "description": "The alert inhibit icon stands for a rule that suppresses one alert while a bigger one fires, shown in alert rule lists.",
+  "overview": "An inhibit rule keeps a smaller alert quiet while a larger one is already firing, so responders are not buried in duplicate pages. For anyone building alerting, the alert inhibit icon marks the rule, the suppressed alert, or the state where an alert is held back. It shows up in alert rule editors, routing tables and incident timelines.",
+  "useCases": [
+    "The rule editor where an inhibition rule links a source alert to the alerts it suppresses",
+    "An alert detail panel showing that this alert is held back by another firing alert",
+    "The routing table row that marks an alert as suppressed while a bigger incident is open"
+  ],
+  "faqs": [
+    {
+      "q": "What does an alert inhibit icon mean?",
+      "a": "It marks an alert that is held back while a bigger alert is firing. The icon stands for the inhibition rule or the suppressed state, not for the alert itself."
+    },
+    {
+      "q": "When is an alert shown as held back?",
+      "a": "When an inhibition rule matches and a source alert is already firing, the lower alert is suppressed. The icon marks that state in rule lists and alert details."
+    }
+  ]
+}

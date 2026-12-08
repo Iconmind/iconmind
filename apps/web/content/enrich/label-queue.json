@@ -1,0 +1,24 @@
+{
+  "slug": "label-queue",
+  "sourceHash": "95d3f0813a4a15e9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Label queue icon for annotation backlogs",
+  "description": "The label queue icon marks the list of rows still waiting to be annotated, shown on data quality screens and review dashboards.",
+  "overview": "A label queue is the set of rows that still need their names attached before the data can be used. For a product team, the icon marks where that pending work lives, so reviewers can see how much annotation is outstanding and move through it. It fits data quality and review screens, often next to a count of items still to be tagged.",
+  "useCases": [
+    "The pending items column on a data quality review dashboard",
+    "A badge on the annotation backlog tab showing rows still to tag",
+    "The empty state shown when a labeling queue has no rows left"
+  ],
+  "faqs": [
+    {
+      "q": "What does a label queue icon represent?",
+      "a": "It stands for rows that are waiting to be annotated with their names, the backlog of items still to be tagged before the data is ready."
+    },
+    {
+      "q": "Where should the label queue icon go in a review tool?",
+      "a": "Place it on the screen or tab that lists rows still to be annotated, and beside any count of the annotation backlog so reviewers know what is left."
+    }
+  ]
+}

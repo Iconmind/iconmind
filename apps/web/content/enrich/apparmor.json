@@ -1,0 +1,24 @@
+{
+  "slug": "apparmor",
+  "sourceHash": "502808b4d874ce34",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "AppArmor profile icon for access control",
+  "description": "The AppArmor profile icon marks a mandatory access control policy wrapped around a container, used in security and policy screens.",
+  "overview": "An AppArmor profile defines the access rules that confine a program or container, so a team can state what it may read, write or run. In a product it turns up wherever security posture is managed: policy lists, container detail pages and audit views that report which profile is loaded. People also search for it as mandatory access control, the broader model the profile belongs to.",
+  "useCases": [
+    "The security tab of a container detail page, listing the profile loaded for that workload",
+    "A policy list screen where each row names the AppArmor profile applied to a service",
+    "The audit log entry that records a denied access attempt under a profile"
+  ],
+  "faqs": [
+    {
+      "q": "What does an AppArmor profile icon mean?",
+      "a": "It stands for a mandatory access control profile: a set of rules wrapped around a program or container that limits what it can access, shown where policies are listed or inspected."
+    },
+    {
+      "q": "Is an AppArmor profile the same as SELinux?",
+      "a": "No. Both are mandatory access control systems, but AppArmor is a separate implementation with its own profiles and rule syntax, so the icon labels AppArmor policy specifically."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "feature-flag",
+  "sourceHash": "71b0796581df7a52",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Feature flag icon for staged rollouts",
+  "description": "Release dashboards use the feature flag icon to show a toggle that is on for some users and off for the rest.",
+  "overview": "A feature flag lets a team turn a feature on for some users and off for the rest without shipping new code. In a product it shows up in release dashboards and admin panels, where someone flips the toggle and watches the result. Teams also reach for it during a gradual release or when they need a kill switch for a risky change.",
+  "useCases": [
+    "The rollout percentage control on a release dashboard",
+    "A row in the admin panel listing each flag and its current state",
+    "The kill switch setting for a feature that is misbehaving in production"
+  ],
+  "faqs": [
+    {
+      "q": "What does a feature flag icon represent?",
+      "a": "It represents a toggle that is on for some users and off for the rest, the control a team uses to release a feature gradually or switch it off."
+    },
+    {
+      "q": "Where should the feature flag icon appear in an interface?",
+      "a": "Put it next to the toggle itself, in release dashboards, admin panels and settings screens where someone changes who sees a feature."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "segment",
+  "sourceHash": "93b8a968c662a093",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Segment icon for cohort and slice of users",
+  "description": "A segment icon marks the slice of a whole you mean, such as a cohort of users, and appears beside filters and group labels.",
+  "overview": "A segment is the part of the whole you mean: a slice, a cohort, or a group you have carved out to look at on its own. In a product it shows up wherever someone narrows a population, so the icon sits next to filters, group labels and saved views. It tells the reader that what follows covers only part of the data, not all of it.",
+  "useCases": [
+    "The audience picker on a report where a cohort is chosen before the numbers load",
+    "A saved segment label in a list of groups kept for reuse",
+    "The filter bar of a dashboard, marking the slice of users currently shown"
+  ],
+  "faqs": [
+    {
+      "q": "What does a segment icon mean in an analytics interface?",
+      "a": "It marks a part of the whole: a slice, a cohort or a group that has been separated out. Placing it beside a filter or label shows that the view covers only that part of the data."
+    },
+    {
+      "q": "When should I use the segment icon instead of a filter icon?",
+      "a": "Use it where the point is the group itself, such as a saved cohort or a named slice of users. A filter icon suits the act of narrowing, while the segment icon names the part you ended up with."
+    }
+  ]
+}

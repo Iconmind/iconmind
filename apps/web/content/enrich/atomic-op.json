@@ -1,0 +1,24 @@
+{
+  "slug": "atomic-op",
+  "sourceHash": "d194913d5a231222",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Atomic icon for indivisible operations",
+  "description": "An atomic icon signals an indivisible operation: it either completes fully or changes nothing. It labels safe single-step updates.",
+  "overview": "Atomic describes work that cannot be split: the whole change lands or none of it does, and nothing in between is visible to anyone else. For people building a product, that guarantee is what makes concurrent updates safe to reason about. The concept shows up in commit and transaction controls, compare-and-swap calls, and any status line that reports a write as all or nothing.",
+  "useCases": [
+    "The commit button on a database transaction panel",
+    "A compare-and-swap step in a concurrency tutorial",
+    "Status badge on a write that reports all or nothing"
+  ],
+  "faqs": [
+    {
+      "q": "What does an atomic operation mean?",
+      "a": "It is an operation that happens in full or not at all. No partial state is left behind, so other code never sees a half-finished change."
+    },
+    {
+      "q": "When should I mark something as atomic?",
+      "a": "Use it where a single indivisible step matters, such as a compare-and-swap call or a commit, so readers know the change either lands completely or is dropped."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "row-lock",
+  "sourceHash": "d4eb7dd40c38665d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Row lock icon for select for update queries",
+  "description": "A row lock icon marks the one record held during a transaction while the rest of the table stays free for other work.",
+  "overview": "A row lock is what a database takes when one record is held for the length of a transaction while other rows in the same table stay open to other sessions. For anyone building a data product, the concept matters when two processes might touch the same record at once and one has to wait. It shows up in query tools, admin tables and transaction logs where a single row is marked as held.",
+  "useCases": [
+    "The locked row indicator in a database admin table during an open transaction",
+    "A query builder hint shown when a statement uses select for update",
+    "The row level lock state in a concurrency debug panel listing held records"
+  ],
+  "faqs": [
+    {
+      "q": "What does a row lock mean in a database?",
+      "a": "It means one row is held for the duration of a transaction, so another session that wants to change that record waits, while the rest of the table stays free."
+    },
+    {
+      "q": "When should the row lock icon appear in an interface?",
+      "a": "Beside a single record that is currently held, such as a row in an admin table or a query result, so a developer can see which record is locked and which are free."
+    }
+  ]
+}

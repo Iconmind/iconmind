@@ -1,0 +1,24 @@
+{
+  "slug": "chart-bar-decreasing",
+  "sourceHash": "d1aac7f7f8f79612",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chart bar decreasing icon for ranked lists",
+  "description": "Ranked data that shrinks down the list: the chart bar decreasing icon labels report headers and sort controls.",
+  "overview": "Ranked data reads fastest when the order is visible at a glance. The chart bar decreasing icon signals that a list is sorted from largest to smallest, so a reader knows the top row holds the biggest value before scanning any numbers. It appears on report headers, dashboard summary cards and sort controls that set a descending order.",
+  "useCases": [
+    "The header of a report table sorted from largest to smallest",
+    "A dashboard summary card showing a ranked list of top items",
+    "The sort control that sets a descending order on a data table"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chart bar decreasing icon mean?",
+      "a": "It stands for ranked data sorted from largest to smallest, with the biggest value at the top of the chart and each row below it shorter."
+    },
+    {
+      "q": "When should I use it instead of a general chart icon?",
+      "a": "Use it where the order of the values matters, such as a descending sort control or a ranked report header, rather than on a chart that only shows a trend."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "trace-sampling",
+  "sourceHash": "1fd1d8858f591594",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Trace sampling icon for sampling rates",
+  "description": "Sampling rate settings in a tracing pipeline use the trace sampling icon to mark where only some spans are kept.",
+  "overview": "Trace sampling decides how much of your traffic a tracing backend actually stores, so teams keep enough spans to debug without paying to retain everything. In a product it turns up in collector configuration, sampling rate settings and pipeline dashboards that report how many traces were kept. Developers also search for it as a sampler when they wire up a new tracing pipeline.",
+  "useCases": [
+    "The sampling rate field on a tracing collector configuration screen",
+    "A pipeline dashboard tile showing how many traces were kept this hour",
+    "The sampler step in a setup wizard for a new observability pipeline"
+  ],
+  "faqs": [
+    {
+      "q": "What does the trace sampling icon mean?",
+      "a": "It shows a span bar with a funnel, meaning only some traces are kept. It marks the setting or step where a pipeline decides which spans to store."
+    },
+    {
+      "q": "Where does a sampling rate control belong in an interface?",
+      "a": "Next to the collector or pipeline settings it affects, and on any dashboard that reports how many traces were kept, so the number has a visible source."
+    }
+  ]
+}

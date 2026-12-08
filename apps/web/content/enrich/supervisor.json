@@ -1,0 +1,24 @@
+{
+  "slug": "supervisor",
+  "sourceHash": "2b3f5d2788ac3eab",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Supervisor icon for agent coordinator",
+  "description": "Use the supervisor icon to mark the orchestrator that directs other agents and decides who does what next in a multi-agent system.",
+  "overview": "In a multi-agent system, the supervisor is the orchestrator that directs other agents and decides who does what next. It often acts as the lead agent or router, assigning tasks and coordinating the flow between agents. In a product, this concept shows up wherever the hierarchy of agents is displayed, such as in agent configuration screens or run visualizations.",
+  "useCases": [
+    "The agent hierarchy panel in a multi-agent configuration screen",
+    "A run visualization that shows which agent was chosen as the lead",
+    "The routing step in a workflow builder where tasks are assigned to agents"
+  ],
+  "faqs": [
+    {
+      "q": "What does the supervisor icon represent?",
+      "a": "It represents a supervisor agent, the orchestrator that directs other agents and decides who does what next. It is used for the lead agent, manager, coordinator or router in a multi-agent system."
+    },
+    {
+      "q": "Where should I use the supervisor icon in an interface?",
+      "a": "Use it wherever the orchestrator or lead agent is shown, such as in agent hierarchy panels, run visualizations that indicate the chosen lead, or routing steps in workflow builders."
+    }
+  ]
+}

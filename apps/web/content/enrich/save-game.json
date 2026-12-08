@@ -1,0 +1,24 @@
+{
+  "slug": "save-game",
+  "sourceHash": "9e7297a511261797",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Save game icon for saving progress to a slot",
+  "description": "Saving progress to a slot is what the Save game icon marks, and it sits on pause menus and save screens where a player stores a run.",
+  "overview": "For anyone building a game, the save game concept is about letting a player write current progress into a slot and come back to it later. It shows up on pause menus, save screens and anywhere a run needs to be kept before the player leaves. People also search for it as save slot, which matches how the action is usually presented: one slot, one stored run.",
+  "useCases": [
+    "The save slot list on a pause menu, where a player picks where to store the current run",
+    "A confirmation step after choosing a slot, showing that progress will be written there",
+    "The load screen that lists saved slots so a player can return to an earlier run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the save game icon mean?",
+      "a": "It marks the action of writing current progress into a save slot, so a player can return to that run later. It stands for keeping progress rather than loading it."
+    },
+    {
+      "q": "Where does a save game icon belong in a game menu?",
+      "a": "On the pause menu, on the save screen where a slot is chosen, and on any control that confirms progress is being kept before the player leaves the game."
+    }
+  ]
+}

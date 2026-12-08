@@ -1,0 +1,24 @@
+{
+  "slug": "message-bus",
+  "sourceHash": "818ab2d80f6d73cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Message bus icon for shared event channels",
+  "description": "The message bus icon stands for one channel shared by publishers and readers, shown in event routing and topic configuration.",
+  "overview": "A message bus is the shared channel that everything publishes to and reads from, so producers and consumers never need to know about each other. In a product it appears wherever teams wire up event flow: channel lists, topic configuration and routing views. Developers often search for it under pubsub, since publish and subscribe is how most people meet the concept.",
+  "useCases": [
+    "The channel list in an event routing dashboard",
+    "A topic configuration panel where publishers and subscribers are paired",
+    "The empty state shown before any broker connection is added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a message bus icon represent?",
+      "a": "It represents one shared channel that everything publishes to and reads from, so publishers and subscribers communicate without being connected directly."
+    },
+    {
+      "q": "When should I use a message bus icon instead of a queue icon?",
+      "a": "Use it when the point is a shared channel many readers subscribe to, such as a topic or event bus, rather than a single queue that one consumer drains."
+    }
+  ]
+}

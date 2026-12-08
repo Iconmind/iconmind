@@ -1,0 +1,24 @@
+{
+  "slug": "pose",
+  "sourceHash": "b3a63b84e3d4c011",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pose icon for body keypoint detection",
+  "description": "The Pose icon stands for the body's joints as a skeleton of keypoints found in an image, shown in detection results.",
+  "overview": "Pose covers the output of a model that locates a body's joints in an image and returns them as a skeleton of keypoints. Product teams use it to label detection results, annotation tools and any view where joint positions are drawn over a photo. People also search for it as pose estimation.",
+  "useCases": [
+    "The detection results panel that draws keypoints over an uploaded photo",
+    "An annotation tool where a reviewer corrects joint positions on a frame",
+    "The model output tab listing each keypoint with its coordinates"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Pose icon represent?",
+      "a": "It represents the body's joints as a skeleton of keypoints found in an image, the output a pose model returns for a person in a photo."
+    },
+    {
+      "q": "Where should a pose icon appear in a vision tool?",
+      "a": "Next to detection results, in annotation views where keypoints are corrected, and on output tabs that list joint positions for an image."
+    }
+  ]
+}

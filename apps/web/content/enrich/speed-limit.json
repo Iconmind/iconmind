@@ -1,0 +1,24 @@
+{
+  "slug": "speed-limit",
+  "sourceHash": "81381993e95cda98",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Speed limit icon for road rules and mph limits",
+  "description": "The speed limit icon marks the posted maximum speed on a road, used on maps and in driving apps to show the current limit.",
+  "overview": "A speed limit sign tells a driver the fastest they may legally travel on a stretch of road. In a product, the same idea appears wherever posted speeds matter: route maps, navigation overlays and driving summaries. Developers building for vehicles or travel use it to mark the current limit next to a road name or a trip.",
+  "useCases": [
+    "The current road panel in a navigation app, beside the street name",
+    "A route summary listing the posted limit for each segment of a trip",
+    "The driving screen of a vehicle app, showing the limit for the road ahead"
+  ],
+  "faqs": [
+    {
+      "q": "What does a speed limit icon mean?",
+      "a": "It represents the round road sign that shows the fastest speed allowed on a stretch of road, so it marks the posted limit rather than the driver's current speed."
+    },
+    {
+      "q": "Where should a speed sign icon appear in a navigation interface?",
+      "a": "Place it next to the road name or the current route, where the posted maximum applies, so a driver can read the limit without leaving the map view."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "test-skip",
+  "sourceHash": "3383abfcccbc854b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Skip test icon for pending and skipped specs",
+  "description": "The skip test icon marks a case that was passed over without running, shown in run lists and test reports.",
+  "overview": "A skipped test is one the runner passed over without executing, so its result says nothing about whether the code works. Teams mark these cases on purpose, often while a fix is pending or a dependency is unavailable. In a product, the skip test mark appears in run summaries, suite trees and report rows, where it has to read differently from a pass or a failure at a glance.",
+  "useCases": [
+    "The results column of a test run summary, next to passed and failed counts",
+    "A suite tree row where one spec carries a skip marker and no duration",
+    "The run card of a single test that was passed over without running"
+  ],
+  "faqs": [
+    {
+      "q": "What does a skipped test mean in a run report?",
+      "a": "It means the runner passed over that test without executing it. The result records that the case was not run, so it does not show whether the code under test works."
+    },
+    {
+      "q": "When would a team mark a test as pending?",
+      "a": "A test is often marked pending while a fix is still to come or a dependency is unavailable. The skip test mark keeps it visible in the run without counting it as a pass or a failure."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "system-prompt",
+  "sourceHash": "a6a2d7e677eb53df",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "System prompt icon for fixed instructions",
+  "description": "Prompt editors use the system prompt icon to label the fixed instruction that sits above the conversation.",
+  "overview": "A system prompt is the standing instruction a language model always has before the conversation starts, so it sets the role and rules the model works under. In a product it shows up in prompt editors, agent configuration screens and debugging views where you compare the fixed instruction with the live messages. Developers often call it the system message or the preamble, and the icon gives that field a stable label.",
+  "useCases": [
+    "The system prompt field at the top of a prompt editor, above the user messages",
+    "An agent configuration screen where the fixed instruction is written and saved",
+    "A conversation debug view that separates the system message from later turns"
+  ],
+  "faqs": [
+    {
+      "q": "What does a system prompt icon represent?",
+      "a": "It represents the standing instruction a language model always has before the conversation, the fixed text that sets the role and rules for everything that follows."
+    },
+    {
+      "q": "Where does a system prompt appear in a chat interface?",
+      "a": "Usually in a prompt editor or configuration panel, kept apart from the user and assistant messages so the fixed instruction stays visible and editable."
+    }
+  ]
+}

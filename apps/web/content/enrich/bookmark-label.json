@@ -1,0 +1,24 @@
+{
+  "slug": "bookmark-label",
+  "sourceHash": "a70dbde71c71e38e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bookmark label icon for saved items and tags",
+  "description": "A bookmark label icon marks a saved item filed under a tag or folder, shown in lists, sidebars and save dialogs.",
+  "overview": "For a product team, a bookmark label means a saved item that carries a tag or sits in a folder, so people can find it again by category rather than by memory. It turns up in saved-item lists, sidebar trees and the save dialog where someone picks a tag or folder before confirming. Searches for tagged bookmark often land on the same idea: a save that is filed, not just stored.",
+  "useCases": [
+    "The folder picker in a save dialog, shown beside the chosen tag",
+    "A sidebar tree where saved items are grouped under labels",
+    "The tag column of a saved-items list, marking each filed entry"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bookmark label icon mean?",
+      "a": "It represents a bookmark filed under a tag or a folder, so the saved item is grouped by category rather than left in a single flat list."
+    },
+    {
+      "q": "When should I use a bookmark label instead of a plain bookmark icon?",
+      "a": "Use the label version when the action or state involves choosing a tag or folder, such as a save dialog or a grouped sidebar. A plain bookmark fits a simple save toggle."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "server",
+  "sourceHash": "2882e200030f6044",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Server icon for backend host and rack unit",
+  "description": "A server icon marks the backend host that answers requests, used in infrastructure lists and status panels.",
+  "overview": "For anyone building a product, a server is the backend host that answers requests, the machine behind the interface. It shows up in infrastructure lists, environment pickers and status panels where people check what is running and where it lives. Searches for host or rack unit usually land on the same symbol.",
+  "useCases": [
+    "The host column of a deployment dashboard listing each backend machine",
+    "A status panel showing which server answers requests for an environment",
+    "The rack unit row in an infrastructure inventory table"
+  ],
+  "faqs": [
+    {
+      "q": "What does the server icon mean?",
+      "a": "It stands for a server, the machine that answers requests and acts as the backend host. It is used wherever a product shows the hardware or host behind a service."
+    },
+    {
+      "q": "When should I use the server icon instead of a cloud icon?",
+      "a": "Use it when the item is a specific machine or host, such as a rack unit or a named backend. A cloud symbol suits an abstract provider or region rather than one host."
+    }
+  ]
+}

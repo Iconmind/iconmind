@@ -1,0 +1,24 @@
+{
+  "slug": "delivery-slot",
+  "sourceHash": "b93d403c807c9969",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delivery slot icon for choosing a time",
+  "description": "Delivery slot icon: the day and hour chosen for a drop. It shows up in checkout time pickers and in the delivery details of an order.",
+  "overview": "A delivery slot is the day and hour a customer picks for a drop, so the interface has to show the choice clearly at the moment it is made and again when the order is reviewed. The icon marks that choice wherever a scheduled delivery is set or confirmed, and it also labels the field that holds the date and time.",
+  "useCases": [
+    "The time picker step of checkout where the customer chooses a delivery day and hour",
+    "The delivery details row of an order summary showing the confirmed slot",
+    "A reschedule control on an order tracking page where the drop time can be changed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the delivery slot icon mean?",
+      "a": "It stands for the day and hour chosen for a drop, shown as a calendar with a clock in it. Use it wherever a scheduled delivery date and time is set, shown or changed."
+    },
+    {
+      "q": "Where should a delivery slot icon go in checkout?",
+      "a": "Put it on the step where the customer chooses a delivery time, and repeat it in the order summary beside the confirmed date and hour so the choice is easy to check before the order is placed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "box-sealed",
+  "sourceHash": "be0be6b03d04c71f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Box sealed icon for tamper evident parcels",
+  "description": "The box sealed icon marks a parcel that is taped shut and ready to leave the warehouse, shown on dispatch and tracking screens.",
+  "overview": "A sealed box tells the person packing or receiving an order that the parcel is closed and has not been opened since it was taped. In a product it appears at the point where an order moves from packing to dispatch, and again on tracking pages where the buyer checks the state of a delivery. Teams also use it to label tamper evident packaging, where the tape crossing the lid is the proof that nothing was disturbed.",
+  "useCases": [
+    "The dispatch confirmation step of an order tracking page",
+    "A packing checklist row that marks the parcel as taped shut",
+    "The status badge on a warehouse queue for orders ready to ship"
+  ],
+  "faqs": [
+    {
+      "q": "What does a box sealed icon mean?",
+      "a": "It stands for a parcel that is shut and taped, so the contents are enclosed and the package is ready to send or has arrived intact."
+    },
+    {
+      "q": "When should I use a sealed package icon instead of an open box?",
+      "a": "Use the sealed package when the parcel is closed and on its way, and an open box when the screen is about unpacking, returns or the contents inside an order."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "action-http",
+  "sourceHash": "84d01547389a721e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "HTTP action icon for webhook requests",
+  "description": "An HTTP action icon stands for the workflow step that calls a URL or webhook. Use it wherever a request leaves your automation.",
+  "overview": "In an automation builder, an HTTP action is the step that sends a request to a URL, webhook or API and hands the response back to the rest of the flow. The icon labels that step so people reading a workflow can see at a glance where an outside service gets called. It also fits menus of available actions and logs of outgoing requests.",
+  "useCases": [
+    "The action picker in a workflow builder, next to the option that sends a request to a URL",
+    "A node on the automation canvas that calls a webhook when an earlier step finishes",
+    "The log entry for an outgoing API request in a run history view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the HTTP action icon mean in a workflow?",
+      "a": "It marks the step that calls a URL, webhook or API. When you see it on a node or in an action list, the step sends a request out and passes the response to the next part of the flow."
+    },
+    {
+      "q": "Is a webhook the same as an HTTP action?",
+      "a": "A webhook is one kind of HTTP action: the step makes a request to a URL you supply. The icon covers any step that calls a URL or API, so it fits webhook steps and general request steps alike."
+    }
+  ]
+}

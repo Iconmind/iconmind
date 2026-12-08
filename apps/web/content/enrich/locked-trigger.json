@@ -1,0 +1,24 @@
+{
+  "slug": "locked-trigger",
+  "sourceHash": "747f65110bf6b8de",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Locked trigger icon for permissioned events",
+  "description": "The locked trigger icon marks an event that only permitted people can fire, shown on permission settings and protected action menus.",
+  "overview": "A locked trigger means an event fires only for people who hold the right permission, so the control that starts it stays closed to everyone else. In a product it appears beside actions that are gated by roles or access rules, and on the settings screens where those rules are set. Search results often reach it through the phrase protected event, which describes the same idea.",
+  "useCases": [
+    "The permission column of an event list, marking actions that only some roles can fire",
+    "A role editor where an admin grants or revokes the right to fire a protected event",
+    "The confirmation step before a restricted action runs, showing that access is checked"
+  ],
+  "faqs": [
+    {
+      "q": "What does a locked trigger icon mean?",
+      "a": "It marks a trigger that only permitted people can fire. The padlock shows the event is protected by a permission check, so access is limited to the roles or users who hold that right."
+    },
+    {
+      "q": "When should a locked trigger be shown instead of a plain trigger?",
+      "a": "Show it wherever the event is gated by a permission, such as an action menu or an event list, so people can see before they act that firing it requires access they may not have."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "heap-dump",
+  "sourceHash": "b8bdd0fa82116c6f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Heap dump icon for memory snapshot files",
+  "description": "On a profiling or diagnostics screen, the heap dump icon marks the action that writes the heap out to a file.",
+  "overview": "A heap dump is the whole heap written out to a file so it can be read later, often after a crash or a memory problem. For a product team, the concept covers both the action that captures the snapshot and the saved file that gets opened in an analysis tool. It shows up in profiling panels, diagnostic menus and crash reports, and the saved output is often an hprof or heap snapshot file.",
+  "useCases": [
+    "The capture button on a memory profiling panel that writes the current heap to a file",
+    "A row in a crash report listing the heap dump attached to the incident",
+    "The file type label shown when a saved hprof is opened in an analysis tool"
+  ],
+  "faqs": [
+    {
+      "q": "What does a heap dump icon represent?",
+      "a": "It represents the whole heap written out to a file so it can be examined later, and it marks either the action that captures the snapshot or the saved file itself."
+    },
+    {
+      "q": "Where does the heap dump icon appear in a tool?",
+      "a": "It usually sits on the capture control of a memory profiling panel, on the entry for a saved heap snapshot file, or beside a dump attached to a crash report."
+    }
+  ]
+}

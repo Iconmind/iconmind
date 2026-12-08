@@ -1,0 +1,24 @@
+{
+  "slug": "chat-alert",
+  "sourceHash": "1a4a2f0241f7970e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat alert icon for urgent message warnings",
+  "description": "A chat alert icon flags a message that needs attention now, used on conversation lists and notification badges.",
+  "overview": "A chat alert tells someone building a product that a message in a conversation needs attention now, rather than waiting with the rest of the inbox. It shows up where conversations are listed, on notification badges, and in message headers that carry a warning. Developers also search for it as message-square-warning when they need a bubble with a mark inside.",
+  "useCases": [
+    "The unread thread row in a team chat sidebar, flagged when a message is urgent",
+    "A notification badge on the chat tab of a support app while an alert is open",
+    "The header of an open conversation that contains a message needing attention now"
+  ],
+  "faqs": [
+    {
+      "q": "What does a chat alert icon mean?",
+      "a": "It shows a speech bubble with an exclamation mark inside, standing for a message that needs attention now rather than a routine unread item."
+    },
+    {
+      "q": "When should I use a chat alert instead of a plain chat bubble?",
+      "a": "Use the plain bubble for ordinary conversations and the chat alert where a message is urgent, such as a flagged thread or a notification badge that calls for attention."
+    }
+  ]
+}

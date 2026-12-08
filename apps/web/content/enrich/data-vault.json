@@ -1,0 +1,24 @@
+{
+  "slug": "data-vault",
+  "sourceHash": "6bbd2f36b2214c43",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data vault icon for insert-only data models",
+  "description": "Mapping an insert-only model? The data vault icon marks hubs, links and satellites in a data engineering diagram.",
+  "overview": "A data vault gives a data engineering team a way to model history as an append-only record: hubs hold business keys, links record relationships, and satellites carry the descriptive detail. The pattern suits teams that need to keep every change rather than overwrite it, so the model stays auditable as sources evolve. In a product it appears in data architecture diagrams, modelling documentation and warehouse lineage views, often labelled with the phrase hub link satellite.",
+  "useCases": [
+    "The architecture diagram on a data modelling page, showing hubs, links and satellites as separate layers",
+    "A warehouse lineage view that traces a satellite back to its hub and link",
+    "The insert-only model section of a data engineering style guide"
+  ],
+  "faqs": [
+    {
+      "q": "What does the data vault icon represent?",
+      "a": "It represents the data vault modelling pattern: hubs for business keys, links for relationships between them, and satellites for descriptive attributes, with history added and never edited."
+    },
+    {
+      "q": "When should I use the data vault icon instead of a generic database icon?",
+      "a": "Use it when the diagram or label refers to the insert-only model itself, such as a hub link satellite layout, rather than to a single stored database or table."
+    }
+  ]
+}

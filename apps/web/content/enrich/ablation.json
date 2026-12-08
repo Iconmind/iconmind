@@ -1,0 +1,24 @@
+{
+  "slug": "ablation",
+  "sourceHash": "69517b72f1115394",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Ablation icon for leave one out testing",
+  "description": "The ablation icon marks a test that removes one part of a system to see what breaks, used in model evaluation screens.",
+  "overview": "An ablation means taking one part of a system out and seeing what breaks, so you can tell how much that part was contributing. For teams building models or pipelines, it is a way to isolate a component and test it against the whole. The concept shows up in evaluation dashboards, experiment lists and results tables where runs are compared.",
+  "useCases": [
+    "The run configuration panel where a component is switched off for an ablation study",
+    "Results tables that compare a full model against a leave one out variant",
+    "An experiment list row labelled as an isolate and test run"
+  ],
+  "faqs": [
+    {
+      "q": "What does an ablation icon mean?",
+      "a": "It stands for taking one part of a system out and seeing what breaks, so the effect of that component can be measured against the full system."
+    },
+    {
+      "q": "Where does an ablation control appear in a product?",
+      "a": "Usually in evaluation and experiment screens: run setup panels, results tables and lists where a full run is compared with one that leaves a component out."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "trigger",
+  "sourceHash": "0f64d53b28bebde1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Trigger icon for event and webhook rules",
+  "description": "The trigger icon marks the event that starts an automation, such as a webhook or a rule firing. Use it wherever a workflow begins.",
+  "overview": "A trigger is the event that starts an automation, a workflow or an agent, so this icon marks the point where something begins running. It shows up in rule builders, webhook settings and event logs, often as the first step in a flow. Developers searching for an on-event symbol will find it labels the condition that fires a job.",
+  "useCases": [
+    "The starting step of a workflow builder, where the event that fires the automation is chosen",
+    "A webhook settings panel listing the event that calls an external service",
+    "The event log entry showing which rule fired and started a job"
+  ],
+  "faqs": [
+    {
+      "q": "What does a trigger mean in an automation?",
+      "a": "It is the event that sets an automation, a workflow or an agent running. Without a trigger, nothing fires, so it sits at the start of the flow."
+    },
+    {
+      "q": "When should I use the trigger icon instead of a bolt?",
+      "a": "Use it where you mean the event that starts a workflow, such as a webhook or an on-event rule. The bolt is a related tag for the same idea of something firing."
+    }
+  ]
+}

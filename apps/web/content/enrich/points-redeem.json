@@ -1,0 +1,24 @@
+{
+  "slug": "points-redeem",
+  "sourceHash": "6e3475eb1383e5e1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Redeem points icon for loyalty checkout flows",
+  "description": "Spend points at checkout with the redeem points icon, shown next to the option that applies a loyalty balance to an order total.",
+  "overview": "Redeem points covers the moment a customer chooses to pay with a loyalty balance rather than money. In a product it marks the control that applies stored points to an order, and it also labels the summary line that shows how much was taken off. Shoppers often search for it as spend points, so keep the label close to the icon.",
+  "useCases": [
+    "The apply points toggle in the payment section of a checkout",
+    "A rewards page button that converts a points balance into store credit",
+    "The order summary line showing points redeemed against the total"
+  ],
+  "faqs": [
+    {
+      "q": "What does the redeem points icon mean?",
+      "a": "It shows a payment card with an arrow dropping, standing for points spent instead of money. Use it wherever a customer applies a loyalty balance to an order."
+    },
+    {
+      "q": "Where should the redeem points icon go at checkout?",
+      "a": "Place it next to the option that applies a points balance, and again on the summary line that records how much was taken off the total."
+    }
+  ]
+}

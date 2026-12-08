@@ -1,0 +1,24 @@
+{
+  "slug": "context-pin",
+  "sourceHash": "62ebc02ebbc908be",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context pin icon for pinned context that stays",
+  "description": "The context pin icon marks a piece of context that stays in the window no matter what else is dropped, used in AI and LLM settings.",
+  "overview": "For anyone building an AI or LLM product, a context pin means a piece of context the user has chosen to keep in the window, whatever else gets dropped. It shows up wherever people manage what the model sees: prompt editors, context window panels and settings for what is always included.",
+  "useCases": [
+    "The context window panel where a user pins a document so it stays included",
+    "A prompt editor control that marks a snippet as always include",
+    "The settings row for sticky context that survives trimming"
+  ],
+  "faqs": [
+    {
+      "q": "What does a context pin mean in an AI product?",
+      "a": "It marks a piece of context that stays in the context window no matter what else is dropped, so the user can count on it being included."
+    },
+    {
+      "q": "Where should the context pin icon appear?",
+      "a": "In the context window panel, the prompt editor and any settings for always include or sticky context, next to the item the user has pinned."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "citation-link",
+  "sourceHash": "f38a7a554562c767",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Citation link icon for sources and references",
+  "description": "A citation link icon marks the point where a claim is joined to the source behind it, so a reader can open the reference and check it.",
+  "overview": "A citation link stands for traceability: a statement in a product is tied to the document, page or record it came from. Teams building search and retrieval features use it wherever output needs checking, such as answers that carry footnotes or summaries that point back to the original passage. It also suits any screen where a reader follows a reference to confirm a fact.",
+  "useCases": [
+    "The footnote marker next to a generated answer in a search assistant",
+    "A source panel beside a retrieved passage in a document viewer",
+    "The reference column of a research summary table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a citation link icon mean?",
+      "a": "It represents a claim joined to the source it rests on, so the reader can follow the reference and check the statement against the original document."
+    },
+    {
+      "q": "When should I show a citation link instead of plain text?",
+      "a": "Use it where a statement depends on a source the reader may want to verify, such as a generated answer, a summary or a quoted passage with a footnote."
+    }
+  ]
+}

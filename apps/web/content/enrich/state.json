@@ -1,0 +1,24 @@
+{
+  "slug": "state",
+  "sourceHash": "cb8c36a863c6f282",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "State icon for current values and snapshots",
+  "description": "A snapshot of the current values is what the State icon stands for, and it appears wherever a screen shows what is true right now.",
+  "overview": "State means the snapshot of current values at a given moment, the record of what is true right now rather than a history or a plan. For a team building an agent or a memory feature, the icon marks the place where that snapshot is read, compared or reset. It shows up on panels that display an agent's stored values and on controls that capture the present moment.",
+  "useCases": [
+    "The memory panel of an agent settings screen, labelled with the current values",
+    "A snapshot control that captures what is true right now before a change",
+    "The status row of a session view showing the stored state at a glance"
+  ],
+  "faqs": [
+    {
+      "q": "What does the State icon mean?",
+      "a": "It stands for a snapshot of the current values, the record of what is true right now. Teams use it to label panels and controls that show or capture the present moment."
+    },
+    {
+      "q": "Where does a state icon belong in an agent interface?",
+      "a": "It belongs wherever the current values are shown or captured: a memory panel, a snapshot control, or a status row that reports what is true right now."
+    }
+  ]
+}

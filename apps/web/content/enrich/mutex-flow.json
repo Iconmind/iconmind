@@ -1,0 +1,24 @@
+{
+  "slug": "mutex-flow",
+  "sourceHash": "2557c3b9ab99ba8e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mutex icon for one at a time locking",
+  "description": "The mutex icon stands for mutual exclusion, where a lock lets one task hold a shared resource at a time.",
+  "overview": "A mutex represents mutual exclusion: a lock that lets one task hold a shared resource at a time while others wait. In a product it appears wherever concurrent work needs guarding, such as a locking diagram, a thread state panel or a configuration screen for a shared queue.",
+  "useCases": [
+    "The lock state column of a thread inspector showing which task holds a shared resource",
+    "A concurrency diagram in developer docs where one worker holds the mutex and others wait",
+    "The settings row for a shared queue that allows one consumer at a time"
+  ],
+  "faqs": [
+    {
+      "q": "What does a mutex icon mean?",
+      "a": "It stands for mutual exclusion: a lock that gives one task at a time exclusive access to a shared resource, so other tasks wait until the lock is released."
+    },
+    {
+      "q": "Where should the mutex icon appear in an interface?",
+      "a": "Place it wherever locking is shown or configured, such as a thread state panel, a concurrency diagram or a setting for a shared resource that allows one holder at a time."
+    }
+  ]
+}

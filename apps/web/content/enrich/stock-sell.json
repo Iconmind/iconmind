@@ -1,0 +1,24 @@
+{
+  "slug": "stock-sell",
+  "sourceHash": "d5efc7a2cd1d13ca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sell stock icon for exit position orders",
+  "description": "Sell stock icon marks the action of disposing of shares, used on trade tickets and position rows where a holding is closed.",
+  "overview": "Sell stock covers the moment a holding is closed: a trader disposes of shares and the position leaves the portfolio. In a trading or investing product it appears on order tickets, position rows and confirmation steps, so the action reads clearly before anything is submitted. Searches for exit position often land here too.",
+  "useCases": [
+    "The sell button on a single position row in a portfolio table",
+    "The order type selector on a trade ticket for disposing shares",
+    "A confirmation dialog shown after an exit position request is submitted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the sell stock icon mean?",
+      "a": "It stands for selling a holding: the candle with a minus in it represents a share being disposed of, so the icon marks the action of closing a position."
+    },
+    {
+      "q": "Where should a sell stock icon appear in a trading interface?",
+      "a": "On the controls and screens tied to closing a holding: the sell action on a position row, the order ticket where shares are disposed of, and the confirmation step after the order is sent."
+    }
+  ]
+}

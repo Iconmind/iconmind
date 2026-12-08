@@ -1,0 +1,24 @@
+{
+  "slug": "environment",
+  "sourceHash": "c694171d7603680e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Environment icon for deploy targets and stages",
+  "description": "Environment icon stands for the dev, staging or production tier a deploy targets, used in release and pipeline screens.",
+  "overview": "An environment label tells everyone which tier a change is heading for: development, staging or production. Teams put it next to a deploy action, a pipeline run or a status badge so nobody promotes a build to the wrong place. It is also searched as a deploy target or tier marker.",
+  "useCases": [
+    "The deploy button on a release page, showing which tier the build will reach",
+    "A status badge on a pipeline run listing dev, staging or prod",
+    "The environment selector in a project settings panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the environment icon mean in a deploy pipeline?",
+      "a": "It marks the tier a deploy targets: development, staging or production. Placed beside a deploy action or pipeline run, it shows where a build is going before anyone confirms it."
+    },
+    {
+      "q": "When should a release screen show an environment icon?",
+      "a": "Whenever a change can reach more than one tier. The icon next to the deploy control or status badge names the target, so a promotion to production is not mistaken for a staging run."
+    }
+  ]
+}

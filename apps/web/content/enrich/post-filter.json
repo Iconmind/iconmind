@@ -1,0 +1,24 @@
+{
+  "slug": "post-filter",
+  "sourceHash": "3eced789e90a52a5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Post-filter icon for narrowing search results",
+  "description": "A post-filter icon marks results narrowed after the search. Use it where a product thins its matches before display.",
+  "overview": "Post-filtering means the search runs first and the results are narrowed afterwards, so the list a user sees is smaller than the set that was retrieved. For anyone building a retrieval or search product, the concept separates the moment of finding from the moment of choosing what to show. It shows up in settings, pipeline diagrams and result panels where a filter is applied after the search step.",
+  "useCases": [
+    "The filter controls above a search results list, applied after the query has run",
+    "A retrieval pipeline diagram showing the narrowing step after the search stage",
+    "The empty state shown when post-filtering removes every match from a result set"
+  ],
+  "faqs": [
+    {
+      "q": "What does post-filtering mean in search?",
+      "a": "It means the search runs first and the results are narrowed afterwards, so filtering happens on the matches that were already found rather than on the query itself."
+    },
+    {
+      "q": "When should I use the post-filter icon instead of a filter icon?",
+      "a": "Use it where the narrowing happens after retrieval, such as a results panel or a pipeline step. A plain filter icon suits filtering that is part of the query itself."
+    }
+  ]
+}

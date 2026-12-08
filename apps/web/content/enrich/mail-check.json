@@ -1,0 +1,24 @@
+{
+  "slug": "mail-check",
+  "sourceHash": "8d8c0407e641eef1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mail check icon for delivered mail",
+  "description": "Use the mail check icon to show delivered mail or a confirmed address, as seen in inbox status lines and signup confirmation steps.",
+  "overview": "Mail check covers two related states a product often needs to show: a message that has arrived and an address that has been confirmed. Teams place it wherever a user needs to see that delivery or verification is done, such as a sent message's status or a completed email confirmation. Searchers also look for it as email verified, which fits the check in the envelope's pocket.",
+  "useCases": [
+    "The delivery status line under a sent message in an inbox",
+    "The confirmation step of a signup flow after the email link is opened",
+    "The verified badge beside an address in account settings"
+  ],
+  "faqs": [
+    {
+      "q": "What does the mail check icon mean?",
+      "a": "It shows an opened envelope with a check in its pocket, standing for mail that has been delivered or an address that has been confirmed."
+    },
+    {
+      "q": "When should I use mail check instead of a plain mail icon?",
+      "a": "Use it when the state matters: a message that has arrived or an address that is confirmed. A plain mail icon fits places where no status is being shown."
+    }
+  ]
+}

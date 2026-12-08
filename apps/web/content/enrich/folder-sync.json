@@ -1,0 +1,24 @@
+{
+  "slug": "folder-sync",
+  "sourceHash": "55330ca6d8eb2198",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder sync icon for mirrored directory states",
+  "description": "The folder sync icon marks a folder kept in step with its copy elsewhere, and it appears on sync status rows and settings toggles.",
+  "overview": "Folder sync covers the case where a directory on one machine or drive is kept in step with a copy somewhere else. In a product it shows up wherever people check that the two sides match: sync status rows, backup settings and conflict warnings. Someone searching for a mirrored directory will recognise the folder with arrows as the control that starts or reports that copy.",
+  "useCases": [
+    "The sync status row of a desktop backup tool, showing the last time the folder matched its copy",
+    "A settings toggle that turns on automatic mirroring for a chosen directory",
+    "The conflict warning shown when a synced folder has changed on both sides"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder sync icon mean?",
+      "a": "It shows a folder kept in step with its copy elsewhere, so the two locations hold the same files. Use it wherever a product reports or controls that mirroring."
+    },
+    {
+      "q": "When should I use the folder sync icon instead of a plain folder icon?",
+      "a": "Use it when the action or status is about keeping a directory in step with another copy, such as a sync row or mirroring toggle. A plain folder icon suits opening or browsing a directory."
+    }
+  ]
+}

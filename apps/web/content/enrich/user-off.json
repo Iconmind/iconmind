@@ -1,0 +1,24 @@
+{
+  "slug": "user-off",
+  "sourceHash": "89cae593df2e8207",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User off icon for disabled or banned accounts",
+  "description": "A user off icon shows that an account is disabled or banned, and it sits next to the person's name in admin tables and member lists.",
+  "overview": "When an account is disabled, banned or removed, people still need to see that the record exists and why it no longer works. The user off icon gives that state a fixed mark, so an admin scanning a member list can tell an active account from a suspended one without opening each profile. Teams also search for it as user-x when they need a symbol for deactivation in account settings.",
+  "useCases": [
+    "The status column of an admin member list, next to accounts that are disabled",
+    "The account settings panel for a suspended user, beside the reactivate control",
+    "A removed member row in a team management table, showing the account is no longer active"
+  ],
+  "faqs": [
+    {
+      "q": "What does the user off icon mean?",
+      "a": "It marks an account that is disabled, banned or removed from the system, so the state is visible wherever the person's name appears."
+    },
+    {
+      "q": "Where should a user off icon be placed in a member list?",
+      "a": "Put it next to the person's name or in a status column, so admins can tell a suspended account from an active one at a glance."
+    }
+  ]
+}

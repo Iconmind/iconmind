@@ -1,0 +1,24 @@
+{
+  "slug": "memory-forget",
+  "sourceHash": "0b99881356188f11",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Forget memory icon for memory deletion",
+  "description": "The forget memory icon marks the control that drops a stored item from an agent's context, used in memory lists and settings panels.",
+  "overview": "When an agent keeps context across sessions, someone has to decide what it should no longer hold. The forget memory icon marks that removal: a stored item the agent is told to drop. It shows up in memory lists, context settings and cleanup actions where a person reviews what the agent remembers and takes entries out.",
+  "useCases": [
+    "The delete action on each row of an agent's stored memory list",
+    "A context settings panel where a saved fact is removed from the agent",
+    "The confirmation step before an entry is dropped from the agent's memory"
+  ],
+  "faqs": [
+    {
+      "q": "What does the forget memory icon mean?",
+      "a": "It shows a cross over a tray: a memory the agent is told to drop. Use it for the action that removes a stored item from the agent's context, not for clearing the whole conversation."
+    },
+    {
+      "q": "Where does a delete memory action belong in an interface?",
+      "a": "Next to each stored item in a memory list, in context settings, and in the confirmation step before removal. The icon labels the action that drops one memory, so keep it distinct from controls that reset the full context."
+    }
+  ]
+}

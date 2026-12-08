@@ -1,0 +1,24 @@
+{
+  "slug": "container",
+  "sourceHash": "b3abc7a5bd4af2a6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Container icon for Docker images and pods",
+  "description": "A container icon stands for an app packaged with everything it needs, shown where images and pods are listed or deployed.",
+  "overview": "A container bundles an app with everything it needs to run, kept isolated from the rest of the system. In a product, the container icon marks where images are stored, pulled or deployed, so people can tell a packaged unit apart from a running process or a plain file. Searches for docker or pod usually land here.",
+  "useCases": [
+    "The image list on a registry page, next to each tagged build",
+    "A deploy screen showing which container is about to start",
+    "The isolation badge on a service detail panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the container icon mean?",
+      "a": "It stands for an app packaged with everything it needs, isolated like a Docker image. Use it wherever images, pods or packaged units are listed."
+    },
+    {
+      "q": "When should I use the container icon instead of a server icon?",
+      "a": "Use it for the packaged image itself, such as in a registry or deploy step. A server icon suits the host or machine the container runs on."
+    }
+  ]
+}

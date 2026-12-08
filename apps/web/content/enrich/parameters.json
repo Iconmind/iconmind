@@ -1,0 +1,24 @@
+{
+  "slug": "parameters",
+  "sourceHash": "bac574959c59cb8b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Parameters icon for model settings and tuning",
+  "description": "Parameters icon: the knobs and settings you set before a model or a job runs, used on inference and tuning screens.",
+  "overview": "Parameters are the values you fix before a model or a job starts: the knobs that shape how it runs rather than what it produces after the fact. In a product they sit on configuration screens, run setup forms and tuning panels, close to the controls they change. Developers also search for this concept as temperature and top-p settings.",
+  "useCases": [
+    "The run setup form where temperature and top-p are chosen before inference starts",
+    "A tuning panel for adjusting the controls that shape a model's output",
+    "The settings section of a job configuration screen, next to the values it applies"
+  ],
+  "faqs": [
+    {
+      "q": "What do parameters mean in a model or job?",
+      "a": "They are the knobs and settings you set before a model or a job runs, so they shape the run itself rather than being changed after it finishes."
+    },
+    {
+      "q": "Where should the Parameters icon go in an interface?",
+      "a": "On the screens where those settings are chosen: run setup forms, tuning panels and settings sections, placed next to the controls they describe."
+    }
+  ]
+}

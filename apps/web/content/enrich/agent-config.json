@@ -1,0 +1,24 @@
+{
+  "slug": "agent-config",
+  "sourceHash": "68f58a8add04df4a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent config icon for agent setup options",
+  "description": "Agent config icon: the settings, options and tuning that define how an agent is set up, shown on agent profile and setup screens.",
+  "overview": "Agent config covers how an agent is set up: its settings, options and tuning. For anyone building an agent product, it is the place where behaviour is adjusted rather than run. It shows up on agent profile screens, setup flows and any panel where parameters are changed.",
+  "useCases": [
+    "The settings panel of an agent profile where its options are edited",
+    "A setup step in an agent creation flow where parameters are chosen",
+    "The tuning section of an agent detail page before it is deployed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent config icon mean?",
+      "a": "It stands for how an agent is set up: its settings, options and tuning. Use it wherever a user changes parameters rather than runs the agent."
+    },
+    {
+      "q": "Where should the agent config icon appear in an interface?",
+      "a": "On agent profile screens, in setup flows and in any panel where an agent's options or parameters are edited, so the settings area is easy to find."
+    }
+  ]
+}

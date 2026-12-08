@@ -1,0 +1,24 @@
+{
+  "slug": "shipping-zone",
+  "sourceHash": "9896ce2cdece2216",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shipping zone icon for delivery region rules",
+  "description": "The shipping zone icon marks the delivery area a merchant serves, so customers see which regions qualify for shipping.",
+  "overview": "A shipping zone sets the boundary of where a merchant delivers and what each region costs. In a storefront or admin panel, the icon marks the rules that decide which addresses qualify for delivery. Shoppers also search for it as a delivery area when checking whether their postcode falls inside the served region.",
+  "useCases": [
+    "The delivery area selector at checkout, showing whether the entered address falls inside a served region",
+    "The zone list in a merchant dashboard, where each region and its delivery rules are edited",
+    "The out-of-zone notice shown when a customer address sits outside every served area"
+  ],
+  "faqs": [
+    {
+      "q": "What does a shipping zone mean in a store?",
+      "a": "It is the region a merchant delivers to, grouped so that addresses inside it follow one set of delivery rules. The icon marks that boundary wherever zones are set or checked."
+    },
+    {
+      "q": "Is a shipping zone the same as a delivery area?",
+      "a": "Yes. Shipping zone, delivery zone, shipping region and delivery area all describe the same boundary: the places a store will send orders to and the places it will not."
+    }
+  ]
+}

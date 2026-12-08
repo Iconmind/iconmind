@@ -1,0 +1,24 @@
+{
+  "slug": "annotator",
+  "sourceHash": "b3d0f6f1be41456d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Annotator icon for human labeler roles",
+  "description": "An annotator icon represents the person who assigns labels to data, shown wherever teams track who produced a label.",
+  "overview": "An annotator is the person who assigns labels to data, so teams can trace each label back to a human. In a product, the annotator appears wherever work is assigned, reviewed or credited, such as task queues and quality dashboards. It is also searched as the human labeler, the role that produces the ground truth behind a dataset.",
+  "useCases": [
+    "The assignee column on a labeling task queue",
+    "A quality dashboard row crediting the person who labeled a sample",
+    "The reviewer field on a label audit record"
+  ],
+  "faqs": [
+    {
+      "q": "What does the annotator icon represent?",
+      "a": "It represents the human labeler, the person who assigns labels to data. Use it where an interface names or credits the person behind a label."
+    },
+    {
+      "q": "When should I use the annotator icon instead of a generic person icon?",
+      "a": "Use it when the context is data labeling and the person is the one producing labels. A generic person icon does not carry that meaning on its own."
+    }
+  ]
+}

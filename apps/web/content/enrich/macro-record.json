@@ -1,0 +1,24 @@
+{
+  "slug": "macro-record",
+  "sourceHash": "21f913d1a24b6c88",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Record macro icon for replaying steps",
+  "description": "Record macro icon stands for capturing a sequence of steps once and replaying them. It sits in automation menus and action toolbars.",
+  "overview": "For a product team, record macro means letting a user perform a task once while the tool watches, then run those same steps again without repeating them by hand. It shows up wherever automation is offered: action toolbars, task editors and settings for repeated jobs. People also search for it as capture actions, which describes the same idea of watching a sequence and keeping it.",
+  "useCases": [
+    "The start control in a task editor where a user records a sequence of steps for later replay",
+    "An automation settings panel listing saved captures that can be run again",
+    "A toolbar action in a data entry screen that captures repeated keystrokes as a macro"
+  ],
+  "faqs": [
+    {
+      "q": "What does the record macro icon mean?",
+      "a": "It marks the action that starts capturing what the user does, so the tool can watch a sequence of steps once and replay it later."
+    },
+    {
+      "q": "Where does a record macro control belong in an interface?",
+      "a": "Next to the tasks it applies to: an action toolbar, a task editor or an automation settings panel where saved sequences are listed and run again."
+    }
+  ]
+}

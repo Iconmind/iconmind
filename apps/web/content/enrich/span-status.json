@@ -1,0 +1,24 @@
+{
+  "slug": "span-status",
+  "sourceHash": "902af1d58aa00c01",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Span status icon for trace ok and error states",
+  "description": "The span status icon marks whether a single span in a trace ended ok or in error, shown beside each row in a trace waterfall.",
+  "overview": "For teams building observability tools, span status is the per-span outcome that tells a reader whether one operation in a trace finished ok or returned an error. It appears next to span rows in a trace waterfall, in span detail panels and in filters that narrow a trace to failed spans. Developers often search for it as status code when they want to see how a span's result is shown.",
+  "useCases": [
+    "The status column of a trace waterfall, marking each span as ok or error",
+    "A span detail panel showing the outcome of one operation in the trace",
+    "A filter on the trace list that shows only spans that ended in error"
+  ],
+  "faqs": [
+    {
+      "q": "What does the span status icon mean?",
+      "a": "It represents whether a single span in a trace ended ok or in error, so a reader can see the outcome of one operation without opening its details."
+    },
+    {
+      "q": "Where should a span status icon appear in a tracing UI?",
+      "a": "Place it beside span rows in a trace waterfall, in the span detail panel, and in filters or summaries that count spans by outcome."
+    }
+  ]
+}

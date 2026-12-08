@@ -1,0 +1,24 @@
+{
+  "slug": "unit-metric",
+  "sourceHash": "0a085e74b72d8930",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Metric unit icon for units of measure",
+  "description": "A metric unit icon marks the unit of measure, such as bytes or seconds, shown next to a metric value.",
+  "overview": "A metric means little without its unit, so the metric unit concept covers the measure attached to a value: bytes, seconds, a ratio. In a product it shows up wherever a metric is defined or read, from the unit field on a metric definition form to the label beside a value on a dashboard. Searches for unit of measure and base unit usually point to the same idea.",
+  "useCases": [
+    "The unit field on a metric definition form, set to bytes, seconds or a ratio",
+    "The label beside a value on an analytics dashboard so the number reads as a measure",
+    "A column header in a metrics table that names the base unit for each row"
+  ],
+  "faqs": [
+    {
+      "q": "What does a metric unit icon mean?",
+      "a": "It stands for the unit a metric is measured in, such as bytes, seconds or a ratio. It marks the part of a metric that says what the number is counted in."
+    },
+    {
+      "q": "When should I use the metric unit icon instead of a metric icon?",
+      "a": "Use it where the unit of measure is the point, such as the unit field on a metric definition form or the label beside a value. A metric icon covers the metric itself."
+    }
+  ]
+}

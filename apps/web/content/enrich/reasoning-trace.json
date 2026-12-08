@@ -1,0 +1,24 @@
+{
+  "slug": "reasoning-trace",
+  "sourceHash": "72902511a6babe22",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reasoning trace icon for thinking steps",
+  "description": "A reasoning trace icon marks the chain of thought a model records while it works, shown in logs and step lists.",
+  "overview": "A reasoning trace is the record of the steps a model takes before it answers, so people can follow how a result was reached. In a product it appears wherever that record is shown or opened: run logs, step lists and detail panels. Searchers also call it a chain of thought or thinking steps.",
+  "useCases": [
+    "The step list in a model run detail panel, showing each thought in order",
+    "A log viewer where a finished inference run is expanded to read its trace",
+    "The expandable section under an answer that reveals the thinking steps"
+  ],
+  "faqs": [
+    {
+      "q": "What does a reasoning trace icon mean?",
+      "a": "It marks the visible record of a model's reasoning: the lines of thought that step down and to the right, showing how the model moved from the question to its answer."
+    },
+    {
+      "q": "Is a reasoning trace the same as chain of thought?",
+      "a": "The two terms are used for the same idea: the sequence of thinking steps a model produces. The icon stands for that sequence wherever it is shown in an interface."
+    }
+  ]
+}

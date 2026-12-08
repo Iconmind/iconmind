@@ -1,0 +1,24 @@
+{
+  "slug": "planner",
+  "sourceHash": "8709fc18b6ceb923",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Planner icon for task graph and strategy",
+  "description": "The planner icon stands for the part of an agent that breaks a goal into steps, shown wherever a run is planned or reviewed.",
+  "overview": "A planner is the part of an agent that takes a goal and breaks it down into the steps the run will follow. For anyone building an agent product, that makes it the place where strategy becomes a sequence of tasks, and where a user can see the order before work starts. It shows up in run setup screens, in plan review panels and in logs that record how a goal was decomposed.",
+  "useCases": [
+    "The plan review panel shown before an agent run begins",
+    "A task graph view that maps each step of a goal to the agent that handles it",
+    "Run history entries that record how a goal was decomposed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the planner icon mean in an agent interface?",
+      "a": "It marks the part of an agent that breaks a goal down into the steps it will take, so the icon appears wherever a plan is created, shown or reviewed."
+    },
+    {
+      "q": "When should I use a planner icon instead of a scheduler?",
+      "a": "Use it where the focus is on decomposition, the goal being split into steps. A scheduler covers timing and order of runs, which is a separate concern from the breakdown itself."
+    }
+  ]
+}

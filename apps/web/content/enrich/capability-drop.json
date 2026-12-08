@@ -1,0 +1,24 @@
+{
+  "slug": "capability-drop",
+  "sourceHash": "d5bcc6f6b9cbc131",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Capability drop icon for container hardening",
+  "description": "The Capability drop icon marks the capability a container gives up before it runs, shown in security settings and compose files.",
+  "overview": "Dropping a capability means the container starts without that kernel permission, so a process cannot use it even if it tries. Teams building or reviewing container configs use the concept to apply least privilege and shrink what a compromised process could do. It shows up in security sections of compose files, runtime flags and hardening checklists.",
+  "useCases": [
+    "The security options block of a compose file where dropped capabilities are listed",
+    "A container runtime settings panel showing which capabilities are removed",
+    "A hardening checklist row confirming a capability was dropped before deploy"
+  ],
+  "faqs": [
+    {
+      "q": "What does dropping a capability do for a container?",
+      "a": "It removes that kernel capability before the container runs, so processes inside cannot use it. This limits what a compromised process could do and follows the least privilege principle."
+    },
+    {
+      "q": "Where do I set dropped capabilities for a container?",
+      "a": "Dropped capabilities are set in the security options of a compose file or in runtime flags when the container starts. The setting lists each capability the container gives up before it runs."
+    }
+  ]
+}

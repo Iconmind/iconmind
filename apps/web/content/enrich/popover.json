@@ -1,0 +1,24 @@
+{
+  "slug": "popover",
+  "sourceHash": "376accf3b871473a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Popover icon for anchored popup panels",
+  "description": "The popover icon stands for a panel anchored to the control that opened it. It appears on triggers that reveal extra content in place.",
+  "overview": "A popover is a small panel that opens from a control and stays tied to it, so the content reads as belonging to that spot on the screen. Product teams use it for details, settings and short actions that would crowd the main view if they were always visible. The pointer in the drawing makes the anchor clear, which helps when you label the trigger or document the pattern.",
+  "useCases": [
+    "The info button beside a form field that opens a popover with help text",
+    "A settings menu anchored to a toolbar button in an editor",
+    "The account panel that opens from the avatar in the top bar"
+  ],
+  "faqs": [
+    {
+      "q": "What does a popover icon mean in an interface?",
+      "a": "It stands for a panel anchored to a control, with a pointer showing the connection. The panel holds content or actions that appear next to the trigger rather than on a separate page."
+    },
+    {
+      "q": "When should I use a popover instead of a full page?",
+      "a": "Use it when the content is short and tied to one control, such as help text, a few settings or a small set of actions. A full page suits longer content that needs its own address."
+    }
+  ]
+}

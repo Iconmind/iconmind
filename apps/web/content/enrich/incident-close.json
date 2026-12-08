@@ -1,0 +1,24 @@
+{
+  "slug": "incident-close",
+  "sourceHash": "5a32676e2c658fa7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Close incident icon for incident resolved",
+  "description": "Marking an incident as resolved and closed is what the Close incident icon stands for, used on incident lists and status panels.",
+  "overview": "Closing an incident is the last step in the incident lifecycle, when the machine has been checked and the record can be marked resolved. Teams building incident tooling use this symbol on status panels, incident lists and confirmation dialogs so everyone can see that the all clear has been given.",
+  "useCases": [
+    "The resolved column of an incident tracking board",
+    "A status panel showing an incident marked as closed",
+    "The confirmation dialog after an incident is resolved"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Close incident icon mean?",
+      "a": "It shows an incident machine with a check, representing an incident that has been resolved and closed. Use it wherever a record reaches its final state."
+    },
+    {
+      "q": "When should I use the Close incident icon instead of an open incident symbol?",
+      "a": "Use it once the incident is resolved and closed, not while work is still in progress. It marks the all clear state on lists, panels and confirmation dialogs."
+    }
+  ]
+}

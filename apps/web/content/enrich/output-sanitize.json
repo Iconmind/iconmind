@@ -1,0 +1,24 @@
+{
+  "slug": "output-sanitize",
+  "sourceHash": "c0bb4aee20563f69",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sanitise output icon for cleaning responses",
+  "description": "The sanitise output icon marks the step that scrubs a response clean before anyone sees it, shown on review and filter screens.",
+  "overview": "Sanitise output covers the step where a response is scrubbed clean before it reaches anyone. For a team building a product, it marks the point in a pipeline where secrets and unwanted content are stripped out. It shows up in review screens, filter settings and status badges that report what was removed.",
+  "useCases": [
+    "The review step of a response pipeline, before the output is shown to a user",
+    "A filter settings panel where rules for stripping secrets are configured",
+    "The status badge on a run that reports output was scrubbed clean"
+  ],
+  "faqs": [
+    {
+      "q": "What does the sanitise output icon mean?",
+      "a": "It stands for scrubbing a response clean before anyone sees it, the step that strips secrets and unwanted content from output."
+    },
+    {
+      "q": "Where does a sanitise output icon belong in an interface?",
+      "a": "On review screens, filter settings and status badges that report a response was cleaned before it was shown."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "calibration-curve",
+  "sourceHash": "3e1b534fc76e337e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Calibration curve icon for confidence accuracy",
+  "description": "The calibration curve icon stands for the gap between predicted confidence and observed accuracy, shown on model evaluation screens.",
+  "overview": "A calibration curve shows whether a model's stated confidence matches how often it is actually right, which matters when a product relies on those scores to decide what to show or when to defer. It appears in evaluation reports, safety reviews and monitoring dashboards, often alongside the expected calibration error. Teams also call the same view a reliability diagram.",
+  "useCases": [
+    "The model evaluation report that plots confidence against observed accuracy",
+    "A safety review screen comparing confidence bins with real outcomes",
+    "Monitoring dashboard panel tracking expected calibration error over time"
+  ],
+  "faqs": [
+    {
+      "q": "What does a calibration curve icon mean?",
+      "a": "It stands for the plot that compares a model's predicted confidence with its observed accuracy, so you can see whether the two line up."
+    },
+    {
+      "q": "Where does a calibration curve or reliability diagram belong in a product?",
+      "a": "In model evaluation and safety views, such as an evaluation report, a review screen or a monitoring panel that tracks expected calibration error."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "process",
+  "sourceHash": "40e3e716f0758bf3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Process icon for running program and PID",
+  "description": "A process icon stands for a program while it is alive on the machine, shown wherever a running program and its PID are listed.",
+  "overview": "A process is a program while it is alive and running on the machine, holding a PID that identifies it. For anyone building a product, the concept matters when the interface has to show what is currently running and let someone act on a single instance. It shows up in process lists, PID columns and status views for running programs.",
+  "useCases": [
+    "The PID column of a process list on a server monitoring screen",
+    "A status badge on a service row that shows the program is alive",
+    "The detail panel for one running program, opened from a ps output view"
+  ],
+  "faqs": [
+    {
+      "q": "What does a process icon represent?",
+      "a": "It represents a process: a program while it is alive, running on the machine with a PID. The icon is used where a running program and its identifier are shown."
+    },
+    {
+      "q": "When should I use the process icon instead of a program icon?",
+      "a": "Use it when the point is that the program is alive and running with a PID, as in a process list or a status view, rather than the program as a file or package."
+    }
+  ]
+}

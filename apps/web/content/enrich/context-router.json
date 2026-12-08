@@ -1,0 +1,24 @@
+{
+  "slug": "context-router",
+  "sourceHash": "724bc1239cc5ebe5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context router icon for context selection",
+  "description": "Sending each request to the right context is what the context router icon means, and it marks retrieval settings screens.",
+  "overview": "A context router decides which context a request receives, so an assistant answers from the right sources instead of everything at once. In a product it appears wherever retrieval sources are configured, inspected or traced, including the screens where someone checks which context was selected for a request.",
+  "useCases": [
+    "The retrieval source settings panel where each request type is mapped to a context",
+    "A trace view showing which context was selected for a single request",
+    "The routing rule editor in an assistant configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a context router icon mean?",
+      "a": "It represents routing: one incoming request is directed to the context it needs, rather than every request drawing on the same pool of sources."
+    },
+    {
+      "q": "Where does the context router icon belong in a product?",
+      "a": "Anywhere context selection is set or reviewed, such as retrieval source settings, routing rule editors and request trace views that show which context was chosen."
+    }
+  ]
+}

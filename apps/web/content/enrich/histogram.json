@@ -1,0 +1,24 @@
+{
+  "slug": "histogram",
+  "sourceHash": "cc8a038ea4a13850",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Histogram icon for distribution and bins",
+  "description": "The histogram icon represents grouped values across bins, showing the shape of a distribution in an analytics view.",
+  "overview": "A histogram groups values into bins and shows how many fall in each, so the shape of a distribution becomes visible. For a product team it marks the chart that answers questions about spread and frequency, such as where most values sit and how long the tails run. It appears in analytics dashboards and report builders next to the chart type picker or a distribution panel.",
+  "useCases": [
+    "The chart type picker in a report builder, as the option for grouped value counts",
+    "A distribution panel in an analytics dashboard showing how a metric is spread",
+    "The frequency view of a survey results screen, with values grouped into bins"
+  ],
+  "faqs": [
+    {
+      "q": "What does a histogram icon represent?",
+      "a": "It stands for a chart that groups values into bins and shows how many fall in each, making the shape of a distribution visible. It is used for spread and frequency views."
+    },
+    {
+      "q": "When should I use a histogram icon instead of another chart icon?",
+      "a": "Use it when the screen shows how values are spread across bins, such as a distribution or frequency panel. It signals grouped counts rather than a single trend over time."
+    }
+  ]
+}

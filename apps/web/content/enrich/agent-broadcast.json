@@ -1,0 +1,24 @@
+{
+  "slug": "agent-broadcast",
+  "sourceHash": "9f94f5cbb4ed20a4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent broadcast icon for notify all",
+  "description": "Screens that notify all agents at once use the agent broadcast icon to mark the action that sends one message to the entire group.",
+  "overview": "Agent broadcast covers the case where a single agent has something to say and every other agent needs to hear it in one step. In a product it marks the control that publishes an announcement to the whole group rather than to one recipient, so people can tell a fan-out action apart from a direct message.",
+  "useCases": [
+    "The publish button on a screen where one agent announces a change to the whole group",
+    "A notify all action in an agent coordination panel that reaches every agent at once",
+    "The fan-out step in a workflow builder that sends one message to many agents"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent broadcast icon mean?",
+      "a": "It represents one agent announcing something to all the other agents at once, so it marks an action that sends a single message out to the whole group instead of to one recipient."
+    },
+    {
+      "q": "When should I use the agent broadcast icon instead of a direct message icon?",
+      "a": "Use it where the action reaches every agent together, such as a publish or notify all control. A direct message icon fits a one-to-one exchange between two agents."
+    }
+  ]
+}

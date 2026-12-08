@@ -1,0 +1,24 @@
+{
+  "slug": "chat-quote",
+  "sourceHash": "ab5115a1ad55bd11",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat quote icon for quoted replies",
+  "description": "Quoted messages and citation blocks use the chat quote icon to show which earlier words a reply repeats or answers.",
+  "overview": "When a reply needs to point at earlier words, a chat quote icon marks the quoted message so readers can see what is being answered. It shows up in reply previews, citation blocks and message threads where someone repeats another person's words. Developers also search for it as message-square-quote when building chat interfaces.",
+  "useCases": [
+    "The quoted preview above a reply box in a chat thread",
+    "A citation block in a support conversation that repeats the customer's words",
+    "The reply action in a message menu that quotes the selected message"
+  ],
+  "faqs": [
+    {
+      "q": "What does a chat quote icon mean?",
+      "a": "It stands for a quoted message: words repeated back inside a reply or shown in a citation block, so readers can see which earlier message is being answered."
+    },
+    {
+      "q": "When should I use the chat quote icon instead of a plain reply arrow?",
+      "a": "Use it when the action quotes the selected message into the reply, as in a quote reply. A plain reply arrow suggests a general answer without repeating the earlier words."
+    }
+  ]
+}

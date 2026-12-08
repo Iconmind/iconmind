@@ -1,0 +1,24 @@
+{
+  "slug": "embed-cache",
+  "sourceHash": "93cd2d7334ccb91c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Embed cache icon for stored vectors and reuse",
+  "description": "Embed cache icon stands for vectors stored after the first computation, so repeated text can reuse them in an indexing pipeline.",
+  "overview": "An embed cache holds vectors that were computed once and kept for the next time the same text appears, which saves recomputing them. In a product it shows up wherever indexing or search settings report how embeddings are stored and reused. Developers searching for an embedding cache usually want to point at the stored vectors behind that behaviour.",
+  "useCases": [
+    "The indexing settings panel where stored vectors are reported",
+    "A search pipeline diagram showing where cached vectors are reused",
+    "The storage summary row in an embeddings dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does an embed cache icon mean?",
+      "a": "It stands for vectors computed once and kept for the next time the same text appears, so the work of embedding that text does not have to be repeated."
+    },
+    {
+      "q": "Where does an embed cache icon belong in an interface?",
+      "a": "It fits indexing and search settings, pipeline diagrams and storage summaries, anywhere the product shows that embeddings are stored and reused rather than recomputed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "degradation",
+  "sourceHash": "727362b7015dbb70",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Degradation icon for a decline in quality",
+  "description": "A screen showing a metric that gets worse over time can use the degradation icon to mark the decline in an evaluation report.",
+  "overview": "Degradation covers any measure that gets worse as time passes: quality drops, accuracy slips, a score trends down. Teams building evaluation tooling use it to label the point where results start to decline, so a reader can tell a worsening trend from a steady one. It appears in charts, status rows and report summaries.",
+  "useCases": [
+    "The trend column of an evaluation report where a score falls across runs",
+    "A status row on a model monitoring dashboard marking a drop in quality",
+    "The summary panel of a regression review showing results that got worse"
+  ],
+  "faqs": [
+    {
+      "q": "What does the degradation icon mean?",
+      "a": "It stands for performance getting worse over time, a decline or a decay. In evaluation work it marks a metric or result that has slipped compared with earlier runs."
+    },
+    {
+      "q": "When should I use the degradation icon instead of a warning icon?",
+      "a": "Use it when the point is a downward trend over time, such as a score that keeps falling. A warning icon flags a single problem, while this one describes decline."
+    }
+  ]
+}

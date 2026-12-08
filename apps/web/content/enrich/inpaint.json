@@ -1,0 +1,24 @@
+{
+  "slug": "inpaint",
+  "sourceHash": "920771d8bc2457c8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Inpaint icon for a masked image region",
+  "description": "Redrawing one region of a picture is what the inpaint icon stands for, a common control in image editing toolbars.",
+  "overview": "Inpainting lets someone select a region of an image and have only that area redrawn, so the rest of the picture is not touched. The control usually sits next to the brush and selection tools in an editor, and it is often labelled with the mask or generative fill wording people search for.",
+  "useCases": [
+    "The mask selection step in a photo editor before a region is redrawn",
+    "A generative fill panel where a patch is applied to one area of an image",
+    "The retouch toolbar button that redraws a marked region and leaves the rest alone"
+  ],
+  "faqs": [
+    {
+      "q": "What does the inpaint icon mean in an image editor?",
+      "a": "It marks the tool that redraws only the region you select or mask, leaving the rest of the image unchanged. It is the control for filling in one patch rather than editing the whole picture."
+    },
+    {
+      "q": "Is inpaint the same as generative fill?",
+      "a": "People search for it as generative fill, mask, region and patch. The icon stands for redrawing one masked area of an image, which is the same job those terms describe."
+    }
+  ]
+}

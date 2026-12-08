@@ -1,0 +1,24 @@
+{
+  "slug": "dep-graph",
+  "sourceHash": "d708c8d99c7fed9e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dependency graph icon for module imports",
+  "description": "The dependency graph icon marks the view that maps which modules import which, drawn as nodes and edges.",
+  "overview": "A dependency graph answers the question of who imports whom, so a build or review screen can show which modules rely on others before a change lands. It appears wherever teams inspect structure: package views, module lists and tooling that traces edges between nodes. Searchers also look for it as a module graph or dependency-graph symbol.",
+  "useCases": [
+    "The graph view of a package manager that lists every module and its imports",
+    "A build dashboard panel showing which modules depend on a failing package",
+    "The side panel of a code review that traces edges from a changed file"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dependency graph icon represent?",
+      "a": "It represents the relationships between modules, showing which ones import which. Nodes stand for modules and edges stand for the imports that connect them."
+    },
+    {
+      "q": "Where should a dependency graph icon appear in a developer tool?",
+      "a": "Put it on the control or tab that opens the graph view, on package and module lists, and on panels that trace imports from a selected file."
+    }
+  ]
+}

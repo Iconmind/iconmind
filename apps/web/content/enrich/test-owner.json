@@ -1,0 +1,24 @@
+{
+  "slug": "test-owner",
+  "sourceHash": "86b60ff7d4026a0e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test owner icon for assigning who owns a test",
+  "description": "The test owner icon marks the person accountable for a test, shown in test lists and failure reports.",
+  "overview": "Test ownership answers a plain question when a check fails: who is expected to fix it. Marking an owner on each test turns a red build into a name rather than a mystery, and it gives reviewers a quick way to see who to ask. In a product it appears wherever tests are listed, triaged or reported, from a suite overview down to a single failure.",
+  "useCases": [
+    "The owner column of a test suite overview table",
+    "A failure detail panel showing the assigned owner of a broken test",
+    "The triage queue where unowned tests are assigned to a team member"
+  ],
+  "faqs": [
+    {
+      "q": "What does the test owner icon mean?",
+      "a": "It marks the person accountable for a test, so anyone reading a result knows who to contact or assign when that test fails."
+    },
+    {
+      "q": "Where does a test owner label appear in a testing tool?",
+      "a": "It shows up in test lists, failure reports and triage views, next to the test name, so ownership is visible at the point where a result is read."
+    }
+  ]
+}

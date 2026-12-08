@@ -1,0 +1,24 @@
+{
+  "slug": "model-message",
+  "sourceHash": "d97cf198c2658804",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model message icon for generated replies",
+  "description": "A model message icon marks a reply written by the model, shown beside chat bubbles in an assistant conversation.",
+  "overview": "A model message is a reply written by the model rather than by the person using the product. In an assistant interface it appears beside each generated reply, so people can tell the model's words apart from their own prompts and from system notices. The same marker helps when reviewing a conversation after the fact, since it shows which turns came from the model.",
+  "useCases": [
+    "The reply bubble in an assistant chat thread, marking text the model wrote",
+    "A conversation transcript view where each turn is labelled by its source",
+    "The message list of a support bot, separating model replies from user prompts"
+  ],
+  "faqs": [
+    {
+      "q": "What does a model message icon mean?",
+      "a": "It marks a message written by the model, such as a reply in an assistant conversation, and separates it from messages the user typed."
+    },
+    {
+      "q": "Where should the model message icon appear in a chat interface?",
+      "a": "Place it beside each generated reply in the conversation, so readers can see which turns came from the model and which came from them."
+    }
+  ]
+}

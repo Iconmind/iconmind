@@ -1,0 +1,24 @@
+{
+  "slug": "parameterised-query",
+  "sourceHash": "847df8417d2c8dbc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Parameterised query icon for safe SQL binding",
+  "description": "Use the parameterised query icon wherever a statement takes its values as bound parameters, keeping user input out of the query text.",
+  "overview": "A parameterised query keeps user input out of the statement text by binding each value to a placeholder. For anyone building a product, the concept is the difference between input that is treated as data and input that is read as code. It shows up in database access layers, security review notes and anywhere a team documents how queries are built.",
+  "useCases": [
+    "The query builder screen where each placeholder is bound to a value",
+    "A security review note flagging string concatenation in database code",
+    "The data access layer of an application, next to the prepared statement call"
+  ],
+  "faqs": [
+    {
+      "q": "What does a parameterised query mean?",
+      "a": "It means the statement is written with placeholders and the values are bound in separately, so user input is never pasted into the query text."
+    },
+    {
+      "q": "Is a prepared statement the same as a parameterised query?",
+      "a": "People search both terms for the same idea: a statement prepared once with bound parameters, which keeps input out of the query string."
+    }
+  ]
+}

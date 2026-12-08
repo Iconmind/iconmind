@@ -1,0 +1,24 @@
+{
+  "slug": "mutant-kill",
+  "sourceHash": "8fba42250c1cf2fe",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mutant kill icon for mutation testing results",
+  "description": "The Mutant kill icon marks a mutation the test suite caught, shown in mutation testing reports and coverage summaries.",
+  "overview": "Mutation testing changes your code on purpose and checks whether the tests notice. A mutant that the suite catches and kills is a sign the tests are doing their job, so a product that runs these checks needs a clear mark for that result. The Mutant kill icon labels those outcomes in reports, run summaries and result tables.",
+  "useCases": [
+    "The killed mutant row in a mutation testing results table",
+    "A run summary panel counting mutants caught versus survived",
+    "The status badge on a single mutant's detail view after a test run"
+  ],
+  "faqs": [
+    {
+      "q": "What does a killed mutant mean in mutation testing?",
+      "a": "It means the test suite caught the change made to the code and failed, so the mutation was killed. The Mutant kill icon marks that outcome in a report."
+    },
+    {
+      "q": "Where should the Mutant kill icon appear in a testing tool?",
+      "a": "Use it wherever a killed mutant is reported: result tables, run summaries and the detail view for a single mutant, so the outcome reads the same across the product."
+    }
+  ]
+}

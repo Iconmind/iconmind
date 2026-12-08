@@ -1,0 +1,24 @@
+{
+  "slug": "masonry",
+  "sourceHash": "c1feb6b49dfcde2c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Masonry icon for packed tile grid layouts",
+  "description": "The masonry icon marks a layout where tiles of different heights pack into columns, used in gallery and feed settings.",
+  "overview": "Masonry describes a layout where items of uneven height fill columns without leaving gaps, so a feed reads as a dense wall of tiles. In a product it appears wherever people choose how content is arranged, such as a gallery view switch or a board settings panel. Designers and developers also search for it as a pinterest grid when they want that packed look.",
+  "useCases": [
+    "The layout toggle on a photo gallery that switches between even rows and packed columns",
+    "A board settings panel where an admin picks how cards are arranged",
+    "The view menu of a content feed offering a packed tiles option"
+  ],
+  "faqs": [
+    {
+      "q": "What does a masonry layout mean in an interface?",
+      "a": "It is a grid where tiles of different heights pack into columns, so each column fills without gaps and the page reads as a dense wall of items."
+    },
+    {
+      "q": "Where should the masonry icon appear in a product?",
+      "a": "Place it on layout pickers, view toggles and board settings where someone chooses how tiles are arranged, so the packed grid option is easy to recognise."
+    }
+  ]
+}

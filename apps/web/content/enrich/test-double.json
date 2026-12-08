@@ -1,0 +1,24 @@
+{
+  "slug": "test-double",
+  "sourceHash": "cd3e8538bafbbcb1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test double icon for mock objects",
+  "description": "Test double icon marks the stand-in object that replaces a real dependency in a test, used in test setup and mocking panels.",
+  "overview": "A test double is the substitute a test puts in place of a real dependency, so code can run without the database, network or service it normally calls. For a team building a product, the icon labels the places where those stand-ins are defined, chosen or reviewed. It appears in test setup panels, mocking configuration and test reports that list which doubles were used.",
+  "useCases": [
+    "The dependency section of a test setup screen where a mock replaces a real service",
+    "Mock configuration panel in a testing library's settings",
+    "Test report row that lists which doubles were active during a run"
+  ],
+  "faqs": [
+    {
+      "q": "What does a test double icon mean?",
+      "a": "It represents a test double, the understudy that takes the stage in place of a real dependency during a test. The tags mock, fake and shadow describe the same idea."
+    },
+    {
+      "q": "When should I use the test double icon instead of a mock icon?",
+      "a": "Use it when the label covers any substitute dependency, since a mock is one kind of test double. Searchers also look for it as mock-double or test double."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "approval",
+  "sourceHash": "16a3c5a95ccbf927",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Approval icon for sign-off and consent records",
+  "description": "Approval icon: the sign-off or consent recorded when someone says yes, shown on requests, changes and documents waiting to proceed.",
+  "overview": "Approval covers the moment somebody says yes and that yes is recorded: a sign-off, a consent, a green light for a request or change to proceed. In a product it shows up on review queues, request detail pages and audit trails, where people need to see at a glance that an item was authorised and by whom. Use it to label the state, the action and the record of consent.",
+  "useCases": [
+    "The status badge on a change request that has been signed off by a reviewer",
+    "A consent column in an audit trail listing who authorised each request",
+    "The approve button on a document review screen waiting for a manager's yes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the approval icon mean?",
+      "a": "It stands for a sign-off or consent given on the record: somebody said yes, and that yes is recorded against a request, change or document."
+    },
+    {
+      "q": "When should I use the approval icon instead of a checkmark?",
+      "a": "Use it where the meaning is a recorded sign-off or consent, such as a review state or an audit entry, rather than a task simply being done."
+    }
+  ]
+}

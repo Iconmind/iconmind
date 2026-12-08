@@ -1,0 +1,24 @@
+{
+  "slug": "editor-tab",
+  "sourceHash": "7dcc474506310692",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Editor tab icon for open files in the tab bar",
+  "description": "The editor tab icon stands for one open file among several in an editor's tab bar. It marks the active buffer in a code editor or IDE.",
+  "overview": "An editor tab is one open file among several in a tab bar, and the icon gives that state a shape in a developer tool. It shows up in the tab strip above the editing area, in file switchers and in lists of open buffers, so people can tell which files are loaded and which one is active. Searches for open file or buffer usually land here.",
+  "useCases": [
+    "The tab strip above the code editing area, marking the file currently in view",
+    "A quick file switcher listing open buffers in a code editor",
+    "The unsaved state marker on a tab whose file has pending changes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the editor tab icon mean?",
+      "a": "It stands for one open file among several in an editor's tab bar, the row of tabs that lists the files currently loaded in a code editor or IDE."
+    },
+    {
+      "q": "When should I use the editor tab icon in an interface?",
+      "a": "Use it wherever open files are listed or switched: the tab strip, a file switcher, or a list of open buffers, so the active file is easy to pick out."
+    }
+  ]
+}

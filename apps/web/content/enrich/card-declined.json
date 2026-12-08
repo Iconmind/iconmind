@@ -1,0 +1,24 @@
+{
+  "slug": "card-declined",
+  "sourceHash": "fb3987d12afa1b7a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Card declined icon for failed payment notices",
+  "description": "The card declined icon flags a payment the bank refused, appearing on checkout results and in order records.",
+  "overview": "A declined payment is a routine event in any checkout, and the interface has to say clearly that the bank refused the charge rather than the customer making a mistake. The card declined icon marks that state on payment results, order records and support views, so a failed transaction is easy to spot and act on. Developers also search for it as a declined transaction marker when building retry flows.",
+  "useCases": [
+    "The payment result screen after a bank refuses the charge",
+    "Order history rows where a transaction failed and needs a retry",
+    "Support dashboard badge marking a declined transaction on a customer account"
+  ],
+  "faqs": [
+    {
+      "q": "What does the card declined icon mean?",
+      "a": "It stands for a payment the bank refused. The card with a cross under the band signals a failed transaction, as opposed to a card that was accepted or one still being processed."
+    },
+    {
+      "q": "When should I show the card declined icon instead of a generic error?",
+      "a": "Use it when the bank has refused the charge, so the customer knows the card was the problem and can try another card. A generic error suits network or system faults that are not about the card."
+    }
+  ]
+}

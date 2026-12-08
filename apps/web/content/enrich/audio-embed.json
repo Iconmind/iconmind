@@ -1,0 +1,24 @@
+{
+  "slug": "audio-embed",
+  "sourceHash": "e35c5aa998886941",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Audio embedding icon for speech vectors",
+  "description": "Audio embedding icon: a speech bubble with an arrow, marking where a recording becomes a vector in a model pipeline.",
+  "overview": "An audio embedding is a recording reduced to a vector a model can compare and search. In a product it marks the step where sound is encoded, and it labels the stored vectors that later feed search, clustering or matching. Teams building speech or sound pipelines often file it under audio vector, since the output is a numeric representation rather than a file.",
+  "useCases": [
+    "The encode step of a speech pipeline, between upload and vector storage",
+    "A results panel where clips are matched by sound embedding similarity",
+    "The input node of a multimodal model diagram, labelled audio vector"
+  ],
+  "faqs": [
+    {
+      "q": "What does an audio embedding icon represent?",
+      "a": "It stands for a recording turned into a vector: a speech bubble with an arrow shows sound going in and a numeric representation coming out, ready for a model to compare or search."
+    },
+    {
+      "q": "Where does an audio embedding icon belong in a pipeline diagram?",
+      "a": "Place it at the point where audio is encoded into vectors, after the upload or capture step and before storage, search or clustering. It can also label the stored vectors themselves."
+    }
+  ]
+}

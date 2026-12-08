@@ -1,0 +1,24 @@
+{
+  "slug": "byte-pair",
+  "sourceHash": "fe0251c1bb280d29",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Byte pair icon for BPE tokenizer merges",
+  "description": "Byte pair icon for BPE tokenizer views, marking the step where two pieces that keep appearing together are merged into one token.",
+  "overview": "Byte-pair encoding builds a tokenizer by repeatedly merging the two pieces that keep appearing together into one token. For anyone building or inspecting a model pipeline, the byte pair icon marks that merge step and the pair it produces. It appears in tokenizer tooling and in explanations of how a vocabulary is learned.",
+  "useCases": [
+    "The merge list in a BPE tokenizer training view",
+    "A tokenizer debug panel showing which pair was merged into one token",
+    "Documentation of a vocabulary build step, next to the pair being merged"
+  ],
+  "faqs": [
+    {
+      "q": "What does the byte pair icon represent in BPE?",
+      "a": "It stands for the merge step of byte-pair encoding, where two pieces that keep appearing together are combined into a single token."
+    },
+    {
+      "q": "Where would a byte pair icon appear in tokenizer tooling?",
+      "a": "Next to a merge rule in a tokenizer's merge list, in a debug view of a vocabulary build, or in documentation that explains how a pair becomes one token."
+    }
+  ]
+}

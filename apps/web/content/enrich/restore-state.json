@@ -1,0 +1,24 @@
+{
+  "slug": "restore-state",
+  "sourceHash": "e2fae2e3862d3903",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Restore state icon for rolling back",
+  "description": "The Restore state icon marks returning a session to a saved checkpoint. It belongs on the control that reverts agent state.",
+  "overview": "Restore state covers the moment a product puts a session back to what it was before, usually by loading a checkpoint that was saved earlier. For anyone building agent or chat tooling, the icon gives that action a fixed mark, so a rollback reads as a deliberate step rather than a generic undo. It shows up next to checkpoint lists, history panels and the confirmation that follows a revert.",
+  "useCases": [
+    "The rollback button on an agent session history panel",
+    "A checkpoint list in a debugging view, marking the entry to load",
+    "The confirmation step after reverting agent state to an earlier point"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Restore state icon mean?",
+      "a": "It shows a state being put back to what it was, drawn as a ring with an arrow looping back. Use it for the action that returns a session or agent to a saved checkpoint."
+    },
+    {
+      "q": "When should I use it instead of a plain undo icon?",
+      "a": "Use it when the action loads a saved checkpoint or reverts agent state to an earlier point, rather than stepping back one edit. The rollback meaning is clearer than a generic undo arrow."
+    }
+  ]
+}

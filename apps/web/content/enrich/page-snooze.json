@@ -1,0 +1,24 @@
+{
+  "slug": "page-snooze",
+  "sourceHash": "7be4af3d80312d01",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Snooze page icon for pausing on-call alerts",
+  "description": "Snooze page icon: use it on a button that postpones an alert, keeping the page open but quiet until the timer ends.",
+  "overview": "Snooze page covers the moment a responder decides an alert can wait. Rather than resolving or acknowledging it, they push it back for a set period, so the page stays open but stops nagging. In an incident tool this shows up as a snooze control on the alert detail view and a snoozed state on the alert list.",
+  "useCases": [
+    "The snooze button on an on-call alert detail panel",
+    "A snoozed badge on the alert list, showing when the page returns",
+    "The remind me later option in an incident notification menu"
+  ],
+  "faqs": [
+    {
+      "q": "What does a snooze page icon mean?",
+      "a": "It represents delaying an alert for a while. The page is not resolved or closed, it is put off until the snooze period ends, then it comes back."
+    },
+    {
+      "q": "When should a responder snooze a page instead of resolving it?",
+      "a": "Use it when the alert is known and not urgent, so the responder can quiet it for a set time and keep working, while the page stays open and returns later."
+    }
+  ]
+}

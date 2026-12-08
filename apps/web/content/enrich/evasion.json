@@ -1,0 +1,24 @@
+{
+  "slug": "evasion",
+  "sourceHash": "b2700940ed9a8a04",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Evasion icon for attack bypass and filter slip",
+  "description": "An evasion icon marks an attack that slips past a defence without being caught, used in security tooling and filter rules.",
+  "overview": "Evasion describes an attack that slips straight through the defence without being caught, so a product team uses it to name the gap between what a filter blocks and what gets past it. It shows up in security dashboards, detection rules and review screens where someone has to see that a bypass happened.",
+  "useCases": [
+    "The detection rule list where a bypass filter is flagged as evaded",
+    "A security review screen showing an attack that slipped past the defence",
+    "The alert detail panel for an evasion attack caught after the fact"
+  ],
+  "faqs": [
+    {
+      "q": "What does an evasion attack mean?",
+      "a": "It is an attack that slips straight through the defence without being caught, so the defence did not block it and nothing was flagged at the time."
+    },
+    {
+      "q": "When should I use the evasion icon instead of a warning icon?",
+      "a": "Use it where the point is that something got past a filter or defence, such as a bypass filter result, rather than for a general warning."
+    }
+  ]
+}

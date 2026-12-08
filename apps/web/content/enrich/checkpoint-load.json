@@ -1,0 +1,24 @@
+{
+  "slug": "checkpoint-load",
+  "sourceHash": "f8a90e8ca94a2419",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Checkpoint load icon for resume training",
+  "description": "Resume a paused training run with the checkpoint load icon, used wherever saved weights are restored to continue work.",
+  "overview": "Checkpoint load covers the moment a training job picks up exactly where it stopped, restored from a save rather than started over. For anyone building an ML product, it is the action that turns a stored checkpoint back into a running job, so the control needs to read clearly next to start and stop. It shows up on run detail pages, experiment lists and any place a user chooses which saved state to continue from.",
+  "useCases": [
+    "The resume button on a training run detail page after a job was paused",
+    "A checkpoint picker in an experiment dashboard where a saved state is selected to continue",
+    "The restore weights action in a model version list, next to the option to start fresh"
+  ],
+  "faqs": [
+    {
+      "q": "What does the checkpoint load icon mean?",
+      "a": "It represents loading a saved checkpoint to resume training from the exact point it stopped, restoring the weights instead of starting the run again."
+    },
+    {
+      "q": "Where should a load checkpoint control appear in a training interface?",
+      "a": "Next to resume actions on a run detail page, in checkpoint pickers, and in model version lists where a saved state is chosen to continue from."
+    }
+  ]
+}

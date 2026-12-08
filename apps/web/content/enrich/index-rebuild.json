@@ -1,0 +1,24 @@
+{
+  "slug": "index-rebuild",
+  "sourceHash": "38aa1441e8e597c8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Index rebuild icon for reindex jobs",
+  "description": "Index rebuild icon stands for making an index again from scratch, shown where a search or vector index is refreshed in one batch.",
+  "overview": "An index rebuild makes the index again from scratch, usually as a batch job rather than a small update. In a product it shows up wherever someone triggers or monitors a reindex, such as a search settings page or a vector store maintenance panel. Teams also use it for a backfill that refreshes embeddings after a change.",
+  "useCases": [
+    "The run button on a search settings page that starts a full index rebuild",
+    "A batch reindex job shown in progress in an admin maintenance panel",
+    "The state badge on a vector store after a backfill refreshes embeddings"
+  ],
+  "faqs": [
+    {
+      "q": "What does a batch reindex do?",
+      "a": "It makes the index again from scratch in one run, rather than patching single records. The index rebuild icon marks that job wherever it is started or watched."
+    },
+    {
+      "q": "When would I use a reindex or backfill?",
+      "a": "Use a reindex when the index needs building again, and a backfill when existing records need embeddings refreshed. Both are batch jobs, and this icon labels them in an interface."
+    }
+  ]
+}

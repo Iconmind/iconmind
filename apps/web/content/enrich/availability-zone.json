@@ -1,0 +1,24 @@
+{
+  "slug": "availability-zone",
+  "sourceHash": "df2c846322c19d12",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Availability zone icon for cloud isolation",
+  "description": "An availability zone icon marks one isolated failure domain inside a cloud region, used in topology diagrams and region pickers.",
+  "overview": "An availability zone is one isolated failure domain inside a cloud region, so a product that spreads resources across zones survives the loss of any single one. The concept shows up wherever people choose where a resource lives: region and zone pickers, topology diagrams, and replica placement settings. Teams also search for it as a failure domain, since that is what the zone represents when planning isolation.",
+  "useCases": [
+    "The zone selector in a database creation form, where each option names its region",
+    "A topology diagram that groups instances by availability zone across a region",
+    "The replica placement panel showing which zone holds each copy of the data"
+  ],
+  "faqs": [
+    {
+      "q": "What does an availability zone icon represent?",
+      "a": "It represents one isolated failure domain inside a cloud region, the unit you spread resources across so a single failure does not take everything down."
+    },
+    {
+      "q": "When should I use the availability zone icon instead of a region icon?",
+      "a": "Use it when the choice or diagram is about isolation within a region, such as picking a zone for a replica or showing which zone holds each instance."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "status-bar-ui",
+  "sourceHash": "d4a2b8928127a641",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Status bar icon for mobile screen layout",
+  "description": "The status bar icon represents the top strip of a mobile screen, used when laying out content below the notch.",
+  "overview": "For anyone building a mobile product, the status bar is the strip at the top of the screen where system information sits, and the notch or cutout can intrude on it. Layout work has to account for that area so app content does not run underneath it. The icon shows up in layout specs, mockups and design system documentation covering the safe area top.",
+  "useCases": [
+    "The safe area guide in a mobile design system, marking the top inset above app content",
+    "A layout spec for a full screen view that must clear the phone notch",
+    "An onboarding mockup showing where system information sits above the app header"
+  ],
+  "faqs": [
+    {
+      "q": "What does the status bar icon represent?",
+      "a": "It shows a phone with its notch and the content beneath, standing for the status bar area at the top of a mobile screen where system information sits."
+    },
+    {
+      "q": "When should I use the status bar icon in a layout?",
+      "a": "Use it when a screen, spec or mockup needs to show the top strip of a phone, such as marking the safe area top so content stays clear of the notch."
+    }
+  ]
+}

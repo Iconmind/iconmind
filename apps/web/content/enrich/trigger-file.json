@@ -1,0 +1,24 @@
+{
+  "slug": "trigger-file",
+  "sourceHash": "123faa96b83c4def",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "File trigger icon for new file events",
+  "description": "The file trigger icon stands for an automation that begins on upload or file arrival, shown in workflow and watch settings.",
+  "overview": "A file trigger is the event that starts an automation when a file arrives or someone uploads one. In a product it shows up as the starting step in a workflow builder and as a setting on a watched folder, so people can see what launches the run. Teams also search for this as a file watcher, the rule that reacts to a new file landing in a drop folder.",
+  "useCases": [
+    "The trigger step at the start of a workflow that runs when a file is uploaded",
+    "A watch folder setting that starts a job when a new file lands",
+    "The event label on an automation rule listing upload and arrival as its cause"
+  ],
+  "faqs": [
+    {
+      "q": "What does a file trigger icon mean in an automation tool?",
+      "a": "It marks the event that starts an automation when a file arrives or is uploaded. You will see it on the trigger step of a workflow or beside a watched folder that launches a run."
+    },
+    {
+      "q": "When should I use the file trigger icon instead of a plain upload icon?",
+      "a": "Use it when the point is the start of an automation, not the act of uploading. A plain upload icon fits a button, while the file trigger labels the event that launches a workflow."
+    }
+  ]
+}

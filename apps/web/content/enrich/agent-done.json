@@ -1,0 +1,24 @@
+{
+  "slug": "agent-done",
+  "sourceHash": "7e73b16109a83c09",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent done icon for a finished task state",
+  "description": "Use the agent done icon on a run history row to show the agent finished its task and the outcome was good.",
+  "overview": "For anyone building an agent product, this icon marks the end of a run: the agent finished its task and the outcome was good from start to end. It belongs in run histories, status columns and notification summaries, where a quick glance has to tell a finished run from one still in progress. Teams often label this state as complete or wrapped up.",
+  "useCases": [
+    "The status column of an agent run history, on rows where the task finished well",
+    "A completion banner shown after an agent wraps up its task",
+    "The summary line of a run detail page, next to the finish time"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent done icon mean?",
+      "a": "It marks the state where an agent has finished its task and the run went well from start to end. It is a lifecycle state, not a control, so it labels an outcome rather than offering an action."
+    },
+    {
+      "q": "When should I show it instead of a running state?",
+      "a": "Show it once the agent has finished its task and the outcome was good. While the agent is still working, a running state fits better, and the done icon should appear only on completed runs."
+    }
+  ]
+}

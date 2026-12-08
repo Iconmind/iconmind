@@ -1,0 +1,24 @@
+{
+  "slug": "magnet-snap",
+  "sourceHash": "fea72918616cff56",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Magnet snap icon for align and snap",
+  "description": "Magnet snap icon marks the snapping toggle that locks objects onto guides and each other in a layout editor.",
+  "overview": "Magnet snap covers the behaviour where dragged objects lock onto guides, grid lines or nearby elements instead of landing wherever the pointer stops. Product teams use it to label the toggle that turns that behaviour on and off, so people editing a layout know their positions will line up. It also fits menus and settings where alignment is chosen, such as snap to grid or magnetic snapping.",
+  "useCases": [
+    "The snapping toggle in the toolbar of a design canvas or layout editor",
+    "A settings row for turning snap to grid on and off",
+    "The state shown when a dragged object locks onto a guide"
+  ],
+  "faqs": [
+    {
+      "q": "What does the magnet snap icon mean?",
+      "a": "It represents snapping: objects locking onto guides, grid lines or each other as they are moved. Use it wherever that behaviour is switched on or off."
+    },
+    {
+      "q": "Where should the magnet snap icon go in an editor?",
+      "a": "Put it on the snapping toggle in the toolbar, in a settings row for snap to grid, or as the state marker shown when a dragged object locks onto a guide."
+    }
+  ]
+}

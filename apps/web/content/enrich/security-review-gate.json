@@ -1,0 +1,24 @@
+{
+  "slug": "security-review-gate",
+  "sourceHash": "2f4ef21f5a945c14",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Security review gate icon for release sign-off",
+  "description": "The security review gate icon stands for a release held until security sign-off. Find it on approval queues and gated pipelines.",
+  "overview": "A security review gate is a checkpoint in the release process: nothing moves forward until security has looked at the change and signed off. For a product team it marks the step where a build waits on an approval rather than shipping automatically. It shows up in release checklists, approval queues and pipeline stages that block until appsec review is complete.",
+  "useCases": [
+    "The approval queue where releases wait for security sign-off",
+    "A pipeline stage that blocks deployment until appsec review completes",
+    "The release checklist row marking the security review gate as pending"
+  ],
+  "faqs": [
+    {
+      "q": "What does a security review gate mean in a release process?",
+      "a": "It is a checkpoint where a release waits until security has reviewed it and signed off. Nothing ships past the gate until that approval is recorded."
+    },
+    {
+      "q": "Where should the security review gate icon appear in a product?",
+      "a": "Put it where releases wait for approval: the security sign-off queue, the gated stage of a deployment pipeline, or the release checklist row that tracks the review."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "ddos",
+  "sourceHash": "9e4a0ace7c41e975",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "DDoS icon for volumetric attack alerts",
+  "description": "The DDoS icon represents a traffic flood from many sources meant to overwhelm a service, shown on attack status rows.",
+  "overview": "For anyone building a product, a DDoS icon marks the moment traffic from many sources is treated as a threat to a service rather than ordinary load. It belongs where operators watch for a flood, read an attack alert or trace where requests come from, so the same symbol reads the same way across a security console and a status page.",
+  "useCases": [
+    "The active attack banner on a network security dashboard",
+    "A traffic volume chart marking a volumetric spike above baseline",
+    "Alert rows in an incident list that flag a flood from many sources"
+  ],
+  "faqs": [
+    {
+      "q": "What does the DDoS icon mean?",
+      "a": "It stands for a DDoS attack: a flood of traffic from many sources meant to overwhelm a service. The icon marks that condition wherever it appears in an interface."
+    },
+    {
+      "q": "Where should a DDoS icon appear in a security console?",
+      "a": "On attack alerts, traffic charts and incident rows where a flood from many sources is being reported, so operators can tell a threat apart from normal load."
+    }
+  ]
+}

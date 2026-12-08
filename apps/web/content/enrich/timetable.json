@@ -1,0 +1,24 @@
+{
+  "slug": "timetable",
+  "sourceHash": "6dfc79941326eb8e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Timetable icon for schedules and service times",
+  "description": "The timetable icon marks a list of times for departures, arrivals or service hours, and sits on transit screens and schedule views.",
+  "overview": "A timetable tells people when a service runs, so the icon works wherever a product needs to point at times rather than a map or a route. It shows up in transit apps, on station displays and in any schedule view where users check departures, arrivals or opening hours. Searches for schedule and service times lead here too.",
+  "useCases": [
+    "The departures panel of a transit app, next to the next train or bus",
+    "A station display board listing arrivals and service times",
+    "The schedule tab of a booking flow, showing when a route runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the timetable icon mean?",
+      "a": "It represents a board with a clock on it, standing for a list of times: when a service runs, departs or arrives. Use it to label schedule and service time views."
+    },
+    {
+      "q": "Where should a timetable icon go in a transit app?",
+      "a": "Place it on the control or tab that opens the list of times, such as departures, arrivals or service hours, so users can tell it apart from map and route controls."
+    }
+  ]
+}

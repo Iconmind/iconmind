@@ -1,0 +1,24 @@
+{
+  "slug": "chat-diff",
+  "sourceHash": "df4272381c3ced7a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat diff icon for message changes",
+  "description": "Use the chat diff icon where a message was edited, showing that additions and removals exist between two versions of the same text.",
+  "overview": "When a message is edited, readers need a way to see what changed without hunting through two copies. The chat diff icon marks that difference: a plus and a minus inside a speech bubble signal additions and removals in the text. It shows up beside edited messages in a thread and in side-by-side comparison views, and it is also searched as message diff.",
+  "useCases": [
+    "The edited label on a message in a team chat thread",
+    "A side-by-side view comparing two versions of the same message",
+    "The changes summary panel in a chat moderation review screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chat diff icon mean?",
+      "a": "It stands for the changes between two versions of a message, with a plus and a minus inside a speech bubble showing that text was added and removed."
+    },
+    {
+      "q": "When should I show the chat diff icon next to a message?",
+      "a": "Show it when a message has been edited and readers can open a comparison of the old and new text, so the change is visible rather than silent."
+    }
+  ]
+}

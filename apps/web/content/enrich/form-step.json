@@ -1,0 +1,24 @@
+{
+  "slug": "form-step",
+  "sourceHash": "27cbf1dbb43fa355",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Form step icon for human input in a workflow",
+  "description": "Form step icon marks the point where an automated workflow pauses so a person can fill in a form before it continues.",
+  "overview": "A form step is the point in an automated workflow where the process stops and waits for a person to enter information. In a flow builder it appears as a node on the canvas, and its settings panel shows which form the person receives. Teams use it when a run needs details that only a human can supply before the next step can proceed.",
+  "useCases": [
+    "The node palette of a workflow builder, where a form step is dragged onto the canvas",
+    "A run history entry showing a paused form step waiting on one person's input",
+    "The step settings panel where the form sent to the assignee is chosen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a form step mean in a workflow?",
+      "a": "It is a step where the workflow pauses and waits for a person to fill in a form. The run continues once that input is submitted, so the step sits between automated actions."
+    },
+    {
+      "q": "When should a workflow use a human input step?",
+      "a": "Use one when the process needs details a person has to supply, such as a choice or a written entry, before the next automated action can run. The form step holds the run until that input arrives."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "sparse-search",
+  "sourceHash": "4309c4f89f145ee2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sparse search icon for exact keyword matching",
+  "description": "Sparse search icon stands for lexical retrieval that matches the words themselves, used in search bars and retrieval settings.",
+  "overview": "Sparse search covers retrieval that matches the words themselves rather than meaning, so a query returns documents containing those exact terms. In a product it appears wherever a team chooses a retrieval method, such as a search mode toggle or the settings of a RAG pipeline. People also reach for it when they want keyword search behaviour, often labelled as the bm25 family of methods.",
+  "useCases": [
+    "The retrieval method selector in a RAG pipeline configuration screen",
+    "A search mode toggle that switches between exact terms and meaning",
+    "The empty state of a keyword search results page with no matches"
+  ],
+  "faqs": [
+    {
+      "q": "What does sparse search mean in retrieval?",
+      "a": "It means matching the words of a query against the words in documents, lexical and exact, rather than matching on meaning. Documents that contain the query terms are the ones returned."
+    },
+    {
+      "q": "When should I use sparse search instead of meaning based search?",
+      "a": "Use it when exact terms matter, such as identifiers, names or codes that a meaning based method might miss. It matches the words themselves, so a query returns documents that contain those terms."
+    }
+  ]
+}

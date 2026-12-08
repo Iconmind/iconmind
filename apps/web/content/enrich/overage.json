@@ -1,0 +1,24 @@
+{
+  "slug": "overage",
+  "sourceHash": "53c75ab355cd699f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Overage icon for overage charges and quota",
+  "description": "The overage icon stands for usage that went past what the plan allows. It appears in billing summaries and usage alerts.",
+  "overview": "Overage covers the moment a team's usage goes past what the plan allows, so someone has to see it and decide what happens next. In a product it shows up in billing summaries, usage alerts and the screens where an account owner reviews what the current period has cost. It is the marker for excess usage, not for the plan itself.",
+  "useCases": [
+    "The usage alert banner shown when a team goes past its plan limit",
+    "A line in the monthly billing summary listing overage charges",
+    "The quota panel where an account owner reviews excess usage for the period"
+  ],
+  "faqs": [
+    {
+      "q": "What does an overage icon mean in a billing interface?",
+      "a": "It marks usage that went past what the plan allows, such as a quota or limit being exceeded. Teams use it in billing summaries and alerts so the extra usage is visible before a charge is confirmed."
+    },
+    {
+      "q": "When should overage appear instead of a general warning?",
+      "a": "Use it when the issue is specifically usage past the plan limit, not a generic error. It fits quota alerts, excess usage notices and billing summaries where the overage charge is the point being shown."
+    }
+  ]
+}

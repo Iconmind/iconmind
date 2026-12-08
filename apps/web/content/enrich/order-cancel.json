@@ -1,0 +1,24 @@
+{
+  "slug": "order-cancel",
+  "sourceHash": "84a5b813400bb75f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cancel order icon for stopped purchases",
+  "description": "The Cancel order icon stands for an order stopped before it shipped, shown in order history and status views.",
+  "overview": "Cancel order covers the moment a purchase stops before it ships. In a product it appears wherever order status is shown, so customers and support staff can see at a glance that a purchase was called off rather than completed.",
+  "useCases": [
+    "The status column of an order history list showing a cancelled purchase",
+    "A confirmation dialog after a shopper chooses to stop an order",
+    "The order detail page where support staff check why a purchase was called off"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Cancel order icon mean?",
+      "a": "It represents an order that was stopped before it shipped, so it reads as a status marker rather than an action button."
+    },
+    {
+      "q": "When should I use the Cancel order icon instead of a plain cross?",
+      "a": "Use it when the context is an order, such as in order history or a status row, so the cross reads as a cancelled purchase and not a close control."
+    }
+  ]
+}

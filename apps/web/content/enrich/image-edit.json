@@ -1,0 +1,24 @@
+{
+  "slug": "image-edit",
+  "sourceHash": "6c17db2a2fc74a44",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image edit icon for instruct edit and retouch",
+  "description": "The image edit icon stands for changing a picture by instruction, and it appears beside the control that applies the change.",
+  "overview": "Image edit covers the moment a picture is changed by instruction, which is a common step in multimodal AI tools and photo editors. It shows up wherever someone selects a photo and asks for a change, from a generate panel to a retouch control. People also search for it as instruct edit when the change comes from a written prompt rather than manual tools.",
+  "useCases": [
+    "The apply control in a photo editor after a prompt has been typed",
+    "The retouch button on a selected image in a media library",
+    "The edit step of a multimodal AI workflow that takes a picture and a request"
+  ],
+  "faqs": [
+    {
+      "q": "What does the image edit icon mean?",
+      "a": "It stands for a picture being changed by instruction. The photo frame with a pencil across it marks the action that applies an edit to an image, rather than the action that creates one."
+    },
+    {
+      "q": "When should I use the image edit icon instead of a generate icon?",
+      "a": "Use it when an existing picture is being changed by instruction, such as a retouch or an instruct edit. A generate icon covers making a new image instead."
+    }
+  ]
+}

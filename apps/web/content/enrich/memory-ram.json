@@ -1,0 +1,24 @@
+{
+  "slug": "memory-ram",
+  "sourceHash": "4e7cc54e34b65449",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory icon for RAM capacity and modules",
+  "description": "Memory icon stands for the RAM a machine holds at once, shown on server specs and instance size pickers.",
+  "overview": "Memory covers the RAM a machine holds at once, so anyone building or buying compute needs a way to name that capacity in a spec sheet or a size picker. It turns up wherever a product shows how much a server or instance can hold: plan comparisons, provisioning forms and monitoring panels that track the working set. The tag also covers the physical module, so the same mark fits a hardware inventory as well as a cloud instance.",
+  "useCases": [
+    "The memory row of a cloud instance size comparison table",
+    "A provisioning form field for choosing RAM in GB",
+    "The hardware inventory list showing installed DIMM modules"
+  ],
+  "faqs": [
+    {
+      "q": "What does the memory icon represent?",
+      "a": "It represents RAM, the modules that decide how much a machine can hold at once. Products use it to label capacity figures in specs, size pickers and hardware lists."
+    },
+    {
+      "q": "Where should a memory icon go in a cloud console?",
+      "a": "Next to any figure that states RAM, such as an instance size card, a plan comparison row or a monitoring panel tracking the working set of a running machine."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-log",
+  "sourceHash": "c89d4c9891fd60bb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent log icon for run history and traces",
+  "description": "An agent log icon marks the ordered record of what an agent did during a run, used in trace viewers and run history panels.",
+  "overview": "An agent log is the ordered record of everything an agent did during a run, kept so a person can read it back later. For a product team it is the place where behaviour becomes inspectable: which steps ran, in what order, and what came out of each. It shows up in trace viewers, run history panels and audit screens, and people often reach it by searching for an audit trail or a transcript of a run.",
+  "useCases": [
+    "The trace viewer that replays each step of a completed agent run",
+    "A run history panel listing past executions with their ordered steps",
+    "The audit screen where a reviewer reads back what an agent did"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent log icon represent?",
+      "a": "It represents an agent log: everything the agent did, recorded in order as a trace you can read back. It covers the history, trace and record of a run."
+    },
+    {
+      "q": "Where does an agent log icon belong in an interface?",
+      "a": "It fits anywhere a run's ordered record is opened or listed, such as a trace viewer, a run history panel or an audit screen showing past steps."
+    }
+  ]
+}

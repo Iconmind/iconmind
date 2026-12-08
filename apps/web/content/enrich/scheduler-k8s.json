@@ -1,0 +1,24 @@
+{
+  "slug": "scheduler-k8s",
+  "sourceHash": "23f3762f5dfcd3ed",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scheduler icon for pod placement on a node",
+  "description": "Scheduler icon: the component that decides which node a pod lands on, shown wherever cluster placement is reviewed.",
+  "overview": "Placement is a decision, and the scheduler is the part of the control plane that makes it: it looks at the pods waiting to run and picks the node each one lands on. In a product, the scheduler shows up wherever someone inspects why a pod went where it did, or watches work being assigned across a cluster.",
+  "useCases": [
+    "The pod detail panel showing which node the scheduler chose",
+    "A cluster view listing pods still waiting for a placement decision",
+    "The control plane status card that reports scheduler health"
+  ],
+  "faqs": [
+    {
+      "q": "What does the scheduler icon mean in a cluster diagram?",
+      "a": "It stands for the component that assigns pods to nodes. Placing it above the nodes, with pods moving down onto them, shows where the placement decision happens."
+    },
+    {
+      "q": "Is this the same as kube scheduler?",
+      "a": "Yes, kube scheduler is another name people search for this concept. The icon represents the scheduling step that binds a pod to a node, not the node or the pod on its own."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "epoch",
+  "sourceHash": "b4e1a11300b5d8f4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Epoch icon for training data passes",
+  "description": "The Epoch icon marks one full pass over all the training data during a training run, shown in progress readouts and run summaries.",
+  "overview": "An epoch is one complete pass over all the training data during a training run. For anyone building a training tool, it is a unit of progress: how far a run has gone and how many passes it has made. It shows up in training progress readouts, run logs and configuration forms where the number of passes is set.",
+  "useCases": [
+    "The progress readout on a training run dashboard, showing the current epoch",
+    "The run log line that records each completed pass over the dataset",
+    "The training configuration form where the number of epochs is entered"
+  ],
+  "faqs": [
+    {
+      "q": "What does an epoch mean in model training?",
+      "a": "An epoch is one full pass over all the training data during a training run. Runs usually repeat this pass many times, and each completed pass is counted as one epoch."
+    },
+    {
+      "q": "How is an epoch different from a step or iteration?",
+      "a": "A step, also called an iteration, is one update within a run. An epoch covers a whole pass over the training data, so it spans many steps before the next one begins."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "speculative-decode",
+  "sourceHash": "23903c932d19d950",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Speculative decoding icon for faster inference",
+  "description": "The speculative decoding icon stands for a draft model proposing tokens that the larger model then verifies.",
+  "overview": "Speculative decoding speeds up inference by letting a small draft model propose tokens ahead of the large model, which then verifies them. It appears in inference settings and performance views where teams track latency and assisted generation.",
+  "useCases": [
+    "The inference settings panel where assisted generation is switched on",
+    "A latency breakdown chart comparing draft and verify stages",
+    "The performance tab of a model serving dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the speculative decoding icon represent?",
+      "a": "It represents a small draft model racing ahead to propose tokens while the big model verifies them, the arrangement that reduces latency during inference."
+    },
+    {
+      "q": "Where would I use the draft model icon in an interface?",
+      "a": "Use it wherever assisted generation or draft model behaviour is shown: inference settings, latency charts, or a serving dashboard's performance tab."
+    }
+  ]
+}

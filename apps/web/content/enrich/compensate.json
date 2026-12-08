@@ -1,0 +1,24 @@
+{
+  "slug": "compensate",
+  "sourceHash": "d3b8b6f3c23fd96a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Compensate icon for reversing a saga step",
+  "description": "A failed saga step calls for an undo. The Compensate icon labels that reverse action on workflow screens.",
+  "overview": "A saga runs a series of steps that each commit work, so a failure late in the run needs a way to take earlier steps back. The compensate concept names that reverse action: the undo travelling back along the road the saga already took. In a product it appears wherever a workflow shows its steps, marking the compensating action attached to a step that has to be reversed.",
+  "useCases": [
+    "The step list of a saga workflow, marking the compensating action for a completed step",
+    "A failed order screen offering the undo action that reverses earlier work",
+    "The retry panel of an automation run, showing which step is being compensated"
+  ],
+  "faqs": [
+    {
+      "q": "What does a compensate icon mean in a workflow?",
+      "a": "It stands for the compensating action, the undo that reverses a step already completed in a saga when a later step fails."
+    },
+    {
+      "q": "When should I show the compensate icon?",
+      "a": "Show it on the step that carries the reverse action, so people can see which completed work is being undone and where the saga travels back."
+    }
+  ]
+}

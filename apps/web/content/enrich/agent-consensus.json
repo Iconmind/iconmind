@@ -1,0 +1,24 @@
+{
+  "slug": "agent-consensus",
+  "sourceHash": "1496fda624af4a03",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent consensus icon for multi-agent agreement",
+  "description": "Agent consensus icon for multi-agent systems, marking the state where separate agents return the same answer and the run can move on.",
+  "overview": "In a multi-agent system, consensus means the separate agents have finished and returned the same answer, so the run can proceed. The icon marks that state in orchestration views, run logs and status rows, giving teams a quick way to see that agreement between agents was reached rather than assumed.",
+  "useCases": [
+    "The status row of a multi-agent run showing that consensus was reached",
+    "A run log entry recording the point where the agents converged",
+    "The orchestration dashboard tile that counts runs ending in agreement"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent consensus icon mean?",
+      "a": "It marks agreement between agents: the agent ring with two checks shows that the agents in a run came to the same answer, so the result is settled."
+    },
+    {
+      "q": "Where should the agent consensus icon appear in a run view?",
+      "a": "Place it on the status row or log entry for a multi-agent run once the agents have converged, so the point of agreement is easy to find."
+    }
+  ]
+}

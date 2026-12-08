@@ -1,0 +1,24 @@
+{
+  "slug": "permission",
+  "sourceHash": "277ccb69974526b1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Permission icon for access granted by policy",
+  "description": "A permission icon marks a state where a policy allows an action, used in admin panels and access request screens.",
+  "overview": "Permission covers the moment a policy says yes: a role, scope or rule allows a person or service to do something. In a product it shows up wherever access is decided or reviewed, such as role editors, request approvals and audit logs. Developers searching for an ACL or RBAC indicator use it to mark the granted state next to a specific action.",
+  "useCases": [
+    "The granted column of a role editor listing actions per scope",
+    "An access request screen showing approval by an admin",
+    "Audit log rows where a policy allowed an action"
+  ],
+  "faqs": [
+    {
+      "q": "What does the permission icon mean?",
+      "a": "It marks access granted by a policy: the person or service is allowed to do the action shown next to it."
+    },
+    {
+      "q": "When should I show a permission icon instead of a lock?",
+      "a": "Use it where a policy allows an action, such as a granted state in a role or scope list. A lock suits a restricted or blocked state."
+    }
+  ]
+}

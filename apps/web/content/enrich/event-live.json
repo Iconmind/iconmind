@@ -1,0 +1,24 @@
+{
+  "slug": "event-live",
+  "sourceHash": "d9a83989a214254d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Live icon for broadcast and on-air status",
+  "description": "The Live icon marks a broadcast that is running right now, and it appears beside stream titles, channel headers and event cards.",
+  "overview": "Live tells a viewer that a stream, event or channel is on air at this moment rather than recorded. Teams place it next to a title, a channel name or a schedule entry so the current state reads at a glance, and it often pairs with a timestamp or viewer count.",
+  "useCases": [
+    "The status badge on a channel header while a stream is on air",
+    "A marker beside an event card in a schedule that is happening now",
+    "The label on a video player before a live broadcast begins"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Live icon mean?",
+      "a": "It signals that a stream, event or channel is on air at this moment. It is used to separate current broadcasts from recorded content in a listing or player."
+    },
+    {
+      "q": "When should I show the Live icon instead of a play button?",
+      "a": "Show it while a broadcast is running so viewers know the content is on air now. A play button suits recorded video, where nothing is happening live."
+    }
+  ]
+}

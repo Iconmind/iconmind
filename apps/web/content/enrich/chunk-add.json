@@ -1,0 +1,24 @@
+{
+  "slug": "chunk-add",
+  "sourceHash": "73356d1873dccafd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Add chunk icon for a new indexed passage",
+  "description": "The Add chunk icon stands for inserting one more piece of a document into the index, as used in a chunking or ingestion screen.",
+  "overview": "Add chunk covers the moment a document is split and one more piece is written into the index. It belongs on ingestion and chunking screens, where someone reviews passages and adds a new one, or performs an upsert that inserts a passage rather than replacing it.",
+  "useCases": [
+    "The add passage button on a document chunking screen",
+    "An upsert action in an ingestion pipeline editor",
+    "The insert step after splitting a document into passages"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Add chunk icon mean?",
+      "a": "It represents one more piece of a document being inserted into the index, the same action people search for as insert chunk or upsert."
+    },
+    {
+      "q": "Where does the Add chunk icon belong in an interface?",
+      "a": "On ingestion and chunking screens, next to controls that add a new passage to the index or run an upsert that inserts rather than replaces a chunk."
+    }
+  ]
+}

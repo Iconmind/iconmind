@@ -1,0 +1,24 @@
+{
+  "slug": "code-block",
+  "sourceHash": "0bec43e66ae34def",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Code block icon for fenced snippet",
+  "description": "A code block icon marks a fenced snippet set apart from the prose, used in docs and editors wherever a sample needs its own frame.",
+  "overview": "A code block is a stretch of code set apart from the surrounding prose, usually fenced so it reads as one unit. For anyone building a product, the concept matters in documentation and editors, where a sample has to be clearly separated from the text around it. The icon appears next to insert controls, snippet listings and rendered examples.",
+  "useCases": [
+    "The insert control in a markdown editor that wraps the selection in a fenced block",
+    "A documentation page where each sample sits in its own bordered frame",
+    "The snippet listing in a code review tool that shows a quoted sample"
+  ],
+  "faqs": [
+    {
+      "q": "What does a code block icon represent?",
+      "a": "It represents a fenced snippet, code set apart from the prose so it reads as a separate sample rather than part of the text."
+    },
+    {
+      "q": "Where does the code block icon appear in an editor?",
+      "a": "It usually sits on the control that inserts or formats a fenced block, and beside listings that show a quoted sample."
+    }
+  ]
+}

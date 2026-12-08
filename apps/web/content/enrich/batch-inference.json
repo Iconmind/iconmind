@@ -1,0 +1,24 @@
+{
+  "slug": "batch-inference",
+  "sourceHash": "14b296baf263d1a4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Batch inference icon for bulk model runs",
+  "description": "Running many inputs through a model in one offline pass is what the batch inference icon marks on a job queue screen.",
+  "overview": "Batch inference covers work where a model processes a large set of inputs in one offline pass rather than answering requests one at a time. For a product team it marks the parts of the interface where jobs are queued, scheduled and checked for throughput. People also search for it as a bulk or offline job, so it fits labels and status rows for scheduled runs.",
+  "useCases": [
+    "The job queue panel of an inference dashboard, next to scheduled bulk runs",
+    "A throughput chart legend that separates offline jobs from live requests",
+    "The status row of a batch job that is queued and waiting to start"
+  ],
+  "faqs": [
+    {
+      "q": "What does the batch inference icon mean?",
+      "a": "It stands for running many inputs through a model in one offline pass, so it marks bulk jobs rather than single live requests."
+    },
+    {
+      "q": "Where should a batch inference icon appear in a UI?",
+      "a": "On job queues, throughput charts and status rows for scheduled runs, anywhere a developer checks bulk offline work."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "dock-right",
+  "sourceHash": "f0bb1da728d178d4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dock right icon for a right side panel",
+  "description": "The Dock right icon stands for moving a view to the right edge of a window, used in layout menus and panel controls.",
+  "overview": "Dock right covers the layout action that moves a panel or view to the right edge of a window, so it sits alongside the main content instead of floating or covering it. In a product it appears wherever people arrange their workspace: layout menus, panel headers and drag targets. Developers also search for it as snap to right when they look for the control that pins a right panel in place.",
+  "useCases": [
+    "The layout menu of an editor, next to the option that moves the inspector to the right edge",
+    "A panel header button that snaps the properties view to the right side of the window",
+    "The drop zone on the right edge of a workspace, shown while a panel is being dragged"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Dock right icon mean?",
+      "a": "It represents docking a view to the right edge of a window, so the panel sits at the right side of the layout rather than floating over the content."
+    },
+    {
+      "q": "Where does a dock right control appear in an interface?",
+      "a": "Usually in a layout menu, a panel header or a drag target along the right edge of the window, wherever a user arranges panels in the workspace."
+    }
+  ]
+}

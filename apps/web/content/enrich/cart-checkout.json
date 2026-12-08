@@ -1,0 +1,24 @@
+{
+  "slug": "cart-checkout",
+  "sourceHash": "062cbaa18ec8d588",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cart checkout icon for order payment steps",
+  "description": "Cart checkout icon for the point where a filled basket is confirmed and passed to payment, shown on buttons and order summaries.",
+  "overview": "Cart checkout covers the moment a shopper stops adding items and commits to paying for what is in the basket. In a store interface it marks the button or step that carries the order from the cart page to payment, so the label and the drawing agree on what happens next. Searchers also reach it as proceed to checkout, which is the wording the control often carries.",
+  "useCases": [
+    "The proceed to checkout button at the bottom of a cart page summary",
+    "A step indicator on the payment screen showing the basket has been confirmed",
+    "The empty state of a cart page, next to a link back to browsing"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cart checkout icon mean?",
+      "a": "It shows a cart with a check in it, meaning the cart has been taken to be paid for. It marks the step where a shopper confirms the basket and moves on to payment."
+    },
+    {
+      "q": "Where should a cart checkout icon go in a store interface?",
+      "a": "On the control that carries an order from the cart to payment, such as a proceed to checkout button, and on step indicators or order summaries that show the basket has been confirmed."
+    }
+  ]
+}

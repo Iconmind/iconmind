@@ -1,0 +1,24 @@
+{
+  "slug": "stress-test",
+  "sourceHash": "ea1cba9f85cc8416",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stress test icon for overload and load limits",
+  "description": "The stress test icon marks load testing and capacity work. It fits panels where teams push a system past its stated limit.",
+  "overview": "Stress testing is how teams find the breaking point of a system before real traffic does. The concept covers load pushed past the stated limit, so the icon belongs wherever capacity, overload and performance limits are shown. A stress test run is often the last check before a release or a traffic spike.",
+  "useCases": [
+    "The load testing section of a performance dashboard",
+    "A capacity planning screen showing the stated limit",
+    "The run history row for an overload test"
+  ],
+  "faqs": [
+    {
+      "q": "What does the stress test icon mean?",
+      "a": "It stands for load pushed past what a system is built for, the point where behaviour changes. Teams use it to mark stress testing and breaking point checks."
+    },
+    {
+      "q": "Where does a stress test icon belong in a product?",
+      "a": "Anywhere load and capacity are handled: performance dashboards, test run lists and planning screens that show a stated limit and what happens beyond it."
+    }
+  ]
+}

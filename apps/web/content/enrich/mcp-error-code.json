@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-error-code",
+  "sourceHash": "dc1ba272c0dd4f50",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Error code icon for JSON-RPC error responses",
+  "description": "The Error code icon stands for the number that says what went wrong. It marks error values in responses and logs.",
+  "overview": "An error code is the number a server returns to say what went wrong, so a client can branch on it instead of parsing a message. In a product it shows up wherever responses are inspected: API consoles, server logs and request detail views. Developers often search for it as a json-rpc error when a call comes back with a code they need to look up.",
+  "useCases": [
+    "The error field of a JSON-RPC response shown in an API console",
+    "A request detail panel that lists the returned code next to the status",
+    "The row in a server log viewer where a failed call records its code"
+  ],
+  "faqs": [
+    {
+      "q": "What does an error code represent in a response?",
+      "a": "It is the number that says what went wrong, returned with the response so a client can identify the failure without reading the message text."
+    },
+    {
+      "q": "Where should an error code icon appear in a server interface?",
+      "a": "Next to the code value itself: in a response viewer, a request detail panel or a log line, so the number is easy to spot among the other fields."
+    }
+  ]
+}

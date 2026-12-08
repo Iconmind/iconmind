@@ -1,0 +1,24 @@
+{
+  "slug": "view",
+  "sourceHash": "758965b7cb760e47",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "View icon for read-only access to a record",
+  "description": "View icon: the control that opens an item read-only, so nothing is edited. It sits on list rows and detail panels in an interface.",
+  "overview": "View covers the read-only path through a product: a person opens a record to look at it, and nothing about that record changes. It is the safe counterpart to Edit, so the two usually sit side by side on the same row or toolbar. Teams building admin panels, dashboards and record lists rely on it to make the difference between looking and changing obvious at a glance.",
+  "useCases": [
+    "The actions column of a table, next to Edit, where a row opens read-only",
+    "A detail panel header that opens a customer record for reading only",
+    "The eye control on a shared document card that opens it without editing rights"
+  ],
+  "faqs": [
+    {
+      "q": "What does the View icon mean?",
+      "a": "It stands for looking: opening something read-only so a person can see the contents without changing them. It is the counterpart to Edit on the same row or toolbar."
+    },
+    {
+      "q": "When should I use View instead of Edit?",
+      "a": "Use View where the person only needs to read a record, and Edit where they can change it. Showing both on a row makes the read-only path clear before anyone clicks."
+    }
+  ]
+}

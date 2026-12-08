@@ -1,0 +1,24 @@
+{
+  "slug": "access-token-scope",
+  "sourceHash": "2319056d8ca904e8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Token scope icon for least privilege access",
+  "description": "A token scope icon marks the permissions a token carries, so a settings screen can show what an API key is allowed to reach.",
+  "overview": "Token scope defines what a token is allowed to reach, and nothing beyond that. For anyone building auth into a product, it is the boundary that keeps a key from touching more of the system than its job requires. It shows up in developer consoles and admin settings wherever access tokens are issued, reviewed or narrowed.",
+  "useCases": [
+    "The permissions column of an API key list in a developer console",
+    "A scope picker on the screen where a new access token is created",
+    "The detail panel for a scoped token showing which resources it can reach"
+  ],
+  "faqs": [
+    {
+      "q": "What does a token scope icon mean?",
+      "a": "It represents the access a token is granted: the set of resources it can reach and the limits placed on it, so nothing outside that scope is available to the token."
+    },
+    {
+      "q": "Where should a scoped token icon appear in an interface?",
+      "a": "Next to any place a token's permissions are set or reviewed, such as API key lists, token creation forms and the detail view for an existing access token."
+    }
+  ]
+}

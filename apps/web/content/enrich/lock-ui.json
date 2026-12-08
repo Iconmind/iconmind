@@ -1,0 +1,24 @@
+{
+  "slug": "lock-ui",
+  "sourceHash": "5f6c0f88b90cdabb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Locked control icon for read-only fields",
+  "description": "A locked control icon stands for a value that is visible but cannot be edited, shown on disabled fields and read-only settings.",
+  "overview": "A locked control tells someone using your product that a value is there to read but not to change. It appears next to disabled inputs, read-only settings and fields an account or role has frozen, so people understand why typing or clicking does nothing. Use it wherever a control is inactive and the reason needs to be visible at a glance.",
+  "useCases": [
+    "The read-only email field on an account settings page",
+    "A disabled input in an admin form where the value is set by policy",
+    "The frozen field shown beside a record in a review screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a locked control icon mean in an interface?",
+      "a": "It marks a control the user can see but not change. The field may be disabled, read-only or frozen by a setting, so the value is shown for reference while editing is blocked."
+    },
+    {
+      "q": "When should I show a locked control instead of hiding the field?",
+      "a": "Show it when the value still matters to the user, such as a read-only ID or a setting fixed by an account role. Hiding the field would remove information the person needs to see."
+    }
+  ]
+}

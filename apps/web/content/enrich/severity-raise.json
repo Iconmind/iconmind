@@ -1,0 +1,24 @@
+{
+  "slug": "severity-raise",
+  "sourceHash": "63ee0b081522d6c8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Raise severity icon for incident triage",
+  "description": "Raise severity icon marks the action that moves an incident to a higher level when triage shows it is worse than first thought.",
+  "overview": "When an incident turns out to be worse than the first report suggested, the responder needs a clear way to record that change. Raise severity covers that decision: the incident is judged more serious and its level is moved up so the team responds at the right weight. In a product it appears on incident detail pages, in triage queues and in the controls that change an incident's level.",
+  "useCases": [
+    "The severity control on an incident detail page after triage",
+    "A triage queue button for upgrading an incident that got worse",
+    "The confirmation step when a responder changes an incident's level"
+  ],
+  "faqs": [
+    {
+      "q": "What does the raise severity icon mean?",
+      "a": "It stands for an incident judged worse than first thought. The arrow rising from the incident machine shows the level being moved up after review."
+    },
+    {
+      "q": "When should a team raise an incident's severity?",
+      "a": "When triage or new information shows the impact is greater than the first report suggested. The action records that the incident is now more serious and moves it to a higher level."
+    }
+  ]
+}

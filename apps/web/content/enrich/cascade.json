@@ -1,0 +1,24 @@
+{
+  "slug": "cascade",
+  "sourceHash": "e7a5b3986748ab00",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cascade icon for tiered model escalation",
+  "description": "A cascade icon marks model escalation, the path from a cheap core to a stronger one in tiered inference.",
+  "overview": "A cascade means a request enters at the cheapest model tier and only moves to a stronger core when the earlier step cannot finish the job. For anyone building an inference pipeline, the concept covers the order of tiers, the point where escalation happens and the fallback when a tier declines. It shows up in routing configuration, request traces and cost dashboards that break down which tier answered.",
+  "useCases": [
+    "The routing rule editor where each tier is ordered from cheap to strong",
+    "A request trace showing which model core answered and where escalation occurred",
+    "The fallback setting that decides when a request moves to the next tier"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cascade mean in model routing?",
+      "a": "It is an escalation path: a request starts at a cheap model core and moves to stronger tiers only when the current one cannot handle it, so cost stays low for easy requests."
+    },
+    {
+      "q": "When should a request escalate to a stronger tier?",
+      "a": "When the current model core declines or fails to produce an acceptable answer, the cascade passes the request to the next, stronger tier, with a fallback if none succeed."
+    }
+  ]
+}

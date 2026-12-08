@@ -1,0 +1,24 @@
+{
+  "slug": "blue-green",
+  "sourceHash": "f54ebe9805b9890a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Blue-green icon for deployment cutover",
+  "description": "Release screens use the blue-green icon to stand for two parallel environments, one live and one held for the swap.",
+  "overview": "Blue-green deployment means running two identical stacks so a release can go live by switching traffic from one to the other at cutover. Teams building release tooling use it to show that a new version is staged and ready while the current one still serves users. It shows up in deployment pipelines, environment lists and release approval screens, often next to a swap or cutover action.",
+  "useCases": [
+    "The environment switcher on a release dashboard, showing which stack is live",
+    "A cutover confirmation dialog before traffic moves to the new stack",
+    "The deployment history row that records a swap between two parallel stacks"
+  ],
+  "faqs": [
+    {
+      "q": "What does the blue-green icon mean?",
+      "a": "It stands for blue-green deployment: two identical stacks running side by side, with one live and the other ready, swapped over at cutover."
+    },
+    {
+      "q": "Where does a blue-green icon appear in a release tool?",
+      "a": "Usually beside a swap or cutover control, in an environment list that marks the live stack, or in a deployment record of a zero downtime release."
+    }
+  ]
+}

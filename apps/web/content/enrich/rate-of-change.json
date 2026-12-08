@@ -1,0 +1,24 @@
+{
+  "slug": "rate-of-change",
+  "sourceHash": "decc0267f3ac1b53",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rate of change icon for derivative metrics",
+  "description": "The rate of change icon marks the metric that shows how fast a value moves, used on analytics panels and trend readouts.",
+  "overview": "Rate of change describes how fast a value moves over a period, so a product team can tell a flat stretch from a climb. It shows up wherever a metric is tracked over time: analytics panels, monitoring views and reports that compare one period with the next. Developers also reach for it as the derivative, the rate() query or a per second figure.",
+  "useCases": [
+    "The trend column of an analytics dashboard that compares this period with the last",
+    "A monitoring chart header showing the current rate of change for a tracked metric",
+    "The summary row of a report where a per second figure is displayed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the rate of change icon mean?",
+      "a": "It stands for how fast a value is moving over a period, the derivative of a metric. The line in the drawing goes flat, then climbs, then straight up to show that speed changing."
+    },
+    {
+      "q": "Where should a rate of change icon appear in a dashboard?",
+      "a": "Next to any metric shown over time, such as a trend column, a chart header or a summary row, so readers know the figure describes speed of change rather than a total."
+    }
+  ]
+}

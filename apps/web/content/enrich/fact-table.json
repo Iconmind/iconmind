@@ -1,0 +1,24 @@
+{
+  "slug": "fact-table",
+  "sourceHash": "f27fd2dfdd55e925",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fact table icon for measures and grain",
+  "description": "A fact table icon marks the table that holds measurements, one row per event, used in warehouse schema diagrams and data model views.",
+  "overview": "In a warehouse model, the fact table is where the measurements live: one row for each thing that happened, such as a sale or a session. The grain of that table decides what a single row means, so it is the first thing to settle when you draw a schema. Data teams use the symbol in model diagrams, lineage views and catalog entries to separate the table of events from the tables that describe them.",
+  "useCases": [
+    "The central table in a warehouse schema diagram, joined to its dimension tables",
+    "A data catalog entry that lists each table's grain and measures",
+    "The model review screen where a new event table is checked against its grain"
+  ],
+  "faqs": [
+    {
+      "q": "What does a fact table hold?",
+      "a": "It holds the measurements, with one row per thing that happened. Each row records an event, and the grain of the table states what that single row represents."
+    },
+    {
+      "q": "What is the grain of a fact table?",
+      "a": "The grain is the level of detail of one row, for example one order or one session. It sets what the measures in the table count, so it is fixed before the table is built."
+    }
+  ]
+}

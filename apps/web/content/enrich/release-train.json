@@ -1,0 +1,24 @@
+{
+  "slug": "release-train",
+  "sourceHash": "585bb281002e056d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Release train icon for scheduled releases",
+  "description": "A release train icon stands for a release that departs on a schedule, shown in pipeline and deployment views.",
+  "overview": "A release train means the release goes out on a fixed date, and whatever is ready at that moment goes with it. Teams use the term to separate the schedule from the contents: the train leaves on time, and work that misses it waits for the next one. In a product it turns up wherever release cadence is set or shown, from pipeline configuration to a calendar of upcoming departures.",
+  "useCases": [
+    "The release calendar showing the next scheduled departure and what is queued for it",
+    "A pipeline configuration screen where the release cadence is set",
+    "The status badge on a deployment that left on time with the work that was ready"
+  ],
+  "faqs": [
+    {
+      "q": "What does a release train icon mean?",
+      "a": "It stands for a release that leaves on a fixed schedule, carrying whatever work is ready at that point. Work that is not ready waits for the next departure."
+    },
+    {
+      "q": "Where should a release train icon appear in a CI/CD interface?",
+      "a": "Use it where release cadence is set or shown: release calendars, pipeline configuration screens, and deployment status views that mark a scheduled departure."
+    }
+  ]
+}

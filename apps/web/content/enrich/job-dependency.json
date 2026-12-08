@@ -1,0 +1,24 @@
+{
+  "slug": "job-dependency",
+  "sourceHash": "38ee28eb11e00ce4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Job dependency icon for pipeline ordering",
+  "description": "Job dependency icon: a job that cannot start until another ends. Use it in pipeline views to show which step waits on an upstream job.",
+  "overview": "A job dependency is the link between two jobs where the second cannot start until the first finishes. For anyone building a CI/CD product, that link has to be visible in the pipeline editor and in the run graph, so people can see why a step is still waiting. The icon marks that relationship wherever jobs are listed, ordered or shown as blocked.",
+  "useCases": [
+    "The needs field in a pipeline job editor, listing the jobs that must finish first",
+    "Run graph edges that connect an upstream job to the job waiting on it",
+    "A queued job's detail panel showing which dependency is still running"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Job dependency icon mean?",
+      "a": "It stands for a job that cannot start until another ends. The pipe with a point and an arrow leading from it shows the link from the upstream job to the one that waits on it."
+    },
+    {
+      "q": "Where should a job dependency marker appear in a CI/CD interface?",
+      "a": "Put it where the link is decided or shown: the needs field of a job editor, the edges of a run graph, or the detail panel of a job that is still queued behind an upstream job."
+    }
+  ]
+}

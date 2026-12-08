@@ -1,0 +1,24 @@
+{
+  "slug": "deployment-k8s",
+  "sourceHash": "39a5105fb3a6a8ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Deployment icon for replica pods and workloads",
+  "description": "The deployment icon marks a workload that holds a set number of replica pods, and it appears on workload lists and rollout screens.",
+  "overview": "A deployment describes the workload that keeps a set number of replica pods running, so the count on screen should match the desired replicas. In a product it shows up on workload lists, rollout status panels and scaling controls, where teams check that the running count matches what they asked for.",
+  "useCases": [
+    "The workload list in an orchestration console, next to each deployment and its replica count",
+    "A rollout status panel that shows how many replica pods are running against the desired count",
+    "The scaling control where a team changes the number of replicas for a workload"
+  ],
+  "faqs": [
+    {
+      "q": "What does a deployment icon represent?",
+      "a": "It represents a workload that keeps a set number of replica pods running, so the icon stands for the deployment and its desired replicas rather than a single pod."
+    },
+    {
+      "q": "Where should a deployment icon appear in an interface?",
+      "a": "Next to workload entries, on rollout status panels and on scaling controls, anywhere a team checks that the running replica pods match the desired count."
+    }
+  ]
+}

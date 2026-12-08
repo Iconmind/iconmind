@@ -1,0 +1,24 @@
+{
+  "slug": "partial-outage",
+  "sourceHash": "2655da20d9d28fb0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Partial outage icon for degraded region status",
+  "description": "On a status page, the partial outage icon flags a service that is down for some users while the rest still have access.",
+  "overview": "A partial outage is the awkward middle state: the service is failing for some users or one region while everyone else keeps working. For anyone building a status page or an incident workflow, that state needs its own marker so people do not read it as a full outage or as normal service. It shows up on status pages, in incident banners and in the severity picker of an incident report, often labelled as some users affected.",
+  "useCases": [
+    "The severity picker on an incident report, set to partial outage instead of full outage",
+    "A status page row showing one degraded region while other regions stay operational",
+    "The banner above a dashboard when some users affected reports are coming in"
+  ],
+  "faqs": [
+    {
+      "q": "What does a partial outage mean?",
+      "a": "It means the service is down for some users or one region while the rest still have access. The icon shows that middle state rather than a full outage or normal service."
+    },
+    {
+      "q": "When should I use the partial outage icon instead of a full outage marker?",
+      "a": "Use it when only part of the user base or one region is affected. A full outage marker is for the case where the service is down for everyone."
+    }
+  ]
+}

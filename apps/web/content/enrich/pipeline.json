@@ -1,0 +1,24 @@
+{
+  "slug": "pipeline",
+  "sourceHash": "348a6245a5f696d7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pipeline icon for ETL stages and data flow",
+  "description": "A pipeline icon marks work that moves through stages in order, from ingestion to output, and appears on job and run screens.",
+  "overview": "A pipeline represents work that moves through stages in a fixed order, from the first input to a finished output. For teams building data products, the icon marks the places where a run is started, watched or reviewed, so people can tell a job apart from a single task or a saved query. It also fits diagrams and navigation entries for the workflow as a whole.",
+  "useCases": [
+    "The run history table on a data engineering dashboard",
+    "A job detail panel showing each stage and its status",
+    "The empty state of a project with no pipeline runs yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does a pipeline icon mean in a data tool?",
+      "a": "It stands for work that moves through stages in order, from data ingestion to a finished output, rather than a single step or a one-off task."
+    },
+    {
+      "q": "When should I use the pipeline icon instead of a workflow icon?",
+      "a": "Use it for the ordered run from input to output, such as an ETL or DAG job, and keep the workflow icon for the broader planning view around it."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "dns",
+  "sourceHash": "61d79026dd9385e6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "DNS icon for domain name resolution records",
+  "description": "Domain and record screens use the DNS icon to mark where names resolve to addresses in a network configuration view.",
+  "overview": "For anyone building network tooling, DNS covers the step where a name is resolved to an address through its records. It shows up in panels where a domain, an A record or a CNAME is set or checked, so people can see which name points where.",
+  "useCases": [
+    "The record editor in a domain management screen",
+    "A row in a DNS lookup results table showing a CNAME",
+    "The network settings panel where an A record is added"
+  ],
+  "faqs": [
+    {
+      "q": "What does the DNS icon mean?",
+      "a": "It stands for domain name resolution: the records that map a name to an address, such as an A record or a CNAME, and the lookup that resolves one to the other."
+    },
+    {
+      "q": "Where should a DNS icon appear in an interface?",
+      "a": "Place it next to anything about name resolution: a domain's record list, a lookup result, or the field where an A record or CNAME is entered."
+    }
+  ]
+}

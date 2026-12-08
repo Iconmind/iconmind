@@ -1,0 +1,24 @@
+{
+  "slug": "panel-left-close",
+  "sourceHash": "ac6499cdd9e75815",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Panel left close icon for collapsing a sidebar",
+  "description": "Collapsing a sidebar is what the panel left close icon marks, shown on the control that hides a navigation panel.",
+  "overview": "For anyone building a layout with a persistent side panel, this icon marks the control that tucks that panel away. It shows up in the header of a navigation rail or the top corner of a sidebar, giving people a way to reclaim horizontal space for the main content. Searchers often reach for it as close sidebar or hide navigation, so the meaning is the same: collapse the left panel, not delete it.",
+  "useCases": [
+    "The toggle at the top of an app's left navigation rail that collapses it to a narrow strip",
+    "A header button in a document editor that hides the outline panel to widen the page",
+    "The control in a dashboard layout that closes the filter sidebar and returns space to charts"
+  ],
+  "faqs": [
+    {
+      "q": "Does this icon mean delete the sidebar or just hide it?",
+      "a": "It means collapse or hide the left panel, not remove it. The chevron pointing back at the panel signals that the sidebar is being tucked away and can be opened again."
+    },
+    {
+      "q": "Where should the panel left close icon sit in an interface?",
+      "a": "Place it on the control that collapses the left panel, usually the top of the sidebar or the header beside it, so the direction of the action matches the panel it affects."
+    }
+  ]
+}

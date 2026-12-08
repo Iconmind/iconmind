@@ -1,0 +1,24 @@
+{
+  "slug": "card-pin",
+  "sourceHash": "05a37075498d8570",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Card PIN icon for card security codes",
+  "description": "Card PIN icon stands for the code that protects a payment card, used on screens for setting or changing that number.",
+  "overview": "For anyone building a banking or payments product, the card PIN is the code a cardholder uses to confirm they hold the card. It turns up in account settings, card management screens and the flows where someone sets a new code or recovers a forgotten one. Developers often search for it as the pin number, and the icon marks those controls wherever the code is managed.",
+  "useCases": [
+    "The change PIN form in a mobile banking app's card settings",
+    "A view PIN button on the card details screen of an online account",
+    "The step in card activation where the cardholder sets a new PIN"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Card PIN icon mean?",
+      "a": "It stands for the security code tied to a payment card, the number a cardholder enters to confirm they hold the card. It marks the places where that code is set, changed or viewed."
+    },
+    {
+      "q": "Where should a card PIN icon appear in a banking app?",
+      "a": "Put it on the controls for changing or viewing a card's PIN, such as the card settings screen or the activation step where a new code is chosen. It signals that the action concerns the card's security code."
+    }
+  ]
+}

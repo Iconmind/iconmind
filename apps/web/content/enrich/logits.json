@@ -1,0 +1,24 @@
+{
+  "slug": "logits",
+  "sourceHash": "d2acb8215285a949",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Logits icon for raw scores and logprobs",
+  "description": "The logits icon marks the raw scores a model emits before softmax, used in inference output panels and debugging views.",
+  "overview": "Logits are the raw scores a model produces before softmax turns them into probabilities, so anyone building inference tooling needs a way to point at that stage of the output. The icon shows up in output panels, debugging views and evaluation tools where the unnormalised scores are displayed or compared. Developers often search for it as logprobs when they want to inspect the distribution a model produced.",
+  "useCases": [
+    "The raw output panel of an inference debugging view, listing scores before softmax",
+    "A model evaluation screen comparing logprobs across candidate tokens",
+    "The token inspection step in a playground where the distribution is shown"
+  ],
+  "faqs": [
+    {
+      "q": "What do logits mean in a model's output?",
+      "a": "Logits are the raw scores a model produces before softmax turns them into probabilities. They are unnormalised, so they can be compared directly or converted into a distribution."
+    },
+    {
+      "q": "Where should the logits icon appear in an interface?",
+      "a": "Use it wherever raw scores are shown or inspected: inference output panels, debugging views and evaluation screens that display the distribution before softmax is applied."
+    }
+  ]
+}

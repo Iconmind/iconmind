@@ -1,0 +1,24 @@
+{
+  "slug": "media-type",
+  "sourceHash": "c961ebf7c0683535",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Media type icon for content type headers",
+  "description": "In API tools, the media type icon labels the field that states the format of a request or response body.",
+  "overview": "For anyone building or testing an API, a media type is the value that tells a client or server how to read a body, such as a JSON or form payload. The icon marks the field or row where that value is set or shown, so a header list reads clearly at a glance. It also fits documentation that explains content negotiation and the Accept header.",
+  "useCases": [
+    "The Content-Type row of a request builder in an API client",
+    "A response header panel showing the returned media type",
+    "The Accept header field in a saved request preset"
+  ],
+  "faqs": [
+    {
+      "q": "What does a media type mean in an HTTP request?",
+      "a": "It is the value that states the format of a body, sent as Content-Type on a request or response, so the receiver knows how to parse the content."
+    },
+    {
+      "q": "Where does the media type icon belong in an API tool?",
+      "a": "Next to the Content-Type or Accept header field, in header lists and response panels, wherever the content format of a request or response is set or displayed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "eval-harness",
+  "sourceHash": "0de44409284e24e5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Eval harness icon for eval runs and grading",
+  "description": "Run and grade an evaluation from one control: the eval harness icon marks the action and the results view.",
+  "overview": "An eval harness is the part of an AI workflow that runs a set of test cases and grades the output, so a team can compare results across runs. In a product it appears wherever someone starts an evaluation, watches it run, or opens the scores afterwards. People also search for it as an eval runner, and the icon works the same way in both places.",
+  "useCases": [
+    "The run button on an evaluation dashboard that starts a benchmark",
+    "The results panel that lists grades for each test case",
+    "A toolbar action for re-running a failed evaluation"
+  ],
+  "faqs": [
+    {
+      "q": "What does the eval harness icon mean?",
+      "a": "It stands for the harness that runs an evaluation and grades the results, so it marks the action of starting a run and the view where scores are read."
+    },
+    {
+      "q": "Where should an eval harness icon appear in an interface?",
+      "a": "Put it on the control that starts an evaluation, on the panel that lists grades for each test case, and on any action that re-runs an evaluation after a change."
+    }
+  ]
+}

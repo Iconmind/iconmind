@@ -1,0 +1,24 @@
+{
+  "slug": "intelligent-tier",
+  "sourceHash": "1e08271a55bf5476",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Intelligent tiering icon for data tiers",
+  "description": "Storage settings screens use the intelligent tiering icon to mark data that moves itself into the cheapest tier.",
+  "overview": "Intelligent tiering means stored data moves itself into whichever storage tier is cheapest, so teams set a policy instead of sorting files by hand. In a product it appears in storage configuration, cost dashboards and lifecycle rules where someone chooses how objects are placed. Searches for auto tiering usually point to the same idea: placement handled by a rule rather than a person.",
+  "useCases": [
+    "The lifecycle rule builder where a storage policy sets automatic tier placement",
+    "A cost breakdown panel showing how much data sits in each tier",
+    "The storage class column in a bucket or object listing"
+  ],
+  "faqs": [
+    {
+      "q": "What does the intelligent tiering icon mean?",
+      "a": "It stands for data that files itself into whichever storage tier is cheapest, so placement follows a rule instead of manual sorting."
+    },
+    {
+      "q": "Where does an auto tiering icon belong in an interface?",
+      "a": "On storage settings, lifecycle rule builders and cost dashboards, anywhere a user sets or reviews how data is placed across tiers."
+    }
+  ]
+}

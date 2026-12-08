@@ -1,0 +1,24 @@
+{
+  "slug": "image-variation",
+  "sourceHash": "88e49ef852bb8cbe",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image variation icon for alternative takes",
+  "description": "The image variation icon marks alternative takes generated from one picture, shown beside a set of versions to pick from.",
+  "overview": "Image variation covers the moment a tool produces several alternative takes from a single source picture and asks someone to pick one. In a product it appears wherever generated versions are listed, compared or regenerated, so the control reads as a set of options rather than a single result. People also search for it as image variations when they want the alternatives laid out side by side.",
+  "useCases": [
+    "The results panel of a generation tool, listing alternative takes under the source image",
+    "A compare view where two generated versions sit side by side before one is kept",
+    "The regenerate control that produces fresh alternatives from the current picture"
+  ],
+  "faqs": [
+    {
+      "q": "What does the image variation icon mean?",
+      "a": "It stands for alternative takes generated from one image. The picture sits above the versions made from it, so the icon signals a set of options rather than one finished result."
+    },
+    {
+      "q": "Where should the image variation icon go in an interface?",
+      "a": "Place it beside the control or panel that lists generated alternatives, such as a results grid, a compare view or a regenerate button, so people see that several versions come from one source picture."
+    }
+  ]
+}

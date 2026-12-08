@@ -1,0 +1,24 @@
+{
+  "slug": "payment-failed",
+  "sourceHash": "a394ecedc5b232ce",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Payment failed icon for card declined states",
+  "description": "Checkout and billing screens use the payment failed icon to show a declined charge and point the customer to retry.",
+  "overview": "A payment failed state tells a customer their money did not move: the card was declined, the charge was rejected, or billing details could not be processed. Builders show it right after a checkout attempt fails and in account billing history, with a clear next step such as retrying the card or updating details.",
+  "useCases": [
+    "The error banner shown after a checkout attempt is declined",
+    "A failed charge entry in the customer's billing history list",
+    "The retry prompt on the card details step when a payment is rejected"
+  ],
+  "faqs": [
+    {
+      "q": "What does the payment failed icon mean?",
+      "a": "It represents a payment that did not go through, such as a declined card or a billing error, and is used to mark failed charges in checkout and billing interfaces."
+    },
+    {
+      "q": "When should I show a payment failed icon instead of a plain error?",
+      "a": "Use it when the failure is about the charge itself, like a card declined or billing error, so the customer can tell the payment problem apart from other errors on the screen."
+    }
+  ]
+}

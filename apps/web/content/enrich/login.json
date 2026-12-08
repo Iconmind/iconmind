@@ -1,0 +1,24 @@
+{
+  "slug": "login",
+  "sourceHash": "a8bb4335439c5e97",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Log in icon for sign-in and session start",
+  "description": "Sign-in screens use the log in icon to label the button that submits credentials and opens a user's account.",
+  "overview": "Log in covers the moment a returning user comes back to a product: they supply credentials and arrive at their account. For anyone building an auth flow, the icon marks the submit control and the entry point that starts a session. It shows up on sign-in forms, in headers where an account is not yet active, and in prompts that ask someone to authenticate before continuing.",
+  "useCases": [
+    "The submit button on a sign-in form after the email and password fields",
+    "A header link that opens the account sign-in screen for a guest visitor",
+    "The prompt shown when a session expires and the user must authenticate again"
+  ],
+  "faqs": [
+    {
+      "q": "What does the log in icon mean?",
+      "a": "It represents coming in and signing in with credentials to arrive at an account, so it labels the control that starts a session for a returning user."
+    },
+    {
+      "q": "When should I use the log in icon instead of a sign-up icon?",
+      "a": "Use it when the action lets an existing user enter their account with credentials. Sign up is for creating a new account, which is a different step in the auth flow."
+    }
+  ]
+}

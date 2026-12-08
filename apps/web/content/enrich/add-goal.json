@@ -1,0 +1,24 @@
+{
+  "slug": "add-goal",
+  "sourceHash": "03187ade58b37037",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Add goal icon for setting a new objective",
+  "description": "Add goal icon: a control for creating a new objective to track, used on analytics and metric screens where a target is set.",
+  "overview": "For anyone building an analytics or metric product, the add goal concept covers the moment a user defines a new objective to track. It appears wherever that action lives: a toolbar button on a metrics dashboard, an empty state that invites a first target, or a menu entry for starting another objective. People also search for it as set a target.",
+  "useCases": [
+    "The primary button on a metrics dashboard that opens the form for a new objective",
+    "An empty state on the goals screen inviting the user to set a target",
+    "A row action in the goals list for starting another objective to track"
+  ],
+  "faqs": [
+    {
+      "q": "What does the add goal icon mean?",
+      "a": "It stands for creating a new goal or objective to track. The trophy marks the goal itself, and the plus shows that the control adds one rather than opening an existing goal."
+    },
+    {
+      "q": "Where should the add goal icon go in an interface?",
+      "a": "Put it on the control that starts a new objective, such as a toolbar button on a metrics dashboard, an empty state on the goals screen, or a menu entry for setting another target."
+    }
+  ]
+}

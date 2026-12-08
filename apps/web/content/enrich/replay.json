@@ -1,0 +1,24 @@
+{
+  "slug": "replay",
+  "sourceHash": "8fad71ee7425f544",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Replay icon for rerunning recorded sessions",
+  "description": "Rerun a recorded session or request from the log. The Replay icon marks that control in debuggers and playback views.",
+  "overview": "Replay stands for running something again from what was recorded, exactly as it happened, so a developer can watch a failure a second time without setting it up from scratch. In a product it shows up wherever a session, request or test run has been captured and can be played back, and where reproducing a bug from the log saves a manual retry.",
+  "useCases": [
+    "The rerun button on a failed test case in a continuous integration results page",
+    "A playback control in a session debugger that steps through a recorded request",
+    "The reproduce action beside an entry in an error log viewer"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Replay icon mean in a debugger?",
+      "a": "It marks a control that runs a recorded session or request again exactly as it happened, so you can watch the same sequence without recreating it by hand."
+    },
+    {
+      "q": "When should I use a Replay icon instead of a refresh icon?",
+      "a": "Use Replay when the action reruns something recorded, such as a session, request or test run, from the log. A refresh icon suggests reloading current data, which is a different action."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "stop-reason",
+  "sourceHash": "2e234eacdf5a3a42",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stop reason icon for model output end states",
+  "description": "A stop reason icon flags the field that says why model output ended, used in logs and response inspectors.",
+  "overview": "When a model finishes generating, something caused it to stop: a stop sequence, a length limit, or another end condition. The stop reason is the value that records which one. In a product, this shows up wherever a response is inspected, in API result views, run logs and debugging panels, so a developer can tell a clean finish from a truncated one. Also searched as finish reason.",
+  "useCases": [
+    "The response detail panel of an inference playground, next to the raw output",
+    "A run log row in a batch generation job that ended early",
+    "The API response viewer in a developer console, beside the finish field"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stop reason tell me about a model response?",
+      "a": "It records why the model stopped generating, for example that it reached a stop sequence or hit a length limit, so you can tell a complete answer from a cut-off one."
+    },
+    {
+      "q": "Where should the stop reason icon appear in an interface?",
+      "a": "Place it beside the field or value that holds the reason, such as in a response inspector, a run log or an API result view, so the label and the value stay together."
+    }
+  ]
+}

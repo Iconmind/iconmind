@@ -1,0 +1,24 @@
+{
+  "slug": "shot-boundary",
+  "sourceHash": "2a98dfeb2c78126c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shot boundary icon for video cut detection",
+  "description": "A shot boundary icon marks the frame where one camera shot ends and the next begins, used in video editors and shot detection tools.",
+  "overview": "A shot boundary is the frame where the camera changed, so a cut from one shot to the next. For anyone building video tooling, it is the unit that shot detection returns and that editors and reviewers navigate by. It shows up on timelines, in scene lists and in review notes where someone flags a hard cut.",
+  "useCases": [
+    "The cut markers drawn along a video timeline in an editing tool",
+    "A shot detection results list showing each detected hard cut with its timecode",
+    "The review panel where a reviewer jumps to the next camera change"
+  ],
+  "faqs": [
+    {
+      "q": "What does a shot boundary mean in video?",
+      "a": "It is the frame where the camera changed, marking the point where one shot ends and the next begins. A hard cut is the abrupt version of that change."
+    },
+    {
+      "q": "Where does the shot boundary icon belong in an editor?",
+      "a": "On the timeline at each detected cut, and in any list of shots or scenes, so people can see and jump to the points where the camera changed."
+    }
+  ]
+}

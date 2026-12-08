@@ -1,0 +1,24 @@
+{
+  "slug": "autonomy-level",
+  "sourceHash": "7ebcda4bcfc3dd00",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Autonomy level icon for agent control",
+  "description": "The autonomy level icon marks the dial from supervised to free. Place it next to the control that sets how much freedom an agent has.",
+  "overview": "Autonomy level describes how much freedom an agent has, from closely supervised to free to act on its own. Teams building agent products use it to show the current setting and to let someone change it. It appears wherever an agent's permission level is set or reviewed, often as a dial or slider.",
+  "useCases": [
+    "The agent settings screen where a dial sets the permission level from supervised to free",
+    "A review step before an agent runs, showing the autonomy level it will act under",
+    "The status area of an agent dashboard that shows how long the leash is today"
+  ],
+  "faqs": [
+    {
+      "q": "What does an autonomy level mean for an agent?",
+      "a": "It is how much freedom the agent has, shown as a dial from supervised to free. A low level keeps the agent on a short leash, while a high level lets it act with less oversight."
+    },
+    {
+      "q": "Where should the autonomy level control sit in an interface?",
+      "a": "Put it where someone configures or checks an agent, such as a settings screen or a review step before the agent runs. The dial or slider shows the current permission level at a glance."
+    }
+  ]
+}

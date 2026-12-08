@@ -1,0 +1,24 @@
+{
+  "slug": "memory-quota",
+  "sourceHash": "21722150ea094e6f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory quota icon for agent context limits",
+  "description": "The memory quota icon marks how much an agent may remember, shown where a product sets or displays a stored context limit.",
+  "overview": "A memory quota is the ceiling on how much an agent may keep and recall across a session or over time. Teams building AI products use it to bound storage, cost and stale context, and to show users what is being retained. It appears on usage meters, limit settings and the point where a product warns that memory is full.",
+  "useCases": [
+    "The usage meter on an agent settings page showing stored memory against the cap",
+    "A warning banner when an assistant reaches its max memories",
+    "The limit field in a workspace admin panel for agent context"
+  ],
+  "faqs": [
+    {
+      "q": "What does a memory quota icon mean?",
+      "a": "It represents a limit on how much an agent may remember, such as the number of stored memories or the size of its retained context."
+    },
+    {
+      "q": "Where should a memory limit icon appear in an interface?",
+      "a": "On screens that set, display or warn about stored context, including usage meters, admin limit fields and notices that memory is full."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "align-center-vertical",
+  "sourceHash": "7a86f5c256f55c48",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Align center vertical icon for layout centring",
+  "description": "Use the align center vertical icon on a toolbar to centre objects on a shared vertical axis, a common step when arranging a layout.",
+  "overview": "For anyone building a layout or design tool, align center vertical is the action that takes the selected objects and centres them on one shared vertical axis, so their middles line up. It belongs with the other alignment controls, usually in a toolbar or a properties panel that acts on the current selection. People also reach for it when they search for a horizontal centre or want to centre objects as a group.",
+  "useCases": [
+    "The alignment group in a design editor's toolbar, beside align left and align right",
+    "The arrange menu of a slide editor, applied to a multi-object selection",
+    "A properties panel row that centres a selected group on its vertical axis"
+  ],
+  "faqs": [
+    {
+      "q": "What does align center vertical do to the selected objects?",
+      "a": "It centres them on a shared vertical axis, so the middle of each object lines up with the others rather than their left or right edges."
+    },
+    {
+      "q": "How is align center vertical different from aligning to the middle of the page?",
+      "a": "The icon stands for centring objects on a shared vertical axis relative to each other. Centring on the page is a separate action, even when the two results look the same."
+    }
+  ]
+}

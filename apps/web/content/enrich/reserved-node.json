@@ -1,0 +1,24 @@
+{
+  "slug": "reserved-node",
+  "sourceHash": "18e0b149fd6aca2e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reserved node icon for committed capacity",
+  "description": "Reserved node icon stands for capacity paid for in advance and held for you, as shown in billing and capacity screens.",
+  "overview": "A reserved node represents capacity you have committed to in advance, so it stays held for your workloads rather than being claimed by others. In a product it appears wherever teams review what they have committed to and what is still available, such as capacity planning and cost screens. People also search for it as reserved instance when they look for the same idea in instance-based billing.",
+  "useCases": [
+    "The capacity planning view that lists nodes held under a commitment",
+    "A billing breakdown row that separates reserved capacity from on-demand usage",
+    "The cluster summary panel showing how many nodes are held for the team"
+  ],
+  "faqs": [
+    {
+      "q": "What does a reserved node mean?",
+      "a": "It means capacity that is paid for in advance and held for you, so the node stays available to your workloads instead of being used by someone else."
+    },
+    {
+      "q": "Where does the reserved node icon appear in an interface?",
+      "a": "It appears in capacity planning views, billing breakdowns and cluster summaries, wherever a team needs to see which capacity is committed and held."
+    }
+  ]
+}

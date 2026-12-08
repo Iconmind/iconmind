@@ -1,0 +1,24 @@
+{
+  "slug": "workflow-run",
+  "sourceHash": "0739f4b036588f9f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Workflow run icon for active automation status",
+  "description": "A workflow run icon marks a flow that has started and is active right now, shown beside the status of an automation in a dashboard.",
+  "overview": "A workflow run is the state of an automation that has started and is executing right now, rather than waiting or finished. For anyone building an automation product, that state needs a clear marker wherever a run is listed or watched, so people can tell at a glance that work is in progress. It belongs on run lists, status badges and detail views for a single execution.",
+  "useCases": [
+    "The status badge on a workflow run detail page, showing the run as active",
+    "A runs table row where a started automation is still executing",
+    "The header of an automation dashboard listing flows currently in progress"
+  ],
+  "faqs": [
+    {
+      "q": "What does the workflow run icon mean?",
+      "a": "It marks a flow that is going: the run has started and is active right now, as opposed to one that has not begun or has finished."
+    },
+    {
+      "q": "When should I show a workflow run icon instead of a finished state?",
+      "a": "Show it while an automation is executing, so the screen reads as in progress. Once the run ends, the status should change to reflect that."
+    }
+  ]
+}

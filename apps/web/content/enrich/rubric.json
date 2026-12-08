@@ -1,0 +1,24 @@
+{
+  "slug": "rubric",
+  "sourceHash": "52f7b3d594852db4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rubric icon for grading criteria",
+  "description": "Grading criteria live behind the rubric icon, the place in a tool where a scoring guide is written down before evaluation begins.",
+  "overview": "A rubric is the grading criteria written down before anything is scored, so the standard exists ahead of the result rather than after it. For a product team, that means a place to record what counts, which is useful when several people or a model apply the same judgement. It shows up in evaluation setup screens, review checklists and scoring guides.",
+  "useCases": [
+    "The criteria editor where a reviewer writes the grading rules before a run starts",
+    "A scoring guide panel beside an evaluation result, listing what each level means",
+    "The checklist step in a review flow that a grader confirms before submitting a score"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rubric icon represent?",
+      "a": "It represents grading criteria written down before anything is scored: the checklist or scoring guide that sets the standard a result is judged against."
+    },
+    {
+      "q": "Where does a rubric icon belong in an interface?",
+      "a": "Anywhere a scoring guide is defined or consulted: the criteria editor in an evaluation tool, a checklist beside a result, or the step where a grader confirms the rules before scoring."
+    }
+  ]
+}

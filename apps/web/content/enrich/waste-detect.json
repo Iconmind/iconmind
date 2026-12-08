@@ -1,0 +1,24 @@
+{
+  "slug": "waste-detect",
+  "sourceHash": "abdd96a818cb0ccb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Waste detection icon for unused cloud spend",
+  "description": "Waste detection icon: a bin with a coin in it, marking money that goes nowhere. Use it on cost review screens to flag unused spend.",
+  "overview": "Waste detection covers the spend that buys nothing: idle resources, forgotten subscriptions and capacity nobody uses. Teams building cloud cost tools surface it as a finding, so a finance or platform owner can act on it before the next bill. The bin with a coin in it reads as money thrown away, which makes the finding clear without a label.",
+  "useCases": [
+    "The findings list on a cloud cost dashboard, next to each unused spend item",
+    "A savings opportunity card in a monthly billing review",
+    "The alert row that flags idle resources in a cost report"
+  ],
+  "faqs": [
+    {
+      "q": "What does the waste detection icon mean?",
+      "a": "It shows a bin with a coin in it, standing for money found going nowhere. In a product it marks unused spend or a savings opportunity that someone should review."
+    },
+    {
+      "q": "Where should waste detection appear in a cost dashboard?",
+      "a": "Next to findings about unused spend, on savings opportunity cards and in billing reviews. It helps a reader spot waste before they open the detail behind it."
+    }
+  ]
+}

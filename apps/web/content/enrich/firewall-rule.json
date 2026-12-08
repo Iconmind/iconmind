@@ -1,0 +1,24 @@
+{
+  "slug": "firewall-rule",
+  "sourceHash": "ae720862930b0eca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Firewall rule icon for access control lists",
+  "description": "A firewall rule icon stands for one entry in an access list that says what may pass, used in network security and policy screens.",
+  "overview": "A firewall rule is one line in an access list that states what may pass, so anyone building network or security tooling needs a clear mark for it. It shows up wherever traffic policy is written or reviewed: rule tables, ingress settings and the allow and deny entries that make up an ACL.",
+  "useCases": [
+    "The rule table on a network security settings page, one row per allow or deny entry",
+    "The ingress rule editor in a cloud security group configuration",
+    "An empty ACL list state prompting the admin to add the first allow entry"
+  ],
+  "faqs": [
+    {
+      "q": "What does a firewall rule icon represent?",
+      "a": "It represents one line in an access list saying what may pass, which is the unit shown in rule tables and policy editors."
+    },
+    {
+      "q": "Is a firewall rule the same as an ACL entry?",
+      "a": "Yes, the terms overlap: an ACL, or access control list, is made of entries that allow or deny traffic, and each entry is a firewall rule."
+    }
+  ]
+}

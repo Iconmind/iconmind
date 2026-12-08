@@ -1,0 +1,24 @@
+{
+  "slug": "incremental-build",
+  "sourceHash": "93118364168598a5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Incremental build icon for build only changed",
+  "description": "Build only changed files: the incremental build icon labels the option that reuses cached output instead of rebuilding everything.",
+  "overview": "An incremental build means the pipeline compiles only the parts of a project that changed since the last run, reusing cached output for the rest. For anyone building CI tooling, the concept maps to a setting, a log line or a status that tells the team a run was partial rather than full. It turns up wherever build configuration and run history are shown, often labelled build only changed.",
+  "useCases": [
+    "The build settings panel where a team turns on incremental compilation for a pipeline",
+    "A run summary line noting that the job reused cache and rebuilt only changed modules",
+    "The toggle beside a partial rebuild option in a CI configuration file editor"
+  ],
+  "faqs": [
+    {
+      "q": "What does an incremental build icon mean?",
+      "a": "It represents a build that compiles only what changed since the previous run, reusing cached output for the rest, so the pipeline finishes sooner than a full rebuild."
+    },
+    {
+      "q": "Where should the incremental build icon appear in a CI interface?",
+      "a": "Place it next to build settings, cache options and run summaries that report a partial rebuild, so people can tell at a glance that a job reused earlier output."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "delay",
+  "sourceHash": "692c6e5ad596085e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delay icon for wait and pause steps in a flow",
+  "description": "The delay icon marks a step that waits before the flow continues. Use it on pause and sleep nodes in automation and schedule screens.",
+  "overview": "A delay is a step that holds a flow for a while, then lets the next action run. For anyone building automation or scheduling screens, it marks the point where work pauses on purpose rather than failing. It shows up in flow builders, run timelines and retry settings, and people often search for it as a timeout or backoff step.",
+  "useCases": [
+    "The wait node placed between two actions in an automation flow builder",
+    "A run timeline entry showing where a job paused before continuing",
+    "The backoff setting on a retry rule for a failed request"
+  ],
+  "faqs": [
+    {
+      "q": "What does a delay step do in a flow?",
+      "a": "It waits for a while, then carries on with the next step. It is used where an action should pause before continuing, such as between two automated tasks."
+    },
+    {
+      "q": "Is a delay the same as a timeout?",
+      "a": "No. A delay is a planned wait before the next step runs. A timeout is a limit on how long something may take, though people often search for the delay icon using that word."
+    }
+  ]
+}

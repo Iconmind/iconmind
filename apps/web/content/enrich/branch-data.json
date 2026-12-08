@@ -1,0 +1,24 @@
+{
+  "slug": "branch-data",
+  "sourceHash": "8e8950989ad861fa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data branch icon for isolated warehouse copies",
+  "description": "The data branch icon marks a copy of the warehouse that can be changed safely. Teams use it where a working copy is created.",
+  "overview": "A data branch gives you a copy of the warehouse to change without touching what is live, so edits and experiments stay away from production data. In a product it shows up where a working copy is created, listed or switched between, and it tells the reader that the copy is separate from the live tables. People also search for it as a zero copy clone.",
+  "useCases": [
+    "The create branch action in a warehouse modelling tool",
+    "A list of open branches beside the live schema",
+    "The confirmation step before edits are applied to a copy"
+  ],
+  "faqs": [
+    {
+      "q": "What does a data branch icon mean?",
+      "a": "It stands for a copy of the warehouse that you can change without touching what is live. The copy is kept apart so edits and experiments do not affect production data."
+    },
+    {
+      "q": "When should I use a data branch icon in an interface?",
+      "a": "Use it wherever a working copy is created, listed or selected, such as a create branch action or a list of open branches beside the live schema."
+    }
+  ]
+}

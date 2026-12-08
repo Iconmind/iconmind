@@ -1,0 +1,24 @@
+{
+  "slug": "key-filter",
+  "sourceHash": "2d8ae731511174ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key filter icon for credential filters",
+  "description": "The Key filter icon marks a control that shows only the records tied to one credential. It belongs in audit logs and access reports.",
+  "overview": "Filtering by key answers a common audit question: which activity came from this credential. For a product team, the concept covers any list of events that can be narrowed to a single key, so a reviewer can follow one credential across sessions, requests or changes. It shows up beside filter bars, column headers and empty states in audit logs and access reports.",
+  "useCases": [
+    "The filter bar of an audit log, where a reviewer selects one key to inspect",
+    "A column header menu in an access report that narrows rows to a single credential",
+    "The empty state of a filtered event list, explaining that no records match the chosen key"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Key filter icon mean?",
+      "a": "It represents filtering records by the credential that was used. The upright key with a funnel in its bow signals a control that narrows a list down to the entries tied to one key."
+    },
+    {
+      "q": "Where should a key filter control appear in an audit interface?",
+      "a": "Beside the filter bar or in a column header of an audit log or access report, where a reviewer picks a credential and the list narrows to the records tied to it."
+    }
+  ]
+}

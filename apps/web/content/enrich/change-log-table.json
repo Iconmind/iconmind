@@ -1,0 +1,24 @@
+{
+  "slug": "change-log-table",
+  "sourceHash": "fbae52166dc53f76",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Change log table icon for event history",
+  "description": "Where a screen shows an event history, the change log table icon marks the table that holds one row per change.",
+  "overview": "A change log table keeps one row for every change, so the state of a record can be rebuilt from the sequence rather than overwritten in place. Teams building data pipelines use it to mark append-only tables, change data capture feeds and event history views, and it often appears next to the table name in a schema browser or modelling tool.",
+  "useCases": [
+    "The event history view of a table in a data modelling tool",
+    "An append step in a change data capture pipeline",
+    "The schema browser entry for a table that stores one row per change"
+  ],
+  "faqs": [
+    {
+      "q": "What does a change log table mean in a data model?",
+      "a": "It is a table that keeps one row per change, so the state of a record can be rebuilt by replaying the rows in order. The icon marks that table in schema browsers and modelling tools."
+    },
+    {
+      "q": "How is a change log table different from a change table?",
+      "a": "Searchers use change log, change table and cdc table for the same idea: a table that records each change as a row. The icon stands for that record of history, not for a single current value."
+    }
+  ]
+}

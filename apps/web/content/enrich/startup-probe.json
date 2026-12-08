@@ -1,0 +1,24 @@
+{
+  "slug": "startup-probe",
+  "sourceHash": "e27c222597f2b66a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Startup probe icon for container boot",
+  "description": "Startup probe icon: the boot check that waits for a slow container to start before other health checks run.",
+  "overview": "A startup probe gives a container that takes a long time to boot a window before liveness and readiness checks begin, so a slow start is not mistaken for a failure. In a product it appears wherever pod health is configured or inspected: probe settings, container status and the events that explain why a pod restarted. Teams also call it the boot check or initial delay when they describe the wait.",
+  "useCases": [
+    "The probe settings panel where a startup probe is added to a container spec",
+    "Pod detail view showing a container still waiting on its boot check",
+    "Restart event list that notes the initial delay before health checks began"
+  ],
+  "faqs": [
+    {
+      "q": "What does a startup probe do?",
+      "a": "It checks whether a slow container has finished starting. Until it succeeds, liveness and readiness checks are held back, so a long boot is not treated as a crash."
+    },
+    {
+      "q": "How is a startup probe different from a liveness probe?",
+      "a": "A startup probe covers the boot window only, then stops running. A liveness probe keeps checking after that, restarting the container when it stops responding."
+    }
+  ]
+}

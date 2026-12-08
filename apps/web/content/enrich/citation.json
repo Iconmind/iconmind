@@ -1,0 +1,24 @@
+{
+  "slug": "citation",
+  "sourceHash": "0ae3b3cb1db5e64d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Citation icon for source references and quotes",
+  "description": "The citation icon stands for a reference to the source behind a claim. It sits next to quoted passages and in footnotes.",
+  "overview": "A citation tells a reader where a claim came from, so the answer can be checked against the original source. In a product it shows up beside generated answers, in reference lists and wherever a quote needs to be traced back. Teams building retrieval and search tools use it to connect an answer to the passage it was drawn from.",
+  "useCases": [
+    "The source line under a generated answer in a search assistant",
+    "A footnote marker next to a quoted passage in a report view",
+    "The reference list at the end of a research summary panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does a citation icon mean in an interface?",
+      "a": "It marks a reference to the source behind a claim, so a reader can follow the link back to where the information came from."
+    },
+    {
+      "q": "When should I show a citation icon next to an answer?",
+      "a": "Show it wherever an answer or quote is drawn from a source, so the reader can check the original. It also works as the marker in a reference list or footnote."
+    }
+  ]
+}

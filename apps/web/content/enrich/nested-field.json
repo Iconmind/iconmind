@@ -1,0 +1,24 @@
+{
+  "slug": "nested-field",
+  "sourceHash": "46d479c696dddafc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Nested field icon for struct and JSON columns",
+  "description": "A nested field icon marks a column holding a shape instead of a value, common in struct and JSON schemas.",
+  "overview": "A nested field describes a column whose contents are a shape rather than a single value, which is how struct and JSON columns appear in a data model. Teams building pipelines and schema browsers use the symbol to flag columns that need to be expanded before their inner keys can be read or joined.",
+  "useCases": [
+    "The column list of a schema browser, marking fields that expand into inner keys",
+    "A data model diagram where a struct column is drawn apart from plain value columns",
+    "The field type picker when a new JSON column is added to a table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a nested field mean in a data model?",
+      "a": "It is a column that holds a shape rather than a value, so its contents are read through inner keys instead of as a single entry. Struct and JSON columns are the usual examples."
+    },
+    {
+      "q": "When should I use the nested field icon instead of a plain column icon?",
+      "a": "Use it wherever a column expands into inner keys, such as a struct or JSON column in a schema browser or data model diagram. Plain columns that hold one value keep the ordinary column symbol."
+    }
+  ]
+}

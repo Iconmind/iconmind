@@ -1,0 +1,24 @@
+{
+  "slug": "device-trust",
+  "sourceHash": "0356f876cb6cc4e9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Device trust icon for verified devices",
+  "description": "The Device trust icon marks a phone that is known and allowed before the user is, shown in sign-in checks and device lists.",
+  "overview": "Device trust covers the check that a phone is known and allowed before the user gets any further. In a product it appears at sign-in, in account security settings and wherever admins review which devices are managed. Teams also track it as device posture, the state a device must hold before access is granted.",
+  "useCases": [
+    "The sign-in step that confirms a phone is known before the user continues",
+    "The trusted devices list in account security settings",
+    "An admin view of managed devices and their posture state"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Device trust icon mean?",
+      "a": "It stands for a phone that is known and allowed before the user is, the check a device passes before access is granted. It is used in security and auth screens."
+    },
+    {
+      "q": "Where does a device trust check appear in an interface?",
+      "a": "Usually at sign-in, in account security settings where trusted devices are listed, and in admin views of managed devices and their posture."
+    }
+  ]
+}

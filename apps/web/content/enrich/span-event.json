@@ -1,0 +1,24 @@
+{
+  "slug": "span-event",
+  "sourceHash": "6bfffb7ba8d54f45",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Span event icon for trace timeline annotations",
+  "description": "A span event icon marks a single moment inside a span, used on trace timelines and in span detail panels.",
+  "overview": "A span event records something that happened at a single instant inside a span, rather than across its whole duration. For anyone building observability tooling, the icon labels that point on a trace timeline and in span detail views, so a reader can tell an instant apart from the span bar around it.",
+  "useCases": [
+    "The event markers row on a trace timeline, next to the span bars",
+    "A span detail panel listing each event with its timestamp",
+    "The annotation control used to attach a note to a point in a span"
+  ],
+  "faqs": [
+    {
+      "q": "What does a span event mean in a trace?",
+      "a": "It is something that happened at one instant inside a span, such as a log line or an exception, rather than something that lasted for the span's whole duration."
+    },
+    {
+      "q": "When should I use the span event icon instead of a span icon?",
+      "a": "Use it when the thing you are labelling is a single point inside a span. A span icon stands for the span itself, which has a start and an end."
+    }
+  ]
+}

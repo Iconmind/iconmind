@@ -1,0 +1,24 @@
+{
+  "slug": "document-input",
+  "sourceHash": "ec737f71c49d809f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document input icon for reading a file",
+  "description": "The document input icon marks a file that a program or step reads, such as the source field of an import form.",
+  "overview": "A document input marks a file that a program or a step takes in and reads, rather than one it writes out. In a product it labels the source side of a flow: the field where a user picks a file, the step that parses it, and the summary that shows what was read. Developers often search for it as file-input when they need a symbol for that side of a form or pipeline.",
+  "useCases": [
+    "The source file field on an import form, before the file is read",
+    "The input step of a data pipeline shown in a build or run view",
+    "A settings row that names the document a job reads on each run"
+  ],
+  "faqs": [
+    {
+      "q": "What does a document input icon mean?",
+      "a": "It stands for a file taken as input, one that a program or a step reads. It marks the source side of a flow, as opposed to a document the system produces as output."
+    },
+    {
+      "q": "When should I use it instead of a plain document icon?",
+      "a": "Use it where the point is that a file is read or imported, such as a source field or an input step. A plain document icon suits a file that is only stored or listed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "grid-view",
+  "sourceHash": "a4c7484bc213ac95",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Grid view icon for tile and card layouts",
+  "description": "Grid view icon: the control that lays items out as tiles or cards in a gallery. It sits in view switchers on browsing screens.",
+  "overview": "Grid view means showing a set of items as tiles or cards in a gallery layout rather than as a list. For a product team it is the option people pick when thumbnails matter more than rows of text, so the control usually sits beside a list toggle in a toolbar. Searchers also arrive through grid-2x2 and masonry, both ways of describing the same tile arrangement.",
+  "useCases": [
+    "The view switcher in a media library toolbar, next to the list option",
+    "A file browser where folders and files appear as cards with thumbnails",
+    "The layout toggle above a photo gallery, set to tiles by default"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Grid view icon mean?",
+      "a": "It stands for showing items as tiles or cards in a gallery layout. Placed in a view switcher, it tells people that selecting it will arrange the current set of items that way."
+    },
+    {
+      "q": "When should a view switcher offer grid view instead of a list?",
+      "a": "Offer it where thumbnails help people recognise items at a glance, such as a media library or a gallery. A list suits rows of text better, so many toolbars show both options side by side."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "redact-fields",
+  "sourceHash": "996008d0fa8659e8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Redact fields icon for hiding sensitive text",
+  "description": "The Redact fields icon stands for text hidden behind a bar. Use it to mark fields whose words are withheld in a document or record.",
+  "overview": "Redaction keeps a field in place while its words are covered, so a reader sees that something was there without seeing what it said. For a team building a product, the Redact fields icon is the marker for that state: the line remains, the text does not. It shows up wherever records are shared outside the group that created them, such as exported documents, audit views and support screens, and it also answers the search for a black bar over hidden fields.",
+  "useCases": [
+    "The preview pane of an exported document where sensitive fields are covered",
+    "A record table row showing a masked field after a support agent opens the case",
+    "The review step before a report is shared with an outside party"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Redact fields icon mean?",
+      "a": "It marks a field whose words are hidden behind a bar. The line stays visible so the reader knows a value exists, but the text itself is covered."
+    },
+    {
+      "q": "Where should a redacted field be marked in an interface?",
+      "a": "Anywhere a value is withheld from the person viewing it: document previews, record tables and shared exports. The icon tells the reader the field is present but its words are covered."
+    }
+  ]
+}

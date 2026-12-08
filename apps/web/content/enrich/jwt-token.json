@@ -1,0 +1,24 @@
+{
+  "slug": "jwt-token",
+  "sourceHash": "22ef2a521493b6dc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "JWT icon for header payload signature tokens",
+  "description": "A JWT icon stands for a signed token split into header, payload and signature, shown wherever an app inspects or passes credentials.",
+  "overview": "A JSON web token carries identity claims in three parts: a header, a payload and a signature. Teams building auth flows use this symbol to point at the token itself, whether they are decoding one, checking its signature or attaching it to a request. It appears in developer tools, session inspectors and API consoles where a bearer token is handled.",
+  "useCases": [
+    "The token inspector panel of an API debugging console",
+    "A session details screen showing the decoded payload of a bearer token",
+    "The auth header field in a request builder, marked with a JWT label"
+  ],
+  "faqs": [
+    {
+      "q": "What does the three-part ticket in the JWT icon mean?",
+      "a": "It shows the structure of a JSON web token: a header, a payload and a signature, the three parts that make up a signed token."
+    },
+    {
+      "q": "Where would I use a JWT icon in an interface?",
+      "a": "Anywhere a token is shown or handled: a decoded token viewer, a session inspector, an auth header field or an API console that sends a bearer token."
+    }
+  ]
+}

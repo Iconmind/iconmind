@@ -1,0 +1,24 @@
+{
+  "slug": "active-active",
+  "sourceHash": "9f8ac28f913e1164",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Active-active icon for dual live site serving",
+  "description": "The active-active icon stands for two sites serving traffic at the same time, a setup shown on failover and traffic routing screens.",
+  "overview": "Active-active means two sites are live at once, each serving traffic rather than one waiting as a standby. For teams building cloud products, that shapes how routing, health checks and failover are drawn: both endpoints stay active in the diagram. The icon appears wherever a product shows dual live regions, from a traffic routing map to a redundancy status panel.",
+  "useCases": [
+    "The region pair row of a traffic routing dashboard, both marked live",
+    "A failover diagram in cloud setup docs showing two serving sites",
+    "The redundancy status panel of a network console, both sites active"
+  ],
+  "faqs": [
+    {
+      "q": "What does active-active mean in a network diagram?",
+      "a": "Both sites serve traffic at the same time, live in parallel, instead of one site standing by while the other handles all requests. The icon marks that dual live arrangement."
+    },
+    {
+      "q": "When should I use the active-active icon instead of a failover icon?",
+      "a": "Use it where both sites are serving all the time. A failover icon fits a standby arrangement, where one site takes over only after the other stops."
+    }
+  ]
+}

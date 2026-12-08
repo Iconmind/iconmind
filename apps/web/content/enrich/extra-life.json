@@ -1,0 +1,24 @@
+{
+  "slug": "extra-life",
+  "sourceHash": "28d0f0cbaa624fe6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Extra life icon for one more life",
+  "description": "The extra life icon marks the heart a player is given back after a revive, shown on game over screens and retry prompts.",
+  "overview": "Extra life covers the moment a game hands a heart back instead of ending the run. Builders use it wherever a player gains another attempt: a revive prompt, a continue screen or a counter showing spare hearts left. It reads as the opposite of a lost life, so place it next to the action that restores one.",
+  "useCases": [
+    "The continue prompt shown after a player runs out of hearts",
+    "A spare heart counter in the corner of the play screen",
+    "The revive button on a game over screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the extra life icon mean?",
+      "a": "It represents the heart a player is given back, so it marks a spare life, a revive or a continue rather than a life lost."
+    },
+    {
+      "q": "Where should the extra life icon appear in a game interface?",
+      "a": "Put it on continue and revive prompts, on a counter of spare hearts, and anywhere the player is handed one more life."
+    }
+  ]
+}

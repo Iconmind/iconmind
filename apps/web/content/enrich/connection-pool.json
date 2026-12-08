@@ -1,0 +1,24 @@
+{
+  "slug": "connection-pool",
+  "sourceHash": "4db94ca833066435",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Connection pool icon for max connections",
+  "description": "A connection pool icon marks where open database connections are handed round and reused instead of opened each time.",
+  "overview": "A connection pool keeps a set of open database connections and hands them round, so each request does not pay to open a new one. For anyone building a data layer, the concept covers pool size, idle connections and the maximum a server will accept. It shows up in database settings, connection configuration and monitoring screens where pool usage and limits are watched.",
+  "useCases": [
+    "The pool size field in a database connection settings panel",
+    "A monitoring chart showing active and idle connections against max connections",
+    "The pooling section of a data layer configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a connection pool icon mean?",
+      "a": "It stands for a set of open database connections that are handed round and reused, rather than a new connection being opened for every request."
+    },
+    {
+      "q": "Where does a connection pool icon appear in an interface?",
+      "a": "It marks connection settings, pool size fields and monitoring views that show active connections against the maximum a server accepts."
+    }
+  ]
+}

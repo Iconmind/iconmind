@@ -1,0 +1,24 @@
+{
+  "slug": "latitude",
+  "sourceHash": "a30644b8639e31bb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Latitude icon for maps and location readouts",
+  "description": "A latitude icon marks how far north or south a point sits, used on map readouts and coordinate fields.",
+  "overview": "Latitude describes how far north or south a place sits, so a product that shows coordinates needs a mark for it. The icon appears wherever a position is displayed or entered, from a map readout to a form field, and helps people tell latitude apart from the other half of a coordinate pair.",
+  "useCases": [
+    "Coordinate readout on a map pin detail panel",
+    "Latitude and longitude input fields in a location form",
+    "Status bar of a navigation app showing the current position"
+  ],
+  "faqs": [
+    {
+      "q": "What does the latitude icon mean?",
+      "a": "It stands for latitude, the measure of how far north or south a point lies, drawn as a globe with a line round its middle."
+    },
+    {
+      "q": "When should I use the latitude icon instead of a pin?",
+      "a": "Use it where a coordinate value is shown or entered, such as a readout or form field. A pin marks a place on a map, while this icon labels the north-south figure itself."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "lollipop-chart",
+  "sourceHash": "8f3fb1d4635b5de2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lollipop chart icon for ranked categories",
+  "description": "Analytics screens use the lollipop chart icon to mark a dot and stem view of categorical values sorted along a baseline.",
+  "overview": "A lollipop chart compares categorical values by placing a dot at the end of a stem that rises from a baseline, so each category reads as one clear mark rather than a filled bar. Product teams reach for it when a bar chart feels heavy and the ranking matters more than the volume. In a product it appears in chart type pickers, report headers and dashboard widgets that list categories in order.",
+  "useCases": [
+    "The chart type picker in a reporting tool, as the option beside bar and column charts",
+    "A dashboard widget ranking product categories by units sold",
+    "The empty state of an analytics panel before a dot and stem view is added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a lollipop chart show?",
+      "a": "It shows categorical values as dots on stems rising from a baseline, so each category gets one mark and the order along the baseline makes the ranking easy to read."
+    },
+    {
+      "q": "When should I use the lollipop chart icon instead of a bar chart icon?",
+      "a": "Use it where the chart type menu or report header offers a dot and stem view of categorical values, and reserve the bar chart icon for the filled bar option in the same list."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "image-digest",
+  "sourceHash": "9bfd09a83074d3f3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image digest icon for immutable container tags",
+  "description": "Image digest icon: the content address that names exactly one container image, used where a deployment pins an image by hash.",
+  "overview": "A digest is the content address that names exactly one image, so a reference pinned to it cannot drift to different content. Teams use it when they need a deployment to keep running the same image it was tested with. In a product it shows up in image detail views, deploy forms and release records that record which digest ran.",
+  "useCases": [
+    "The image detail panel that lists the sha256 digest next to the tag",
+    "A deploy form field where the release is pinned by digest instead of a tag",
+    "The release record showing which immutable image digest was shipped"
+  ],
+  "faqs": [
+    {
+      "q": "What does an image digest identify?",
+      "a": "It is the content address that names exactly this image. Because it is derived from the content, the same digest always refers to the same image."
+    },
+    {
+      "q": "Why pin an image by digest instead of a tag?",
+      "a": "A tag can be moved to point at different content, while a digest names exactly one image. Pinning by digest keeps a deployment on the image it was tested with."
+    }
+  ]
+}

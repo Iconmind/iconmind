@@ -1,0 +1,24 @@
+{
+  "slug": "bell",
+  "sourceHash": "3971f863f95a11ed",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bell icon for notifications and alerts",
+  "description": "The bell icon marks notifications and alerts, and it appears in the header where people open their message list.",
+  "overview": "A bell tells people that something wants their attention: a new message, a pending alert or a reminder they set. In a product it usually sits in the top bar, where it opens a list of recent notifications and shows a count when items are waiting. Teams also use it as the subscribe control, so people can turn on alerts for a topic or thread.",
+  "useCases": [
+    "The header of a web app, opening a panel of recent notifications",
+    "A settings row where someone turns on email alerts for a project",
+    "The empty state of an alert list, prompting people to subscribe to updates"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bell icon mean in an app?",
+      "a": "It stands for notifications, alerts and reminders. People click or tap it to see what is new or what needs a response, and a count beside it shows how many items are waiting."
+    },
+    {
+      "q": "When should I use a bell icon instead of a dot or a badge?",
+      "a": "Use the bell when the control opens a notification list or turns alerts on. A dot or badge alone only marks that something changed, while the bell names the place those updates live."
+    }
+  ]
+}

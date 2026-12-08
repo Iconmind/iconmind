@@ -1,0 +1,24 @@
+{
+  "slug": "layer-down",
+  "sourceHash": "be1f48ea6ff1f1cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Layer down icon for send backward actions",
+  "description": "The layer down icon marks the action that moves an object lower in the stacking order, shown in arrange menus and layer panels.",
+  "overview": "Layer down covers the arrange action that moves a selected object toward the back of the stacking order. Designers reach for it in layer panels and arrange menus when one shape needs to sit behind another. It also appears in toolbar controls for send backward, so the direction of the move stays clear at a glance.",
+  "useCases": [
+    "The arrange menu in a vector editor, next to bring forward and send to back",
+    "A layer panel row action that moves the selected object one step down the stack",
+    "The toolbar button that sends a selected shape backward in a slide editor"
+  ],
+  "faqs": [
+    {
+      "q": "What does the layer down icon mean?",
+      "a": "It stands for sending an object toward the paper, one step lower in the stacking order. It is the send backward action, not the command that moves an object all the way to the back."
+    },
+    {
+      "q": "When should I use layer down instead of send to back?",
+      "a": "Use layer down when an object only needs to move one step lower in the stack. Send to back moves it below every other object, which is a different arrange action."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "task-graph",
+  "sourceHash": "5c768fcc8bc1ea08",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Task graph icon for dependency order",
+  "description": "The task graph icon marks a view of tasks and their prerequisites, showing which must run before others in a workflow.",
+  "overview": "A task graph shows which tasks have to happen before which, so a run can follow a valid order. For anyone building automation or workflow tooling, it is the model behind scheduling, fan in and fan out, and spotting a step that blocks the rest. It shows up in workflow editors, build plans and run detail views.",
+  "useCases": [
+    "The dependency view of a workflow editor, where each task node links to the ones it needs first",
+    "The run detail page of a build pipeline, listing steps in the order they executed",
+    "An automation settings screen where a task's prerequisites are chosen before it can be saved"
+  ],
+  "faqs": [
+    {
+      "q": "What does a task graph show?",
+      "a": "It shows tasks and the dependencies between them: which tasks have to happen before which. The links form a DAG, so the order of a run can be read from the graph."
+    },
+    {
+      "q": "When should I use the task graph icon instead of a plain list icon?",
+      "a": "Use it where the order between tasks matters, such as a workflow editor or a build plan. A plain list suits a set of items with no prerequisites between them."
+    }
+  ]
+}

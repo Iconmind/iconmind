@@ -1,0 +1,24 @@
+{
+  "slug": "tool-parallel",
+  "sourceHash": "17550b5d7e7a53ce",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Parallel tools icon for concurrent tool calls",
+  "description": "Agent traces use the parallel tools icon to show calls that start together. It sits beside a fan-out step in a run log.",
+  "overview": "When an agent splits work across several tools at once, the run view needs a way to say those calls started together rather than one after another. The parallel tools icon marks that grouping, so a reader can tell a fan-out step from a single call. It shows up in agent traces, run timelines and the step lists that summarise what a run did.",
+  "useCases": [
+    "The fan-out step in an agent run timeline, where several tool calls start together",
+    "A trace view grouping concurrent tool calls under one parent span",
+    "The step list of a run summary, marking entries that ran at the same time"
+  ],
+  "faqs": [
+    {
+      "q": "What does the parallel tools icon mean in an agent trace?",
+      "a": "It marks a step where two or more tools are called at the same time, so the calls appear as one grouped step rather than separate sequential ones."
+    },
+    {
+      "q": "When should I use the parallel tools icon instead of a single tool icon?",
+      "a": "Use it when a step fans out to several tools at once. For a step that calls one tool, a single tool icon fits better."
+    }
+  ]
+}

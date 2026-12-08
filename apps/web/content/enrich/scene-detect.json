@@ -1,0 +1,24 @@
+{
+  "slug": "scene-detect",
+  "sourceHash": "bcb793480c527314",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scene detection icon for video chapter splits",
+  "description": "The scene detection icon marks the point where one video scene ends and the next begins, used in editors and media tools.",
+  "overview": "Scene detection covers the moment a video moves from one scene to the next, which matters when a product has to find those boundaries automatically. In a media tool it appears beside the action that splits footage into scenes, and in a review screen it can label each detected cut. People also search for this as scene change, so the icon often sits next to a setting that controls how sensitive that split is.",
+  "useCases": [
+    "The split into scenes button in a video editor's timeline toolbar",
+    "A detected cut marker shown on the scrubber of a review screen",
+    "The chapter detection option in an export or transcript panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the scene detection icon mean?",
+      "a": "It stands for finding where one scene ends and the next begins in a video. The camcorder with two cuts across it shows a clip being divided at those boundaries."
+    },
+    {
+      "q": "Where should a scene change marker appear in an interface?",
+      "a": "Put it where the split is made or shown: on the timeline at each detected cut, beside the control that runs detection, or on a list of scenes a user can step through."
+    }
+  ]
+}

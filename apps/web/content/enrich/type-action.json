@@ -1,0 +1,24 @@
+{
+  "slug": "type-action",
+  "sourceHash": "e8747d75f90598cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Type icon for keyboard input and text entry",
+  "description": "Use the Type icon where an agent writes into a field, marking keyboard input and the caret with the text entered so far.",
+  "overview": "Type covers the moment an agent writes into a field rather than clicking or selecting: a caret sits in the input and the text it has entered so far is visible. In a product it marks the step where an agent fills a form, a search box or a message field, so a person can see that the value came from keyboard input and check it before it is sent.",
+  "useCases": [
+    "The agent step in a task timeline where it fills a form field with a typed value",
+    "A search box in an agent console showing the query the agent entered",
+    "The review panel where a person checks text an agent typed before it is submitted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Type icon mean in an agent interface?",
+      "a": "It marks keyboard input by an agent: a caret and the text written so far, used where an agent types into a field instead of clicking or selecting."
+    },
+    {
+      "q": "When should I show the Type icon instead of another action?",
+      "a": "Show it when the agent's action is text entry into a field, such as filling a form or a search box, so the typed value is distinguishable from other steps."
+    }
+  ]
+}

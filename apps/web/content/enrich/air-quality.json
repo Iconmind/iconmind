@@ -1,0 +1,24 @@
+{
+  "slug": "air-quality",
+  "sourceHash": "d860a7e191ae2936",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Air quality icon for AQI and clean air levels",
+  "description": "The air quality icon stands for how clean the air is, and it appears beside AQI readings and outdoor condition summaries.",
+  "overview": "Air quality tells someone how clean the air around them is, usually as a single index value they can read at a glance. In a product it sits beside that value, so a weather panel, a dashboard or a location summary can label the reading without spelling it out. The dial with a leaf marks the air index wherever it is shown.",
+  "useCases": [
+    "The current conditions row of a weather app, next to the AQI value",
+    "An air index card on a city or neighbourhood dashboard",
+    "The outdoor summary shown before a run or commute is planned"
+  ],
+  "faqs": [
+    {
+      "q": "What does the air quality icon mean?",
+      "a": "It marks an air quality or AQI reading: a single value that says how clean the air is at a place and time."
+    },
+    {
+      "q": "Where should an air quality icon appear in an interface?",
+      "a": "Next to the AQI number or air index label, on a weather panel, a location summary or an environmental dashboard."
+    }
+  ]
+}

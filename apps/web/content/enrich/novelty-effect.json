@@ -1,0 +1,24 @@
+{
+  "slug": "novelty-effect",
+  "sourceHash": "1603ee7174e30d2c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Novelty effect icon for a temporary lift",
+  "description": "Experiment charts use the novelty effect icon to flag an early spike that may fade once curiosity wears off and the numbers settle.",
+  "overview": "When a change ships, some of the first rise in a metric comes from people trying the new thing, not from the change itself. The novelty effect is that early spike, and it matters to anyone reading experiment results, because a lift that looks real at first can settle back once curiosity passes. It shows up on results charts and readouts where a temporary lift needs a label.",
+  "useCases": [
+    "The results chart of an A/B test, marking a lift that may fade after launch week",
+    "An experiment readout where a first-week spike is annotated as novelty effect",
+    "A metrics dashboard note explaining why a gain settled once the numbers stabilised"
+  ],
+  "faqs": [
+    {
+      "q": "What does the novelty effect mean in experiment results?",
+      "a": "It is the early spike in a metric caused by curiosity about something new. The lift can be temporary, so the numbers may settle once that curiosity passes."
+    },
+    {
+      "q": "When should I mark a chart with the novelty effect icon?",
+      "a": "Use it when a lift appears right after a change ships and you expect it to fade. It tells readers the spike may be curiosity rather than a lasting result."
+    }
+  ]
+}

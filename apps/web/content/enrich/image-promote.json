@@ -1,0 +1,24 @@
+{
+  "slug": "image-promote",
+  "sourceHash": "2354f07127d6180d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image promote icon for promote to prod",
+  "description": "Release pipelines use the image promote icon to show a build moving to the next environment before it reaches production.",
+  "overview": "Image promotion is the step that takes an image already built and tested and moves it on to the next environment, so the same artifact reaches staging and then production. Teams building a delivery pipeline show it as a stage action next to the environment a release is heading to. It is often searched as promote to prod when the destination is the production environment.",
+  "useCases": [
+    "The promote action on a release pipeline stage that moves a build from staging to production",
+    "A deployment screen listing environments, with the promote control beside the next one in line",
+    "The approval step that promotes a tested image to the production environment"
+  ],
+  "faqs": [
+    {
+      "q": "What does the image promote icon mean?",
+      "a": "It stands for moving an image that has already been built on to the next environment, such as promoting a release from staging to production."
+    },
+    {
+      "q": "Where does an image promote icon belong in a pipeline?",
+      "a": "On the stage action or control that sends a build to its next environment, and on deployment screens that list environments a release can move to."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "try-block",
+  "sourceHash": "bd74d89a79862dd9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Try block icon for guarded code execution",
+  "description": "A try block icon stands for code that runs guarded, ready for a failure to be caught. It appears in error handling and flow diagrams.",
+  "overview": "A try block is where code runs with a guard around it, so a failure can be caught instead of ending the run. For anyone building a product, the concept shapes how errors are contained and reported, and where recovery steps live. It shows up in flow diagrams, error handling settings and documentation about guarded execution.",
+  "useCases": [
+    "The error handling step in a workflow diagram, marking where a failure is caught",
+    "A code sample panel in developer documentation about guarded execution",
+    "The retry settings screen where a failed attempt is caught and rerun"
+  ],
+  "faqs": [
+    {
+      "q": "What does a try block icon mean?",
+      "a": "It stands for a guarded section of code that runs ready for the worst, so a failure can be caught and handled rather than stopping the program."
+    },
+    {
+      "q": "Where should a try block icon appear in a workflow diagram?",
+      "a": "Place it at the step where code runs under a guard, with the catch or recovery step drawn after it, so readers see where a failure is handled."
+    }
+  ]
+}

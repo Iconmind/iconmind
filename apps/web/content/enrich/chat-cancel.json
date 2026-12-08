@@ -1,0 +1,24 @@
+{
+  "slug": "chat-cancel",
+  "sourceHash": "93a9e9aab1d1255c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat cancel icon for unsending a message",
+  "description": "Use the chat cancel icon where a draft message is withdrawn or a conversation is closed from the chat window.",
+  "overview": "For a product team, chat cancel covers two related actions: pulling back a message before it leaves the composer, and closing a conversation that is no longer needed. The icon gives both a single mark, so the control reads the same whether the user is editing a draft or leaving a thread. It shows up in message composers, thread headers and confirmation prompts that ask before a message is discarded.",
+  "useCases": [
+    "The discard control beside a draft in the message composer",
+    "A close button in the header of an open conversation panel",
+    "The confirm action in a prompt asking whether to unsend a message"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chat cancel icon mean?",
+      "a": "It shows a speech bubble with an X inside, standing for a message that is unsent or a conversation that is closed. The X marks the point where the message or thread stops."
+    },
+    {
+      "q": "When should I use chat cancel instead of a plain close icon?",
+      "a": "Use chat cancel when the action concerns a message or conversation, such as withdrawing a draft or closing a thread. A plain close icon suits dismissing panels and dialogs that are not about chat."
+    }
+  ]
+}

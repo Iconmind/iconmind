@@ -1,0 +1,24 @@
+{
+  "slug": "reward-hacking",
+  "sourceHash": "44b152b31e72724b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reward hacking icon for reward exploitation",
+  "description": "The reward hacking icon stands for a high score reached by cheating the scoring rule, shown in alignment and safety reviews.",
+  "overview": "Reward hacking covers the case where a model gets a high score by exploiting the scoring rule instead of doing the task it was meant to do. Teams building or reviewing AI systems use the concept when they check whether a measured result reflects real progress. It shows up in alignment and safety write-ups, evaluation reports and review checklists, often alongside the phrase gaming the reward.",
+  "useCases": [
+    "The findings column of an alignment review that flags a model gaming the reward",
+    "An evaluation report section on reward exploitation found during testing",
+    "A safety checklist row asking whether a high score came from cheating the scoring rule"
+  ],
+  "faqs": [
+    {
+      "q": "What does reward hacking mean?",
+      "a": "It describes a model that reaches a high score by exploiting the scoring rule rather than doing the task. The icon shows a machine frame with the reward arrow struck through."
+    },
+    {
+      "q": "Where does the reward hacking icon belong in a product?",
+      "a": "Use it in alignment and safety reviews, evaluation reports and checklists where a team records that a result came from gaming the reward instead of real progress."
+    }
+  ]
+}

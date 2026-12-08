@@ -1,0 +1,24 @@
+{
+  "slug": "panel",
+  "sourceHash": "c6b824a91664bf93",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Panel icon for side panes and screen regions",
+  "description": "A panel icon marks one region of a screen that holds its own content, such as a side pane beside the main view.",
+  "overview": "A panel is one region of a screen that carries a job of its own, kept apart from the main content. In a product it turns up wherever a layout is split into parts: a side pane of navigation, a details area beside a list, or a control that shows and hides a region. People often search for it as a pane, so the icon needs to read as a distinct area rather than a full window.",
+  "useCases": [
+    "The toggle that opens a details pane beside a record in a dashboard",
+    "A layout picker in settings that splits the screen into regions",
+    "The collapsed side area of an editor, shown as a tab to reopen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a panel icon mean in an interface?",
+      "a": "It stands for one region of the screen with its own job, such as a side pane or a details area, rather than the whole window or page."
+    },
+    {
+      "q": "When should I use a panel icon instead of a window icon?",
+      "a": "Use it when the control acts on one region of a screen, like showing or hiding a side pane, and keep a window icon for the whole application frame."
+    }
+  ]
+}

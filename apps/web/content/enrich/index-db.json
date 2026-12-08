@@ -1,0 +1,24 @@
+{
+  "slug": "index-db",
+  "sourceHash": "61d15cb76a04c189",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Index icon for database lookup and query plans",
+  "description": "The Index icon stands for the B-tree lookup that speeds up a query, and it appears beside index lists and query plan views.",
+  "overview": "An index is the structure a database uses to find rows without reading the whole table, so a query that would otherwise scan everything can seek straight to the matching keys. For anyone building a product on top of a database, it is the thing to check when a query plan shows a slow scan. It shows up in schema browsers, query plan views and the index management screens where keys are added or dropped.",
+  "useCases": [
+    "The index list in a database schema browser",
+    "Query plan panel marking a seek instead of a full scan",
+    "Primary key column badge in a table design view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Index icon mean in a query plan view?",
+      "a": "It marks a B-tree lookup: the query reached rows through an index key rather than scanning the whole table, which is the faster path shown in the plan."
+    },
+    {
+      "q": "Is an index the same as a primary key?",
+      "a": "A primary key is a column or set of columns that uniquely identifies each row, and the database builds an index on it so lookups by that key are fast. Not every index is a primary key."
+    }
+  ]
+}

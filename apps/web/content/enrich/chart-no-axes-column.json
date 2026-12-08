@@ -1,0 +1,24 @@
+{
+  "slug": "chart-no-axes-column",
+  "sourceHash": "1fc35456c9384489",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chart no axes column icon for bar comparisons",
+  "description": "Chart no axes column icon stands for the shape of the numbers alone, used in compact summaries where a full chart would not fit.",
+  "overview": "A chart no axes column gives you the shape of the numbers without the frame around them. It suits places where a full chart would crowd the layout: a table cell, a card header or a summary strip. Readers get the trend at a glance, and the axis labels live elsewhere on the page.",
+  "useCases": [
+    "The trend column in a metrics table, where each row carries a small bar summary",
+    "A compact card header on an analytics dashboard showing a short run of values",
+    "A summary strip beside a report title, standing in for a full chart"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bars without axes chart mean?",
+      "a": "It means the bars are shown on their own, with no axis lines or labels. The reader sees relative values and the trend, while the scale and units are stated elsewhere in the interface."
+    },
+    {
+      "q": "When should I use a column sparkline instead of a full chart?",
+      "a": "Use it where space is tight and the exact values are not the point: table rows, card headers or summary strips. A full chart with axes belongs where readers need to read precise values off the scale."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "enrich",
+  "sourceHash": "898ca7e381cdd464",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Enrich icon for adding joined data to rows",
+  "description": "A transform step that joins more fields onto rows: the Enrich icon labels it in pipeline editors and data preview panels.",
+  "overview": "Enrichment takes rows a pipeline already holds and joins additional information onto them, so each record carries more fields than it did before. For someone building a data product, the concept separates the join step from the extraction and loading steps around it. It shows up as a node in a transform graph, a badge on a dataset version, or a label on a preview table that has gained columns.",
+  "useCases": [
+    "The transform node in a pipeline editor where a lookup join adds customer fields",
+    "A dataset preview panel showing rows after columns were added from a reference table",
+    "The step list of a scheduled job that augments records before they reach the warehouse"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Enrich icon mean in a pipeline?",
+      "a": "It marks a transform step that joins more information onto rows already in the pipeline, so each record leaves the step with additional fields attached."
+    },
+    {
+      "q": "Is Enrich the same as a join?",
+      "a": "It is the step where a join-in happens: existing rows are augmented with fields from another source, which is why add columns and lookup are also used to describe it."
+    }
+  ]
+}

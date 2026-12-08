@@ -1,0 +1,24 @@
+{
+  "slug": "region",
+  "sourceHash": "f927c5521bf209cd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Region icon for cloud location and geography",
+  "description": "The region icon marks the part of the world a service runs in, and it appears in cloud settings and deployment screens.",
+  "overview": "A region tells you which part of the world a service runs in, so people building a product use it to show where data and workloads sit. It shows up in cloud settings, deployment screens and pickers where someone chooses a zone or geography. Teams also search for it as an availability zone or datacentre marker.",
+  "useCases": [
+    "The location picker in a cloud deployment form, where a region or zone is chosen",
+    "A settings row on a service page that shows which geography the service runs in",
+    "The datacentre column of an infrastructure list, marking each entry's region"
+  ],
+  "faqs": [
+    {
+      "q": "What does the region icon mean?",
+      "a": "It stands for a region: the part of the world a service runs in, a zone or a geography. It is used wherever a product shows or asks for that location."
+    },
+    {
+      "q": "When should I use a region icon instead of a pin?",
+      "a": "Use it where the location is a cloud region, zone or geography rather than a street address. A pin reads as a place on a map, while this icon reads as a deployment location."
+    }
+  ]
+}

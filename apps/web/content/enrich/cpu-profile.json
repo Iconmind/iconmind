@@ -1,0 +1,24 @@
+{
+  "slug": "cpu-profile",
+  "sourceHash": "0d447d143419522d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "CPU profile icon for flame graph views",
+  "description": "A CPU profile icon marks the view that shows where processor time went, from the flame graph down to a single hot path.",
+  "overview": "A CPU profile records where a program spent its processor time, so a team can see which functions dominate a run. In a product it appears as the entry point to a profiler view, often drawn as a flame graph, and as a label on any panel that ranks hot paths by cost.",
+  "useCases": [
+    "The flame graph panel of a profiling tool, opened from a recent run",
+    "A hot path row in a performance report that links to the full breakdown",
+    "The empty state of a profiler screen before any CPU profile is captured"
+  ],
+  "faqs": [
+    {
+      "q": "What does a CPU profile show?",
+      "a": "It shows where the processor's time went during a run, broken down by function, which is why the icon draws a machine frame with a stack of narrowing bars."
+    },
+    {
+      "q": "Why is a CPU profile drawn as a flame graph?",
+      "a": "The narrowing bars match the flame graph view used to read a profile, where each level of the stack is shown above the one it called."
+    }
+  ]
+}

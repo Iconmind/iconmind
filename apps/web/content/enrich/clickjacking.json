@@ -1,0 +1,24 @@
+{
+  "slug": "clickjacking",
+  "sourceHash": "e82172f50a8562ce",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Clickjacking icon for hidden frame attacks",
+  "description": "A clickjacking icon marks the threat of a click landing on a hidden frame, used in security reports and header settings.",
+  "overview": "Clickjacking means a page is framed inside another so a click lands on something the user cannot see. For a product team it is a threat to name in security documentation, a reason to set frame headers, and a state to flag in a scan report.",
+  "useCases": [
+    "The frame headers section of a web server configuration screen",
+    "A threat finding row in a security scan report",
+    "The warning banner shown when a page is blocked from loading in a frame"
+  ],
+  "faqs": [
+    {
+      "q": "What does the clickjacking icon mean?",
+      "a": "It stands for a click landing on something the user could not see, the effect of a page framed inside another page. Use it wherever a product names that threat."
+    },
+    {
+      "q": "Where does clickjacking come up in a product?",
+      "a": "In security scan findings, in frame header settings such as x-frame-options, and in warnings when a page is blocked from loading inside a frame."
+    }
+  ]
+}

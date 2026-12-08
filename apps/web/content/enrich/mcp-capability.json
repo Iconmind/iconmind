@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-capability",
+  "sourceHash": "676f4259c8945e62",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP capability icon for server feature flags",
+  "description": "MCP capability icon: a declared feature a server offers, marked in registry listings and connection setup screens.",
+  "overview": "When a client connects to a server, it needs to know which features that server supports before it calls anything. A capability is the declaration itself, so the icon marks the point where a server states what it can offer. It appears in registry entries, server detail pages and the negotiation step of a connection, wherever a declared feature is listed or compared.",
+  "useCases": [
+    "The declared features list on a server's registry detail page",
+    "Connection setup screens where a client checks what a server supports",
+    "A filter for negotiated capabilities in the registry search results"
+  ],
+  "faqs": [
+    {
+      "q": "What does an MCP capability represent?",
+      "a": "It represents a feature that a server declares it can offer. Clients read these declarations to learn what a server supports before they rely on it."
+    },
+    {
+      "q": "Where do declared capabilities appear in a registry?",
+      "a": "On server detail pages and in connection setup screens, where each declared feature is listed so a client can check what is available before it connects."
+    }
+  ]
+}

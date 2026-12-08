@@ -1,0 +1,24 @@
+{
+  "slug": "broadcast-net",
+  "sourceHash": "b80fc2a10e5c7313",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Broadcast domain icon for network segments",
+  "description": "Network diagrams use the broadcast domain icon to show where a broadcast reaches every device on a segment.",
+  "overview": "A broadcast domain is the stretch of network where a single broadcast frame reaches every attached device. For anyone drawing or documenting a network, the concept decides where broadcast traffic stops and where a router has to sit. It appears in topology diagrams, VLAN planning and troubleshooting views of layer 2 segments.",
+  "useCases": [
+    "The segment boundary drawn on a layer 2 topology diagram",
+    "A VLAN planning table that groups ports into broadcast domains",
+    "The network overview panel that shows where broadcast traffic is contained"
+  ],
+  "faqs": [
+    {
+      "q": "What does a broadcast domain mean in a network?",
+      "a": "It is the stretch of network where a broadcast sent by one device reaches every other device on that segment. Routers separate one broadcast domain from the next."
+    },
+    {
+      "q": "When should I use the broadcast domain icon instead of a subnet icon?",
+      "a": "Use it when the point is where broadcast traffic reaches everyone, such as a layer 2 segment or an ARP domain. A subnet icon fits addressing and routing, which is a different concern."
+    }
+  ]
+}

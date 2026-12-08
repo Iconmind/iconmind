@@ -1,0 +1,24 @@
+{
+  "slug": "span-link",
+  "sourceHash": "0756544948fe9cf6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Span link icon for cross trace references",
+  "description": "A span link icon marks a span that points to another span in a different trace, used in trace views and waterfall charts.",
+  "overview": "A span link records a causal reference from one span to a span in another trace, so a request that crosses service or trace boundaries stays connected. It appears in trace detail panels, span lists and waterfall views where engineers follow how work in one trace relates to work in another.",
+  "useCases": [
+    "The linked spans section of a trace detail panel",
+    "A span row in the waterfall chart that points to another trace",
+    "The cross trace reference field in an observability query builder"
+  ],
+  "faqs": [
+    {
+      "q": "What does a span link mean in a trace?",
+      "a": "It is a reference from one span to a span in another trace, recording a causal link between work that happened in separate traces."
+    },
+    {
+      "q": "Where does the span link icon appear in observability tools?",
+      "a": "It shows next to spans that carry a link to another trace, in trace detail panels, span lists and waterfall charts."
+    }
+  ]
+}

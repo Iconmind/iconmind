@@ -1,0 +1,24 @@
+{
+  "slug": "event-failed",
+  "sourceHash": "c1bb13c41c78dabb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event failed icon for handler errors",
+  "description": "An event failed icon marks a trigger whose handler did not complete, shown in automation logs and run histories.",
+  "overview": "When an automation trigger fires but its handler does not finish, the run needs a visible state that separates it from a plain error elsewhere. This icon marks that state in run histories, activity feeds and status columns, so someone scanning a list can tell a broken trigger from a failed step downstream. It also fits beside a retry control or a link to the handler error details.",
+  "useCases": [
+    "The status column of an automation run history, marking runs where the trigger handler failed",
+    "A failed run row in an activity feed, next to a link that opens the handler error details",
+    "The alert banner on a workflow dashboard when a trigger fires but its handler does not complete"
+  ],
+  "faqs": [
+    {
+      "q": "What does the event failed icon mean?",
+      "a": "It marks an event whose handler failed: the trigger fired, but the handler did not complete and the run ended in an error state."
+    },
+    {
+      "q": "Where should an event failed icon appear in an interface?",
+      "a": "In run histories, activity feeds and status columns, wherever a trigger's outcome is listed, and beside a retry control or a link to the handler error."
+    }
+  ]
+}

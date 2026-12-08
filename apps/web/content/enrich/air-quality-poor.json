@@ -1,0 +1,24 @@
+{
+  "slug": "air-quality-poor",
+  "sourceHash": "062107d399b635c6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Air quality poor icon for bad AQI alerts",
+  "description": "Air quality poor icon marks a reading in the unhealthy range, shown beside AQI values and stay inside notices.",
+  "overview": "When a reading crosses into the unhealthy range, this symbol gives the warning a fixed place in the interface. It belongs beside live AQI values, on alert banners and in the notices that tell people to stay inside. Searches for bad AQI and unhealthy air both lead here.",
+  "useCases": [
+    "The current AQI tile on a weather app when the reading turns unhealthy",
+    "A stay inside alert banner shown at the top of a forecast screen",
+    "The air quality row in a daily conditions summary for a saved location"
+  ],
+  "faqs": [
+    {
+      "q": "What does the air quality poor icon mean?",
+      "a": "It marks air that is unhealthy to breathe. The dial with an exclamation on it signals a reading in the poor range, so it is used wherever an AQI value needs a warning attached."
+    },
+    {
+      "q": "When should I show this icon instead of a plain air quality reading?",
+      "a": "Show it when the reading has moved into the unhealthy range and people need to act, for example on a bad AQI alert or a stay inside notice. A normal reading does not need the warning symbol."
+    }
+  ]
+}

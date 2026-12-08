@@ -1,0 +1,24 @@
+{
+  "slug": "one-hot",
+  "sourceHash": "7b702fc22887cfeb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "One-hot icon for categorical encoding vectors",
+  "description": "Encoding a category as a vector of zeros with one active position is what the One-hot icon marks in data preparation screens.",
+  "overview": "One-hot encoding turns a label into a vector of zeros with a single one in the position that matches the category. For anyone building a data pipeline or a feature preparation step, the icon labels the control or column where that conversion happens, and it also flags the result once the vector exists. It appears in schema editors, feature lists and quality checks that deal with categorical encoding.",
+  "useCases": [
+    "The categorical encoding step in a feature preparation panel",
+    "A column type badge in a dataset schema editor",
+    "A validation warning when a one hot vector holds more than one active position"
+  ],
+  "faqs": [
+    {
+      "q": "What does one-hot encoding mean in a dataset?",
+      "a": "It means each category is written as a vector of all zeros with a single one in the position for that category, so a text label becomes a numeric form a model can read."
+    },
+    {
+      "q": "Where does the one-hot icon belong in a data tool?",
+      "a": "Next to controls and labels that set or show categorical encoding: a column type badge, an encoding step in a pipeline, or a check on the vectors a step produced."
+    }
+  ]
+}

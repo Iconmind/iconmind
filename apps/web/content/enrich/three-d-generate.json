@@ -1,0 +1,24 @@
+{
+  "slug": "three-d-generate",
+  "sourceHash": "f132e3ae5d4341a8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "3D generation icon for text to 3D object tools",
+  "description": "3D generation icon: the marker for the step that turns a prompt or a picture into a three dimensional object inside an AI tool.",
+  "overview": "3D generation covers the step where a model takes a text prompt or a reference picture and returns a three dimensional object. In a product it labels the entry point for that work, so people know the result will be a shape rather than an image or a block of text. It appears wherever a prompt or an upload is submitted for 3D output, and on the results panel that shows the object once it is built.",
+  "useCases": [
+    "The prompt field and Generate button in a text to 3D tool",
+    "The upload step where a picture is submitted as the source for a 3D object",
+    "The results panel that shows the generated shape after a run finishes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the 3D generation icon stand for?",
+      "a": "It stands for making a three dimensional object from a prompt or a picture. The cube in the drawing signals that the output is a shape in three dimensions."
+    },
+    {
+      "q": "Where should the 3D generation icon go in an interface?",
+      "a": "Put it on the control that starts the conversion, such as a Generate button beside a prompt field, and on the panel that presents the finished object."
+    }
+  ]
+}

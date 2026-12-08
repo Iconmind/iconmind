@@ -1,0 +1,24 @@
+{
+  "slug": "parser",
+  "sourceHash": "493714fc3a3f0e76",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Parser icon for syntax trees and AST work",
+  "description": "The parser icon marks the step that reads text into a structure. It fits compiler stages, lint rules and syntax tree viewers.",
+  "overview": "A parser takes text in and produces a structured tree, so the icon marks the transform step between raw input and something a program can walk. Teams building compilers, linters, formatters or query engines use it to label that stage in a pipeline diagram or a log. It also works as a marker for views that show a syntax tree or AST.",
+  "useCases": [
+    "The parse stage of a compiler pipeline diagram",
+    "A syntax tree viewer that shows the AST for a source file",
+    "The step list in a linter report where tokens become a tree"
+  ],
+  "faqs": [
+    {
+      "q": "What does the parser icon represent?",
+      "a": "It shows text going in and a structured tree coming out, the step where raw input is read into a syntax tree or AST that a program can walk."
+    },
+    {
+      "q": "Is the parser icon the same as a tokeniser?",
+      "a": "No. Tokenising splits text into tokens, while parsing reads those tokens into a structure. The icon stands for the step that produces the tree."
+    }
+  ]
+}

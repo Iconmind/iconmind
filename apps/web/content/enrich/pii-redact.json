@@ -1,0 +1,24 @@
+{
+  "slug": "pii-redact",
+  "sourceHash": "a3128754ae7416d4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "PII redaction icon for masking personal data",
+  "description": "The PII redaction icon marks the action that blacks out personal details in a record before it leaves your system.",
+  "overview": "PII redaction covers the step where personal details in a record are blacked out so the rest can be shared or reviewed. In a product it appears wherever someone prepares data to leave a system, such as an export, a support ticket or a log view, and it signals the control that hides names, numbers and addresses. Teams also search for it as redact when they build review tools for sensitive documents.",
+  "useCases": [
+    "The export dialog where a support agent hides customer details before sending a ticket",
+    "A log viewer row action that masks personal fields before the entry is shared",
+    "The review step in a document tool where names and addresses are blacked out"
+  ],
+  "faqs": [
+    {
+      "q": "What does the PII redaction icon mean?",
+      "a": "It represents the act of blacking out the personal part of a record so privacy is kept. The drawing shows personal data masked, which is the state the control produces."
+    },
+    {
+      "q": "Where should a redact control appear in an interface?",
+      "a": "Place it wherever personal details are about to leave a system or reach a wider audience, such as an export dialog, a log entry or a document review step."
+    }
+  ]
+}

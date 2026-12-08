@@ -1,0 +1,24 @@
+{
+  "slug": "chevron-left",
+  "sourceHash": "0cafd5f5cfb90389",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chevron left icon for going back a step",
+  "description": "Going back one step is what the chevron left icon stands for. It sits in headers, wizards and detail screens across an interface.",
+  "overview": "Chevron left gives people a way out of the screen they are on and back to where they came from. In a product it usually appears in the top bar of a detail view, as the step back control in a wizard, or beside a panel that can be collapsed. The same shape is often read as a caret or disclosure arrow, so keep its meaning consistent within a flow.",
+  "useCases": [
+    "The top bar of a detail screen, returning to the list it was opened from",
+    "The previous step button in a multi-step checkout form",
+    "A disclosure row that collapses an expanded section when tapped"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chevron left icon mean?",
+      "a": "It points left and signals going back to the previous item, or closing whatever is open on the current screen. The same shape is also searched as previous, return, caret and disclosure."
+    },
+    {
+      "q": "When should I use chevron left instead of a close icon?",
+      "a": "Use chevron left when the action returns to the previous screen or step. Reserve a close icon for dismissing a dialog or overlay without moving back through the flow."
+    }
+  ]
+}

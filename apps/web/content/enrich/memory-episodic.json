@@ -1,0 +1,24 @@
+{
+  "slug": "memory-episodic",
+  "sourceHash": "59885a3ea839fbac",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Episodic memory icon for agent event history",
+  "description": "Episodic memory icon stands for an agent's record of what happened and when, used in history panels and event logs.",
+  "overview": "Episodic memory covers what happened, in order: an agent's record of events it can look back on. In a product it shows up wherever past turns, history or a timeline of actions are displayed, so people can trace what an agent did and when. Searches for event log or recall usually point here.",
+  "useCases": [
+    "The history panel listing an agent's past turns in a chat product",
+    "A timeline view of events an agent recorded during a session",
+    "The recall step where an agent retrieves earlier events from memory"
+  ],
+  "faqs": [
+    {
+      "q": "What does episodic memory mean for an agent?",
+      "a": "It is the agent's record of what happened, in order: the events it has seen or taken part in, kept so it can recall them later."
+    },
+    {
+      "q": "Where should the episodic memory icon appear in an interface?",
+      "a": "On history panels, event logs and timeline views, anywhere past events and their order are shown."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-phone",
+  "sourceHash": "6aff5dabd1e300e7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent phone icon for voice call handling",
+  "description": "The agent phone icon marks a voice agent that places and answers calls, shown in call routing panels and phone settings.",
+  "overview": "An agent phone icon represents a voice agent that places and answers calls on a user's behalf. In a product it marks the settings, routing rules and call logs tied to that agent, so people can tell automated calls apart from ones they make themselves. Teams building call automation often use it to label the screen where a phone agent is configured.",
+  "useCases": [
+    "The routing rules panel where a voice agent is assigned to incoming calls",
+    "A call log row that marks a call answered by an agent rather than a person",
+    "The settings screen where a phone agent's number is connected"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent phone icon mean?",
+      "a": "It stands for an agent that places and answers calls. The drawing shows an agent beside a phone, so the icon marks call handling done by an agent rather than by a person."
+    },
+    {
+      "q": "Where should a phone agent icon appear in a call interface?",
+      "a": "Put it where call automation is set up or reviewed, such as routing rules, the agent's phone settings or a call log that notes which calls an agent handled."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "etl",
+  "sourceHash": "e44524b4c9d46157",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "ETL icon for extract transform load pipelines",
+  "description": "ETL icon stands for extract, transform and load: the three stages of moving data from a source into the place it is used.",
+  "overview": "ETL covers the three stages of moving data: pulling it from a source, transforming it, and loading it where it will be used. Teams building data products use it to label pipeline stages, job listings and run history so people can tell which step a task belongs to. It is also searched as extract transform load, and the same stages apply to batch and ELT setups.",
+  "useCases": [
+    "The stage column of a pipeline diagram showing extract, transform and load steps",
+    "A job list in a data engineering dashboard, marking each scheduled ETL run",
+    "The run history view where a failed load step is flagged for review"
+  ],
+  "faqs": [
+    {
+      "q": "What do the three letters in ETL stand for?",
+      "a": "ETL stands for extract, transform and load: data is pulled from a source, transformed, then loaded where it will be used."
+    },
+    {
+      "q": "Where does an ETL icon belong in a data tool?",
+      "a": "It fits pipeline diagrams, job lists and run history screens, marking the extract, transform and load stages of a data flow."
+    }
+  ]
+}

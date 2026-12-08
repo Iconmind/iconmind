@@ -1,0 +1,24 @@
+{
+  "slug": "window-lock",
+  "sourceHash": "414771066699d2e4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Window lock icon for sign-in required pages",
+  "description": "The window lock icon marks a page that requires sign-in before its content loads. Use it on protected routes and locked screens.",
+  "overview": "A window lock tells people that a page is closed until they sign in. Product teams use it on protected routes, on the screen shown after a session expires, and anywhere a locked page needs a clear sign that access depends on authentication.",
+  "useCases": [
+    "The sign-in prompt shown when a user opens a protected route without a session",
+    "The locked page state after a session expires and content is hidden",
+    "A settings screen where a locked page waits for the user to sign in"
+  ],
+  "faqs": [
+    {
+      "q": "What does a window lock icon mean in an interface?",
+      "a": "It marks a page that requires sign-in. The window stands for the page itself and the padlock shows that its content stays closed until the user authenticates."
+    },
+    {
+      "q": "When should I show a locked page icon instead of a padlock alone?",
+      "a": "Use the window lock when the lock applies to a whole page or route, such as a protected route that redirects to sign-in. A plain padlock fits smaller controls like a password field."
+    }
+  ]
+}

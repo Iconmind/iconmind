@@ -1,0 +1,24 @@
+{
+  "slug": "runbook-auto",
+  "sourceHash": "61ab999cb839fa0c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Automated runbook icon for auto response",
+  "description": "The automated runbook icon marks an incident page that runs its own steps, used on on-call screens and auto response settings.",
+  "overview": "An automated runbook is an incident page that carries its own steps and runs them, so the first response does not wait for a person to arrive. For a product team, the concept covers the point where a declared incident triggers a defined sequence rather than a manual checklist someone has to work through. It shows up on incident pages, on-call dashboards and the settings where a team decides which steps fire on their own.",
+  "useCases": [
+    "The status line of an incident page that has started its own steps",
+    "An on-call dashboard row marking a response that ran without a person",
+    "The auto response toggle in an incident template's step settings"
+  ],
+  "faqs": [
+    {
+      "q": "What does an automated runbook icon mean?",
+      "a": "It stands for an incident page that runs itself at 3am: the steps of the response start on their own instead of waiting for someone to open the page and work through them."
+    },
+    {
+      "q": "Where should an auto response icon appear in an incident tool?",
+      "a": "Put it where a response runs without a person: on the incident page's status line, beside an on-call entry, or on the setting that decides which steps fire automatically."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "credits",
+  "sourceHash": "83deda0c080e5e02",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Credits icon for account balance left",
+  "description": "The credits icon marks the prepaid balance left on an account, shown in billing summaries and usage screens.",
+  "overview": "Credits are the prepaid balance an account holds, so a product that sells usage up front needs a clear marker for what remains. The icon sits wherever a customer checks that number: billing summaries, usage breakdowns and low balance warnings. Developers building cost dashboards often search for it as remaining balance.",
+  "useCases": [
+    "The balance row of a cloud billing summary page",
+    "A low credits warning banner shown before a prepaid plan runs out",
+    "The usage breakdown panel in an account settings screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the credits icon mean?",
+      "a": "It represents the credits left on an account, a prepaid balance that a customer draws down as they use a product."
+    },
+    {
+      "q": "Where should a credits icon appear in a billing interface?",
+      "a": "Next to the remaining balance figure, in usage breakdowns and in warnings when the prepaid credits are running low."
+    }
+  ]
+}

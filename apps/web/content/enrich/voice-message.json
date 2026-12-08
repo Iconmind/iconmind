@@ -1,0 +1,24 @@
+{
+  "slug": "voice-message",
+  "sourceHash": "c80dfea82bf57868",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Voice message icon for recorded audio in chat",
+  "description": "The voice message icon marks a recorded audio clip inside a chat. Place it beside a message bubble that plays back spoken words.",
+  "overview": "A voice message is a recorded audio clip sent inside a conversation instead of typed text. For product teams, the concept covers the moment a user records speech, sends it, and the recipient plays it back in the chat thread. The icon appears wherever that audio state needs a clear label.",
+  "useCases": [
+    "The record button in a chat composer that captures a voice note",
+    "A playback row in a conversation showing the length of a voice message",
+    "The sent state of an audio message in a support inbox"
+  ],
+  "faqs": [
+    {
+      "q": "What does the voice message icon mean?",
+      "a": "It stands for a recorded audio clip sent in a conversation, drawn as a speech bubble holding a waveform. It labels a message that plays back as sound rather than text."
+    },
+    {
+      "q": "Where should a voice message icon appear in a chat interface?",
+      "a": "Place it on the record control in the composer, on the playback row of a sent audio message, and on any state that marks a voice note as recording, sent or played."
+    }
+  ]
+}

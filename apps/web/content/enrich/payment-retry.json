@@ -1,0 +1,24 @@
+{
+  "slug": "payment-retry",
+  "sourceHash": "683d98dd3935b5b1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Payment retry icon for failed charge attempts",
+  "description": "A payment retry icon marks the step where a failed charge is attempted again, shown in billing settings and dunning flows.",
+  "overview": "A payment retry covers what happens after a charge fails: the system tries the card again, often on a schedule, instead of ending the subscription or order. In a product it appears wherever billing state is shown, such as a failed invoice row, a dunning timeline or a retry setting. People also search for it as failed payment retry, so the icon should read clearly at that point in the flow.",
+  "useCases": [
+    "The failed invoice row in a billing dashboard, next to the date of the next attempt",
+    "A dunning timeline showing each retry after a declined card",
+    "The retry schedule control in subscription payment settings"
+  ],
+  "faqs": [
+    {
+      "q": "What does a payment retry icon mean?",
+      "a": "It stands for a charge that failed and is being attempted again, as drawn by a receipt with an arrow looping back to it. It marks the retry step rather than the original payment."
+    },
+    {
+      "q": "Where should the payment retry icon appear in a billing flow?",
+      "a": "Put it where a failed charge is shown and tried again: the failed invoice row, the dunning timeline or the retry schedule setting. It tells the user the payment is not final and another attempt is coming."
+    }
+  ]
+}

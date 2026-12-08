@@ -1,0 +1,24 @@
+{
+  "slug": "agent-run",
+  "sourceHash": "da9e9e859d26024f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent run icon for starting an AI agent task",
+  "description": "Starting an AI agent on its task is what the Agent run icon stands for, and it sits on agent consoles and task panels.",
+  "overview": "An agent run is the moment a person hands a task to an AI agent and lets it work through its loop until it finishes. In a product, that means a clear control for starting the agent, plus a state that shows it is executing rather than waiting. The Agent run icon marks that control on agent consoles, task panels and run histories, so the action reads the same wherever it appears.",
+  "useCases": [
+    "The start button on an agent console that begins a task and shows the loop running",
+    "A task panel row where a queued agent run can be launched by hand",
+    "The toolbar of a run history screen, next to the control that starts a fresh agent run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Agent run icon mean?",
+      "a": "It stands for starting an AI agent on its task and letting it work through its loop. The icon marks the control that begins a run, and the state that shows the agent is executing."
+    },
+    {
+      "q": "Where should an agent-start control appear in an interface?",
+      "a": "Put it where a person hands work to an agent: the start button on an agent console, a queued row in a task panel, or the toolbar of a run history screen."
+    }
+  ]
+}

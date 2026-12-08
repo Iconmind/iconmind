@@ -1,0 +1,24 @@
+{
+  "slug": "schema-map",
+  "sourceHash": "a033ae720d2175f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Schema map icon for field mapping work",
+  "description": "A schema map icon stands for translating fields from one shape to another, used on ETL mapping and crosswalk screens.",
+  "overview": "A schema map records how each field in a source shape lines up with a field in a target shape, so a transform can run without losing data. In a product it appears wherever someone reviews or edits those links: a mapping table, a transform step, or a crosswalk between two systems. Teams often search for it as field mapping when they need a marker for that screen.",
+  "useCases": [
+    "The mapping table where each source field is paired with a target field",
+    "A transform step in an ETL pipeline that renames and reshapes fields",
+    "The crosswalk editor that links records between two systems"
+  ],
+  "faqs": [
+    {
+      "q": "What does a schema map icon mean?",
+      "a": "It represents a translation between shapes: a field in one schema is matched to the field it becomes in another, which is the core of field mapping work."
+    },
+    {
+      "q": "Where does a schema map icon belong in an interface?",
+      "a": "On screens where someone builds or checks the links between source and target fields, such as a mapping table, an ETL transform step, or a crosswalk editor."
+    }
+  ]
+}

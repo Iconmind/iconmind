@@ -1,0 +1,24 @@
+{
+  "slug": "one-click-buy",
+  "sourceHash": "f1563ab1598bfd32",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "One-click buy icon for saved card payments",
+  "description": "A one-click buy icon marks express pay actions, so shoppers can charge a stored card without retyping payment details at checkout.",
+  "overview": "One-click buy covers the moment a returning customer pays with a card already on file, without entering payment details again. In a product it shows up on checkout and cart screens as the express pay option, and it signals that the stored card will be charged immediately.",
+  "useCases": [
+    "The express pay button on a returning customer's checkout screen",
+    "A saved card row in the account payment methods list",
+    "The buy now action on a product page for signed-in shoppers"
+  ],
+  "faqs": [
+    {
+      "q": "What does the one-click buy icon mean?",
+      "a": "It shows a payment card with a bolt under the band: a saved card charged in one go, so the shopper pays without re-entering payment details."
+    },
+    {
+      "q": "Where should a saved card checkout icon appear?",
+      "a": "On express pay buttons, in saved card lists and at the point where a returning customer confirms a purchase with a card already on file."
+    }
+  ]
+}

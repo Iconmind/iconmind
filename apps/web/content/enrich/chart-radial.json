@@ -1,0 +1,24 @@
+{
+  "slug": "chart-radial",
+  "sourceHash": "492ac6ae8d5ef4c9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Radial chart icon for circular data",
+  "description": "The radial chart icon marks a circular bar chart, where arcs of different lengths share one centre and show how each value compares.",
+  "overview": "A radial chart plots values as arcs of different lengths around a single centre, so a viewer reads each one against the full circle rather than against a straight axis. Product teams reach for it when space is tight or when a value reads more naturally as a share of a whole. It turns up in analytics dashboards, device status panels and score readouts, often labelled as a radial bar chart or a circular progress chart.",
+  "useCases": [
+    "The storage usage panel of an account settings page, showing each quota as an arc",
+    "A device status screen where a radial gauge reports current load",
+    "The summary card of an analytics dashboard comparing scores across regions"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a radial chart and a circular progress chart?",
+      "a": "Both draw arcs around one centre. A radial chart compares several arcs of different lengths, while a circular progress chart usually shows a single arc filling toward a target."
+    },
+    {
+      "q": "When should a radial gauge be used instead of a bar chart?",
+      "a": "A radial gauge suits a single value read as a share of a whole, such as load or quota, in a compact space. A bar chart is easier when several values need close comparison."
+    }
+  ]
+}

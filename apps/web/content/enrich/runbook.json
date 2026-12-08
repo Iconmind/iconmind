@@ -1,0 +1,24 @@
+{
+  "slug": "runbook",
+  "sourceHash": "fafbd4138930f3d3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Runbook icon for on-call procedures and steps",
+  "description": "The runbook icon marks the written procedure an on-call engineer follows when a system breaks and recovery steps are needed.",
+  "overview": "A runbook is the written procedure a team follows when a system breaks, so the response does not depend on who is on call. In a product it appears wherever an incident is opened, assigned or resolved, and wherever a checklist of recovery steps is attached to an alert.",
+  "useCases": [
+    "The procedure link on an on-call alert that opens the runbook for the failing service",
+    "A checklist panel in an incident dashboard where responders tick off recovery steps",
+    "The empty state of a runbook library before any procedure has been written"
+  ],
+  "faqs": [
+    {
+      "q": "What does a runbook icon represent?",
+      "a": "It represents a runbook, the written procedure for what to do when a system breaks, including the steps an on-call engineer follows during recovery."
+    },
+    {
+      "q": "When should a runbook icon appear in an incident tool?",
+      "a": "Use it wherever a procedure is attached or opened: on an alert, in an incident dashboard, or in a library of steps an on-call engineer can follow."
+    }
+  ]
+}

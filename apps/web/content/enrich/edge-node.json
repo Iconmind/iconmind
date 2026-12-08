@@ -1,0 +1,24 @@
+{
+  "slug": "edge-node",
+  "sourceHash": "c260f45fc6cdf2bb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Edge node icon for point of presence and POP",
+  "description": "The edge node icon marks a point of presence near users. It appears in network maps and region pickers.",
+  "overview": "An edge node is a machine placed close to the people it serves, so requests travel a short distance instead of crossing to a distant origin. For a product team, that means a map or list where each location is a distinct point of presence with its own health and traffic. Expect it in topology views, region selectors and status boards that track what runs near users.",
+  "useCases": [
+    "The region picker on a deployment screen, marking each location as a point of presence",
+    "A network topology map where edge nodes sit between users and the origin",
+    "The status column of a POP list showing which regional machines are healthy"
+  ],
+  "faqs": [
+    {
+      "q": "What does an edge node icon represent?",
+      "a": "It represents a machine placed out where the users are, a point of presence that serves traffic locally rather than from a central origin."
+    },
+    {
+      "q": "Where does the edge node icon belong in an interface?",
+      "a": "Common spots are network maps, region or POP pickers and status lists, anywhere a single location near users needs its own marker."
+    }
+  ]
+}

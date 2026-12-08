@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-prompt",
+  "sourceHash": "8e5ed3e6d82bc7c7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP prompt icon for canned prompt templates",
+  "description": "A server-provided prompt template appears in menus and command lists with the MCP prompt icon, showing a canned prompt ready to run.",
+  "overview": "An MCP prompt is a canned prompt template that a server offers ready to use, so a client does not have to write the text from scratch. For a product team, the icon marks where those server-provided templates are listed and chosen. It shows up in prompt pickers, command menus and the list of templates a connected server exposes.",
+  "useCases": [
+    "The prompt picker in a chat client, listing templates each connected server provides",
+    "A slash command menu where a canned prompt from the server is inserted into the input",
+    "The server details panel showing the prompt templates that server exposes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP prompt icon represent?",
+      "a": "It represents an MCP prompt: a canned prompt template that a server provides ready to use, so a client can offer it without the user writing the text."
+    },
+    {
+      "q": "Where does an MCP prompt appear in a client?",
+      "a": "It appears wherever a client lists the templates a server exposes, such as a prompt picker or a slash command menu, ready to be chosen and run."
+    }
+  ]
+}

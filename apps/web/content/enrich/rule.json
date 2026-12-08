@@ -1,0 +1,24 @@
+{
+  "slug": "rule",
+  "sourceHash": "64cbcabe3bb398f1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rule icon for if-then automation policies",
+  "description": "The Rule icon marks an if-then policy that always applies the same way, shown in automation builders and settings screens.",
+  "overview": "A rule is an if-then policy that never varies: when the condition holds, the action follows every time. For teams building automation, it is the unit users create, review and switch on or off, so the label needs to read clearly at a glance in lists and editors. It shows up wherever conditions and actions are configured, from workflow builders to admin settings.",
+  "useCases": [
+    "The condition and action rows of an automation workflow builder",
+    "A settings screen listing active policies with on and off toggles",
+    "The empty state of a rules list before any policy is created"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rule icon mean in an automation tool?",
+      "a": "It marks an if-then policy: a condition paired with an action that runs the same way every time the condition is met. It labels the entries users create and manage in a workflow builder."
+    },
+    {
+      "q": "When should I use the rule icon instead of a settings icon?",
+      "a": "Use it where the item is a condition and action pair, such as a policy row or a builder step. A settings icon fits general configuration screens that hold no if-then logic."
+    }
+  ]
+}

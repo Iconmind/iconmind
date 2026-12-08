@@ -1,0 +1,24 @@
+{
+  "slug": "content-security-policy",
+  "sourceHash": "2ed3baf8ef5c1b05",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Content security policy icon for script-src",
+  "description": "The content security policy icon represents a page told exactly what it may load. It sits beside CSP header configuration.",
+  "overview": "A content security policy is the rule set a page sends to the browser naming the sources it may load scripts, styles and other resources from. In a product it shows up wherever teams configure response headers, review blocked requests or explain why a script did not run. The icon marks those controls, so a CSP header or script-src entry reads as a security setting rather than plain text.",
+  "useCases": [
+    "The response header editor where a team sets the CSP header for a site",
+    "The script-src row of a policy builder, showing which origins are allowed",
+    "A blocked request entry in the browser console, flagged as a policy violation"
+  ],
+  "faqs": [
+    {
+      "q": "What does a content security policy actually control?",
+      "a": "It names the sources a page may load resources from, such as scripts and styles. The browser blocks anything outside those rules and reports the violation."
+    },
+    {
+      "q": "Where does script-src fit into a content security policy?",
+      "a": "Script-src is one directive inside the policy. It lists the origins allowed to supply scripts, so the browser knows which script sources to accept and which to block."
+    }
+  ]
+}

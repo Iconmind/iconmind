@@ -1,0 +1,24 @@
+{
+  "slug": "state-machine-agent",
+  "sourceHash": "d5bd730ec47cb59a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent state machine icon for state diagrams",
+  "description": "The agent state machine icon stands for an agent that is always in exactly one state. It marks state diagrams and transition editors.",
+  "overview": "An agent state machine describes an agent that is always in exactly one state and moves to another through a defined step. In a product, the concept appears wherever agent behaviour is modelled or inspected: state diagrams, transition editors and run inspectors that show the current state. Developers also search for it as agent FSM when they need a symbol for finite states.",
+  "useCases": [
+    "The state diagram panel in an agent builder",
+    "A transition editor showing the step between two states",
+    "The current state badge on an agent run inspector"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent state machine icon represent?",
+      "a": "It represents an agent that is always in exactly one state, with a ring and the step between two states showing how it moves from one to another."
+    },
+    {
+      "q": "Where should I use the agent state machine icon in an interface?",
+      "a": "Use it wherever finite states and transitions are shown: state diagrams, transition editors, or a run inspector that displays the current state of an agent."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "workload-federation",
+  "sourceHash": "d7b394f6f295349e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Workload federation icon for OIDC trust",
+  "description": "Workload federation icon: an outside identity is accepted here, shown where a service trusts tokens from an external issuer.",
+  "overview": "Workload federation lets a service accept an identity issued somewhere else, so a workload can prove who it is without a stored secret. In a product it appears wherever trust in an external issuer is configured, such as an OIDC provider list or a token exchange rule. People often reach for it when they search for federated identity.",
+  "useCases": [
+    "The trust policy editor where an external OIDC issuer is added",
+    "A service account settings page listing accepted federated identities",
+    "The token exchange rule row in an auth configuration table"
+  ],
+  "faqs": [
+    {
+      "q": "What does workload federation mean in an auth interface?",
+      "a": "It means the product accepts an identity issued outside it, such as a token from an external issuer, instead of checking a stored secret."
+    },
+    {
+      "q": "When should the workload federation icon be used?",
+      "a": "Use it wherever trust in an external issuer is set up or shown, such as an OIDC provider list, a trust policy editor or a token exchange rule."
+    }
+  ]
+}

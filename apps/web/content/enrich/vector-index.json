@@ -1,0 +1,24 @@
+{
+  "slug": "vector-index",
+  "sourceHash": "c8f703f9fbdba0e8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vector index icon for embedding search",
+  "description": "The vector index icon marks the embedding store that answers a query with approximate nearest neighbours.",
+  "overview": "A vector index is the structure that keeps embeddings filed so a query can return the entries closest to it, usually through approximate nearest-neighbour search rather than an exact match. For a product team it marks the part of a RAG or search pipeline where vectors are stored and looked up. It shows up in settings, status panels and search configuration, often labelled as an ANN index or an embedding store.",
+  "useCases": [
+    "The retrieval settings panel where an ANN index is chosen for a search pipeline",
+    "A status row on the search dashboard showing how many embeddings the store holds",
+    "The configuration step where filed vectors are connected to a query endpoint"
+  ],
+  "faqs": [
+    {
+      "q": "What does a vector index icon mean?",
+      "a": "It stands for an approximate nearest-neighbour store: embeddings are filed in an index so a query can return the closest entries rather than an exact key match."
+    },
+    {
+      "q": "Is a vector index the same as an embedding store?",
+      "a": "It is the index that holds the embeddings and answers nearest-neighbour lookups. People also search for it as an embedding store or an ANN index."
+    }
+  ]
+}

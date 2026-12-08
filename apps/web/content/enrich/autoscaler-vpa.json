@@ -1,0 +1,24 @@
+{
+  "slug": "autoscaler-vpa",
+  "sourceHash": "e50dd4f95438dd30",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vertical autoscaler icon for VPA",
+  "description": "When a workload needs more CPU and memory, the Vertical autoscaler icon marks the control that raises a pod's resources.",
+  "overview": "A vertical autoscaler changes the resources a pod already has rather than adding more copies of it. For a team running workloads on Kubernetes, that means a controller watches usage and adjusts CPU and memory requests so pods are not left too small or too large. The concept shows up in cluster dashboards, workload detail pages and anywhere a recommendation to scale up resources is shown next to a pod.",
+  "useCases": [
+    "The resource recommendation panel on a Kubernetes workload detail page",
+    "A cluster dashboard row showing a pod that was resized by the VPA controller",
+    "The scale up resources action in an autoscaling policy editor"
+  ],
+  "faqs": [
+    {
+      "q": "What does a vertical autoscaler do to a pod?",
+      "a": "It gives the pod more CPU and memory instead of adding more pod replicas. The VPA controller adjusts the resource requests so the workload is right sized for what it actually uses."
+    },
+    {
+      "q": "When should I use the Vertical autoscaler icon instead of a horizontal one?",
+      "a": "Use it when the change is to a single pod's CPU and memory, such as a resize recommendation or a scale up resources action. A horizontal autoscaler is about adding or removing copies of the pod."
+    }
+  ]
+}

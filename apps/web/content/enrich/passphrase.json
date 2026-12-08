@@ -1,0 +1,24 @@
+{
+  "slug": "passphrase",
+  "sourceHash": "2841c9fdab01d683",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Passphrase icon for a long secret phrase",
+  "description": "A passphrase icon marks a secret built from several words, shown on sign-up and login forms that ask for a longer secret.",
+  "overview": "A passphrase is a secret made of several words, longer than a password and easier to remember. For a product team it marks the field where a user enters or creates that longer secret, and it signals that the secret is a phrase rather than a single word. It shows up in account setup, sign-in and recovery flows, and in settings where a secret is changed.",
+  "useCases": [
+    "The passphrase field on an account creation form, with a note that several words are allowed",
+    "The sign-in screen of an app that accepts a memorable phrase instead of a short password",
+    "The secret entry step of a recovery flow where a user confirms a saved phrase"
+  ],
+  "faqs": [
+    {
+      "q": "What does a passphrase icon mean?",
+      "a": "It marks a secret made of several words, longer than a password and easier to remember. The icon labels the field or step where that phrase is entered or created."
+    },
+    {
+      "q": "When should I use the passphrase icon instead of a password icon?",
+      "a": "Use it where the secret is a phrase of several words, such as a sign-up field that accepts a long secret or a screen that explains a memorable phrase. A password icon fits a single short secret."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "tagged-page",
+  "sourceHash": "0ebff2ded8423cad",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tagged page icon for page categories",
+  "description": "The tagged page icon marks a document filed under a label or category, and it appears in page lists, filters and category pickers.",
+  "overview": "A tagged page represents a document that has been filed under a label or category, so people can find it again by browsing or filtering rather than by remembering its name. In a product it turns up wherever pages are grouped: category pickers, filter menus, and list rows that show which label a page carries. Use it when the label is the point, and the page itself is secondary.",
+  "useCases": [
+    "The category column of a page list, showing which label each page carries",
+    "A filter menu where users narrow a document list to one label",
+    "The label field on a page settings screen, next to the chosen category"
+  ],
+  "faqs": [
+    {
+      "q": "What does a tagged page icon mean?",
+      "a": "It stands for a page filed under a tag or category. The window shape means a document, and the label inside shows that the page has been assigned to a group."
+    },
+    {
+      "q": "When should I use a tagged page icon instead of a plain page icon?",
+      "a": "Use it when the label or category is the point, such as in a category picker or a filter menu. A plain page icon suits a document with no grouping to show."
+    }
+  ]
+}

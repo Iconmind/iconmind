@@ -1,0 +1,24 @@
+{
+  "slug": "key-rotation",
+  "sourceHash": "95716dc677b5c9d0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key rotation icon for renewing credentials",
+  "description": "Key rotation icon: a credential replaced on a cycle before it ages out. It labels the renewal setting in a secrets or access panel.",
+  "overview": "Key rotation means swapping a credential for a fresh one on a schedule, before the old one expires or drifts out of use. For a product team it is a recurring security task: someone has to decide the cycle, trigger the swap and confirm the new secret is live. The icon shows up wherever that schedule is set or reviewed, such as a secrets manager or an access policy page.",
+  "useCases": [
+    "The rotation interval field in a secrets manager's credential settings",
+    "A scheduled renewal row in an access policy list showing the next swap date",
+    "The confirmation step after a credential is rolled and the old one retired"
+  ],
+  "faqs": [
+    {
+      "q": "What does the key rotation icon mean?",
+      "a": "It stands for replacing a credential before it gets old, renewing it on a cycle. Use it wherever a product sets, schedules or confirms that renewal."
+    },
+    {
+      "q": "Where does a key rotation icon belong in an interface?",
+      "a": "Next to rotation interval controls, scheduled renewal entries and the step that confirms a credential has been rolled, so people can tell a renewal task from a one-off secret edit."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "pii",
+  "sourceHash": "75cbcee17d96f8d3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "PII icon for personal data fields",
+  "description": "A PII icon marks fields and records that hold personally identifying data, such as a profile form or a data inventory row.",
+  "overview": "PII covers any information that identifies a specific person, such as a name and address, so teams building products need a clear marker for it. The concept appears in privacy settings, data inventories and access reviews, where people decide who can see or change personal records. Use the icon to flag fields and screens that hold sensitive data.",
+  "useCases": [
+    "The personal details section of an account profile form",
+    "A data inventory row listing records that hold personal data",
+    "The access review screen where sensitive fields are approved for a role"
+  ],
+  "faqs": [
+    {
+      "q": "What does PII mean on a data field?",
+      "a": "PII stands for personally identifying information, data that points to a specific person. A field marked with this icon holds sensitive records such as a name and address."
+    },
+    {
+      "q": "Where should the PII icon appear in a product?",
+      "a": "Place it next to any field, record or screen that stores identifying data, so people handling personal data can see at a glance what needs care."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "context-budget-alert",
+  "sourceHash": "5f56a242e495eb4d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context budget alert icon for context warning",
+  "description": "The Context budget alert icon marks the point where a model's context window is nearly spent, shown on a usage meter or composer bar.",
+  "overview": "A context budget alert tells someone building an AI product that the conversation or document has nearly filled the model's context window. It appears wherever usage is tracked: a token meter above a chat composer, a warning banner in a long session, or a summary prompt that asks the user to trim history before continuing.",
+  "useCases": [
+    "The token meter above a chat composer when the context window is nearly full",
+    "A warning banner in a long assistant session suggesting the history be trimmed",
+    "The context usage panel in a developer playground before a prompt is sent"
+  ],
+  "faqs": [
+    {
+      "q": "What does a context budget alert mean?",
+      "a": "It marks the point where the context window is nearly spent, so the tokens available for the next prompt are running low and the user may need to trim or summarise the conversation."
+    },
+    {
+      "q": "When should the context warning appear in an interface?",
+      "a": "Show it once usage approaches the limit of the context window, near the token meter or composer, so the user sees it before sending a prompt that would exceed the budget."
+    }
+  ]
+}

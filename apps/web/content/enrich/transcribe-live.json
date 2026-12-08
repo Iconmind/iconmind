@@ -1,0 +1,24 @@
+{
+  "slug": "transcribe-live",
+  "sourceHash": "741278a19926c19a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Live transcription icon for real-time captions",
+  "description": "Live transcription icon marks speech written down as it is spoken. It labels the captions panel in a call or a dictation view.",
+  "overview": "Live transcription covers the moment speech becomes text while the speaker is still talking, so the words appear on screen with little delay. In a product it marks the captions panel of a call, a dictation field or a streaming speech to text view, and it tells people that audio is being written down as it arrives.",
+  "useCases": [
+    "The captions panel during a video call, showing lines of text as each person speaks",
+    "A dictation field that writes words into the text box while the microphone stays on",
+    "The live transcript view of a recorded meeting, updated as the audio streams in"
+  ],
+  "faqs": [
+    {
+      "q": "What does the live transcription icon mean?",
+      "a": "It stands for speech transcribed as it is spoken: lines of text above a live waveform. Teams use it to label real-time captions and streaming speech to text."
+    },
+    {
+      "q": "When should I use this instead of a plain microphone icon?",
+      "a": "A microphone icon covers recording or muting audio. The live transcription icon points to the text being produced from that audio, so it fits captions panels and live transcript views."
+    }
+  ]
+}

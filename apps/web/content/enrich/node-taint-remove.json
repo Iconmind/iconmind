@@ -1,0 +1,24 @@
+{
+  "slug": "node-taint-remove",
+  "sourceHash": "6c36196fca44d072",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Remove taint icon for untainting a node",
+  "description": "Clearing a taint from a node is what the remove taint icon stands for, and it appears beside the untaint control in a cluster view.",
+  "overview": "A taint keeps ordinary pods off a node until it is removed. The remove taint icon marks the action that clears that taint, so the node takes regular workloads again. It belongs in cluster and node views where operators manage scheduling.",
+  "useCases": [
+    "The untaint action in a node detail panel listing each taint on the node",
+    "A cluster overview row where a tainted node is flagged for cleanup",
+    "The confirmation step before a taint is deleted from a node"
+  ],
+  "faqs": [
+    {
+      "q": "What does removing a taint do to a node?",
+      "a": "It clears the taint so the node is open again to ordinary pods. Until the taint is removed, those pods stay off the node."
+    },
+    {
+      "q": "Where does the remove taint icon appear in a cluster interface?",
+      "a": "It sits with the untaint control, in node detail panels and cluster views where taints are listed and managed."
+    }
+  ]
+}

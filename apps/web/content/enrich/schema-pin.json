@@ -1,0 +1,24 @@
+{
+  "slug": "schema-pin",
+  "sourceHash": "c70a1d98e9ad30a9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Schema pin icon for frozen column contracts",
+  "description": "The schema pin icon marks a frozen contract where columns are held still on purpose, shown beside pinned versions in data catalogues.",
+  "overview": "A schema pin is a deliberate hold: the columns are frozen so the contract stays the same for everyone reading the data. For a team building a data product, that means changes to a table become a decision rather than a side effect, and consumers can rely on the shape they were given. The pin shows up wherever schema versions are listed, reviewed or compared before a migration.",
+  "useCases": [
+    "The pinned version badge on a table's schema history page",
+    "A freeze step in the migration review screen before a column is dropped",
+    "The contract status column in a data catalogue listing"
+  ],
+  "faqs": [
+    {
+      "q": "What does a schema pin mean in a data pipeline?",
+      "a": "It means the columns are held still on purpose: the schema is frozen as a contract, so downstream consumers keep the shape they depend on until the pin is deliberately changed."
+    },
+    {
+      "q": "When should a schema be pinned rather than left open?",
+      "a": "Pin a schema when other teams or pipelines depend on its columns and a change would break them. The pin records that the contract is fixed and makes any later change a visible decision."
+    }
+  ]
+}

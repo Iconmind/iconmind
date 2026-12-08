@@ -1,0 +1,24 @@
+{
+  "slug": "balance-hide",
+  "sourceHash": "2e4e68c8ba1059a4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hide balance icon for private account amounts",
+  "description": "A tap on the Hide balance icon covers the amount on a card or account row, common in mobile banking and wallet screens.",
+  "overview": "For a product team, hiding a balance is a privacy control: the user decides when an amount is visible on screen. It appears on account cards, wallet headers and payment screens, usually as a toggle or an eye that closes to mask the figure. People also search for it as mask balance when they want the amount covered before showing their phone to someone else.",
+  "useCases": [
+    "The eye toggle on a mobile banking account card that covers the available amount",
+    "A wallet header switch that masks the total until the user taps to reveal it",
+    "The privacy setting on a payment screen that hides the amount before a handover"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Hide balance icon mean?",
+      "a": "It stands for keeping an amount out of view. The drawing shows a payment card with a closed eye and lashes, so the control reads as masking the figure rather than removing it."
+    },
+    {
+      "q": "When should a screen show a hidden amount instead of the figure?",
+      "a": "When the user has chosen privacy, such as on an account card or wallet header in a public place. The closed eye marks the state where the amount is masked and can be revealed again."
+    }
+  ]
+}

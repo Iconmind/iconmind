@@ -1,0 +1,24 @@
+{
+  "slug": "badge-count",
+  "sourceHash": "d4fb4d31d54c813f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Badge count icon for unread notifications",
+  "description": "The badge count icon stands for the number of unread notifications or updates tied to an item, shown on navigation items.",
+  "overview": "A badge count tells someone how many unread notifications or updates are attached to an item without opening it. In a product it sits on navigation items, list rows and toolbar buttons, so people can see pending activity at a glance. It is also searched as a notification badge.",
+  "useCases": [
+    "The inbox item in a sidebar that shows how many messages are unread",
+    "A list row for a project with a count of updates since the last visit",
+    "The bell button in a top bar carrying the number of new alerts"
+  ],
+  "faqs": [
+    {
+      "q": "What does a badge count show on an interface?",
+      "a": "It shows a small number attached to an item, such as an icon or list row, that tells people how many unread notifications or updates are waiting there."
+    },
+    {
+      "q": "Where should a badge count appear in a product?",
+      "a": "Place it on the item the count belongs to, such as a navigation entry, list row or toolbar button, so the number of unread notifications is visible without opening the item."
+    }
+  ]
+}

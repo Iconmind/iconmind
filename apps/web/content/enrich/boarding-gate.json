@@ -1,0 +1,24 @@
+{
+  "slug": "boarding-gate",
+  "sourceHash": "363ef58de36fa0b1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Boarding gate icon for gate open status",
+  "description": "The boarding gate icon marks the point where passengers pass through to the aircraft, shown on departure boards and in journey apps.",
+  "overview": "For anyone building travel or transit software, the boarding gate is the step where a passenger leaves the terminal and gets on the aircraft. It appears on departure boards, in journey apps and on wayfinding signs, and it often carries a status such as gate open. People also searched for it as go to gate, which is the action the symbol points to.",
+  "useCases": [
+    "The gate column of an airport departure board, next to the flight number",
+    "A step in a mobile check-in flow that tells the passenger where to go to gate",
+    "Wayfinding signage inside the terminal pointing toward the boarding area"
+  ],
+  "faqs": [
+    {
+      "q": "What does the boarding gate icon mean?",
+      "a": "It shows the gate with an arrow going through it, the way onto the plane. Use it wherever a passenger needs to know where to board or that the gate is open."
+    },
+    {
+      "q": "Where should a boarding gate icon appear in a travel app?",
+      "a": "On the flight detail screen beside the gate number, on departure boards, and in the step that sends a passenger to the gate after check-in."
+    }
+  ]
+}

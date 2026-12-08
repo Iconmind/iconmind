@@ -1,0 +1,24 @@
+{
+  "slug": "crosshair",
+  "sourceHash": "6b78e5062bffd770",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Crosshair icon for target picking",
+  "description": "The crosshair icon marks a point the user picks with precision, shown on targeting controls and map selection tools.",
+  "overview": "A crosshair tells someone they can pick an exact point rather than a rough area, which matters wherever placement has to be accurate. It appears on targeting controls, map selection tools and any canvas where a click sets a position. Designers also reach for it when a cursor needs to show that a precise pick is in progress.",
+  "useCases": [
+    "The target selection step of a map tool where a click sets a coordinate",
+    "A cursor state on a canvas that shows a precise pick is in progress",
+    "The aiming control in a game or simulation settings panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does a crosshair icon mean in an interface?",
+      "a": "It signals precise picking: the user is choosing an exact point, such as a spot on a map or a position on a canvas, rather than selecting a broad region."
+    },
+    {
+      "q": "When should I use a crosshair instead of a pointer icon?",
+      "a": "Use it when the task is to set a specific point, as in targeting or map selection. A pointer suits general clicking and navigation, where no exact position is being chosen."
+    }
+  ]
+}

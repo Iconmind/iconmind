@@ -1,0 +1,24 @@
+{
+  "slug": "power-up",
+  "sourceHash": "597d187c0785fcd9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Power up icon for game boost and pickup states",
+  "description": "A power up icon marks the moment a player collects a boost, shown in pickup prompts and status bars during play.",
+  "overview": "For a game team, power up covers the moment a player grabs a boost and the game has to confirm it. The icon shows up in pickup alerts, in the list of active effects on a player, and in any log that records what was collected. Searches for a boost or the bolt usually land here.",
+  "useCases": [
+    "The pickup alert that flashes when a player collects a boost on the field",
+    "An active effects strip on the player status panel showing a running boost",
+    "The collected items row in a match summary after the round ends"
+  ],
+  "faqs": [
+    {
+      "q": "What does the power up icon mean in a game interface?",
+      "a": "It stands for a boost a player has picked up. Use it wherever the game confirms the pickup or lists the effects currently active on the player."
+    },
+    {
+      "q": "Where should a power up icon appear on screen?",
+      "a": "Common spots are the pickup alert, the active effects area of the player status panel, and the collected items list in a match summary."
+    }
+  ]
+}

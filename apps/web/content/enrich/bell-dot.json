@@ -1,0 +1,24 @@
+{
+  "slug": "bell-dot",
+  "sourceHash": "ddeeef82352b9942",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bell dot icon for unread notification badge",
+  "description": "A bell dot icon marks an unread notification waiting for attention, shown on the alert bell in a toolbar or header.",
+  "overview": "A bell dot signals that something arrived and has not been read yet. In a product it sits in the header or toolbar, where the dot tells people there is a notification waiting without opening the list. Use it as the notification badge state for unread alerts.",
+  "useCases": [
+    "The header bell in a web app, showing a dot while unread notifications remain",
+    "A mobile toolbar bell that keeps its dot until the notification list is opened",
+    "The account menu entry that flags a waiting alert with a dot"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dot on the bell mean?",
+      "a": "The dot marks an unread notification waiting for attention. Once the notification is read, the dot is removed and the bell returns to its plain state."
+    },
+    {
+      "q": "When should I use a bell dot instead of a count?",
+      "a": "Use the dot when you only need to say something is unread, without showing how many. A count suits lists where the number of waiting items matters."
+    }
+  ]
+}

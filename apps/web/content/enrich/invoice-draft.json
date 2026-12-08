@@ -1,0 +1,24 @@
+{
+  "slug": "invoice-draft",
+  "sourceHash": "55e5710d6c25f393",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Draft invoice icon for pending billing",
+  "description": "A draft invoice icon stands for an invoice still being prepared, used on billing screens where saved documents wait to be sent.",
+  "overview": "A draft invoice is a billing document that has been written up but not issued, so it can still be edited before it reaches the customer. In a product, this icon labels saved invoices in a billing list and marks the state a document holds until someone sends it. Searches for unsent invoice often lead here, to the state that sits between creating a bill and issuing it.",
+  "useCases": [
+    "The saved invoices list in a billing dashboard, marking rows not yet sent",
+    "The status badge on an invoice detail page before it is issued",
+    "A filter option for showing only unsent invoices in a billing view"
+  ],
+  "faqs": [
+    {
+      "q": "What does a draft invoice icon mean in a billing interface?",
+      "a": "It marks an invoice that has been prepared and saved but not yet sent to the customer, so the document can still be edited before it is issued."
+    },
+    {
+      "q": "When should an invoice show the draft state instead of being sent?",
+      "a": "While the invoice is still being prepared and has not gone out to the customer, the draft state shows it is saved but unsent and can still be changed."
+    }
+  ]
+}

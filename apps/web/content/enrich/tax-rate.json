@@ -1,0 +1,24 @@
+{
+  "slug": "tax-rate",
+  "sourceHash": "2745317a9c296025",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tax rate icon for invoices and billing totals",
+  "description": "Billing screens use the tax rate icon to label the percentage added on top of a subtotal, as on an invoice or checkout summary.",
+  "overview": "For anyone building billing or cost screens, a tax rate is the percentage added on top of a subtotal before the final amount is charged. Products show it wherever money is totalled: invoice line items, checkout summaries and subscription breakdowns. The icon gives that line a consistent mark, so a reader can tell the tax percentage apart from discounts, fees and the subtotal itself.",
+  "useCases": [
+    "The tax line of an invoice detail view, beside the percentage and amount",
+    "A checkout order summary where sales tax is added before payment",
+    "The billing breakdown of a subscription settings page, next to the VAT rate"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tax rate icon mean on a billing screen?",
+      "a": "It marks the percentage added on top of a subtotal, such as sales tax or VAT, and the amount that percentage adds to the total."
+    },
+    {
+      "q": "Is the tax rate icon the same as a VAT or sales tax icon?",
+      "a": "Yes. Tax rate, VAT, sales tax and tax percentage all describe the same charge, so the receipt with a percent sign stands for any of them."
+    }
+  ]
+}

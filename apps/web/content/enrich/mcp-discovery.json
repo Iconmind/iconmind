@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-discovery",
+  "sourceHash": "b3c337610064a132",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Server discovery icon for MCP server lookup",
+  "description": "The server discovery icon stands for finding a server by name. It belongs in MCP connection settings and registry results.",
+  "overview": "Server discovery covers the moment a client resolves a server by name instead of a hard-coded address, which is how MCP setups stay portable across machines. In a product it shows up wherever a user or tool picks a server from a registry, a well-known lookup or a connection form. The icon labels that lookup step so it reads as a search rather than a manual address entry.",
+  "useCases": [
+    "The server lookup field in an MCP client's connection settings",
+    "A registry results row where a developer picks a server by name",
+    "The empty state shown when a name lookup returns no matching server"
+  ],
+  "faqs": [
+    {
+      "q": "What does the server discovery icon mean?",
+      "a": "It represents finding a server by name rather than by address. The rack stands for the server and the eye stands for the lookup, so the icon marks a name-based search in a registry or connection screen."
+    },
+    {
+      "q": "When should I use the server discovery icon instead of a plain server icon?",
+      "a": "Use it when the action is a lookup, such as searching a registry or resolving a well-known name. A plain server icon fits a fixed, already connected server, while this one signals a search step."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "closure",
+  "sourceHash": "7a98a4ccbc4720d1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Closure icon for captured scope in code",
+  "description": "The closure icon marks a function that carries its original scope with it. Use it in docs and diagrams that explain captured values.",
+  "overview": "A closure is a function that kept the piece of scope it was born in, so it can still reach those values after the outer function has returned. For anyone building a product, that idea matters when state has to survive a call, as in callbacks and event handlers. The icon shows up in language docs, code diagrams and editor tooltips that explain captured scope.",
+  "useCases": [
+    "The callbacks section of a language guide that explains captured scope",
+    "A code diagram showing a returned function and the values it still reads",
+    "An editor tooltip on a variable held by a closure"
+  ],
+  "faqs": [
+    {
+      "q": "What does a closure keep from its original scope?",
+      "a": "It keeps the piece of scope it was born in, so the function can still read those captured values after the outer function has returned."
+    },
+    {
+      "q": "When should I use the closure icon instead of a plain function icon?",
+      "a": "Use it when the point is captured scope, as in a callback that still reads outer values. A plain function icon fits code that does not carry its scope."
+    }
+  ]
+}

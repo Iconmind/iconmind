@@ -1,0 +1,24 @@
+{
+  "slug": "subtitle-burn",
+  "sourceHash": "cbe6730c9d490a97",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Burn-in subtitles icon for hardcoded captions",
+  "description": "Burn-in subtitles icon stands for captions drawn into the video frames themselves, used where a player cannot toggle them off.",
+  "overview": "Burn-in subtitles means the caption text is drawn into each frame during rendering, so it travels with the video file instead of sitting on a separate track. Products show this concept wherever a clip is exported for a platform that will not read subtitle files, or where captions must always appear. People also search for it as hardcoded subtitles or open captions.",
+  "useCases": [
+    "The export settings panel where captions are rendered into the video file",
+    "A subtitle track row marked as burned in rather than sidecar",
+    "The preview player state that shows captions with no toggle to hide them"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between burn-in subtitles and a subtitle track?",
+      "a": "A subtitle track stays separate from the video and a player can turn it on or off. Burn-in subtitles are drawn into the frames during rendering, so they are always visible in the file."
+    },
+    {
+      "q": "When would a product burn subtitles into a video?",
+      "a": "When the video goes to a platform or player that will not load a separate subtitle file, or when the captions must always appear, as with open captions."
+    }
+  ]
+}

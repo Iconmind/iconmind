@@ -1,0 +1,24 @@
+{
+  "slug": "stage-skip",
+  "sourceHash": "c6ffea07271138e2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Skip stage icon for a skipped pipeline job",
+  "description": "Skip stage icon marks a pipeline step that is deliberately jumped over, shown wherever a run lists its stages and their outcomes.",
+  "overview": "A skip stage marks a point in a pipeline where a step is passed over on purpose rather than failing or running. Teams use it to keep run histories honest: the stage appears in the sequence, and its status says it was jumped over. It shows up in pipeline run views, job lists and build summaries where each stage reports its outcome.",
+  "useCases": [
+    "The stage column of a pipeline run view, showing one job as skipped",
+    "A build summary listing each stage and whether it ran, failed or was bypassed",
+    "The job detail panel for a commit that carried a skip ci marker"
+  ],
+  "faqs": [
+    {
+      "q": "What does a skip stage mean in a CI pipeline?",
+      "a": "It marks a stage that was jumped over on purpose, so the run record shows the step was bypassed rather than failed or left pending."
+    },
+    {
+      "q": "When would a team skip a stage instead of running it?",
+      "a": "When a commit or job is marked to bypass a step, such as a skip ci marker, the stage still appears in the pipeline but is recorded as skipped."
+    }
+  ]
+}

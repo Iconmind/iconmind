@@ -1,0 +1,24 @@
+{
+  "slug": "query-param",
+  "sourceHash": "a894ca085fd97e89",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Query param icon for URL parameters",
+  "description": "The query param icon marks the ?key=value pairs appended to a URL, and it labels the fields where a request's parameters are entered.",
+  "overview": "A query param is the ?key=value pair a client appends to a URL to pass data to a server, and it is a familiar sight to anyone testing an API. The icon marks the place in a product where those parameters are entered, read or edited, so a developer can see at a glance that a field feeds the query string rather than the path.",
+  "useCases": [
+    "The parameters table in an API client's request builder",
+    "A filter panel that writes its selections into the URL",
+    "The request URL field in an HTTP testing tool"
+  ],
+  "faqs": [
+    {
+      "q": "What does a query param icon represent?",
+      "a": "It represents a query string parameter, the ?key=value pair appended to a URL to pass data to a server, such as a search term or a filter value."
+    },
+    {
+      "q": "When should I use a query param icon instead of a link icon?",
+      "a": "Use it where the interface deals with the parameters of a request, such as a field that builds the query string, rather than with navigation to another page."
+    }
+  ]
+}

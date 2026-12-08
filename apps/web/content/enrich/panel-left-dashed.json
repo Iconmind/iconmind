@@ -1,0 +1,24 @@
+{
+  "slug": "panel-left-dashed",
+  "sourceHash": "c264e49276a96d84",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Panel left dashed icon for an optional sidebar",
+  "description": "Layout editors use the panel left dashed icon to mark a sidebar slot that is still empty, ready for a panel to be dropped in.",
+  "overview": "For a product team, the panel left dashed icon represents a sidebar position that exists in the layout but holds nothing yet. It appears in layout editors, template pickers and settings screens where a left panel is optional and can be added later. Developers searching for a sidebar placeholder use it to mark the empty slot before any content is assigned.",
+  "useCases": [
+    "The left column of a layout editor before a sidebar widget is dropped in",
+    "A template picker card that offers an optional left panel",
+    "The empty sidebar region of a dashboard in its default state"
+  ],
+  "faqs": [
+    {
+      "q": "What does the panel left dashed icon mean?",
+      "a": "It shows a window with a dashed line down its left side, marking where a sidebar would go but is not yet there. It stands for an optional or placeholder left panel."
+    },
+    {
+      "q": "When should I use a dashed sidebar icon instead of a solid one?",
+      "a": "Use the dashed version when the left panel is optional or not yet added, such as an empty slot in a layout editor. A solid panel icon suits a sidebar that is already present."
+    }
+  ]
+}

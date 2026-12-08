@@ -1,0 +1,24 @@
+{
+  "slug": "chevron-up",
+  "sourceHash": "fae6a64c9d83c598",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chevron up icon for collapse and show less",
+  "description": "A chevron up icon signals collapse or show less. Use it on accordion headers and back to top controls.",
+  "overview": "Chevron up gives people a way to close a section they have finished reading or return to the top of a long page. It usually sits at the end of an accordion header, on a panel toggle or on a floating button that scrolls the view back up. Pair it with the same chevron pointing down so the open and closed states read as one control.",
+  "useCases": [
+    "The header of an open accordion section that hides its body when clicked",
+    "A back to top button that appears once the reader scrolls down a long page",
+    "The collapse control on a filter panel in a search results sidebar"
+  ],
+  "faqs": [
+    {
+      "q": "Does a chevron up icon mean close or expand?",
+      "a": "It means collapse or show less. The chevron points up because the content below it folds away, and the same control usually points down when the section is closed and can be opened."
+    },
+    {
+      "q": "Where should a chevron up icon go in an accordion?",
+      "a": "Place it at the end of the header row, opposite the label, so the whole row reads as one toggle. Keep it in the same spot when the section opens and swap the direction to point down."
+    }
+  ]
+}

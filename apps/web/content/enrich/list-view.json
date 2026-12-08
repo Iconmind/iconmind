@@ -1,0 +1,24 @@
+{
+  "slug": "list-view",
+  "sourceHash": "2717f6c68a9e393f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "List view icon for rows and table layouts",
+  "description": "The list view icon marks a layout where every item sits on its own row, used in view switchers and table headers.",
+  "overview": "List view means arranging content as rows, one item per line, so people can scan and compare entries quickly. In a product it appears in view switchers next to grid or card options, in table headers, and in settings where a compact layout is chosen. Developers also search for it as layout-list or table view when picking an icon for a toggle.",
+  "useCases": [
+    "The view switcher on a files screen, beside the grid option",
+    "A table header control that sets rows as the default layout",
+    "The compact display setting in an admin panel's record list"
+  ],
+  "faqs": [
+    {
+      "q": "What does a list view icon mean in a view switcher?",
+      "a": "It marks the option that shows items as rows, one per line, so users can tell it apart from a grid or card layout in the same control."
+    },
+    {
+      "q": "When should I use a list view icon instead of a table icon?",
+      "a": "Use it when the control switches the whole layout to rows. A table icon suits a fixed table, while list view covers any rows-based display, including compact lists."
+    }
+  ]
+}

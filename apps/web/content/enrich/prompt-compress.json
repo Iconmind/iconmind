@@ -1,0 +1,24 @@
+{
+  "slug": "prompt-compress",
+  "sourceHash": "25636ac25688df98",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Prompt compress icon for fewer tokens per ask",
+  "description": "The prompt compress icon marks a request squeezed into fewer tokens, shown on the control that trims context before it is sent.",
+  "overview": "Prompt compression is about carrying the same ask in fewer tokens, so a request still means what it meant after the text is squeezed. In a product it shows up where context is trimmed before a call goes out, such as a token budget readout or a step that shortens retrieved passages. People also search for it as compress context, which is the same job seen from the input side.",
+  "useCases": [
+    "The token budget readout above a prompt editor, showing the count after trimming",
+    "A context menu action that shortens retrieved passages before they are sent to the model",
+    "The review step where a compressed prompt is compared with the original ask"
+  ],
+  "faqs": [
+    {
+      "q": "What does prompt compression actually change?",
+      "a": "It reduces the number of tokens a request carries while keeping the same ask, so the text is squeezed to fit a smaller budget rather than rewritten into a new request."
+    },
+    {
+      "q": "When should a prompt compress control appear in an interface?",
+      "a": "Put it where a request is about to be sent and the token count matters, such as a prompt editor with a budget readout or a step that trims retrieved context before the call."
+    }
+  ]
+}

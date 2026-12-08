@@ -1,0 +1,24 @@
+{
+  "slug": "locked-goal",
+  "sourceHash": "36ccc01d92e37c4b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Locked goal icon for fixed objectives",
+  "description": "The Locked goal icon marks a target that stays fixed once it is set, shown on setup screens and goal detail views.",
+  "overview": "A locked goal is a target that stays fixed once it is set, so nobody can edit or move it later. Teams use it when a commitment has to hold, such as a target agreed at the start of a period. In a product it appears on goal setup screens, in goal detail views and wherever a fixed objective is confirmed.",
+  "useCases": [
+    "The confirmation step of a goal setup form where the target is fixed",
+    "A goal detail panel showing that the objective can no longer be edited",
+    "The status badge on a team's committed target for the quarter"
+  ],
+  "faqs": [
+    {
+      "q": "What does a locked goal mean?",
+      "a": "It is a goal that cannot be changed once it has been set. The padlock in the trophy marks the target as fixed, so people reading it know the objective holds as agreed."
+    },
+    {
+      "q": "When should I show the locked goal icon?",
+      "a": "Show it on goal setup screens when a target is confirmed, and in goal detail views or status badges where people need to see that the objective is fixed and no longer editable."
+    }
+  ]
+}

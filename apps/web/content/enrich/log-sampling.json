@@ -1,0 +1,24 @@
+{
+  "slug": "log-sampling",
+  "sourceHash": "68ab772d0e3ab437",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Log sampling icon for kept log lines",
+  "description": "A sampling rate setting in a logging pipeline is where the log sampling icon appears, marking the control that drops some lines.",
+  "overview": "Log sampling means keeping only a share of the log lines a service produces and dropping the rest before they reach storage. For someone building an observability product, the concept sits behind a control where a team sets a sampling rate and sees how much of the stream is kept. It shows up in logging pipeline settings and in panels that report how many lines were dropped.",
+  "useCases": [
+    "The sampling rate field in a logging pipeline configuration form",
+    "A pipeline summary panel showing the share of log lines dropped",
+    "The toggle that turns sampling on for a high volume service"
+  ],
+  "faqs": [
+    {
+      "q": "What does the log sampling icon mean?",
+      "a": "It stands for keeping only some log lines and dropping the rest, as a receipt with a funnel shows. It marks controls and panels about sampling rate and dropped logs."
+    },
+    {
+      "q": "Where does a sampling rate control belong in a logging product?",
+      "a": "In the pipeline configuration, next to the setting that decides how many log lines are kept before storage, and in any panel that reports the share dropped."
+    }
+  ]
+}

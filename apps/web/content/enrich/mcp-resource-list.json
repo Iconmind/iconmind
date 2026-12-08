@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-resource-list",
+  "sourceHash": "35b84445034905a3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP resource list icon for a server catalogue",
+  "description": "The MCP resource list icon stands for the catalogue of readable items a server exposes, used in connection and server detail views.",
+  "overview": "For anyone building an MCP client, the resource list is the catalogue of everything a connected server offers to read. It gives users a way to see what is available before they pick something, so the concept belongs in connection setup, server detail panels and any screen that enumerates what a server exposes.",
+  "useCases": [
+    "The server detail panel that lists every readable resource a connected server exposes",
+    "A connection setup step where the client shows what the server makes available",
+    "An empty state explaining that no resources were returned for the current server"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP resource list icon represent?",
+      "a": "It represents the catalogue of everything a server offers to read, the index a client shows so users can see what is available before choosing an item."
+    },
+    {
+      "q": "Where should the resource list icon appear in an MCP client?",
+      "a": "Place it wherever the client enumerates what a server exposes: the server detail panel, the connection setup step, or the state shown when no resources are returned."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "fan-in-job",
+  "sourceHash": "fea7488e66d48ab5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fan in icon for joining parallel jobs",
+  "description": "A fan in icon stands for the many to one point in a pipeline, where a single job starts only after every upstream job ends.",
+  "overview": "A fan in step is the point in a pipeline where several jobs run in parallel and one job waits for all of them to finish. Teams building CI/CD tooling use the fan in icon to label that merge point on a pipeline graph, so it reads as a wait for all rather than a single dependency. It appears wherever a run view shows branches coming back together before a deploy, a test summary or a release step.",
+  "useCases": [
+    "The merge node on a CI pipeline graph where parallel test jobs rejoin",
+    "A job detail panel showing a step that waits for all upstream jobs",
+    "The dependency view of a build that joins several parallel branches"
+  ],
+  "faqs": [
+    {
+      "q": "What does a fan in step mean in a pipeline?",
+      "a": "It is a job that does not start until several other jobs have ended. The two lines joining into one show that many upstream jobs feed a single downstream job."
+    },
+    {
+      "q": "How is fan in different from a plain job dependency?",
+      "a": "A plain dependency links one job to one job. Fan in describes the many to one case, where a single job waits for all of several jobs to finish before it runs."
+    }
+  ]
+}

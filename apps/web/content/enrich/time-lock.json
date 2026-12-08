@@ -1,0 +1,24 @@
+{
+  "slug": "time-lock",
+  "sourceHash": "b88e40fd70693fcf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Time lock icon for time-bound access windows",
+  "description": "The Time lock icon marks access that only opens during a set window, used on permission settings and scheduled access screens.",
+  "overview": "Time lock covers access that is granted only for a set period, so a permission expires on its own rather than staying open. In a product it appears wherever someone sets or checks a window: permission settings, scheduled access rules and the state that shows a window is currently open or closed. People also search for it as time-bound permission.",
+  "useCases": [
+    "The schedule field where an admin sets the hours a temporary permission stays active",
+    "A status badge on an account page showing that its access window is currently closed",
+    "The rule editor for time-locked access to a shared resource or environment"
+  ],
+  "faqs": [
+    {
+      "q": "What does a time lock icon mean in an interface?",
+      "a": "It stands for access that only opens during a set window. The timer dial shows the period, and the shield shows that the access is controlled rather than open at all times."
+    },
+    {
+      "q": "When should I use a time lock icon instead of a plain lock?",
+      "a": "Use it when the limit is the window rather than the permission itself, such as time-bound permission that expires on its own. A plain lock suits access that stays restricted until someone changes it."
+    }
+  ]
+}

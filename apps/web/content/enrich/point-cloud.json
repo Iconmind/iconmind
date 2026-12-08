@@ -1,0 +1,24 @@
+{
+  "slug": "point-cloud",
+  "sourceHash": "cc807972a6dde1fa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Point cloud icon for lidar and 3D scan data",
+  "description": "The point cloud icon stands for scanned 3D data, marking where lidar returns or depth model output is loaded in a viewer.",
+  "overview": "A point cloud is the raw output of a scanner or depth model: a set of points in space that a product loads, views or processes. Teams building lidar tools, 3D inspection software or depth estimation pipelines use the point cloud icon to label that data wherever it enters the interface, from import steps to layer lists.",
+  "useCases": [
+    "The layer list of a 3D viewer, next to the loaded lidar scan",
+    "An import dialog where a depth model's output is added to the scene",
+    "The empty state of a scan viewer before any points are loaded"
+  ],
+  "faqs": [
+    {
+      "q": "What does the point cloud icon represent?",
+      "a": "It represents a 3D point cloud, the set of points in space produced by a scanner or depth model. The drawing shows six points hanging in space."
+    },
+    {
+      "q": "Where should a point cloud icon appear in a 3D tool?",
+      "a": "Use it wherever scanned data is named or handled: import dialogs, layer lists, filter controls and empty states of a viewer that loads lidar scans or depth output."
+    }
+  ]
+}

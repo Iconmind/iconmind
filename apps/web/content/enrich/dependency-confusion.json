@@ -1,0 +1,24 @@
+{
+  "slug": "dependency-confusion",
+  "sourceHash": "edf0490fcb7a4fb7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dependency confusion icon for threats",
+  "description": "The dependency confusion icon stands for a public package shadowing a private one, used in dependency review and supply-chain screens.",
+  "overview": "Dependency confusion covers the risk that a build resolves a public package where a private one was intended, letting an outside package stand in for an internal one. For teams shipping software, it is a supply-chain concern that belongs where dependencies are listed, reviewed and approved. Marking it with a line icon keeps the warning visible next to the package name it applies to.",
+  "useCases": [
+    "A warning row in the dependency review list where a public package shadows an internal one",
+    "The supply-chain risk summary on a security dashboard",
+    "A badge on a package detail page when the resolved source differs from the expected one"
+  ],
+  "faqs": [
+    {
+      "q": "What does dependency confusion mean?",
+      "a": "It is a supply-chain risk where a build picks a public package over the private one it was meant to use, so an outside package can stand in for an internal dependency."
+    },
+    {
+      "q": "When should a dependency confusion icon appear in a product?",
+      "a": "Use it wherever a resolved package source differs from the expected private one, such as dependency review lists, package detail pages and supply-chain risk summaries."
+    }
+  ]
+}

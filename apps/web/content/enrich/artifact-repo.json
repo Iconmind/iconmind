@@ -1,0 +1,24 @@
+{
+  "slug": "artifact-repo",
+  "sourceHash": "4014650b95d569e2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Artifact repository icon for binaries",
+  "description": "The artifact repository icon stands for the place where built outputs are kept, and it appears in build and release screens.",
+  "overview": "An artifact repository is where a team keeps the outputs its build produces, from packages to archives, so later steps can fetch them by version instead of rebuilding. In a product it shows up wherever those outputs are listed, uploaded or pulled, such as a build summary or a release pipeline step. People often search for it as a binary repository, since it holds more than container images.",
+  "useCases": [
+    "The publish step of a CI pipeline, where a build uploads its output to the repository",
+    "A repository browser screen listing stored packages by name and version",
+    "The dependency settings panel where a project points at a repository to fetch from"
+  ],
+  "faqs": [
+    {
+      "q": "Does the artifact repository icon mean containers only?",
+      "a": "No. It stands for a store that keeps built things of every kind, not only images, so it also covers packages, archives and other build outputs."
+    },
+    {
+      "q": "Where does the artifact repository icon belong in a pipeline view?",
+      "a": "Use it on the steps that publish or fetch build outputs, and on any screen that lists stored packages by name and version."
+    }
+  ]
+}

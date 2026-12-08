@@ -1,0 +1,24 @@
+{
+  "slug": "remove-filter",
+  "sourceHash": "94d747f76acb3947",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Remove filter icon for filter chips",
+  "description": "On filter chips and filter panels, the Remove filter icon shows the control that drops one condition from the active set.",
+  "overview": "When a product lets people narrow a list, each condition they add has to be removable on its own. The Remove filter icon marks that control: it drops one condition from the set rather than clearing everything at once. It usually sits on a filter chip or beside a row in a filter panel, next to the results it is narrowing.",
+  "useCases": [
+    "The close control on an active filter chip above a search results list",
+    "A row in a filter panel that drops one condition when clicked",
+    "The state of a saved view where a single filter can be taken out"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Remove filter icon mean?",
+      "a": "It shows a funnel with a minus below its stem, meaning take one filter away from the set. It marks a control that removes a single condition, not every filter at once."
+    },
+    {
+      "q": "How is it different from a clear all filters control?",
+      "a": "Remove filter drops one condition from the active set, so the rest stay in place. A clear all control empties the whole set, which is a different action and needs its own icon."
+    }
+  ]
+}

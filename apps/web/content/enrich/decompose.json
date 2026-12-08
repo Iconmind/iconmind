@@ -1,0 +1,24 @@
+{
+  "slug": "decompose",
+  "sourceHash": "e5612e37ba01e665",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Decompose icon for task breakdown",
+  "description": "Planning screens use the Decompose icon to show a task being split into smaller subtasks that an agent works through in order.",
+  "overview": "Decompose describes the planning step where one large task is broken into smaller subtasks an agent can work through. In a product, it labels the control or view that turns a broad request into an ordered list of steps, so people can see how the agent intends to proceed. Teams also search for it as a task breakdown or split task action.",
+  "useCases": [
+    "The planning panel where an agent splits a request into an ordered subtask list",
+    "A toolbar button that runs a task breakdown before the agent starts work",
+    "The step list on a run detail page showing each subtask and its status"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Decompose icon mean?",
+      "a": "It represents breaking a big task into smaller subtasks an agent can work through, so it usually marks a planning or breakdown action rather than a finished result."
+    },
+    {
+      "q": "Where should a task breakdown icon appear in an agent interface?",
+      "a": "Put it on the control that splits a request into subtasks, and on the view that lists those subtasks, so the planning step is easy to find and follow."
+    }
+  ]
+}

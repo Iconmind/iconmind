@@ -1,0 +1,24 @@
+{
+  "slug": "prompt-cache-hit",
+  "sourceHash": "f077f5c32242ac9c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Prompt cache hit icon for cached prompt reuse",
+  "description": "The prompt cache hit icon marks a context window already computed and reused. It labels cache status in LLM request views.",
+  "overview": "A prompt cache hit means the context window was found already computed, so the request does not repeat that work. Teams building LLM features use the marker to read request logs and caching dashboards, and to tell a reused prompt from a fresh one. Searchers also look for it as cached prompt.",
+  "useCases": [
+    "The cache status column in an LLM request log",
+    "A usage dashboard row showing how many prompts were reused",
+    "The result state shown after a prompt is matched in the cache"
+  ],
+  "faqs": [
+    {
+      "q": "What does a prompt cache hit mean?",
+      "a": "It means the context window was found already computed, so the prompt is reused rather than processed again. The icon marks that state in request logs and usage views."
+    },
+    {
+      "q": "Where should the prompt cache hit icon appear in an interface?",
+      "a": "Place it wherever a request's cache status is shown: a log row, a usage summary or the result of a prompt lookup, so people can see the prompt was reused."
+    }
+  ]
+}

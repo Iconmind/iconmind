@@ -1,0 +1,24 @@
+{
+  "slug": "vote-quorum",
+  "sourceHash": "4aaefd96a9fcf411",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Quorum icon for agent majority vote results",
+  "description": "A quorum icon marks the point where enough agents have agreed for a vote to count, shown on tally and result screens.",
+  "overview": "For teams building multi-agent systems, a quorum is the threshold that decides when a vote is binding: enough agents have agreed for the result to count. Products surface it wherever agents reach decisions together, from live tally panels to the final result state. Developers also search for it as agent-quorum when wiring the check into a workflow.",
+  "useCases": [
+    "The result banner on a multi-agent vote screen, shown once the count passes the threshold",
+    "A tally panel listing how many agents have agreed so far and how many are still needed",
+    "The status chip on an agent decision log entry that records a binding vote"
+  ],
+  "faqs": [
+    {
+      "q": "What does the quorum icon mean in a multi-agent system?",
+      "a": "It marks the moment enough agents have agreed for the vote to count, so the result is binding rather than still in progress."
+    },
+    {
+      "q": "When should a vote screen show the quorum icon?",
+      "a": "Show it once the tally reaches the threshold, on the result state or status chip, so users can tell a binding vote from one still collecting agreement."
+    }
+  ]
+}

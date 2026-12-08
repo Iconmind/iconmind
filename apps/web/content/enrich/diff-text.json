@@ -1,0 +1,24 @@
+{
+  "slug": "diff-text",
+  "sourceHash": "bf9bc2569c9e9781",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Text diff icon for compare edits",
+  "description": "Comparing two versions of a document line by line: the text diff icon marks review screens and editors that track changes.",
+  "overview": "A text diff shows what changed between two versions of a document, with added and removed lines marked so a reader can scan the edits. Product teams use it wherever a model or a person revises text and someone has to approve the result. It appears in review panes, version history views and edit summaries.",
+  "useCases": [
+    "The review pane that shows a model's edits to a draft before anyone accepts them",
+    "Version history in a document editor, with added and removed lines marked",
+    "A compare edits step in a writing tool that tracks changes between two drafts"
+  ],
+  "faqs": [
+    {
+      "q": "What does the text diff icon mean?",
+      "a": "It stands for a comparison of two versions of a document, with lines marked as added or removed so a reader can see what changed."
+    },
+    {
+      "q": "Where does a text diff icon belong in an interface?",
+      "a": "Next to any control that opens a comparison of two drafts, such as a review pane, a version history entry or an edit summary in a writing tool."
+    }
+  ]
+}

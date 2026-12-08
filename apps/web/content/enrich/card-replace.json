@@ -1,0 +1,24 @@
+{
+  "slug": "card-replace",
+  "sourceHash": "7e145eec8d7b179c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Replace card icon for swapping a card",
+  "description": "A card replacement request uses the replace card icon, shown beside the action that swaps an old payment card for a new one.",
+  "overview": "A replace card action covers the case where a payment card is reissued and the old one stops working. In a banking app it sits in card management, next to the request flow and the status of a card that is being swapped. People also reach it by searching for card replacement or a new card.",
+  "useCases": [
+    "The request button on a card management screen where a customer asks for a replacement card",
+    "The status row of a card marked as being reissued, shown beside the new card's delivery date",
+    "The confirmation step of a card replacement flow, after the old card is cancelled"
+  ],
+  "faqs": [
+    {
+      "q": "What does the replace card icon mean?",
+      "a": "It shows a payment card with an arrow pointing both ways, standing for the old card being swapped for a new one. It is used for card replacement and reissue actions."
+    },
+    {
+      "q": "When should I use the replace card icon instead of a plain card icon?",
+      "a": "Use it when the action swaps one card for another, such as a replacement or reissue request. A plain card icon suits viewing card details or a card list."
+    }
+  ]
+}

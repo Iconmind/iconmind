@@ -1,0 +1,24 @@
+{
+  "slug": "spot",
+  "sourceHash": "84592e298ba06ada",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Spot instance icon for evictable capacity",
+  "description": "A spot instance icon marks cheap compute that runs until someone else bids higher, so it suits batch jobs and queue workers.",
+  "overview": "A spot instance is cheap compute that keeps running only until somebody else bids for it, so any workload placed on it can be stopped with little warning. In a product this shows up in pricing and capacity settings, in job scheduling screens, and in warnings before a team moves work onto preemptible capacity.",
+  "useCases": [
+    "The capacity selector on a compute pricing page, next to on-demand options",
+    "A warning banner before a batch job is moved onto preemptible capacity",
+    "The instance type column in a cluster or job scheduling table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a spot instance icon mean?",
+      "a": "It stands for cheap compute that is preemptible: the instance runs until somebody else bids for the same capacity, then it can be taken away."
+    },
+    {
+      "q": "When should a spot instance icon appear in a UI?",
+      "a": "Wherever a team chooses or reviews preemptible capacity, such as a pricing table, a scheduling form or a warning before a job is moved onto it."
+    }
+  ]
+}

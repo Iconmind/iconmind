@@ -1,0 +1,24 @@
+{
+  "slug": "emoji",
+  "sourceHash": "0a2309797f0cc755",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Emoji icon for reactions and message tone",
+  "description": "The emoji icon marks the control that opens a picker of smileys and reactions, so people can add tone to a chat message or comment.",
+  "overview": "An emoji carries the feeling of a message in one glyph, which matters when plain text can read as flat or sharp. In a product it usually appears as the control that opens a picker of smileys, and as the small marker that shows which reaction someone left on a post or comment. People also search for it as a smiley or emoticon when they want a face to stand in for tone.",
+  "useCases": [
+    "The reaction button beside a chat message that opens a picker of smileys",
+    "A row of reaction counts under a post in a social feed",
+    "The insert emoji control in the toolbar of a comment composer"
+  ],
+  "faqs": [
+    {
+      "q": "What does an emoji icon mean in an interface?",
+      "a": "It stands for a reaction or a feeling sent with a message. The icon usually opens a picker of smileys, or marks the reactions already left on a post or comment."
+    },
+    {
+      "q": "When should I use an emoji icon instead of a text label?",
+      "a": "When the control adds a reaction to a message or post. A smiley is widely read as the reaction control, so it can replace a label in a chat composer or a feed."
+    }
+  ]
+}

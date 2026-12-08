@@ -1,0 +1,24 @@
+{
+  "slug": "bookmark-removed",
+  "sourceHash": "9f386a787e778420",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bookmark removed icon for unbookmark actions",
+  "description": "The Bookmark removed icon marks the action that takes a saved item out of a collection, shown on saved lists and toolbar menus.",
+  "overview": "Bookmark removed covers the moment a user takes something back out of their saved items, the reverse of saving it. In a product it appears wherever saved content is managed: a saved items list, a toolbar toggle, or a confirmation step before the item leaves the collection. Developers also search for it as unbookmark when they need a distinct symbol from the one used to add a bookmark.",
+  "useCases": [
+    "The remove control on each row of a saved articles list",
+    "A toolbar toggle that switches off after a page is unbookmarked",
+    "The confirmation button in a dialog asking to delete a saved item"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Bookmark removed icon mean?",
+      "a": "It shows a bookmark with a minus inside, standing for a bookmark taken away. Use it to label the action that removes an item from a saved collection."
+    },
+    {
+      "q": "How is it different from a plain bookmark icon?",
+      "a": "A plain bookmark marks saving an item, while this one marks the reverse: removing it. Keeping the two symbols distinct helps users tell add from remove in a saved items list or toolbar."
+    }
+  ]
+}

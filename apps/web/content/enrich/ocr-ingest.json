@@ -1,0 +1,24 @@
+{
+  "slug": "ocr-ingest",
+  "sourceHash": "e7ca20ee21d4e6ff",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "OCR ingest icon for scan to index pipelines",
+  "description": "OCR ingest icon for the stage where scanned pages are read into text and sent to the index in a pipeline.",
+  "overview": "OCR ingest covers the point in a pipeline where scanned pages are read into text and fed to the index. For anyone building a search or retrieval product, it marks the stage that turns page images into searchable content. It shows up in ingestion configuration, pipeline diagrams and job status views. People also reach it searching for scan to index.",
+  "useCases": [
+    "The document upload step of an ingestion pipeline where scanned pages are queued for text extraction",
+    "A pipeline diagram node between the scan input and the search index",
+    "Job status row showing an OCR ingest task that has finished reading a batch of pages"
+  ],
+  "faqs": [
+    {
+      "q": "What does the OCR ingest icon mean?",
+      "a": "It stands for the stage where scanned pages are read into text and fed to the index, so the icon marks the point where page images become searchable content."
+    },
+    {
+      "q": "Where does an OCR ingest step sit in a pipeline?",
+      "a": "It sits after the scan input and before the index, taking the pages as images and passing extracted text on to the next stage."
+    }
+  ]
+}

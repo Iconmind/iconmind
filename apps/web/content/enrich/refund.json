@@ -1,0 +1,24 @@
+{
+  "slug": "refund",
+  "sourceHash": "384586998bc75656",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Refund icon for money back and credit notes",
+  "description": "The refund icon marks money sent back to a customer, used on order histories and billing screens where a return is confirmed.",
+  "overview": "A refund means money goes back to the person who paid, so the symbol belongs wherever a payment is reversed or a credit note is issued. Teams building checkout, billing or support tools use it to mark the state of an order after a return is approved, and to point people to the record of what was sent back.",
+  "useCases": [
+    "The refund status badge on a customer's order history page",
+    "A credit note line in the billing dashboard's invoice view",
+    "The money back confirmation shown after a return is approved"
+  ],
+  "faqs": [
+    {
+      "q": "What does the refund icon mean?",
+      "a": "It shows a coin with a double chevron pointing back at it, which stands for money refunded. Use it wherever a payment is reversed or a credit note is issued."
+    },
+    {
+      "q": "Where should a refund icon appear in a billing flow?",
+      "a": "Place it next to the refund status on an order, on the credit note itself, or on the confirmation a customer sees once a return is approved and the money is sent back."
+    }
+  ]
+}

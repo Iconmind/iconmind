@@ -1,0 +1,24 @@
+{
+  "slug": "agent-verifier",
+  "sourceHash": "7eb37429cd2156ff",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Verifier agent icon for output validation",
+  "description": "Use the verifier agent icon to label the stage that confirms an agent's output is correct, such as a review queue or run timeline.",
+  "overview": "In a multi-agent system, a verifier agent is the member that inspects what another agent produced and confirms it is right before the result moves on. Teams building orchestration tools use this symbol to mark that step in run timelines, review queues and status labels, so people can see where output was checked. It also fits settings where a checker role is assigned to a specific agent.",
+  "useCases": [
+    "The review queue where a verifier agent confirms another agent's output",
+    "A run timeline node marking the verification step before results are accepted",
+    "The role badge on an agent card in a multi-agent orchestration view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the verifier agent icon mean?",
+      "a": "It stands for the agent that confirms the work is right: the ring with a check marks the member of a multi-agent setup that validates another agent's output before it is accepted."
+    },
+    {
+      "q": "Where does a verifier agent icon belong in an interface?",
+      "a": "Place it wherever the checking step appears: run timelines, review queues, agent role badges and status labels that show output has been validated."
+    }
+  ]
+}

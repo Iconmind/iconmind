@@ -1,0 +1,24 @@
+{
+  "slug": "stale-checkpoint",
+  "sourceHash": "888181c6c02f1f04",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stale checkpoint icon for outdated model saves",
+  "description": "Training dashboards use the stale checkpoint icon to flag a saved model state that is too old to be useful.",
+  "overview": "A stale checkpoint is a saved model state that has aged out of usefulness, so a training pipeline or experiment tracker needs a way to mark it. The icon appears wherever saved states are listed or compared, letting someone see at a glance which one has gone out of date before they resume from it.",
+  "useCases": [
+    "The checkpoint list in a training run dashboard, marking entries that are too old to resume from",
+    "A model version history panel where an outdated save is flagged before download",
+    "The resume training dialog, warning that the selected checkpoint is stale"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stale checkpoint mean in model training?",
+      "a": "It is a saved model state that is too old to be useful any more, so resuming from it or comparing it against newer saves gives little value."
+    },
+    {
+      "q": "When should the stale checkpoint icon appear in a training interface?",
+      "a": "Wherever saved model states are listed or chosen, such as a checkpoint list or a resume dialog, marking the entries that have gone out of date."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "late-arriving-data",
+  "sourceHash": "29a2b38601feb842",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Late-arriving data icon for backdated rows",
+  "description": "Late-arriving data icon for rows that reach a pipeline after their window closed, used in job monitors and data quality checks.",
+  "overview": "Late-arriving data covers events that reach a pipeline after the window they belong to has already closed and been counted. For anyone building data products, it is the case that forces a decision: drop the row, reopen the window, or write it back as a correction. The concept shows up in job monitors, data quality dashboards and reconciliation reports where backdated rows are flagged for review.",
+  "useCases": [
+    "A data quality alert on a dashboard listing rows that arrived after their window closed",
+    "The backfill control in a batch job monitor, used when late events need reprocessing",
+    "A reconciliation report flagging backdated rows that changed an already counted total"
+  ],
+  "faqs": [
+    {
+      "q": "What does late-arriving data mean in a pipeline?",
+      "a": "It means an event reaches the pipeline after the window it belongs to has closed and been counted, so the row is backdated relative to the data already processed."
+    },
+    {
+      "q": "When should late events be flagged in an interface?",
+      "a": "Flag them wherever a closed window is shown, such as a job monitor or quality report, so someone can decide whether to drop the row or reopen the window and recount."
+    }
+  ]
+}

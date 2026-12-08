@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-subscribe",
+  "sourceHash": "f7504b16c97ade95",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP subscribe icon for resource update feeds",
+  "description": "Use the MCP subscribe icon on the control that opens a feed of updates for a resource a client wants to watch.",
+  "overview": "For a product built on MCP, subscribing means a client asks a server to notify it each time a resource changes, instead of polling for the current state. The icon marks that action and the state that follows it, so people can tell a watched resource from one they only read once. It appears wherever resource subscriptions are set up or reviewed, often labelled resource subscription in menus and settings.",
+  "useCases": [
+    "The subscribe toggle beside a resource in an MCP client's resource browser",
+    "A notifications panel listing resources the client currently watches for updates",
+    "The confirmation step after a client requests a subscription to a resource"
+  ],
+  "faqs": [
+    {
+      "q": "What does subscribing to an MCP resource do?",
+      "a": "It asks the server to send the client a notification every time that resource changes, so the client receives a feed of updates rather than reading the resource once."
+    },
+    {
+      "q": "When should a client show the MCP subscribe icon?",
+      "a": "Show it on the control that starts a resource subscription, and on any list or badge that shows which resources the client is currently watching for updates."
+    }
+  ]
+}

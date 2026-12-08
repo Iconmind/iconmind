@@ -1,0 +1,24 @@
+{
+  "slug": "engine",
+  "sourceHash": "c51a946824533067",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Engine icon for motor and engine block labels",
+  "description": "A motor or engine block is what the engine icon stands for, shown in vehicle specs and maintenance lists to mark the drivetrain part.",
+  "overview": "An engine is the part that turns fuel into motion, so a product that deals with vehicles often needs a way to point at it directly. The icon gives that label a fixed place in specs tables, service histories and parts lists, where a reader scanning a row needs to know the entry is about the motor rather than the body or the wheels. It also works as a category marker when a list groups vehicle parts by system.",
+  "useCases": [
+    "The drivetrain section of a vehicle specification sheet",
+    "A service record row listing engine repairs",
+    "The parts filter for motor and engine block items"
+  ],
+  "faqs": [
+    {
+      "q": "What does the engine icon represent?",
+      "a": "It stands for an engine or motor, drawn as a block with cylinders on top. It is used wherever a product needs to label the part that turns fuel into motion."
+    },
+    {
+      "q": "When should I use the engine icon instead of a general car icon?",
+      "a": "Use it when the label points at the motor itself, such as a spec row, a service entry or a parts filter. A general car icon suits whole-vehicle links and listings."
+    }
+  ]
+}

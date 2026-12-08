@@ -1,0 +1,24 @@
+{
+  "slug": "cloud-backup",
+  "sourceHash": "eccf18e9c062e73a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cloud backup icon for restore and copy actions",
+  "description": "The cloud backup icon marks a copy of data held off the device, on storage and restore screens in a product.",
+  "overview": "A cloud backup means a copy of data kept off the device, so it survives a lost machine or a bad update. In a product it shows up wherever people send files to remote storage or pull them back, from account settings to recovery flows. Developers also search for it as backup to cloud when labelling the action that starts a copy.",
+  "useCases": [
+    "The restore step of an account recovery flow, next to the button that pulls files back",
+    "A storage settings page listing the last copy sent to remote storage",
+    "The toolbar action that starts a backup to cloud from a file manager"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cloud backup icon mean?",
+      "a": "It stands for a copy of data kept in the cloud, ready to restore. The arrow pointing back on the cloud shows that the copy can be brought back to the device."
+    },
+    {
+      "q": "Where does a cloud backup icon belong in an interface?",
+      "a": "On screens and controls that send files to remote storage or bring them back: storage settings, recovery flows, and the toolbar action that starts a copy."
+    }
+  ]
+}

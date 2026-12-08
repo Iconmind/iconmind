@@ -1,0 +1,24 @@
+{
+  "slug": "benchmark",
+  "sourceHash": "4bf9445ee4abc28a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Benchmark icon for model score comparison",
+  "description": "The benchmark icon stands for scoring a model against others on a shared test, as seen in leaderboard rows and eval result tables.",
+  "overview": "A benchmark is a shared test that lets you compare how a model scores against others, so the icon marks any place a result is set beside a rival's. It shows up in evaluation dashboards, leaderboard tables and result pages where a score is read against a baseline. People often arrive searching for a leaderboard or eval suite view, and this is the symbol that labels it.",
+  "useCases": [
+    "The leaderboard table ranking models by their score on a shared test",
+    "An eval suite results page where each model's score sits beside a baseline",
+    "The comparison column of a model card that sets one score against another"
+  ],
+  "faqs": [
+    {
+      "q": "What does the benchmark icon represent?",
+      "a": "It represents a benchmark: a shared test that a model is scored on so its result can be compared with others, as on a leaderboard."
+    },
+    {
+      "q": "Where should a benchmark icon be used in an interface?",
+      "a": "Use it wherever a score is compared against other models, such as a leaderboard table, an eval suite results page or a model comparison view."
+    }
+  ]
+}

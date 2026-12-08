@@ -1,0 +1,24 @@
+{
+  "slug": "belief-state",
+  "sourceHash": "35b7df80e088b77c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Belief state icon for agent context",
+  "description": "Belief state icon representing what an agent currently takes to be true, used in agent context and reasoning panels.",
+  "overview": "A belief state is the working picture an agent holds about the world at a given moment: what it takes to be true before it acts or answers. Product teams surface it wherever reasoning needs to be visible, such as context panels, debug views and step-by-step traces. A belief update shows the moment that picture changes.",
+  "useCases": [
+    "The context panel of an agent debugging view, showing the current beliefs before a step",
+    "A reasoning trace where each belief update is logged as the agent works",
+    "The status area of an agent session, marking the belief state it is acting on"
+  ],
+  "faqs": [
+    {
+      "q": "What does a belief state mean for an agent?",
+      "a": "It is the set of things the agent currently takes to be true, which it uses to decide its next step. Showing it helps people check why the agent acted as it did."
+    },
+    {
+      "q": "When does a belief update happen?",
+      "a": "A belief update happens when new information changes what the agent takes to be true. In an interface it usually appears as a logged step in a reasoning trace or context panel."
+    }
+  ]
+}

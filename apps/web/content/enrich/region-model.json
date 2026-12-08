@@ -1,0 +1,24 @@
+{
+  "slug": "region-model",
+  "sourceHash": "82622ea4c2f452ca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Region model icon for where a model is served",
+  "description": "The Region model icon marks the place where a model is served, shown in deployment maps and data residency settings.",
+  "overview": "For teams shipping AI features, the region a model runs in affects latency, compliance and where data stays. This icon marks that pairing of model and location, so a deployment map or settings panel can show it at a glance. People also search for it as a data residency model symbol.",
+  "useCases": [
+    "The region column of a model deployment table, showing where each model is served",
+    "A data residency settings panel where a team picks the region for a model",
+    "The map view of a multi-region deployment, labelling each served model"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Region model icon mean?",
+      "a": "It stands for a model served in a given region: a location pin beside a model core, used wherever a product shows where a model runs."
+    },
+    {
+      "q": "Where should a region model icon appear in an interface?",
+      "a": "In deployment tables, residency settings and region maps, anywhere a team needs to see which location serves a model."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "card-physical",
+  "sourceHash": "73b67f6f7824b07c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Physical card icon for card and chip",
+  "description": "The physical card icon marks a plastic payment card with a chip. Use it in checkout and account screens where a card is shown.",
+  "overview": "A physical card is the plastic payment card with a chip that a customer keeps in a wallet and uses to pay. In a product, the concept appears wherever a card is shown as an object: adding a card, viewing saved card details, or choosing between a card in hand and another payment method. The chip card wording is common in banking interfaces, so the icon reads clearly in those screens.",
+  "useCases": [
+    "The saved cards list in a banking app, next to the card ending digits",
+    "The add payment method screen, as the option for entering a card by hand",
+    "The card details panel where a customer checks the chip card on file"
+  ],
+  "faqs": [
+    {
+      "q": "What does the physical card icon mean?",
+      "a": "It stands for the plastic payment card with a chip that a customer holds and pays with, as opposed to other ways of paying. Use it wherever an interface refers to a card as a physical object."
+    },
+    {
+      "q": "When should I use a chip card icon instead of a generic payment icon?",
+      "a": "Use it when the screen is about the card itself, such as saved card details or adding a card. A generic payment icon fits a broader checkout step where the method is not yet chosen."
+    }
+  ]
+}

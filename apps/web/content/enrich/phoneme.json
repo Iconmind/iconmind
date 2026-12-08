@@ -1,0 +1,24 @@
+{
+  "slug": "phoneme",
+  "sourceHash": "f2f5ae5ab3a03490",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Phonemes icon for speech sound breakdown",
+  "description": "Screens that split speech into its smallest sounds use the phonemes icon, from audio intake to pronunciation output.",
+  "overview": "Phonemes are the smallest units of sound that make up speech, and a product working with audio has to break speech into them before it can recognise or generate it. The icon marks those steps: audio intake, phoneme recognition, and the mapping between written letters and sounds. It also fits pronunciation and text to speech features where the sound level matters more than the word level.",
+  "useCases": [
+    "The phoneme recognition step of a speech to text pipeline diagram",
+    "A pronunciation detail panel showing the sounds of a selected word",
+    "The grapheme to phoneme settings on a text to speech voice screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the phonemes icon mean?",
+      "a": "It stands for speech broken into its smallest sounds. Use it wherever a product splits audio into phonemes, such as recognition, pronunciation or text to speech steps."
+    },
+    {
+      "q": "Where does a phoneme icon belong in a speech tool?",
+      "a": "At the points where sound units are handled: the recognition stage of a pipeline, a pronunciation panel, or settings that map letters to sounds for synthesis."
+    }
+  ]
+}

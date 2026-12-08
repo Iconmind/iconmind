@@ -1,0 +1,24 @@
+{
+  "slug": "coverage-line",
+  "sourceHash": "7fdb3206f2f61d29",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Line coverage icon for test report summaries",
+  "description": "A line coverage icon marks the lines a test run executed, as shown in a coverage report or a code view.",
+  "overview": "Line coverage tells a team how much of its code a test run actually executed, line by line. In a product it appears in coverage reports, CI results and code views, where each line is marked as covered or missed. Developers also search for it as statement coverage when they read a summary of a build.",
+  "useCases": [
+    "The summary panel of a coverage report showing the share of lines that ran",
+    "A code view gutter marking each line a test executed",
+    "The coverage column of a CI build result page"
+  ],
+  "faqs": [
+    {
+      "q": "What does line coverage mean?",
+      "a": "It is the share of code lines a test run executed. A line counts as covered when the tests reach it, and the icon marks that state in a report or a code view."
+    },
+    {
+      "q": "Is line coverage the same as statement coverage?",
+      "a": "People often use the two names for the same measure: the count of lines or statements a test run reached. The icon stands for that covered state wherever it is shown."
+    }
+  ]
+}

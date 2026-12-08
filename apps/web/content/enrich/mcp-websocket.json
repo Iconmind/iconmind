@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-websocket",
+  "sourceHash": "8042fbdca9e8c40c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP over WebSocket icon for duplex transport",
+  "description": "A duplex link that stays open: the MCP over WebSocket icon marks persistent client and server sessions in a transport view.",
+  "overview": "MCP over WebSocket describes a transport where a client and server hold one persistent connection open in both directions, so messages can flow without reopening a session each time. In a product it appears wherever that transport is chosen or monitored, such as connection settings, session status panels and transport pickers.",
+  "useCases": [
+    "The transport picker in an MCP client's connection settings",
+    "A session status panel showing an open duplex connection",
+    "The connection details row for a live WebSocket session"
+  ],
+  "faqs": [
+    {
+      "q": "What does a persistent connection mean here?",
+      "a": "It means the client and server keep one connection open for the life of the session, so either side can send messages at any time instead of opening a new connection per exchange."
+    },
+    {
+      "q": "Is this the same as a WebSocket transport?",
+      "a": "Yes. The icon represents MCP carried over WebSocket, which people also search for as ws, duplex or open connection, so it fits any screen that names that transport."
+    }
+  ]
+}

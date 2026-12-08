@@ -1,0 +1,24 @@
+{
+  "slug": "gpu-cluster",
+  "sourceHash": "5d0b89f0d77c7791",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "GPU cluster icon for training fleets and nodes",
+  "description": "A GPU cluster icon stands for many accelerators working as one training fleet, and it marks the compute pool a job runs on.",
+  "overview": "A GPU cluster is a group of accelerators that a team treats as one training fleet, so a job can spread across many nodes instead of one machine. In a product it appears wherever people pick, watch or size that compute, from a training job's resource panel to a fleet view that lists nodes and their state.",
+  "useCases": [
+    "The resource picker on a new training job, where a team chooses which GPU cluster to run on",
+    "A fleet view listing each node in the training cluster and its current state",
+    "The compute summary on a job detail page, showing the accelerators assigned to the run"
+  ],
+  "faqs": [
+    {
+      "q": "What does a GPU cluster icon mean?",
+      "a": "It stands for many accelerators working together as one training fleet, the compute pool a training job runs across rather than a single machine."
+    },
+    {
+      "q": "Where does a GPU cluster icon belong in an interface?",
+      "a": "Anywhere people choose or watch training compute: a job's resource picker, a fleet view of nodes, or a summary of the accelerators assigned to a run."
+    }
+  ]
+}

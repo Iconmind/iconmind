@@ -1,0 +1,24 @@
+{
+  "slug": "event-search",
+  "sourceHash": "4466dad73ac59168",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event search icon for log lookups",
+  "description": "Use the event search icon where someone narrows an event stream down to one trigger or log entry, such as a filter bar above a list.",
+  "overview": "When a product records a stream of events, people need a way to jump straight to the one entry they care about. This icon marks the search control that finds a trigger or log line by name, so it belongs wherever filtering happens: a query bar, a results list, or a saved search. It is also searched as find trigger.",
+  "useCases": [
+    "The filter bar above a live event stream, where a name narrows the list",
+    "A search field on the automation log screen for locating one trigger",
+    "The empty state shown when an event query returns no matching entries"
+  ],
+  "faqs": [
+    {
+      "q": "What does the event search icon mean?",
+      "a": "It shows a magnifying glass with a bolt inside, standing for a search across an event stream. Use it to label the control that finds a specific trigger or log entry."
+    },
+    {
+      "q": "Where should the event search icon appear in an interface?",
+      "a": "Place it on the control that runs a query against events, such as a filter bar above a log list or a search field on an automation screen. The same icon can mark a saved search or an empty result."
+    }
+  ]
+}

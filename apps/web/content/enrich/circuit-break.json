@@ -1,0 +1,24 @@
+{
+  "slug": "circuit-break",
+  "sourceHash": "e599ea5163e7d982",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Circuit breaker icon for fail-fast cutoffs",
+  "description": "A circuit breaker icon stands for the cutoff that stops traffic before damage spreads. Place it wherever a trip state is shown.",
+  "overview": "A circuit breaker sits between a caller and a failing dependency, opening the wire so requests stop instead of piling up. Teams watch for the trip state during incidents and reset it once the dependency recovers. Searchers also reach this icon through the term cutoff, since that is what the open state does to traffic.",
+  "useCases": [
+    "The open state badge on a service health dashboard",
+    "A control for tripping a dependency in an admin panel",
+    "The cutoff indicator in an incident timeline"
+  ],
+  "faqs": [
+    {
+      "q": "What does a circuit breaker icon mean in a UI?",
+      "a": "It stands for the open state of a circuit breaker, where calls to a failing dependency are cut off so the system fails fast instead of waiting."
+    },
+    {
+      "q": "When should the circuit breaker icon be shown as open?",
+      "a": "Show the open state once calls are being cut off, and keep it visible while the dependency is failing so people can see why requests are not going through."
+    }
+  ]
+}

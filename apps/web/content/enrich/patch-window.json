@@ -1,0 +1,24 @@
+{
+  "slug": "patch-window",
+  "sourceHash": "9f21f47a235f57eb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Patch window icon for remediation SLAs",
+  "description": "A patch window icon marks the agreed time a team has to fix a known flaw, shown on security and compliance screens.",
+  "overview": "A patch window is the agreed span a team has to close a known flaw before it counts as overdue. Product teams show it wherever remediation work is tracked, so owners can see how much time is left and managers can spot items drifting past their deadline. It also appears in reports that compare fix times against the remediation SLA.",
+  "useCases": [
+    "The deadline column of a vulnerability tracking table, showing time remaining to patch",
+    "A compliance report line that compares fix times against the remediation SLA",
+    "The status badge on a security ticket that has moved past its patch window"
+  ],
+  "faqs": [
+    {
+      "q": "What does a patch window mean in security work?",
+      "a": "It is the time allowed to fix a known flaw. The window starts when the flaw is recorded and sets the point by which remediation should be done."
+    },
+    {
+      "q": "When should the patch window icon appear in a product?",
+      "a": "Use it wherever a fix deadline is shown: vulnerability tables, security tickets, compliance reports and any status that marks an item as overdue."
+    }
+  ]
+}

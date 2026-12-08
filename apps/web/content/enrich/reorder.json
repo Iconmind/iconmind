@@ -1,0 +1,24 @@
+{
+  "slug": "reorder",
+  "sourceHash": "437d7b5e9eb47600",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reorder icon for drag and drop sortable rows",
+  "description": "The reorder icon stands for dragging rows into a new order, and it marks the handle or control that lets someone sort a list by hand.",
+  "overview": "Reorder covers the manual side of list management: letting someone pick up a row and place it where it belongs instead of relying on a fixed sort. It appears wherever order is the user's choice, such as a queue, a playlist or a set of steps. Developers often search for it as drag-sort when they need a handle that signals rows can be moved.",
+  "useCases": [
+    "The drag handle at the start of each row in a sortable task list",
+    "A queue screen where an operator moves jobs up or down",
+    "Playlist editing, where tracks are dragged into a new sequence"
+  ],
+  "faqs": [
+    {
+      "q": "What does the reorder icon mean?",
+      "a": "It shows that rows in a list can be dragged into a different order, or that a control sorts them by hand rather than by a fixed rule."
+    },
+    {
+      "q": "When should I show a reorder icon instead of a sort icon?",
+      "a": "Use it when the user sets the order themselves by dragging rows. A plain sort control applies a rule, while reorder hands the sequence over to the person using the screen."
+    }
+  ]
+}

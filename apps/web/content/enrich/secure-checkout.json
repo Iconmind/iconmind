@@ -1,0 +1,24 @@
+{
+  "slug": "secure-checkout",
+  "sourceHash": "025743a4b6369e0b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Secure checkout icon for safe payment steps",
+  "description": "A secure checkout icon marks the payment step where card details are entered and protected, used on order forms and payment pages.",
+  "overview": "Secure checkout covers the moment a customer enters card details and needs to know those details are protected before confirming an order. In a product it appears on payment forms, order review steps and anywhere a card number is typed. People also search for it as a safe payment mark, so keep its meaning tied to card entry rather than to general account security.",
+  "useCases": [
+    "The card entry step of a checkout flow, next to the field for the card number",
+    "A lock badge on the order review screen before the customer confirms payment",
+    "The saved payment method panel in account settings, beside a stored card"
+  ],
+  "faqs": [
+    {
+      "q": "What does the secure checkout icon mean?",
+      "a": "It stands for a payment card whose details are protected, so it marks the point where card information is entered and kept from going anywhere else."
+    },
+    {
+      "q": "Where should a secure checkout icon appear in a payment form?",
+      "a": "Place it near the card fields or the confirm button on the payment step, so the mark sits with the action it describes rather than in a general header."
+    }
+  ]
+}

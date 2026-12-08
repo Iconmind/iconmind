@@ -1,0 +1,24 @@
+{
+  "slug": "document-clock",
+  "sourceHash": "51151086164124b6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document clock icon for file history",
+  "description": "File history and expiry dates are what the document clock icon stands for, shown beside a file name or in a details panel.",
+  "overview": "A document clock tells someone reading a file list that time matters to that file: when it was last modified, what earlier versions exist, or when access runs out. Product teams use it wherever a date drives a decision, such as sorting a folder by recency or warning that a shared document expires soon. People often search for it as a file history symbol.",
+  "useCases": [
+    "The modified column of a shared documents list, next to each file name",
+    "A version history panel showing when a document last changed",
+    "An expiry warning banner on a contract that lapses at the end of the month"
+  ],
+  "faqs": [
+    {
+      "q": "What does the document clock icon mean?",
+      "a": "It stands for time attached to a file: its history, the date it was modified, or the date it expires. The clock signals that a date matters, not the file type itself."
+    },
+    {
+      "q": "When should I use a document clock instead of a plain file icon?",
+      "a": "Use it where the date is the point of the row or control, such as a modified column, a version list or an expiry notice. A plain file icon suits places where time plays no part."
+    }
+  ]
+}

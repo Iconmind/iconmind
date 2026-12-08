@@ -1,0 +1,24 @@
+{
+  "slug": "chart-understand",
+  "sourceHash": "140e16bc24b83703",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chart understanding icon for chart QA",
+  "description": "Chart understanding icon stands for reading a chart or plot for the data it holds, used in multimodal AI tools and chart QA screens.",
+  "overview": "Chart understanding covers the task of taking an image of a chart or plot and reading the data and meaning out of it, rather than only describing the picture. For a product team building multimodal AI, it labels the step where an uploaded image is turned into values, trends or answers. It shows up in upload flows, analysis panels and question and answer views over charts.",
+  "useCases": [
+    "The image upload step where a user submits a chart for analysis",
+    "A chart QA panel where questions are asked about an uploaded plot",
+    "The results view that returns data read from a chart image"
+  ],
+  "faqs": [
+    {
+      "q": "What does chart understanding mean here?",
+      "a": "It refers to reading a chart or plot image for the data and meaning it contains, which is the task this icon marks in multimodal AI interfaces."
+    },
+    {
+      "q": "Where would I use the chart understanding icon?",
+      "a": "On screens where a chart image is uploaded, analysed or queried, such as an upload step, a chart QA panel or a results view that returns data read from a plot."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "on-call",
+  "sourceHash": "ecac2dcc438c93b8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "On call icon for pager rota and duty shifts",
+  "description": "The on call icon marks whoever is carrying the pager on the rota right now, shown in schedules and escalation panels.",
+  "overview": "On call means one person is named as the current holder of the pager, so alerts and escalations reach them first. Products show it wherever a team needs to confirm who is on duty: shift schedules, escalation rules and the header of an incident view. People often search for it as pager or rota.",
+  "useCases": [
+    "The current holder column of a weekly on call rota table",
+    "The escalation step that names who gets paged next",
+    "An incident header showing the responder on duty right now"
+  ],
+  "faqs": [
+    {
+      "q": "What does the on call icon mean?",
+      "a": "It stands for whoever is carrying the pager on the rota right now, the person alerts and escalations reach first."
+    },
+    {
+      "q": "Where does an on call icon belong in an interface?",
+      "a": "In shift schedules, escalation rules and incident views, anywhere a team checks who is on duty or who gets paged next."
+    }
+  ]
+}

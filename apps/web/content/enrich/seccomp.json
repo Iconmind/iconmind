@@ -1,0 +1,24 @@
+{
+  "slug": "seccomp",
+  "sourceHash": "af913cd99442a338",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Seccomp profile icon for syscall filtering",
+  "description": "The syscall filter that limits what a container may call is what this seccomp profile icon marks in security settings.",
+  "overview": "A seccomp profile decides which system calls a container is allowed to make, so it is a security control rather than a runtime setting. In a product it appears wherever someone reviews or changes container isolation: the profile attached to a workload, the list of allowed calls, and the state when a profile is missing or blocking something. Teams searching for a syscall filter usually want this mark next to the policy itself.",
+  "useCases": [
+    "The security section of a container detail page, next to the attached seccomp profile",
+    "A policy editor row that lists the system calls a profile allows or blocks",
+    "The warning state shown when a workload runs without a seccomp profile"
+  ],
+  "faqs": [
+    {
+      "q": "What does a seccomp profile control?",
+      "a": "It controls which system calls a container is allowed to make. The funnel inside the crate stands for that filtering: calls outside the profile are denied."
+    },
+    {
+      "q": "Where should a seccomp profile icon appear in a container UI?",
+      "a": "Next to the profile attached to a workload, in a policy editor that lists allowed calls, and in any state that flags a container running without a profile."
+    }
+  ]
+}

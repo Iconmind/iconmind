@@ -1,0 +1,24 @@
+{
+  "slug": "distribution-shift",
+  "sourceHash": "7a7be3ffee8168e5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Distribution shift icon for data that moved",
+  "description": "A distribution shift icon marks a curve that has moved from its baseline. It belongs on drift alerts and data quality checks.",
+  "overview": "Distribution shift means the data a model sees in production no longer matches what it learned from, because the world moved and the curve followed. Teams building data pipelines and monitoring screens use this marker to show that a feature's spread has changed since training, a case also searched as covariate shift. It appears beside drift alerts, comparison charts and quality checks so the change is visible before it affects results.",
+  "useCases": [
+    "The drift alert banner on a model monitoring dashboard",
+    "A feature comparison chart showing training data against live data",
+    "The data quality check that flags a changed input distribution"
+  ],
+  "faqs": [
+    {
+      "q": "What does distribution shift mean in data work?",
+      "a": "It means the data has moved from where it was when a model was trained, so the curve is not where it used to be. The icon marks that change in monitoring and quality views."
+    },
+    {
+      "q": "Is covariate shift the same as distribution shift?",
+      "a": "Covariate shift is one form of distribution shift: the input features change while the underlying relationship the model learned stays the same. The icon covers the general case of data that moved."
+    }
+  ]
+}

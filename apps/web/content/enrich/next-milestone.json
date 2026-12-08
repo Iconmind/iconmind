@@ -1,0 +1,24 @@
+{
+  "slug": "next-milestone",
+  "sourceHash": "f000ac3851461ed2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Next milestone icon for training checkpoints",
+  "description": "The next milestone icon marks the checkpoint a training run is heading toward, shown on progress panels and run summaries.",
+  "overview": "A milestone is a checkpoint a training run is meant to reach, and the next one is what the team is currently working toward. In a product this shows up wherever a run's progress is tracked, from a run detail panel to a list of planned checkpoints, so people can see what comes after the current step. It is also searched as next checkpoint.",
+  "useCases": [
+    "The progress header of a training run detail page, naming the checkpoint still to come",
+    "A planned checkpoints list, marking the entry the run has not reached yet",
+    "The run summary card that points to the next checkpoint after the current step"
+  ],
+  "faqs": [
+    {
+      "q": "What does the next milestone icon mean in a training run?",
+      "a": "It stands for the checkpoint a training run is heading toward, as opposed to the step it has already reached. Teams use it to label what comes next in a run's progress."
+    },
+    {
+      "q": "When should I use the next milestone icon instead of a general arrow?",
+      "a": "Use it where the thing ahead is a named checkpoint in a training run, such as a planned milestone in a progress list. A plain arrow suits movement without a defined target."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "cluster",
+  "sourceHash": "8dd7e2de8db275ba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cluster icon for nodes and orchestration",
+  "description": "A cluster icon stands for many machines or nodes working as one system, and it marks the orchestration views where a fleet is managed.",
+  "overview": "A cluster is a set of machines or nodes that behave as one system under a single control plane. For anyone building a product, the concept matters wherever a fleet has to be viewed or managed as a whole rather than host by host. It shows up in orchestration dashboards, node lists and status summaries, and people often search for it as a kubernetes icon.",
+  "useCases": [
+    "The node list on an orchestration dashboard, where each machine in the cluster is shown",
+    "A status summary tile reporting how many nodes in the fleet are healthy",
+    "The control plane section of a settings screen for managing a group of replicas"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cluster icon represent?",
+      "a": "It represents a cluster: many machines or nodes behaving as one system, a fleet under one control plane. It is used wherever a group of nodes is shown or managed together."
+    },
+    {
+      "q": "When should I use the cluster icon instead of a single server icon?",
+      "a": "Use it when the thing on screen is a group of nodes run as one system, such as a fleet or a set of replicas, rather than one machine."
+    }
+  ]
+}

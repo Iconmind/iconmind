@@ -1,0 +1,24 @@
+{
+  "slug": "relevance-score",
+  "sourceHash": "d816ca1beef1e4d0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Relevance score icon for search result ranking",
+  "description": "Search results often carry a relevance score icon, marking the value that ranks each hit against the query.",
+  "overview": "A relevance score tells you how close a returned result is to what was actually asked, and it is the value that decides the order of a result list. In a product it appears in search results, retrieval debugging views and ranking tables, where teams compare hits and check why one came above another. People also search for it as a match score, since the number is a ranking signal for each item.",
+  "useCases": [
+    "The results list of a search page, with the score shown beside each hit",
+    "A retrieval debugging view that compares the match score of returned chunks",
+    "The ranking table in an admin panel, sorted by relevance score"
+  ],
+  "faqs": [
+    {
+      "q": "What does a relevance score mean?",
+      "a": "It expresses how close a result is to what was actually asked, so a higher value means the item matches the query more closely and usually ranks above the others."
+    },
+    {
+      "q": "Where should a relevance score icon appear in a search interface?",
+      "a": "Beside each result in a list or ranking table, and in retrieval debugging views where teams compare hits and check the order they were returned in."
+    }
+  ]
+}

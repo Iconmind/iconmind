@@ -1,0 +1,24 @@
+{
+  "slug": "correlation-id",
+  "sourceHash": "d04fb8b136ea7581",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Correlation ID icon for request tracing",
+  "description": "A Correlation ID icon marks the shared id that proves two records belong to one request, used in log search and trace views.",
+  "overview": "A correlation ID is the value a service attaches to a request so every log line, span and downstream call can be found again later. Teams building observability tooling use it to join records that were written by different services at different times. It appears in log search filters, trace detail panels and request headers such as x-request-id.",
+  "useCases": [
+    "The log search filter that pulls every line carrying one request id",
+    "A trace detail panel linking a span to the log entries from the same request",
+    "The header field in an API debug view that shows the incoming x-request-id"
+  ],
+  "faqs": [
+    {
+      "q": "What does a correlation ID icon mean?",
+      "a": "It marks the single identifier shared by two or more records that belong to the same request, so a developer can find every log line and span from that one call."
+    },
+    {
+      "q": "Where does a correlation ID show up in a product?",
+      "a": "Usually in log search filters, trace detail panels and request header views, where the id is displayed so records from different services can be matched."
+    }
+  ]
+}

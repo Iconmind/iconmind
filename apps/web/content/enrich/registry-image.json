@@ -1,0 +1,24 @@
+{
+  "slug": "registry-image",
+  "sourceHash": "4049aa50ff8fd371",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image registry icon for pushed images",
+  "description": "The Image registry icon marks the shelf where built container images are stored, used in build pipelines and deployment screens.",
+  "overview": "An image registry is the store that holds built container images after a pipeline pushes them, tagged and ready to pull. In a product it appears wherever a team checks what was pushed, compares tags or points a deployment at a stored image. People often reach for it when they search for a container registry or ghcr entry in a build log.",
+  "useCases": [
+    "The image list on a container registry dashboard, showing tags and push times",
+    "A deploy form field for choosing which stored image tag to run",
+    "The build log step that confirms an image was pushed to the registry"
+  ],
+  "faqs": [
+    {
+      "q": "What does an image registry icon represent?",
+      "a": "It represents the shelf where built container images are stored, so it fits screens that list pushed images, their tags and where a deployment pulls from."
+    },
+    {
+      "q": "Where should the image registry icon go in a pipeline view?",
+      "a": "Place it on the step that pushes a built image to the registry, or beside the image picker in a deploy screen, so the stored image is easy to find."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "score-card",
+  "sourceHash": "8a77d6d2ae80c9f9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Score card icon for KPI tiles",
+  "description": "Dashboards use the score card icon to mark a tile holding one headline number and how it moved since the last period.",
+  "overview": "A score card puts one number in front of the reader and shows which way it moved, so a team can read a result without opening a full chart. In a product it appears as a tile on dashboards and experiment result pages, often repeated in a row across the top. People also search for it as a metric card or big number tile.",
+  "useCases": [
+    "The row of KPI tiles at the top of an analytics dashboard",
+    "A single experiment result panel showing lift against the control",
+    "The summary strip above a revenue report, one tile per metric"
+  ],
+  "faqs": [
+    {
+      "q": "What does a score card icon represent?",
+      "a": "It represents a score card: one headline number shown large, with an indication of how that number moved over the period being reported."
+    },
+    {
+      "q": "When should I use a score card instead of a chart?",
+      "a": "Use it when a single number and its change carry the message, such as a KPI tile or an experiment result. A chart suits a trend over many points."
+    }
+  ]
+}

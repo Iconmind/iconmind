@@ -1,0 +1,24 @@
+{
+  "slug": "policy-scope",
+  "sourceHash": "d92dc690b994d829",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Policy scope icon for scoped policy boundaries",
+  "description": "Policy scope icon: it stands for the bounds a rule applies to, and appears where a scoped policy is set or reviewed.",
+  "overview": "A policy scope defines the bounds a rule applies to, so a team can tell which users, resources or requests a policy covers and which it does not. In a product it appears wherever that boundary is set or checked, such as a scoped policy editor or an access review. Showing it next to those controls helps people see that a rule is limited rather than global.",
+  "useCases": [
+    "The boundary field in a scoped policy editor",
+    "An access review screen listing which resources a rule covers",
+    "A settings row that limits a policy to one team or environment"
+  ],
+  "faqs": [
+    {
+      "q": "What does a policy scope mean?",
+      "a": "It is the boundary a policy applies to: the users, resources or requests the rule covers. Anything outside that boundary is not governed by the policy."
+    },
+    {
+      "q": "When should the policy scope icon appear in an interface?",
+      "a": "Use it wherever the bounds of a rule are set or checked, such as a scoped policy editor, a boundary field or an access review that lists what a policy covers."
+    }
+  ]
+}

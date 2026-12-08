@@ -1,0 +1,24 @@
+{
+  "slug": "logout-all",
+  "sourceHash": "e4b54273f57b4d9f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Log out everywhere icon for all devices",
+  "description": "Use the Log out everywhere icon on the action that ends every active session at once, shown in account security settings.",
+  "overview": "Account security screens use this concept when someone needs to close every open session at once, for example after losing a device or noticing unusual sign-in activity. It marks the control that ends all sessions rather than just the current one, so the action is distinct from a standard sign out.",
+  "useCases": [
+    "The sign out all sessions button in account security settings",
+    "A confirmation dialog after a lost device is reported",
+    "The global logout action in a device management list"
+  ],
+  "faqs": [
+    {
+      "q": "How is log out everywhere different from a normal sign out?",
+      "a": "A normal sign out ends only the session you are using. Log out everywhere ends every active session at once, including sessions on other devices and browsers."
+    },
+    {
+      "q": "Where should the log out everywhere control appear?",
+      "a": "Place it in account security settings, usually near the list of signed-in devices, and confirm the action before it runs since it ends every session."
+    }
+  ]
+}

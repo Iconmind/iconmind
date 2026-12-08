@@ -1,0 +1,24 @@
+{
+  "slug": "layer-cache-hit",
+  "sourceHash": "602428ef5cb2bce9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Layer cache hit icon for reused build layers",
+  "description": "Build logs use the layer cache hit icon to show a step reused a stored result instead of rebuilding it.",
+  "overview": "When a container build finds a layer it has already produced, it skips the work and reuses the stored result. A layer cache hit icon marks that outcome in build output, so a team can see which steps were cached and which ran again. It shows up in build logs, pipeline summaries and image build reports.",
+  "useCases": [
+    "The step list in a container build log, next to a layer marked as cached",
+    "A pipeline run summary counting cached layers against rebuilt ones",
+    "The build details panel for an image, showing which layers came from cache"
+  ],
+  "faqs": [
+    {
+      "q": "What does a layer cache hit mean in a build?",
+      "a": "It means the build found a layer it had already produced and reused that stored result as is, so the step did not run again."
+    },
+    {
+      "q": "Where should the layer cache hit icon appear?",
+      "a": "Place it beside build steps and in pipeline summaries, wherever a reader needs to tell a reused layer from one that was rebuilt."
+    }
+  ]
+}

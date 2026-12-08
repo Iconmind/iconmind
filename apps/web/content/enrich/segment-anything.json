@@ -1,0 +1,24 @@
+{
+  "slug": "segment-anything",
+  "sourceHash": "43a06246c6ffecd1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Segment anything icon for image masks",
+  "description": "Click to segment tools use the Segment anything icon to show where a point on a photo becomes a mask around the object.",
+  "overview": "Segment anything covers the step where a user clicks a point on a photo and gets back the mask around the object at that point. For a product team it labels the control that starts that selection, so the click and the returned mask read as one action. It appears in image editors, annotation tools and multimodal demos where a prompt produces a region.",
+  "useCases": [
+    "The point prompt control in a photo annotation tool, where a click returns the object mask",
+    "An image editor toolbar button that starts a click to segment selection",
+    "The promptable segmentation step in a multimodal model demo, before the mask is shown"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Segment anything icon mean?",
+      "a": "It stands for promptable segmentation: a point placed inside a photo returns the mask around the object at that point, so one click produces a selection."
+    },
+    {
+      "q": "Where does a click to segment control belong in an interface?",
+      "a": "Next to the image it acts on, in an editor or annotation canvas, so the point the user places and the mask that comes back are seen as one action."
+    }
+  ]
+}

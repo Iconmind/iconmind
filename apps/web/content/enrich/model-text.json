@@ -1,0 +1,24 @@
+{
+  "slug": "model-text",
+  "sourceHash": "b1ecc9deffe9d925",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model text icon for generated output",
+  "description": "Model text icon: generated output from a model, shown beside the model core in chat and generation screens.",
+  "overview": "Model text covers the output side of an AI feature: the words a model returns after a prompt. Teams building chat, writing assistants or generation tools use it to label where generated content appears, so people can tell model output apart from their own input. It also appears in logs and review screens where someone checks what a model produced.",
+  "useCases": [
+    "The response area of a chat panel, marking each reply as generated text",
+    "An output panel in a writing assistant where the model's draft appears",
+    "A run history screen listing the generated text from earlier prompts"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Model text icon mean?",
+      "a": "It represents text a model produces. The drawing pairs a model core with lines of text, so the icon marks generated output rather than the prompt or the model itself."
+    },
+    {
+      "q": "Where should generated text be labelled with this icon?",
+      "a": "Anywhere an interface shows model output: chat replies, drafts in a writing tool, or entries in a run history. The label helps people tell generated text apart from what they typed."
+    }
+  ]
+}

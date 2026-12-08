@@ -1,0 +1,24 @@
+{
+  "slug": "folder-root",
+  "sourceHash": "f2d5e3259e1835bd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder root icon for the root directory",
+  "description": "On a file tree screen, the Folder root icon stands for the top-level directory that holds the rest of the project.",
+  "overview": "A root directory is the top of a file tree: every other path in the project resolves from it. In a product, the folder root icon labels that starting point so people can tell the base of the tree from the folders nested under it. It appears wherever a file tree, path bar or project selector needs to name the top-level folder.",
+  "useCases": [
+    "The root directory entry at the top of a project file tree",
+    "A breadcrumb path bar showing the top-level folder before nested paths",
+    "The project root label in a file picker when choosing a working directory"
+  ],
+  "faqs": [
+    {
+      "q": "What does the slash on the folder root icon mean?",
+      "a": "The slash stands for the root path itself, the base directory that the rest of the file tree hangs from. It marks the folder as the top of the tree rather than a subfolder."
+    },
+    {
+      "q": "When should I use the folder root icon instead of a plain folder icon?",
+      "a": "Use it when the item is the top-level folder of a project or file tree, such as in a path bar or tree header. A plain folder icon suits any nested directory."
+    }
+  ]
+}

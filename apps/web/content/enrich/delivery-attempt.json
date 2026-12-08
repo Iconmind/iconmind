@@ -1,0 +1,24 @@
+{
+  "slug": "delivery-attempt",
+  "sourceHash": "79af5a049668e242",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delivery attempt icon for failed drop-offs",
+  "description": "Mark a failed drop-off with the delivery attempt icon, shown in tracking timelines and redelivery prompts.",
+  "overview": "A delivery attempt records that the courier arrived and could not hand the parcel over. For a product team, that status needs its own marker so customers can tell a failed drop-off apart from a parcel still on its way, and so support staff can see what happened at a glance. It shows up in tracking timelines, missed delivery notices and redelivery forms.",
+  "useCases": [
+    "The status row in order tracking that reports a failed drop-off",
+    "A missed delivery notice card with a redelivery button",
+    "The attempt history list on a courier's parcel detail screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a delivery attempt mean?",
+      "a": "It means the courier reached the address and nobody was there to take the parcel, so the drop-off did not complete and a new attempt or collection is usually needed."
+    },
+    {
+      "q": "When should the delivery attempt icon appear instead of a delivered icon?",
+      "a": "Use it when a drop-off was tried and failed. Once the parcel is handed over, the delivered state replaces it in the tracking timeline."
+    }
+  ]
+}

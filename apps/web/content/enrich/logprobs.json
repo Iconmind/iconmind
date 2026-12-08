@@ -1,0 +1,24 @@
+{
+  "slug": "logprobs",
+  "sourceHash": "ac75343bc9b82cd1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Logprobs icon for per-token confidence",
+  "description": "The Logprobs icon marks the per-token confidence data a model returns, shown beside generated text in an inference or debugging view.",
+  "overview": "Logprobs give the log probability the model assigned to each token it produced, so a team can see where a response was confident and where it was guessing. In a product this data usually sits behind a toggle or a detail panel next to generated output, and it is read during evaluation, prompt tuning and debugging of sampling settings. Developers often search for token probability when they want to expose that number in their own interface.",
+  "useCases": [
+    "A detail panel under a generated response that lists each token with its log probability",
+    "The evaluation screen where reviewers compare confidence across two model outputs",
+    "A sampling settings form where temperature and top-p are tuned against token probability"
+  ],
+  "faqs": [
+    {
+      "q": "What do logprobs tell me about a model's output?",
+      "a": "They give the log probability the model assigned to each token it generated, which shows how sure it was at each step of the response."
+    },
+    {
+      "q": "When should a product show logprobs to its users?",
+      "a": "Show them in evaluation, prompt tuning or debugging views, where someone needs to check confidence per token or compare how sampling settings changed the output."
+    }
+  ]
+}

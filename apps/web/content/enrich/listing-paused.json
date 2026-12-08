@@ -1,0 +1,24 @@
+{
+  "slug": "listing-paused",
+  "sourceHash": "b3c1eead18d2bc74",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Listing paused icon for hidden products",
+  "description": "The listing paused icon marks a product that has been taken down for a while, shown in merchant dashboards and storefront admin lists.",
+  "overview": "For a merchant tool, a paused listing is a product the seller has taken down for a while without deleting it. The state needs to read clearly in catalog tables, product detail pages and bulk edit flows, so staff can tell a hidden item from a live or archived one. Sellers often search for this as hide listing when they want to take an item off the storefront temporarily.",
+  "useCases": [
+    "The status column of a merchant catalog table, next to live and archived products",
+    "A product detail header showing that the item is currently hidden from the storefront",
+    "The bulk action menu where a seller pauses several listings at once"
+  ],
+  "faqs": [
+    {
+      "q": "What does a paused listing mean for a merchant?",
+      "a": "It is a listing that has been taken down for a while. The product stays in the catalog but is not shown to shoppers until the seller makes it active again."
+    },
+    {
+      "q": "How is a paused listing different from a deleted one?",
+      "a": "A paused listing is only hidden for a while and can be brought back. Deleting removes the listing from the catalog, so the two states need separate labels in a merchant interface."
+    }
+  ]
+}

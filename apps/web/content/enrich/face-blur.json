@@ -1,0 +1,24 @@
+{
+  "slug": "face-blur",
+  "sourceHash": "0d273b56157984df",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Face blur icon for hiding identities in photos",
+  "description": "Face blur icon stands for hiding a person's identity in a photo before it is shared, and appears in editors and upload screens.",
+  "overview": "Face blur covers the moment a photo is prepared for sharing and someone decides a face should not be visible. In a product it appears wherever images are edited or uploaded, as a control that marks a face as hidden. Teams building image tools use it to signal privacy work on a picture, and it is also searched as face redaction.",
+  "useCases": [
+    "The privacy options panel of a photo editor, next to the control that hides a face",
+    "The review step before an image is uploaded to a shared gallery",
+    "A media library toolbar where a selected photo can have its face hidden"
+  ],
+  "faqs": [
+    {
+      "q": "What does the face blur icon mean?",
+      "a": "It shows a photo frame with a head over a blur, meaning a face is hidden before the picture is shared. It marks the action of concealing an identity in an image."
+    },
+    {
+      "q": "Where should a face blur control sit in an interface?",
+      "a": "Place it where images are edited or uploaded, such as a privacy panel or the step before a photo is shared, so the option to hide a face is easy to find."
+    }
+  ]
+}

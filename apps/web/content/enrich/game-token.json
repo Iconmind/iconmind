@@ -1,0 +1,24 @@
+{
+  "slug": "game-token",
+  "sourceHash": "1c1d8ff8a076d576",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Counter icon for game tokens and player pieces",
+  "description": "A counter icon marks the token a player moves round a board, used in game lobbies, turn trackers and score panels.",
+  "overview": "In a game interface, a counter is the token a player moves round the board, so the icon marks anything tied to that piece: whose turn it is, where it sits and which one is selected. It shows up in lobbies, turn trackers and score panels where players keep track of their own piece. People also search for it as a game token.",
+  "useCases": [
+    "The player selection step in a board game lobby, where each person picks a counter",
+    "A turn tracker bar showing which player's counter moves next",
+    "The score panel row that lists each player beside their counter"
+  ],
+  "faqs": [
+    {
+      "q": "What does the counter icon represent in a game?",
+      "a": "It stands for the piece a player moves round the board, the token that identifies each player during a game."
+    },
+    {
+      "q": "Where should a counter icon appear in a game interface?",
+      "a": "In places tied to the player's piece: the lobby where counters are chosen, the turn tracker and the score panel."
+    }
+  ]
+}

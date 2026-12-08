@@ -1,0 +1,24 @@
+{
+  "slug": "tornado-warning",
+  "sourceHash": "ed06ecf8524bf36b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tornado warning icon for storm alerts",
+  "description": "A tornado warning icon marks the alert state when a funnel has been sighted, used on weather apps and emergency banners.",
+  "overview": "A tornado warning means a funnel has been sighted or indicated by radar, so the interface has to carry urgency without ambiguity. The triangle with the funnel in it gives weather apps, alert feeds and emergency systems a single mark for that state. Developers often search for it as a tornado alert when wiring up notification badges and status rows.",
+  "useCases": [
+    "The active alert banner at the top of a weather app during a confirmed funnel sighting",
+    "A push notification row that tells residents to take cover",
+    "The storm status field on an emergency management dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a tornado warning icon mean?",
+      "a": "It marks the warning state for a tornado: a funnel has been sighted or detected, and the message is to take cover. The triangle with the funnel inside carries that meaning."
+    },
+    {
+      "q": "When should I show the tornado warning icon instead of a watch?",
+      "a": "Show it for a warning, when a funnel has been sighted and people should take cover. A watch is an earlier, less urgent state and calls for a different mark."
+    }
+  ]
+}

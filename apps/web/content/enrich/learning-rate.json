@@ -1,0 +1,24 @@
+{
+  "slug": "learning-rate",
+  "sourceHash": "bfd8d0f53e0717a2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Learning rate icon for step size and decay",
+  "description": "Set how large a step the optimiser takes: the learning rate icon labels the schedule and decay controls on a training run screen.",
+  "overview": "The learning rate sets how large a step the optimiser takes on each update, and it often decays on a schedule as training runs. For anyone building a training tool, it is the value users tune first and watch most closely, so it needs a clear label wherever it is set or plotted. You will find it in run configuration forms, schedule editors and charts that track the value over time.",
+  "useCases": [
+    "The learning rate field in a training run configuration form",
+    "A schedule editor that sets decay and warmup for a fine-tuning job",
+    "The metric chart that plots step size across training steps"
+  ],
+  "faqs": [
+    {
+      "q": "What does the learning rate control in training?",
+      "a": "It sets how large a step the optimiser takes on each update. A schedule can decay the value over the course of a run, and warmup raises it gradually at the start."
+    },
+    {
+      "q": "When should I use a decay schedule for the learning rate?",
+      "a": "When you want the step size to shrink over training rather than stay fixed. The icon marks the schedule and decay controls, so users can see where the value changes across the run."
+    }
+  ]
+}

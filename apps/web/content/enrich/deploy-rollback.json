@@ -1,0 +1,24 @@
+{
+  "slug": "deploy-rollback",
+  "sourceHash": "60b3b16a173d39b7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Deploy rollback icon for undo deploy",
+  "description": "The Deploy rollback icon marks the action that undoes the last release and restores the previous version on a deployment screen.",
+  "overview": "A deploy rollback returns a service to the release that ran before the current one, which is the fastest way out when a new version misbehaves. Teams building release tooling put this action on deployment history rows, on the confirmation step before a revert runs, and beside incident controls so an on-call engineer can recover without hunting through menus.",
+  "useCases": [
+    "The action button on a deployment history row that reverts the service to the release before the current one",
+    "The confirmation step in a release dashboard before an undo deploy is carried out",
+    "An incident response panel where an on-call engineer recovers a failing service by rolling back"
+  ],
+  "faqs": [
+    {
+      "q": "What does a deploy rollback do?",
+      "a": "It undoes the last release and takes the service back to the previous version, so the code that ran before the current deploy is live again."
+    },
+    {
+      "q": "When should a rollback action appear in a release interface?",
+      "a": "Where a deploy has just finished or is failing, such as a deployment history row or an incident panel, so the previous version can be restored quickly."
+    }
+  ]
+}

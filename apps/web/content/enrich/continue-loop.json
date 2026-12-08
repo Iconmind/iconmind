@@ -1,0 +1,24 @@
+{
+  "slug": "continue-loop",
+  "sourceHash": "edcf68713f2ed5c2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Continue icon for loop skip and next step",
+  "description": "The Continue icon marks the point in a loop where the rest of the current turn is skipped and the next one begins.",
+  "overview": "In automation and condition logic, continue means the current turn of a loop stops early and the next turn starts. Builders use it to skip records that fail a check without breaking out of the loop entirely. It appears in flow editors and node palettes next to break and return, and in diagrams that trace how a loop handles each item.",
+  "useCases": [
+    "The node palette of a visual workflow editor, beside break and return",
+    "A condition branch on a loop diagram that skips records failing a check",
+    "The step list of an automation showing where a turn ends early"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Continue icon mean in a loop?",
+      "a": "It stands for skipping the rest of the current turn of the loop and taking the next one, so the loop keeps running instead of stopping."
+    },
+    {
+      "q": "How is continue different from break in a flow diagram?",
+      "a": "Continue skips the rest of this turn and moves to the next iteration. Break ends the loop altogether, so the two need separate symbols."
+    }
+  ]
+}

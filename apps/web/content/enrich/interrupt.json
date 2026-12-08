@@ -1,0 +1,24 @@
+{
+  "slug": "interrupt",
+  "sourceHash": "dc617721fa6dd458",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Interrupt icon for stopping an agent mid-task",
+  "description": "Interrupt icon stands for cutting in and stopping an agent mid-task. Use it on the button that halts a running response or generation.",
+  "overview": "Interrupt covers the moment a person cuts in and stops an agent while it is still working. In a product it marks the control that halts a running response or generation, so the user can take back the turn without waiting for the agent to finish. It belongs wherever a run is live and the user may want to break in.",
+  "useCases": [
+    "The stop button on a chat toolbar while an agent is streaming a reply",
+    "A run panel control that cancels generation partway through",
+    "The barge-in action shown when a voice agent is still speaking"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Interrupt icon mean?",
+      "a": "It stands for cutting in right now: stopping an agent that is still working, rather than waiting for it to finish on its own."
+    },
+    {
+      "q": "When should an interface show the Interrupt icon?",
+      "a": "Show it while a run is live, on the control that halts the agent's current response or generation so the user can take back the turn."
+    }
+  ]
+}

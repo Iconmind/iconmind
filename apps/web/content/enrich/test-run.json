@@ -1,0 +1,24 @@
+{
+  "slug": "test-run",
+  "sourceHash": "ebb727c39d634d2c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test run icon for tests in progress",
+  "description": "A test run icon marks the moment a suite is going and results are still coming in, shown on a test runner panel or a progress bar.",
+  "overview": "A test run is the state where a suite is going and results are still coming in, so the icon gives that moment a clear marker in a product. It shows up on test runner panels, progress bars and watch mode views where a developer waits for the suite to finish. People also search for it as running tests, which is the same state seen from the terminal or a dashboard.",
+  "useCases": [
+    "The status area of a test runner panel while the suite is going",
+    "A progress bar on a continuous integration results page during a run",
+    "The watch tests view that updates as each result comes in"
+  ],
+  "faqs": [
+    {
+      "q": "What does the test run icon mean?",
+      "a": "It marks a suite that is going, with tests in progress and results still coming in. Use it wherever a developer needs to see that a run has started but has not finished."
+    },
+    {
+      "q": "When should I show a test run icon instead of a finished state?",
+      "a": "Show it while tests are in progress and results are still arriving. Once the suite completes, the icon should give way to a finished result, so the two states stay distinct."
+    }
+  ]
+}

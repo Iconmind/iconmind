@@ -1,0 +1,24 @@
+{
+  "slug": "loading",
+  "sourceHash": "e7d5b337b32a3725",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Loading icon for spinner and wait states",
+  "description": "The loading icon stands for work in progress: a spinner that tells people the app is busy and a result is coming.",
+  "overview": "Loading covers the gap between a request and its result. When someone submits a form, opens a list or waits on a slow call, the spinner tells them the app is still working and the result is on its way, so they do not tap again or leave. It appears in buttons, panels and full page states wherever the interface has to show it is busy.",
+  "useCases": [
+    "The submit button of a sign in form while the request is in flight",
+    "A list or table panel that is fetching its first page of results",
+    "A full page state shown while a route loads its data"
+  ],
+  "faqs": [
+    {
+      "q": "What does a loading icon mean in an interface?",
+      "a": "It shows that the app is working on a request and the result is on its way. People also search for it as a spinner, loader or busy indicator."
+    },
+    {
+      "q": "When should I show a loading icon instead of nothing?",
+      "a": "Show it whenever a request is in flight and the screen would otherwise look unchanged, such as after a submit or while a panel fetches data, so people know the app is busy and a result is coming."
+    }
+  ]
+}

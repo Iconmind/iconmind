@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-resource-add",
+  "sourceHash": "784efc0acd244882",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP resource add icon for exposing a resource",
+  "description": "On a resource list, the MCP resource add icon stands for registering a new URI so a model can read it.",
+  "overview": "For teams building an MCP server, adding a resource means exposing another item, such as a file or record, so a model can read it. The action shows up wherever a server's resources are listed or configured, usually as the control that opens a form for a new URI. People also search for it as register or publish when they describe the same step.",
+  "useCases": [
+    "The add control at the top of an MCP server's resource list",
+    "A setup screen where a new resource URI is registered for a model to read",
+    "The empty state of a resource list, offering the first resource to expose"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP resource add icon mean?",
+      "a": "It marks the action that exposes another resource so a model can read it. The tags new, expose and register describe the same step: adding a resource entry to a server."
+    },
+    {
+      "q": "Where should the MCP resource add icon appear?",
+      "a": "Place it on the control that adds a resource to a server's list, and in empty states where no resource has been exposed yet. It labels the action, not the resource itself."
+    }
+  ]
+}

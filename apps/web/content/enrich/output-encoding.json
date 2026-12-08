@@ -1,0 +1,24 @@
+{
+  "slug": "output-encoding",
+  "sourceHash": "d033bc8a40a2e651",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Output encoding icon for escaping page output",
+  "description": "Output encoding icon, for screens that escape text before it reaches the page. It marks the step that stops markup being read as code.",
+  "overview": "Output encoding turns user-supplied text into something the page can display without treating it as markup. In a product it shows up wherever content is rendered back to a viewer: comments, profile fields, search results and admin tables. Teams also file it under html escaping or contextual encoding when they document the defence.",
+  "useCases": [
+    "The escaping setting on a template rendering options panel",
+    "A security checklist row for output encoding in a code review",
+    "The preview pane that shows escaped HTML before a comment is posted"
+  ],
+  "faqs": [
+    {
+      "q": "What does output encoding mean in a security context?",
+      "a": "It means converting text so that characters with special meaning in HTML, such as angle brackets, are shown as text rather than read as markup. The icon stands for that defence step."
+    },
+    {
+      "q": "When should I use the output encoding icon instead of an input one?",
+      "a": "Use it where content is escaped on the way out to the page, such as a preview or render step. Input handling is a separate concern, so keep the two markers apart in your interface."
+    }
+  ]
+}

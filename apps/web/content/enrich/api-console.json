@@ -1,0 +1,24 @@
+{
+  "slug": "api-console",
+  "sourceHash": "657d397a16c9bf8d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "API console icon for testing requests by hand",
+  "description": "The API console icon marks the prompt where a request is typed by hand and sent from a developer tool.",
+  "overview": "An API console is the part of a developer tool where a request is typed by hand and sent, then the response is read in place. Teams use it to check an endpoint before wiring it into code, and to repeat a call while adjusting parameters. The icon marks that panel in a product, so it needs to read as a prompt rather than as documentation or settings.",
+  "useCases": [
+    "The request panel of an API testing tool, next to the send button",
+    "A REST console tab in a developer dashboard for a single endpoint",
+    "The empty state of a query console before the first call is typed"
+  ],
+  "faqs": [
+    {
+      "q": "What does an API console icon represent?",
+      "a": "It represents a prompt with a cursor line, the place where a request is typed by hand and sent. It is used to mark the console panel in a developer tool."
+    },
+    {
+      "q": "When should I use the API console icon instead of a terminal icon?",
+      "a": "Use it where the screen is a console for typing and sending requests, such as a REST console or query console. A terminal icon suggests a general command line rather than one request and its response."
+    }
+  ]
+}

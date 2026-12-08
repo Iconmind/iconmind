@@ -1,0 +1,24 @@
+{
+  "slug": "cloud",
+  "sourceHash": "05f1b5b62b5beaa7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cloud icon for hosted and remote servers",
+  "description": "Hosted infrastructure on remote servers is what the cloud icon stands for, and it labels a deployment region or provider.",
+  "overview": "For a product team, the cloud means the hosted infrastructure a service runs on rather than machines you own. It shows up in deployment settings, status pages and billing screens, where people need to see which provider, region or environment is in use. Searches for hosted or remote infrastructure usually land here.",
+  "useCases": [
+    "The provider and region fields in a deployment settings panel",
+    "A status page row showing which hosted environment is affected",
+    "The environment switcher in a staging or production dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cloud icon mean in an interface?",
+      "a": "It stands for hosted infrastructure on remote servers, so it is used to label a provider, region or environment rather than local hardware."
+    },
+    {
+      "q": "When should I use the cloud icon instead of a server icon?",
+      "a": "Use it when the point is that the infrastructure is hosted and remote, such as a provider or region label, rather than a specific machine you manage."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "keep-left",
+  "sourceHash": "ec21692f06372b51",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Keep left icon for fork left guidance",
+  "description": "A keep left icon marks the fork where the left branch is the route to follow, as shown in turn-by-turn directions.",
+  "overview": "Keep left covers the moment a route splits and the driver has to stay on the left branch rather than the right. In a navigation product it appears wherever directions are given step by step, so the instruction matches the road ahead. The same symbol suits route previews and trip summaries that list each turn.",
+  "useCases": [
+    "The turn-by-turn instruction card shown as a driver approaches a fork",
+    "A route preview list where each step names the branch to take",
+    "The lane guidance panel on a navigation app before a split in the road"
+  ],
+  "faqs": [
+    {
+      "q": "What does the keep left icon mean in a navigation app?",
+      "a": "It marks a fork in the road where the left branch is the route to follow, so the driver bears left instead of taking the right road."
+    },
+    {
+      "q": "When should I use the keep left icon instead of a plain left turn arrow?",
+      "a": "Use it where the road splits and the choice is between two branches, not at a corner where the road simply turns left."
+    }
+  ]
+}

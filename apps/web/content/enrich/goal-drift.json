@@ -1,0 +1,24 @@
+{
+  "slug": "goal-drift",
+  "sourceHash": "c8f4a1d729878d03",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Goal drift icon for off target agent runs",
+  "description": "Goal drift icon marks an agent that keeps moving but has left the target behind, shown in run status and planning screens.",
+  "overview": "Goal drift describes an agent that is still working but has stopped aiming at its original objective, so the output no longer matches the task. Product teams surface it in run status, planning views and review queues so someone can spot the miss and correct the plan.",
+  "useCases": [
+    "A warning badge on an agent run card when the objective has drifted",
+    "The status column of a planning dashboard listing runs that are off target",
+    "A review queue entry for a task the agent finished without reaching its aim"
+  ],
+  "faqs": [
+    {
+      "q": "What does goal drift mean for an agent?",
+      "a": "It means the agent is still moving and producing output, but it is no longer at the target. The run has wandered from its objective, so the result needs a check."
+    },
+    {
+      "q": "When should a goal drift icon appear in a UI?",
+      "a": "Show it on run status, planning views or review queues once a run stops matching its objective. It signals a miss to review, not a finished task."
+    }
+  ]
+}

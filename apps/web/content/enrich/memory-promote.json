@@ -1,0 +1,24 @@
+{
+  "slug": "memory-promote",
+  "sourceHash": "38ba98be083dd1e5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Promote memory icon for keeping context longer",
+  "description": "Promote memory icon marks the action that moves a stored item into a tier kept longer, as seen in context and agent settings.",
+  "overview": "Promote memory covers the step where a stored item leaves a short-lived tier and moves into one that is kept longer. In a product built on context or agents, it marks the control that decides which memories survive a session and which are dropped. You will find it next to a single memory entry or above a list, wherever promotion is offered.",
+  "useCases": [
+    "The action button on a single memory entry in an agent context panel",
+    "A bulk control above a list of short-term memories selected for promotion",
+    "The confirmation step shown after a memory is moved to a longer-kept tier"
+  ],
+  "faqs": [
+    {
+      "q": "What does the promote memory icon mean?",
+      "a": "It stands for moving a stored memory from a short-term tier into one that is kept longer, shown as a chevron lifting a bar over a tray."
+    },
+    {
+      "q": "Where does a promote memory control appear in an interface?",
+      "a": "Usually on a memory entry or a list of entries in a context or agent panel, where someone chooses which items to keep beyond the current session."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "input-sanitize",
+  "sourceHash": "bdd25b658f66dc89",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sanitise input icon for cleaning inbound data",
+  "description": "Sanitise input icon: it stands for scrubbing what arrives before the model sees it, and shows up where inbound data is filtered.",
+  "overview": "Sanitise input covers the check that runs on data before a model reads it, removing anything that should not get through. In a product it marks the boundary between what a user or system sends and what the model receives, so people can see where cleaning happens. Teams building AI features often search for input sanitization when they need a symbol for that gate.",
+  "useCases": [
+    "The inbound request stage of an AI pipeline diagram, between the API and the model",
+    "A validation settings panel where rules for stripping injection attempts are configured",
+    "The blocked request state in a security log, showing which payloads were cleaned before processing"
+  ],
+  "faqs": [
+    {
+      "q": "What does the sanitise input icon represent?",
+      "a": "It represents scrubbing incoming data before a model sees it, so the symbol marks the filtering step between a request and the model that handles it."
+    },
+    {
+      "q": "Where does a clean input icon belong in an interface?",
+      "a": "On screens that show inbound data being filtered: pipeline diagrams, validation settings and security logs that record which requests were cleaned before reaching the model."
+    }
+  ]
+}

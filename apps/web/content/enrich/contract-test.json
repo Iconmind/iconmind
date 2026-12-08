@@ -1,0 +1,24 @@
+{
+  "slug": "contract-test",
+  "sourceHash": "b6d2668b7b0723ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Contract test icon for API agreements",
+  "description": "Screens that show API agreement checks use the contract test icon to label a passing or failing verification run.",
+  "overview": "A contract test confirms that a consumer and a provider still agree on the same request and response shapes, so a change on one side does not break the other. In a product it shows up beside pact verification results, in build logs and on service health pages, where teams scan for mismatches before a release. It is also searched as consumer-driven contract testing.",
+  "useCases": [
+    "The pact verification step in a continuous integration pipeline",
+    "A service detail page listing the contracts a provider must satisfy",
+    "The failing state shown when a consumer expectation no longer matches the provider"
+  ],
+  "faqs": [
+    {
+      "q": "What does a contract test check?",
+      "a": "It checks that a consumer and a provider agree on the same request and response shapes, so a change on one side is caught before it breaks the other."
+    },
+    {
+      "q": "Where does the contract test icon appear in a developer tool?",
+      "a": "It labels pact verification results, contract lists on a service page, and the failing state when a consumer expectation no longer matches the provider."
+    }
+  ]
+}

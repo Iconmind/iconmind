@@ -1,0 +1,24 @@
+{
+  "slug": "tax-year",
+  "sourceHash": "cab0417f05b327ea",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tax year icon for filing deadlines",
+  "description": "The tax year icon marks the twelve month period that a return covers, shown on filing screens and deadline reminders.",
+  "overview": "A tax year is the twelve month period a tax return covers, which often differs from the calendar year. Interfaces use it to label the period a form, report or deadline belongs to, and to separate one year's figures from the next.",
+  "useCases": [
+    "The period selector at the top of an annual tax return form",
+    "A deadline reminder on a filing dashboard showing which year is due",
+    "The year column in a list of past tax assessments"
+  ],
+  "faqs": [
+    {
+      "q": "Does a tax year always match the calendar year?",
+      "a": "No. It is the twelve month period the tax office counts by, and it can start and end on dates other than 1 January, so interfaces should show the period explicitly."
+    },
+    {
+      "q": "When should I use the tax year icon instead of a general calendar icon?",
+      "a": "Use it when the period is specifically a tax period, such as the year a return or assessment covers. A general calendar icon suits scheduling that is not tied to tax."
+    }
+  ]
+}

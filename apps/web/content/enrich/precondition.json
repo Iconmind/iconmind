@@ -1,0 +1,24 @@
+{
+  "slug": "precondition",
+  "sourceHash": "1574267d27dc8def",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Precondition icon for input validation checks",
+  "description": "A precondition icon marks a check that must pass before code runs. Use it in test reports and validation flows.",
+  "overview": "A precondition is a condition that must be true before a block of code runs, often written as a guard clause or contract check. In a product, it shows up wherever input validation or test setup needs a clear marker for a required check. Designers and developers use it to label steps that must pass before execution continues.",
+  "useCases": [
+    "The precondition step in a test case editor, shown before the test body",
+    "A guard clause badge on a function in a code review diff",
+    "The input validation checklist on a form configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a precondition icon mean in testing?",
+      "a": "It represents a check that must be true before a test or code block runs, often called a pre-condition or contract check. It signals that the step is a requirement, not an optional setup."
+    },
+    {
+      "q": "When should I use the precondition icon instead of a general check?",
+      "a": "Use it when the check is specifically a requirement that must hold before execution, such as input validation or a contract check. A general check icon fits any confirmation, while this one marks a gate before code runs."
+    }
+  ]
+}

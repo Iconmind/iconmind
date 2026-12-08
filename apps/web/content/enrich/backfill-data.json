@@ -1,0 +1,24 @@
+{
+  "slug": "backfill-data",
+  "sourceHash": "dd90a88f48d633dc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Backfill icon for reprocessing missed data",
+  "description": "Reprocessing missed history: the Backfill icon marks the control that fills a gap in a table or chart from older records.",
+  "overview": "Backfill covers the work of reprocessing history a pipeline missed, so a table or chart shows complete records again. It appears wherever someone reruns a date range, fills a gap left by a failed job, or rebuilds a partition from older data. Teams also search for it as fill the gap when a dashboard is missing days.",
+  "useCases": [
+    "The rerun control on a pipeline job that failed partway through a date range",
+    "A gap notice on a dashboard where days are missing from the chart",
+    "The action that rebuilds one partition of a table from older records"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Backfill icon mean in a data pipeline?",
+      "a": "It marks the action that reprocesses history a pipeline missed, filling a gap in a table or chart from older records so the data is complete again."
+    },
+    {
+      "q": "When should I use the Backfill icon instead of a plain refresh?",
+      "a": "Use it when the job covers past dates rather than the latest data, for example rerunning a failed range or rebuilding a partition from history."
+    }
+  ]
+}

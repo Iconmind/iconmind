@@ -1,0 +1,24 @@
+{
+  "slug": "liked",
+  "sourceHash": "55ee3ac17d995b96",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Liked icon for saved favourites",
+  "description": "A liked icon marks a heart as confirmed, so a saved favourite reads as done on a profile or a collection page.",
+  "overview": "For a product team, the liked state is a record that a person has marked something as a favourite and the mark has stuck. It appears wherever that record needs to be visible: on a saved item, in a collection, or beside a profile. People often search for it as marked as liked, which is the same idea: the heart is confirmed rather than pending.",
+  "useCases": [
+    "The saved items list on a profile page, beside each entry already marked",
+    "A confirmation state on a collection card after a person taps the heart",
+    "The activity feed, where a liked post shows its confirmed mark"
+  ],
+  "faqs": [
+    {
+      "q": "What does the liked icon mean?",
+      "a": "It shows a heart in a round button, meaning something has been marked as liked and the mark is confirmed, rather than a heart that is still open to being tapped."
+    },
+    {
+      "q": "When should I show the liked icon instead of a plain heart?",
+      "a": "Use it once the action is recorded and the state is settled, for example on a saved item or a profile. A plain heart suits the control a person taps before that."
+    }
+  ]
+}

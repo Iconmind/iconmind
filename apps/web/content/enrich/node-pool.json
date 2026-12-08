@@ -1,0 +1,24 @@
+{
+  "slug": "node-pool",
+  "sourceHash": "783ec44228654b28",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Node pool icon for autoscaling worker groups",
+  "description": "Node pool icon: a group of interchangeable worker machines that scales as one unit, used in cluster capacity and autoscaling screens.",
+  "overview": "A node pool is a set of interchangeable worker machines that a platform manages as one group, so capacity can grow or shrink without handling each machine by hand. For anyone building or operating a product, it is the unit you size, label and scale rather than individual nodes. It shows up in cluster views, capacity planning screens and autoscaling settings, and some teams reach for it when they search for a worker group or an autoscaling group.",
+  "useCases": [
+    "The capacity panel of a cluster dashboard, next to each pool's current and desired node count",
+    "The autoscaling settings form where a pool's minimum and maximum size are set",
+    "A pool list in an orchestration console, showing which worker group a workload runs on"
+  ],
+  "faqs": [
+    {
+      "q": "What does a node pool mean in a cluster?",
+      "a": "It is a group of interchangeable worker machines managed as one unit, so the group can be scaled as a whole instead of adjusting machines one at a time."
+    },
+    {
+      "q": "When should I use the node pool icon instead of a single node icon?",
+      "a": "Use it when the subject is the group and its scaling, such as a pool's size settings or a capacity summary, rather than one individual machine."
+    }
+  ]
+}

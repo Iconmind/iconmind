@@ -1,0 +1,24 @@
+{
+  "slug": "flame-graph",
+  "sourceHash": "9e1419d6680146c9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Flame graph icon for profiling CPU time",
+  "description": "The flame graph icon marks a profiling view where stack widths show where CPU time went, seen in performance panels.",
+  "overview": "A flame graph shows where the time actually went in a profile: each stack is drawn with a width that reflects its share of the samples. For a team building a product, the icon marks the place where a developer reads a profile and decides what to optimise. It turns up in performance panels, debug views and profiling tools, often next to a CPU time summary.",
+  "useCases": [
+    "The performance panel of a debug view, as the tab that opens the CPU profile",
+    "A profiling tool's toolbar button that switches the view to stack widths",
+    "The empty state of a profile session before any samples are recorded"
+  ],
+  "faqs": [
+    {
+      "q": "What does a flame graph icon represent?",
+      "a": "It represents a profile view of a flame graph, where each stack is drawn with a width that shows where the time actually went during a run."
+    },
+    {
+      "q": "Where should a flame graph icon appear in a debug interface?",
+      "a": "Next to the control or tab that opens the profile, and in the performance panel where stack widths are read, so the view is easy to find."
+    }
+  ]
+}

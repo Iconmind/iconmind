@@ -1,0 +1,24 @@
+{
+  "slug": "game-over",
+  "sourceHash": "212c0c57824a4c61",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Game over icon for end of play screens",
+  "description": "A game over icon stands for the end of a round with nothing left, used on a results screen or a retry prompt after a loss.",
+  "overview": "Game over means a round has ended with nothing left for the player to do. In a product it marks the close of play and the moment the interface hands control back, usually with a way to start again. It appears on results screens, retry prompts and states where no lives remain.",
+  "useCases": [
+    "The results screen shown after a player runs out of lives",
+    "A retry prompt on the panel that appears once a round is lost",
+    "The end state of a level when no moves remain"
+  ],
+  "faqs": [
+    {
+      "q": "What does a game over icon mean?",
+      "a": "It marks the end of a round with nothing left to play. The icon signals that play has stopped and the interface is handing control back to the player."
+    },
+    {
+      "q": "Where does a game over icon appear in an interface?",
+      "a": "It belongs on results screens, retry prompts and end states where no lives remain, marking the point where a round has closed and the player can start again."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "root-span",
+  "sourceHash": "a555816aa5b9e8b2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Root span icon for trace entry points",
+  "description": "Root span icon marking the first span in a trace, where a request enters the system and child spans hang below it.",
+  "overview": "A root span is the first span in a trace, the one with no parent, and every other span in that request sits under it. Teams building observability tooling use it to mark where a request enters the system, so a trace view can collapse or expand the whole tree from that point. It also appears in filters and lists as the entry span for a request.",
+  "useCases": [
+    "The trace detail header showing the entry span for a request",
+    "A span list column that marks which span has no parent",
+    "The expanded tree view where child spans hang under the first span"
+  ],
+  "faqs": [
+    {
+      "q": "What does a root span represent in a trace?",
+      "a": "It is the span with no parent, the first one recorded when a request enters the system. Every other span in that trace sits beneath it as a child."
+    },
+    {
+      "q": "Where should the root span icon appear in a tracing interface?",
+      "a": "Use it wherever the entry span of a trace needs to stand out: the trace detail header, a span list, or a tree view that expands from the first span."
+    }
+  ]
+}

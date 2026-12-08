@@ -1,0 +1,24 @@
+{
+  "slug": "node",
+  "sourceHash": "4a77543a94ebeccf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Node icon for cluster members and instances",
+  "description": "The node icon stands for one machine or member in a cluster, and it appears in topology views and instance tables.",
+  "overview": "A node is one machine, instance or member inside a larger cluster, so the icon helps people tell a single host apart from the group around it. It shows up in topology diagrams, instance tables and infrastructure views where each machine is listed or drawn on its own. Teams also search for it as a host or worker when labelling the machines that run their workloads.",
+  "useCases": [
+    "The server list in a cloud console, marking each instance as one node",
+    "A cluster topology diagram where every machine is drawn as a separate node",
+    "The member column of a worker pool table in an infrastructure dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a node icon represent in a cluster?",
+      "a": "It represents one machine, instance or member within a cluster of many, so a single host can be picked out from the rest of the group in a diagram or list."
+    },
+    {
+      "q": "When should I use the node icon instead of a server icon?",
+      "a": "Use it when the point is one member among many in a cluster, such as a host or worker in a topology view, rather than a single standalone server."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "account-frozen",
+  "sourceHash": "5347cbc0b400fcd4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Account frozen icon for a locked bank account",
+  "description": "The account frozen icon marks a bank account that is locked, with nothing in and nothing out, on status screens.",
+  "overview": "An account frozen state means the bank has locked an account: no money moves in or out until it is resolved. Product teams show it on account detail and status views, in transaction histories where entries are held, and in support flows where a customer asks why a payment failed. People often reach this page searching for account locked or account blocked, since the same state goes by several names.",
+  "useCases": [
+    "The status badge on a bank account detail screen when the account is locked",
+    "A banner on the payments page explaining why a transfer was blocked",
+    "The empty state of a transaction list where no entries can post"
+  ],
+  "faqs": [
+    {
+      "q": "What does a frozen account mean?",
+      "a": "It is a bank account that has been locked, so nothing goes in and nothing comes out. The account frozen icon represents that blocked state wherever a product shows account status."
+    },
+    {
+      "q": "Where should an account frozen icon appear in an app?",
+      "a": "Use it on account status and detail screens, beside alerts about blocked transfers, and in support views where a customer checks why an account is locked."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "eval-rag",
+  "sourceHash": "0cb2203ae04bd450",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "RAG eval icon for retrieval and answer grading",
+  "description": "RAG eval icon: a check on the retrieved passages as well as the answer they produced, used in evaluation screens and review queues.",
+  "overview": "RAG eval covers the work of scoring a retrieval-augmented pipeline on two fronts: whether the right passages came back, and whether the answer built on them holds up. Teams use it when they need a visible marker for that grading step, separate from the search itself. It appears in evaluation dashboards, review queues and test reports where retrieval quality and answer quality are judged together.",
+  "useCases": [
+    "The retrieval quality column of an evaluation dashboard",
+    "A review queue for answers flagged as poorly grounded",
+    "The test report row that scores search results against expected passages"
+  ],
+  "faqs": [
+    {
+      "q": "Does RAG eval cover the retrieval or just the answer?",
+      "a": "Both. The icon marks grading of the retrieved passages and of the answer they produced, so a single check covers search results and grounding."
+    },
+    {
+      "q": "Where would I use a RAG eval icon in a product?",
+      "a": "Anywhere retrieval-augmented output is scored: evaluation dashboards, review queues for weak answers, and test reports that compare returned passages with expected ones."
+    }
+  ]
+}

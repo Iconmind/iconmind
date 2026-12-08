@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-elicit-confirm",
+  "sourceHash": "36cfa49737a08fd8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP elicit confirm icon for form consent",
+  "description": "When a server asks a user to fill a form, the MCP elicit confirm icon marks the yes answer in the client's consent prompt.",
+  "overview": "In an MCP client, elicitation is how a server asks the user for input through a form, and confirmation is the point where the user accepts it. This icon marks that accepted state, so people can tell a submitted form from one still waiting on a reply. It appears wherever the client reports the outcome of an elicitation request.",
+  "useCases": [
+    "The consent prompt where a user approves an elicitation form sent by a server",
+    "A request log entry showing an elicitation that the user accepted",
+    "The status badge on a pending form once the user has confirmed it"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP elicit confirm icon mean?",
+      "a": "It represents the user saying yes to the form a server asked them to fill during an MCP elicitation request, the accepted outcome of that request."
+    },
+    {
+      "q": "Where does an elicit confirm state appear in an MCP client?",
+      "a": "In the consent prompt itself and in any request log or status badge that reports the outcome, so a confirmed elicitation reads differently from one still waiting."
+    }
+  ]
+}

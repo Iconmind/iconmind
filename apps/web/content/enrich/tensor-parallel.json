@@ -1,0 +1,24 @@
+{
+  "slug": "tensor-parallel",
+  "sourceHash": "b14c97ec05bc20d6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tensor parallel icon for GPU sharding",
+  "description": "Splitting a model across GPUs is what the tensor parallel icon marks on training and inference screens.",
+  "overview": "Tensor parallelism splits a single model across several GPUs so they compute together, which matters when a model does not fit or run fast enough on one device. In a product it appears wherever a team sets up or watches distributed training and inference, from cluster configuration to per-device status. People also search for it as model sharding.",
+  "useCases": [
+    "The GPU count and shard layout fields in a distributed training job setup form",
+    "A cluster dashboard panel showing per-device load for a sharded model",
+    "The parallelism strategy selector on an inference deployment screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does tensor parallelism mean in a model setup?",
+      "a": "It means one model is sliced into pieces placed on several GPUs that compute together, so the work of a single model is spread across devices."
+    },
+    {
+      "q": "Where should a tensor parallel icon appear in an interface?",
+      "a": "Anywhere a team configures or monitors a model split across GPUs: training job forms, parallelism strategy selectors and cluster dashboards showing per-device status."
+    }
+  ]
+}

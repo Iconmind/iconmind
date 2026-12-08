@@ -1,0 +1,24 @@
+{
+  "slug": "document-off",
+  "sourceHash": "6dee70c24d433e98",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document off icon for missing or corrupt files",
+  "description": "A document off icon marks a file that is gone, unreadable, corrupt or excluded, and it appears in file lists and sync status rows.",
+  "overview": "A document off icon tells someone that a file cannot be used: it is gone, unreadable, corrupt or excluded from what the app handles. Product teams place it wherever a file should be but is not, so the state reads at a glance instead of looking like an empty slot. Searchers also reach it as file-x or missing.",
+  "useCases": [
+    "The row of a file that failed to open in a recent files list",
+    "A sync status panel marking an item that could not be downloaded",
+    "The excluded files section of a backup or import settings screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the document off icon mean?",
+      "a": "It marks a file that is gone, unreadable, corrupt or excluded, so the file is present in the list but cannot be opened or used."
+    },
+    {
+      "q": "When should I use it instead of a plain document icon?",
+      "a": "Use it when the file is missing, corrupt or excluded and the person needs to see that state; a plain document icon suits a file that is present and readable."
+    }
+  ]
+}

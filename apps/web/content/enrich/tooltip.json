@@ -1,0 +1,24 @@
+{
+  "slug": "tooltip",
+  "sourceHash": "d483295fbfc3ac89",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tooltip icon for hover hints and help text",
+  "description": "Hover hints and short help labels are what the tooltip icon stands for. It appears beside controls that reveal a bubble on hover.",
+  "overview": "A tooltip gives a short hint or label when someone hovers over a control, so the interface can stay uncluttered while still explaining itself. Teams use the tooltip icon wherever that hover bubble needs to be marked: help text beside a field, a label on a toolbar button, or a note on a chart value. It is also the common way to point at a popover label that appears on hover rather than on click.",
+  "useCases": [
+    "Help text beside a form field that explains the expected input",
+    "Toolbar button label that appears when the pointer rests on it",
+    "Chart legend note that names a value on hover"
+  ],
+  "faqs": [
+    {
+      "q": "What does a tooltip icon mean in an interface?",
+      "a": "It marks the small bubble that appears on hover to show a hint, a label or a short explanation for a control, so the screen itself stays uncluttered."
+    },
+    {
+      "q": "When should I use a tooltip instead of visible text?",
+      "a": "Use it for a short hover hint or popover label that supports a control without taking permanent space, such as help text beside a field or a name on a toolbar button."
+    }
+  ]
+}

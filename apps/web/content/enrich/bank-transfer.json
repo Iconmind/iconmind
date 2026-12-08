@@ -1,0 +1,24 @@
+{
+  "slug": "bank-transfer",
+  "sourceHash": "ef5d4ef8b86e3a01",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bank transfer icon for sending money",
+  "description": "A payment method for sending money between accounts: the bank transfer icon labels that choice on a checkout or payout screen.",
+  "overview": "Bank transfer covers the case where a customer pays by moving funds from their own account rather than with a card at the counter. In a product it labels the payment method a person selects at checkout, and it also marks payout or refund routes where money is sent back out. People often reach it by searching for pay by transfer or account to account.",
+  "useCases": [
+    "The payment method list on a checkout page, beside the bank transfer option",
+    "A payout settings screen where a seller enters the account that receives funds",
+    "The confirmation step shown after a transfer payment is submitted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bank transfer icon mean?",
+      "a": "It represents money sent from one account to another. The drawing is a payment card with an arrow under the band, so it reads as a transfer rather than a plain card payment."
+    },
+    {
+      "q": "Where should the bank transfer icon be placed?",
+      "a": "Put it next to the bank transfer choice in a payment method list, on payout settings, or at the step that confirms a transfer has been submitted."
+    }
+  ]
+}

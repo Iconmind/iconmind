@@ -1,0 +1,24 @@
+{
+  "slug": "llm-chat",
+  "sourceHash": "b15b517fe6ad5e69",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "LLM chat icon for assistant reply threads",
+  "description": "The LLM chat icon marks a conversation with a language model, reply by reply, and appears beside assistant messages in a thread.",
+  "overview": "For a product team, an LLM chat icon marks the back and forth between a user and a language model: each turn, each reply, each bubble in a thread. It shows up in assistant panels, conversation histories and message lists where a model's answer sits next to the prompt that prompted it. Searchers also reach it through terms like dialogue and turn.",
+  "useCases": [
+    "The assistant reply bubble in a chat thread beside the user's prompt",
+    "A conversation history list showing each turn between user and model",
+    "The dialogue panel of a support tool where a model drafts answers"
+  ],
+  "faqs": [
+    {
+      "q": "What does the LLM chat icon represent?",
+      "a": "It represents a language model talking back in a conversation, reply by reply, so it fits anywhere a model's answer appears as part of a dialogue."
+    },
+    {
+      "q": "When should I use the LLM chat icon instead of a plain chat icon?",
+      "a": "Use it when the conversation is with a language model and the reply is the thing being marked, such as an assistant message or a turn in a thread."
+    }
+  ]
+}

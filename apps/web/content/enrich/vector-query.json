@@ -1,0 +1,24 @@
+{
+  "slug": "vector-query",
+  "sourceHash": "110b634946b010b7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vector query icon for nearest neighbour search",
+  "description": "Ask an index what is nearest to an embedding: the vector query icon marks the search control and the ranked results it returns.",
+  "overview": "A vector query is the request a retrieval system makes when it asks an index which stored embeddings are nearest to the one just submitted. In a product it appears wherever someone runs a similarity search, from a query box in a search console to the ranked list of matches that follows. Teams building retrieval often describe the same step as a nearest neighbour or kNN lookup.",
+  "useCases": [
+    "The query box in a search console where a user pastes an embedding and runs a similarity search",
+    "The ranked result list that shows the nearest matches returned for a submitted vector",
+    "A debug panel that logs each kNN request and the distances it came back with"
+  ],
+  "faqs": [
+    {
+      "q": "What does a vector query actually ask for?",
+      "a": "It asks an index which stored embeddings are nearest to the one you submit, so the answer is a ranked set of closest matches rather than an exact keyword hit."
+    },
+    {
+      "q": "Is a vector query the same as kNN search?",
+      "a": "People use the terms together: kNN, or nearest neighbour search, names the method, and the vector query is the request that runs it against the index."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "error-budget",
+  "sourceHash": "30a16c716172b7b0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Error budget icon for SLO remaining allowance",
+  "description": "Reliability dashboards use the error budget icon to show how much failure an SLO still allows before a team must stop shipping.",
+  "overview": "An error budget is the amount of failure a service level objective allows over a period, so a team knows how much room it has before shipping has to stop. In a product it shows up on reliability dashboards, in release checks and in alerts that track how fast the allowance is being spent. Searches for slo, sli and burn rate usually lead to the same view.",
+  "useCases": [
+    "The reliability panel of an observability dashboard showing remaining allowance for each SLO",
+    "A release checklist that blocks deploys once the error budget is spent",
+    "An alert rule that fires when the burn rate uses up the allowance too fast"
+  ],
+  "faqs": [
+    {
+      "q": "What does an error budget icon represent?",
+      "a": "It represents the amount of failure a service level objective allows before a team has to stop shipping, so the icon marks the remaining allowance rather than a single incident."
+    },
+    {
+      "q": "Where should the error budget icon appear in a dashboard?",
+      "a": "Next to the remaining allowance for each SLO, on release checks that pause deploys, and in alerts that track how quickly the budget is being spent."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "ocr-extract",
+  "sourceHash": "1329a856dc66f501",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "OCR extraction icon for text from image",
+  "description": "The OCR extraction icon marks the control that reads words off a picture and returns them as text you can copy.",
+  "overview": "OCR extraction covers the step where a picture of words, a scan or a photo, is turned into text a system can read and store. In a product it marks the action or the result of that conversion, so people know a file has been processed and its contents are now searchable or editable. Teams building document intake often label this step with the phrase read text from image so users know what the button does.",
+  "useCases": [
+    "The scan upload area of a document intake form, where a photo is converted to text",
+    "A results panel showing extracted text beside the original image",
+    "The retry action on a page that failed to read text from a photo"
+  ],
+  "faqs": [
+    {
+      "q": "What does the OCR extraction icon mean?",
+      "a": "It marks optical character recognition: the step that reads words off a picture, such as a scan or photo, and returns them as text a system can store or edit."
+    },
+    {
+      "q": "Where should an OCR extraction icon appear in an interface?",
+      "a": "Put it on the control that starts the conversion, on the panel that shows the extracted text next to the source image, and on any state that reports whether reading the image worked."
+    }
+  ]
+}

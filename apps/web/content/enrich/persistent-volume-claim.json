@@ -1,0 +1,24 @@
+{
+  "slug": "persistent-volume-claim",
+  "sourceHash": "12fa5978b329964c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Volume claim icon for bound storage",
+  "description": "A volume claim icon marks the storage a pod asked for and was granted, shown next to bound claims in a cluster view.",
+  "overview": "A volume claim represents storage that a pod asked for and was granted, so the icon signals that a request has been satisfied rather than left pending. It appears in cluster views where claims are listed alongside the workloads that use them, and it helps a reader tell a bound claim from one still waiting. Developers also search for it as a persistent volume claim when wiring storage into a deployment.",
+  "useCases": [
+    "The bound claims column of a namespace storage view",
+    "A pod detail panel showing which volume claim it mounts",
+    "The storage request step of a workload deployment form"
+  ],
+  "faqs": [
+    {
+      "q": "What does a volume claim icon mean?",
+      "a": "It stands for storage a pod asked for and was granted. The check on the cylinder marks the claim as satisfied, so the request is bound rather than still waiting."
+    },
+    {
+      "q": "When should I use the volume claim icon instead of a plain storage icon?",
+      "a": "Use it where the point is the request and its grant, such as a list of claims or a pod's mounted volumes. A plain storage icon suits general disk or capacity labels."
+    }
+  ]
+}

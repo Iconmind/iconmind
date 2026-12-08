@@ -1,0 +1,24 @@
+{
+  "slug": "audiobook",
+  "sourceHash": "93521af56ea5f07c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Audiobook icon for narrated book listening",
+  "description": "The audiobook icon marks a book you listen to rather than read, and it appears on library shelves, player screens and format filters.",
+  "overview": "An audiobook is a book you listen to instead of reading on the page, so a product that carries both formats needs a way to tell them apart at a glance. The icon sits wherever a title's format is chosen or shown: a library shelf, a search result, a filter row, or the player itself. Developers also use it to label a narrated edition next to its print counterpart.",
+  "useCases": [
+    "The format filter row in a reading app, next to print and ebook options",
+    "A library shelf card that marks which titles come as narrated editions",
+    "The now playing screen of a book player, beside the chapter title"
+  ],
+  "faqs": [
+    {
+      "q": "What does the audiobook icon mean?",
+      "a": "It stands for a book you listen to, a narrated edition rather than a printed or on-screen text version. Products use it to label format and to point people to the listening player."
+    },
+    {
+      "q": "Where should the audiobook icon go in a library screen?",
+      "a": "Put it on the format label of each title that has a narrated edition, and in the filter row where people narrow results by format. It can also mark the player entry point for a book already in progress."
+    }
+  ]
+}

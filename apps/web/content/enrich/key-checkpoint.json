@@ -1,0 +1,24 @@
+{
+  "slug": "key-checkpoint",
+  "sourceHash": "fe315956e95ccb04",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key checkpoint icon for auth checks",
+  "description": "The key checkpoint icon stands for the moment a credential is verified. It appears on sign-in forms and session review screens.",
+  "overview": "A key checkpoint is the point in a product flow where a credential is checked before the user or service goes further. For anyone building auth, it gives a name to that step, so a sign-in form, a token refresh or a session review can all point to the same idea. It shows up wherever access is confirmed or refused, from a login screen to an admin panel listing active sessions.",
+  "useCases": [
+    "The sign-in form where a username and password are checked before the session starts",
+    "A step in an onboarding flow that confirms a new account's credentials before setup continues",
+    "The session list in an admin panel, marking which sessions passed the auth checkpoint"
+  ],
+  "faqs": [
+    {
+      "q": "What does a key checkpoint mean in an auth flow?",
+      "a": "It is the point where a credential is checked before access continues. The key stands for the credential and the flag marks the checkpoint itself."
+    },
+    {
+      "q": "When should I use the key checkpoint icon instead of a plain key?",
+      "a": "Use it when the screen is about verifying a credential at a specific step, such as a sign-in or session check. A plain key suits general key or access topics."
+    }
+  ]
+}

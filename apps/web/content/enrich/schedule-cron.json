@@ -1,0 +1,24 @@
+{
+  "slug": "schedule-cron",
+  "sourceHash": "e28fb28070065637",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cron schedule icon for recurring timers",
+  "description": "A cron schedule icon marks where a recurring timer expression is set, such as the minutes and days a job runs.",
+  "overview": "A cron schedule is the expression that tells a system when a recurring job should run: at these minutes, on these days. For anyone building a product, it is the piece that turns a saved job into something that fires on its own, so the schedule field needs to be easy to find and read. It shows up in job and task editors, in the lists that summarise when each job runs, and in the status views that confirm the next run.",
+  "useCases": [
+    "The schedule field in a job editor, where the cron expression is typed or picked",
+    "The run times column of a list of recurring jobs",
+    "A status panel showing the next run of a scheduled task"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cron schedule icon mean?",
+      "a": "It stands for a recurring timer expression: at these minutes on these days. The icon marks the place where a job's run times are set or shown."
+    },
+    {
+      "q": "Where does a cron schedule icon belong in an interface?",
+      "a": "Next to the schedule field of a job editor, in the run times column of a job list, or beside the next run time in a status view."
+    }
+  ]
+}

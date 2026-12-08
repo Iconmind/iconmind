@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-retry-policy",
+  "sourceHash": "bb88d1b7df12913f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retry policy icon for backoff settings",
+  "description": "The Retry policy icon marks settings for retrying failed calls, including backoff and retry attempts.",
+  "overview": "A retry policy sets the rules for what happens when a call fails: whether it is tried again, how many attempts are allowed, and how backoff spaces them out. It is the setting that keeps transient errors from surfacing as failures. In a product, it appears in server configuration screens, in connection settings, and next to any field that controls retry attempts.",
+  "useCases": [
+    "The retry attempts field in a server connection settings panel",
+    "A backoff configuration section for an MCP server",
+    "The state shown when a failed call is scheduled for another try"
+  ],
+  "faqs": [
+    {
+      "q": "What does a retry policy control?",
+      "a": "It controls how a failed call is tried again and how often, covering the number of retry attempts and the backoff between them. It is what handles transient errors without failing outright."
+    },
+    {
+      "q": "When should I show the retry policy icon?",
+      "a": "Use it next to settings that govern retries: the retry attempts field, a backoff configuration section, or a state where a failed call is queued for another try."
+    }
+  ]
+}

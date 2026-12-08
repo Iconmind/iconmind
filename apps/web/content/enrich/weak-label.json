@@ -1,0 +1,24 @@
+{
+  "slug": "weak-label",
+  "sourceHash": "2ea9a734c707d4fa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Weak label icon for heuristic tagging",
+  "description": "The weak label icon stands for a noisy heuristic guess, shown in dataset quality panels where supervision is reviewed.",
+  "overview": "A weak label is a guess attached to a record by a rule or heuristic rather than by careful human review. It is noisy, but it still gives a model something to learn from, so teams track how many of these labels a dataset carries and where they came from. In a product, the concept appears in dataset quality views, labelling queues and model training setup screens.",
+  "useCases": [
+    "The label source column of a dataset quality dashboard, flagging rows assigned by a heuristic",
+    "A training data review queue where noisy supervision is filtered before a model run",
+    "The annotation status badge on a record that was tagged by a rule instead of a person"
+  ],
+  "faqs": [
+    {
+      "q": "What does a weak label mean in a dataset?",
+      "a": "It is a label assigned by a heuristic or rule rather than by direct human review. The guess is noisy, but it can still be useful as training signal when the noise is tracked."
+    },
+    {
+      "q": "How is a weak label different from a noisy supervision tag?",
+      "a": "They describe the same idea from two angles: weak label names the guess itself, while noisy supervision names the condition it creates in the training data."
+    }
+  ]
+}

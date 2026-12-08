@@ -1,0 +1,24 @@
+{
+  "slug": "sidecar-proxy",
+  "sourceHash": "cf50048071acb766",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sidecar proxy icon for pod-level traffic",
+  "description": "Use the sidecar proxy icon for the proxy that runs beside a workload in the same pod. It fits service mesh and pod networking screens.",
+  "overview": "A sidecar proxy runs alongside a workload in the same pod, so traffic in and out of that service passes through it. Product teams use the concept to show how requests are routed, observed and secured at the pod level rather than inside the application code. It appears in service mesh dashboards, pod detail views and network configuration screens.",
+  "useCases": [
+    "The pod detail panel listing the sidecar proxy beside the main container",
+    "A service mesh traffic view showing requests routed through the pod proxy",
+    "Network settings where a workload's sidecar proxy is enabled or inspected"
+  ],
+  "faqs": [
+    {
+      "q": "What does a sidecar proxy mean in a service mesh?",
+      "a": "It is the proxy that ships beside the workload in the same pod. Traffic to and from that service passes through it, which is how the mesh handles routing and observation at the pod level."
+    },
+    {
+      "q": "When should I use the sidecar proxy icon instead of a general proxy icon?",
+      "a": "Use it when the point is the proxy running beside a workload in the same pod, as in pod detail views and mesh traffic screens. A general proxy icon suits a standalone proxy that is not tied to a pod."
+    }
+  ]
+}

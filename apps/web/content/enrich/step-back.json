@@ -1,0 +1,24 @@
+{
+  "slug": "step-back",
+  "sourceHash": "78ec08f4540c7e9a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Step back icon for abstraction first prompting",
+  "description": "The step back icon marks the move to ask a broader question before a narrow one, shown in retrieval and prompt design screens.",
+  "overview": "Step-back prompting means asking a broader, more abstract question before the narrow one, so a retrieval system can pull in context that a specific query would miss. In a product it appears wherever prompts or retrieval strategies are configured, marking the option that widens the question first. People also search for it as abstraction first prompting.",
+  "useCases": [
+    "The strategy selector in a retrieval pipeline settings screen",
+    "A prompt template editor where a broader question is drafted before the narrow one",
+    "The zoom-out step in a search debugging view that shows the rewritten query"
+  ],
+  "faqs": [
+    {
+      "q": "What does step-back prompting mean?",
+      "a": "It is a retrieval approach where you ask the bigger, more abstract question first, then use that broader context to answer the specific question."
+    },
+    {
+      "q": "Where does a step back icon appear in a product?",
+      "a": "It marks controls and steps tied to abstraction first prompting, such as a retrieval strategy option or a prompt template step."
+    }
+  ]
+}

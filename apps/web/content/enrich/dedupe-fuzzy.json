@@ -1,0 +1,24 @@
+{
+  "slug": "dedupe-fuzzy",
+  "sourceHash": "c3bb80f5d9f1e3da",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fuzzy dedupe icon for near duplicate records",
+  "description": "The fuzzy dedupe icon marks the step where near matches are merged, as seen in cleanup jobs and duplicate review tables.",
+  "overview": "Fuzzy dedupe covers the step where records that are nearly the same are treated as the same and merged. In a product it shows up wherever data quality work happens: cleanup jobs, merge rules and the review table where someone confirms which rows to combine. Teams also search for it as near duplicates when they describe the records this step targets.",
+  "useCases": [
+    "The merge rules panel in a data quality settings page",
+    "A duplicate review table where an analyst confirms which rows to combine",
+    "The cleanup step summary of a completed data pipeline run"
+  ],
+  "faqs": [
+    {
+      "q": "What does fuzzy dedupe mean?",
+      "a": "It means records that are nearly the same are treated as the same and merged, rather than only exact matches being combined."
+    },
+    {
+      "q": "Where does a fuzzy dedupe icon belong in an interface?",
+      "a": "On screens that handle near duplicates: merge rule settings, a review table for confirming merges, or the cleanup step of a pipeline run."
+    }
+  ]
+}

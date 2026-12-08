@@ -1,0 +1,24 @@
+{
+  "slug": "timeout",
+  "sourceHash": "efa2d7b89d4b53f2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Timeout icon for expired request deadlines",
+  "description": "The timeout icon marks a request that ran past its deadline and was stopped, shown in API logs and error states.",
+  "overview": "A timeout means the work did not finish before its deadline, so the request was stopped rather than left waiting. In a product it shows up wherever calls can run long: API response logs, retry prompts and status badges that tell someone the request was cut off. Searches for deadline exceeded or a 504 often land on this same meaning.",
+  "useCases": [
+    "The error state shown when an API call runs past its deadline",
+    "A status badge on a request row in an API log viewer",
+    "The retry prompt after a request was cut off at the deadline"
+  ],
+  "faqs": [
+    {
+      "q": "What does the timeout icon mean?",
+      "a": "It stands for a request that took too long and was stopped at the deadline, so the work never completed. It is used for expired or cut-off requests in logs and error states."
+    },
+    {
+      "q": "When should I show a timeout icon instead of a generic error?",
+      "a": "Use it when the cause is a deadline that passed, such as a 504 or a deadline exceeded response. A generic error icon fits failures where the request was not stopped for taking too long."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "wide-table",
+  "sourceHash": "ad9546629681be50",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Wide table icon for flat denormalised data",
+  "description": "The wide table icon marks data flattened into one row so nothing has to be joined, shown in a schema or modelling view.",
+  "overview": "A wide table keeps every field in one row, so a query reads a single flat structure instead of joining several. Data teams use the term for the denormalised layer they build on top of normalised models, and the icon marks that layer in a schema diagram or data catalogue.",
+  "useCases": [
+    "The flat table layer in a data model diagram",
+    "A catalogue entry for a denormalised reporting table",
+    "The one big table step of a pipeline diagram"
+  ],
+  "faqs": [
+    {
+      "q": "What does a wide table icon mean in a data model?",
+      "a": "It marks a table where related fields are flattened into one row, so consumers read it without joins. It is the denormalised layer built on top of the normalised model."
+    },
+    {
+      "q": "When should a diagram use the wide table icon instead of a normalised table?",
+      "a": "Use it where the table is stored flat for reading, such as a reporting or analytics layer. Normalised tables that split data across joins keep their own symbol."
+    }
+  ]
+}

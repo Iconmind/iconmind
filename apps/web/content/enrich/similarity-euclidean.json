@@ -1,0 +1,24 @@
+{
+  "slug": "similarity-euclidean",
+  "sourceHash": "1adaeecdff483229",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Euclidean distance icon for L2 distance",
+  "description": "Euclidean distance icon stands for the straight-line gap between two vectors, shown where retrieval results are ranked by L2 distance.",
+  "overview": "Euclidean distance, also called L2 distance, measures how far apart two vectors sit in a straight line. For a retrieval product it is the number behind a similarity score, so it appears wherever results are ranked, thresholds are set or embeddings are compared.",
+  "useCases": [
+    "The distance metric selector in a vector index settings panel",
+    "A similarity score column in a search results table",
+    "The threshold slider that filters matches by L2 distance"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Euclidean distance icon represent?",
+      "a": "It shows the straight-line distance between two points, the measure used to compare how far apart two vectors sit when results are ranked by similarity."
+    },
+    {
+      "q": "When should I use L2 distance instead of another metric?",
+      "a": "L2 distance gives the straight-line gap between vectors, so it fits ranking and thresholding where that gap is the score you want to show or filter on."
+    }
+  ]
+}

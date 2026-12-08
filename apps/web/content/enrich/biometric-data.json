@@ -1,0 +1,24 @@
+{
+  "slug": "biometric-data",
+  "sourceHash": "e35e3e97edcf430b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Biometric data icon for identity records",
+  "description": "A biometric data icon marks stored fingerprint, face or voice records, and it appears on privacy settings and consent screens.",
+  "overview": "Biometric data covers the fingerprint, face and voice records a product keeps when it verifies identity. Teams building account security or compliance flows use the concept to show people what is stored and why. It appears wherever that data is collected, reviewed or removed, including consent and privacy settings.",
+  "useCases": [
+    "The consent step where a user agrees to fingerprint enrolment on a mobile app",
+    "Privacy settings panel listing the face data a service holds",
+    "Account deletion screen that confirms removal of a biometric template"
+  ],
+  "faqs": [
+    {
+      "q": "What counts as biometric data in a product?",
+      "a": "It is a fingerprint, face or voice record kept as data, used to recognise or verify a person. The icon stands for that stored record rather than the scan itself."
+    },
+    {
+      "q": "Where should a biometric data icon appear in an interface?",
+      "a": "Use it on screens about privacy, consent and account security, such as settings that list stored biometric templates or steps that ask for enrolment."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "transfer-pending",
+  "sourceHash": "28d1b564ec14fb52",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Transfer pending icon for money in transit",
+  "description": "A transfer pending icon marks payments that are still processing. Place it next to in-transit amounts and waiting transfer rows.",
+  "overview": "A transfer pending state tells a user that money has left one side of a transaction and has not reached the other yet. In a banking product it appears on payment rows, account balances that include in-transit funds, and status labels for a processing transfer. The hourglass between the bank columns keeps the meaning tied to money rather than to a generic wait.",
+  "useCases": [
+    "The status column of a payments list showing a processing transfer",
+    "An account balance line that separates in-transit funds from available money",
+    "The confirmation screen after a user submits a bank transfer"
+  ],
+  "faqs": [
+    {
+      "q": "What does a transfer pending status mean?",
+      "a": "It means the money is on its way but has not reached the destination account yet. The payment has been sent and is still processing."
+    },
+    {
+      "q": "When should I show the transfer pending icon instead of a checkmark?",
+      "a": "Show it while a payment is in transit and the outcome is not final. Once the funds arrive, the row can move to a completed state with a checkmark."
+    }
+  ]
+}

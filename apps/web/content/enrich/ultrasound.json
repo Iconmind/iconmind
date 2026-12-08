@@ -1,0 +1,24 @@
+{
+  "slug": "ultrasound",
+  "sourceHash": "e6ef84ed4c6d9d8b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Ultrasound icon for scan and sonogram screens",
+  "description": "Scan requests and sonogram records use the ultrasound icon to show that an image came from a probe rather than another imaging method.",
+  "overview": "For a product team building clinical or imaging software, the ultrasound icon labels anything that comes from a probe: a scan request, a stored sonogram, or a result waiting to be read. It shows up in imaging lists, appointment records and patient files where staff need to tell one scan type from another at a glance.",
+  "useCases": [
+    "The imaging type column of a patient's scan history",
+    "A booking form field for choosing the scan a patient needs",
+    "The status badge on a sonogram result awaiting review"
+  ],
+  "faqs": [
+    {
+      "q": "What does the ultrasound icon mean?",
+      "a": "It represents a scan taken with a probe, so it marks sonogram images, scan requests and imaging records in a medical interface."
+    },
+    {
+      "q": "Where should the ultrasound icon appear in a medical app?",
+      "a": "Use it wherever a scan type is named or chosen: imaging history lists, appointment booking forms and result records that need to be told apart from other scan types."
+    }
+  ]
+}

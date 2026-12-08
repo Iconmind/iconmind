@@ -1,0 +1,24 @@
+{
+  "slug": "throw-error",
+  "sourceHash": "ee466ddc9e29aa46",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Throw icon for raising an error",
+  "description": "A throw step sends an error out of the current block to whoever called it. The Throw icon labels that step in a workflow.",
+  "overview": "In a workflow, a throw step ends the current block by sending an error outward, leaving the caller to deal with it. Product teams use it to make failure paths explicit, so a reviewer can see where an error leaves one part of the flow and who receives it. It shows up in error handling branches and step lists of workflow builders, often searched as raise-error.",
+  "useCases": [
+    "The error branch of a workflow step that hands a failure to the caller",
+    "A step list in a workflow editor showing where a block stops and raises an error",
+    "The failure path of an automation where an exception leaves the current block"
+  ],
+  "faqs": [
+    {
+      "q": "What does a throw step do in a workflow?",
+      "a": "It ejects the error out of the current block and makes it somebody else's problem, so the caller receives the error and decides what happens next."
+    },
+    {
+      "q": "When should I use the Throw icon instead of a plain error icon?",
+      "a": "Use it where the point is passing an error out of a block to a caller, not just flagging that something failed. It fits error handling branches and step lists."
+    }
+  ]
+}

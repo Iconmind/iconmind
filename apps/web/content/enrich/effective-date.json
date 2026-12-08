@@ -1,0 +1,24 @@
+{
+  "slug": "effective-date",
+  "sourceHash": "494fc8a5b867366e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Effective date icon for valid-from records",
+  "description": "The effective date icon marks the day a record becomes the true version, used in history tables and audit views.",
+  "overview": "An effective date records the moment a row starts being the true version of a record, so a table can hold several versions of the same thing over time. Teams building data models use it to separate current values from earlier ones, and to answer questions about what was true on a given day.",
+  "useCases": [
+    "The valid-from column in a slowly changing dimension table",
+    "A record history panel showing when each version took effect",
+    "The start date field on a form for a new price or address"
+  ],
+  "faqs": [
+    {
+      "q": "What does an effective date mean in a data model?",
+      "a": "It is the day a row starts being the true version of a record. Earlier rows stay in the table with their own effective dates, so the history of a record can be read in order."
+    },
+    {
+      "q": "How is an effective date different from a start date?",
+      "a": "People search for both terms, and they usually mean the same column: the point from which a row is valid. A start date can also describe a project or contract, while an effective date is tied to when a record becomes true."
+    }
+  ]
+}

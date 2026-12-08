@@ -1,0 +1,24 @@
+{
+  "slug": "device-code",
+  "sourceHash": "b444b31514b9a0ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Device code icon for activation code entry",
+  "description": "The device code icon stands for the short code you read on one screen and type on another, used in sign-in and activation screens.",
+  "overview": "A device code lets someone start a sign-in on a device with no keyboard, such as a TV or a console, then finish it by typing the short code into a browser on a phone or laptop. In a product it appears on the screen that displays the code and on the page where the code is entered, so both ends of the flow stay recognisable. Searches for device code flow and tv login usually land here.",
+  "useCases": [
+    "The code display step of a TV or console sign-in screen",
+    "The enter code field on the browser page that completes device activation",
+    "The waiting state shown while the other device confirms the code"
+  ],
+  "faqs": [
+    {
+      "q": "What does a device code icon mean?",
+      "a": "It marks the short code shown on one device that the user reads and types into another device to finish signing in, as in the device code flow."
+    },
+    {
+      "q": "Where does the device code icon appear in a sign-in flow?",
+      "a": "On the screen that displays the code, on the page where the activation code is entered, and in the waiting state while the second device confirms."
+    }
+  ]
+}

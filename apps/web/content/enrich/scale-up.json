@@ -1,0 +1,24 @@
+{
+  "slug": "scale-up",
+  "sourceHash": "be889ca9c373a293",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scale up icon for adding capacity to a service",
+  "description": "Use the scale up icon on buttons that grow a deployment to more instances or add capacity to a running service.",
+  "overview": "Scale up covers the moment a team gives a running service more room: a bigger instance, extra replicas, or added capacity under load. In a cloud console it usually sits on the action that changes a deployment's size, next to the current instance count. People also reach for it when they search for scale out or add capacity.",
+  "useCases": [
+    "The resize control on a compute instance detail page",
+    "A deployment row action that raises the replica count",
+    "The capacity step of a service scaling form"
+  ],
+  "faqs": [
+    {
+      "q": "Does the scale up icon mean more instances or a bigger one?",
+      "a": "Both readings fit: the icon covers growing to bigger or more instances, so it suits any control that adds capacity to a service."
+    },
+    {
+      "q": "Where does a scale up icon appear in a cloud console?",
+      "a": "It usually marks the action that changes a deployment's size, such as a resize button on an instance page or a control that raises the replica count."
+    }
+  ]
+}

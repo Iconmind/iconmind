@@ -1,0 +1,24 @@
+{
+  "slug": "weak-crypto",
+  "sourceHash": "a004f79b5eb7a8f4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Weak crypto icon for broken algorithm warnings",
+  "description": "The weak crypto icon marks a cipher or hash that no longer holds, shown in security audits and algorithm checklists.",
+  "overview": "Weak crypto covers any cipher or hash that no longer holds up, such as MD5 or another broken algorithm. Teams building security tools use it to flag findings in audits, dependency scans and configuration reviews, so the problem is visible before someone relies on it.",
+  "useCases": [
+    "A finding row in a security audit report listing an outdated hash",
+    "The warning badge on a weak cipher entry in a cryptography settings screen",
+    "A dependency scan result flagging a library that still uses MD5"
+  ],
+  "faqs": [
+    {
+      "q": "What does the weak crypto icon mean?",
+      "a": "It stands for a cipher or hash that no longer holds, drawn as an open lock with a cross. Use it wherever a broken algorithm is reported or flagged."
+    },
+    {
+      "q": "When should I show the weak crypto icon instead of a general warning?",
+      "a": "Show it when the finding names a specific algorithm, such as MD5 or a weak cipher, rather than a general security warning. It points to the algorithm itself, not the whole system."
+    }
+  ]
+}

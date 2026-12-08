@@ -1,0 +1,24 @@
+{
+  "slug": "document-layout",
+  "sourceHash": "2fb1b60c336262d0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document layout icon for page block analysis",
+  "description": "Document layout icon marking the frame, title and column blocks of a page, used where layout analysis and reading order are shown.",
+  "overview": "For teams working with scanned pages or generated documents, document layout describes how a page is divided into a frame, a title and columns, and the order in which those blocks are read. Layout analysis output often needs a marker that tells a reader the blocks and their reading order are being shown, not just the raw text. The icon appears wherever page blocks are inspected or corrected.",
+  "useCases": [
+    "The block list panel of a layout analysis tool, beside each detected title and column",
+    "A reading order preview on a document review screen before text extraction runs",
+    "The page blocks overlay in a multimodal model's document inspection view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the document layout icon represent?",
+      "a": "It represents the block structure of a page: the frame, the title and two columns, which is how layout analysis divides a document before reading order is set."
+    },
+    {
+      "q": "Where does a document layout icon belong in an interface?",
+      "a": "Next to layout analysis results, page block lists and reading order views, so a user can tell that the structure of the page is being shown rather than plain text."
+    }
+  ]
+}

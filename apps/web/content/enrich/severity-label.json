@@ -1,0 +1,24 @@
+{
+  "slug": "severity-label",
+  "sourceHash": "2231ba8b55142274",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Severity label icon for risk tiers",
+  "description": "Severity label icon: a tag that rates how bad something is on a scale. It marks moderation queues and risk review rows.",
+  "overview": "A severity label gives a rating to a piece of content or an event so a team can sort what needs attention first. In a product it usually sits next to a flagged item, in a filter for risk tiers, or in the column that records how bad a case was judged to be.",
+  "useCases": [
+    "The risk column of a moderation queue listing flagged items",
+    "A filter control for picking a harm severity tier",
+    "The header of a review panel showing one case's assigned level"
+  ],
+  "faqs": [
+    {
+      "q": "What does a severity label icon represent?",
+      "a": "It represents a tag that rates how bad something is on a scale, so a reviewer can see the assigned level at a glance."
+    },
+    {
+      "q": "Where does a severity label belong in an interface?",
+      "a": "Next to a flagged item, in a risk tier filter, or in the column that records the level a case was given."
+    }
+  ]
+}

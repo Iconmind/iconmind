@@ -1,0 +1,24 @@
+{
+  "slug": "data-warehouse",
+  "sourceHash": "a9bb42739bf0cee4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data warehouse icon for OLAP storage",
+  "description": "A data warehouse icon marks the central store that analytical queries read from, shown in storage and OLAP areas of a data platform.",
+  "overview": "A data warehouse is the central store a team keeps its data in so analytical queries can run against it. In a product, the concept appears wherever people choose or manage that store: connection settings, storage sections and the panels that report on what is held there. Searchers often look for it under names like lakehouse or OLAP.",
+  "useCases": [
+    "The storage section of a data platform's settings, listing the central analytical store",
+    "A connection setup screen where a team points its tooling at the warehouse",
+    "The OLAP area of an analytics dashboard, showing where query results come from"
+  ],
+  "faqs": [
+    {
+      "q": "What does the data warehouse icon represent?",
+      "a": "It represents a data warehouse: everything kept in one central store for analytical queries, rather than spread across separate operational systems."
+    },
+    {
+      "q": "Where does a data warehouse icon belong in an interface?",
+      "a": "It fits storage and connection areas of a data platform, such as settings that name the central store or panels that show where analytical queries read from."
+    }
+  ]
+}

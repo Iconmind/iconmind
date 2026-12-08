@@ -1,0 +1,24 @@
+{
+  "slug": "pod-template",
+  "sourceHash": "a21639f13018b13a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pod template icon for pod specs",
+  "description": "The Pod template icon represents the spec every pod is stamped from, used where a pod definition is written or reviewed.",
+  "overview": "A pod template is the reusable spec that new pods are stamped from, so a product that manages workloads needs a way to point at that definition. The icon marks the place where the spec lives: a manifest file, a form for editing it, or a list row for a template that other workloads reference. Searches for pod spec or pod manifest usually land here, since the template is the definition itself.",
+  "useCases": [
+    "The template field in a workload creation form, where the pod spec is entered",
+    "A row in the templates list that opens the stored pod definition for editing",
+    "The manifest editor tab that holds the pod spec for a deployment"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a pod template and a pod?",
+      "a": "A pod template is the spec that pods are stamped from. It holds the definition, while each pod is an instance created from that definition when the workload runs."
+    },
+    {
+      "q": "When would I use the pod template icon in an interface?",
+      "a": "Use it wherever the pod spec itself is the subject: a manifest editor, a template list, or the template field of a workload form. It points at the definition, not at a running pod."
+    }
+  ]
+}

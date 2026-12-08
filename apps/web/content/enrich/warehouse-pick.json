@@ -1,0 +1,24 @@
+{
+  "slug": "warehouse-pick",
+  "sourceHash": "786f4d6ead2f2a79",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Warehouse pick icon for order picking",
+  "description": "A warehouse pick icon stands for an item taken off the shelf for an order. It shows up in picking lists and stock screens.",
+  "overview": "Warehouse pick covers the moment a stock item is located on the shelf and taken for an order, the step between a picking list and a packed parcel. In a commerce or shipping product it marks confirmed picks in fulfilment queues, stock views and order status timelines, so staff and support teams can see that an item has left its location.",
+  "useCases": [
+    "The confirmed state on a line in a warehouse picking list",
+    "A stock location row showing the item has been taken off the shelf",
+    "The order status timeline in a fulfilment dashboard, after pick and before pack"
+  ],
+  "faqs": [
+    {
+      "q": "What does the warehouse pick icon mean?",
+      "a": "It shows a warehouse roof over a check: the item has been found on the shelf and taken off it for an order. It marks a completed pick rather than a planned one."
+    },
+    {
+      "q": "Where does a warehouse pick icon belong in an order flow?",
+      "a": "Between the picking list and packing. Use it on confirmed pick lines, stock location rows and order status timelines, so staff can see the item has been taken before it is packed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "cost-filter",
+  "sourceHash": "c0c592adbb3d10a9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cost filter icon for filtering spend",
+  "description": "Use the cost filter icon on billing screens to narrow spend by service, project or tag before reading the totals.",
+  "overview": "Teams that run cloud services need a way to cut a large bill down to the part they care about. A cost filter lets someone narrow spending by service, project or tag so a report shows only the relevant line items. It appears in billing dashboards, budget views and cost reports, usually as a control above a table or chart.",
+  "useCases": [
+    "The filter bar above a cloud billing dashboard, narrowing spend by service",
+    "A budget report screen where a project tag limits the costs shown",
+    "The control that switches a cost chart between service and tag groupings"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cost filter icon mean?",
+      "a": "It stands for filtering spending by service, project or tag, so a cost view shows only the line items someone selected."
+    },
+    {
+      "q": "Where should a cost filter icon appear in a billing interface?",
+      "a": "Place it on the control that narrows spend, such as the filter bar above a cost table or the selector that limits a report to one project or tag."
+    }
+  ]
+}

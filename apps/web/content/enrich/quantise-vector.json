@@ -1,0 +1,24 @@
+{
+  "slug": "quantise-vector",
+  "sourceHash": "d5211af348856b83",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Quantise vector icon for compressed embeddings",
+  "description": "The quantise vector icon stands for storing an embedding in fewer bits, and it marks the compression step in a retrieval pipeline.",
+  "overview": "Quantisation trades precision for space: an embedding is stored in fewer bits so an index holds more vectors and answers faster. In a retrieval product it appears wherever someone sets storage precision, such as int8 or binary quantisation, and in the pipeline view that shows how vectors are prepared before search.",
+  "useCases": [
+    "The compression setting on a vector index configuration screen",
+    "A pipeline step showing embeddings converted to int8 before indexing",
+    "The storage precision selector in a retrieval settings panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the quantise vector icon mean?",
+      "a": "It represents a vector stored in fewer bits, the compression step that reduces embedding precision before vectors go into an index."
+    },
+    {
+      "q": "Where does a quantise vector icon appear in a retrieval tool?",
+      "a": "It marks controls and pipeline steps for scalar quantisation, int8 vectors or binary quantisation, where embeddings are compressed before indexing."
+    }
+  ]
+}

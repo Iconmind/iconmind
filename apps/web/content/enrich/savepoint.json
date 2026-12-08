@@ -1,0 +1,24 @@
+{
+  "slug": "savepoint",
+  "sourceHash": "39cf3d5475095316",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Savepoint icon for nested transaction marks",
+  "description": "A savepoint icon marks a named point inside a transaction that you can roll back to without undoing the whole unit of work.",
+  "overview": "A savepoint is a named marker set inside a running transaction, so part of the work can be undone while the rest continues. For anyone building database tooling or a query console, the concept shows up wherever partial rollback and nested transaction steps are exposed. It is also searched as checkpoint sql, which points to the same idea of a point you can return to.",
+  "useCases": [
+    "The statement list in a SQL console, marking where a partial rollback can start",
+    "A transaction detail panel showing the savepoint a nested step rolls back to",
+    "The recovery step of a migration script that restores part of a batch"
+  ],
+  "faqs": [
+    {
+      "q": "What does a savepoint mean in a transaction?",
+      "a": "It is a marked place inside a transaction that you can roll back to. Work done after the savepoint is undone, while the rest of the transaction stays in place."
+    },
+    {
+      "q": "When would I use a savepoint instead of rolling back the whole transaction?",
+      "a": "When only part of the work should be undone. A savepoint lets a nested step or a single statement be reversed while the surrounding transaction continues."
+    }
+  ]
+}

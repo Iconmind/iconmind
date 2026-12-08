@@ -1,0 +1,24 @@
+{
+  "slug": "nullable",
+  "sourceHash": "d559e8892acfa4ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Nullable icon for optional value fields",
+  "description": "The Nullable icon marks a value that may hold nothing at all, so forms and API fields can show that empty is allowed.",
+  "overview": "For anyone building a product, nullable means a value can legitimately hold nothing, and the interface has to say so rather than treat empty as an error. The icon appears next to form fields, API schema rows and data tables where an optional value is expected. Developers also search for it as optional-type when marking a column or parameter that accepts null.",
+  "useCases": [
+    "The column header of a database table where nulls are allowed",
+    "A form field marked as optional before the user submits it",
+    "The parameter row of an API schema that accepts a null value"
+  ],
+  "faqs": [
+    {
+      "q": "What does a nullable value mean?",
+      "a": "It means the value may be absent: the box can hold something or nothing, and both are valid. Interfaces use the icon to show that empty is allowed rather than an error."
+    },
+    {
+      "q": "Where should the Nullable icon appear in an interface?",
+      "a": "Next to any field, column or parameter that accepts an empty value, such as an optional form input, a database column that allows nulls, or an API schema row."
+    }
+  ]
+}

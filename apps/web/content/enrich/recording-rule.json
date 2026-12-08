@@ -1,0 +1,24 @@
+{
+  "slug": "recording-rule",
+  "sourceHash": "e696b09c4efe9f70",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Recording rule icon for stored metric queries",
+  "description": "Recording rule icon: a query computed ahead of time and kept as a stored point, so charts and alerts read the saved result.",
+  "overview": "A recording rule takes a query you would otherwise run on every dashboard load or alert check and computes it ahead of time, saving the output as a new metric. For anyone building monitoring or analytics tooling, that means the heavy work happens once on a schedule and the interface reads a stored result. It shows up wherever rule groups are configured and wherever saved metrics are listed alongside the raw ones.",
+  "useCases": [
+    "The rule group editor where a new recording rule is named and given its query",
+    "A metrics list that separates precomputed metrics from raw series",
+    "The alert rule form that points at a stored metric instead of a live query"
+  ],
+  "faqs": [
+    {
+      "q": "What does a recording rule actually store?",
+      "a": "It stores the result of a query that was computed ahead of time, saved as a new metric. Dashboards and alerts then read that stored point rather than running the query again."
+    },
+    {
+      "q": "How is a recording rule different from an alert rule?",
+      "a": "A recording rule computes a query ahead of time and keeps the result as a metric. An alert rule evaluates a condition and fires when it is met, and it can read a precomputed metric produced by a recording rule."
+    }
+  ]
+}

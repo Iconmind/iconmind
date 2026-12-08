@@ -1,0 +1,24 @@
+{
+  "slug": "card-add",
+  "sourceHash": "56b84c8330f101e5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Add card icon for saving a new payment method",
+  "description": "The add card icon stands for saving a new payment card to an account, and it labels the control that opens the card form.",
+  "overview": "For a product team, the add card concept covers the step where a customer saves a new payment card to their account, either during checkout or from a billing settings page. The icon labels the control that opens the card entry form, so it needs to read clearly next to the saved cards already on file. People often find it by searching for add payment method.",
+  "useCases": [
+    "The button that opens the card entry form on a checkout payment step",
+    "A billing settings page listing saved cards, with a control to save a new card",
+    "The empty state shown when an account has no payment method on file"
+  ],
+  "faqs": [
+    {
+      "q": "What does the add card icon mean?",
+      "a": "It stands for saving a new payment card to an account. The card shape with a plus under the band shows a card being added, so the icon marks the action rather than a card already on file."
+    },
+    {
+      "q": "Where should the add card icon appear in a checkout?",
+      "a": "Place it on the control that opens the card entry form, and on the empty state when no payment method is saved yet. Keep it distinct from the icons for cards already on file."
+    }
+  ]
+}

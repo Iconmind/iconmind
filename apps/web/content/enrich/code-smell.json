@@ -1,0 +1,24 @@
+{
+  "slug": "code-smell",
+  "sourceHash": "226c782cd7b265b3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Code smell icon for refactor and anti-pattern",
+  "description": "Review screens use the code smell icon to flag code that works but hints at something off, pointing toward a refactor.",
+  "overview": "A code smell is code that runs correctly but signals a deeper problem, such as duplication or a structure that will be hard to change later. For a team building a product, the concept gives reviewers and maintainers a shared label for these warnings before they turn into defects. It shows up in code review tools, static analysis reports and quality dashboards, often next to files marked as needing a refactor.",
+  "useCases": [
+    "A static analysis report listing files flagged as smelly code",
+    "The review comment marker that labels a change as an anti-pattern",
+    "A quality dashboard row showing a module that needs refactor work"
+  ],
+  "faqs": [
+    {
+      "q": "What does a code smell mean?",
+      "a": "It is code that works but tells you something is off, such as duplication or awkward structure. It is not a bug, but it points to a place worth reviewing and possibly refactoring."
+    },
+    {
+      "q": "When should the code smell icon appear in a review tool?",
+      "a": "When a reviewer or analysis tool wants to flag smelly code that still runs, so the team can decide whether it needs a refactor before the problem grows."
+    }
+  ]
+}

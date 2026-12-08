@@ -1,0 +1,24 @@
+{
+  "slug": "tpu",
+  "sourceHash": "f47f62c39937c61c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "TPU icon for matrix accelerator chips",
+  "description": "A TPU icon marks a tensor processing unit, the matrix accelerator used for training work, on compute and hardware screens.",
+  "overview": "A TPU is a chip grown for tensors, a matrix accelerator built for training, so the icon gives compute teams a compact way to label that hardware wherever it is listed or selected. It shows up when someone picks an accelerator type, reads a hardware inventory, or checks which chip a training job will run on.",
+  "useCases": [
+    "The accelerator type selector in a training job setup form",
+    "A hardware inventory row listing each chip and its role",
+    "The compute summary panel that names the chip behind a running job"
+  ],
+  "faqs": [
+    {
+      "q": "What does the TPU icon represent?",
+      "a": "It represents a TPU, a tensor processing unit: a chip grown for tensors and a matrix accelerator built for training. The icon is a single-colour line drawing used to label that hardware."
+    },
+    {
+      "q": "Where does a TPU icon belong in a compute interface?",
+      "a": "Place it wherever accelerator hardware is named: a hardware inventory row, an accelerator type selector in a job form, or a compute summary that shows which chip a training job uses."
+    }
+  ]
+}

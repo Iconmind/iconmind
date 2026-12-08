@@ -1,0 +1,24 @@
+{
+  "slug": "idempotent-post",
+  "sourceHash": "9ffdde2072daf438",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Idempotent POST icon for safe retry logic",
+  "description": "The Idempotent POST icon marks requests that can be sent twice without changing the result, shown on API settings and retry controls.",
+  "overview": "For anyone building an API client or a checkout flow, an idempotent POST means a request can be sent again without creating a second record or charging a card twice. The icon marks the places where that guarantee is configured or explained, such as key fields, retry settings and request logs. It also gives support and API docs a single mark for the idempotency key concept.",
+  "useCases": [
+    "The idempotency key field on an API request builder form",
+    "A retry policy setting in an HTTP client configuration panel",
+    "The duplicate safe state shown in a request log after a repeated send"
+  ],
+  "faqs": [
+    {
+      "q": "What does an idempotent POST mean?",
+      "a": "It is a POST request that can be sent more than once and still leaves the same result, so a retry after a timeout does not create a duplicate record or repeat a charge."
+    },
+    {
+      "q": "Where does the idempotency key fit in?",
+      "a": "The client sends an idempotency key with the request, and the server uses it to recognise a repeat, returning the original result instead of processing the request again."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "null-fill",
+  "sourceHash": "11300646b9f9044e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Null fill icon for missing value imputation",
+  "description": "Filling gaps in a column is what the Null fill icon marks. Use it on data quality panels and imputation steps in a pipeline.",
+  "overview": "Null fill covers the step where missing values in a column are replaced with a default before the data moves on. For a team building a data product, it marks the point where a gap is closed on purpose rather than left to break a later step. It shows up in data quality panels, pipeline configuration and column profiling views.",
+  "useCases": [
+    "The imputation step in a data cleaning pipeline before a join",
+    "A column profile panel flagging rows where missing values were replaced",
+    "The default value field in a table schema editor"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Null fill icon mean?",
+      "a": "It represents replacing missing values with a default, so a gap in a row is filled rather than left empty. The dot in the row shows the filled value in place."
+    },
+    {
+      "q": "Where does a null fill control appear in a data tool?",
+      "a": "Usually in data quality and pipeline settings, next to a column that has missing values, where you choose the default that fills the gaps before the data is used."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "tool-registry",
+  "sourceHash": "876705dd32d7deed",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tool registry icon for agent tool catalogues",
+  "description": "A tool registry icon marks the list of tools an agent may call, used in agent configuration and permission reviews.",
+  "overview": "A tool registry is the catalogue an agent consults to know which tools it may call. Product teams use it to review, add or remove entries before an agent goes live, and to check the allowlist when an agent fails to reach something it needs.",
+  "useCases": [
+    "The available tools list on an agent configuration screen",
+    "A permission review step before an agent is deployed",
+    "The empty state shown when an agent has no tools in its catalogue"
+  ],
+  "faqs": [
+    {
+      "q": "What does a tool registry icon represent?",
+      "a": "It represents the catalogue of every tool an agent is allowed to call, so it fits screens where that list is set up, reviewed or checked."
+    },
+    {
+      "q": "Where does a tool registry icon belong in an agent interface?",
+      "a": "On agent configuration and permission screens, next to the list of available tools, and in empty states where no tools have been added yet."
+    }
+  ]
+}

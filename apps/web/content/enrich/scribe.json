@@ -1,0 +1,24 @@
+{
+  "slug": "scribe",
+  "sourceHash": "979bb5789b52f46f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scribe icon for incident timeline notes",
+  "description": "The scribe icon marks the person who records what happens and when during an incident, shown in role lists and timeline views.",
+  "overview": "During an incident, someone has to write down what happened and when, so the record survives after the call ends. The scribe role covers that job, and the icon marks it wherever a team assigns roles or reads the timeline. It also fits a note taker label in a response checklist, next to the other roles named for the same event.",
+  "useCases": [
+    "The role assignment row of an incident response checklist",
+    "A timeline entry showing who recorded each update",
+    "The attendee list on an incident review page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the scribe icon mean in an incident?",
+      "a": "It marks the note taker role: the person who writes down what happens and when during an incident, so the team has a record of the event."
+    },
+    {
+      "q": "Where should a scribe icon appear in an incident tool?",
+      "a": "Next to the assigned note taker in a role list, on timeline entries that show who recorded an update, and on incident review pages that list attendees."
+    }
+  ]
+}

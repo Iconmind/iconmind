@@ -1,0 +1,24 @@
+{
+  "slug": "agent-state",
+  "sourceHash": "b57418a960160375",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent state icon for status and lifecycle",
+  "description": "Agent state icon shows the current status, mode or phase of an agent, used in run lists and detail panels.",
+  "overview": "Agent state covers what an agent is doing right now: its status, mode or phase in the lifecycle. Teams building agent products use it to label a run as queued, active or finished, and to show which phase an agent has reached. It appears wherever someone checks on an agent, from a run list to a detail panel.",
+  "useCases": [
+    "The status column of a run list showing each agent's current phase",
+    "A detail panel header that reports what an agent is doing right now",
+    "Filter controls for narrowing runs by lifecycle phase or mode"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent state icon mean?",
+      "a": "It represents what an agent is doing right now, covering its status, mode or phase in the lifecycle. It is a single-colour line drawing used to label agent status in an interface."
+    },
+    {
+      "q": "Where should I place an agent state icon in a UI?",
+      "a": "Put it next to the status value on a run list or detail panel, so the current phase reads at a glance. It also works as a label on filters that narrow runs by status or mode."
+    }
+  ]
+}

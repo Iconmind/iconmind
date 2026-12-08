@@ -1,0 +1,24 @@
+{
+  "slug": "base-image",
+  "sourceHash": "cd0e1eafdd45ace0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Base image icon for container build files",
+  "description": "A base image icon marks the starting layer in a container build, shown next to the FROM line and the parent entry in image details.",
+  "overview": "A base image is the starting layer of a container build: the parent that every other instruction is added on top of. Teams building software use it to record which starting point an image was built from, so builds can be repeated and the origin of a running container can be traced. In a product it appears in build file editors, image detail views and dependency listings that show where a stack begins.",
+  "useCases": [
+    "The FROM line of a Dockerfile editor, marking the starting layer of the build",
+    "The parent image field on a container image detail page",
+    "A dependency list that shows which official image a service is built on"
+  ],
+  "faqs": [
+    {
+      "q": "What does a base image mean in a container build?",
+      "a": "It is the starting layer that every other layer is built upon. In a build file it is named on the FROM line, and the rest of the instructions add to it."
+    },
+    {
+      "q": "When should I use the base image icon instead of a generic container icon?",
+      "a": "Use it when the point is the starting layer itself, such as the FROM line or the parent entry in image details. A generic container icon suits a running service or a whole image."
+    }
+  ]
+}

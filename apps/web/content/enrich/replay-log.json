@@ -1,0 +1,24 @@
+{
+  "slug": "replay-log",
+  "sourceHash": "0730ac8fcd936a65",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Replay log icon for agent run history",
+  "description": "Reopening a past agent run starts from the replay log icon, shown on run history lists and trace detail views.",
+  "overview": "A replay log is the record an agent run leaves behind, kept so the same run can be opened again and followed step by step. For a team building agents, it is the difference between a run that vanishes when it ends and one you can return to when something looks wrong. It shows up in run history lists, trace detail views and the control that starts a replay.",
+  "useCases": [
+    "The run history list in an agent dashboard, next to each completed execution",
+    "A trace detail view where a developer steps through the recorded calls of one run",
+    "The control that starts a replay of a stored run from its log"
+  ],
+  "faqs": [
+    {
+      "q": "What does a replay log icon mean?",
+      "a": "It stands for the saved record of an agent run, the log a run can be replayed from. The clipboard carries a play mark to show the record is something you can start again."
+    },
+    {
+      "q": "Where should a replay log icon appear in an agent tool?",
+      "a": "Put it on run history lists, on trace detail views and on the control that starts a replay. It helps people tell a stored run apart from a live one."
+    }
+  ]
+}

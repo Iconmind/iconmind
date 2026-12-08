@@ -1,0 +1,24 @@
+{
+  "slug": "minify",
+  "sourceHash": "323880a388121731",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Minify icon for compressing code output",
+  "description": "The minify icon marks the build step that compresses code for shipping, so the same program takes far fewer bytes.",
+  "overview": "Minify means shipping the same program in far fewer bytes, so a build step compresses code before it goes out. For anyone building a product, it is the label that separates the readable source from the compressed output that actually loads. It shows up in build settings, bundle reports and release checklists, and people also search for it as compress code.",
+  "useCases": [
+    "The build settings panel where compression is switched on for a release",
+    "A bundle report row showing the compressed size of each output file",
+    "The release checklist step that confirms code was compressed before shipping"
+  ],
+  "faqs": [
+    {
+      "q": "What does the minify icon mean?",
+      "a": "It stands for the same program in far fewer bytes, compressed for shipping. It labels the build step that shrinks code before release."
+    },
+    {
+      "q": "Where does a minify icon appear in a build tool?",
+      "a": "Usually next to build settings, bundle size reports and release checklists, anywhere the compressed output is configured or reviewed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "log-rotation",
+  "sourceHash": "e9950a7ad248b27e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Log rotation icon for swapping log files",
+  "description": "Log rotation icon: it stands for rolling a log file over to a new one, used in storage settings and scheduled job lists.",
+  "overview": "Log rotation keeps a growing log file from filling a disk: the current file is closed, moved aside and a fresh one takes its place. In a product, the concept shows up wherever someone schedules that swap, checks disk usage or reviews which files were rolled over. It is the marker for the job that runs on a timer rather than a one-off action.",
+  "useCases": [
+    "The schedule row of a logrotate job in an observability settings page",
+    "A disk usage panel where an old log file is marked as rolled over",
+    "The confirmation step before a maintenance task rotates logs on a server"
+  ],
+  "faqs": [
+    {
+      "q": "What does the log rotation icon mean?",
+      "a": "It stands for the swap of a current log file for a fresh one, the step where an existing file is closed and moved aside so logging can continue in a new file."
+    },
+    {
+      "q": "Where does a log rotation icon belong in an interface?",
+      "a": "Next to a scheduled job that rotates logs, in a storage or disk usage view, or on the control that confirms a roll over of an existing log file."
+    }
+  ]
+}

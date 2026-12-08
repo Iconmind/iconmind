@@ -1,0 +1,24 @@
+{
+  "slug": "similarity-search",
+  "sourceHash": "6eacdfdc0ded826c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Similarity search icon for closest match",
+  "description": "Similarity search icon, used where a screen ranks items by how close they are and shows the nearest neighbours first.",
+  "overview": "Similarity search covers the retrieval step where a system takes one item and returns the ones closest to it, ranked by likeness rather than an exact keyword. Product teams use it in retrieval and search features, from document lookup to recommendation panels that show the nearest neighbours to a chosen record.",
+  "useCases": [
+    "The results list of a retrieval feature, ranked by closest match to a query",
+    "A recommendation panel showing items alike to the one currently open",
+    "The empty state of a search box that falls back to nearest neighbour results"
+  ],
+  "faqs": [
+    {
+      "q": "What does the similarity search icon mean?",
+      "a": "It represents finding what is most like a given item: the nearest neighbours in a set, ranked by how close each one is to the query rather than by an exact match."
+    },
+    {
+      "q": "Where does a similarity search icon appear in an interface?",
+      "a": "It fits results lists, recommendation panels and search states that return the closest match or the items most similar to the one selected."
+    }
+  ]
+}

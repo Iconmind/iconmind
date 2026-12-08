@@ -1,0 +1,24 @@
+{
+  "slug": "rollout",
+  "sourceHash": "04cc7ea6d7f0649a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rollout icon for gradual release to users",
+  "description": "A rollout icon marks a release that reaches a few users first and then everyone, used in release dashboards and feature flag screens.",
+  "overview": "A rollout means a change reaches users in stages rather than all at once: a small group first, then more, then everyone. Teams use it to limit the blast radius of a release and to watch behaviour before widening it. In a product it appears wherever a release or feature flag is tracked, such as a delivery dashboard or a flag's targeting panel.",
+  "useCases": [
+    "The release status column of a delivery dashboard, showing which stage a change has reached",
+    "A feature flag's targeting panel where the percentage of users is set",
+    "The confirmation step before widening a release from a test group to all users"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rollout icon mean in a release tool?",
+      "a": "It marks a release that goes out in stages, to a few users first and then to more, rather than switching on for everyone at once."
+    },
+    {
+      "q": "When should I use the rollout icon instead of a general release icon?",
+      "a": "Use it where the staged progress matters, such as a flag's targeting panel or a dashboard column that shows how far a change has reached."
+    }
+  ]
+}

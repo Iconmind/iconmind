@@ -1,0 +1,24 @@
+{
+  "slug": "send-back",
+  "sourceHash": "55c93c68e5ecadd9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Send back icon for bounce and reject actions",
+  "description": "Send back icon stands for returning or rejecting an item, shown on message and email screens beside a bounce or reject control.",
+  "overview": "Send back covers the action of returning an item to whoever sent it, whether that means bouncing a message or rejecting a delivery. In a product it appears wherever a user can push something back rather than keep or accept it, such as a message that cannot be delivered or a request that is turned down. Teams also search for it as send to sender when labelling that control.",
+  "useCases": [
+    "The bounce option on a message that could not be delivered to its recipient",
+    "A reject button on an incoming request in an admin queue",
+    "The return to sender action in an email client's message menu"
+  ],
+  "faqs": [
+    {
+      "q": "What does the send back icon mean?",
+      "a": "It stands for returning an item to whoever sent it, covering bounce or reject actions rather than accepting or keeping what arrived."
+    },
+    {
+      "q": "When should I use a send back icon instead of a plain arrow?",
+      "a": "Use it where the action returns an item to its sender, such as bouncing a message or rejecting a request, so the control reads as a return rather than simple navigation."
+    }
+  ]
+}

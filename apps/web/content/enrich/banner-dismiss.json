@@ -1,0 +1,24 @@
+{
+  "slug": "banner-dismiss",
+  "sourceHash": "711756c35765092d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dismiss banner icon for closing a notice bar",
+  "description": "The dismiss banner icon marks the control that clears a notice bar from the screen. It appears on alert strips in a product.",
+  "overview": "A notice bar only helps while it is relevant, so a product needs a clear way to clear it. The dismiss banner icon marks that control at the end of an alert strip or announcement bar, giving people a single, recognisable spot to close the notice and return the screen to its normal layout.",
+  "useCases": [
+    "The close control at the right end of a site-wide announcement bar",
+    "A cookie or policy notice strip pinned above the page header",
+    "The dismiss action on an in-app alert bar warning about a failed sync"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dismiss banner icon mean?",
+      "a": "It marks the control that closes a notice bar and removes it from the layout. People read it as close notice, so the bar disappears rather than collapsing into a smaller state."
+    },
+    {
+      "q": "Where should a dismiss banner control sit?",
+      "a": "Place it at the end of the notice bar, away from the message text, so the close notice action is easy to find and does not compete with any link inside the bar."
+    }
+  ]
+}

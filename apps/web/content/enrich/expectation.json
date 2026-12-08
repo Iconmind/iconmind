@@ -1,0 +1,24 @@
+{
+  "slug": "expectation",
+  "sourceHash": "3c3dddcf4e4d747b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Expectation icon for data quality checks",
+  "description": "Expectation icon for the rule a dataset has to keep on every load, shown beside assertion results and quality checks.",
+  "overview": "An expectation is the rule a dataset has to keep, written down so it can be asserted on every load rather than checked by hand. Teams building data pipelines use it to state contracts for row counts, nulls and ranges, then read the results after each run. You may also see it filed under data assertion or quality rule.",
+  "useCases": [
+    "The expectations list on a data quality dashboard, showing which rules ran and which failed",
+    "A pass or fail badge beside a table's row count check in a pipeline run summary",
+    "The rule editor where an engineer writes a data contract before a load is allowed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Expectation icon mean in a data pipeline?",
+      "a": "It stands for a rule the data has to keep, a contract asserted on every load. The icon marks where that rule is defined or where its result is reported."
+    },
+    {
+      "q": "Is an expectation the same as a data assertion?",
+      "a": "Yes, the terms are used together: an expectation is the rule, and asserting it is the check run against the data. People also search for it as a quality rule."
+    }
+  ]
+}

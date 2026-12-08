@@ -1,0 +1,24 @@
+{
+  "slug": "percentile",
+  "sourceHash": "ac15a136503efa63",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Percentile icon for p99 latency rank",
+  "description": "The percentile icon stands for a value's position among all the others, used on latency charts and rank readouts in analytics views.",
+  "overview": "A percentile answers where one value stands among all the others, which is why p99 latency and rank readouts lean on it. For anyone building an analytics product, the concept separates a single measurement from its position in the wider distribution. It shows up beside latency charts, performance summaries and any table column that reports a rank.",
+  "useCases": [
+    "The p99 latency figure on a service performance dashboard",
+    "A rank column in a distribution table on an analytics screen",
+    "The position readout beside a chart showing where a value falls"
+  ],
+  "faqs": [
+    {
+      "q": "What does a percentile icon mean in a metrics dashboard?",
+      "a": "It marks a value's position among all the others in a distribution, such as p99 latency, so a reader can see where one measurement stands rather than only its raw number."
+    },
+    {
+      "q": "When should I use the percentile icon instead of a plain chart icon?",
+      "a": "Use it when the screen reports rank or distribution position, for example a p50 p99 summary or a rank column, and a plain chart icon would not say which idea the panel is about."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "saturation-metric",
+  "sourceHash": "ea38f01f86733772",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Saturation icon for maxed out capacity",
+  "description": "On a capacity chart, the saturation icon stands for a resource that has reached its limit and can climb no further.",
+  "overview": "Saturation describes the point where a resource stops responding to more demand: the line climbs, then goes flat. For anyone building a monitoring product, it is the state worth surfacing before users notice slowdowns, because a maxed out resource is a limit, not a trend. It appears on capacity dashboards, resource detail panels and alert rules that fire when a metric plateaus.",
+  "useCases": [
+    "The capacity summary tile on a resource monitoring dashboard",
+    "An alert rule that fires when a metric plateaus near its limit",
+    "The status column of a host list showing maxed out resources"
+  ],
+  "faqs": [
+    {
+      "q": "What does the saturation icon mean?",
+      "a": "It stands for a resource that has climbed to its limit and then gone flat, so more demand no longer raises the value. Teams use it to mark capacity and plateau states on metrics."
+    },
+    {
+      "q": "When should a dashboard show the saturation icon?",
+      "a": "Show it when a metric has stopped rising and sits at its ceiling, such as a resource at maximum load. It signals a limit reached rather than a value still climbing."
+    }
+  ]
+}

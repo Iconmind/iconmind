@@ -1,0 +1,24 @@
+{
+  "slug": "action",
+  "sourceHash": "d71d09aee54ccf77",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Action icon for workflow steps and agent loops",
+  "description": "The Action icon marks the step in a workflow or agent loop that actually does something, shown on run controls and step lists.",
+  "overview": "An action is the point in a workflow or agent loop where a step stops being a plan and does something: it runs, executes or invokes the work. In a product it shows up wherever a builder or operator needs to pick out that step, start it, or read a list of steps and see which one carries out the task.",
+  "useCases": [
+    "The run control on a workflow step card that starts the step",
+    "A step list in an agent loop editor, marking the step that executes work",
+    "The invoke button on a single action node in a pipeline builder"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Action icon mean in a workflow?",
+      "a": "It marks the step that actually does something, as opposed to steps that only prepare or route. In an agent loop it is the step that runs or executes the work."
+    },
+    {
+      "q": "When should I use the Action icon instead of a play icon?",
+      "a": "Use it where the label is about a step in a workflow or agent loop that executes work. The play icon suits a plain start control, while Action names the step itself."
+    }
+  ]
+}

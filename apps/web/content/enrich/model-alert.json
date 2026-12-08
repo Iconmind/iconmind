@@ -1,0 +1,24 @@
+{
+  "slug": "model-alert",
+  "sourceHash": "e0f305297bcf7d03",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model alert icon for model warnings",
+  "description": "The Model alert icon marks a model that has drifted or degraded and needs attention, used in monitoring views and status lists.",
+  "overview": "A model alert tells the people running a product that something is wrong with a model and needs attention. It covers drift, degraded output and outright errors, so the same mark can sit beside a model name in a list or on a detail page. Teams often search for this state as drift, and the icon gives that status a consistent shape across monitoring screens and dashboards.",
+  "useCases": [
+    "The status column of a model registry, marking entries that have drifted",
+    "A monitoring dashboard row where a model's error rate has crossed its threshold",
+    "The header of a model detail page showing a degraded state"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Model alert icon mean?",
+      "a": "It shows a model frame with an alert mark beside it, meaning something is wrong with that model and it needs attention. The problem can be drift, degraded output or an error."
+    },
+    {
+      "q": "When should I show a model alert instead of a generic warning?",
+      "a": "Use it when the warning is about a specific model, such as drift or a degraded state, so the mark points to the model rather than to the page or the system as a whole."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "shield-config",
+  "sourceHash": "ec811334b3ce6d31",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shield config icon for security settings",
+  "description": "The shield config icon stands for security settings you adjust by hand. Use it on a settings screen where protection levels are tuned.",
+  "overview": "Shield config covers the part of a product where someone adjusts how protection behaves: which rules apply, how strict they are, and who can change them. It turns up in admin and account settings, next to policy controls and permission toggles, and often marks the entry point to a security settings screen. Searchers also reach it as configure protection.",
+  "useCases": [
+    "The security settings entry in an account or workspace admin menu",
+    "A policy settings panel where protection levels are adjusted",
+    "The permissions screen where an admin tunes access rules"
+  ],
+  "faqs": [
+    {
+      "q": "What does the shield config icon mean?",
+      "a": "It represents security settings that are adjusted by hand, such as protection levels and policy rules, rather than protection that is switched on and left alone."
+    },
+    {
+      "q": "Where should a shield config icon go in an interface?",
+      "a": "Put it on the control or link that opens security settings, or beside a policy panel where an admin tunes protection. It marks the place settings are changed, not a status readout."
+    }
+  ]
+}

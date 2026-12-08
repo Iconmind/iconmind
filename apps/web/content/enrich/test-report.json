@@ -1,0 +1,24 @@
+{
+  "slug": "test-report",
+  "sourceHash": "5d418cc53fcc6999",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test report icon for passed and failed runs",
+  "description": "A record of what ran, what passed and what did not: the test report icon marks results screens and build summaries.",
+  "overview": "A test report is the record a run leaves behind: which tests ran, which passed and which did not. For anyone building a product, it is the place a failing check gets traced back to its cause. It shows up on results screens after a run, in build summaries and next to links to a JUnit report.",
+  "useCases": [
+    "The results panel shown after a test run finishes",
+    "A build summary row linking out to the full JUnit report",
+    "The empty state of a test summary before any run has finished"
+  ],
+  "faqs": [
+    {
+      "q": "What does a test report icon represent in a testing tool?",
+      "a": "It represents the record of a run: what ran, what passed and what did not. Use it wherever a results screen or a summary of a run is linked."
+    },
+    {
+      "q": "Where should the test report icon go in an interface?",
+      "a": "Put it on the results panel after a run, on build summary rows that link to a JUnit report, and on empty states of a test summary before any run has finished."
+    }
+  ]
+}

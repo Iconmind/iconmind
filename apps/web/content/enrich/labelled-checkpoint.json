@@ -1,0 +1,24 @@
+{
+  "slug": "labelled-checkpoint",
+  "sourceHash": "cf0cc446b33a4a06",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Labelled checkpoint icon for named model saves",
+  "description": "The labelled checkpoint icon stands for a saved model state with a name, used in training run lists and restore controls.",
+  "overview": "A labelled checkpoint is a saved model state with a name attached, so a team can tell one save from another and return to the right one later. In a training product it shows up wherever runs are listed, compared or restored, and the label is what makes a save findable after the run has moved on. Products often list these under a checkpoint tag so people can pick the right one without opening each save.",
+  "useCases": [
+    "The checkpoint list in a training run dashboard, where each save shows its label",
+    "A restore dialog that asks which named checkpoint to load",
+    "The run history panel where a checkpoint tag separates two saves from the same job"
+  ],
+  "faqs": [
+    {
+      "q": "What does a labelled checkpoint mean in model training?",
+      "a": "It is a saved model state that carries a name, so the save can be identified and found again. The label is what separates it from other saves of the same run."
+    },
+    {
+      "q": "When should a training tool show the labelled checkpoint icon?",
+      "a": "Wherever a named save is listed, compared or restored: run history, checkpoint lists and restore dialogs. It signals that the save has a label you can search for."
+    }
+  ]
+}

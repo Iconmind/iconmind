@@ -1,0 +1,24 @@
+{
+  "slug": "dual-stack",
+  "sourceHash": "4c37c4f7261ea864",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dual stack icon for IPv4 and IPv6 on one host",
+  "description": "A dual stack icon marks a host reachable over IPv4 and IPv6 at once, shown in network setup and address lists.",
+  "overview": "Dual stack means a single host answers on IPv4 and IPv6 at the same time, so clients on either protocol reach it without a separate address. Product teams use it wherever a network or service record has to state which protocols are enabled, and it helps support and operations staff confirm that both address families are live.",
+  "useCases": [
+    "The protocol column of a host or service record in a network inventory",
+    "An address configuration form where IPv4 and IPv6 are enabled together",
+    "A connectivity status row confirming a server answers on both protocols"
+  ],
+  "faqs": [
+    {
+      "q": "What does dual stack mean for a host?",
+      "a": "It means the same host is reachable over IPv4 and IPv6 at once, so clients using either protocol can connect to it without a separate address."
+    },
+    {
+      "q": "When should I use the dual stack icon instead of a single protocol icon?",
+      "a": "Use it when a host, service or record is enabled for both IPv4 and IPv6. A single protocol icon fits when only one address family is configured."
+    }
+  ]
+}

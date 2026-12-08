@@ -1,0 +1,24 @@
+{
+  "slug": "agent-replay",
+  "sourceHash": "b1d256441c0902cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent replay icon for rerunning a run",
+  "description": "The agent replay icon stands for rerunning a recorded agent run from its trace, used on run history and detail screens.",
+  "overview": "When an agent run is saved as a trace, replaying it lets a team watch the same execution again without starting from scratch. The agent replay icon marks that action wherever stored runs are listed or inspected, so a rerun is one click from the record it comes from.",
+  "useCases": [
+    "The action button on an agent run detail page that plays the recorded trace again",
+    "A row action in the run history table that reruns a past execution",
+    "The toolbar control above a trace viewer for re-executing the run shown"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent replay icon mean?",
+      "a": "It marks the action that plays a recorded agent run again from its trace, so the same execution can be watched or re-executed rather than started fresh."
+    },
+    {
+      "q": "Where should the agent replay icon go in a run history view?",
+      "a": "Place it on each run row or on the run detail screen, next to the trace, so a rerun is reachable from the record it replays."
+    }
+  ]
+}

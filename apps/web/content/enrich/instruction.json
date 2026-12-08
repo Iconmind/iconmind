@@ -1,0 +1,24 @@
+{
+  "slug": "instruction",
+  "sourceHash": "02ad569cbf22865e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Instruction icon for prompt directives",
+  "description": "Prompt editors use the instruction icon to label the directive section, the part of a prompt that tells the model what to do.",
+  "overview": "An instruction is the directive part of a prompt, the line that tells the model what to do rather than what to work on. Teams building prompt tools use it to separate the task from the input, so a reviewer can see at a glance what was asked. It shows up wherever prompts are written, compared or replayed.",
+  "useCases": [
+    "The instruction field at the top of a prompt editor, above the pasted input",
+    "A run log row that marks which text was the directive sent to the model",
+    "The diff view when two versions of a prompt differ only in their instruction"
+  ],
+  "faqs": [
+    {
+      "q": "What does the instruction icon mean in a prompt?",
+      "a": "It stands for the directive: the part of the prompt that tells the model what to do, as opposed to the content it should act on."
+    },
+    {
+      "q": "Where should the instruction icon appear in a prompt tool?",
+      "a": "Next to the field or block that holds the directive, and in run logs or diffs where you need to tell the instruction apart from the input."
+    }
+  ]
+}

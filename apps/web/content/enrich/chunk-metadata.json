@@ -1,0 +1,24 @@
+{
+  "slug": "chunk-metadata",
+  "sourceHash": "f8e7be72f3f953bf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chunk metadata icon for retrieval chunk fields",
+  "description": "The Chunk metadata icon represents the fields kept with a chunk beyond its text, used where retrieval attributes are shown.",
+  "overview": "When you split documents for retrieval, each chunk carries more than its text: source, tags and other fields that shape filtering and citation. This icon marks those attributes wherever a product lets someone inspect or edit them. It appears in indexing pipelines, chunk detail panels and search configuration screens, and it is also searched as chunk fields.",
+  "useCases": [
+    "The chunk detail panel in a document indexing tool, listing source and tags",
+    "A retrieval settings screen where chunk fields are mapped before indexing",
+    "The review step of a search pipeline, checking attributes attached to each chunk"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Chunk metadata icon represent?",
+      "a": "It represents the information known about a chunk besides its text, such as its source and tags. The drawing shows a page with a line and a tag under it."
+    },
+    {
+      "q": "Where does a chunk metadata control belong in a retrieval interface?",
+      "a": "Next to any place where chunk attributes are set, mapped or reviewed: indexing configuration, chunk detail views and search pipeline steps. It signals fields stored alongside the chunk text."
+    }
+  ]
+}

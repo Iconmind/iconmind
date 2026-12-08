@@ -1,0 +1,24 @@
+{
+  "slug": "virtual-patch",
+  "sourceHash": "87fd21d5dfadcdf1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Virtual patch icon for temporary fixes",
+  "description": "The virtual patch icon represents armour placed over a hole until the real fix lands. It marks interim coverage in a security queue.",
+  "overview": "A virtual patch is an interim control that shields a known vulnerability while the permanent fix is still being written and deployed. For a product team it means the exposure is contained, not resolved, so the item stays open until the code change lands. It shows up in vulnerability dashboards, patch queues and rule lists as the marker that separates covered assets from unmitigated ones.",
+  "useCases": [
+    "The status column of a vulnerability queue, marking assets covered by an interim rule",
+    "A WAF rule list entry that blocks exploitation of a known flaw",
+    "The asset detail panel showing protection is active while a code fix is pending"
+  ],
+  "faqs": [
+    {
+      "q": "What does a virtual patch icon mean in a security tool?",
+      "a": "It marks an interim control, such as a WAF rule, that blocks exploitation of a known vulnerability until the real code fix is released and deployed."
+    },
+    {
+      "q": "Is a virtual patch the same as a permanent fix?",
+      "a": "No. A virtual patch is temporary armour over the hole. The vulnerability stays open in the queue until the underlying code change ships."
+    }
+  ]
+}

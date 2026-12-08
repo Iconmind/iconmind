@@ -1,0 +1,24 @@
+{
+  "slug": "request-timeline",
+  "sourceHash": "4bd0c5046b73cb2e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Request timeline icon for trace phases",
+  "description": "A request timeline icon represents the ordered moments of one request, used where traces and timing breakdowns are read.",
+  "overview": "A request timeline gives a reader the order of the moments inside one request, from the first span to the last tick. In a product it belongs wherever a trace is opened and its timing breakdown is read, so people can point at the phases of a single call rather than a whole dashboard.",
+  "useCases": [
+    "The trace detail view that opens when a single request is selected",
+    "A timing breakdown panel listing the phases of one request in order",
+    "The span bar row in an observability tool's request timeline"
+  ],
+  "faqs": [
+    {
+      "q": "What does the request timeline icon mean?",
+      "a": "It stands for the span bar with three ticks that mark the moments of one request in order, so it points to a trace and its timing breakdown rather than to a general clock or schedule."
+    },
+    {
+      "q": "Where should a request timeline icon be used?",
+      "a": "Use it where a single request is traced: the trace detail view, the timing breakdown panel and the span bar row that lists the phases of one call in order."
+    }
+  ]
+}

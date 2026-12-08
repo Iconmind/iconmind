@@ -1,0 +1,24 @@
+{
+  "slug": "agent-thinking",
+  "sourceHash": "b6e374d11914cf15",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent thinking icon for AI reasoning states",
+  "description": "Use the Agent thinking icon wherever an AI agent is busy reasoning, planning or processing a task in a chat or run view.",
+  "overview": "An agent is rarely idle between a request and its answer: it reasons, plans and works through the task first. This icon gives that stretch of time a visible marker, so people watching a run know the agent is still busy rather than stuck or finished. It shows up in chat threads, run timelines and status badges across agent lifecycle views.",
+  "useCases": [
+    "The status line of a chat thread while the agent reasons about the next reply",
+    "A run timeline entry showing an agent planning its next step",
+    "The busy state on an agent card in a lifecycle dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Agent thinking icon mean?",
+      "a": "It stands for an AI agent that is busy reasoning, planning or working on the task. The tags working, busy and reasoning describe the same state, so the icon marks activity rather than a finished result."
+    },
+    {
+      "q": "Where should the Agent thinking icon appear in an interface?",
+      "a": "Anywhere a run is still in progress: the status line of a chat thread, an entry in a run timeline, or the busy state on an agent card. It tells people the agent is processing the task, not waiting on them."
+    }
+  ]
+}

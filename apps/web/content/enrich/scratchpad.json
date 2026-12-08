@@ -1,0 +1,24 @@
+{
+  "slug": "scratchpad",
+  "sourceHash": "e852ce87b184716b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scratchpad icon for rough working notes",
+  "description": "Scratchpad icon: the rough notes behind a result, used where hidden reasoning is reviewed in an agent trace.",
+  "overview": "A scratchpad is the place where rough working happens before an answer is settled, and the final output does not carry it. For a team building agents, that separation matters: the reasoning needs somewhere to live that is visible when you inspect it and absent from what the user receives. The icon turns up in trace viewers, reflection settings and logs where working out is kept separate from the response.",
+  "useCases": [
+    "The reasoning panel of an agent trace viewer, showing working kept out of the reply",
+    "A reflection settings row where hidden reasoning is toggled on or off",
+    "The scratchpad tab of a run log, holding rough notes from a single step"
+  ],
+  "faqs": [
+    {
+      "q": "What does the scratchpad icon mean in an agent interface?",
+      "a": "It stands for the rough working a system does before it answers, the notes and working out that the final answer does not include. Interfaces use it to label the part of a trace where that reasoning is kept."
+    },
+    {
+      "q": "Is the scratchpad the same as chain of thought?",
+      "a": "People search for it as chain of thought, working out or hidden reasoning. The icon covers that idea: intermediate steps recorded separately from the answer the user sees."
+    }
+  ]
+}

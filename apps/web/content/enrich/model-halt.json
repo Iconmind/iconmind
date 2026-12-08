@@ -1,0 +1,24 @@
+{
+  "slug": "model-halt",
+  "sourceHash": "908d04318486ce97",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model halt icon for stopping generation",
+  "description": "A model halt icon signals the action that stops a model mid-generation, shown on a response while inference is still running.",
+  "overview": "Model halt covers the moment a user decides a running generation has gone far enough. In a product it belongs on any surface where inference streams: a chat response, a batch job, a long completion the user wants to cut short. The stop square makes the action readable at a glance, so people can cancel inference without hunting through menus.",
+  "useCases": [
+    "The stop button on a chat response that is still streaming tokens",
+    "A cancel control on a long-running completion in a generation playground",
+    "The halt action in a job queue row while a model request is in progress"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model halt icon mean?",
+      "a": "It marks the action that halts a model mid-generation. The model core sits beside a stop square, so the icon reads as stopping the model itself rather than closing the panel."
+    },
+    {
+      "q": "When should a stop generation control appear?",
+      "a": "Show it only while inference is running, on the response or job the user started. Once generation finishes or the request is cancelled, the control has nothing left to halt and should go away."
+    }
+  ]
+}

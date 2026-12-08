@@ -1,0 +1,24 @@
+{
+  "slug": "payment-stopped",
+  "sourceHash": "6f27323f18c32a9b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Payment stopped icon for halted billing",
+  "description": "The payment stopped icon marks a banknote with a stop square, used where a charge or billing run is halted until further notice.",
+  "overview": "Payment stopped covers the state where a charge or a billing run has been halted and will not go through until someone lifts the hold. In a product it appears on billing and cost screens, next to the affected invoice or account, so support and finance staff can see the hold at a glance. Searches for billing paused usually land on the same state.",
+  "useCases": [
+    "The status column of an invoices table, on the row for a halted charge",
+    "A billing settings panel where an admin has paused charges on the account",
+    "The banner on an account page that says payments are stopped until further notice"
+  ],
+  "faqs": [
+    {
+      "q": "What does the payment stopped icon mean?",
+      "a": "It marks a payment that has been halted until further notice. The banknote with a stop square shows the charge will not go through while the hold stays in place."
+    },
+    {
+      "q": "When should I show this icon instead of a generic warning?",
+      "a": "Use it where a specific payment or billing run is halted, such as an invoice row or an account banner, so the stop reads as a billing state rather than a general warning."
+    }
+  ]
+}

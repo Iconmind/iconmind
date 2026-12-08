@@ -1,0 +1,24 @@
+{
+  "slug": "container-logs",
+  "sourceHash": "8fbd4d65a37853b5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Container logs icon for stdout and log tail",
+  "description": "Container logs icon: the output a container has written since it started, used on screens that show stdout.",
+  "overview": "Container logs are the record of everything a running container has written to stdout since it started. For teams building or operating software, that stream is the first place to look when a service misbehaves, so the icon marks the view that shows it. It also fits entries that open a log tail or a docker logs command.",
+  "useCases": [
+    "The log tail panel of a container detail page",
+    "A docker logs command shown in a deployment runbook",
+    "The stdout tab of a service's debugging view"
+  ],
+  "faqs": [
+    {
+      "q": "What do container logs show?",
+      "a": "They show the lines of output a container has written since it started, which is the stdout stream you read to see what the process reported."
+    },
+    {
+      "q": "When should I reach for the container logs view?",
+      "a": "When a container is running but not behaving as expected, the logs are the first place to check: they hold what the process wrote since it started."
+    }
+  ]
+}

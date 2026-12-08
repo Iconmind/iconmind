@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-roots",
+  "sourceHash": "69f29175317cd93b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP roots icon for allowed directory scope",
+  "description": "Where a server's file access stops: the MCP roots icon marks the allowed directories on a permission screen.",
+  "overview": "Roots define the boundary of what an MCP server is allowed to look at: the directories you hand it, and nothing outside them. For anyone building a client, that boundary is the place where file access is granted or held back, so it needs a clear marker in settings and permission prompts. People also search for this as allowed paths, and the icon labels that scope wherever a server's reach is shown.",
+  "useCases": [
+    "The roots list in an MCP server's connection settings, showing which directories it may read",
+    "A permission prompt that asks you to confirm the allowed paths before a server starts",
+    "The scope summary on a server detail page, marking the boundary of its file access"
+  ],
+  "faqs": [
+    {
+      "q": "What do MCP roots mean for a server?",
+      "a": "They are the directories a server is allowed to look in. The roots set the boundary of its file access, so anything outside them is out of scope."
+    },
+    {
+      "q": "Where should the MCP roots icon appear in a client?",
+      "a": "Put it wherever the allowed directories are shown or changed: server settings, permission prompts and the scope summary on a server detail page."
+    }
+  ]
+}

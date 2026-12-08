@@ -1,0 +1,24 @@
+{
+  "slug": "vault",
+  "sourceHash": "109e4643c3814f87",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vault icon for secrets, keys and credentials",
+  "description": "The vault icon stands for a locked store of secrets and keys, and it labels the security area where credentials are managed.",
+  "overview": "For a product team, a vault is the locked store where secrets, keys and credentials are kept, separate from the code and the people who use them. It shows up in security settings, in admin screens that list stored credentials, and in any flow where a key is created, rotated or revoked. Developers often reach for it when they search for a secrets manager or a KMS.",
+  "useCases": [
+    "The secrets list in an admin security panel, next to each stored credential",
+    "A key rotation step where an old key is replaced by a new one",
+    "The empty state of a vault screen before any secret has been added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a vault icon mean in a security interface?",
+      "a": "It marks the locked store where secrets, keys and credentials are kept, so users can tell a protected storage area apart from ordinary settings."
+    },
+    {
+      "q": "When should I use a vault icon instead of a lock?",
+      "a": "Use it where the point is stored secrets, keys or credentials as a group, such as a secrets manager screen; a plain lock suits a single protected item."
+    }
+  ]
+}

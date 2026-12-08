@@ -1,0 +1,24 @@
+{
+  "slug": "security-header",
+  "sourceHash": "3d1051ace3fe6ab7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Security header icon for HTTP response defence",
+  "description": "A security header icon marks the response headers that protect a page, shown in server settings and scan reports.",
+  "overview": "A security header is one of the response headers a server sends to tell the browser how to protect the page, covering rules such as HSTS and X-Content-Type-Options. For a team building a product, the icon labels the place where those headers are configured, checked or reported missing. It turns up in server configuration panels, security scan results and response inspection tools.",
+  "useCases": [
+    "The response headers section of a server configuration panel",
+    "A security scan result row flagging a missing HSTS header",
+    "The headers tab of a browser network inspector"
+  ],
+  "faqs": [
+    {
+      "q": "What does a security header icon represent?",
+      "a": "It represents the response headers a server sends to protect a page, such as HSTS and X-Content-Type-Options, and marks where those headers are set or checked."
+    },
+    {
+      "q": "Where should the security header icon appear in a product?",
+      "a": "Place it next to settings for response headers, in scan results that report missing headers, and in any view that inspects what a server returns."
+    }
+  ]
+}

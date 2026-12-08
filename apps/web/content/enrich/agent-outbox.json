@@ -1,0 +1,24 @@
+{
+  "slug": "agent-outbox",
+  "sourceHash": "bab564c606e6d8e5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent outbox icon for sent messages",
+  "description": "The Agent outbox icon stands for outgoing messages an agent has sent. It fits a sent folder or a log of delivered replies.",
+  "overview": "An outbox is where sent messages collect, so this icon gives a product a clear marker for outgoing traffic rather than incoming mail. Teams building agent tools use it to separate what an agent has sent from what it has received, and to label a sent folder, a delivery log or a queue of replies already on their way.",
+  "useCases": [
+    "The sent folder in an agent's message history",
+    "A delivery log row showing an outgoing reply",
+    "The outgoing tab of a shared team inbox"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Agent outbox icon mean?",
+      "a": "It shows a tray with an arrow rising from it, the standard outbox symbol, and stands for the messages an agent has sent. Use it wherever outgoing traffic needs its own marker."
+    },
+    {
+      "q": "When should I use this instead of an inbox icon?",
+      "a": "Use it for sent and outgoing messages, such as a sent folder or a log of delivered replies. An inbox icon covers what arrives; this one covers what leaves."
+    }
+  ]
+}

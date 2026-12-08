@@ -1,0 +1,24 @@
+{
+  "slug": "top-result",
+  "sourceHash": "f7b7f08f9d856a10",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Top result icon for best match and first hit",
+  "description": "The top result icon marks the entry that won first place in a ranking, shown beside the leading hit in a results list.",
+  "overview": "When a search or ranking returns a list, the top result is the entry that placed first. Teams building retrieval and search interfaces use this marker to point at the leading hit, so a reader can see at a glance which entry the ranking put ahead of the rest. It appears in results lists, ranking previews and evaluation views where the best match needs to stand apart from the entries below it.",
+  "useCases": [
+    "The header of a search results page, marking the entry ranked first",
+    "A ranking preview panel that compares the leading hit with the rest of the list",
+    "The evaluation view where reviewers check which entry the system placed first"
+  ],
+  "faqs": [
+    {
+      "q": "What does the top result icon mean?",
+      "a": "It marks the entry that won first place in a ranking, the leading hit in a list of results."
+    },
+    {
+      "q": "When should I show the top result icon in a results list?",
+      "a": "Use it beside the entry the ranking placed first, so readers can tell the leading hit from the entries below it."
+    }
+  ]
+}

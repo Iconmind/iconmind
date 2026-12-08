@@ -1,0 +1,24 @@
+{
+  "slug": "key-run",
+  "sourceHash": "c03d09f427bf0be1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key run icon for a credentialed run",
+  "description": "Key run icon: a credential paired with a start action. Use it where a key-scoped job is launched from a pipeline or settings screen.",
+  "overview": "A key run stands for a job that starts with a named credential attached, so the run is tied to the key that authorised it. In a product it appears wherever someone launches a key-scoped job, reviews which credential a run used, or triggers a credentialed run from a pipeline or admin screen.",
+  "useCases": [
+    "The launch button on a pipeline screen that starts a key-scoped job",
+    "The run history row showing which credential a job was started with",
+    "An admin panel action that triggers a credentialed run for a single account"
+  ],
+  "faqs": [
+    {
+      "q": "What does a key run mean in a security or auth interface?",
+      "a": "It marks a run that starts with a specific credential attached, so the job is tied to the key that authorised it. The play triangle in the key's bow is what separates it from a plain key."
+    },
+    {
+      "q": "When should I use the Key run icon instead of a plain key icon?",
+      "a": "Use Key run when the action starts a job with a credential, such as a launch button or a run history row. A plain key fits settings where a credential is stored or edited, not started."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "wake-word",
+  "sourceHash": "a3aa68446ae2e618",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Wake word icon for voice assistant activation",
+  "description": "A wake word icon stands for the phrase that wakes a device and starts it listening. It appears on mic and setup screens.",
+  "overview": "A wake word is the short phrase a device listens for before it starts processing speech, so the interface has to make that phrase clear and easy to change. The concept turns up in onboarding flows that ask someone to say the phrase, in settings where the phrase can be edited, and in mic controls that show when the device is waiting for it. People also search for it as a hotword, and the same idea covers keyword spotting on small devices.",
+  "useCases": [
+    "The step in voice setup that asks someone to speak the wake phrase",
+    "A settings field for editing the phrase that starts the assistant",
+    "The mic control that shows the device is waiting for its hotword"
+  ],
+  "faqs": [
+    {
+      "q": "What does a wake word icon mean?",
+      "a": "It stands for the short phrase a device listens for before it starts processing speech, the one word that wakes the device and begins a voice interaction."
+    },
+    {
+      "q": "Where should the wake word icon appear in a voice interface?",
+      "a": "On the setup step where someone records or confirms the phrase, in settings where the phrase can be changed, and on mic controls that show the device is listening for it."
+    }
+  ]
+}

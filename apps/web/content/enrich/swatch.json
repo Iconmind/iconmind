@@ -1,0 +1,24 @@
+{
+  "slug": "swatch",
+  "sourceHash": "f3676781e484b61e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Swatch icon for colour palette samples",
+  "description": "A swatch icon stands for one colour sample taken from a palette. Designers meet it in colour pickers, theme editors and token lists.",
+  "overview": "A swatch is one named colour lifted from a palette, the unit designers hand over when a product's colours are defined. In an interface it gives that colour a visible tile and a label, so a team can pick, compare and reuse the same value. It shows up wherever colours are chosen or documented, from a theme editor to a list of design tokens.",
+  "useCases": [
+    "The colour row of a theme editor, where each tile shows a palette entry and its name",
+    "A design token list in a settings panel, marking entries that store colour values",
+    "The fill picker of a drawing toolbar, offering saved samples from the current palette"
+  ],
+  "faqs": [
+    {
+      "q": "What does a swatch icon represent in a design tool?",
+      "a": "It represents one colour sample from a palette: a colour block with its name beneath, the unit a designer picks and reuses across a product."
+    },
+    {
+      "q": "When should I use a swatch icon instead of a palette icon?",
+      "a": "Use the swatch when the item is a single named colour, such as an entry in a token list or a saved sample. A palette icon suits the whole collection of colours."
+    }
+  ]
+}

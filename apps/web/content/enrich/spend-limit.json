@@ -1,0 +1,24 @@
+{
+  "slug": "spend-limit",
+  "sourceHash": "5a954fa5bb8a75c0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Spend limit icon for spending cap controls",
+  "description": "The spend limit icon marks the ceiling on what a wallet or account can spend, used on budget settings and card controls.",
+  "overview": "A spend limit is the ceiling you put on what an account, card or wallet is allowed to spend. In a product it appears wherever someone sets or checks that cap, from account settings to alerts that fire as the limit nears. People also search for it as a spending cap.",
+  "useCases": [
+    "The monthly cap field in a personal budget settings screen",
+    "A card control panel where a user sets a spending limit",
+    "The warning state shown when a wallet nears its cap"
+  ],
+  "faqs": [
+    {
+      "q": "What does the spend limit icon mean?",
+      "a": "It stands for a ceiling on spending: the maximum amount a wallet, card or account is allowed to spend, drawn as a wallet with a chevron rising to a line."
+    },
+    {
+      "q": "Where should a spend limit icon appear in an app?",
+      "a": "Anywhere a user sets, reviews or is warned about a cap on spending, such as budget settings, card controls or a limit reached alert."
+    }
+  ]
+}

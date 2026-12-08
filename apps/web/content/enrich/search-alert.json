@@ -1,0 +1,24 @@
+{
+  "slug": "search-alert",
+  "sourceHash": "17b986837a949c34",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Search alert icon for new results",
+  "description": "A saved search that reports new results: the Search alert icon labels notification settings and alert badges.",
+  "overview": "A search alert is a saved query that keeps running and tells someone when it turns up something new. In a product it appears wherever people manage what they get notified about: settings for saved searches, a list of active alerts, and the badge that marks a fresh match. It is a notification concept, so it usually sits beside controls for turning alerts on or off.",
+  "useCases": [
+    "The saved searches section of an account settings page",
+    "A new results alert badge on a search results header",
+    "The toggle row for email notifications about a saved query"
+  ],
+  "faqs": [
+    {
+      "q": "What does a search alert icon mean?",
+      "a": "It represents a saved search that notifies you when it finds something new, so the icon marks notification settings, saved queries and new results alerts."
+    },
+    {
+      "q": "Where should a search alert icon appear in an interface?",
+      "a": "Next to saved search settings, in a list of active alerts, and on the badge that shows a search has new results to review."
+    }
+  ]
+}

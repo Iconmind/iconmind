@@ -1,0 +1,24 @@
+{
+  "slug": "passkey",
+  "sourceHash": "f442bad7e19b4b6c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Passkey icon for passwordless sign-in",
+  "description": "A passkey icon stands for passwordless sign-in backed by WebAuthn. It marks the option a user picks instead of typing a password.",
+  "overview": "A passkey replaces the password with the device the person already holds, verified through WebAuthn. In a product it shows up wherever someone signs in, registers a new credential or reviews the security of an account. Teams also search for it as biometric login, since the device check often happens through a fingerprint or face scan.",
+  "useCases": [
+    "The sign-in form button that lets a returning user skip the password field",
+    "The account security page listing registered passkeys and their devices",
+    "A WebAuthn registration prompt shown after the user confirms their identity"
+  ],
+  "faqs": [
+    {
+      "q": "What does a passkey icon mean?",
+      "a": "It marks passwordless sign-in with WebAuthn, where the device itself is the key instead of a typed password. The icon appears on buttons and prompts that start that sign-in."
+    },
+    {
+      "q": "Where should the passkey icon appear in a sign-in flow?",
+      "a": "On the option that starts device-based sign-in, on the prompt that asks the user to confirm with their device, and on the settings page where registered passkeys are listed."
+    }
+  ]
+}

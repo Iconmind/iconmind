@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-rate-limit",
+  "sourceHash": "ca6ae7256f710b4a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rate limit icon for calls per minute",
+  "description": "Screens that show throttling use the rate limit icon to mark a cap on calls per minute and the point where requests are refused.",
+  "overview": "A rate limit sets how many calls a client may make in a given window, and the icon gives that cap a fixed mark in a server or MCP context. It shows up where teams watch traffic, tune quotas and explain why a caller was turned away with too many requests.",
+  "useCases": [
+    "The quota settings panel where an operator sets calls per minute for a client",
+    "A 429 response row in the server request log, flagged with the throttling state",
+    "The traffic dashboard tile that shows how close current calls are to the limit"
+  ],
+  "faqs": [
+    {
+      "q": "What does the rate limit icon mean?",
+      "a": "It stands for a cap on how many calls are let through in a window, so it marks throttling and the point where a client gets too many requests."
+    },
+    {
+      "q": "Where should a rate limit icon appear in a server interface?",
+      "a": "Next to quota settings, on request log rows that return a 429, and on traffic tiles that show calls per minute against the cap."
+    }
+  ]
+}

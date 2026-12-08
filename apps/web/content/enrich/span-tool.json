@@ -1,0 +1,24 @@
+{
+  "slug": "span-tool",
+  "sourceHash": "3f9c3c0f04b9e754",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Span icon for trace waterfall timing",
+  "description": "Trace views use the span icon to mark one bar in a waterfall, showing how long a single piece of a request took.",
+  "overview": "A span is the unit tracing tools use to record how long one piece of a request took, and the waterfall lines those spans up end to end. In a product, the span shows up wherever request timing is broken down: trace lists, waterfall rows and detail panels for a single step. Developers searching for a trace waterfall often want exactly this marker.",
+  "useCases": [
+    "The row label in a trace waterfall that names each timed step of a request",
+    "A timing column in a trace list, next to the duration of each span",
+    "The detail panel for one span, opened from a bar in the waterfall"
+  ],
+  "faqs": [
+    {
+      "q": "What does a span represent in a trace?",
+      "a": "A span is one piece of a request and how long it took. In a trace waterfall each span is drawn as a bar, and the bars together show where the time in a request went."
+    },
+    {
+      "q": "Where should the span icon appear in a tracing interface?",
+      "a": "Put it where a single timed step is labelled or opened: waterfall row labels, the timing column of a trace list, and the detail panel for one span."
+    }
+  ]
+}

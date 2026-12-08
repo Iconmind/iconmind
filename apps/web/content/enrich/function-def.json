@@ -1,0 +1,24 @@
+{
+  "slug": "function-def",
+  "sourceHash": "34ab8e7cec56946f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Function icon for callable code",
+  "description": "A function icon stands for a named piece of behaviour you can call with arguments, shown next to method definitions and calls.",
+  "overview": "A function is a named piece of behaviour you can call with arguments, so a developer scanning a file needs to tell it apart from data and from plain statements. The icon labels that unit wherever code is listed or navigated: definition headers, call sites, and outlines of a module. It also suits references to a callable signature, such as a parameter that expects a method.",
+  "useCases": [
+    "The outline panel entry for each method defined in a source file",
+    "A call site in a code review diff where a function is invoked with arguments",
+    "The parameter row in a signature reference that expects a callable"
+  ],
+  "faqs": [
+    {
+      "q": "What does the function icon represent in code?",
+      "a": "It represents a function: a named piece of behaviour you can call with arguments. It is used to mark definitions, call sites and callable signatures so they read differently from data."
+    },
+    {
+      "q": "When should I use the function icon instead of a variable icon?",
+      "a": "Use it where the thing being labelled is behaviour you call with arguments, such as a method definition or a call. A value that is stored and read rather than called is not a function."
+    }
+  ]
+}

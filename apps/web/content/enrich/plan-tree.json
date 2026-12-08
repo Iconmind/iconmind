@@ -1,0 +1,24 @@
+{
+  "slug": "plan-tree",
+  "sourceHash": "eed3c2ae626b5b9e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Plan tree icon for agent task decomposition",
+  "description": "Planning screens use the plan tree icon to show one intent branching into the steps and sub-steps an agent will take.",
+  "overview": "A plan tree is how an agent turns one intent into an ordered set of steps and sub-steps before it acts. For anyone building an agent product, the concept covers both the structure the system works out and the view a person reads to check it. It shows up in planning panels, run traces and review screens where task decomposition is displayed.",
+  "useCases": [
+    "The planning panel where an agent's intent is broken into steps before a run starts",
+    "A run trace view that expands each step into its sub-steps as the agent works",
+    "The review screen where a person checks a task decomposition before approving it"
+  ],
+  "faqs": [
+    {
+      "q": "What does the plan tree icon represent?",
+      "a": "It represents a plan tree: one intent branching into the steps and sub-steps an agent will take. The branches, steps and decompose tags point to the same idea of task decomposition."
+    },
+    {
+      "q": "Where should a plan tree icon appear in an agent interface?",
+      "a": "Use it wherever the breakdown of a task is shown or opened, such as a planning panel, a run trace or a review screen for a task tree."
+    }
+  ]
+}

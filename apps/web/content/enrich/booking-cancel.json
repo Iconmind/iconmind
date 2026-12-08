@@ -1,0 +1,24 @@
+{
+  "slug": "booking-cancel",
+  "sourceHash": "7815f1e215b93e78",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Booking cancelled icon for void reservations",
+  "description": "The Booking cancelled icon marks a reservation that has been dropped, shown on a trip summary or a host's arrivals list.",
+  "overview": "A booking cancelled entry tells a traveller or a host that a reservation no longer stands, so the room is let go and the dates are open again. Products show it on trip summaries, host arrival lists and booking history, where the state has to read clearly at a glance. People often search for cancel reservation when they need this state in a list or a detail view.",
+  "useCases": [
+    "The status badge on a trip summary after a guest drops a reservation",
+    "A host's arrivals list showing a room cancelled for the coming weekend",
+    "The history row in a booking log that records a void stay"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Booking cancelled icon mean?",
+      "a": "It shows a calendar with a cross on it, standing for a reservation that has been dropped or voided, so the room is let go and the dates are open again."
+    },
+    {
+      "q": "Where should a cancelled stay state appear in an app?",
+      "a": "On trip summaries, host arrival lists and booking history, wherever a guest or host needs to see that a reservation no longer stands."
+    }
+  ]
+}

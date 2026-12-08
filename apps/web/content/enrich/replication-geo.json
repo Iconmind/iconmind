@@ -1,0 +1,24 @@
+{
+  "slug": "replication-geo",
+  "sourceHash": "92dbd6cdbaef9b22",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Geo-replication icon for multi region data",
+  "description": "Use the Geo-replication icon where a product shows data copied to a region far from the primary one.",
+  "overview": "Geo-replication means a product keeps a copy of the same data in a region far from the primary one, so a failure in one place does not take the data with it. Teams building a console use the icon to mark the setting that names the second region and the state of the copy. It also appears in status views where someone checks that the replica is current.",
+  "useCases": [
+    "The region picker in a storage bucket's replication settings",
+    "A status row showing the replica in the second region is up to date",
+    "The failover step of a disaster recovery runbook screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Geo-replication icon mean?",
+      "a": "It stands for the same data kept in two regions far apart, so a copy exists away from the primary region and can take over if that region fails."
+    },
+    {
+      "q": "Where should a geo-replication icon go in a console?",
+      "a": "Next to the control that sets or shows the second region, and in status views that report whether the cross region copy is current."
+    }
+  ]
+}

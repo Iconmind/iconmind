@@ -1,0 +1,24 @@
+{
+  "slug": "label-quality",
+  "sourceHash": "6866a5b2b877f6bb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Label quality icon for annotation accuracy",
+  "description": "Reviewers use the label quality icon to flag how trustworthy a batch of annotations is on a dataset audit screen.",
+  "overview": "Label quality describes how trustworthy a set of annotations is, which matters when that data feeds a model. People building annotation tools and dataset review screens use it to mark accuracy checks, flag noisy labels and show where a batch needs a second pass. It also appears in audit reports that compare annotators or sampling runs.",
+  "useCases": [
+    "The accuracy summary column on a dataset review table",
+    "A badge on an annotation batch that failed a spot check",
+    "The header of an annotator agreement report"
+  ],
+  "faqs": [
+    {
+      "q": "What does the label quality icon mean?",
+      "a": "It stands for how good a set of labels is: the accuracy and reliability of annotations, including the problem of noisy labels that need review before use."
+    },
+    {
+      "q": "Where should the label quality icon appear in an annotation tool?",
+      "a": "Place it next to accuracy scores, batch status badges and review queues, so reviewers can see at a glance which annotations passed checks and which still need a second pass."
+    }
+  ]
+}

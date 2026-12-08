@@ -1,0 +1,24 @@
+{
+  "slug": "tripwire",
+  "sourceHash": "c894b6dfd98184ea",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tripwire icon for intrusion detection alerts",
+  "description": "Security and monitoring screens use the tripwire icon to stand for a detection that fires once a line is crossed.",
+  "overview": "A tripwire is a detection that fires once something crosses a line you set, so the person watching knows it happened. In a product it marks the boundary rules and the alerts those rules raise, sitting next to the events they catch. Teams building intrusion detection or monitoring tools use it wherever a threshold, a trap or a watched line needs a clear symbol.",
+  "useCases": [
+    "The alert list in an intrusion detection dashboard, beside each rule that fired",
+    "A boundary rule row in the security settings screen",
+    "The empty state of a monitoring view before any tripwire has been crossed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a tripwire icon mean in a security interface?",
+      "a": "It stands for a detection that fires when a line is crossed, so the icon marks the rule that watches for the crossing and the alert it raises."
+    },
+    {
+      "q": "Where should the tripwire icon appear in a product?",
+      "a": "Use it for boundary rules, the alerts those rules raise and any state that reports a line was crossed, such as an intrusion detection alert list."
+    }
+  ]
+}

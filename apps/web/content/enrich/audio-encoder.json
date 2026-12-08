@@ -1,0 +1,24 @@
+{
+  "slug": "audio-encoder",
+  "sourceHash": "7acaba34ab3ce7b7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Audio encoder icon for speech model input",
+  "description": "The audio encoder icon marks the part of a model that takes in speech, shown on setup screens and pipeline diagrams.",
+  "overview": "An audio encoder is the stage that turns recorded speech into something a model can process, so teams building voice features need a clear way to label it. It appears in pipeline diagrams, model configuration screens and transcription settings where the speech input stage is chosen or reviewed. Developers also search for it as the speech encoder when wiring up a voice interface.",
+  "useCases": [
+    "The speech input stage of a model pipeline diagram",
+    "The encoder selector in an audio transcription settings panel",
+    "A model configuration screen where the audio tower is chosen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the audio encoder icon represent?",
+      "a": "It stands for the part of a model that hears, meaning the stage that takes in speech and turns it into input the rest of the model can work with."
+    },
+    {
+      "q": "Where should the audio encoder icon appear in an interface?",
+      "a": "Place it wherever the speech input stage is shown or chosen, such as a pipeline diagram, a transcription settings panel or a model configuration screen."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "shuffle",
+  "sourceHash": "96059daf892c1c4f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shuffle icon for random mix and reorder",
+  "description": "Shuffle icon: a control that plays a list in no particular order. It appears in media players and anywhere a random mix is offered.",
+  "overview": "Shuffle means taking a fixed sequence and playing or arranging it in no particular order. In a product it appears as a toggle in media players, and as an action where a list of items can be mixed into a random order. The concept is simple to convey: one tap changes a queue from sequential to random, and the same state should be visible when it is on.",
+  "useCases": [
+    "The play mode toggle in a music or podcast player, set to random order",
+    "A reorder action on a saved playlist that mixes the tracks into a new sequence",
+    "The active state of a shuffle button in a queue view, shown while random playback is on"
+  ],
+  "faqs": [
+    {
+      "q": "What does the shuffle icon mean?",
+      "a": "It stands for playing or arranging things in no particular order, a random mix. In a media player it marks the control that plays a queue in random order rather than the listed sequence."
+    },
+    {
+      "q": "When should the shuffle icon be shown as active?",
+      "a": "Show it in an active state while random playback or a random reorder is switched on, so the current play mode is visible at a glance in the player or queue view."
+    }
+  ]
+}

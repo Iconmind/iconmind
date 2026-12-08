@@ -1,0 +1,24 @@
+{
+  "slug": "object-lock",
+  "sourceHash": "ea845ef611fac141",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Object lock icon for immutable WORM retention",
+  "description": "A storage policy screen uses the object lock icon to show that written data stays immutable for its retention period.",
+  "overview": "Object lock means data written once cannot be overwritten or deleted until its retention period ends, the WORM model that compliance and audit work depends on. In a product it shows up in bucket and container settings, retention policy editors and status badges that tell an operator a record is now immutable. Searches for worm-storage often land here, since the two terms describe the same guarantee.",
+  "useCases": [
+    "The retention policy panel in a cloud storage bucket's settings",
+    "A status badge on a stored record showing it is under WORM retention",
+    "The confirmation step before an operator commits data to immutable storage"
+  ],
+  "faqs": [
+    {
+      "q": "What does object lock mean in storage?",
+      "a": "It means data is written once and cannot be overwritten or deleted until the retention period ends. The icon marks that WORM guarantee wherever a product shows storage policy."
+    },
+    {
+      "q": "When should an interface show the object lock icon?",
+      "a": "Show it next to bucket or container settings that set retention, and on records already held under WORM rules, so operators can tell which data is immutable."
+    }
+  ]
+}

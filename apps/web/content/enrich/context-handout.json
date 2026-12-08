@@ -1,0 +1,24 @@
+{
+  "slug": "context-handout",
+  "sourceHash": "ae42267a046a1099",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context handout icon for agent context handoff",
+  "description": "Handing context to the next agent is what this context handout icon stands for, used in run timelines and handoff logs.",
+  "overview": "A context handout is the point where one agent gives what it knows to the agent that runs next, so the work continues without starting over. In a product it appears wherever a run is traced: the handoff step in a timeline, a log entry, or a panel that shows what was passed along. Developers also search for it as a context handoff when they describe the same step between agents.",
+  "useCases": [
+    "The handoff step in a multi-agent run timeline",
+    "A log entry recording what one agent passed to the next",
+    "A detail panel showing the context shared at a handoff"
+  ],
+  "faqs": [
+    {
+      "q": "What does a context handout mean in an agent run?",
+      "a": "It is the step where one agent passes what it knows to the next agent, so the next agent can continue the task with that information in hand."
+    },
+    {
+      "q": "When should I use the context handout icon instead of a share icon?",
+      "a": "Use it when the context moves from one agent to the next as part of a run. A share icon fits sending content to people or outside the run."
+    }
+  ]
+}

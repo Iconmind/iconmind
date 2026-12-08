@@ -1,0 +1,24 @@
+{
+  "slug": "watch-var",
+  "sourceHash": "16dc6c836435ec8a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Watch variable icon for tracking a value",
+  "description": "The watch variable icon marks a value you keep in sight while debugging, shown in a debugger panel beside the code.",
+  "overview": "A watch variable is a value you pin so it stays visible while you step through code, instead of hunting for it in a scope list each time. In a debugger it appears as an entry in a watch panel, often next to a breakpoint or an expression you added by hand. Teams building developer tools use the icon to label that panel and the action that adds a value to it.",
+  "useCases": [
+    "The watch panel of a debugger, beside each expression you have pinned",
+    "A row action that adds a selected variable to the watch list",
+    "The empty state of a watch list before any value is tracked"
+  ],
+  "faqs": [
+    {
+      "q": "What does a watch variable icon mean in a debugger?",
+      "a": "It marks a value you have chosen to keep in sight while debugging, so it stays visible as you step through code rather than being read from a scope list each time."
+    },
+    {
+      "q": "How is a watch variable different from a breakpoint?",
+      "a": "A breakpoint pauses execution at a chosen line. A watch variable tracks a value you want to see while that paused code is inspected, and it is often listed in its own panel."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "editor-split",
+  "sourceHash": "e995b3ea38221d72",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Split editor icon for side-by-side file panes",
+  "description": "Split editor icon stands for two files shown side by side in separate panes, used in editor toolbars and layout menus.",
+  "overview": "A split editor lets someone read or edit two files at once, each in its own pane. In a product, the icon marks the control that opens or closes that side-by-side layout, so it turns up in editor toolbars, view menus and tab bars. People also search for it as split view when they want to compare two files without switching tabs.",
+  "useCases": [
+    "The view menu of a code editor, next to the option that opens a second pane",
+    "A tab bar control that sends the current file into a side-by-side pane",
+    "The toolbar button that closes the split when a developer returns to one file"
+  ],
+  "faqs": [
+    {
+      "q": "What does the split editor icon mean?",
+      "a": "It stands for a layout with two files side by side in separate panes of the editor, the arrangement people also call split view or two panes."
+    },
+    {
+      "q": "When should I show the split editor icon in an editor?",
+      "a": "Show it wherever someone opens, switches to or closes the side-by-side pane layout, such as a view menu or a tab bar control."
+    }
+  ]
+}

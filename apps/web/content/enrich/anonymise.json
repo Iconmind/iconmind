@@ -1,0 +1,24 @@
+{
+  "slug": "anonymise",
+  "sourceHash": "5d871a9c1ea02544",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Anonymise icon for removing personal data",
+  "description": "The anonymise icon marks actions that strip personal details so a person cannot be identified, such as masking records before export.",
+  "overview": "Anonymise covers the step where personal details are stripped out so the person behind a record cannot be identified. In a product it appears wherever data leaves its original context: exports, shared reports, test datasets and support views. Teams working on GDPR compliance often search for it as redact, since both describe the same action on personal data.",
+  "useCases": [
+    "The export dialog where a dataset is stripped of personal details before download",
+    "A row action in the user table that masks PII before a record is shared",
+    "The confirmation step in a support tool that redacts customer details from a transcript"
+  ],
+  "faqs": [
+    {
+      "q": "What does the anonymise icon mean?",
+      "a": "It represents stripping personal details out of a record so the person cannot be identified. It is used on controls that mask, redact or de-identify data before it is shared or exported."
+    },
+    {
+      "q": "When should I use the anonymise icon instead of a delete icon?",
+      "a": "Use it when the record stays but the personal details are removed, so the data can still be used. Delete removes the record entirely, which is a different action for users to expect."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "multimodal",
+  "sourceHash": "43e1eca3e2dde69e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Multimodal icon for mixed input models",
+  "description": "The Multimodal icon represents a model that handles images, audio and text together, and it marks mixed input controls in AI tools.",
+  "overview": "A multimodal model handles images, audio and text together, not text alone. For product teams, this means input controls and status labels need to show that more than one type of content is accepted. The Multimodal icon appears where users choose or confirm mixed input, such as in chat composers or model selection panels, and it is also searched as vision or vlm.",
+  "useCases": [
+    "The model picker in an AI chat app where users select a multimodal model",
+    "The attachment button in a chat composer that accepts images and audio",
+    "The input type indicator on a prompt screen showing text, image and audio support"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Multimodal icon mean?",
+      "a": "It represents a model that handles images, audio and text together, not text alone. Use it wherever the interface needs to show that mixed input is accepted."
+    },
+    {
+      "q": "Where should I use the Multimodal icon in an AI product?",
+      "a": "Place it on model selection panels, attachment controls and input type indicators so users can see that images, audio and text are all supported."
+    }
+  ]
+}

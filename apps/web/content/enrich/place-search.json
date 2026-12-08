@@ -1,0 +1,24 @@
+{
+  "slug": "place-search",
+  "sourceHash": "f8575be60f280b9b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Place search icon for map location lookup",
+  "description": "The place search icon marks the control that looks up a location by name or address, and it appears in map headers and address fields.",
+  "overview": "Place search covers the moment someone types a name, address or area into a map and expects the map to move to it. In a product it sits on the search control of a map view, on address entry fields and on any panel that lists results for a location query. Developers often reach for it when they need a marker that reads as find a location rather than a plain magnifying glass.",
+  "useCases": [
+    "The search field at the top of a map view where a user types a town or street name",
+    "The address lookup step of a checkout form that places an order on a map",
+    "A nearby search button that lists places around the user's current position"
+  ],
+  "faqs": [
+    {
+      "q": "What does the place search icon mean?",
+      "a": "It stands for searching for a place: a location pin next to a magnifying glass, used wherever someone looks up a location by name, address or area on a map."
+    },
+    {
+      "q": "When should I use place search instead of a plain search icon?",
+      "a": "Use it when the search is limited to locations, such as a map search bar or an address field, so the pin signals that results are places rather than general content."
+    }
+  ]
+}

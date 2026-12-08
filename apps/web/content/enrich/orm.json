@@ -1,0 +1,24 @@
+{
+  "slug": "orm",
+  "sourceHash": "033b5f130d98cebb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "ORM icon for object relational mapping layers",
+  "description": "Mapping objects to relational tables is what the ORM icon marks on model configuration and schema screens.",
+  "overview": "An ORM sits between the objects your code works with and the tables a relational database stores, translating one into the other. In a product it turns up wherever models are defined, connections configured or queries written against tables. Developers searching for object-relational-mapping often need a small mark for that layer in docs, diagrams or settings.",
+  "useCases": [
+    "The model definition file in a backend project, marking the class that maps to a table",
+    "A database settings screen where the connection and mapping layer are configured",
+    "Architecture diagrams showing the layer between application code and relational tables"
+  ],
+  "faqs": [
+    {
+      "q": "What does the ORM icon represent?",
+      "a": "It represents an object-relational mapping layer: objects on one side, tables on the other, with the mapping between them. It marks where code models connect to a relational database."
+    },
+    {
+      "q": "Where should an ORM icon appear in an interface?",
+      "a": "Use it on model configuration screens, database connection settings and diagrams that show the layer between application objects and relational tables."
+    }
+  ]
+}

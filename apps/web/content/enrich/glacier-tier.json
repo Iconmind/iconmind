@@ -1,0 +1,24 @@
+{
+  "slug": "glacier-tier",
+  "sourceHash": "996549406c986c03",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Glacier tier icon for cold archive storage",
+  "description": "Cold, cheap archive storage that is slow to wake: the glacier tier icon labels the option for long-term retention.",
+  "overview": "Cold archive storage trades retrieval speed for low cost, so data sits dormant until someone asks for it. Products surface this as a storage tier or lifecycle rule, letting teams move older objects out of fast storage and into an archive that takes time to wake.",
+  "useCases": [
+    "The storage tier selector on an object's details panel",
+    "A lifecycle rule that moves old objects into cold storage",
+    "The archive tier label on a bucket's settings screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the glacier tier icon mean?",
+      "a": "It represents cold, cheap archive storage that is slow to wake, the tier where data is kept for long-term retention rather than quick access."
+    },
+    {
+      "q": "When should a storage tier picker show this icon?",
+      "a": "Use it on the archive or cold storage option, so people can tell it apart from faster tiers when they set where an object or bucket should live."
+    }
+  ]
+}

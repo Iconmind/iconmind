@@ -1,0 +1,24 @@
+{
+  "slug": "aisle-seat",
+  "sourceHash": "bb094f7f82b4fdbd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Aisle seat icon for seat selection",
+  "description": "Choosing a spot on the plane? The aisle seat icon labels the row position that puts the gangway beside you for an easy exit.",
+  "overview": "For anyone building a booking flow, the aisle seat icon gives travellers a quick visual label for a seat with the gangway beside it, distinct from a window or middle place. It appears in seat maps, fare summaries and upgrade screens where the choice of position matters.",
+  "useCases": [
+    "Seat map on a flight booking screen, marking available aisle positions",
+    "Fare summary line that names the chosen seat by the aisle",
+    "Check-in flow where a passenger changes to a gangway seat for an easy exit"
+  ],
+  "faqs": [
+    {
+      "q": "What does the aisle seat icon mean?",
+      "a": "It shows a seat with the gangway beside it, so the traveller can see at a glance that the position offers an easy exit rather than a window or middle place."
+    },
+    {
+      "q": "When should I use the aisle seat icon instead of a general seat icon?",
+      "a": "Use it wherever the position of the seat is the choice being made, such as a seat map or fare summary. A general seat icon suits a plain booking label with no position."
+    }
+  ]
+}

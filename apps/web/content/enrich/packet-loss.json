@@ -1,0 +1,24 @@
+{
+  "slug": "packet-loss",
+  "sourceHash": "fb8acb9b89437a6b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Packet loss icon for dropped network packets",
+  "description": "Packet loss icon marks a gap in the network stream where a packet never arrived, shown on connection health and monitoring screens.",
+  "overview": "Packet loss means data sent across a network never reached its destination, leaving a gap in the stream. For teams building monitoring tools, it is a health signal worth surfacing next to latency and throughput, since a rising count points to congestion or a failing link. It appears in status panels, alert rules and connection diagnostics where someone needs to see dropped packets at a glance.",
+  "useCases": [
+    "The connection health panel of a network monitoring dashboard",
+    "An alert rule row that fires when dropped packets cross a threshold",
+    "The link diagnostics view for a single host or route"
+  ],
+  "faqs": [
+    {
+      "q": "What does the packet loss icon represent?",
+      "a": "It represents a gap in the network stream where one of the packets never arrived, the same thing people search for as dropped packets."
+    },
+    {
+      "q": "Where should a packet loss indicator appear in a monitoring tool?",
+      "a": "Next to other connection health signals such as latency and throughput, and in alert rules or link diagnostics where dropped packets need to be spotted quickly."
+    }
+  ]
+}

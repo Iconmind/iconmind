@@ -1,0 +1,24 @@
+{
+  "slug": "container-stop",
+  "sourceHash": "e5b399b3f0b1f4ef",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Container stopped icon for down services",
+  "description": "The container stopped icon marks a container that is halted and down, no longer serving, as shown on a service status list.",
+  "overview": "For anyone building or running a product on containers, a stopped container is one that has halted and is down, so it no longer serves traffic. This icon marks that state wherever a service list, dashboard or detail view reports on container health. Teams often search for it as the exited state, since a container that has stopped has exited its run.",
+  "useCases": [
+    "The status column of a container list, marking each instance that is halted",
+    "A service detail panel showing that the container is down and not serving",
+    "The alert row in an operations dashboard for a container that has exited"
+  ],
+  "faqs": [
+    {
+      "q": "What does the container stopped icon mean?",
+      "a": "It marks a container that is halted and down, so it is no longer serving. Use it wherever a product reports the state of a container."
+    },
+    {
+      "q": "When should I show a stopped container instead of a running one?",
+      "a": "Show it once the container has halted and is no longer serving, such as in a status column or detail panel, so people can tell a down instance from a running one."
+    }
+  ]
+}

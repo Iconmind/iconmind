@@ -1,0 +1,24 @@
+{
+  "slug": "arrow-up-down",
+  "sourceHash": "7f602b8d31b5626d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Arrow up down icon for sorting both ways",
+  "description": "The Arrow up down icon shows a control that sorts both ways or moves an item vertically. It appears in sortable table headers.",
+  "overview": "Arrow up down covers two jobs that look alike: flipping a sort direction and moving something vertically. In a product it usually marks a column header that toggles between ascending and descending, or a handle that changes height. Developers also search for it as move-vertical when they need a two-way vertical control.",
+  "useCases": [
+    "The sortable column header in a data table, toggling between ascending and descending",
+    "A drag handle on a panel edge that lets the user change its height",
+    "The sort control in a list toolbar where order can run either way"
+  ],
+  "faqs": [
+    {
+      "q": "Does the Arrow up down icon mean sort or resize?",
+      "a": "Both readings fit the drawing: one arrow with a head at each end. In a table header it means sort both ways; on an edge or handle it means resize height or move vertically."
+    },
+    {
+      "q": "When should I use it instead of a single arrow?",
+      "a": "Use it where the control goes either way, such as a column that toggles between ascending and descending. A single arrow suits a fixed direction, like back or next."
+    }
+  ]
+}

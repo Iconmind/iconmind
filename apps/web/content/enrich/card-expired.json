@@ -1,0 +1,24 @@
+{
+  "slug": "card-expired",
+  "sourceHash": "08eee38c39e79322",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Card expired icon for checkout errors",
+  "description": "The card expired icon marks a saved payment method that is past its expiry date, shown in checkout and billing screens.",
+  "overview": "A card expired marker tells a customer that a saved payment method can no longer be charged because it is past the date printed on the card. It appears wherever stored cards are listed or picked, so the person can see the problem before a payment fails and can update the card.",
+  "useCases": [
+    "The saved payment methods list in account settings, next to a card that needs updating",
+    "The payment step of checkout when the chosen card is past its expiry date",
+    "A billing warning banner asking the customer to update card details before renewal"
+  ],
+  "faqs": [
+    {
+      "q": "What does the card expired icon mean?",
+      "a": "It marks a payment card that is past the date on its front, so it can no longer be charged and the customer needs to update the card details."
+    },
+    {
+      "q": "Where should a card expired icon appear?",
+      "a": "Anywhere saved cards are shown or chosen: the payment methods list, the checkout payment step, and billing warnings that ask the customer to update card details."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-tool-annotation",
+  "sourceHash": "670be4a1cd07f5fb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tool annotation icon for tool hints",
+  "description": "Tool annotation icon: it stands for the hints attached to a tool, like read-only or destructive, shown beside the tool's name.",
+  "overview": "When a server exposes tools, each one can carry annotations that tell a client how it behaves: read-only, destructive, idempotent. The tool annotation icon gives those hints a visible place in a tool list or detail panel, so someone deciding whether to run a tool can see its nature before calling it.",
+  "useCases": [
+    "The hint column beside each entry in a server's tool list",
+    "A tool detail panel showing read-only and destructive annotations",
+    "The confirmation dialog before running a destructive tool"
+  ],
+  "faqs": [
+    {
+      "q": "What does a tool annotation tell me about a tool?",
+      "a": "It carries hints about how the tool behaves, such as read-only, destructive or idempotent, so a client can show that before the tool is called."
+    },
+    {
+      "q": "Where should tool hints appear in a server interface?",
+      "a": "Next to the tool's name in the tool list, and again in the detail view or confirmation step where someone checks a tool before running it."
+    }
+  ]
+}

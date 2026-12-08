@@ -1,0 +1,24 @@
+{
+  "slug": "evidence",
+  "sourceHash": "da5079af06cab9fa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Evidence icon for cited passages and proof",
+  "description": "Evidence icon stands for the passage that backs a claim, used where an answer shows its quoted source.",
+  "overview": "When a product answers a question from retrieved sources, evidence is the passage that supports the claim. Teams show it as a quote or excerpt beside an answer so a reader can check where the statement came from. It appears wherever grounding matters: search results, chat replies and citation panels.",
+  "useCases": [
+    "The cited passage shown under a generated answer in a chat reply",
+    "A proof link beside a claim in a research results list",
+    "The highlight control that marks a supporting excerpt in a source document"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Evidence icon represent?",
+      "a": "It represents the passage that supports a claim: the proof behind an answer, shown as a quote or excerpt next to the statement it backs."
+    },
+    {
+      "q": "Where does an evidence marker belong in a RAG interface?",
+      "a": "Next to a generated answer, in a citation panel or under a search result, so the reader can open the supporting passage and check the claim."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "column",
+  "sourceHash": "c94e0f03fe9a31f7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Column icon for reading a field down a table",
+  "description": "The column icon represents a single attribute read down a table, the same field for every row, and labels field headers in data grids.",
+  "overview": "A column is one field held for every row of a table, so the concept covers both the header that names it and the vertical series of values beneath. Products use it wherever data is organised by attribute: table headers, schema browsers and column pickers. Searchers also reach it through the phrase vertical slice, meaning one attribute followed down the grid.",
+  "useCases": [
+    "The field header row of a data table, marking which attribute each cell belongs to",
+    "A column picker in a schema browser where analysts choose which fields to display",
+    "The vertical series highlight when one attribute is selected in a grid"
+  ],
+  "faqs": [
+    {
+      "q": "What does a column icon mean in a data interface?",
+      "a": "It stands for one attribute read down a table, the same field for every row. Use it to label field headers, column pickers and any control that selects or highlights a single vertical series."
+    },
+    {
+      "q": "When should I use a column icon instead of a table icon?",
+      "a": "Use the column icon when the control acts on one field, such as a header, a column picker or a selected vertical series. A table icon covers the whole grid of rows and fields together."
+    }
+  ]
+}

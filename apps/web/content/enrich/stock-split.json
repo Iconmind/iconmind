@@ -1,0 +1,24 @@
+{
+  "slug": "stock-split",
+  "sourceHash": "d8fb23697bf60276",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stock split icon for dividing shares in two",
+  "description": "A stock split icon marks the moment one share becomes two, shown wherever a portfolio or company page reports a split.",
+  "overview": "A stock split changes the number of shares in circulation without changing what an investor owns in total, so interfaces that track holdings need a clear marker for it. The icon appears in portfolio histories, company event lists and any view where a share count changes after a split. People also search for it as a share split when they look for the same event.",
+  "useCases": [
+    "The corporate actions list on a company page, beside a 2 for 1 split entry",
+    "A portfolio history row where the share count changes after a split",
+    "The event badge on a holdings table that flags a recent share split"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stock split mean for an investor?",
+      "a": "One share is divided into two, so the number of shares held doubles while the total value of the holding stays the same at the moment of the split."
+    },
+    {
+      "q": "When should the stock split icon appear in an interface?",
+      "a": "Use it wherever a share count changes because of a split: portfolio histories, corporate action lists and holdings tables that record the event."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "model-run",
+  "sourceHash": "7030513591a6606b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model run icon for starting an inference",
+  "description": "Model run icon: it stands for executing an inference on a model, and it appears on the button that starts a run from the model view.",
+  "overview": "A model run is the moment a loaded model is executed to produce an inference, so the interface needs a clear control that starts it. The icon appears wherever a user picks a model and sets it going, such as a model detail page or a run history list. Teams also search for it as run model or execute model when they are wiring up that action.",
+  "useCases": [
+    "The primary run button on a model detail page",
+    "The action that executes an inference from a selected model in a playground",
+    "A run history row showing a completed inference job"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model run icon mean?",
+      "a": "It stands for executing an inference with a model. The drawing pairs a model core with a play button, so it reads as starting a run rather than editing or downloading the model."
+    },
+    {
+      "q": "Where should the run model control sit?",
+      "a": "Place it where a model is already selected and ready, such as the model detail page or a playground, so the play button starts an inference on that model and the result appears in the same view."
+    }
+  ]
+}

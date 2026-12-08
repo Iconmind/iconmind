@@ -1,0 +1,24 @@
+{
+  "slug": "panel-top-close",
+  "sourceHash": "6892dc6341d952e8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Panel top close icon to hide a toolbar",
+  "description": "The panel top close icon marks the control that collapses a header bar upward, used in layout and workspace settings.",
+  "overview": "For anyone building a layout, the panel top close icon represents the action that folds a header or toolbar away so the content below gains room. It appears wherever a top bar can be dismissed, such as a workspace header or an editing surface with a collapsible toolbar. People also search for it as close top panel, which names the same action.",
+  "useCases": [
+    "The collapse control at the right edge of a workspace header bar",
+    "A toolbar toggle in a document editor that hides the formatting row",
+    "The layout settings screen where a user turns the top panel off"
+  ],
+  "faqs": [
+    {
+      "q": "What does the panel top close icon mean?",
+      "a": "It stands for collapsing the top panel: a window with a bar across the top and a chevron pointing up at it, showing that the header or toolbar folds away upward."
+    },
+    {
+      "q": "When should I use it instead of a general close icon?",
+      "a": "Use it when the control hides or collapses a top header or toolbar rather than closing a whole window or dialog, so the action reads as folding the bar away."
+    }
+  ]
+}

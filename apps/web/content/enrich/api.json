@@ -1,0 +1,24 @@
+{
+  "slug": "api",
+  "sourceHash": "9bb23f8f8d4f7b95",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "API icon for endpoint contracts and interfaces",
+  "description": "An API icon marks the interface one program offers another, covering its endpoints and the contract between the two sides.",
+  "overview": "An API is the interface one program offers another: the set of endpoints it exposes and the contract that says what each one accepts and returns. For a product team, that contract is a public commitment, so it needs a clear place in the documentation and in the tools developers use to connect. The icon marks those spots, from reference pages to the settings where access is configured.",
+  "useCases": [
+    "The endpoint reference section of a developer portal",
+    "A settings panel where a team generates and revokes access credentials",
+    "The contract summary shown before a client integrates with a service"
+  ],
+  "faqs": [
+    {
+      "q": "What does the API icon represent?",
+      "a": "It represents an API: the interface one program offers another, including its endpoints and the contract that defines how the two sides exchange requests and responses."
+    },
+    {
+      "q": "Where does an API icon belong in a developer tool?",
+      "a": "Anywhere the interface and its contract are the subject: endpoint reference pages, access settings, integration guides, and the screens where developers connect one program to another."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "document-question",
+  "sourceHash": "2584e8fb553f5589",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document question icon for unknown file types",
+  "description": "When a file type or its contents are not yet known, the document question icon flags it in a file list or upload result.",
+  "overview": "A document question icon represents a file whose type or contents are not yet known, so it gives a product a clear way to show that something could not be recognised. It shows up in file browsers, upload results and attachment lists, often next to a prompt to open the file or ask for help. Developers also search for it as the unknown file mark when they need a placeholder for a format the app cannot read.",
+  "useCases": [
+    "The upload results panel when a submitted file's format is not recognised",
+    "A file browser row where the type of a document could not be detected",
+    "The attachment preview area when contents of a file are not yet known"
+  ],
+  "faqs": [
+    {
+      "q": "What does the document question icon mean?",
+      "a": "It stands for a document whose type or contents are not yet known. The question mark signals an unknown or unrecognised file rather than a confirmed format."
+    },
+    {
+      "q": "When should I show a document question icon instead of a file icon?",
+      "a": "Show it when the app cannot detect the file type or read its contents, for example in upload results or a file list. A recognised format can use its own file icon."
+    }
+  ]
+}

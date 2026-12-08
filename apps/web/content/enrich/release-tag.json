@@ -1,0 +1,24 @@
+{
+  "slug": "release-tag",
+  "sourceHash": "e04b8daeff65ffac",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Release tag icon for semver version labels",
+  "description": "A release tag icon marks the semver name a build answers to in the repository. Teams use it on version lists and changelog headers.",
+  "overview": "A release tag gives a version a name you can point at: the semver string a build answers to in the repository. Product teams use it to connect what shipped to the exact commit behind it, so support and engineering discuss the same version. It shows up in changelogs, build lists and release detail screens.",
+  "useCases": [
+    "The version column of a build list, showing the semver name each build answers to",
+    "A changelog header marking which release tag a set of entries belongs to",
+    "The release detail screen where a git tag is linked to its commit"
+  ],
+  "faqs": [
+    {
+      "q": "What does a release tag mean in version control?",
+      "a": "It is the semver name a specific version answers to in the repository, such as v1.2.0. The tag points at one commit, so anyone can find the exact code behind a release."
+    },
+    {
+      "q": "When should the release tag icon appear in a build list?",
+      "a": "Use it wherever a version needs to be identified by name: next to the semver string in a build list, on a changelog entry, or on the release detail screen that links the tag to its commit."
+    }
+  ]
+}

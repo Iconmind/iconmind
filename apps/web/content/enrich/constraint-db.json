@@ -1,0 +1,24 @@
+{
+  "slug": "constraint-db",
+  "sourceHash": "7ffb58904c52a9af",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Constraint icon for not-null and unique rules",
+  "description": "Constraint icon: it stands for the rules a database enforces on stored data, seen in schema editors and validation settings.",
+  "overview": "A constraint is the part of a schema that decides what the database refuses to store, such as a null value in a required column or a duplicate in a unique one. In a product, the constraint icon marks where those rules are defined, reviewed or reported as broken, so people can tell a rejected write from a silent one. Searches for not null and foreign key rule often lead here.",
+  "useCases": [
+    "The column settings panel where a not-null rule is toggled on",
+    "A schema migration review showing a new unique constraint",
+    "The error state on a row insert that the database refused"
+  ],
+  "faqs": [
+    {
+      "q": "What does a constraint icon mean in a database schema?",
+      "a": "It stands for a rule the database enforces on stored data, such as a column that cannot be null or a value that must be unique, and it marks where that rule is set or reported."
+    },
+    {
+      "q": "When should a constraint icon appear in an interface?",
+      "a": "Use it next to schema settings that define a rule, in migration reviews that add one, and on errors where a write was rejected because a rule was broken."
+    }
+  ]
+}

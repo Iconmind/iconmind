@@ -1,0 +1,24 @@
+{
+  "slug": "booking-modify",
+  "sourceHash": "c0467bfe3d96286d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Change booking icon for amend reservation",
+  "description": "The change booking icon stands for editing a reservation, used on itinerary screens where a guest adjusts travel or stay dates.",
+  "overview": "For a travel or lodging product, the change booking concept covers the moment a guest adjusts the dates on an existing reservation. It appears on itinerary and reservation detail screens, next to the control that opens the date editor. People also search for it as amend reservation, so the icon should read clearly at small sizes beside that action.",
+  "useCases": [
+    "The edit control on a confirmed hotel reservation detail screen",
+    "An itinerary summary row offering to modify dates before check-in",
+    "The date step of a booking management flow when a guest amends a stay"
+  ],
+  "faqs": [
+    {
+      "q": "What does the change booking icon mean?",
+      "a": "It represents editing an existing reservation, shown as a calendar with a pen stroke to signal that the dates on a booking can be changed."
+    },
+    {
+      "q": "Where should the change booking icon go in a travel app?",
+      "a": "Place it beside the action that opens the date editor, on reservation detail and itinerary screens, so guests can find where to amend their stay."
+    }
+  ]
+}

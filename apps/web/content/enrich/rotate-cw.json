@@ -1,0 +1,24 @@
+{
+  "slug": "rotate-cw",
+  "sourceHash": "f69276f36cc9ccc3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rotate clockwise icon for a quarter turn right",
+  "description": "Use the Rotate clockwise icon on a toolbar button that spins the selected object a quarter turn to the right around its centre.",
+  "overview": "Rotate clockwise covers the action of turning something a quarter turn to the right around its centre. In a product it usually appears as a toolbar button or a menu item next to its anticlockwise counterpart, so people can fix orientation without hunting through settings. Designers and developers reach for it wherever an object on screen needs a quick turn right, from a photo in an editor to a shape on a canvas.",
+  "useCases": [
+    "The rotate right button in a photo editor's crop and straighten toolbar",
+    "A canvas control that spins the selected shape a quarter turn clockwise",
+    "The turn right option in the context menu for a selected image layer"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rotate clockwise icon mean?",
+      "a": "It stands for a quarter turn to the right around the centre of the object, the action people also call turn right or clockwise rotation."
+    },
+    {
+      "q": "Where should a rotate clockwise control sit in an interface?",
+      "a": "Next to the anticlockwise control, usually in an image or canvas toolbar, so the two directions of rotation read as a pair."
+    }
+  ]
+}

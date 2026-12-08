@@ -1,0 +1,24 @@
+{
+  "slug": "keypoint",
+  "sourceHash": "4d08ce7b80256918",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Keypoints icon for pose and joint detection",
+  "description": "The Keypoints icon marks the joint positions a pose model returns, and it labels the results panel where those points are listed.",
+  "overview": "Keypoints are the joint positions a pose model returns for a body in an image, the small set of points that describe how it is standing or moving. Teams use the term when they build pose detection, motion tracking or annotation tools, and the icon marks the panel or layer where those points are shown.",
+  "useCases": [
+    "The results panel of a pose detection tool, listing each detected joint",
+    "A landmarks layer toggle in an image annotation editor",
+    "The step of a motion capture pipeline where joint points are reviewed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Keypoints icon represent in pose detection?",
+      "a": "It stands for the joint points a model returns for a body in an image, the places that move and that a pose or motion tracking tool records."
+    },
+    {
+      "q": "When should I use the Keypoints icon instead of a general image icon?",
+      "a": "Use it where the subject is the joint points themselves, such as a landmarks layer or a detection results panel, rather than a plain image or photo control."
+    }
+  ]
+}

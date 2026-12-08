@@ -1,0 +1,24 @@
+{
+  "slug": "signature-crypto",
+  "sourceHash": "0d9c5b8991107aa7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cryptographic signature icon for signed hashes",
+  "description": "The cryptographic signature icon marks signed data that can be checked. It sits next to actions that verify an author.",
+  "overview": "A cryptographic signature is the proof that a specific key holder signed a piece of data, and that anyone can check it later. For a product team this means a visible step where data gets signed and a separate step where the signature is verified against the author. It shows up in security settings, release pipelines and anywhere a signed hash needs to be confirmed.",
+  "useCases": [
+    "The signing step of a release pipeline, next to the button that signs an artifact",
+    "A commit detail view showing the signed hash and its verification result",
+    "The verify author action in a package registry, beside the badge for a checked signature"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cryptographic signature prove?",
+      "a": "It proves that whoever holds the private key signed the data, and that the data has not changed since. Anyone with the public key can verify it."
+    },
+    {
+      "q": "When should I show this icon instead of a plain signature?",
+      "a": "Use it where the signature is checked by maths, such as a signed hash or a verified author, rather than a handwritten or drawn signature."
+    }
+  ]
+}

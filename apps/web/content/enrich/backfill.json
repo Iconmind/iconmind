@@ -1,0 +1,24 @@
+{
+  "slug": "backfill",
+  "sourceHash": "6edecc3b355ae1bb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Backfill icon for reprocessing historic data",
+  "description": "The Backfill icon marks the action that reprocesses historic data to fill gaps a pipeline missed, shown on job and schedule screens.",
+  "overview": "Backfill covers the work of going back over historic data to fill in what a pipeline missed, so a dataset ends up complete rather than partly loaded. In a product it appears wherever someone schedules or reviews a catch-up run: job lists, run history and the controls that start a replay over a chosen date range.",
+  "useCases": [
+    "The run history table of a data pipeline dashboard, next to a failed load",
+    "A date range picker that sets the window for a reprocess job",
+    "An empty partition warning on a dataset detail page, offering a catch-up run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Backfill icon mean?",
+      "a": "It stands for reprocessing historic data to fill in what was missed, so a pipeline catches up on records it did not load the first time."
+    },
+    {
+      "q": "When would a team use a backfill action?",
+      "a": "After a failed or partial load, a new transformation, or a gap in a partition, someone starts a run over the affected historic dates to fill the missing records."
+    }
+  ]
+}

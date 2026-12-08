@@ -1,0 +1,24 @@
+{
+  "slug": "guardrail-input",
+  "sourceHash": "cbb5f38c98a5eef6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Input guardrail icon for prompt filtering",
+  "description": "Use the input guardrail icon to mark a check on content arriving at a model. It appears in input filter settings and moderation rules.",
+  "overview": "An input guardrail is the check placed in front of a model, so that incoming content is inspected before it is processed. For a product team, it is the point where requests can be filtered, moderated or refused. It shows up in configuration screens for filters and moderation rules, and in logs that record what was blocked at the input stage.",
+  "useCases": [
+    "The input filter settings page where moderation rules are turned on",
+    "A moderation log row showing a request stopped before the model",
+    "The pre-check step in a pipeline builder, ahead of the model node"
+  ],
+  "faqs": [
+    {
+      "q": "What does an input guardrail check?",
+      "a": "It checks content as it arrives, before the model sees it. The arrow entering between the two rails stands for that incoming content being inspected at the boundary."
+    },
+    {
+      "q": "Where does the input guardrail icon belong in a settings screen?",
+      "a": "Next to input filter and moderation options, and beside any pre-check step that runs before a model call. It also fits log rows that record blocked input."
+    }
+  ]
+}

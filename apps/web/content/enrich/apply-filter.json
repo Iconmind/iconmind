@@ -1,0 +1,24 @@
+{
+  "slug": "apply-filter",
+  "sourceHash": "998d9936be7fb62e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Apply filter icon for running a filter",
+  "description": "Apply filter icon marks the control that runs the chosen filter conditions and refreshes the results shown on screen.",
+  "overview": "When a product lets people narrow a list, table or search result, someone has to confirm the chosen conditions before the view changes. The apply filter action is that confirmation step, and it usually sits at the bottom of a filter panel or beside the filter fields in a toolbar. Placing it where people finish choosing conditions keeps the run filter action distinct from opening the panel.",
+  "useCases": [
+    "The confirm button at the bottom of a filter panel on a results list",
+    "A toolbar button that runs the selected conditions on a data table",
+    "The action that applies saved filter conditions after they are edited"
+  ],
+  "faqs": [
+    {
+      "q": "What does the apply filter icon mean?",
+      "a": "It represents putting filter conditions into effect, so the list or table updates to show only the results that match what was chosen."
+    },
+    {
+      "q": "How is apply filter different from a plain filter icon?",
+      "a": "A plain filter icon usually opens the filter panel or marks filtering in general. The apply filter icon is the action that runs the chosen conditions and refreshes the results."
+    }
+  ]
+}

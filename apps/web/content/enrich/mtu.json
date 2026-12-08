@@ -1,0 +1,24 @@
+{
+  "slug": "mtu",
+  "sourceHash": "68c062294a094d76",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MTU icon for packet size limits on a link",
+  "description": "The MTU icon represents the largest packet a link will carry without breaking it up, shown in network settings and link detail panels.",
+  "overview": "MTU, or maximum transmission unit, is the size limit on a packet a link will carry before it has to be broken up. For anyone building network tooling, it marks the field where that limit is set or checked on an interface. It shows up in link configuration, interface detail panels and diagnostics that report packet size.",
+  "useCases": [
+    "The MTU field in a network interface configuration form",
+    "A link detail panel listing packet size next to the interface name",
+    "Diagnostics output that flags a frame size above the link limit"
+  ],
+  "faqs": [
+    {
+      "q": "What does MTU mean on this icon?",
+      "a": "MTU stands for maximum transmission unit, the largest packet a link will carry without breaking it up. The icon marks that limit wherever a link or interface is configured."
+    },
+    {
+      "q": "Where does the MTU icon belong in a network interface?",
+      "a": "Next to the MTU or packet size field in interface settings, in link detail panels, and in diagnostics that report a frame size against the link limit."
+    }
+  ]
+}

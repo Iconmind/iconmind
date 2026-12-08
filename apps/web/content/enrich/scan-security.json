@@ -1,0 +1,24 @@
+{
+  "slug": "scan-security",
+  "sourceHash": "409971e4d275f269",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Security scan icon for CVE and audit sweeps",
+  "description": "Run a sweep for vulnerabilities, CVEs and misconfigurations: the security scan icon labels audit results and scan status rows.",
+  "overview": "A security scan is the check that sweeps a codebase or system for vulnerabilities, CVEs and misconfigurations before they reach production. Teams building a product use it to turn raw findings into something a developer can act on, so the concept shows up wherever results are listed, filtered or summarised. Searches for vulnerability scan and SAST usually land on the same idea: one sweep, one set of findings to review.",
+  "useCases": [
+    "The findings table on a vulnerability scan report, next to each CVE entry",
+    "A scan status row in a CI pipeline view showing the last audit result",
+    "The empty state of a project with no security scan run yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does a security scan icon represent?",
+      "a": "It represents a sweep that looks for vulnerabilities, CVEs and misconfigurations, so it fits labels, status rows and report headers tied to that check."
+    },
+    {
+      "q": "When should I use the security scan icon instead of a shield?",
+      "a": "Use it where the action or result is a sweep for vulnerabilities, CVEs and misconfigurations, such as an audit report or scan status, rather than general protection."
+    }
+  ]
+}

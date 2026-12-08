@@ -1,0 +1,24 @@
+{
+  "slug": "context-precision",
+  "sourceHash": "b119ccb6dcade853",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context precision icon for RAG relevance",
+  "description": "The context precision icon labels the ratio of retrieved passages that mattered to the answer, used in retrieval quality reports.",
+  "overview": "Context precision measures how much of what was retrieved actually mattered to the answer, so a team can tell whether a search step pulled in noise. It appears wherever retrieval quality is scored: evaluation dashboards, experiment comparisons and per-query breakdowns. People also search for it as retrieval precision, the same ratio read from the side of the results that were returned.",
+  "useCases": [
+    "The relevance score column of a RAG evaluation dashboard",
+    "A per-query breakdown showing which retrieved passages were used",
+    "The summary panel of an experiment comparing two retrieval settings"
+  ],
+  "faqs": [
+    {
+      "q": "What does context precision measure?",
+      "a": "It measures how much of what was retrieved actually mattered to the answer, expressed as a ratio of relevant hits among the retrieved passages."
+    },
+    {
+      "q": "Where should the context precision icon appear in a product?",
+      "a": "Beside retrieval quality scores: evaluation dashboards, per-query breakdowns and experiment summaries where the ratio of relevant hits is reported."
+    }
+  ]
+}

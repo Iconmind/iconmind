@@ -1,0 +1,24 @@
+{
+  "slug": "list-add",
+  "sourceHash": "2bd25b5de5ad5ae0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "List add icon for inserting a new item",
+  "description": "A list add icon stands for appending an item to a list. Place it on the button that opens a new row in a table or queue.",
+  "overview": "Adding an item to a list is a small action that appears throughout a product: in tables, queues, settings pages and empty states. The list add icon gives that action one consistent mark, so a developer or designer can place it wherever rows are inserted and users recognise the control without reading a label. It suits any screen where a list grows by one entry at a time.",
+  "useCases": [
+    "The toolbar button that inserts a new row into an editable table",
+    "The empty state of a task list, offering the first entry",
+    "The append control on a queue of pending jobs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the list add icon mean?",
+      "a": "It shows three lines with a plus beside them, standing for the action of adding an item to a list. Use it where a control inserts, appends or creates a new entry in an existing list."
+    },
+    {
+      "q": "Where should I place the list add icon?",
+      "a": "Put it on the control that creates a new item, such as a toolbar button above a table, the action in an empty list state, or the append control on a queue. Keep it on the action itself, not on the list heading."
+    }
+  ]
+}

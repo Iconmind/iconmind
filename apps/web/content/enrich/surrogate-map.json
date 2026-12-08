@@ -1,0 +1,24 @@
+{
+  "slug": "surrogate-map",
+  "sourceHash": "8a7773dff6e653f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Surrogate map icon for key to id lookup tables",
+  "description": "The surrogate map icon marks the table linking a natural key to its generated id, used wherever key mapping is reviewed.",
+  "overview": "A surrogate map holds the link between a natural key from source data and the generated id a warehouse assigns to it. Teams building pipelines keep this table so a row can be traced back to its business key after loading. It appears in modelling diagrams, data dictionaries and lookup screens where a key mapping is defined or checked.",
+  "useCases": [
+    "The key mapping table in a data dictionary for a warehouse schema",
+    "A lookup panel that resolves a natural key to its generated id during a load check",
+    "The modelling diagram step where a surrogate key map is defined for a dimension"
+  ],
+  "faqs": [
+    {
+      "q": "What does a surrogate map record?",
+      "a": "It records which business key became which generated id, so each natural key from source data can be matched to the surrogate id assigned in the warehouse."
+    },
+    {
+      "q": "Where does a surrogate map icon appear in a data tool?",
+      "a": "It marks the lookup table or key mapping view in modelling diagrams, data dictionaries and load checks, wherever a natural to surrogate link is defined or reviewed."
+    }
+  ]
+}

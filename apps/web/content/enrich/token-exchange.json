@@ -1,0 +1,24 @@
+{
+  "slug": "token-exchange",
+  "sourceHash": "22ac1b97cf17ff66",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Token exchange icon for swapping access tokens",
+  "description": "Token exchange icon stands for trading one access token for another, used in auth screens and service-to-service flows.",
+  "overview": "Token exchange covers the step where an application presents one token and receives a different one in return, often to act on behalf of a user or call another service. In a product it appears in auth settings, consent screens and API configuration where credentials change hands. Developers searching for rfc 8693 will recognise the two-way arrow over a ticket as the standard mark for this step.",
+  "useCases": [
+    "The consent screen where a user approves a service acting on their behalf",
+    "The API configuration panel where a client swaps its token for a scoped one",
+    "An audit log entry recording each token swap between services"
+  ],
+  "faqs": [
+    {
+      "q": "What does the token exchange icon mean?",
+      "a": "It marks a step where one token is swapped for another, such as exchanging an access token for one scoped to a different service or user."
+    },
+    {
+      "q": "Where should a token exchange icon appear in an auth interface?",
+      "a": "Use it wherever credentials change hands: consent prompts, service-to-service configuration and audit entries that record a swap."
+    }
+  ]
+}

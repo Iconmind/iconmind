@@ -1,0 +1,24 @@
+{
+  "slug": "queue-depth",
+  "sourceHash": "ff1ea1de2b7d0ecb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Queue depth icon for backlog and pending work",
+  "description": "Queue depth icon represents how much work is waiting right now, shown on dashboards and job monitors as backlog height.",
+  "overview": "Queue depth tells you how much work is waiting right now, so a team can see backlog height before it becomes a problem. It appears on observability dashboards, job monitors and worker status panels, where a rising line or bar signals that consumers are falling behind producers. Use it wherever backlog size needs to be read at a glance.",
+  "useCases": [
+    "The backlog panel of a job queue monitoring dashboard",
+    "A worker status page showing pending jobs against active ones",
+    "Alert rule setup for when queue depth crosses a set threshold"
+  ],
+  "faqs": [
+    {
+      "q": "What does queue depth actually measure?",
+      "a": "It measures how much work is waiting right now, the backlog height at the moment you look. It is a current count, not a rate, so it shows the size of the line rather than how fast it moves."
+    },
+    {
+      "q": "Where should a queue depth indicator sit in a dashboard?",
+      "a": "Put it near the workers or consumers it feeds, so a reader can compare waiting work against processing capacity. Job monitors and worker status panels are the usual places for it."
+    }
+  ]
+}

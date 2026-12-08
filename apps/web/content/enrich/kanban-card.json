@@ -1,0 +1,24 @@
+{
+  "slug": "kanban-card",
+  "sourceHash": "9013728121e8bfc4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Kanban card icon for task boards and assignees",
+  "description": "The kanban card icon marks a single task on a board, with a title, detail and assignee, and it labels board items in planning views.",
+  "overview": "For a product team, a kanban card is the unit of work on a board: one task with a title, a line of detail and an assignee. The icon marks that unit wherever a board is shown, so people can tell a single task card apart from columns, lists and other board items. It suits planning views, task lists and any screen where work moves between stages.",
+  "useCases": [
+    "The task card header in a kanban board column",
+    "A board item row in a sprint planning view",
+    "The empty state of a project board with no cards yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does a kanban card icon represent?",
+      "a": "It represents one task on a kanban board: a card with a title, a line of detail and an assignee. It marks the single unit of work that moves between columns."
+    },
+    {
+      "q": "Where should a task card icon appear in a board interface?",
+      "a": "Use it where a single task is shown or counted: card headers in board columns, board item rows in planning views, and empty states for a board with no cards."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "order-history",
+  "sourceHash": "4f92dab0429a00db",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Order history icon for past orders",
+  "description": "Order history icon: a cart with a clock, used for the account area where past orders and previous purchases are listed.",
+  "overview": "Order history covers everything a customer has already bought, kept in one place so they can check a past order, confirm a delivery or reorder the same items. In a product it sits in the account area, usually as a menu entry or a tab that opens the list of past orders, and it often links on to a single order's detail page.",
+  "useCases": [
+    "The account menu entry that opens a customer's list of past orders",
+    "An empty state on the orders screen explaining that no previous purchases exist yet",
+    "The order confirmation page, linking to order history so the buyer can find the purchase later"
+  ],
+  "faqs": [
+    {
+      "q": "What does the order history icon mean?",
+      "a": "It shows a cart with a clock, standing for orders placed in the past. Use it wherever a customer goes to look back at previous purchases rather than start a new one."
+    },
+    {
+      "q": "Where should the order history icon go in a shop?",
+      "a": "Put it in the account area, as a menu entry or tab that opens the list of past orders, and link to it from the order confirmation page so buyers can return to a purchase."
+    }
+  ]
+}

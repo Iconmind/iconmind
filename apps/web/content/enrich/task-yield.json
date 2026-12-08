@@ -1,0 +1,24 @@
+{
+  "slug": "task-yield",
+  "sourceHash": "25f2d7f704580026",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Task yield icon for returning work to a queue",
+  "description": "The task yield icon marks the action that releases a task back to the queue for someone else to take on.",
+  "overview": "A task yield is the point where the current owner stops holding a task and puts it back in the shared queue, open for anyone to claim. In a product it appears wherever work changes hands: assignment panels, agent run logs and the controls that release a claim. Teams use it to keep queues moving when an owner cannot finish, and it is often searched as yield task or give back.",
+  "useCases": [
+    "The release control on a task detail panel where the current owner hands work back",
+    "An agent run log entry showing a task returned to the queue mid-run",
+    "The unassign action in a team queue view when a claim is dropped"
+  ],
+  "faqs": [
+    {
+      "q": "What does a task yield mean in a queue?",
+      "a": "It means the current owner gives the task back to the shared queue so someone else can pick it up. The task is no longer assigned to that person or agent."
+    },
+    {
+      "q": "When would a team use a task yield instead of finishing the task?",
+      "a": "When the owner cannot complete it, lacks the right access or needs to hand it off. Yielding returns it to the queue rather than leaving it stuck with one owner."
+    }
+  ]
+}

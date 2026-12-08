@@ -1,0 +1,24 @@
+{
+  "slug": "assertion",
+  "sourceHash": "1cbb140917722f7d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Assertion icon for expected test results",
+  "description": "An assertion icon marks the claim a test makes and expects to hold on every run, shown beside expected results in a test report.",
+  "overview": "An assertion is the claim a test makes and expects to hold on every run, so a developer reading a report can tell what was checked. In a product it shows up beside expected results, in test reports and in documentation of what a check guarantees. Some people search for it as an invariant, the condition that should stay true.",
+  "useCases": [
+    "The expected result column of a test report, next to each assertion",
+    "A failing test row that shows which claim did not hold",
+    "The step in a test case editor where a developer writes what should be true"
+  ],
+  "faqs": [
+    {
+      "q": "What does an assertion icon represent in testing?",
+      "a": "It represents the claim a test makes and expects to hold on every run. It is the expected result a check compares against, so a report can show what was verified."
+    },
+    {
+      "q": "When should I use the assertion icon instead of a check mark?",
+      "a": "Use it where the meaning is the claim a test expects to hold, such as an expected result field or a test case step. A check mark reads as a result that passed, which is a different thing."
+    }
+  ]
+}

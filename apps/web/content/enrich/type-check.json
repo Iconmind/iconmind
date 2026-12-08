@@ -1,0 +1,24 @@
+{
+  "slug": "type-check",
+  "sourceHash": "63bc89cca85dece3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Type check icon for static typing that passed",
+  "description": "The type check icon marks a build or file where static typing passed, shown in editors, CI results and pull request summaries.",
+  "overview": "A type check tells you the compiler or checker found no type errors in a file or build. Teams surface that result in editors, continuous integration logs and pull request views so a passing state is easy to confirm before merging. It is the counterpart to a type error, and people often search for it as typecheck passed.",
+  "useCases": [
+    "The status line of an editor after the type checker finishes on an open file",
+    "A passing check in a pull request's list of CI results",
+    "The build summary row that reports static typing for a branch"
+  ],
+  "faqs": [
+    {
+      "q": "What does a type check icon mean in a build?",
+      "a": "It means static type checking ran and found no type errors, so the file or build is reported as passing rather than failing."
+    },
+    {
+      "q": "Is the type check icon the same as a type error?",
+      "a": "No. A type error marks a problem the checker found, while the type check icon marks the state where static typing passed."
+    }
+  ]
+}

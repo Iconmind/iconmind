@@ -1,0 +1,24 @@
+{
+  "slug": "soft-limit",
+  "sourceHash": "0c711b38cc60213c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Soft limit icon for quota warning thresholds",
+  "description": "Usage meters and alert settings use the soft limit icon to show a threshold that warns rather than blocks.",
+  "overview": "A soft limit is a quota you are allowed to exceed, with a warning raised once usage crosses it. Teams building billing or resource screens use it to separate a caution from a hard stop, so people know they will be told about the overage rather than blocked. It shows up next to usage meters, alert thresholds and plan settings.",
+  "useCases": [
+    "The usage meter on a billing page, marking the point where a warning is sent",
+    "Alert settings where an admin sets a warning threshold below a hard cap",
+    "A storage panel showing that the account has passed its soft cap"
+  ],
+  "faqs": [
+    {
+      "q": "What does a soft limit mean compared with a hard limit?",
+      "a": "A soft limit is a level you may pass, and you are told when you cross it. A hard limit stops usage. The dashed line above the fill in this icon stands for that passable level."
+    },
+    {
+      "q": "Where should a soft limit icon appear in a dashboard?",
+      "a": "Place it beside usage meters, alert thresholds and plan settings, wherever a warning is raised at a set level rather than access being cut off."
+    }
+  ]
+}

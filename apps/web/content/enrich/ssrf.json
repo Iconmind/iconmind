@@ -1,0 +1,24 @@
+{
+  "slug": "ssrf",
+  "sourceHash": "4c341580248610fc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SSRF icon for server-side request forgery",
+  "description": "SSRF icon: a threat finding where the server fetches an internal address for an attacker. It appears on scan reports and alert rows.",
+  "overview": "Server-side request forgery is a threat where an attacker gets a server to send a request to an address it should not reach, such as an internal service or a metadata endpoint. For a product team, the finding belongs in the place where scan results and alerts are triaged, so reviewers can see the request path and the address that was reached. Searches for internal request and metadata endpoint often lead here.",
+  "useCases": [
+    "A finding row in a vulnerability scan report that lists an SSRF issue",
+    "The alert detail panel that shows the internal address a server was made to request",
+    "A triage queue filter for threat types, with SSRF selected alongside other findings"
+  ],
+  "faqs": [
+    {
+      "q": "What does SSRF stand for?",
+      "a": "SSRF stands for server-side request forgery, a threat where an attacker makes a server send a request to an address it should not reach, such as an internal service or a metadata endpoint."
+    },
+    {
+      "q": "Where should an SSRF finding appear in a security tool?",
+      "a": "In scan reports, alert detail panels and triage queues, next to the request path and the internal address that the server was made to fetch."
+    }
+  ]
+}

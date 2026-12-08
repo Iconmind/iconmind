@@ -1,0 +1,24 @@
+{
+  "slug": "end-of-day",
+  "sourceHash": "e7aa2d5141fd07e5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "End of day icon for closing the till",
+  "description": "The end of day icon marks the point where a till is closed and counted, used on cash-up screens and shift handover summaries.",
+  "overview": "End of day covers the moment a merchant stops taking payments for the day, counts the drawer and records the takings as settled. In a product it belongs on the cash-up screen, the shift handover summary and the daily close report, so staff can see at a glance that the till is balanced. Developers also search for it as eod when labelling a close-of-day action or status.",
+  "useCases": [
+    "The cash-up screen where a cashier confirms the drawer count before closing",
+    "A shift handover summary showing the till as closed and balanced",
+    "The daily close report listed in a merchant's back office history"
+  ],
+  "faqs": [
+    {
+      "q": "What does the end of day icon mean?",
+      "a": "It shows a till with a check in the drawer, standing for a till that is closed and balanced for the day. Use it wherever a daily close or settlement is recorded."
+    },
+    {
+      "q": "Where should an end of day icon appear in a merchant app?",
+      "a": "On the cash-up screen, in shift handover summaries and on daily close reports, marking the point where the drawer is counted and the day's takings are settled."
+    }
+  ]
+}

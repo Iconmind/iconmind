@@ -1,0 +1,24 @@
+{
+  "slug": "answer-relevance",
+  "sourceHash": "88852c2f1ba56c7a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Answer relevance icon for retrieval metrics",
+  "description": "The answer relevance icon labels the score that tells you if a response speaks to the question. It belongs in RAG evaluation reports.",
+  "overview": "Answer relevance measures how well a generated answer addresses the question that was asked, rather than drifting to related but unasked topics. Teams building retrieval augmented generation pipelines track it alongside retrieval quality to see where a weak response comes from. It shows up in evaluation dashboards, experiment comparisons and score tables. People also search for it as answer relevancy when reading RAG evaluation docs.",
+  "useCases": [
+    "The score column of a RAG evaluation dashboard that lists answer relevance next to each test question",
+    "A run comparison view where two pipeline versions are checked for on-topic answers",
+    "The metric summary panel of an experiment report covering retrieval and generation quality"
+  ],
+  "faqs": [
+    {
+      "q": "What does answer relevance measure?",
+      "a": "It measures whether a generated answer speaks to the question that was asked. A high score means the response addresses the question directly instead of covering unrelated ground."
+    },
+    {
+      "q": "How does answer relevance differ from retrieval metrics?",
+      "a": "Retrieval metrics judge the documents pulled back for a query. Answer relevance judges the generated response itself, so it is scored after generation and reported with the retrieval numbers."
+    }
+  ]
+}

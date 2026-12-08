@@ -1,0 +1,24 @@
+{
+  "slug": "multi-stage-build",
+  "sourceHash": "ffa824f33c77bab6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Multi-stage build icon for builder stages",
+  "description": "Multi-stage build icon: a Dockerfile split into stages, where the builder stage passes on only what the final image needs.",
+  "overview": "A multi-stage build lets one Dockerfile run several stages, with each stage handing on only the files the next one needs. For a team building a product, that keeps the builder stage and its tooling out of the small final image that ships. It shows up wherever container builds are configured or reviewed, from a Dockerfile editor to a pipeline run summary.",
+  "useCases": [
+    "The stage list in a Dockerfile editor, showing the builder stage and the final image side by side",
+    "A container build log where each stage reports what it copied to the next",
+    "The image size panel of a build summary, comparing the builder stage with the small final image"
+  ],
+  "faqs": [
+    {
+      "q": "What does a multi-stage build icon mean?",
+      "a": "It marks a Dockerfile that runs more than one build stage, where each stage hands on only what the next one needs, so the builder stage and its tools stay out of the final image."
+    },
+    {
+      "q": "Where does a multi-stage build icon belong in a container workflow?",
+      "a": "Next to anything that names build stages: the stage list in a Dockerfile editor, a build log that reports each stage, or a summary that compares the builder stage with the final image."
+    }
+  ]
+}

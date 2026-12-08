@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-server-check",
+  "sourceHash": "695cc0faca2e6907",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP server check icon for healthy status",
+  "description": "Use the MCP server check icon to show a server is connected and reports healthy, as on a status row or connection list.",
+  "overview": "For teams building products that talk to MCP servers, this check marks the moment a connection is confirmed: the server answered the handshake and reports healthy. It appears in status rows, connection lists and monitoring panels so people can see at a glance that a server is reachable and verified.",
+  "useCases": [
+    "The connection status row of an MCP server settings panel",
+    "A monitoring dashboard tile showing a reachable server",
+    "The handshake result shown after adding a new server"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP server check icon mean?",
+      "a": "It stands for a server that answered the handshake, is connected and reports healthy. The tags healthy, connected and verified describe the same confirmed state."
+    },
+    {
+      "q": "When should I show this check instead of a warning?",
+      "a": "Show it once the server has answered and reports healthy, so the connection reads as verified and reachable. A warning belongs to a server that has not responded or is not healthy."
+    }
+  ]
+}

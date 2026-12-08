@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-http",
+  "sourceHash": "490a4ce628815f18",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP over HTTP icon for remote server requests",
+  "description": "Where a client calls a remote server over the network, the MCP over HTTP icon marks that transport in setup screens and docs.",
+  "overview": "MCP over HTTP covers the case where a client reaches an MCP server across the network rather than over a local connection. For a product team, it marks the transport choice tied to a server URL and to requests sent to that address. It shows up in connection settings, transport pickers and setup guides, and people often search for it as streamable http.",
+  "useCases": [
+    "The transport selector in an MCP client's connection settings, next to local options",
+    "A server URL field where a user enters the address of a remote MCP server",
+    "The setup guide step that explains calling a remote server with requests"
+  ],
+  "faqs": [
+    {
+      "q": "What does MCP over HTTP mean as a transport?",
+      "a": "It means the client calls a remote MCP server across the network with requests, rather than connecting to something running locally. The server is reached at a URL."
+    },
+    {
+      "q": "Where should the MCP over HTTP icon appear in an interface?",
+      "a": "Use it wherever the remote transport is chosen or described: the transport picker in connection settings, the field for a server URL, and setup docs that explain calling a remote server with requests."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "cloud-alert",
+  "sourceHash": "83831a41b69c52e5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cloud alert icon for degraded service states",
+  "description": "A cloud alert icon marks an error or degraded service in cloud infrastructure, shown on status pages and monitoring dashboards.",
+  "overview": "A cloud alert signals that something in the cloud is wrong, either an outright error or a service running in a degraded state. Teams building monitoring tools and status pages use it to mark affected regions, services or accounts so an operator can spot trouble without reading every row. It also fits incident timelines and quota warnings where attention is needed quickly.",
+  "useCases": [
+    "The service health row of a cloud status page when a region reports an error",
+    "An alert list in a monitoring dashboard showing degraded services",
+    "The banner on an incident detail page opened from an outage notification"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cloud alert icon mean?",
+      "a": "It represents something wrong in the cloud, such as an error or a degraded service, and is used to draw attention to that state in an interface."
+    },
+    {
+      "q": "When should I use a cloud alert icon instead of a general warning icon?",
+      "a": "Use it when the problem is tied to cloud infrastructure, such as an outage, degraded service or quota issue, so the location of the fault is clear from the icon alone."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "narrow-search",
+  "sourceHash": "7b1a9a67e521a5c9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Narrow search icon for refining a query",
+  "description": "A narrow search icon marks the action that trims a broad query to fewer results. It sits beside filter controls on search screens.",
+  "overview": "Narrow search covers the moment a query returns too much and the user needs to cut it down. The funnel inside the magnifying glass signals that the search itself can be filtered, not just browsed. It appears on search bars, filter buttons and result headers wherever a broad set of matches needs to become a short one.",
+  "useCases": [
+    "The filter button beside a search bar on a product listing page",
+    "A refine query link above a long list of search results",
+    "The empty state shown when a search returns too many matches"
+  ],
+  "faqs": [
+    {
+      "q": "What does the narrow search icon mean?",
+      "a": "It shows a magnifying glass with a funnel inside, meaning the results of a search are being narrowed down. Use it wherever a query can be refined to return fewer matches."
+    },
+    {
+      "q": "When should I use it instead of a plain search icon?",
+      "a": "A plain search icon starts a query. The narrow search icon belongs on the step after that, on the control that filters or refines an existing result set to fewer results."
+    }
+  ]
+}

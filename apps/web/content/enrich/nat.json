@@ -1,0 +1,24 @@
+{
+  "slug": "nat",
+  "sourceHash": "a0a9094b23fefe00",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "NAT icon for network address translation",
+  "description": "A NAT icon marks the point where private addresses are translated to one public address, as seen in gateway and firewall settings.",
+  "overview": "NAT, or network address translation, is how a gateway lets many private addresses share one public address on the way out. In a product it appears wherever outbound translation is configured or reviewed: gateway rules, firewall settings and connection logs. Searchers also arrive with masquerade and private to public in mind, since those describe the same translation step.",
+  "useCases": [
+    "The outbound rule list on a gateway configuration screen",
+    "A firewall settings panel where a masquerade rule is enabled",
+    "The connection detail view showing a private address mapped to a public one"
+  ],
+  "faqs": [
+    {
+      "q": "What does NAT mean in network settings?",
+      "a": "NAT stands for network address translation: a gateway rewrites private addresses to a public one as traffic leaves the network, so many internal hosts share a single public address."
+    },
+    {
+      "q": "When should an interface show a NAT icon?",
+      "a": "Show it wherever outbound translation is configured or explained, such as a masquerade rule on a firewall, a gateway rule list or a connection log mapping a private address to a public one."
+    }
+  ]
+}

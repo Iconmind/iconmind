@@ -1,0 +1,24 @@
+{
+  "slug": "schedule-report",
+  "sourceHash": "dcb8f1ddc067caf3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scheduled report icon for recurring digests",
+  "description": "A scheduled report icon marks a recurring digest, used in analytics screens where automatic delivery is set up.",
+  "overview": "A scheduled report is a digest that goes out on its own, recurring without anyone pressing send. For a product team, the concept covers the setup behind that delivery: choosing what the digest contains, how often it goes out and who receives it. It shows up in analytics and dashboard screens, usually as the marker for a saved schedule or an emailed summary.",
+  "useCases": [
+    "The delivery settings panel where a weekly report schedule is switched on",
+    "A saved schedules list in an analytics dashboard, showing each recurring digest",
+    "The confirmation state after an emailed summary has been queued for sending"
+  ],
+  "faqs": [
+    {
+      "q": "What does a scheduled report icon mean?",
+      "a": "It represents a digest that arrives on its own, recurring on a set schedule rather than being opened and read on demand."
+    },
+    {
+      "q": "Where does a scheduled report icon belong in a dashboard?",
+      "a": "Next to schedule settings, saved recurring digests and delivery options, so people can tell an automatic report apart from one they view live."
+    }
+  ]
+}

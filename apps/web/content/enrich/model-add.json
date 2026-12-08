@@ -1,0 +1,24 @@
+{
+  "slug": "model-add",
+  "sourceHash": "5f79f81719b8b426",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model add icon for adding a new model",
+  "description": "Registering another model in the catalogue: the Model add icon marks that action on model library screens.",
+  "overview": "Model add covers the moment a team registers another model in its catalogue, the step that keeps a shared library current. In a product it shows up on model library screens, in empty states that invite a first entry, and beside import or pull actions that bring a model in from elsewhere.",
+  "useCases": [
+    "The primary action on a model library screen for registering another model",
+    "The empty state shown when a team's model catalogue has no entries yet",
+    "An import or pull control that brings a model into the catalogue from elsewhere"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Model add icon mean?",
+      "a": "It stands for registering another model in the catalogue. The frame with a plus beside it marks the action that adds a new entry, so it is used wherever a model is added to a shared library."
+    },
+    {
+      "q": "Where should the Model add icon go in an interface?",
+      "a": "Put it on the control that registers another model, such as the main action on a model library screen or the button in an empty state that invites a first entry. It also fits import and pull controls that bring a model in."
+    }
+  ]
+}

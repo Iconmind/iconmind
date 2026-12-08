@@ -1,0 +1,24 @@
+{
+  "slug": "seat-select",
+  "sourceHash": "738e0cc6d2e09579",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Choose a seat icon for picking a seat",
+  "description": "The choose a seat icon marks the step where a traveller picks a place from a seat map during a booking.",
+  "overview": "For a booking product, choosing a seat is the moment a traveller commits to a specific place on a plane, train or in a venue. The icon marks that step in a flow, so people can find the seat map and change their pick before they pay. It also suits a summary line that shows the place already reserved.",
+  "useCases": [
+    "The seat selection step of a flight or train booking flow",
+    "A summary row on the checkout page showing the seat already reserved",
+    "The change seat control on a booking confirmation screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the choose a seat icon mean?",
+      "a": "It represents picking a place from a seat map, the step in a booking where a traveller selects where to sit before confirming and paying."
+    },
+    {
+      "q": "Where does a seat selection icon belong in a booking flow?",
+      "a": "On the step where the seat map is shown, on a checkout summary that lists the reserved place, and on a control that lets someone change their pick later."
+    }
+  ]
+}

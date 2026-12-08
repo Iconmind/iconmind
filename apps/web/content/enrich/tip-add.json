@@ -1,0 +1,24 @@
+{
+  "slug": "tip-add",
+  "sourceHash": "b878672424d59f8a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Add tip icon for gratuity and checkout screens",
+  "description": "On a payment screen, the Add tip icon stands for the control that adds a gratuity to the order total before the customer confirms.",
+  "overview": "At checkout, a tip is an amount a customer adds on top of the total for the person who served them. The Add tip icon labels the control that opens or confirms that amount, so the step reads clearly without a long label. It shows up on payment screens, on printed and digital receipts, and anywhere a gratuity is entered or adjusted before the order is final.",
+  "useCases": [
+    "The gratuity field on a card payment screen at a restaurant till",
+    "A tip line on a digital receipt shown after the order is paid",
+    "The add gratuity button on a delivery app's order summary"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Add tip icon mean?",
+      "a": "It stands for adding a gratuity to an order: an extra amount the customer chooses to give the person who served them, entered before payment is confirmed."
+    },
+    {
+      "q": "Where should the Add tip icon appear in a checkout flow?",
+      "a": "Next to the control that opens or confirms the gratuity amount, usually on the payment screen or order summary, and on the receipt where the tip line is shown."
+    }
+  ]
+}

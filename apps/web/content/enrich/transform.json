@@ -1,0 +1,24 @@
+{
+  "slug": "transform",
+  "sourceHash": "edce3c35c037b9a8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Transform icon for reshaping data",
+  "description": "On a pipeline or mapping screen, the Transform icon marks a step that converts data from one shape into another.",
+  "overview": "Transform covers any step where data goes in one shape and comes out another, converted and reshaped along the way. For someone building a product, it labels the stage in a pipeline or mapping view where that conversion happens, so the flow from input to output reads clearly. Teams also search for it as convert or reshape.",
+  "useCases": [
+    "The transform step in a data pipeline editor, between source and destination nodes",
+    "A field mapping panel where one form is converted into another",
+    "The reshape stage listed in a job run summary after a conversion completes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Transform icon mean?",
+      "a": "It stands for a step where data goes in one shape and comes out another, converted and reshaped. Use it wherever a product shows a conversion or mapping stage."
+    },
+    {
+      "q": "Where does a transform icon belong in an interface?",
+      "a": "On pipeline editors, field mapping panels and job summaries, marking the point where data is converted from one form to another before it moves on."
+    }
+  ]
+}

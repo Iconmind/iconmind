@@ -1,0 +1,24 @@
+{
+  "slug": "agent-remove",
+  "sourceHash": "be55c5e6e78bf1a0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent remove icon for unregistering an agent",
+  "description": "On an agent list or settings screen, the agent remove icon stands for unregistering an agent and taking it out of the system.",
+  "overview": "Agent remove covers the point in an agent's lifecycle where it leaves the system rather than pausing. Product teams put it on agent lists, detail panels and settings screens, usually behind a confirmation step, so an operator can unregister an agent or detach it from the current setup.",
+  "useCases": [
+    "The row action menu on an agent list, next to each registered agent",
+    "A confirmation dialog shown before an agent is unregistered",
+    "The danger zone of an agent's settings screen, where detaching is offered"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent remove icon mean?",
+      "a": "It stands for taking an agent out of the system: unregistering it, detaching it or dropping it from the current setup. It marks a removal action, not a pause."
+    },
+    {
+      "q": "When should I use the agent remove icon instead of a pause control?",
+      "a": "Use it where the agent leaves the system for good, such as unregistering it from an agent list. A pause control keeps the agent in place and only stops its work."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "parallel",
+  "sourceHash": "f7068c7384ad4b82",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Parallel icon for concurrent workflow branches",
+  "description": "Where a task splits into concurrent branches, the Parallel icon marks the point. It appears on workflow builders and run diagrams.",
+  "overview": "Parallel means work that fans out into two branches and runs at the same time before the branches join again. For someone building an automation or workflow product, it labels the step where a single path becomes concurrent. It shows up on workflow builders, run diagrams and step lists that need to mark a split.",
+  "useCases": [
+    "The split step in a workflow builder where one path fans out into two concurrent branches",
+    "A run diagram showing two branches executing at the same time before they rejoin",
+    "The step type selector in an automation editor, next to sequential steps"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Parallel icon mean in a workflow?",
+      "a": "It marks a point where a task splits into two branches that run at the same time, then join back together. The tags fan-out and split describe the same step."
+    },
+    {
+      "q": "When should I use the Parallel icon instead of a sequential step icon?",
+      "a": "Use it where two branches run concurrently rather than one after another. It fits the step that fans out and the point where the branches rejoin."
+    }
+  ]
+}

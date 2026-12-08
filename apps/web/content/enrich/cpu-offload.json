@@ -1,0 +1,24 @@
+{
+  "slug": "cpu-offload",
+  "sourceHash": "9899af0041a084f5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "CPU offload icon for spill to RAM",
+  "description": "When a card runs out of room, the CPU offload icon shows the spill down into system RAM on memory and resource panels.",
+  "overview": "CPU offload describes the moment a card's memory fills and the overflow moves down into system RAM instead of failing outright. For anyone building infrastructure tooling, it is the state to surface when capacity runs short, so operators can see where the extra data went. It shows up in memory breakdowns, resource monitors and capacity warnings.",
+  "useCases": [
+    "The memory breakdown panel that splits card memory from the system RAM holding the spill",
+    "A capacity warning on the resource monitor when the card is full and data moves down to RAM",
+    "The spill to RAM row in a node detail view listing where overflow data is held"
+  ],
+  "faqs": [
+    {
+      "q": "What does the CPU offload icon mean?",
+      "a": "It marks data that the card cannot hold spilling down into system RAM. The icon stands for that overflow state, not for the card's own memory."
+    },
+    {
+      "q": "Where does the CPU offload icon belong in an interface?",
+      "a": "In memory and resource views: breakdown panels, capacity warnings and node detail rows that show how much data has moved down into system RAM."
+    }
+  ]
+}

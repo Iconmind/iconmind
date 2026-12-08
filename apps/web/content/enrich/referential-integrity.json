@@ -1,0 +1,24 @@
+{
+  "slug": "referential-integrity",
+  "sourceHash": "3c929939b3d8eaed",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Referential integrity icon for foreign keys",
+  "description": "The referential integrity icon marks checks that keep references valid and stop orphan rows from appearing.",
+  "overview": "Referential integrity means every reference in a table points at a row that actually exists, so no foreign key is left dangling. For anyone building a product on a relational database, it is the rule that keeps related records consistent when rows are inserted, updated or deleted. It shows up in schema editors, constraint settings and data quality reports that flag orphan rows.",
+  "useCases": [
+    "The foreign key constraint section of a table schema editor",
+    "A data quality report listing orphan rows found during a check",
+    "The delete confirmation that warns about dependent records"
+  ],
+  "faqs": [
+    {
+      "q": "What does referential integrity mean for a database?",
+      "a": "Every reference points at a row that exists. A foreign key value must match a row in the referenced table, so no record is left pointing at something that was deleted or never existed."
+    },
+    {
+      "q": "Where would I use a referential integrity icon?",
+      "a": "Next to foreign key constraint settings in a schema editor, on data quality reports that list orphan rows, and on warnings shown before a delete that would break references."
+    }
+  ]
+}

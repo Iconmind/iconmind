@@ -1,0 +1,24 @@
+{
+  "slug": "weather-tomorrow",
+  "sourceHash": "3dbe6e4f85333425",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tomorrow's weather icon for day ahead",
+  "description": "Tomorrow's weather icon marks the day after today in a forecast, used on daily outlook panels and in the hourly strip.",
+  "overview": "Tomorrow's weather covers the day after today, the point where a forecast moves past the current conditions. In a weather product it appears wherever people plan ahead: a card that previews the next day, a row in a multi-day list, or a summary line on a home screen. Search results often call it weather tomorrow or the day ahead, so keep the label short and place it next to the date.",
+  "useCases": [
+    "The next day card at the top of a weather app home screen",
+    "A multi-day forecast row that starts with tomorrow",
+    "The day ahead summary in a morning briefing notification"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tomorrow's weather icon mean?",
+      "a": "It stands for the day after the current one. The cloud with an arrow under it points forward in time, so the icon marks the next day in a forecast rather than present conditions."
+    },
+    {
+      "q": "Where should the tomorrow's weather icon go in a forecast list?",
+      "a": "Place it on the row or card for the day after today, next to that day's date and conditions. Keeping it in the same position as the other day entries lets people scan the list in order."
+    }
+  ]
+}

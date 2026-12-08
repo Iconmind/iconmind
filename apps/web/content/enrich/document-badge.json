@@ -1,0 +1,24 @@
+{
+  "slug": "document-badge",
+  "sourceHash": "135d79d6247dd6ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document badge icon for certified files",
+  "description": "A document badge icon marks a file as certified, an award or an official record, and it appears beside verified files in a list.",
+  "overview": "A document badge signals that a file carries some form of certification, recognition or official standing, so people can tell a verified record from an ordinary one at a glance. In a product it usually sits beside a filename, a record row or a status label, and it often pairs with a detail view that explains what the certification means.",
+  "useCases": [
+    "The status column of a document list, marking files that carry a certificate",
+    "A record detail panel showing that an award has been issued",
+    "The empty state of a certificates tab before any have been uploaded"
+  ],
+  "faqs": [
+    {
+      "q": "What does a document badge icon mean?",
+      "a": "It shows a document with a rosette, standing for a certified file, an award or an official record. Use it where a file's verified or official status needs to be visible."
+    },
+    {
+      "q": "When should I use a document badge instead of a plain file icon?",
+      "a": "Use it when the point is the certification or award attached to the file, not the file itself. A plain file icon suits ordinary documents, while this one marks records that carry official standing."
+    }
+  ]
+}

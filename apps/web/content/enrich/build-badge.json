@@ -1,0 +1,24 @@
+{
+  "slug": "build-badge",
+  "sourceHash": "f7e01099d0ed394d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Build badge icon for CI status in a readme",
+  "description": "The build badge icon stands for the status marker a readme carries, telling visitors whether the latest CI run passed or failed.",
+  "overview": "A build badge gives a project a quick status marker that sits at the top of a readme or repository page. For a team shipping software, it answers the first question a visitor has: did the last build pass? The same marker appears in dashboards and pipeline views, where a status badge next to a branch or job shows the current result without opening a log.",
+  "useCases": [
+    "The header of a repository readme, next to the project name and licence line",
+    "A branch row in a CI pipeline dashboard, showing the latest run result",
+    "The status column of a release checklist before a version is tagged"
+  ],
+  "faqs": [
+    {
+      "q": "What does a build badge show?",
+      "a": "It shows the result of the last build, so a readme or dashboard can display pass or fail without anyone opening the CI logs."
+    },
+    {
+      "q": "Where should a status badge go in a readme?",
+      "a": "Near the top, usually beside the project name, so the current build result is visible as soon as the page loads."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "humidity-low",
+  "sourceHash": "320e485fae7baead",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Low humidity icon for dry air readings",
+  "description": "The low humidity icon marks a reading where moisture in the air has dropped, shown on weather panels and indoor climate displays.",
+  "overview": "Low humidity tells someone building a weather or climate product that the air holds little moisture. It appears on forecast screens, indoor sensor readouts and alerts that warn about dry conditions, so the drop with a line under it reads at a glance as arid rather than damp.",
+  "useCases": [
+    "The current conditions block of a weather app when the moisture reading falls",
+    "An indoor air quality panel flagging dry air in a heated room",
+    "A daily forecast row that reports arid conditions for the day"
+  ],
+  "faqs": [
+    {
+      "q": "What does the low humidity icon mean?",
+      "a": "It stands for air that holds little moisture. The small drop with a line under it marks a dry reading on a weather or climate display."
+    },
+    {
+      "q": "When should a weather app show this icon instead of a rain symbol?",
+      "a": "Show it when the reading reports dry air, not precipitation. It belongs beside humidity values and dry condition alerts, while rain symbols describe falling water."
+    }
+  ]
+}

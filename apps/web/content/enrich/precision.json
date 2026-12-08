@@ -1,0 +1,24 @@
+{
+  "slug": "precision",
+  "sourceHash": "4140148747fecdd3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Precision icon for accuracy and true positives",
+  "description": "Precision icon showing how many hits were right, used in evaluation screens where accuracy and true positives are reviewed.",
+  "overview": "Precision measures how many of the hits were actually right, which matters when a wrong hit costs more than a missed one. Teams building evaluation tools show it next to recall and other scores so reviewers can see the trade-off between tight grouping and false positives. It appears on model report cards, test run summaries and dashboards that track accuracy over time.",
+  "useCases": [
+    "The accuracy summary panel of an evaluation report",
+    "A model comparison table listing precision beside recall",
+    "The score card shown after a test run finishes"
+  ],
+  "faqs": [
+    {
+      "q": "What does precision mean in an evaluation?",
+      "a": "Precision is the share of hits that were actually right. It answers how many of the results returned were correct, which is why it is also searched as exactness or true positives."
+    },
+    {
+      "q": "How is precision different from recall?",
+      "a": "Precision counts how many of the hits were right, so it falls when false positives rise. Recall counts how many of the correct items were found at all, so the two scores are usually read together."
+    }
+  ]
+}

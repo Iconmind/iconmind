@@ -1,0 +1,24 @@
+{
+  "slug": "context-compress",
+  "sourceHash": "1b3a0e1814e58273",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context compress icon for summarising tokens",
+  "description": "The Context compress icon means fitting more meaning into fewer tokens. It appears on controls that summarise or squeeze context.",
+  "overview": "Context compression is the work of fitting more meaning into fewer tokens by summarising or squeezing a long context. For a product team, it is the control that keeps a prompt or conversation within budget without losing what matters. It shows up beside summarise actions, context trimming settings and token counters that warn a context is getting long.",
+  "useCases": [
+    "The summarise button in a chat composer that condenses a long conversation before the next turn",
+    "A context trimming setting in a model configuration panel where older messages are pruned",
+    "The token counter warning state that offers to squeeze the current prompt"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Context compress icon mean?",
+      "a": "It represents context compression: fitting more meaning into fewer tokens by summarising or squeezing. It is used on controls that shorten a long context before it is sent to a model."
+    },
+    {
+      "q": "When should I show the Context compress icon in an interface?",
+      "a": "Show it wherever a user can summarise, prune or trim context, such as a summarise button, a context trimming setting or a token counter that warns the context is getting long."
+    }
+  ]
+}

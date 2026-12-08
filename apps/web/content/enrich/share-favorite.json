@@ -1,0 +1,24 @@
+{
+  "slug": "share-favorite",
+  "sourceHash": "1b8966f6df72f6f3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Share favourite icon for sending a like",
+  "description": "Sending a like to a friend is the job of the share favourite icon, which appears on saved items and profile cards.",
+  "overview": "When a person likes something and wants a friend to see it, the product needs a control that carries that item out of the app and into a message or feed. The share favourite icon gives that action a single recognisable mark, separate from a plain like, so the two intents stay distinct. It turns up on saved item cards, post action rows and profile lists where a recommendation can be sent.",
+  "useCases": [
+    "The action row under a saved post, next to the like button",
+    "A card in a saved items list with a send to friend control",
+    "The confirmation state after a recommendation has been sent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the share favourite icon mean?",
+      "a": "It stands for sharing something you love with someone else: a heart with an arrow beside it, used for the action that sends a liked or saved item to another person."
+    },
+    {
+      "q": "How is it different from a plain like or heart icon?",
+      "a": "A plain heart records that you like something. This icon pairs the heart with an arrow, so it reads as sending that favourite on to someone else, which is why it is also searched as send a like."
+    }
+  ]
+}

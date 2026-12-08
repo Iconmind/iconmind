@@ -1,0 +1,24 @@
+{
+  "slug": "patch-image",
+  "sourceHash": "7a94fc5c52f13be7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Patch image icon for container hotfixes",
+  "description": "The Patch image icon marks a fix applied to an existing image without a full rebuild, used in container registries and deploy screens.",
+  "overview": "A patch image is a fix applied to an existing image without rebuilding the whole thing, which keeps a release moving when a small change is all that is needed. For teams shipping containers, the concept covers security patches and hotfixes that land on top of what is already published. It shows up in registries, release notes and deploy screens where someone needs to see that an image carries a fix.",
+  "useCases": [
+    "The tag list in a container registry, marking an image that carries a security patch",
+    "A deploy screen where a hotfix image is chosen over the previous build",
+    "Release notes entry recording a patch applied without a full rebuild"
+  ],
+  "faqs": [
+    {
+      "q": "What does a patch image mean in a container workflow?",
+      "a": "It means a fix applied to an existing image without rebuilding everything, so a small change or security patch reaches the image that is already published."
+    },
+    {
+      "q": "When should I use the patch image icon instead of a rebuild icon?",
+      "a": "Use it when the change is a fix layered onto an existing image, such as a hotfix or security patch, rather than a full rebuild of the image from scratch."
+    }
+  ]
+}

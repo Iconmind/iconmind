@@ -1,0 +1,24 @@
+{
+  "slug": "assertion-fail",
+  "sourceHash": "45e0fa963915da25",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Assertion failed icon for red test results",
+  "description": "An Assertion failed icon labels the test whose check did not hold, as in a failing test row or a red test summary.",
+  "overview": "An assertion is a check a test makes about what a function should return, and when that check does not hold the run reports a failure. For anyone building a test runner, CI dashboard or reporting tool, this icon gives that failure a single mark that reads at a glance. It appears next to failing test rows, in result summaries and wherever an expected but got message is shown.",
+  "useCases": [
+    "The failing row in a test runner's results list",
+    "A red test count in a continuous integration build summary",
+    "The expected but got message shown when a check does not hold"
+  ],
+  "faqs": [
+    {
+      "q": "What does an assertion failed result mean?",
+      "a": "It means a check in the test did not hold: the code returned something other than what the test expected, so the run reports a failure for that check."
+    },
+    {
+      "q": "Where should the Assertion failed icon appear in a test report?",
+      "a": "Put it beside the failing test row, in the run summary count and next to any expected but got message, so a failure is marked the same way wherever it shows up."
+    }
+  ]
+}

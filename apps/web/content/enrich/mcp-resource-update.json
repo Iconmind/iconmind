@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-resource-update",
+  "sourceHash": "63e5c1a80d292c22",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Resource update icon for server change notices",
+  "description": "A resource update icon marks a notice that a resource a server exposes has changed, shown in client panels and sync status rows.",
+  "overview": "When a server exposes resources to a client, it can send a notice that one of them has changed. The resource update concept covers that notice and the state it puts a client in: something on the server side moved, and the client view is now out of date. It appears in connection panels, sync status rows and logs where a developer watches what a server reports.",
+  "useCases": [
+    "The sync status row of a client connected to an MCP server",
+    "A notification feed listing each resources/updated message received",
+    "The refresh control beside a resource whose contents changed on the server"
+  ],
+  "faqs": [
+    {
+      "q": "What does a resource update notice mean?",
+      "a": "It means the server reports that a resource it exposes has changed. A client receiving it knows its copy is out of date and can refresh before showing the resource again."
+    },
+    {
+      "q": "Where does the resource update icon appear in a client?",
+      "a": "It marks the notice itself and the state that follows: a sync row, a notification entry for a resources/updated message, or a refresh control beside a changed resource."
+    }
+  ]
+}

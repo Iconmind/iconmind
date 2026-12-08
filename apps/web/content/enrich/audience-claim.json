@@ -1,0 +1,24 @@
+{
+  "slug": "audience-claim",
+  "sourceHash": "b2566b7ce10b27f1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Audience claim icon for token audience checks",
+  "description": "The audience claim icon marks the field that names who a token is meant for, shown in token inspection and auth configuration screens.",
+  "overview": "The audience claim records who a token is meant for, so a service can reject a token issued for someone else. It appears wherever tokens are configured or inspected: auth settings, decoded token views and access rules. Developers often meet it as aud in a decoded payload.",
+  "useCases": [
+    "The decoded payload panel of a token inspector, beside the aud value",
+    "Auth configuration screen where an API sets the accepted audience for issued tokens",
+    "Access rule editor that rejects a token whose audience does not match the service"
+  ],
+  "faqs": [
+    {
+      "q": "What does the audience claim mean in a token?",
+      "a": "It names who the token is meant for, so a receiving service can check that the token was issued for it and not for another party."
+    },
+    {
+      "q": "Is the audience claim the same as aud?",
+      "a": "Yes, aud is the short name for the audience claim in a decoded token payload. The icon marks that field in token inspection and auth screens."
+    }
+  ]
+}

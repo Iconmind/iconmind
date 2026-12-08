@@ -1,0 +1,24 @@
+{
+  "slug": "saga",
+  "sourceHash": "74d91e33b104dca5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Saga icon for distributed transaction rollback",
+  "description": "The Saga icon stands for a chain of steps where each step knows how to undo itself, shown in workflow and automation screens.",
+  "overview": "A saga is a chain of steps where every step knows how to undo itself, so a failure partway through can be walked back step by step. For teams building workflow and automation features, it gives a clear way to show compensation handling in a distributed transaction. It shows up where multi-step processes are defined, monitored or debugged.",
+  "useCases": [
+    "The step list in a workflow editor where each step has a matching undo action",
+    "A failed run detail view that shows which compensation steps were triggered",
+    "The saga pattern section of an architecture or developer documentation page"
+  ],
+  "faqs": [
+    {
+      "q": "What does a saga mean in a workflow?",
+      "a": "A saga is a chain of steps where every step knows how to undo itself. If a later step fails, the earlier ones are compensated in turn, so the process can be walked back without a single all-or-nothing transaction."
+    },
+    {
+      "q": "When should I use the Saga icon instead of a plain step icon?",
+      "a": "Use it when the flow you are marking includes compensation, meaning each step has an undo action. A plain step icon fits a simple sequence; the Saga icon signals that rollback is part of the design."
+    }
+  ]
+}

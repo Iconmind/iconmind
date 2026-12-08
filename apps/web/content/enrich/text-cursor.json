@@ -1,0 +1,24 @@
+{
+  "slug": "text-cursor",
+  "sourceHash": "3f61101468c5b81f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Text cursor icon for typing and caret position",
+  "description": "The text cursor icon marks the I-beam caret that shows where typed words will land, used in editable fields and forms.",
+  "overview": "The text cursor is the I-beam caret that marks where words will go when someone types. In a product it appears wherever text is editable: form fields, search boxes, comment areas and document editors. Developers also use it as a label for insertion point settings or caret behaviour in an editor's preferences.",
+  "useCases": [
+    "The focused state of a single-line input in a signup form",
+    "A caret position marker in a rich text editor's toolbar",
+    "An insertion point setting in an editor preferences panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the text cursor icon represent?",
+      "a": "It represents the I-beam caret, the marker that shows where typed words will be inserted in an editable field."
+    },
+    {
+      "q": "Where does a text cursor icon belong in an interface?",
+      "a": "It fits next to editable text areas, input fields, or settings that control caret and insertion point behaviour."
+    }
+  ]
+}

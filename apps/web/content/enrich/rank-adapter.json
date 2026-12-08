@@ -1,0 +1,24 @@
+{
+  "slug": "rank-adapter",
+  "sourceHash": "10ff0100e84e4cf1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rank adapter icon for LoRA model tuning",
+  "description": "The rank adapter icon marks the small LoRA piece bolted onto a big frozen model. It appears beside adapter files and PEFT options.",
+  "overview": "A rank adapter is the small LoRA piece bolted onto a big frozen model, so teams can tune behaviour without retraining the whole base. In a product it shows up wherever adapters are listed, attached or swapped, such as a model settings panel or an adapter library. Searchers also come to it through the terms lora-adapter and PEFT.",
+  "useCases": [
+    "The adapter list in a model settings panel, showing which LoRA pieces are attached",
+    "An upload control for adding a new rank adapter file to a training run",
+    "The PEFT configuration screen where a low rank adapter is picked for a checkpoint"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rank adapter icon represent?",
+      "a": "It stands for the small LoRA piece bolted onto a big frozen model: a low rank adapter that adjusts behaviour while the base model stays fixed."
+    },
+    {
+      "q": "Where does the rank adapter icon appear in a product?",
+      "a": "It marks adapter files, attached LoRA pieces and PEFT options, for example in a model settings panel, an adapter library or an upload control."
+    }
+  ]
+}

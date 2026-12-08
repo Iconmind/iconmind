@@ -1,0 +1,24 @@
+{
+  "slug": "cosign",
+  "sourceHash": "f1a2420e310e78b8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cosign icon for image signature keys",
+  "description": "The cosign icon marks keypair-based image signing, used on pipeline steps and registry pages where an image is sealed and checked.",
+  "overview": "Cosign covers the keypair-based signature that seals a container image, so a build or release pipeline can prove an image came from a trusted source. It appears wherever signing and verification happen: pipeline steps that sign an image, registry pages that report a signature, and admission checks that refuse unsigned images. Keyless signing, where no long-lived key is stored, is part of the same story.",
+  "useCases": [
+    "The signing step in a CI pipeline that seals an image before it is pushed",
+    "A registry page showing whether an image carries a valid signature",
+    "An admission policy screen that blocks unsigned images from a cluster"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cosign icon represent?",
+      "a": "It represents the keypair-based signature that seals a container image, the act of signing an image with a key so others can verify it."
+    },
+    {
+      "q": "Where does a cosign icon appear in a product?",
+      "a": "On pipeline signing steps, registry pages that report a signature, and admission checks that decide whether an image is allowed."
+    }
+  ]
+}

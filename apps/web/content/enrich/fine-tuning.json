@@ -1,0 +1,24 @@
+{
+  "slug": "fine-tuning",
+  "sourceHash": "e269d03ec884f8ce",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fine-tuning icon for model adaptation",
+  "description": "Fine-tuning icon: adapting a trained model to a domain or task with extra data, shown in training and adapter settings.",
+  "overview": "Fine-tuning means taking a model that already works and training it further on extra data so it fits one domain, task or style. In a product it shows up wherever someone sets up that extra training run, picks an adapter such as LoRA, or checks the state of a specialised model. Searches for finetune, LoRA or PEFT usually land on the same concept.",
+  "useCases": [
+    "The adapter selection step of a model training setup, where a LoRA or PEFT method is chosen",
+    "A training run detail page showing that a base model has been specialised on domain data",
+    "The model settings panel where a team marks a checkpoint as tuned for one task or style"
+  ],
+  "faqs": [
+    {
+      "q": "What does the fine-tuning icon mean?",
+      "a": "It stands for adapting an already trained model to one domain, task or style with extra data. It marks the training step and the settings around it, not the base model itself."
+    },
+    {
+      "q": "Is fine-tuning the same as LoRA or an adapter?",
+      "a": "LoRA and other adapters are methods used to fine-tune a model, and PEFT covers parameter-efficient approaches. The icon can label any of these adaptation steps, including domain adaptation."
+    }
+  ]
+}

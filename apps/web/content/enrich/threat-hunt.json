@@ -1,0 +1,24 @@
+{
+  "slug": "threat-hunt",
+  "sourceHash": "f37ccbe60029b31c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Threat hunt icon for proactive security search",
+  "description": "Security teams use the threat hunt icon to label proactive detection work and the screens where analysts search for hidden activity.",
+  "overview": "Threat hunting is the work of searching a system for signs of an attack that has not been caught by automatic alerts. For a product team, the concept covers the screens where an analyst starts a hunt, follows a lead and records what was found. The icon marks those entry points so the task reads as investigation rather than routine monitoring.",
+  "useCases": [
+    "The start button on a threat hunting workspace where an analyst begins a new search",
+    "A saved hunt entry in the investigation list of a security operations dashboard",
+    "The proactive detection section of a security product's navigation menu"
+  ],
+  "faqs": [
+    {
+      "q": "What does the threat hunt icon mean?",
+      "a": "It shows a shield beside a magnifying glass, standing for the search for threats before they strike. Use it where an analyst looks for hidden activity rather than reacting to an alert."
+    },
+    {
+      "q": "Where does a threat hunt icon belong in a security product?",
+      "a": "Place it on the control that starts a hunt, on saved hunts in an investigation list, and in the navigation entry for proactive detection, so the task is distinct from alert triage."
+    }
+  ]
+}

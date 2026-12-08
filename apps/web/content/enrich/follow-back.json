@@ -1,0 +1,24 @@
+{
+  "slug": "follow-back",
+  "sourceHash": "f350fc60a4874d33",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Follow back icon for mutual follow requests",
+  "description": "The follow back icon stands for returning a follow, placed on profile cards and follower lists where the action is offered.",
+  "overview": "A follow back is the action of following someone who already follows you, and the icon marks that option wherever a product shows a follower relationship. It appears on profile cards, follower lists and notification rows, so people can return a follow without leaving the screen they are on. The arrow going the other way too makes the mutual direction clear at a glance.",
+  "useCases": [
+    "The follow button on a profile card that shows the person already follows you",
+    "A notification row telling you that someone started following you",
+    "The follower list entry where a return follow can be sent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the follow back icon mean?",
+      "a": "It stands for returning a follow: following someone who already follows you, so the relationship becomes mutual. The arrow going the other way too shows the action runs in the opposite direction."
+    },
+    {
+      "q": "Where should a follow back icon appear in an interface?",
+      "a": "On profile cards, follower lists and notification rows, next to the person who followed you. Placing it there lets someone return the follow from the screen where the relationship is shown."
+    }
+  ]
+}

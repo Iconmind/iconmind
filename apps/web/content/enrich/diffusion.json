@@ -1,0 +1,24 @@
+{
+  "slug": "diffusion",
+  "sourceHash": "211a384ddbd95792",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Diffusion icon for denoising and latent steps",
+  "description": "Diffusion icon: noise resolved step by step into a picture by a generative model, shown where sampling settings are set.",
+  "overview": "Diffusion describes how a generative model starts from noise and resolves it step by step into a picture. For anyone building an image product, it names the sampling stage where step count and denoising settings decide how long a render takes and how finished it looks. It shows up in model pickers and generation panels, often labelled with the latent and steps terms people search for.",
+  "useCases": [
+    "The sampling settings panel where step count and denoising strength are chosen",
+    "A model picker listing image models next to text and audio ones",
+    "The progress state shown while a render resolves from noise into a picture"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Diffusion icon mean?",
+      "a": "It stands for noise resolved step by step into a picture by a generative model, so it marks the sampling stage of an image model rather than a finished image."
+    },
+    {
+      "q": "Where should a Diffusion icon appear in an interface?",
+      "a": "Use it wherever the sampling stage is named: model pickers, generation panels with step and denoising controls, and progress states while a render resolves from noise."
+    }
+  ]
+}

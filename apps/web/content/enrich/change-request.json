@@ -1,0 +1,24 @@
+{
+  "slug": "change-request",
+  "sourceHash": "dbfffe99993846c4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Change request icon for RFC and CAB records",
+  "description": "Use the change request icon on the form where a modification is asked for before it is made, and in change approval queues.",
+  "overview": "A change request records a modification someone wants made before it happens, so it can be reviewed and approved first. In a product it shows up wherever those requests are filed, tracked and signed off, from a request form to an approval queue and a change calendar. Teams often call the same record an RFC or a change ticket, and a CAB reviews the ones that need sign-off.",
+  "useCases": [
+    "The new request form where a developer describes the change and its planned window",
+    "An approval queue listing change tickets waiting on a reviewer's decision",
+    "The change calendar entry that shows a scheduled change and its status"
+  ],
+  "faqs": [
+    {
+      "q": "What does a change request icon represent?",
+      "a": "It represents a change asked for before it is made: a page with a plus, standing for the request record that is filed, reviewed and approved ahead of the actual modification."
+    },
+    {
+      "q": "Is a change request the same as an RFC or change ticket?",
+      "a": "People use change request, RFC and change ticket for the same record, a request for a modification that goes through review, sometimes with a CAB, before it is carried out."
+    }
+  ]
+}

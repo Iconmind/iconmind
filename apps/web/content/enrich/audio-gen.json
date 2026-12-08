@@ -1,0 +1,24 @@
+{
+  "slug": "audio-gen",
+  "sourceHash": "94842008ec5439aa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Audio generation icon for TTS and music output",
+  "description": "Audio generation icon for the sound a model creates, marking synthesised speech or music in an AI tool's output panel.",
+  "overview": "Audio generation covers sound a model produced itself, whether that is speech from text or a piece of music built from scratch. In a product it marks the result as machine-made audio rather than a recording, so people know what they are hearing. It appears next to generated clips in an AI tool, in playback controls and in the history of past outputs.",
+  "useCases": [
+    "The output list of a text to speech tool, beside each generated voice clip",
+    "A playback bar in an AI music app showing a track the model just produced",
+    "The result panel of a multimodal assistant after a request for synthesised speech"
+  ],
+  "faqs": [
+    {
+      "q": "What does the audio generation icon mean?",
+      "a": "It marks sound a model made, such as speech or music synthesised from scratch, rather than a recording of a real performance."
+    },
+    {
+      "q": "Where should the audio generation icon appear in a UI?",
+      "a": "Next to generated clips in an output list, on playback controls for synthesised sound, and in a history of past results so each item reads as machine-made audio."
+    }
+  ]
+}

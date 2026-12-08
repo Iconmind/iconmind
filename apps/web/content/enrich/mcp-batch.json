@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-batch",
+  "sourceHash": "9b63c472c3e77eba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP batch icon for bundling several requests",
+  "description": "The MCP batch icon marks several requests sent together in one envelope, a grouped exchange between client and server.",
+  "overview": "A batch lets a client send several requests in one envelope instead of one at a time, so a grouped set of calls travels as a single exchange. For anyone building an MCP client, the concept matters when calls are collected and dispatched together rather than individually. The icon marks that grouped exchange wherever a product shows bundled requests, from a send control to a log of what went out in one envelope.",
+  "useCases": [
+    "The send control on a client panel that dispatches a grouped set of calls at once",
+    "A request log entry showing several calls that travelled in one envelope",
+    "The batch step of a test harness that checks how a server answers grouped requests"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP batch icon represent?",
+      "a": "It represents an MCP batch: several requests bundled in one envelope and sent together, rather than dispatched one at a time."
+    },
+    {
+      "q": "When would a client use a batch instead of single requests?",
+      "a": "When it has several requests to send and bundles them in one envelope, so the grouped set travels as a single exchange with the server."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "x-ray",
+  "sourceHash": "7729553809397252",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "X-ray icon for scan and radiograph results",
+  "description": "Radiograph and bone scan views use the X-ray icon on imaging lists, so staff can spot scan results at a glance.",
+  "overview": "An X-ray is a scan that shows bones and other internal structures, so the icon stands for imaging results wherever a product stores or lists them. It appears on imaging tabs, result lists and file attachments in patient records, where a clinician needs to tell a radiograph apart from other documents. Teams building health software also use it to mark the scan step in a referral or order flow.",
+  "useCases": [
+    "The imaging tab of a patient record, next to a chest X-ray result",
+    "A radiology worklist row that flags a bone scan as ready to read",
+    "The scan attachment field in a referral form for a suspected fracture"
+  ],
+  "faqs": [
+    {
+      "q": "What does the X-ray icon stand for in a medical app?",
+      "a": "It stands for an X-ray scan and the images or results that come from one. Products use it to label radiograph files, scan results and imaging steps so they read differently from notes or lab reports."
+    },
+    {
+      "q": "Should I use it for any scan, or only X-rays?",
+      "a": "The icon is drawn for X-rays and is also searched as radiograph and bone scan. Use it where the image is an X-ray or radiograph, and pick a different icon for scans of another kind so the labels stay accurate."
+    }
+  ]
+}

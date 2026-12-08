@@ -1,0 +1,24 @@
+{
+  "slug": "agent-message",
+  "sourceHash": "8d2e9dcc7a1bd7cb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent message icon for chat reply bubbles",
+  "description": "Agent message icon: a bubble holding something an agent said, used in chat logs and reply threads to mark the agent's turn.",
+  "overview": "When a product shows a conversation between a person and an agent, each turn needs a marker so readers can tell who said what. The agent message icon labels the agent's side of that exchange, whether it is a single response or a longer thread of output. Teams also use it in logs and transcripts to point to the line where the agent replied.",
+  "useCases": [
+    "The agent reply bubble in a support chat transcript",
+    "A response row in a conversation log viewer",
+    "The output label on an agent turn in a testing console"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent message icon mean?",
+      "a": "It stands for something an agent said: a reply in a bubble. It marks the agent's turn in a conversation, as opposed to the person's side."
+    },
+    {
+      "q": "When should I use it instead of a general chat icon?",
+      "a": "Use it where you need to point to the agent's reply specifically, such as a response bubble or a turn in a transcript, and keep a general chat icon for the conversation as a whole."
+    }
+  ]
+}

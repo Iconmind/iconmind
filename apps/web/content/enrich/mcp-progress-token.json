@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-progress-token",
+  "sourceHash": "3af1fe88023b0e30",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Progress token icon for request progress",
+  "description": "A long request reports its progress against the Progress token icon, which marks where progress notifications and the bar belong.",
+  "overview": "A progress token is what a long request reports its progress against, so the client and server share one reference for how far the work has got. In a product it shows up wherever a request runs for a while: the notification stream, the status panel and the bar that fills as the work advances. Developers also search for it as a progress notification.",
+  "useCases": [
+    "The progress notification stream in a server dashboard",
+    "A status panel for a request that runs for several minutes",
+    "The bar that fills as a long-running request advances"
+  ],
+  "faqs": [
+    {
+      "q": "What does a progress token represent?",
+      "a": "It is the token a long request reports its progress against. The client and server use it to tie progress notifications to one running request."
+    },
+    {
+      "q": "Where does the progress token icon appear in an interface?",
+      "a": "Next to progress notifications, in a status panel for a long-running request, and on the bar that shows how far the request has got."
+    }
+  ]
+}

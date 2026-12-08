@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-scope-grant",
+  "sourceHash": "88e23d3fa57eddec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scope grant icon for granted scopes",
+  "description": "The scope grant icon stands for the scopes a client asked for and received, used on consent screens and access review lists.",
+  "overview": "A scope grant records the access a client asked for and the access it received, so the two can be compared at a glance. In a product it appears where a user approves a client's request and where an admin later reviews what was consented to. People also search for it as granted scopes when they need to audit or revoke that access.",
+  "useCases": [
+    "The consent screen where a user approves the scopes a client requested",
+    "An access review list showing each client and its granted scopes",
+    "The revoke control beside a previously consented scope"
+  ],
+  "faqs": [
+    {
+      "q": "What does a scope grant icon mean?",
+      "a": "It represents the scopes a client requested and the access it was granted, so it fits consent screens and any list where granted scopes are reviewed."
+    },
+    {
+      "q": "Where should the scope grant icon appear in an auth flow?",
+      "a": "On the consent step where a user approves a client's request, and on the review page where an admin checks or revokes consented scopes."
+    }
+  ]
+}

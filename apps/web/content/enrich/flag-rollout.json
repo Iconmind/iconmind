@@ -1,0 +1,24 @@
+{
+  "slug": "flag-rollout",
+  "sourceHash": "3a051a51e6a7b822",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Flag rollout icon for gradual feature enable",
+  "description": "Flag rollout icon: a feature switched on for more people step by step, used where a release dashboard sets the staged enable.",
+  "overview": "A flag rollout is how a team turns a feature on for more people a step at a time instead of releasing it to everyone at once. For someone building a product, it is the control that decides who sees the new code and when the share grows. It shows up in release dashboards, feature flag panels and the staged enable step of a deploy.",
+  "useCases": [
+    "The staged enable control in a feature flag panel",
+    "A release dashboard row that sets the share of users on a new feature",
+    "The gradual enable step of a deploy checklist"
+  ],
+  "faqs": [
+    {
+      "q": "What does a flag rollout mean in a release?",
+      "a": "It means turning a feature on for more people a step at a time, so the share grows in stages rather than reaching everyone at once."
+    },
+    {
+      "q": "Where does the flag rollout icon belong in a product?",
+      "a": "Wherever a team sets or checks a staged enable: feature flag panels, release dashboards and the gradual enable step of a deploy."
+    }
+  ]
+}

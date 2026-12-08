@@ -1,0 +1,24 @@
+{
+  "slug": "eval-cost",
+  "sourceHash": "83a59ac87055523e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Eval cost icon for run budgets",
+  "description": "Eval cost icon stands for the money an evaluation run uses, shown beside spend totals and budget limits in an AI dashboard.",
+  "overview": "Eval cost covers what it takes to run an evaluation: the spend behind each pass of a test suite or a judge model. Teams building AI products track it so a run does not quietly outgrow its budget. It shows up on spend summaries, per-run reports and the settings where a budget limit is set.",
+  "useCases": [
+    "The spend column of a runs table listing each evaluation and its cost",
+    "A budget limit field in the settings for an evaluation suite",
+    "The summary panel of a single run showing its total cost"
+  ],
+  "faqs": [
+    {
+      "q": "What does the eval cost icon mean?",
+      "a": "It stands for what an evaluation run costs to make. The receipt with a coin on it marks spend, so the icon appears wherever a run's cost or a budget limit is shown."
+    },
+    {
+      "q": "Where should eval cost appear in a dashboard?",
+      "a": "Next to per-run spend totals, in a runs table cost column, and on the settings screen where a team sets the budget for an evaluation suite."
+    }
+  ]
+}

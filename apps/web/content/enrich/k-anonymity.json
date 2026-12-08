@@ -1,0 +1,24 @@
+{
+  "slug": "k-anonymity",
+  "sourceHash": "081ad4b552ba4245",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "K-anonymity icon for privacy and anonymisation",
+  "description": "Privacy settings use the K-anonymity icon to show that records are indistinguishable from others in the same group.",
+  "overview": "K-anonymity describes a state where each record in a dataset matches at least a few others, so no single row stands out. For a product team it marks the point where generalisation has been applied and the data is safe to share or export. It shows up in privacy settings, dataset release checks and compliance reports.",
+  "useCases": [
+    "The privacy settings panel where an analyst sets the group size before exporting a dataset",
+    "A data release checklist row confirming that records are indistinguishable after generalisation",
+    "The compliance report section that records how anonymisation was applied to a shared table"
+  ],
+  "faqs": [
+    {
+      "q": "What does K-anonymity mean in a privacy interface?",
+      "a": "It means each record in the dataset matches at least k other records on the identifying fields, so no single row can be picked out from the group."
+    },
+    {
+      "q": "When should the K-anonymity icon appear in a product?",
+      "a": "Use it wherever anonymisation or generalisation is applied or confirmed, such as export settings, release checks and compliance reports on shared data."
+    }
+  ]
+}

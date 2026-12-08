@@ -1,0 +1,24 @@
+{
+  "slug": "event-payload",
+  "sourceHash": "0c3d7fb25efd0aab",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event payload icon for webhook request bodies",
+  "description": "The event payload icon marks the body of data an event carries to its listeners, shown beside webhook and event log entries.",
+  "overview": "An event payload is the body of data an event carries to whoever listens for it, so anyone building integrations needs a way to point at it in logs, request views and settings. It shows up wherever a webhook body or event data is inspected, sent or tested.",
+  "useCases": [
+    "The request body panel of a webhook delivery log",
+    "A test event screen where a sample payload is edited before sending",
+    "The event data column in an activity feed of received events"
+  ],
+  "faqs": [
+    {
+      "q": "What does the event payload icon mean?",
+      "a": "It stands for the body of data an event carries to whoever listens, the part a webhook sends to its endpoint."
+    },
+    {
+      "q": "Where should an event payload icon be used?",
+      "a": "Beside webhook body fields, event log entries and test event screens, anywhere the data an event delivers is shown or edited."
+    }
+  ]
+}

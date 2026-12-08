@@ -1,0 +1,24 @@
+{
+  "slug": "calendar-check",
+  "sourceHash": "d6017e9b318efd62",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Calendar check icon for confirmed bookings",
+  "description": "The calendar check icon stands for a day that is booked and confirmed, used on scheduling screens and booking summaries.",
+  "overview": "For anyone building scheduling or booking software, a calendar check gives a date a clear status: the day is settled, booked and confirmed. It shows up wherever a user needs to see at a glance that a slot is taken, such as a month view, an appointment summary or a booking confirmation screen. People also search for it as a confirmed marker when they want to show an RSVP or attendance state next to a date.",
+  "useCases": [
+    "The confirmed state beside each date in a month view of a booking calendar",
+    "A booking summary panel showing that an appointment is settled",
+    "The attended marker on a past date in an RSVP list"
+  ],
+  "faqs": [
+    {
+      "q": "What does a calendar check icon mean?",
+      "a": "It marks a day that is settled, booked and confirmed in the diary. Teams use it to show that a date is done rather than still open or pending."
+    },
+    {
+      "q": "Where should a calendar check icon appear in a booking flow?",
+      "a": "Place it beside the date once a booking is confirmed, on the confirmation screen and in the calendar view, so the user can tell a settled day from an available one."
+    }
+  ]
+}

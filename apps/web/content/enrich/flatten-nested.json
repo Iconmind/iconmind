@@ -1,0 +1,24 @@
+{
+  "slug": "flatten-nested",
+  "sourceHash": "0cdfefafbb59cf76",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Flatten icon for unnesting nested columns",
+  "description": "Flatten icon marks the action that opens a nested shape out into ordinary columns, as on a table or JSON view.",
+  "overview": "Flatten covers the step where a nested shape becomes ordinary columns a query can read directly. It appears wherever a table or JSON view offers an unnest or explode column action, so people can tell at a glance that the output will be wider and flatter than the input.",
+  "useCases": [
+    "The unnest action in a SQL editor's result toolbar",
+    "A JSON viewer's explode column control",
+    "The step in a modelling screen where a nested field is opened out"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Flatten icon mean in a data tool?",
+      "a": "It marks the action that opens a nested shape out into ordinary columns, the same step people search for as unnest or explode column."
+    },
+    {
+      "q": "When would I use the Flatten icon instead of a general transform icon?",
+      "a": "Use it on the specific control that unnests or explodes a column, so the action reads as opening a nested shape into plain columns rather than as a general transform."
+    }
+  ]
+}

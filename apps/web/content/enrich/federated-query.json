@@ -1,0 +1,24 @@
+{
+  "slug": "federated-query",
+  "sourceHash": "0a370f03dfc43b5b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Federated query icon for cross database search",
+  "description": "The federated query icon stands for one statement answered from several systems, shown beside controls that query remote data.",
+  "overview": "A federated query lets one statement reach more than one system and return a single combined result, so a developer does not have to copy data into one place first. In a product it appears where a query is pointed at remote or external sources, such as a query builder that lists several databases or a result panel that notes which systems answered. People also search for this as query federation, and the icon marks that setting wherever it is turned on or shown.",
+  "useCases": [
+    "The source picker in a query builder that lists several remote databases",
+    "A result panel noting which systems answered a cross database query",
+    "The settings row that turns query federation on for a workspace"
+  ],
+  "faqs": [
+    {
+      "q": "What does a federated query icon mean?",
+      "a": "It marks a single statement that is answered from more than one system at once, rather than from one local database. Use it wherever a query spans remote or external sources."
+    },
+    {
+      "q": "Where does the federated query icon belong in an interface?",
+      "a": "Put it beside the control that points a query at several systems, on the result view that lists which sources answered, or on the setting that enables query federation."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "mfa-push",
+  "sourceHash": "a0a238f51158ba3f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MFA push icon for phone sign-in approval",
+  "description": "The MFA push icon marks the second-factor step where a sign-in is approved on the phone in your hand.",
+  "overview": "MFA push covers the second-factor step where a sign-in is approved on the phone in your hand. For a product team it marks the moment a user confirms a login from a device they already carry, so the flow needs a clear prompt and a visible pending state. It shows up in authenticator apps, sign-in approval screens and account security settings.",
+  "useCases": [
+    "The approve prompt in an authenticator app when a sign-in request arrives",
+    "The pending state on a login screen waiting for second-factor approval",
+    "Account security settings where push approval is listed as a sign-in method"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MFA push icon mean?",
+      "a": "It stands for approving a sign-in on the phone in your hand as the second factor, the step also searched as push notification, approve login or 2fa."
+    },
+    {
+      "q": "Where should the MFA push icon appear in a login flow?",
+      "a": "Place it at the second-factor step, on the screen that asks the user to approve the sign-in on their phone, and in account security settings where that method is listed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "contactless-limit",
+  "sourceHash": "342b1a0120e1c5bb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Contactless limit icon for tap to pay maximums",
+  "description": "The contactless limit icon marks the highest amount a single tap of a payment card can pay, shown beside the total in a checkout flow.",
+  "overview": "The contactless limit is the cap on what one tap of a payment card can pay, and it is a number shoppers and staff check at the counter. In a product it shows up wherever a tap payment is confirmed, declined or explained, so the amount is clear before the card is presented. People also search for it as the tap to pay limit, and the icon keeps that figure visible next to the total.",
+  "useCases": [
+    "The payment confirmation screen of a card terminal, beside the amount a single tap can pay",
+    "A checkout summary that warns the basket total is above the tap limit",
+    "The help page that explains why a tap was declined and asks for a PIN instead"
+  ],
+  "faqs": [
+    {
+      "q": "What does the contactless limit icon mean?",
+      "a": "It stands for the maximum amount a single tap of a payment card can pay. The card and waves sit under a line that marks that cap."
+    },
+    {
+      "q": "Where should a contactless limit icon appear in a payment flow?",
+      "a": "Place it next to the amount at the point of sale, on the confirmation screen after a tap, and in any message that explains a declined tap or asks for a PIN."
+    }
+  ]
+}

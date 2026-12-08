@@ -1,0 +1,24 @@
+{
+  "slug": "mail-question",
+  "sourceHash": "543484220781923e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mail question icon for unknown sender messages",
+  "description": "The mail question icon stands for mail of unknown origin. Use it where an opened message leaves the sender or intent unclear.",
+  "overview": "Mail of unknown origin is a message you have opened but cannot place: the sender, the intent or the reason it arrived is unclear. For a product team, that state needs a marker so people know a message is waiting on a query rather than a reply. It shows up in inbox lists, message detail headers and support queues where an unknown sender has to be flagged before anyone acts on it.",
+  "useCases": [
+    "The sender column of an inbox list, marking a message whose origin is not yet known",
+    "A message detail header where an opened item still needs a query resolved",
+    "The triage queue of a support tool, flagging mail from an unknown sender"
+  ],
+  "faqs": [
+    {
+      "q": "What does the mail question icon mean?",
+      "a": "It shows an opened envelope with a question mark in its pocket, standing for mail of unknown origin. The question mark signals that the sender or the intent of the message is still unclear."
+    },
+    {
+      "q": "When should I use the mail question icon instead of a plain mail icon?",
+      "a": "Use it when the message itself is known but its origin is not: an unknown sender, a mail query or an opened item that needs a check. A plain mail icon covers ordinary messages with no open question."
+    }
+  ]
+}

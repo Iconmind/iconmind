@@ -1,0 +1,24 @@
+{
+  "slug": "layer",
+  "sourceHash": "1e03774a618ee5b5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Layer icon for stacked sheets and levels",
+  "description": "The Layer icon marks one sheet of a stack, a level in a network or a single design layer in an editor.",
+  "overview": "A layer is one sheet within a stack, and the same idea covers a level in a network or a single design layer. Products use it wherever people need to see or pick out one level from the stack around it, such as a layers panel or a network diagram. It is also searched as one level or a sheet in the stack.",
+  "useCases": [
+    "The layers panel of a design editor, beside each named layer",
+    "A network diagram legend marking one level of the stack",
+    "The stacking order control in a layout inspector"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Layer icon represent?",
+      "a": "It shows a layer: one sheet of a stack, a level in a network or a design. The same drawing covers all three readings, so it works in layer panels and in diagrams of stacked levels."
+    },
+    {
+      "q": "Where should a Layer icon go in an interface?",
+      "a": "Put it where a single level is chosen or shown: a layers panel, a stacking control or a network diagram legend. It reads as one sheet taken from the stack rather than the stack as a whole."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "memory-profile",
+  "sourceHash": "c19a243bd4616d6e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory profile icon for heap allocation",
+  "description": "A memory profile icon marks the view that shows where a program's memory went, used on profiling dashboards and heap reports.",
+  "overview": "A memory profile answers the question of where a program's memory went, breaking allocation down so a team can find what is growing. In a product it appears wherever that breakdown is shown: profiling dashboards, heap reports and the panels that track allocation over a session. Developers often reach for it when they search for a heap profile or allocations view.",
+  "useCases": [
+    "The heap profile panel of a runtime profiling dashboard",
+    "A memory report tab that lists allocations by call site",
+    "The allocation chart shown while a profiling session records"
+  ],
+  "faqs": [
+    {
+      "q": "What does a memory profile icon mean?",
+      "a": "It stands for a view of where a program's memory went, usually a breakdown of heap allocations by size, call site or object type."
+    },
+    {
+      "q": "Where should a memory profile icon appear in an interface?",
+      "a": "On the control or tab that opens the allocation breakdown, such as a profiling dashboard panel, a heap report tab or a memory chart."
+    }
+  ]
+}

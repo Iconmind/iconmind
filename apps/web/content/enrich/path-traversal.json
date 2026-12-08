@@ -1,0 +1,24 @@
+{
+  "slug": "path-traversal",
+  "sourceHash": "bd0138d3e1eeaa7b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Path traversal icon for ../ attack paths",
+  "description": "A path traversal icon flags input that escapes its folder through ../ sequences. It marks security findings and rejected requests.",
+  "overview": "Path traversal, also called directory traversal, is an attempt to reach files outside the folder a request should be limited to, usually by inserting ../ sequences into a path. For anyone building a product, the concept matters wherever user input becomes a file path: uploads, downloads, template names or archive extraction. The icon marks the places where that risk is reported or blocked, such as security findings, validation errors and audit logs.",
+  "useCases": [
+    "A security finding row in a code scanning report that flags a ../ sequence in a file path",
+    "The validation error shown when an upload request names a file outside its allowed folder",
+    "A warning line in an audit log for a request that tried to climb out of the web root"
+  ],
+  "faqs": [
+    {
+      "q": "What does the path traversal icon mean?",
+      "a": "It stands for a path that walks up past where it should, drawn as a folder with two chevrons climbing out of it. It marks directory traversal attempts, often written with ../ sequences."
+    },
+    {
+      "q": "Where should a path traversal icon appear in an interface?",
+      "a": "Use it wherever the risk is reported or blocked: security findings, input validation errors and audit log entries for requests that try to leave their allowed folder."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "upload",
+  "sourceHash": "f1d4811ce3eaae62",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Upload icon for sending files to a server",
+  "description": "The upload icon labels the control that sends a file or data away from here to a server or a cloud bucket.",
+  "overview": "Upload covers the moment a file or a batch of data leaves the device and goes somewhere else: a server, a cloud bucket or a model. In a product it usually sits on a button or a drop zone that starts that transfer, so the label and the arrow need to read the same way to the person clicking. Teams also use it where data is pushed out to another system, which is why export and send turn up as related searches.",
+  "useCases": [
+    "The submit button on a form that sends a document to a server",
+    "A drop zone on an import screen where a file is pushed to a cloud bucket",
+    "The action that sends a dataset to a model for processing"
+  ],
+  "faqs": [
+    {
+      "q": "Does the upload icon mean the same as export?",
+      "a": "They overlap but are not identical. Upload describes data going away from here to a server, a cloud bucket or a model. Export describes taking data out of a product, which may or may not involve sending it anywhere."
+    },
+    {
+      "q": "Where should an upload icon sit in an interface?",
+      "a": "Put it on the control that starts the transfer, such as a submit button on a form or a drop zone on an import screen. The arrow and the label should both make clear that the file leaves the device."
+    }
+  ]
+}

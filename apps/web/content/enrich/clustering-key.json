@@ -1,0 +1,24 @@
+{
+  "slug": "clustering-key",
+  "sourceHash": "be6aa39b97eeb053",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Clustering key icon for sort key columns",
+  "description": "A clustering key icon marks the column that sets the physical order of rows on disk, so range scans read only the blocks they need.",
+  "overview": "A clustering key is the column a table's rows are physically sorted by, so a query that filters on it reads a small, continuous run of blocks instead of the whole table. For anyone modelling storage, it is the choice that ties query patterns to how data sits on disk. It shows up in table definitions, partitioning and sort settings, and query plans that report how many blocks a scan touched.",
+  "useCases": [
+    "The table definition panel where the clustering key column is chosen",
+    "Query plan output showing blocks read by a range scan",
+    "Modelling notes recording the physical order chosen for a large fact table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a clustering key do to the rows of a table?",
+      "a": "It sets the physical order of the rows, so rows with nearby key values sit together on disk and a scan over a range of them stays small."
+    },
+    {
+      "q": "How is a clustering key different from a sort key?",
+      "a": "They name the same idea: the column or columns that decide physical order. Sort key and cluster by are other ways people search for it."
+    }
+  ]
+}

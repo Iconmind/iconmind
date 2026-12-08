@@ -1,0 +1,24 @@
+{
+  "slug": "noisy-alert",
+  "sourceHash": "d987c85a420b01ea",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Noisy alert icon for frequent false positives",
+  "description": "The noisy alert icon stands for an alarm that fires often and means little. Place it beside alert rules that need tuning or review.",
+  "overview": "A noisy alert is one that fires so often that people stop reading it, which is how real incidents get missed. For a product team, the concept matters in alert configuration and incident review, where a rule can be marked as noisy and queued for tuning. The phrase also covers false positives, the alerts that turn out to mean nothing once someone checks them.",
+  "useCases": [
+    "Alert rule list in an observability tool, marking rules that fire too often",
+    "Incident review screen where responders tag an alert as a false positive",
+    "Notification settings panel offering a mute option for a noisy alert"
+  ],
+  "faqs": [
+    {
+      "q": "What does a noisy alert mean?",
+      "a": "It is an alert that fires frequently without pointing to a real problem, so responders learn to ignore it. The icon marks rules or notifications that carry little signal and need tuning."
+    },
+    {
+      "q": "When should I use the noisy alert icon instead of a general alert icon?",
+      "a": "Use it when the point is the volume or quality of the alert, such as a rule flagged for tuning or a notification someone wants to mute. A general alert icon fits a single warning that needs attention."
+    }
+  ]
+}

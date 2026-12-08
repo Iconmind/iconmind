@@ -1,0 +1,24 @@
+{
+  "slug": "verified-location",
+  "sourceHash": "c743ada70172adb4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Verified location icon for confirmed places",
+  "description": "The verified location icon marks a place that has been checked and confirmed, used beside addresses and map pins.",
+  "overview": "A verified location tells someone that a place has been checked and can be trusted as the real address or map point. Teams use it wherever a confirmed place matters, such as a store locator, a delivery address or a profile that lists a physical site. Searches for map-pin-check usually point to this same meaning.",
+  "useCases": [
+    "The confirmed address line on a customer profile page",
+    "A store locator result that has passed an address check",
+    "The delivery address step of a checkout form, shown once the place is confirmed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a verified location icon mean?",
+      "a": "It shows a location pin with a check beside it, meaning the place has been verified. Use it to mark an address or map point that has been confirmed rather than entered without a check."
+    },
+    {
+      "q": "Where should a verified location icon appear in an interface?",
+      "a": "Place it next to a confirmed address, a checked map pin or a listing that has passed verification, so people can tell a confirmed place from an unconfirmed one at a glance."
+    }
+  ]
+}

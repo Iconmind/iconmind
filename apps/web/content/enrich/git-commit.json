@@ -1,0 +1,24 @@
+{
+  "slug": "git-commit",
+  "sourceHash": "85a36c2a83486f72",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Commit icon for recording a change snapshot",
+  "description": "A commit icon marks one change recorded as a snapshot with its own hash, used in version-control history lists.",
+  "overview": "A commit is the unit of history in version control: one change recorded as a snapshot, identified by its own hash. Teams building developer tools use the symbol wherever a repository's past is listed or inspected, such as a log view, a diff header or a checkin step. Searchers also arrive on the words revision and sha, both of which name the same recorded change.",
+  "useCases": [
+    "History list in a repository browser, one row per recorded change",
+    "Diff header showing the hash of the commit being reviewed",
+    "Checkin step at the end of a local change set, before it is pushed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a commit represent in version control?",
+      "a": "One change recorded as a snapshot, with its own hash. The hash identifies that snapshot, so the same commit can be referenced in history, in a diff or in a checkin step."
+    },
+    {
+      "q": "When should I use the commit icon instead of a branch or merge icon?",
+      "a": "Use it for a single recorded change and its hash. Branch icons suit parallel lines of work and merge icons suit combining them; the commit icon points to one snapshot in history."
+    }
+  ]
+}

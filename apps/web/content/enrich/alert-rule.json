@@ -1,0 +1,24 @@
+{
+  "slug": "alert-rule",
+  "sourceHash": "dbb964a0966af995",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Alert rule icon for alert conditions",
+  "description": "The alert rule icon stands for the condition that has to be true before an alert fires, shown in monitoring and policy screens.",
+  "overview": "An alert rule is the condition a monitoring system checks before it notifies anyone, so teams can see what has to be true for an alert to fire. The icon marks that definition wherever rules are listed, edited or reviewed, such as threshold settings and policy pages. Searchers also look for it as a threshold or condition symbol.",
+  "useCases": [
+    "The rule list on an observability platform's alerting settings page",
+    "A threshold field in the form that defines when an alert fires",
+    "The policy summary shown beside an alert that is currently active"
+  ],
+  "faqs": [
+    {
+      "q": "What does the alert rule icon represent?",
+      "a": "It represents an alert rule: the condition that has to be true before an alert fires. Use it wherever a product shows or edits the logic behind an alert."
+    },
+    {
+      "q": "When should I use the alert rule icon instead of a bell?",
+      "a": "Use it for the rule itself, meaning the condition or threshold that decides when an alert fires. A bell suits the notification, while this icon suits the definition behind it."
+    }
+  ]
+}

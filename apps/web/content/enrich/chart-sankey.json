@@ -1,0 +1,24 @@
+{
+  "slug": "chart-sankey",
+  "sourceHash": "ffb8cb53f466471d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sankey chart icon for flow and volume diagrams",
+  "description": "A Sankey chart icon marks a view of flow between stages. Reach for it when a report shows where volume went.",
+  "overview": "A Sankey chart answers the question of where something went: volume enters at one side, splits across paths and merges again, and the width of each band carries the amount. In a product it usually appears as a chart type in a reporting or analytics screen, chosen when a simple bar or line would hide how a total divides between stages. Teams also search for it as a flow diagram when the paths matter as much as the totals.",
+  "useCases": [
+    "The chart type picker in an analytics report builder, next to bar and line options",
+    "A spend breakdown view that traces budget from one pool into departments",
+    "The empty state of a traffic report before any flow data is loaded"
+  ],
+  "faqs": [
+    {
+      "q": "What does a Sankey chart icon represent?",
+      "a": "It represents a chart where flows between stages are drawn as bands whose widths carry the volume, so you can see where a total split and merged along the way."
+    },
+    {
+      "q": "When should I use a Sankey chart instead of a bar chart?",
+      "a": "Use it when the question is where volume went and how it divided between paths. A bar chart compares totals, while a Sankey chart keeps the connections between stages visible."
+    }
+  ]
+}

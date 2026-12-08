@@ -1,0 +1,24 @@
+{
+  "slug": "speech-recognize",
+  "sourceHash": "b06a93b0640d3838",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Speech recognition icon for voice to text",
+  "description": "Dictation and transcription controls use the speech recognition icon to show that spoken audio is being turned into text.",
+  "overview": "Speech recognition covers the step where recorded or live audio is converted into written text by an ASR model. In a product it appears wherever a person hands audio to the system and expects a transcript back, from a microphone control to a results panel. Developers often search for it under speech to text when they need a symbol for that handoff.",
+  "useCases": [
+    "The microphone button that starts live dictation in a note-taking app",
+    "The upload control for an audio file on a transcription screen",
+    "The status label shown while an ASR model turns a recording into text"
+  ],
+  "faqs": [
+    {
+      "q": "What does the speech recognition icon represent?",
+      "a": "It shows sound waves turning into lines of text, standing for automatic speech recognition and the conversion of spoken audio into written words."
+    },
+    {
+      "q": "Where does a speech to text icon belong in an interface?",
+      "a": "Anywhere audio becomes text: a dictation button, an audio upload control, or a panel that displays the transcript an ASR model returns."
+    }
+  ]
+}

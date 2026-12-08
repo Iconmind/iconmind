@@ -1,0 +1,24 @@
+{
+  "slug": "human-approval",
+  "sourceHash": "33a56760dc4f541c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Human approval icon for agent sign-off gates",
+  "description": "Human approval icon for the gate where a person confirms an agent may continue. It marks review and consent steps.",
+  "overview": "Human approval covers the checkpoint in an agent workflow where a person has to say yes before the agent continues. For a product team, it is the visible sign that a step waits on a person rather than running on its own, which matters anywhere an action is hard to undo. You will see it on review queues, consent prompts and any gate that holds an agent until someone signs off.",
+  "useCases": [
+    "The sign-off step in an agent task list, shown while the agent waits for a person to confirm",
+    "A consent prompt that blocks an automated action until a reviewer approves it",
+    "The review queue of a workflow dashboard, marking items that need a person to say yes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the human approval icon mean?",
+      "a": "It stands for a gate where a person has to say yes before an agent continues. Teams also use it for review, consent and sign-off steps in an agent workflow."
+    },
+    {
+      "q": "Where should a human approval icon appear in an interface?",
+      "a": "Put it on any control or state that waits on a person: a review queue, a consent prompt, or the step in a task list where an agent pauses until someone confirms."
+    }
+  ]
+}

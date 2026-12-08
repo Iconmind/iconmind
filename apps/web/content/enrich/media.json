@@ -1,0 +1,24 @@
+{
+  "slug": "media",
+  "sourceHash": "95b0806343cd38f2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Media icon for audio video and image files",
+  "description": "The Media icon marks audio, video and image files together, and it appears on library screens, pickers and attachment rows.",
+  "overview": "Media covers the pictures and sound a product handles: images, audio and video files that a user picks, previews or attaches. Teams building a library, an upload flow or a content browser use it to label the group as one kind of asset. It also works as a filter label when a list holds several file types and the user narrows it to rich content.",
+  "useCases": [
+    "The media filter tab in a file library that holds images, audio and video",
+    "An attachment picker where the user chooses a photo, a clip or a recording",
+    "The empty state of a gallery before any assets are uploaded"
+  ],
+  "faqs": [
+    {
+      "q": "What kinds of files does the Media icon represent?",
+      "a": "It stands for pictures and sound together: image files, audio files and video files, grouped as one kind of content rather than split by format."
+    },
+    {
+      "q": "When should a screen use the Media icon instead of a single file type icon?",
+      "a": "Use it where the choice or the list covers images, audio and video at once, such as a library filter, an attachment picker or a gallery of mixed assets."
+    }
+  ]
+}

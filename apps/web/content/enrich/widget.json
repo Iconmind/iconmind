@@ -1,0 +1,24 @@
+{
+  "slug": "widget",
+  "sourceHash": "8a22e9e4a21b1aa7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Widget icon for dashboard tiles and cards",
+  "description": "The widget icon stands for a small tile that shows one thing on a dashboard, used in layout pickers and add-widget menus.",
+  "overview": "For a product team, a widget is the smallest unit of a dashboard: one tile that shows one thing at a glance. The concept matters when users arrange their own views, so the icon turns up wherever tiles are added, moved or chosen. Searches for dashboard widget or small card usually land on this same idea.",
+  "useCases": [
+    "The add-widget menu on a customizable dashboard",
+    "A layout picker where users choose tile sizes for their home screen",
+    "The empty state of a dashboard panel before any cards are placed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the widget icon represent?",
+      "a": "It represents a widget: a small tile or card that shows one thing on a dashboard. Use it wherever users add, pick or arrange those tiles."
+    },
+    {
+      "q": "When should I use a widget icon instead of a generic grid icon?",
+      "a": "Use it when the action concerns a single tile or card, such as adding one to a dashboard. A grid icon suits overall layout, while this one points at the individual widget."
+    }
+  ]
+}

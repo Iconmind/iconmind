@@ -1,0 +1,24 @@
+{
+  "slug": "code-agent",
+  "sourceHash": "830266ba810fc31e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Code agent icon for writing and checking code",
+  "description": "A code agent writes code and reads it back to check it, the task this icon marks in agent and execution screens.",
+  "overview": "A code agent is an automated worker that writes code and then reads it back to check the result before handing it on. For anyone building an agent or execution product, the concept covers that write and review loop, so the icon marks where the agent's coding work is shown or started. People also search for it as a coding assistant.",
+  "useCases": [
+    "The run detail panel where an agent's generated code is shown next to its self-check",
+    "A task list entry for a coding job the agent is writing and reviewing",
+    "The empty state of an agent workspace before the first coding task is started"
+  ],
+  "faqs": [
+    {
+      "q": "What does the code agent icon stand for?",
+      "a": "It stands for a code agent: an agent that writes code and then reads it back to check it. The icon marks that write and review task in agent and execution interfaces."
+    },
+    {
+      "q": "Where does the code agent icon belong in an interface?",
+      "a": "It belongs wherever the agent's coding work appears, such as a run detail panel, a coding task entry or the empty state of an agent workspace before a task starts."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "winsorize",
+  "sourceHash": "c0a6767747a0fd77",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Winsorize icon for capping extreme values",
+  "description": "The winsorize icon marks a transform that caps extreme values, used in data quality pipelines and cleaning steps.",
+  "overview": "Winsorizing limits how far the most extreme values in a dataset can reach, pulling them in to a threshold instead of dropping them. For a team building a data pipeline, the concept belongs in the cleaning stage, where a transform step caps values before statistics or models are computed. It also appears in quality reports and configuration screens that record the threshold in use.",
+  "useCases": [
+    "The outlier handling step of a data cleaning pipeline",
+    "A data quality report row showing how many values were clipped",
+    "The threshold setting on a transform configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does winsorizing do to extreme values?",
+      "a": "It caps them at a threshold rather than removing them, so the tallest bars are cut down to the clip line and the record stays in the dataset."
+    },
+    {
+      "q": "How is winsorize different from dropping outliers?",
+      "a": "Dropping removes the extreme values entirely, while winsorizing keeps them and pulls each one in to the threshold, which is what the clip line across the bar shows."
+    }
+  ]
+}

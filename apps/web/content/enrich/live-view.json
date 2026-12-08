@@ -1,0 +1,24 @@
+{
+  "slug": "live-view",
+  "sourceHash": "3b8e1959aa92c997",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Live view icon for realtime preview panes",
+  "description": "The live view icon marks a pane that updates as you type, so editors can show a realtime preview beside the code.",
+  "overview": "Live view covers any preview that refreshes as the source changes, without a manual rebuild or refresh step. In an editor it usually sits on the tab or toggle that opens a preview pane next to the code, and it also labels device previews and instant reload switches. Developers look for it when they want to confirm that what they see tracks what they just typed.",
+  "useCases": [
+    "The tab that opens a realtime preview beside the code editor",
+    "A toggle in the toolbar that turns instant reload on or off",
+    "The panel header on a device preview that refreshes as you type"
+  ],
+  "faqs": [
+    {
+      "q": "What does a live view icon mean in an editor?",
+      "a": "It marks a preview that updates as you type, rather than one you refresh by hand. The lightning bolt inside the window points to the instant update."
+    },
+    {
+      "q": "When should I use the live view icon instead of a plain preview icon?",
+      "a": "Use it when the preview refreshes on its own as the source changes. A plain preview icon fits a static render that only updates when the user asks for it."
+    }
+  ]
+}

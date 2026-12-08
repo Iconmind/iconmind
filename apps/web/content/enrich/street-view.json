@@ -1,0 +1,24 @@
+{
+  "slug": "street-view",
+  "sourceHash": "c56c0c83fdcf2e63",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Street view icon for ground level map browsing",
+  "description": "A map control for the ground view from the pavement. The street view icon sits in map toolbars and place panels.",
+  "overview": "Street view means the ground level view of a place, seen as if standing on the pavement rather than looking down from above. In a map product it is a mode you switch into, so the control that opens it needs a clear mark that reads as a person on the map. People also search for it as look around, which is the action the mode supports once it is open.",
+  "useCases": [
+    "A map toolbar button that switches the current location to the ground level view",
+    "The place details panel where a photo of the pavement view is offered",
+    "A location picker in a delivery or travel app showing the view from the street"
+  ],
+  "faqs": [
+    {
+      "q": "What does the street view icon mean?",
+      "a": "It stands for the ground level view of a map, the view from the pavement with a person standing on it, as opposed to the overhead map."
+    },
+    {
+      "q": "Where should a street view control go in a map interface?",
+      "a": "Put it in the map toolbar or in the place details panel, next to the other view controls, so people can switch to the ground level view from the location they are looking at."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "retry-flow",
+  "sourceHash": "6a8a99eabba26ce9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retry flow icon for backoff and retry",
+  "description": "The retry flow icon marks a step that failed, waited with backoff and ran again, shown in run logs and job timelines.",
+  "overview": "A retry flow records a step that failed, waited with backoff and then ran again. In a product it appears wherever a run or job is tracked, so people can tell a recovered failure from a first attempt that succeeded. The same mark helps when you read a run log and need to count how many times a step was tried.",
+  "useCases": [
+    "The attempt list on a job run detail page, marking the attempt that followed a backoff wait",
+    "A run log row that shows a failed step was retried and then succeeded",
+    "The status badge on a workflow step that went again after an error"
+  ],
+  "faqs": [
+    {
+      "q": "What does a retry flow icon mean?",
+      "a": "It marks a step that failed, waited with backoff and then ran again. It shows the second or later attempt rather than the first try."
+    },
+    {
+      "q": "When should I use a retry flow icon instead of a plain error icon?",
+      "a": "Use it when the step ran again after the failure, as in a run log or attempt list. A plain error icon fits a failure that was not retried."
+    }
+  ]
+}

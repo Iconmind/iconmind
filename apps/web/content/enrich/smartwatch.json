@@ -1,0 +1,24 @@
+{
+  "slug": "smartwatch",
+  "sourceHash": "5ee1af92cc165fba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Smartwatch icon for wearable device interfaces",
+  "description": "Device settings show the smartwatch icon beside a paired wearable. It marks the watch entry in a companion app's device list.",
+  "overview": "A smartwatch is a wearable device that pairs with a phone, so product teams need a clear way to mark it in device lists, pairing flows and status screens. The icon shows a watch face between its two straps, which reads as a wearable at small sizes. Use it wherever a user picks a device type, checks whether a watch is connected, or opens settings for a watch app.",
+  "useCases": [
+    "The device type picker in a companion app's pairing flow",
+    "Connection status row showing whether the paired watch is online",
+    "Settings screen for notification preferences sent to a wearable"
+  ],
+  "faqs": [
+    {
+      "q": "What does the smartwatch icon represent?",
+      "a": "It stands for a smartwatch or wearable device, shown as a watch face between its two straps. Use it to label a paired watch in device lists, pairing flows and settings."
+    },
+    {
+      "q": "Where should a watch icon appear in a companion app?",
+      "a": "Common spots are the device type picker during pairing, the row that shows whether the watch is connected, and the settings screen for what the watch receives."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "resequencer",
+  "sourceHash": "14ac3f29ac5b612a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Resequencer icon for ordered message delivery",
+  "description": "Where a queue must deliver in sequence, the Resequencer icon marks the step that puts jumbled messages back in order.",
+  "overview": "A resequencer sits between a source that emits messages unpredictably and a consumer that needs them in a defined order. For anyone building an integration, it is the step that buffers what arrived jumbled and releases it in sequence, so downstream logic can rely on the order it expects. It appears in flow editors and pipeline diagrams wherever message ordering is part of the design.",
+  "useCases": [
+    "The ordering step in an integration flow editor, placed between a message source and its consumer",
+    "A pipeline diagram node showing where a queue buffers jumbled messages before delivery",
+    "The delivery order setting on a queue configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a resequencer do to messages that arrive jumbled?",
+      "a": "It holds them and delivers them in the intended order, so the consumer receives a sequence rather than the order in which the messages happened to arrive."
+    },
+    {
+      "q": "When should a resequencer appear in an integration diagram?",
+      "a": "Place it wherever message ordering matters, between the source that emits messages unpredictably and the consumer that depends on a defined sequence."
+    }
+  ]
+}

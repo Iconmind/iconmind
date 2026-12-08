@@ -1,0 +1,24 @@
+{
+  "slug": "deferred",
+  "sourceHash": "6d17376f858d88e0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Deferred icon for revenue and expense timing",
+  "description": "The deferred icon marks money counted in a later period, used on accounting screens beside revenue and expense lines.",
+  "overview": "Deferred covers money that belongs to a later accounting period, either revenue received before it is earned or an expense paid before it is used. Teams building finance products put it beside schedule rows, balance sheet lines and period labels so a reader can see at a glance that an amount is not counted yet. It also appears where prepayment and deferred revenue entries are reviewed.",
+  "useCases": [
+    "The deferred revenue line on a balance sheet summary",
+    "A prepayment row in an expense schedule, marked as counted later",
+    "Period column labels in a revenue recognition report"
+  ],
+  "faqs": [
+    {
+      "q": "What does the deferred icon mean in accounting?",
+      "a": "It stands for money counted in a later period, such as revenue received before it is earned or an expense paid before it is used, so the amount is held for a future period."
+    },
+    {
+      "q": "When should I use the deferred icon instead of a general calendar icon?",
+      "a": "Use it when the point is that an amount is postponed to a later period, as on deferred revenue and prepayment rows. A plain calendar icon only marks a date."
+    }
+  ]
+}

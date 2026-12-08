@@ -1,0 +1,24 @@
+{
+  "slug": "online-status",
+  "sourceHash": "51a7460fc1b8f075",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Online icon for active and here status",
+  "description": "Online icon signals that a person is active now, placed beside an avatar in a chat list or member directory.",
+  "overview": "Online tells a user that someone is present and reachable right now, rather than away or offline. In a product it usually sits beside an avatar or name, so people can judge at a glance who will see a message or a comment soon. It is a small status cue, but it shapes how a team decides to message someone directly or wait.",
+  "useCases": [
+    "The avatar row of a direct message list, showing which teammates are active now",
+    "A comment thread header, where the author's presence is shown next to their name",
+    "The member directory of a workspace, marking people who are here and reachable"
+  ],
+  "faqs": [
+    {
+      "q": "What does the online icon mean next to a name?",
+      "a": "It means the person is active now and reachable, as opposed to away or offline. It is a presence cue, usually placed beside an avatar or name in a chat list, comment thread or member directory."
+    },
+    {
+      "q": "When should I show the online icon instead of an away status?",
+      "a": "Show it only while the person is actually present, for example when they are signed in and active. When they step away or go offline, switch to the away or offline state so the cue stays accurate."
+    }
+  ]
+}

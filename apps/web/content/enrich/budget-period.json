@@ -1,0 +1,24 @@
+{
+  "slug": "budget-period",
+  "sourceHash": "ffad7c925731f338",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Budget period icon for fiscal month ranges",
+  "description": "Use the budget period icon where a budget's date range is set or shown, such as the range field on a budget form.",
+  "overview": "A budget period is the span of months a budget covers, whether that is a single month, a quarter or a fiscal year. Anyone building cost tracking needs a way to show that range clearly, so the icon marks the field where the start and end are chosen and the column that reports which period a figure belongs to. It also works as a label on a summary of spending for the current period.",
+  "useCases": [
+    "The date range field on a form that sets up a new budget",
+    "The period column in a table of monthly cloud costs",
+    "A summary card showing spending for the current fiscal quarter"
+  ],
+  "faqs": [
+    {
+      "q": "What does the budget period icon mean?",
+      "a": "It represents the span of months a budget covers, such as a month, a quarter or a fiscal period. The drawing shows a window with a header and a marked span beneath it."
+    },
+    {
+      "q": "Where should the budget period icon go in a cost dashboard?",
+      "a": "Put it beside the field where the budget's start and end dates are chosen, and in the column that names the period each cost figure belongs to."
+    }
+  ]
+}

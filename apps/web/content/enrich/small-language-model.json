@@ -1,0 +1,24 @@
+{
+  "slug": "small-language-model",
+  "sourceHash": "f07b1dc8e60f9de8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Small language model icon for edge inference",
+  "description": "The small language model icon marks a compact model that runs on a device or at the edge, used where inference happens locally.",
+  "overview": "A small language model is compact enough to run on a device or at the edge, so inference happens close to where the user is rather than in a remote service. Product teams use it to label the model choice in settings, model pickers and deployment screens, and to show that a build is meant for local or edge inference.",
+  "useCases": [
+    "The model picker in an app that offers a compact on-device option",
+    "A device settings panel showing which model runs locally",
+    "The deployment target step where a build is set to run at the edge"
+  ],
+  "faqs": [
+    {
+      "q": "What does the small language model icon mean?",
+      "a": "It stands for a small language model, a model compact enough to run on a device or at the edge. The icon marks that option wherever a product shows which model is in use."
+    },
+    {
+      "q": "When would I use the SLM icon in an interface?",
+      "a": "Use it wherever a compact model is chosen or described, such as a model picker, a device settings panel or a deployment screen for edge inference."
+    }
+  ]
+}

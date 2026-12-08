@@ -1,0 +1,24 @@
+{
+  "slug": "table",
+  "sourceHash": "f00b54e0a0785bea",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Table icon for grids, columns and rows",
+  "description": "The table icon marks a grid of rows and columns. Use it on the control that switches a list of records into a structured view.",
+  "overview": "A table is how most products show a set of records side by side, with named columns across the top and one row per item. For anyone building a catalog, admin screen or query result, the table icon marks the view that arranges that data in a grid rather than a list or a card. It also fits schema and column labels where the structure of the data is the point.",
+  "useCases": [
+    "The view toggle that switches a record list to a grid of rows and columns",
+    "A column header menu in a catalog table for sorting and filtering rows",
+    "The schema tab of a data tool, showing table names and their columns"
+  ],
+  "faqs": [
+    {
+      "q": "What does a table icon mean in a data tool?",
+      "a": "It stands for data arranged in rows and columns, with names across the top. Tools use it to label a table view, a schema listing or a query result shown as a grid."
+    },
+    {
+      "q": "When should I use a table icon instead of a list icon?",
+      "a": "Use the table icon when the data has named columns and each row is one record, as in a catalog or spreadsheet. A list icon fits a simple sequence of items without columns."
+    }
+  ]
+}

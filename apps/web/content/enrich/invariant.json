@@ -1,0 +1,24 @@
+{
+  "slug": "invariant",
+  "sourceHash": "0be52fd2075672f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Invariant icon for assertion checks",
+  "description": "An invariant icon marks a condition that must stay true throughout a run, used in test reports and assertion output.",
+  "overview": "An invariant is a condition that has to remain true for the whole of a run, not just at one check. For teams building test tooling, the concept shows up wherever results report which assertions held and which broke, and in documentation of contracts between modules. Developers also search for it as an assertion marker when reading test output.",
+  "useCases": [
+    "The assertion summary panel of a test runner, next to each condition that held",
+    "A design by contract section in API docs listing what callers must guarantee",
+    "The failure detail view that names the invariant a broken test violated"
+  ],
+  "faqs": [
+    {
+      "q": "What does an invariant mean in testing?",
+      "a": "It is a condition that must stay true throughout a run, rather than at a single point. Test output uses it to show which conditions held for the whole execution."
+    },
+    {
+      "q": "How is an invariant different from an assertion?",
+      "a": "An assertion is a check made at one point in the code. An invariant is the condition that check confirms, expected to hold across the whole run or contract."
+    }
+  ]
+}

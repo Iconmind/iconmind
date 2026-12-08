@@ -1,0 +1,24 @@
+{
+  "slug": "socket-open",
+  "sourceHash": "a5db81d6c718adf6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Socket open icon for established connections",
+  "description": "A socket open icon marks the moment a connection is established and holding, shown on network status panels and live session views.",
+  "overview": "For anyone building network tooling, socket open represents the state after a connection has been established and is still holding. It gives a product a way to show that a link is live rather than pending or closed, so people can tell at a glance that data can flow. You will see it on connection status panels, session lists and monitoring dashboards, often next to the words connection established.",
+  "useCases": [
+    "The status column of a live connection list, marking sockets that are established and holding",
+    "A network monitoring dashboard tile that reports an open connection",
+    "The session detail panel where a client shows its socket connect state"
+  ],
+  "faqs": [
+    {
+      "q": "What does a socket open icon mean?",
+      "a": "It stands for a connection that has been established and is holding. The socket is live, so the two ends can exchange data, which is why it appears next to the words connection established."
+    },
+    {
+      "q": "When should I show the socket open icon instead of a closed state?",
+      "a": "Show it once the connection is established and still holding. Before that the socket is connecting, and after it drops the state is closed, so the open icon marks the live window in between."
+    }
+  ]
+}

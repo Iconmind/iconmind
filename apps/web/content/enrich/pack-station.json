@@ -1,0 +1,24 @@
+{
+  "slug": "pack-station",
+  "sourceHash": "fa08c0e8bcdd0191",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pack station icon for order packing",
+  "description": "A pack station icon stands for the bench where picked orders are boxed up and taped shut before shipping.",
+  "overview": "A pack station is the point in an order flow where picked items become a sealed parcel. For teams building warehouse or fulfilment software, the icon marks that handoff between picking and dispatch, so staff can see where boxing and taping happens. It appears on packing screens, bench labels and shipping dashboards, and people often search for it as a packing bench.",
+  "useCases": [
+    "The packing step of an order status tracker, between picked and shipped",
+    "A warehouse floor map marking where packing benches sit",
+    "The header of a dispatch dashboard listing parcels ready to ship"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pack station icon represent?",
+      "a": "It shows a taped parcel set down in a tray, standing for the place where orders are boxed up. In shipping and commerce interfaces it marks the packing step between picking and dispatch."
+    },
+    {
+      "q": "Where should a pack station icon go in a warehouse interface?",
+      "a": "Common spots are order status trackers, floor maps and dispatch dashboards. Anywhere staff need to find the bench where picked items are boxed and taped, the icon gives that location a quick visual label."
+    }
+  ]
+}

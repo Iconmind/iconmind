@@ -1,0 +1,24 @@
+{
+  "slug": "safety-filter",
+  "sourceHash": "e435791eb28eac83",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Safety filter icon for content moderation",
+  "description": "Safety filter icon: the check that keeps unsafe content out. It labels moderation settings and content rules.",
+  "overview": "A safety filter is the rule that decides what content is allowed through and what gets stopped. For a product team, the icon marks the place where those rules are set, reviewed or reported on, such as a moderation settings screen or a content policy panel. It also appears in summaries that tell users how much content was blocked.",
+  "useCases": [
+    "The moderation settings screen where an admin sets which content categories are blocked",
+    "A content policy panel listing the harm filter rules applied to user posts",
+    "The review queue header showing items held back by the safety filter"
+  ],
+  "faqs": [
+    {
+      "q": "What does the safety filter icon mean?",
+      "a": "It shows a shield with a funnel inside: the filter that stops unsafe content. It is used wherever content rules are set or reported, such as moderation settings and policy panels."
+    },
+    {
+      "q": "When should I use the safety filter icon instead of a plain shield?",
+      "a": "A plain shield reads as general protection. The safety filter icon names the filtering step itself, so it fits screens about content moderation, harm rules and blocked items."
+    }
+  ]
+}

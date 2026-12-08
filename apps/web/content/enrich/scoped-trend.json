@@ -1,0 +1,24 @@
+{
+  "slug": "scoped-trend",
+  "sourceHash": "7e0fa549ab64f5c0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scoped trend icon for a scoped metric",
+  "description": "The scoped trend icon marks a metric read within one scope. Use it on a chart that stays inside a single block or function.",
+  "overview": "A scoped trend shows how a metric moves inside one boundary, such as a single function, block or module, rather than across the whole codebase. In a developer tool it labels the chart or readout tied to that scope, so a rising line is understood as local to the code it covers.",
+  "useCases": [
+    "The chart panel on a code metrics view that plots one function's trend",
+    "A block-level trend readout beside a highlighted section of source",
+    "The scope selector on a performance dashboard that limits the line to one module"
+  ],
+  "faqs": [
+    {
+      "q": "What does a scoped trend icon mean?",
+      "a": "It represents a metric measured inside one scope, such as a single block or function. The rising line sits between brackets to show the trend belongs to that boundary and not to the whole codebase."
+    },
+    {
+      "q": "When should I use the scoped trend icon instead of a general trend icon?",
+      "a": "Use it when the chart or readout is limited to one scope, for example a block-level trend or a scoped metric on a dashboard. A general trend icon suits a figure that spans the whole project."
+    }
+  ]
+}

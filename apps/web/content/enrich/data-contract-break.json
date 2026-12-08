@@ -1,0 +1,24 @@
+{
+  "slug": "data-contract-break",
+  "sourceHash": "b1f55e8c727424be",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data contract break icon for schema violations",
+  "description": "A data contract break icon signals an upstream change that breaks an agreed schema, shown in pipeline and quality alerts.",
+  "overview": "A data contract break means an upstream change has broken an agreement about the shape of data, so downstream consumers can no longer rely on it. For teams building pipelines and quality tooling, the concept covers the moment a schema change is detected and the break has to be surfaced. It shows up in monitoring dashboards, alert lists and pipeline status views where a violation needs attention.",
+  "useCases": [
+    "The alert row in a data quality dashboard when a schema check fails",
+    "A pipeline status view flagging a breaking schema change from an upstream source",
+    "The detail panel of a contract violation, showing which agreement broke"
+  ],
+  "faqs": [
+    {
+      "q": "What does a data contract break mean?",
+      "a": "It means an upstream change has broken an agreed data contract, leaving a document or schema split. Teams use the icon to mark that violation wherever it is reported."
+    },
+    {
+      "q": "When should I use the data contract break icon?",
+      "a": "Use it wherever a breaking schema change or contract violation is reported: alert lists, quality dashboards and pipeline status views that flag the break for review."
+    }
+  ]
+}

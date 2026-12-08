@@ -1,0 +1,24 @@
+{
+  "slug": "embed-batch",
+  "sourceHash": "17ddb55b42017491",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Embed batch icon for bulk vector throughput",
+  "description": "The embed batch icon marks bulk vector work: many texts through the embedding model at once. It fits ingestion and indexing screens.",
+  "overview": "Embed batch covers the step where a product sends many texts through the embedding model at once instead of one at a time, which is how bulk vectors get built for a RAG pipeline. It shows up wherever documents are ingested and indexed, and on any control that starts or reports a bulk embedding job.",
+  "useCases": [
+    "The run button on a bulk embedding job in a document ingestion dashboard",
+    "A queued state on an indexing screen while many texts are embedded",
+    "The throughput readout on a vector pipeline status panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the embed batch icon mean?",
+      "a": "It stands for sending many texts through the embedding model at once for throughput, rather than embedding them one by one. Use it wherever bulk vectors are produced."
+    },
+    {
+      "q": "When should I use the embed batch icon instead of a single embed icon?",
+      "a": "Use it when the action covers many texts in one job, such as a document ingestion run or a bulk vector build. A single embed icon fits one text at a time."
+    }
+  ]
+}

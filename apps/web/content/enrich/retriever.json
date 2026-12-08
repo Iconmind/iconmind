@@ -1,0 +1,24 @@
+{
+  "slug": "retriever",
+  "sourceHash": "e89e83b977a5b4a7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retriever icon for RAG document fetch steps",
+  "description": "Retrieval and search panels use the Retriever icon to mark the component that fetches documents likely to answer a query.",
+  "overview": "A retriever is the part of a retrieval pipeline that takes a query and pulls back the documents most likely to help answer it. Teams building search or RAG features use it to separate the fetch step from ranking and generation, so the diagram shows where context comes from. It appears in pipeline diagrams, settings and run logs wherever the top-k lookup is configured or reviewed.",
+  "useCases": [
+    "The retrieval step of a RAG pipeline diagram, between the query and the model",
+    "A settings panel where the number of documents to fetch is chosen",
+    "A run log line showing which documents a query pulled back"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Retriever icon represent?",
+      "a": "It represents the retriever, the component that fetches the documents most likely to help answer a query. It is used in RAG and search interfaces to mark that fetch step."
+    },
+    {
+      "q": "Where does a retriever icon belong in a product?",
+      "a": "Place it wherever the document fetch step is shown or configured: pipeline diagrams, retrieval settings and run logs that list the documents a query pulled back."
+    }
+  ]
+}

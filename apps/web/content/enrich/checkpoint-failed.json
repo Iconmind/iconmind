@@ -1,0 +1,24 @@
+{
+  "slug": "checkpoint-failed",
+  "sourceHash": "8d7074062dc85c1c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Checkpoint failed icon for save errors",
+  "description": "A checkpoint failed icon marks a save or milestone that did not complete, shown in run logs and status lists.",
+  "overview": "A checkpoint is a saved point a process can return to, so a failed checkpoint means that point was not recorded. Teams building automation, pipelines or long running jobs use this mark to show where a run could not save its progress. It appears in run histories and status panels, often labelled checkpoint failed or save failed.",
+  "useCases": [
+    "The failed step row in an automation run history",
+    "A status panel showing which checkpoint could not be saved",
+    "The alert banner on a job detail page when a milestone is missed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a checkpoint failed icon mean?",
+      "a": "It marks a checkpoint that could not be saved, so the run has no stored point to resume from at that step."
+    },
+    {
+      "q": "Where should the checkpoint failed icon appear in a run view?",
+      "a": "Place it beside the affected step in the run history or status panel, so the failed save is visible without opening the full log."
+    }
+  ]
+}

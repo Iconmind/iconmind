@@ -1,0 +1,24 @@
+{
+  "slug": "quality-gate",
+  "sourceHash": "52f5d9a44144ac4a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Quality gate icon for data checks",
+  "description": "The quality gate icon marks a checkpoint where data is blocked until it passes checks. It appears in pipeline and validation views.",
+  "overview": "A quality gate is a checkpoint in a data pipeline that stops records from moving forward until they meet defined checks. For product teams, it shows where bad data is caught and held back. The icon appears in pipeline diagrams, validation settings, and monitoring dashboards where data checks and expectations are configured.",
+  "useCases": [
+    "The validation step in a data pipeline diagram where records are held until checks pass",
+    "A settings panel for defining data checks and expectations on a dataset",
+    "The status badge on a monitoring dashboard showing a gate that is blocking bad data"
+  ],
+  "faqs": [
+    {
+      "q": "What does a quality gate icon mean in a data pipeline?",
+      "a": "It represents a checkpoint that data must pass before moving to the next stage. If the data fails the checks, it is blocked and does not proceed."
+    },
+    {
+      "q": "When should I use the quality gate icon instead of a general check icon?",
+      "a": "Use it when you need to show a blocking checkpoint that enforces data checks, rather than a simple validation mark. It communicates that data is held until expectations are met."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "face-detect",
+  "sourceHash": "758b2efe36ddede6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Face detection icon for camera framing",
+  "description": "Face detection icon marking the moment a camera locates a face inside a frame, used in photo tools and identity checks.",
+  "overview": "Face detection covers the step where a camera or model locates a face inside a frame and marks it. In a product it appears wherever the system reports that it has found a face: a live camera view, a photo library, or an identity check. People also search for it as facial landmarks when they mean the points a model places on a detected face.",
+  "useCases": [
+    "The live camera preview in an identity verification flow, shown once a face is found",
+    "A photo library filter that groups shots by detected faces",
+    "The status line of a video call app reporting that a face is framed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the face detection icon mean?",
+      "a": "It stands for the moment a camera or model locates a face inside a frame and marks it with corner brackets, covering face detection and facial recognition."
+    },
+    {
+      "q": "Where does a face detection icon belong in an interface?",
+      "a": "Anywhere the system reports a found face: a live camera preview, a photo tagging screen, or an identity check that confirms a face is framed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "unpivot",
+  "sourceHash": "d42c822797e4a82a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Unpivot icon for reshaping wide tables to long",
+  "description": "Reshape a wide table into a long one: the unpivot icon labels the transform step in a data pipeline or query builder.",
+  "overview": "Unpivoting takes a wide table and turns its columns into rows, giving a long layout that is easier to filter, group and chart. In a product it appears wherever data is reshaped: transform steps in a pipeline editor, the node that follows a source table, and the settings panel where a user picks which columns become rows.",
+  "useCases": [
+    "The transform step in a pipeline editor where a wide table becomes long",
+    "A reshape node in a data quality workflow, placed after the source table",
+    "The settings panel where a user chooses which columns turn into rows"
+  ],
+  "faqs": [
+    {
+      "q": "What does unpivot mean in a data pipeline?",
+      "a": "It means turning columns into rows, so a wide table becomes a long one. The icon marks the transform step that does this, often called melt or wide to long."
+    },
+    {
+      "q": "When should I use the unpivot icon instead of a pivot icon?",
+      "a": "Use it for the step that turns columns into rows, from wide to long. A pivot does the reverse, turning rows into columns, so the two steps are not interchangeable."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "splitter",
+  "sourceHash": "590d5c98f333dcf3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Splitter icon for stream fan-out and branching",
+  "description": "Use the splitter icon wherever a single input divides into two branches, such as a fan-out node in a pipeline canvas.",
+  "overview": "A splitter takes one stream and fans it out so two branches each receive the same data. In a product, it is the node a user drops onto a pipeline canvas when one source has to feed two downstream steps, and it often appears in flow diagrams and transform lists. Some teams search for it as a tee or demux node.",
+  "useCases": [
+    "The fan-out node on a pipeline canvas where one source feeds two sinks",
+    "A transform step in a data flow editor that divides a stream into branches",
+    "The branch point shown in a lineage diagram when a dataset has two consumers"
+  ],
+  "faqs": [
+    {
+      "q": "What does a splitter mean in a data pipeline?",
+      "a": "It marks a point where one stream is fanned out into two, so both branches receive the same data rather than each getting a separate copy from the source."
+    },
+    {
+      "q": "When should I use the splitter icon instead of a merge icon?",
+      "a": "Use the splitter when one input divides into two branches. A merge icon shows the opposite case, where two inputs come together into one stream."
+    }
+  ]
+}

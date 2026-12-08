@@ -1,0 +1,24 @@
+{
+  "slug": "cold-start-trace",
+  "sourceHash": "531a8bb89da2be1b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cold start trace icon for init latency",
+  "description": "A cold start trace icon marks the init latency before an app or function does real work, shown on startup and performance screens.",
+  "overview": "A cold start trace records the gap between a request arriving and the work actually starting, which is the warmup cost a service pays on its first run. Teams building observability tooling use it to separate that init latency from the rest of a request, so slow first runs are easy to spot. It appears on trace timelines, latency breakdowns and startup reports.",
+  "useCases": [
+    "The span timeline in a trace viewer, marking the gap before the first work runs",
+    "A latency breakdown panel that splits warmup time from request handling",
+    "The startup report for a serverless function showing its first-run delay"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cold start trace measure?",
+      "a": "It measures the warmup time before real work begins: the gap between the request arriving and the first span of actual work starting on a first run."
+    },
+    {
+      "q": "Where does a cold start trace icon belong in a trace view?",
+      "a": "On the span timeline, at the gap before the first work span, so the init latency reads as a distinct part of the request rather than being folded into the rest."
+    }
+  ]
+}

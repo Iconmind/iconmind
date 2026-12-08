@@ -1,0 +1,24 @@
+{
+  "slug": "changepoint",
+  "sourceHash": "b90670054fb774ce",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Changepoint icon for series shifts",
+  "description": "A changepoint icon marks where a series stopped being the old normal, shown on trend charts and break detection panels.",
+  "overview": "A changepoint is the exact moment a series stopped being the old normal, so anyone building analytics tools needs a way to point at that spot on a chart. It shows up in trend views and detection panels where a shift in the data has to be read at a glance, including cases people describe as a structural break.",
+  "useCases": [
+    "The marker placed on a trend line where the series shifts to a new level",
+    "A detection results table listing each structural break with its date",
+    "The annotation on a monitoring chart showing the moment a metric changed course"
+  ],
+  "faqs": [
+    {
+      "q": "What does a changepoint mean in a chart?",
+      "a": "It is the exact moment the series stopped being the old normal. On a chart it marks where the data shifted to a different level or course, which analysts also call a structural break."
+    },
+    {
+      "q": "When should I use the changepoint icon instead of a general trend icon?",
+      "a": "Use it when the point of the view is the moment the series changed, not the direction of the whole line. It fits break detection panels and annotations that call out a single shift."
+    }
+  ]
+}

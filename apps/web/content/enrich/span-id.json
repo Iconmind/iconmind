@@ -1,0 +1,24 @@
+{
+  "slug": "span-id",
+  "sourceHash": "1728a50c703f0577",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Span ID icon for trace and span identifiers",
+  "description": "A span ID icon marks the identifier attached to one span in a trace, used in trace detail rows and log correlation panels.",
+  "overview": "A span ID names one unit of work inside a trace, so a developer can point to that exact span when reading a waterfall, a log line or a support ticket. In a product it appears wherever a single span is identified: trace detail rows, correlation panels and copy actions. Teams often search for it as a span identifier when they need to link a log entry back to its span.",
+  "useCases": [
+    "The span detail header in a distributed tracing view, next to the trace ID",
+    "A log correlation panel that shows which span produced a given line",
+    "The copy control on a trace waterfall row for sharing one span with a teammate"
+  ],
+  "faqs": [
+    {
+      "q": "What does a span ID identify?",
+      "a": "It identifies one span, a single unit of work inside a trace. The trace ID covers the whole request, while the span ID points to that one step."
+    },
+    {
+      "q": "When should a span ID icon appear in a trace view?",
+      "a": "Use it wherever a single span is named: the span detail header, a waterfall row, or a log line linked to its span, so readers can tell the span identifier apart from the trace ID."
+    }
+  ]
+}

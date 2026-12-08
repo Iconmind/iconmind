@@ -1,0 +1,24 @@
+{
+  "slug": "summary-metric",
+  "sourceHash": "cd4dd960db53daae",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Summary metric icon for quantile stats",
+  "description": "A summary metric records count, sum and quantiles in one place, so this icon marks it in dashboards and metric type selectors.",
+  "overview": "A summary metric keeps a count, a running sum and quantile values together, so a team can read totals and distribution from one series. In a product it appears wherever people choose or inspect a metric type, such as a metric picker or a dashboard panel. Developers also search for it as the summary type when they configure client quantiles.",
+  "useCases": [
+    "The metric type selector in a monitoring dashboard, next to counter and histogram",
+    "A panel header showing count, sum and quantile values for one series",
+    "The summary type option in a client library's metric configuration form"
+  ],
+  "faqs": [
+    {
+      "q": "What does a summary metric record?",
+      "a": "It keeps a count, a sum and quantile values together, so totals and distribution for the same series sit in one record."
+    },
+    {
+      "q": "When should I pick the summary type over another metric?",
+      "a": "Pick it when you need count, sum and quantiles from one series, for example when client quantiles are calculated on the client side."
+    }
+  ]
+}

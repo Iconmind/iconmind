@@ -1,0 +1,24 @@
+{
+  "slug": "ann-search",
+  "sourceHash": "545b2be0d032b360",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "ANN search icon for vector search results",
+  "description": "Approximate nearest neighbour lookup, drawn as the ANN search icon, appears in vector search settings and index configuration screens.",
+  "overview": "ANN search means approximate nearest neighbours: a vector index returns results that are close enough rather than exact, so lookups stay fast as the collection grows. In a product it shows up wherever a team configures or reports on vector retrieval, such as index settings, search quality checks and the retrieval step of a RAG pipeline. Developers often reach for it under the phrase approximate-search when they want to signal that results are near matches, not guaranteed ones.",
+  "useCases": [
+    "The index settings panel where a team chooses approximate nearest neighbour retrieval",
+    "A search quality report comparing returned matches against expected results",
+    "The retrieval step of a RAG pipeline that feeds context to a model"
+  ],
+  "faqs": [
+    {
+      "q": "What does ANN search mean?",
+      "a": "ANN stands for approximate nearest neighbours. A vector index returns items that are close to the query rather than checking every record, so results come back fast at the cost of exactness."
+    },
+    {
+      "q": "When should an interface use the ANN search icon?",
+      "a": "Use it wherever a screen refers to approximate vector lookup: index configuration, retrieval settings, or a report on how well returned matches line up with what was expected."
+    }
+  ]
+}

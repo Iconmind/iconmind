@@ -1,0 +1,24 @@
+{
+  "slug": "manual-approval",
+  "sourceHash": "c21473fd0b9e4e82",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Manual approval icon for human gate steps",
+  "description": "A manual approval icon marks a pipeline stage that pauses until someone signs off, used in CI/CD run views and deployment gates.",
+  "overview": "A manual approval is a gate in a delivery pipeline that holds the run until a named person reviews the change and allows it to proceed. Teams use it to keep risky deployments, production releases and regulated changes under human control rather than letting automation decide alone. In a product it appears on pipeline run views, release checklists and notification screens where someone is asked to approve or reject.",
+  "useCases": [
+    "The pending state of a deployment run waiting on a reviewer in a CI/CD dashboard",
+    "A release checklist row that must be signed off before production deploy",
+    "The notification asking a team lead to approve a staged rollout"
+  ],
+  "faqs": [
+    {
+      "q": "What does a manual approval step mean in a pipeline?",
+      "a": "It is a stage that pauses the run and waits for a person to approve before the pipeline continues, so a deployment or release only moves forward once someone has signed off."
+    },
+    {
+      "q": "When should a team use a human gate instead of automatic checks?",
+      "a": "Use a human gate where a person must judge a change before it ships, such as production releases or regulated changes, and keep automatic checks for the steps that need no review."
+    }
+  ]
+}

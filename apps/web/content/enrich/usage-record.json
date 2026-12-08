@@ -1,0 +1,24 @@
+{
+  "slug": "usage-record",
+  "sourceHash": "e8c375737a567f50",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Usage record icon for metered billing",
+  "description": "Usage record icon: a receipt-style log of each metered unit as it happened. It appears in cost dashboards and consumption reports.",
+  "overview": "A usage record is the trail of what a customer actually consumed, captured unit by unit so it can be priced and reviewed later. Product teams show it wherever metering meets money: cost dashboards, invoice breakdowns and audit views. Search results often call the same thing a metering record or a consumption log.",
+  "useCases": [
+    "The line item list on a monthly invoice breakdown",
+    "A metering dashboard showing each billable event for the current period",
+    "The audit view where a finance team checks logged consumption against charges"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a usage record and an invoice?",
+      "a": "A usage record logs each unit of use as it happened. An invoice totals those records into an amount to charge, so the record is the source data behind the bill."
+    },
+    {
+      "q": "Where should a usage record icon appear in a billing interface?",
+      "a": "Put it next to logged consumption: line items on an invoice breakdown, entries in a metering dashboard, or rows in an audit view of billable events."
+    }
+  ]
+}

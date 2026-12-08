@@ -1,0 +1,24 @@
+{
+  "slug": "scatter-gather",
+  "sourceHash": "2807657705cb8ab7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scatter-gather icon for fanout and merge",
+  "description": "Split work into parallel branches and merge the results: the Scatter-gather icon marks fanout and join steps in a workflow.",
+  "overview": "Scatter-gather describes a pattern where one step hands work to several parallel branches, each runs on its own, and their results come back together at a single join. For anyone building automation or data tooling, it is the shape to reach for when a task can be split and run concurrently instead of in a line. It shows up in workflow editors, pipeline diagrams and job orchestration screens.",
+  "useCases": [
+    "The fanout node in a visual workflow editor, where one input splits into parallel branches",
+    "A pipeline diagram step that runs parallel jobs and joins their output",
+    "The job orchestration screen showing parallel tasks waiting to merge"
+  ],
+  "faqs": [
+    {
+      "q": "What does scatter-gather mean in a workflow?",
+      "a": "It is a pattern where one step fans work out to several parallel branches, each branch runs independently, and their results merge back at a single join point."
+    },
+    {
+      "q": "When should I use the Scatter-gather icon instead of a plain arrow?",
+      "a": "Use it where a step splits into parallel branches and then joins again. A plain arrow suggests a single path, so it does not convey the fanout and merge."
+    }
+  ]
+}

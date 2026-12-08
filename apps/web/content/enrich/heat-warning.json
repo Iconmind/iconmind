@@ -1,0 +1,24 @@
+{
+  "slug": "heat-warning",
+  "sourceHash": "946d4ec3d2ad817d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Heat warning icon for extreme heat alerts",
+  "description": "A heat warning icon marks extreme heat alerts and hot weather notices, shown on forecast screens and alert banners.",
+  "overview": "A heat warning tells people that temperatures are expected to reach a level worth acting on. In a product it marks the alert state on a forecast screen or a banner, so the notice reads clearly before anyone opens the details. Searchers also look for it as a heat alert or extreme heat warning.",
+  "useCases": [
+    "The alert banner on a weather app when extreme heat is forecast",
+    "The daily forecast row on a dashboard when a heat warning is active",
+    "A hot weather warning notice on a public safety information page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the heat warning icon mean?",
+      "a": "It stands for an extreme heat alert: a warning that hot weather is expected and people should take notice. The triangle with the sun in it carries that meaning on forecast screens and alert banners."
+    },
+    {
+      "q": "When should I show a heat warning icon instead of a general weather icon?",
+      "a": "Use it when the message is an alert about heat rather than a routine forecast. A general weather icon describes conditions; the heat warning marks the state that needs attention."
+    }
+  ]
+}

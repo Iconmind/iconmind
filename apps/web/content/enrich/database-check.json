@@ -1,0 +1,24 @@
+{
+  "slug": "database-check",
+  "sourceHash": "f6af7133029b2e16",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Database check icon for data integrity",
+  "description": "The database check icon stands for a store that passed verification, used on health panels and integrity reports.",
+  "overview": "A database check tells the people running a product that a store has been verified and its data is consistent. It appears wherever storage health is reported: admin panels, backup summaries and integrity checks that run on a schedule. Teams also use it to mark a data verified state after a migration or restore, so the result is visible without reading a log.",
+  "useCases": [
+    "The storage health row of an admin dashboard after a scheduled integrity check",
+    "A backup summary card confirming the restored data matches the source",
+    "The status column of a list of databases, set to verified after a migration"
+  ],
+  "faqs": [
+    {
+      "q": "What does a database check icon mean?",
+      "a": "It means the store is healthy and the data has been verified. The check marks a passed integrity check, so the icon stands for consistent data rather than a database in general."
+    },
+    {
+      "q": "When should I show a database check instead of a plain database icon?",
+      "a": "Use the check when the state matters: after an integrity check, a restore or a migration, show it to confirm the data is verified and consistent. A plain database icon fits a neutral label."
+    }
+  ]
+}

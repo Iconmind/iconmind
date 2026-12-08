@@ -1,0 +1,24 @@
+{
+  "slug": "gold-label",
+  "sourceHash": "3e94405464f675e2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Gold label icon for verified ground truth data",
+  "description": "The gold label icon stands for verified ground truth, marking the answer graders agreed on in review and evaluation screens.",
+  "overview": "In data quality work, a gold label is the answer that graders agreed on, the verified reference a dataset is measured against. Teams building review tools use it to mark records that have passed grading and can be trusted as ground truth. It shows up wherever labelled data is checked, compared or signed off.",
+  "useCases": [
+    "The approved row in a labelling review queue, marked as the agreed answer",
+    "A quality report column that flags records checked against ground truth",
+    "The sign-off step where a grader confirms a record as verified"
+  ],
+  "faqs": [
+    {
+      "q": "What does a gold label mean in a dataset?",
+      "a": "It is the answer the graders agreed on, the verified ground truth a record is measured against. It marks data that has passed review and can be trusted as a reference."
+    },
+    {
+      "q": "Where should a gold label icon appear in a review tool?",
+      "a": "Beside records that have been graded and agreed on, in review queues, quality reports and sign-off steps, so reviewers can tell verified answers from ones still open."
+    }
+  ]
+}

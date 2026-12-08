@@ -1,0 +1,24 @@
+{
+  "slug": "document-check",
+  "sourceHash": "9b03d12d0f9e032a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document check icon for approved files",
+  "description": "Document check icon: a file that has been approved, signed or otherwise dealt with, shown next to a filename or status column.",
+  "overview": "A document check tells someone that a file is finished with: it has been reviewed, approved or signed, and no further action is waiting on it. In a product it usually sits beside a filename or in a status column, so people can scan a list and see which items are closed out. It also works as a confirmation state after an upload or a sign-off step.",
+  "useCases": [
+    "The status column of a shared file list, marking rows that are approved",
+    "A confirmation panel after a reviewer signs off on a submitted document",
+    "The reviewed state on a contract or form in a document tracking screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the document check icon mean?",
+      "a": "It stands for a file that has been dealt with, approved or signed off. People also search for it as file-check or reviewed, and it marks the point where a document needs no further action."
+    },
+    {
+      "q": "When should I use a document check instead of a plain checkmark?",
+      "a": "Use it when the thing being confirmed is a file rather than a task or a step. The document shape ties the state to a specific document, which reads more clearly in file lists and review screens."
+    }
+  ]
+}

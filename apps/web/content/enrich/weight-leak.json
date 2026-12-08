@@ -1,0 +1,24 @@
+{
+  "slug": "weight-leak",
+  "sourceHash": "cbf03426d7454636",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Weight leak icon for model theft and exposure",
+  "description": "A weight leak icon stands for stolen or exposed model weights, shown where AI security teams track theft and exposure.",
+  "overview": "A weight leak means a model's weights have left the building, whether through theft or accidental exposure. For teams building AI products, the symbol marks the moment a trained model stops being private. It appears in security tooling and audit views where model theft or exfiltrated weights are reported.",
+  "useCases": [
+    "The alert row in an AI security dashboard when exfiltrated weights are detected",
+    "A model registry entry flagged as exposed after a weight leak",
+    "The incident report header for a confirmed model theft case"
+  ],
+  "faqs": [
+    {
+      "q": "What does the weight leak icon mean?",
+      "a": "It represents a model's weights dripping out of the building, a shorthand for theft or exposure of trained model weights."
+    },
+    {
+      "q": "When should I use the weight leak icon instead of a general warning?",
+      "a": "Use it when the event concerns model weights specifically, such as model theft or exfiltrated weights, rather than a generic security alert."
+    }
+  ]
+}

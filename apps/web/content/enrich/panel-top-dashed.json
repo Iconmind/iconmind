@@ -1,0 +1,24 @@
+{
+  "slug": "panel-top-dashed",
+  "sourceHash": "9c53f30502ce2b78",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Panel top dashed icon for header placeholders",
+  "description": "Panel top dashed icon marks an empty header slot in a window, used where a top bar is optional and still waiting to be placed.",
+  "overview": "A panel top dashed icon represents a window layout whose top bar is optional and not yet filled in. Product teams use it wherever a header slot can be left empty or added later, such as a layout editor or a template builder, so the gap in the window is visible rather than implied. It is also searched as a header placeholder.",
+  "useCases": [
+    "The header slot in a layout editor, shown dashed while no top bar is placed",
+    "A template builder step where the optional top panel is switched off",
+    "The empty state of a window preview before a dashed toolbar is filled in"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dashed line across the top of a window mean?",
+      "a": "It marks where a header would go but is not there yet. The area is a placeholder for an optional top bar, so the layout shows the slot as open rather than filled."
+    },
+    {
+      "q": "When should I use this instead of a solid header icon?",
+      "a": "Use the dashed version when the top bar is optional or still unplaced, and a solid header icon when the header is present. The dashed line keeps the empty slot visible in a layout or template preview."
+    }
+  ]
+}

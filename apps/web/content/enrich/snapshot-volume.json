@@ -1,0 +1,24 @@
+{
+  "slug": "snapshot-volume",
+  "sourceHash": "3cf41d3dd0eaf01b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Volume snapshot icon for disk backup copies",
+  "description": "The volume snapshot icon stands for a point-in-time copy of a disk, used in backup and restore screens.",
+  "overview": "A volume snapshot captures the state of a disk at a single moment, giving you a backup copy to return to if something goes wrong. In a product, it shows up wherever storage is managed: creating snapshots, listing them, or restoring from a restore point. The concept is central to backup workflows and point-in-time recovery.",
+  "useCases": [
+    "The snapshot list in a cloud storage console, each row showing its creation time",
+    "A backup schedule form where you set how often a volume snapshot is taken",
+    "The restore confirmation dialog after choosing a disk snapshot to roll back to"
+  ],
+  "faqs": [
+    {
+      "q": "What does a volume snapshot icon represent?",
+      "a": "It represents a volume snapshot: the disk as it was at one point in time, a backup copy. It is used for backup and restore actions in storage interfaces."
+    },
+    {
+      "q": "When should I use the volume snapshot icon in an interface?",
+      "a": "Use it wherever a point-in-time copy of a disk is created, listed or restored, such as in a backup schedule, a snapshot list or a restore dialog."
+    }
+  ]
+}

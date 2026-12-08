@@ -1,0 +1,24 @@
+{
+  "slug": "dpo",
+  "sourceHash": "09c5a6f7e6856a1f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "DPO icon for preference pair training",
+  "description": "Preference data screens use the DPO icon to show a model learning from chosen and rejected answer pairs.",
+  "overview": "DPO, direct preference optimisation, is the training step where a model learns from pairs of answers, one chosen and one rejected by people. In a product it appears wherever preference data is collected, reviewed or fed into a training run. Teams building evaluation and training tools use it to label the preference-pair workflow and separate it from other training methods.",
+  "useCases": [
+    "The preference data tab of a model training dashboard",
+    "A review queue where annotators mark the chosen and rejected answer in each pair",
+    "The training run summary that reports how many preference pairs were used"
+  ],
+  "faqs": [
+    {
+      "q": "What does DPO mean in model training?",
+      "a": "DPO stands for direct preference optimisation. It is the method of training a model on which of two answers people preferred, using the chosen answer and the rejected one as the training signal."
+    },
+    {
+      "q": "When should I use the DPO icon instead of a general training icon?",
+      "a": "Use it where the work is about preference pairs, such as marking chosen and rejected answers or a preference data set. A general training icon fits the run itself, not the data behind it."
+    }
+  ]
+}

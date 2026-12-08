@@ -1,0 +1,24 @@
+{
+  "slug": "cron-expression",
+  "sourceHash": "c0a56f0296e32308",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cron expression icon for scheduled jobs",
+  "description": "Scheduling a recurring job means writing a cron expression, and the icon marks the field where that string is entered and checked.",
+  "overview": "A cron expression is a schedule written as a string, five fields that say when a recurring job should run. For anyone building a product, it is the compact way a user or a system states timing without picking dates on a calendar. It shows up wherever jobs are defined: task schedulers, build pipelines and admin panels that list recurring work.",
+  "useCases": [
+    "The schedule field in a job editor where a five-field string is typed",
+    "A task scheduler list showing the timing set for each recurring job",
+    "The cron tab view in a server admin panel that lists scheduled commands"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cron expression represent?",
+      "a": "It is a schedule written as a string, five fields that state when a recurring job runs, such as every Monday."
+    },
+    {
+      "q": "Where does the cron expression icon belong in an interface?",
+      "a": "Next to any field or list row that holds a timing string, such as a job editor, a scheduler list or a crontab view."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "prescription-refill",
+  "sourceHash": "7f96f70a21f1e4de",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Refill prescription icon for repeats",
+  "description": "On a pharmacy or patient portal screen, the refill prescription icon stands for ordering another supply of medicine already on record.",
+  "overview": "A refill prescription covers the repeat order of medicine a patient already has on record, so the request goes through without a new consultation. In a product this shows up on patient portals and pharmacy screens, where the action sits next to a listed medicine and starts the reorder.",
+  "useCases": [
+    "The reorder button beside a medicine in a patient portal's prescription list",
+    "The repeat request step in a pharmacy app's checkout flow",
+    "A status badge on a prescription that is due for a refill"
+  ],
+  "faqs": [
+    {
+      "q": "What does the refill prescription icon mean?",
+      "a": "It stands for ordering another supply of medicine a patient already takes, which is also searched as repeat prescription or reorder medicine."
+    },
+    {
+      "q": "Where should a refill prescription icon go in an interface?",
+      "a": "Place it on the control that starts a repeat order, such as the button beside a listed medicine in a patient portal or the repeat request step in a pharmacy app."
+    }
+  ]
+}

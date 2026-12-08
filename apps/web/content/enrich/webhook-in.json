@@ -1,0 +1,24 @@
+{
+  "slug": "webhook-in",
+  "sourceHash": "a75018eeab119306",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Incoming webhook icon for callbacks",
+  "description": "Use the Incoming webhook icon where a service receives events from another system, such as an endpoint setup screen or a delivery log.",
+  "overview": "An incoming webhook is how another service hands an event to your product: it calls a URL you expose, and your code reacts. For anyone building integrations, the icon marks the receiving side of that exchange, the endpoint and the events it accepts. It turns up in integration settings, endpoint configuration and delivery logs, and is often searched as a callback URL.",
+  "useCases": [
+    "The endpoint URL field in an integration's webhook settings",
+    "The delivery log row for an event received from another service",
+    "An empty state on the events screen before the first callback arrives"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Incoming webhook icon mean?",
+      "a": "It stands for an event arriving from someone else's system: a callback your product listens for at a URL you expose, rather than a request your product sends out."
+    },
+    {
+      "q": "When should I use the Incoming webhook icon instead of an outgoing one?",
+      "a": "Use it wherever your product receives an event from another service, such as the endpoint setup screen or the delivery log. An outgoing icon belongs where your product sends events elsewhere."
+    }
+  ]
+}

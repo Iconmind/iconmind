@@ -1,0 +1,24 @@
+{
+  "slug": "given-when-then",
+  "sourceHash": "a8645f26700e3c5c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Given, when, then icon for BDD test scenarios",
+  "description": "The Given, when, then icon marks the step structure of a behaviour driven test, used in scenario editors and test case lists.",
+  "overview": "Teams that write tests as stories describe each one in steps: a starting state, an action, an expected result. The Given, when, then icon labels that structure in scenario editors, spec documents and test case lists, so a reader can tell a behaviour description from a plain assertion. It also appears next to Gherkin files in a repository view.",
+  "useCases": [
+    "The step headings of a BDD scenario editor",
+    "A Gherkin feature file in the repository tree",
+    "The scenario list on a test suite summary page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Given, when, then pattern mean in a test?",
+      "a": "It is a way of writing a test as a story in three steps: the starting state, the action taken, and the result expected. Each step is written in plain language so the scenario can be read by anyone on the team."
+    },
+    {
+      "q": "Where does the Given, when, then icon belong in a test tool?",
+      "a": "Place it beside scenario editors, feature files and test case lists, where it marks the step structure of a behaviour description rather than a single assertion."
+    }
+  ]
+}

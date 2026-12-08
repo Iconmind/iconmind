@@ -1,0 +1,24 @@
+{
+  "slug": "logout",
+  "sourceHash": "608ae8f7b8958b14",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Log out icon for signing out of an account",
+  "description": "Ending a session is what the log out icon stands for, and it sits in account menus and header dropdowns.",
+  "overview": "Log out covers the moment a signed-in user ends their session and the app returns them to a signed-out state. In a product it marks the control that closes the account session, so it usually sits in an account menu, a profile dropdown or a settings screen. People also search for it as sign out or end session, and the icon should read the same way wherever that action lives.",
+  "useCases": [
+    "The account menu in the top right of a signed-in dashboard",
+    "A settings page section for session and account controls",
+    "The confirmation step shown after a user chooses to sign out"
+  ],
+  "faqs": [
+    {
+      "q": "What does the log out icon mean?",
+      "a": "It represents leaving an account and ending the current session, so the user is signed out and returns to a signed-out state."
+    },
+    {
+      "q": "Where should a log out icon appear in an interface?",
+      "a": "It belongs wherever the session can be ended: an account menu, a profile dropdown or a settings screen with session controls."
+    }
+  ]
+}

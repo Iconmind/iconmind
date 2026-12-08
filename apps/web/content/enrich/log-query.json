@@ -1,0 +1,24 @@
+{
+  "slug": "log-query",
+  "sourceHash": "e10fb43c7ae65c76",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Log query icon for searching application logs",
+  "description": "Log query icon: a search run across logs, used in observability tools to find and inspect log lines.",
+  "overview": "A log query is how an engineer asks a logging system for specific lines, narrowing a stream down to the events worth reading. In a product, the concept shows up wherever logs are searched: a query bar, a saved search, or a results panel. Some teams know the same action as a log search, and the icon fits that label too.",
+  "useCases": [
+    "The query bar at the top of a log explorer where an engineer types a filter",
+    "A saved searches list in an observability dashboard, next to each stored query",
+    "The empty results state of a log search panel, prompting a broader query"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Log query icon mean?",
+      "a": "It represents a search run across logs: a query that filters log data so you can find and inspect specific lines in an observability interface."
+    },
+    {
+      "q": "Where should a log query icon appear in an interface?",
+      "a": "Places where logs are searched: a query bar, a saved searches list, or the empty state of a results panel. It can also label a log search action."
+    }
+  ]
+}

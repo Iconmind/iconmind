@@ -1,0 +1,24 @@
+{
+  "slug": "copy-into",
+  "sourceHash": "7105167362114c61",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Copy into icon for bulk load and file ingest",
+  "description": "The Copy into icon marks the step that writes files from a stage into a table, used in load and ingest screens.",
+  "overview": "Copy into covers the load step in a data pipeline: files sit in a stage, and one command writes them into a table. In a product it appears wherever someone sets up or runs an ingest job, from a pipeline editor to a job history list. Teams often search for it as bulk load when they mean moving many files at once rather than a single row insert.",
+  "useCases": [
+    "The load step in a pipeline editor, between the stage and the target table",
+    "A run history row showing a completed file load into a warehouse table",
+    "The bulk load option in a data import wizard for staged files"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Copy into icon mean in a data pipeline?",
+      "a": "It marks the step that reads files from a stage and writes them into a table, so it stands for the load part of an ingest job rather than for querying or transforming data."
+    },
+    {
+      "q": "When should I use the Copy into icon instead of an upload icon?",
+      "a": "Use it where files already sit in a stage and the action writes them into a table, such as a bulk load job. An upload icon fits moving files from a local machine into the system."
+    }
+  ]
+}

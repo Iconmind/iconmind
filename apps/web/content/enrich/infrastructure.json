@@ -1,0 +1,24 @@
+{
+  "slug": "infrastructure",
+  "sourceHash": "0900c26dfeb0f7d7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Infrastructure icon for IaC and provisioning",
+  "description": "The infrastructure icon marks the platform layer beneath an application, used in architecture diagrams and environment lists.",
+  "overview": "Infrastructure covers everything underneath the app: the platform, the base and the foundation a product runs on. Teams building a product use it to label the layer that hosts services, so architecture diagrams and environment views read clearly. It also fits provisioning work, where the platform is defined as code rather than set up by hand.",
+  "useCases": [
+    "The platform layer of a system architecture diagram",
+    "An environment list showing which base each service runs on",
+    "The provisioning step of a deployment pipeline view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the infrastructure icon represent?",
+      "a": "It stands for everything underneath the app: the platform and the foundation a product runs on, including the base layer shown in architecture diagrams."
+    },
+    {
+      "q": "Where does the infrastructure icon belong in a diagram?",
+      "a": "Place it on the layer below the application, next to the platform or foundation it labels, so viewers can see what the services are hosted on."
+    }
+  ]
+}

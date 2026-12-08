@@ -1,0 +1,24 @@
+{
+  "slug": "signature",
+  "sourceHash": "f20e5ea8559d08ed",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Signature icon for signed documents",
+  "description": "A signature icon stands for a signed record and the proof that it came from a named person, used on approval and audit screens.",
+  "overview": "A signature marks a record as coming from a specific person, so a product that handles approvals, contracts or audit trails needs a way to show that a document has been signed. It appears wherever a user confirms authorship or reviews who approved something, from a document detail view to a compliance log. People also search for it as a digital signature when they want to show authenticity and non repudiation in a workflow.",
+  "useCases": [
+    "The signed status badge on a contract detail page",
+    "An audit log column showing which records carry a signature",
+    "The confirmation step after a user approves a document"
+  ],
+  "faqs": [
+    {
+      "q": "What does a signature icon mean in a security context?",
+      "a": "It stands for proof that a record really came from the person named, a mark that authenticates the signer and supports non repudiation in an audit trail."
+    },
+    {
+      "q": "Where should a signature icon appear in an interface?",
+      "a": "Next to signed documents, approval states and audit entries, so a user can tell at a glance which records carry a signature and who confirmed them."
+    }
+  ]
+}

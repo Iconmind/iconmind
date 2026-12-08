@@ -1,0 +1,24 @@
+{
+  "slug": "columnar-store",
+  "sourceHash": "2f563841892a6123",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Columnar store icon for analytics scan layouts",
+  "description": "A scan reads only the columns it needs in a columnar store. The icon labels table layouts and storage settings in analytics tools.",
+  "overview": "A columnar store keeps the values of one column together rather than storing whole rows, so a scan can read only the fields a query needs. For anyone building analytics or data tooling, the icon marks where that layout is chosen or shown, such as table definitions, storage settings and query plans. People also search for it as columnar storage or OLAP storage.",
+  "useCases": [
+    "The storage format selector on a table definition screen",
+    "Schema browser entries that mark a table as column organised",
+    "Query plan view showing which columns a scan reads"
+  ],
+  "faqs": [
+    {
+      "q": "What does a columnar store mean for a data team?",
+      "a": "It means values of one column are kept together, so a scan reads only the columns a query needs instead of every field in each row."
+    },
+    {
+      "q": "Where does the columnar store icon appear in a product?",
+      "a": "It marks table definitions, storage format settings and query plan views where the column layout or a vectorised scan is shown."
+    }
+  ]
+}

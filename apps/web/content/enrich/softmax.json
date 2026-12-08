@@ -1,0 +1,24 @@
+{
+  "slug": "softmax",
+  "sourceHash": "c16a36a05c5d044d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Softmax icon for probability output",
+  "description": "Softmax icon showing raw scores turned into probabilities where one output wins, used in model output and classification screens.",
+  "overview": "Softmax turns a model's raw scores into probabilities that sum to one, so a single output stands out as the likely answer. It appears in inference and classification views where teams read confidence, compare candidates or check how temperature shifts the distribution.",
+  "useCases": [
+    "The probability readout on a model inference results panel",
+    "A classification view ranking candidate labels by score",
+    "The temperature control that reshapes a probability distribution"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Softmax icon mean?",
+      "a": "It stands for turning raw scores into probabilities where one wins, the normalisation step behind model output and classification decisions."
+    },
+    {
+      "q": "Where does a Softmax icon belong in an interface?",
+      "a": "Anywhere scores are shown as probabilities: inference results, label rankings and the temperature setting that changes how peaked the distribution is."
+    }
+  ]
+}

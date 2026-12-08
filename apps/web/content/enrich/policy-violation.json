@@ -1,0 +1,24 @@
+{
+  "slug": "policy-violation",
+  "sourceHash": "7b40b5e9a9ecf4e6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Policy violation icon for rule breaches",
+  "description": "Moderation queues use the policy violation icon to flag output that crossed a rule, so reviewers can spot a breach at a glance.",
+  "overview": "A policy violation marks output that crossed a rule the product set, so it needs a person to look at it before it goes further. Teams building AI features use it on moderation queues, review panels and audit logs to separate flagged items from the rest. Searchers also reach it as content policy violation, the same idea under a longer name.",
+  "useCases": [
+    "The flagged items column in a moderation queue for model output",
+    "A review panel where a reviewer confirms or dismisses a rule breach",
+    "The audit log entry recording that a response was held back"
+  ],
+  "faqs": [
+    {
+      "q": "What does the policy violation icon mean?",
+      "a": "It stands for output that crossed a rule, drawn as a shield with a bar broken in two. Use it wherever a flagged response is shown and someone has to decide what happens next."
+    },
+    {
+      "q": "When should I show this icon instead of a generic warning?",
+      "a": "Show it when the problem is a specific rule the output broke, such as a content policy violation, rather than a general error. A plain warning says something went wrong; this icon says which kind of review is needed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "embedding-model",
+  "sourceHash": "363b5bf5191a3af8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Embedding model icon for text to vector search",
+  "description": "Embedding model icon: it represents the encoder that converts text into vectors, used in indexing and retrieval screens.",
+  "overview": "An embedding model is the encoder that turns text into vectors, so a product can compare meaning rather than exact words. Teams reach for this symbol when they document indexing pipelines, retrieval settings or the point where raw text becomes a searchable vector. Some people search for it as a sentence transformer or vectoriser.",
+  "useCases": [
+    "The indexing step of a retrieval pipeline, where documents are converted into vectors",
+    "A model settings panel for choosing the encoder behind semantic search",
+    "The empty state of a vector store before any text has been embedded"
+  ],
+  "faqs": [
+    {
+      "q": "What does the embedding model icon represent?",
+      "a": "It represents the encoder that turns text into vectors, the step that makes search and retrieval by meaning possible."
+    },
+    {
+      "q": "Where does an embedding model icon belong in a product?",
+      "a": "It fits anywhere the encoder is configured or shown: indexing pipelines, retrieval settings and vector store screens."
+    }
+  ]
+}

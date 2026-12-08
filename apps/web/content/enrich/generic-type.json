@@ -1,0 +1,24 @@
+{
+  "slug": "generic-type",
+  "sourceHash": "f8f80326c02fb03d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Generic icon for type parameters and templates",
+  "description": "The generic icon marks code that works for whatever type you put in the angle brackets, used beside template definitions.",
+  "overview": "Generics let one piece of code serve many types, with the type supplied at the call site rather than fixed in the definition. In a product, that concept turns up wherever developers declare type parameters, define templates or read a signature that leaves the type open. A generic icon gives those places a marker so the reader can tell at a glance that the type is filled in later.",
+  "useCases": [
+    "Beside a type parameter declaration in a code editor's symbol list",
+    "The template definition row in an API reference table",
+    "A filter chip on a search results page for generic types"
+  ],
+  "faqs": [
+    {
+      "q": "What does the generic icon mean in code?",
+      "a": "It marks code that works for whatever type you put in the angle brackets, such as a type parameter or a template, rather than code tied to one fixed type."
+    },
+    {
+      "q": "When should I use the generic icon instead of a type icon?",
+      "a": "Use it where the type is left open and supplied later, as in a type parameter declaration or template definition. A concrete type is better marked with an icon for that type."
+    }
+  ]
+}

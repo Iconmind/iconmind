@@ -1,0 +1,24 @@
+{
+  "slug": "private-search",
+  "sourceHash": "9cb680162e0f5976",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Private search icon for confidential queries",
+  "description": "A private search icon stands for a confidential query, used on search bars and privacy settings where results stay unseen.",
+  "overview": "Private search covers the case where a query is kept confidential, so a product needs a way to say that a search will not be stored or shared. It appears on search bars, privacy settings and account screens where people choose how their queries are handled. Teams building security or auth flows use it wherever a confidential query is offered or explained.",
+  "useCases": [
+    "The search bar of a product that does not keep query history",
+    "A privacy settings toggle that turns on confidential query mode",
+    "The empty state shown when no search history is stored"
+  ],
+  "faqs": [
+    {
+      "q": "What does a private search icon mean?",
+      "a": "It marks a search that nobody else can see, drawn as a magnifying glass with a padlock inside. Use it wherever a query is kept confidential rather than stored or shared."
+    },
+    {
+      "q": "Where should a private search icon appear in a product?",
+      "a": "Put it on search bars that do not keep history, on privacy settings that control confidential queries, and on account screens that explain how searches are handled."
+    }
+  ]
+}

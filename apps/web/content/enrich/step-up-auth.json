@@ -1,0 +1,24 @@
+{
+  "slug": "step-up-auth",
+  "sourceHash": "3fb602549f50afe8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Step-up auth icon for sensitive action checks",
+  "description": "Before a sensitive action, the step-up auth icon signals that a stronger factor is needed, as on a payment confirmation screen.",
+  "overview": "Step-up auth covers the extra check a product asks for when someone reaches a sensitive action, such as changing a password, moving money or opening admin settings. The person is already signed in, so the prompt asks for a stronger factor rather than a fresh login. It appears in confirmation dialogs, account security screens and flows that guard high-risk operations.",
+  "useCases": [
+    "The confirmation dialog shown before a payment is released",
+    "An account security screen where a stronger factor is enrolled",
+    "The admin settings gate that asks the user to re-authenticate"
+  ],
+  "faqs": [
+    {
+      "q": "What does the step-up auth icon mean?",
+      "a": "It marks a stronger check asked for before a sensitive action, such as a payment or an admin change. The user is already signed in, so the prompt requests an additional factor rather than a new login."
+    },
+    {
+      "q": "When should a product ask for step-up authentication?",
+      "a": "Use it at sensitive actions: releasing a payment, changing a password or opening admin settings. The prompt asks for a stronger factor at that point instead of interrupting the whole session."
+    }
+  ]
+}

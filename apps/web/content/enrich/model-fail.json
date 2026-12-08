@@ -1,0 +1,24 @@
+{
+  "slug": "model-fail",
+  "sourceHash": "aae9a6e27411287a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model fail icon for a failed model call",
+  "description": "The model fail icon stands for a model call that failed and returned an error, shown beside the request in a run log.",
+  "overview": "For anyone building on a model, a failed call is a normal outcome that still needs to be visible: the request went out, the model returned an error, and something has to show that. The model fail icon gives that state a fixed mark, so a run log, chat transcript or pipeline view can separate calls that worked from the ones that did not. People also search for it as an inference error marker when they need to flag a single failed request.",
+  "useCases": [
+    "The error row in a run log where a model call returned a failure",
+    "A chat transcript bubble that marks a reply the model never produced",
+    "The status column of a batch inference table showing failed requests"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model fail icon mean?",
+      "a": "It stands for a model call that failed and returned an error. The drawing is a model core with an X inside, so the mark reads as a request that did not complete."
+    },
+    {
+      "q": "Where should a model failure be shown in an interface?",
+      "a": "Next to the request it belongs to: the error row in a run log, the transcript entry for a reply that never arrived, or the status cell of a batch job. Keeping it beside the request makes the failed call easy to find."
+    }
+  ]
+}

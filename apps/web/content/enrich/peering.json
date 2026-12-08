@@ -1,0 +1,24 @@
+{
+  "slug": "peering",
+  "sourceHash": "9ff75d280d47ec19",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Peering icon for direct VPC links",
+  "description": "Peering icon stands for a direct link between two networks or VPCs, shown in cloud networking diagrams and connection settings.",
+  "overview": "Peering means two networks are joined directly, without a hop through the public internet. For anyone building cloud infrastructure, it is the building block behind a VPC link, a direct connect or a private link between environments. It shows up in network topology diagrams, connection tables and the settings where a team attaches one VPC to another.",
+  "useCases": [
+    "The connection row in a VPC peering settings page",
+    "A network topology diagram showing two VPCs joined directly",
+    "The status badge on a private link between two environments"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Peering icon mean?",
+      "a": "It stands for peering: two networks joined directly to each other, as in a VPC link. It is used wherever a product shows a direct connection between networks."
+    },
+    {
+      "q": "Where should I use the Peering icon in a cloud console?",
+      "a": "Put it on connection rows, topology diagrams and status badges that describe a direct link between two networks, such as a VPC peering or private link."
+    }
+  ]
+}

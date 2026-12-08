@@ -1,0 +1,24 @@
+{
+  "slug": "sla",
+  "sourceHash": "3e50310a1799dfea",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SLA icon for service level agreement terms",
+  "description": "Service level agreement terms appear behind an SLA icon on status and account screens that list uptime commitments.",
+  "overview": "An SLA is the written commitment a provider makes about service levels, covering uptime targets, response times and the penalty if those targets are missed. For a product team it is the document customers point to when something goes down, so it needs a clear place in the interface. The icon appears wherever those terms are stated or linked, from a status page to a contract summary in account settings.",
+  "useCases": [
+    "The contract summary panel in account settings that lists uptime targets",
+    "A status page section linking to the current service level agreement",
+    "The support policy page where response time commitments are stated"
+  ],
+  "faqs": [
+    {
+      "q": "What does an SLA icon represent?",
+      "a": "It represents a service level agreement, the signed promise a provider makes about uptime, response times and the penalty applied when those commitments are missed."
+    },
+    {
+      "q": "Where should an SLA icon appear in a product?",
+      "a": "Anywhere the agreement is stated or linked: a contract summary in account settings, a status page section, or a support policy page listing response time commitments."
+    }
+  ]
+}

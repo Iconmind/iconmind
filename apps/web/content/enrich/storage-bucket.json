@@ -1,0 +1,24 @@
+{
+  "slug": "storage-bucket",
+  "sourceHash": "c8d38a23a238a293",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Storage bucket icon for object and blob files",
+  "description": "A storage bucket icon marks object storage: the place files and blobs are put and left, used on upload and asset screens.",
+  "overview": "A storage bucket is the container a product uses to hold objects: files, blobs and other uploads that are written once and read back later. Teams reach for this symbol when they build the screens that create a bucket, list its contents or point an upload at a destination, and it is also searched as s3, gcs or blob storage.",
+  "useCases": [
+    "The destination picker in an upload flow, where a user chooses which bucket receives the file",
+    "A bucket list row in a cloud console, next to the object count and region",
+    "The empty state of an asset browser before any objects have been added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a storage bucket icon represent?",
+      "a": "It represents object storage: a container where files and blobs are put and kept as objects, rather than a folder tree. It is the symbol for the place an upload lands and the place assets are read back from."
+    },
+    {
+      "q": "When should I use the storage bucket icon instead of a folder?",
+      "a": "Use the bucket when the interface is about object storage, such as creating a bucket, choosing an upload destination or listing blobs. A folder suggests a nested file tree, while the bucket points to a flat store of objects."
+    }
+  ]
+}

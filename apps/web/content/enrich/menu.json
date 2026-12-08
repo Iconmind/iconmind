@@ -1,0 +1,24 @@
+{
+  "slug": "menu",
+  "sourceHash": "0ad8e75ad4dbc8f8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Menu icon for navigation drawers and sidebars",
+  "description": "Menu icon: the hamburger that opens navigation, drawers and sidebars. It sits in app headers and toolbars on narrow screens.",
+  "overview": "A menu icon marks the control that opens navigation, a drawer or a sidebar when the full navigation bar is not on screen. Product teams use it in headers and toolbars so people can reach the rest of the app from a compact control. It is often searched as hamburger, and it also covers the more and overflow entries that hold everything else.",
+  "useCases": [
+    "The header button that opens the main navigation drawer on a mobile layout",
+    "A sidebar toggle in the top bar of a dashboard on a tablet screen",
+    "The overflow control in a toolbar that holds secondary actions"
+  ],
+  "faqs": [
+    {
+      "q": "What does the menu icon mean?",
+      "a": "It marks the control that opens navigation, a drawer or a sidebar. The three lines are read as a list of destinations, so people expect a panel of links to appear when they tap it."
+    },
+    {
+      "q": "When should I use a menu icon instead of a visible nav bar?",
+      "a": "Use it when the screen is too narrow for the full navigation bar, such as a mobile header or a tablet dashboard. On wide screens the same links can sit in a visible bar."
+    }
+  ]
+}

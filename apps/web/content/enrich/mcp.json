@@ -1,0 +1,24 @@
+{
+  "slug": "mcp",
+  "sourceHash": "6e4418a46432d6b3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP icon for tool and data connections",
+  "description": "The MCP icon marks the Model Context Protocol, the standard behind a model's links to tools and data sources.",
+  "overview": "MCP, the Model Context Protocol, is the standard a model uses to talk to tools and data sources. For a product team, it is the label that tells people a connection follows that standard rather than a one-off integration. It shows up wherever servers, tools and data sources are listed or configured.",
+  "useCases": [
+    "The server list in a model settings screen, marking which connections use MCP",
+    "A connection status badge on a tools and data sources panel",
+    "The setup step where a developer registers a new MCP server"
+  ],
+  "faqs": [
+    {
+      "q": "What does MCP stand for?",
+      "a": "MCP stands for the Model Context Protocol, the standard a model uses to talk to tools and data sources. The icon represents that protocol."
+    },
+    {
+      "q": "When should I use the MCP icon instead of a generic link icon?",
+      "a": "Use it where the connection follows the Model Context Protocol, such as a server list or a tools and data sources panel, so people can tell it apart from other integrations."
+    }
+  ]
+}

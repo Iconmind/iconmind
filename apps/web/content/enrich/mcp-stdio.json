@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-stdio",
+  "sourceHash": "407daa522a7e72b6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP stdio icon for local server processes",
+  "description": "MCP stdio icon marks a local server connected to the client over a pipe, the transport for a process spawned on the same machine.",
+  "overview": "MCP stdio covers the case where a client starts a server as a child process and talks to it over standard input and output. For anyone building a client or a server, it signals that the connection stays on the same machine and that the process lifecycle is tied to the client. It shows up in transport pickers, server configuration screens and connection status readouts.",
+  "useCases": [
+    "The transport selector in an MCP server configuration form",
+    "A connection status badge showing a spawned local process is running",
+    "The server settings panel where a command and arguments are entered"
+  ],
+  "faqs": [
+    {
+      "q": "What does stdio mean for an MCP server?",
+      "a": "It means the server runs as a local process and exchanges messages with the client over standard input and output, rather than over a network connection."
+    },
+    {
+      "q": "When should I pick stdio over another transport?",
+      "a": "Pick it when the server runs on the same machine as the client and the client can spawn it as a subprocess, so messages travel through a pipe."
+    }
+  ]
+}

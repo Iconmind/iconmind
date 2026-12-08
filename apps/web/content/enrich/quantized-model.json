@@ -1,0 +1,24 @@
+{
+  "slug": "quantized-model",
+  "sourceHash": "6847e32eec352e9b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Quantized model icon for smaller models",
+  "description": "A model quantized to fewer bits runs smaller and faster, and the Quantized model icon labels that state in a build list.",
+  "overview": "Quantization stores a model's weights in fewer bits, which makes the model smaller and faster to run. For anyone shipping a model, the icon marks the point where precision was traded for size and speed. It appears in model registries, build and release notes, and deployment settings where a version's precision is recorded.",
+  "useCases": [
+    "The precision column of a model registry listing int8 and full-precision builds",
+    "A deployment settings panel where a smaller, faster variant is selected",
+    "The release notes entry that records a model re-exported at lower bit width"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Quantized model icon represent?",
+      "a": "A model frame with a staircase inside, standing for a model quantized to fewer bits so it runs smaller and faster. It is used to mark weights stored at reduced precision."
+    },
+    {
+      "q": "Where should the Quantized model icon appear in a product?",
+      "a": "Anywhere a model's precision is shown or chosen: a registry row, a deployment settings panel, or a build note that records the bit width of an exported model."
+    }
+  ]
+}

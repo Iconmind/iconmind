@@ -1,0 +1,24 @@
+{
+  "slug": "delta",
+  "sourceHash": "1509d61a0a1f18a2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delta icon for change since last value",
+  "description": "A delta icon marks how much a value moved since the last reading, used beside totals and trend figures.",
+  "overview": "A delta tells a reader how far a value has moved from an earlier point, so the number on screen carries a direction and a size rather than standing alone. In a product it appears wherever a current figure sits beside a previous one: summary tiles, table rows, and report headers. Teams often search for it as a diff value marker when they need the same idea in a comparison view.",
+  "useCases": [
+    "The change column of a weekly metrics table",
+    "A summary tile showing movement since last period",
+    "The comparison row in a report that pairs two readings"
+  ],
+  "faqs": [
+    {
+      "q": "What does a delta icon mean next to a number?",
+      "a": "It signals that the number is a difference, showing how much a value moved since an earlier reading rather than the value itself."
+    },
+    {
+      "q": "When should a delta icon replace a plain label?",
+      "a": "Use it where space is tight and the comparison is obvious from context, such as a metric tile or a table column headed by the icon."
+    }
+  ]
+}

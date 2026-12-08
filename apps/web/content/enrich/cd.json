@@ -1,0 +1,24 @@
+{
+  "slug": "cd",
+  "sourceHash": "814f6aaefd2f7b5a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Continuous delivery icon for release pipelines",
+  "description": "Continuous delivery icon: the point where a passing build is sent on toward release. It labels pipeline stages and deployment status.",
+  "overview": "Continuous delivery means every build that passes its checks is ready to go out, so teams can release on a regular rhythm instead of saving up changes. In a product this shows up in pipeline views, release dashboards and the controls that promote a build from staging to production. People also search for this concept as a release train, and the icon marks that flow from build to ship.",
+  "useCases": [
+    "The delivery stage column in a CI/CD pipeline view",
+    "A release dashboard row showing a build ready to promote",
+    "The promote to production button on a deployment screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the continuous delivery icon mean?",
+      "a": "It stands for every successful build on its way out to a release. Use it wherever a pipeline view or deployment control shows a build moving toward production."
+    },
+    {
+      "q": "Is continuous delivery the same as continuous deployment?",
+      "a": "They are related but distinct: continuous delivery keeps every build ready to release, while continuous deployment sends each passing build out automatically. The icon covers the delivery step toward a release."
+    }
+  ]
+}

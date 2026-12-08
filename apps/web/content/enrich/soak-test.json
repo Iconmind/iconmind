@@ -1,0 +1,24 @@
+{
+  "slug": "soak-test",
+  "sourceHash": "2e3cce87f880cc5c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Soak test icon for steady load over hours",
+  "description": "A soak test icon stands for endurance runs that hold a load for hours, used on test suites and monitoring screens.",
+  "overview": "A soak test keeps a steady load running for hours so that slow problems, such as a memory leak or a gradual slowdown, have time to appear. Teams that build and run software use it to check that a service stays stable well past the short bursts a normal test covers. In a product it appears on test plans, run history and monitoring views where a long endurance run is scheduled or reviewed.",
+  "useCases": [
+    "The endurance run entry in a test plan, marked as a soak test before it is scheduled",
+    "A run history row showing a long-running load that held steady overnight",
+    "The memory leak hunt step in a release checklist, waiting on a soak test result"
+  ],
+  "faqs": [
+    {
+      "q": "What does a soak test check that a normal test does not?",
+      "a": "It keeps a steady load up for hours rather than a short burst, so slow problems such as a memory leak or a gradual slowdown have time to show."
+    },
+    {
+      "q": "Where does a soak test icon belong in a testing tool?",
+      "a": "On test plans, run history and monitoring views, wherever a long-running load is scheduled, labelled or reviewed."
+    }
+  ]
+}

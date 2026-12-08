@@ -1,0 +1,24 @@
+{
+  "slug": "consent-screen",
+  "sourceHash": "86bc5119395d88e1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Consent screen icon for app authorization",
+  "description": "The consent screen icon marks the page where a user allows an app access. It appears in OAuth flows and account settings.",
+  "overview": "A consent screen is the page where a product asks someone to approve an app's request for access before it continues. For teams building sign-in, it marks the point where the user decides and the flow either moves on or stops. It shows up in OAuth flows, connected app settings and account security pages.",
+  "useCases": [
+    "The authorize app step of an OAuth sign-in flow, shown before the user returns to the product",
+    "Connected apps settings, next to each app that has asked for access",
+    "The allow access screen a user reaches after choosing to sign in with a third-party account"
+  ],
+  "faqs": [
+    {
+      "q": "What does a consent screen icon mean?",
+      "a": "It stands for the page that asks a user to allow an app access. The drawing shows a window with a title and one button, matching the single decision the page asks for."
+    },
+    {
+      "q": "Where does a consent screen appear in a login flow?",
+      "a": "In an OAuth flow it comes after the user starts signing in and before access is granted, so the user can review the request and approve it."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "perturb",
+  "sourceHash": "42784036f0af9ada",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Perturb icon for jitter and noise testing",
+  "description": "Perturb icon: it marks a control that adds jitter or noise to a row so you can check how a process responds to variation.",
+  "overview": "Perturbing means changing a value on purpose, by a small jitter or a dose of noise, so you can see whether a pipeline or model still behaves. Teams use it when they want to know how much a result depends on exact inputs rather than on the general shape of the data. In a product it shows up next to controls that vary a value, and in reports that compare a clean run with a perturbed one.",
+  "useCases": [
+    "The noise level slider on a data quality test panel",
+    "A run comparison view that puts the clean result beside the perturbed one",
+    "The jitter toggle on a pipeline step that checks robustness"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Perturb icon mean?",
+      "a": "It stands for adding jitter or noise to a value on purpose so you can test robustness, which is why it is also searched as perturbation or jitter data."
+    },
+    {
+      "q": "Where should a perturb control sit in an interface?",
+      "a": "Put it next to the setting it changes, such as a noise level or a jitter toggle, and show the perturbed result beside the clean run so the difference is visible."
+    }
+  ]
+}

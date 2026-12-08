@@ -1,0 +1,24 @@
+{
+  "slug": "clipboard-edit",
+  "sourceHash": "b0907decb54172eb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Clipboard edit icon for changing saved notes",
+  "description": "Use the clipboard edit icon for the action that changes a saved note or list entry. It marks the pencil step in a row menu.",
+  "overview": "Clipboard edit covers the moment someone changes text that is already recorded, rather than adding something new. In a product it usually marks a row action or toolbar control next to a saved note, checklist entry or pasted block, so people can tell revising apart from copying or deleting. Searches for edit clipboard and write on board point to the same action.",
+  "useCases": [
+    "The row menu on a saved checklist entry, next to copy and delete",
+    "A toolbar button above a pasted note that opens it for changes",
+    "The confirmation step after a user picks a list item to revise"
+  ],
+  "faqs": [
+    {
+      "q": "What does the clipboard edit icon mean?",
+      "a": "It stands for changing what is already written on a clipboard or list: a pencil over the board signals that the recorded text can be modified rather than replaced."
+    },
+    {
+      "q": "When should I use it instead of a plain pencil icon?",
+      "a": "Use it when the thing being changed is a saved note or list entry, so the pencil reads as revising recorded text. A plain pencil suits editing a field or a document body."
+    }
+  ]
+}

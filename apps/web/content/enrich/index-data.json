@@ -1,0 +1,24 @@
+{
+  "slug": "index-data",
+  "sourceHash": "25491768906c9217",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Index icon for database lookup and fast find",
+  "description": "The index icon marks a structure that finds rows without scanning the whole table, shown in schema views and query tools.",
+  "overview": "An index is the structure a database keeps beside a table so a lookup can go straight to the matching rows instead of reading every one. For anyone building a product on a database, it is the main lever on read speed, and it carries a cost on every write. It shows up in schema browsers, query planners and storage settings, where people add, inspect or drop an index on a column.",
+  "useCases": [
+    "The index list on a table's schema page in a database admin tool",
+    "A query plan panel marking the step that uses a btree lookup",
+    "The storage settings screen where a column index is added or dropped"
+  ],
+  "faqs": [
+    {
+      "q": "What does an index icon mean in a database tool?",
+      "a": "It marks an index, a structure kept beside a table so a lookup finds matching rows without scanning the whole table. Tools use it to label index lists, query plan steps and storage settings."
+    },
+    {
+      "q": "When should a lookup use an index rather than a full scan?",
+      "a": "When a query filters or sorts on a keyed column, an index lets the engine go straight to the matching rows. A full scan reads every row, which is slower as the table grows."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "assignment-due",
+  "sourceHash": "b310bdd4917fbf5e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Due in icon for a task deadline",
+  "description": "Due in icon marks a task whose hour is running, used on assignment lists and homework screens to show a deadline is close.",
+  "overview": "For anyone building a learning product, due in is the state a learner checks before deciding what to do next: the task has an hour running and a hand-in date that is close. It shows up on assignment lists, homework screens and class dashboards, next to the item that needs attention. Searches for due soon and hand it in point to the same idea.",
+  "useCases": [
+    "The deadline column of a student assignment list, beside work due today",
+    "A homework reminder banner on a class dashboard",
+    "The status label on a task card in a school planner"
+  ],
+  "faqs": [
+    {
+      "q": "What does the due in icon mean?",
+      "a": "It stands for a task with the hour running, so it signals that an assignment or piece of work has a deadline coming up soon and needs to be handed in."
+    },
+    {
+      "q": "Where should a due in icon appear in a school app?",
+      "a": "Put it next to any item with a closing date: assignment rows, homework cards and class dashboards, so learners can see at a glance which work is due soon."
+    }
+  ]
+}

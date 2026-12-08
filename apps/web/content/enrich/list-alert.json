@@ -1,0 +1,24 @@
+{
+  "slug": "list-alert",
+  "sourceHash": "60d0d65e7844eb82",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "List alert icon for items that need attention",
+  "description": "The list alert icon shows a list with an item that needs attention. It sits next to flagged rows in a queue, table or checklist.",
+  "overview": "A list alert tells someone that a list holds an item needing attention, without pulling them away from the list itself. In a product it usually sits beside the affected row or at the top of the list, so the warning stays tied to the entries it concerns. Developers and designers reach for it when a queue, table or checklist has one flagged item among many.",
+  "useCases": [
+    "The warning marker on a row in an approval queue",
+    "A banner above a task list that has one overdue item",
+    "The badge on a checklist step that needs a fix before submit"
+  ],
+  "faqs": [
+    {
+      "q": "What does the list alert icon mean?",
+      "a": "It shows a clipboard with an alert on it: a list with an item that needs attention. Use it to point at the flagged entry or the list that contains it."
+    },
+    {
+      "q": "When should I use a list alert instead of a plain warning icon?",
+      "a": "Use the list alert when the warning concerns one item inside a list, such as a flagged row in a queue or checklist. A plain warning icon suits a general alert with no list behind it."
+    }
+  ]
+}

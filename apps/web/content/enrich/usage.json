@@ -1,0 +1,24 @@
+{
+  "slug": "usage",
+  "sourceHash": "d0108288f090ba25",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Usage icon for consumption and resource meters",
+  "description": "Usage icon: a meter for how much of a resource is being used, shown next to consumption figures on analytics screens.",
+  "overview": "Usage means how much of a resource has been consumed, so anyone building a product needs a way to show that figure next to a meter or a limit. It turns up in analytics panels, account settings and anywhere a quota or load is tracked. People also search for it as utilisation, which is the same idea: the share of something already spent.",
+  "useCases": [
+    "The consumption meter on an account settings page showing quota used",
+    "A load figure beside a bar meter in an analytics dashboard",
+    "The utilisation row in a resource report that compares used against available"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Usage icon represent?",
+      "a": "It represents how much of a resource is being used, drawn as a meter on consumption. It suits any place where a used figure sits next to a limit or a total."
+    },
+    {
+      "q": "Where should a usage meter appear in an interface?",
+      "a": "Put it where a used figure is read: an analytics panel, an account quota page or a resource report. The meter helps people see the share of a resource already consumed."
+    }
+  ]
+}

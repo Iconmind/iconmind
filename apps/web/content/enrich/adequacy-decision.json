@@ -1,0 +1,24 @@
+{
+  "slug": "adequacy-decision",
+  "sourceHash": "c9333a0c45abce7c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Adequacy decision icon for data transfers",
+  "description": "Adequacy decision icon stands for a country ruled safe for data transfers, used where teams record where data may go.",
+  "overview": "An adequacy decision is the formal finding that a country offers data protection good enough for personal data to be sent there without extra safeguards. Teams building privacy tooling use it to mark which destinations are cleared for transfer, so reviewers can see at a glance that a route needs no further paperwork. It appears wherever transfer routes are recorded, from vendor records to the notes attached to a data flow.",
+  "useCases": [
+    "The destination column of a record of processing activities, marking countries cleared for transfer",
+    "A transfer review step where a reviewer confirms the destination needs no standard contractual clauses",
+    "The country detail panel in a data privacy framework register of approved destinations"
+  ],
+  "faqs": [
+    {
+      "q": "What does an adequacy decision mean for a data transfer?",
+      "a": "It means the destination country has been ruled safe enough for personal data, so a transfer there does not need extra safeguards such as standard contractual clauses."
+    },
+    {
+      "q": "Where should the adequacy decision icon appear in a privacy tool?",
+      "a": "Next to any country or vendor record where the transfer route depends on an adequacy finding, so reviewers can tell that destination apart from ones needing more checks."
+    }
+  ]
+}

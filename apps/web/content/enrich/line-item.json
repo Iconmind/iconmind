@@ -1,0 +1,24 @@
+{
+  "slug": "line-item",
+  "sourceHash": "04a5f92d2d928bc4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Line item icon for invoice and billing rows",
+  "description": "A line item icon marks a single charged entry on a receipt or invoice, as shown in billing tables and cost breakdowns.",
+  "overview": "A line item is one charged entry on an invoice or receipt, the row that pairs a description with its own price. For anyone building billing or cost software, it is the unit that totals are summed from, so it appears wherever charges are listed, edited or reviewed. People also reach it through the phrase invoice line, meaning the same row on a bill.",
+  "useCases": [
+    "The charges table on an invoice detail page, one row per line item",
+    "The cost breakdown panel of a cloud spending dashboard",
+    "The add a charge form where a new billing entry is entered"
+  ],
+  "faqs": [
+    {
+      "q": "What does a line item mean on an invoice?",
+      "a": "It is a single charged entry on a receipt or invoice: one described thing with its own price. The icon shows a receipt with one such line ending in a price."
+    },
+    {
+      "q": "Where does a line item icon belong in a billing interface?",
+      "a": "Next to the rows of a charges table, a cost breakdown panel, or a form where a new charge is added, anywhere a single billed entry is listed or edited."
+    }
+  ]
+}

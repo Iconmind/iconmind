@@ -1,0 +1,24 @@
+{
+  "slug": "folder-alert",
+  "sourceHash": "2d437847d30f2a0b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder alert icon for a warning state",
+  "description": "A folder alert icon marks a directory that holds a conflict or sync error, shown in file lists and sync status panels.",
+  "overview": "Folder alert marks a directory that holds something needing attention, such as a conflict or a sync error, before a user moves on. In a product it appears wherever folders are listed or monitored: file browsers, sync status panels and review queues. Use it when the folder itself is fine but its contents need a decision.",
+  "useCases": [
+    "The sync status panel of a desktop client, next to a folder that failed to upload",
+    "A file browser row where a folder holds a conflict that needs review",
+    "The review queue of a document tool, flagging folders with unresolved changes"
+  ],
+  "faqs": [
+    {
+      "q": "What does a folder alert icon mean?",
+      "a": "It marks a folder that needs looking at before you go on, because something inside it, such as a conflict or a sync error, is unresolved."
+    },
+    {
+      "q": "When should I show a folder alert instead of a file warning?",
+      "a": "Use it when the problem sits at the folder level, such as a sync error or a conflict affecting its contents, so users know to open the folder rather than a single file."
+    }
+  ]
+}

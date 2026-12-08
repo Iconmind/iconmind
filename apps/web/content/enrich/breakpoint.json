@@ -1,0 +1,24 @@
+{
+  "slug": "breakpoint",
+  "sourceHash": "3703caecd3a621b4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Breakpoint icon for pausing a debug session",
+  "description": "The breakpoint icon stands for a pause in execution, shown in the editor gutter and the debug toolbar while a session runs.",
+  "overview": "A breakpoint is a marker you set on a line of code so the debugger stops there and hands you the program state to inspect. In a product it appears in the editor gutter, in the breakpoint list and on the debug toolbar, where the same marker tells you a stop is armed and waiting.",
+  "useCases": [
+    "The gutter of a code editor, marking a line where execution will pause",
+    "The breakpoint list panel of a debugger, showing every armed stop",
+    "The debug toolbar control that halts a running program so you can inspect it"
+  ],
+  "faqs": [
+    {
+      "q": "What does a breakpoint icon mean in a debugger?",
+      "a": "It marks a place where the program stops so you can pause execution and inspect variables and state at that line before continuing."
+    },
+    {
+      "q": "Why is a breakpoint also called stop here or step?",
+      "a": "People search for it as debugger, stop here, step, inspect or red dot, because the marker tells the debugger to halt at that line during a session."
+    }
+  ]
+}

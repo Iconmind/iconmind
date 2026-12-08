@@ -1,0 +1,24 @@
+{
+  "slug": "handoff",
+  "sourceHash": "c0e60092e3dee972",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Handoff icon for work transfer",
+  "description": "Handoff icon marks work passed from one owner to the next. It sits on transfer buttons and assignment steps in a shared queue.",
+  "overview": "A handoff is the point where responsibility for a piece of work moves from one person, team or agent to another. In a product, it marks the action that reassigns a task and the state that shows the new owner has taken it on. Teams also use it to flag an escalation, the moment a case is passed up to someone with more authority.",
+  "useCases": [
+    "The reassign button on a shared support ticket queue",
+    "An escalation step in an incident timeline where a case moves to an on-call lead",
+    "The status label on a task card showing it has been passed to another team"
+  ],
+  "faqs": [
+    {
+      "q": "What does a handoff icon mean in an interface?",
+      "a": "It signals that work is being transferred from one party to another, such as reassigning a task, passing a case to a colleague or escalating an issue to someone else."
+    },
+    {
+      "q": "When should I use a handoff icon instead of a plain arrow?",
+      "a": "Use it where the meaning is a change of owner rather than movement or navigation. An arrow suggests direction, while the handoff icon makes clear that responsibility for the work has passed to another party."
+    }
+  ]
+}

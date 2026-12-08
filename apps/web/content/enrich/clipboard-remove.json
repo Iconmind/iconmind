@@ -1,0 +1,24 @@
+{
+  "slug": "clipboard-remove",
+  "sourceHash": "14f31e78a1df55a4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Clipboard remove icon for clearing the board",
+  "description": "The clipboard remove icon marks the action that takes an item off a saved list, shown on list rows and toolbar buttons.",
+  "overview": "Clipboard remove covers the moment a saved item leaves the list: a row is deleted, a note is dropped, or the whole board is cleared. Product teams reach for it on list rows, in confirmation dialogs and on toolbar buttons. Searchers also type clipboard-minus or delete item when they want this symbol.",
+  "useCases": [
+    "The delete button on a saved clipboard item row",
+    "A confirmation dialog before clearing the whole board",
+    "The clear all action in a notes or snippets toolbar"
+  ],
+  "faqs": [
+    {
+      "q": "What does the clipboard remove icon mean?",
+      "a": "It shows a clipboard with a minus on it, standing for taking an item off the board. Use it for delete, drop and clear actions on saved lists."
+    },
+    {
+      "q": "When should I use clipboard remove instead of a plain delete icon?",
+      "a": "Use it when the action removes something from a clipboard or saved list, so the context stays visible. A plain delete icon suits general removal elsewhere."
+    }
+  ]
+}

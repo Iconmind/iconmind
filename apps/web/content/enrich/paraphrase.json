@@ -1,0 +1,24 @@
+{
+  "slug": "paraphrase",
+  "sourceHash": "de30376315e76fc8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Paraphrase icon for rewording a passage",
+  "description": "Reword a passage with the paraphrase icon, which marks the action that returns your text in different words.",
+  "overview": "Paraphrase means taking a passage and expressing the same meaning in different words, which is a common step when drafting, editing or adapting text. In a product it appears wherever a model rewrites what a user has written, usually as a button beside a selection or a field. People also search for it as rewrite text, so the symbol needs to read as an exchange between two versions of the same passage.",
+  "useCases": [
+    "The rewrite button in a writing assistant toolbar, applied to the selected paragraph",
+    "A suggestion panel in a document editor that offers a reworded version of a sentence",
+    "The reword action in a chat interface after a model returns a draft reply"
+  ],
+  "faqs": [
+    {
+      "q": "What does the paraphrase icon mean?",
+      "a": "It stands for rewriting a passage in different words while keeping its meaning, and it marks the action that produces a reworded version of text."
+    },
+    {
+      "q": "Where does a paraphrase control usually sit in an interface?",
+      "a": "It usually sits next to a text selection or inside a writing toolbar, so a user can reword a passage without leaving the editor."
+    }
+  ]
+}

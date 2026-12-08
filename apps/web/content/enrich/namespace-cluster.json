@@ -1,0 +1,24 @@
+{
+  "slug": "namespace-cluster",
+  "sourceHash": "724ee4c291f4d48a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cluster namespace icon for fleet-wide naming",
+  "description": "The cluster namespace icon marks one name spanning many machines in a fleet. It shows up in fleet dashboards and grouped node lists.",
+  "overview": "A cluster namespace gives one name to a group of machines spread across a fleet, so a product can address them together instead of one by one. It shows up in fleet dashboards, in node lists grouped by namespace, and in screens that set scope before an action runs. People also search for this as fleet scope.",
+  "useCases": [
+    "The namespace column in a fleet dashboard listing every node in the cluster",
+    "A scope picker that sets which machines an action applies to before it runs",
+    "The header of a node group page showing one name across many machines"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cluster namespace mean?",
+      "a": "It is one name that spans many machines in a fleet. Instead of addressing each node separately, a product uses the namespace to refer to the whole group under a single name."
+    },
+    {
+      "q": "Where does the cluster namespace icon belong in an interface?",
+      "a": "Put it next to anything that names a group of machines: the namespace column of a fleet dashboard, a scope picker, or the header of a node group page."
+    }
+  ]
+}

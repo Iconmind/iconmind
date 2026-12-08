@@ -1,0 +1,24 @@
+{
+  "slug": "agent-cost-cap",
+  "sourceHash": "8a9854cf4905e32c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cost cap icon for a maximum spend per run",
+  "description": "A cost cap icon marks the maximum a single agent run may spend, shown on run settings and spend limit controls.",
+  "overview": "A cost cap sets the most a single agent run is allowed to spend, so a product can stop work or warn before the budget is passed. It appears on run configuration screens, in spend limit fields and in alerts that fire when a run nears its ceiling. Teams also search for it as a max cost per run setting when they wire up guardrails.",
+  "useCases": [
+    "The spend limit field on an agent run configuration screen",
+    "A warning banner shown when a run approaches its budget ceiling",
+    "The max cost per run column in a runs history table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cost cap icon mean?",
+      "a": "It stands for the most a single agent run may cost. The ring and coin under a lid show a hard limit placed on spending for one run."
+    },
+    {
+      "q": "Where should a spend cap icon appear in an interface?",
+      "a": "Put it beside the field where a user sets the maximum cost of a run, on the run settings screen, and in any alert that reports a run nearing that limit."
+    }
+  ]
+}

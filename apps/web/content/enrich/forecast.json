@@ -1,0 +1,24 @@
+{
+  "slug": "forecast",
+  "sourceHash": "96a19ccf8095d8cd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Forecast icon for trend projections",
+  "description": "A forecast icon marks a projected trend line on a chart or planning view, showing where a metric is expected to go next.",
+  "overview": "A forecast is a projection of a metric's future path, drawn from the trend in the data already collected. For a product team it signals that a value is an estimate rather than a measurement, so it belongs wherever charts extend past the latest point or planning screens show expected numbers. Readers also search for it as a predict or extrapolate symbol.",
+  "useCases": [
+    "The projected segment of a revenue chart, drawn beyond the last recorded month",
+    "A capacity planning screen showing expected usage for the coming quarter",
+    "The legend entry that distinguishes estimated values from measured ones"
+  ],
+  "faqs": [
+    {
+      "q": "What does the forecast icon mean in a chart legend?",
+      "a": "It labels the part of a chart that shows predicted values rather than recorded ones, so readers can tell a projection from actual data at a glance."
+    },
+    {
+      "q": "When should I use a forecast icon instead of a trend icon?",
+      "a": "Use it when the line continues past the latest data point into estimated values. A trend icon describes the direction of recorded data; a forecast icon marks where that direction is expected to lead."
+    }
+  ]
+}

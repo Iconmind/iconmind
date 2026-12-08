@@ -1,0 +1,24 @@
+{
+  "slug": "protected-page",
+  "sourceHash": "766544463273cf76",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Protected page icon for guarded routes",
+  "description": "A Protected page icon stands for a page behind a shield that needs permission. It appears in route guards and access warnings.",
+  "overview": "A protected page is a screen that only opens after the viewer passes a permission check, so the concept belongs wherever access is gated. In a product it marks guarded routes, permission prompts and the state shown when someone reaches a page without the right access. Designers also search for it as a guarded route when labelling navigation that stays locked until sign-in or approval.",
+  "useCases": [
+    "The access-denied state shown when a signed-in user opens a page outside their role",
+    "A route guard warning in the admin navigation before a restricted settings screen",
+    "The permission prompt on a shared document that asks the owner to grant viewing rights"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Protected page icon mean?",
+      "a": "It represents a page that sits behind protection and needs permission before it can be viewed, so it is used wherever a screen is gated by access rules."
+    },
+    {
+      "q": "Where should a protected page icon appear in an interface?",
+      "a": "Put it on guarded routes in navigation, on access-denied messages and on permission prompts that explain why a page is locked."
+    }
+  ]
+}

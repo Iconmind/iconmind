@@ -1,0 +1,24 @@
+{
+  "slug": "leash-short",
+  "sourceHash": "596747f8ff9cc1fa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Short leash icon for restricted agent autonomy",
+  "description": "The short leash icon stands for an agent held to tight limits on what it may do unsupervised, shown where autonomy settings are set.",
+  "overview": "A short leash means an agent is allowed to act only within narrow bounds before a person steps in. Teams building agent products use it to mark the setting that keeps an agent close to its post, with tight guardrails on unsupervised work. It appears wherever autonomy levels are chosen or reviewed.",
+  "useCases": [
+    "The autonomy level selector in an agent configuration panel",
+    "A status badge on an agent profile showing restricted autonomy",
+    "The review step before an agent is allowed to run unsupervised"
+  ],
+  "faqs": [
+    {
+      "q": "What does a short leash mean for an agent?",
+      "a": "It means the agent is tethered close to its post: tight limits on what it may do unsupervised, so more of its actions wait for a person to check them."
+    },
+    {
+      "q": "Where should the short leash icon appear in an agent product?",
+      "a": "Use it where autonomy is set or shown, such as an agent configuration panel, a profile status badge, or a review step before unsupervised runs begin."
+    }
+  ]
+}

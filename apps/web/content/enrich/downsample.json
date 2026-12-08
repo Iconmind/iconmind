@@ -1,0 +1,24 @@
+{
+  "slug": "downsample",
+  "sourceHash": "eb3d5e95961dcf6d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Downsample icon for lower resolution charts",
+  "description": "Downsample icon: fewer points, same shape. It labels chart settings that lower resolution before a series is drawn.",
+  "overview": "Downsampling keeps a long series readable by keeping fewer points while preserving the shape of the run. In a product it appears wherever a chart or query has to trade detail for speed, such as a resolution setting or a step in a metrics pipeline. Developers also search for it as lower resolution when they want to thin points before plotting.",
+  "useCases": [
+    "The resolution control in a metrics dashboard that thins a long time series before it is drawn",
+    "A query builder step where a raw series is reduced to fewer points for a chart",
+    "The state label on a chart panel showing that its data has been downsampled"
+  ],
+  "faqs": [
+    {
+      "q": "What does downsampling mean for a chart?",
+      "a": "It means keeping fewer points from a series so the chart stays readable, while the shape of the run is kept. The icon shows a jagged run and the straight run that replaces it."
+    },
+    {
+      "q": "When should a chart use downsampling?",
+      "a": "When a series has more points than the chart can show clearly, downsampling thins them to a lower resolution. The result is fewer points with the same shape."
+    }
+  ]
+}

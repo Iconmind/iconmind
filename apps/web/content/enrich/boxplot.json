@@ -1,0 +1,24 @@
+{
+  "slug": "boxplot",
+  "sourceHash": "0cf21ade925842a2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Box plot icon for quartile and median charts",
+  "description": "A box plot icon marks charts that show the middle half of the data and how far the rest reaches, common in analytics panels.",
+  "overview": "A box plot condenses a distribution into a box for the middle half of the values and whiskers for the range beyond it. For a product team it signals a view built for comparing spread and median across groups rather than tracking single values over time. It appears in chart pickers, report builders and analytics dashboards where a series needs a distribution summary.",
+  "useCases": [
+    "The chart type picker in a report builder, next to bar and line options",
+    "A statistics panel comparing response times across server groups",
+    "The distribution tab of a survey results dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a box plot show that a bar chart does not?",
+      "a": "A box plot shows the middle half of the data as a box, with whiskers for how far the rest reaches, so the median and the spread are visible in one view rather than a single total per bar."
+    },
+    {
+      "q": "When should I use the box plot icon instead of a line chart icon?",
+      "a": "Use it where the screen compares distributions across groups, such as quartiles and the interquartile range, and keep line charts for values tracked over time."
+    }
+  ]
+}

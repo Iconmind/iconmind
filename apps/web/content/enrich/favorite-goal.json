@@ -1,0 +1,24 @@
+{
+  "slug": "favorite-goal",
+  "sourceHash": "149fe57eb563f8e4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Favourite goal icon for a priority metric",
+  "description": "The favourite goal icon marks the metric a team treats as its priority. It appears beside a saved goal in an analytics dashboard.",
+  "overview": "A favourite goal is the target a team decides to watch above the rest, often called a priority goal or north star goal. In a product it gives people one place to see the number that matters most, separate from the long list of other metrics. The trophy with a heart signals that this goal was chosen deliberately rather than assigned by default.",
+  "useCases": [
+    "The pinned summary card at the top of an analytics dashboard",
+    "A star control on a goal row that sets it as the priority goal",
+    "The empty state shown before a team picks its north star goal"
+  ],
+  "faqs": [
+    {
+      "q": "What does a favourite goal mean in analytics?",
+      "a": "It is the goal a team marks as its priority, so the dashboard keeps that target visible while other metrics stay in the background."
+    },
+    {
+      "q": "When should I use the favourite goal icon instead of a plain goal icon?",
+      "a": "Use it on the goal that has been chosen as the priority, such as the pinned summary or the control that sets it, and keep the plain goal icon for ordinary targets."
+    }
+  ]
+}

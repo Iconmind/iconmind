@@ -1,0 +1,24 @@
+{
+  "slug": "redact-log",
+  "sourceHash": "1a1cb397a6f10211",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Redact log icon for masked log values",
+  "description": "Screens that export or ship logs use the Redact log icon to mark values that are masked on the way out.",
+  "overview": "Logs often carry values that should not travel beyond the system that produced them. Redaction marks those values as masked before a record is shipped or exported, so the log still shows that a field existed without exposing what it held. In a product this appears in log viewers, export dialogs and pipeline settings where teams decide which fields get scrubbed.",
+  "useCases": [
+    "The masked field row in a log viewer, marked with the Redact log icon",
+    "An export dialog where selected fields are scrubbed before the log file is written",
+    "A pipeline setting that masks secrets in records before they leave the service"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Redact log icon mean?",
+      "a": "It marks a value that is masked in a log record before the log leaves the system, so the field is still visible in the record but its contents are not shown."
+    },
+    {
+      "q": "Where should a redact log icon appear in a log viewer?",
+      "a": "Place it next to a field that has been masked, or in an export or pipeline setting where teams choose which values get scrubbed before records are shipped."
+    }
+  ]
+}

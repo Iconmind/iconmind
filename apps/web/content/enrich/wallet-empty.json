@@ -1,0 +1,24 @@
+{
+  "slug": "wallet-empty",
+  "sourceHash": "18da4df490754368",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Wallet empty icon for a zero balance state",
+  "description": "A wallet empty icon marks a zero balance or no money left in an account, shown on balance cards and payment screens.",
+  "overview": "A wallet empty icon signals that a balance has reached zero and there is nothing left to spend. Product teams use it on account and payment screens to show an out of funds state without wording it out in full. It reads clearly at a glance when a user needs to know their balance is spent.",
+  "useCases": [
+    "The balance card on a prepaid account once the total reaches zero",
+    "An empty state on the payments screen when no funds remain",
+    "A warning row in a budgeting app showing a spent balance"
+  ],
+  "faqs": [
+    {
+      "q": "What does the wallet empty icon mean?",
+      "a": "It shows a wallet with a nought in it, meaning nothing is left to spend. Use it wherever a balance has reached zero."
+    },
+    {
+      "q": "Where should a zero balance state appear in an app?",
+      "a": "Place it on balance cards, payment screens and account summaries, so a user sees at once that no funds remain."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "success-path",
+  "sourceHash": "8f36c18474bfcb8a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Success path icon for the happy path branch",
+  "description": "The success path icon marks the branch a flow takes when everything goes right, used in automation builders and test result views.",
+  "overview": "The success path is the branch a flow takes when its conditions are met and nothing fails. In an automation builder it labels the outgoing route after a check passes, so people reading the canvas can tell it apart from the failure route. The same idea appears in test and run reports, where the happy path is the run that finished without errors.",
+  "useCases": [
+    "The pass branch leaving a condition node in a visual automation builder",
+    "A run report row that marks a test which finished without errors",
+    "The success state panel shown after a workflow step completes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the success path icon mean?",
+      "a": "It stands for the green branch a flow takes when it goes right, the route followed after a condition passes rather than fails."
+    },
+    {
+      "q": "Where does a success path icon belong in an interface?",
+      "a": "On the outgoing branch of a condition node in an automation builder, and in run or test reports that mark the runs which finished without errors."
+    }
+  ]
+}

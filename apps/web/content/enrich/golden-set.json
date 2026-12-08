@@ -1,0 +1,24 @@
+{
+  "slug": "golden-set",
+  "sourceHash": "0cfa465cea8929d4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Golden set icon for trusted reference answers",
+  "description": "The golden set icon marks the trusted reference answers an evaluation grades against, used in eval dashboards and test suites.",
+  "overview": "A golden set is the collection of reference answers a team trusts enough to grade against, so evaluation results mean something. In a product it appears wherever outputs are scored or compared, from an eval dashboard to the settings where the reference data is stored. People also search for it as ground truth, and the icon carries that same idea of an answer treated as correct.",
+  "useCases": [
+    "The scoring summary panel of an evaluation dashboard, next to the reference answers column",
+    "A dataset settings screen where the ground truth file is attached to a test run",
+    "The pass or fail badge on a single graded output in a review queue"
+  ],
+  "faqs": [
+    {
+      "q": "What does a golden set mean in evaluation?",
+      "a": "It is the set of reference answers a team trusts enough to grade against. Model output is compared with it, so the score reflects how close the output came to the answers treated as correct."
+    },
+    {
+      "q": "When should I use the golden set icon instead of a plain checkmark?",
+      "a": "Use it where the reference answers themselves are the subject, such as a dataset screen or a scoring panel. A checkmark reads as a passed result, while this icon points to the trusted data behind the grade."
+    }
+  ]
+}

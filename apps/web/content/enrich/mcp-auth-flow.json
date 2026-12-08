@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-auth-flow",
+  "sourceHash": "e500dc1834e1b01f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Auth flow icon for login and token steps",
+  "description": "Auth flow icon: the steps a client goes through to be let in, shown wherever a product maps or inspects a server login sequence.",
+  "overview": "Auth flow covers the sequence a client follows to be let into a server: the request, the checks, and the token that comes back. Teams building a product use it to label the part of the interface where that exchange is configured, traced or explained. It often sits beside OAuth settings and connection diagnostics.",
+  "useCases": [
+    "The OAuth settings panel where a client ID and redirect are entered",
+    "A connection diagnostics view that traces each step of a server login",
+    "The step list in setup docs that walks through authorizing a client"
+  ],
+  "faqs": [
+    {
+      "q": "What does the auth flow icon mean?",
+      "a": "It stands for the steps a client goes through to be let into a server, which people also search for as an authorization flow or OAuth flow."
+    },
+    {
+      "q": "Where should an auth flow icon appear in a product?",
+      "a": "On screens that configure, trace or explain a server login sequence, such as OAuth settings, connection diagnostics, or setup steps that authorize a client."
+    }
+  ]
+}

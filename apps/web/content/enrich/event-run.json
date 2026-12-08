@@ -1,0 +1,24 @@
+{
+  "slug": "event-run",
+  "sourceHash": "1107fa5ca2d01a97",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event run icon for event-triggered automation",
+  "description": "An event run icon marks a job that starts when a trigger fires, used beside run history entries and automation rules.",
+  "overview": "An event run is a job that starts on its own when a trigger fires, rather than when someone presses go. For anyone building automation, the icon separates these automatic runs from manual ones in logs, rule lists and status views, so a reader can tell at a glance why a run began.",
+  "useCases": [
+    "The run history table in an automation dashboard, marking rows started by a trigger",
+    "A rule detail panel showing the event that started the latest run",
+    "The activity feed of a workflow tool, labelling automatic runs apart from manual ones"
+  ],
+  "faqs": [
+    {
+      "q": "What does an event-triggered run mean?",
+      "a": "It is a run that begins when a defined event fires, such as a change or an incoming signal, instead of being started by hand. The icon marks that automatic start."
+    },
+    {
+      "q": "Where should the event run icon appear in a product?",
+      "a": "Place it next to run entries and rule summaries where the start cause matters, so people can tell a triggered job from a manual one without opening the details."
+    }
+  ]
+}

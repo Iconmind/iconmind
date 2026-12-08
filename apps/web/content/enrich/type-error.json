@@ -1,0 +1,24 @@
+{
+  "slug": "type-error",
+  "sourceHash": "6861972d8d6a21a4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Type error icon for type mismatch alerts",
+  "description": "When a value does not match its declared type, the type error icon flags the mismatch in type checkers, build logs and error panels.",
+  "overview": "A type error means the shape you promised was not the shape you sent. For product teams, the type error icon marks that mismatch wherever a value fails its declared type, so a developer can spot it in a type checker, a build log or a runtime error panel. Also searched as type mismatch, it gives that failure a consistent marker across the tools a team uses.",
+  "useCases": [
+    "The diagnostics list in a type checker, beside a value that does not match its declared type",
+    "A build log line where the compiler reports a type mismatch and stops the build",
+    "The error panel of a runtime monitor, flagging a value whose shape differs from the expected type"
+  ],
+  "faqs": [
+    {
+      "q": "What does the type error icon mean?",
+      "a": "It marks a type mismatch: the shape you promised was not the shape you sent. The icon stands for a value that fails its declared type, as reported by a type checker, a build log or a runtime error panel."
+    },
+    {
+      "q": "When should I use the type error icon instead of a general error icon?",
+      "a": "Use it when the failure is specifically a type mismatch, so the marker points to the declared type and the value sent. A general error icon covers failures that are not about types."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "parcel-track",
+  "sourceHash": "5de0151bf9de81a9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Track parcel icon for shipment location status",
+  "description": "Where a shipment is right now: the track parcel icon labels the status link a shopper taps to follow an order.",
+  "overview": "For a shipping or commerce product, this icon stands for the question a customer asks most: where is my order. It marks the entry point to live location and delivery status, so a shopper can follow a parcel from dispatch to doorstep without contacting support. Place it wherever a shipment can be followed, from an order confirmation to an account's order list.",
+  "useCases": [
+    "The status link on an order confirmation page that opens the live shipment location",
+    "A tracking column in the account's order history, showing where each parcel is now",
+    "The empty state of a delivery page before a parcel has left the warehouse"
+  ],
+  "faqs": [
+    {
+      "q": "What does the track parcel icon mean?",
+      "a": "It stands for following a shipment to its current location. The parcel with a pin under the lid shows where the parcel is right now, so the icon labels a link or screen for live delivery status."
+    },
+    {
+      "q": "Where should a track parcel icon go in a shop?",
+      "a": "Put it where a shopper looks for a delivery: the order confirmation, the order history list, or the delivery status page. It labels the link that opens the live location of the shipment."
+    }
+  ]
+}

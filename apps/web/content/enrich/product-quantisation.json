@@ -1,0 +1,24 @@
+{
+  "slug": "product-quantisation",
+  "sourceHash": "a46673e878bf4b3b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Product quantisation icon for sub-vector codes",
+  "description": "Product quantisation icon: a vector split into strips, each stored as a code, used where index size and memory budgets are set.",
+  "overview": "Product quantisation reduces the memory a vector index needs by cutting each vector into strips and storing a short code for every part. It appears wherever index build settings are configured, such as the choice of sub-vector count and code size, and in views that report how much memory the index uses. Teams searching for IVF-PQ will recognise the same idea of compressed vectors kept alongside coarse clusters.",
+  "useCases": [
+    "The index build settings panel where sub-vector count and code size are chosen",
+    "A memory usage readout on the vector index dashboard",
+    "The retrieval pipeline diagram step that compresses vectors before search"
+  ],
+  "faqs": [
+    {
+      "q": "What does product quantisation mean in a vector index?",
+      "a": "It means splitting each vector into parts, called sub-vectors, and storing a short code for each part instead of the full values. This cuts the memory the index needs while keeping vectors comparable for search."
+    },
+    {
+      "q": "How does product quantisation relate to IVF-PQ?",
+      "a": "IVF-PQ combines two steps: a coarse clustering stage that picks which lists to search, and product quantisation that compresses the vectors inside them. The icon stands for the compression part of that pairing."
+    }
+  ]
+}

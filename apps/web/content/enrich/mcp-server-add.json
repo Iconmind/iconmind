@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-server-add",
+  "sourceHash": "fd81506dbec02453",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP server add icon for registering a server",
+  "description": "Connect and register another server so the model can use it: the MCP server add icon labels that action in setup and server screens.",
+  "overview": "When a product lets people extend what the model can reach, adding a server is the step that connects and registers it. The MCP server add icon marks that action wherever someone manages servers: a setup flow, a server list, or a dialog for connecting a new one. Use it on the control that starts the add process, so the step reads clearly as connect and register rather than a generic plus.",
+  "useCases": [
+    "The button that opens the add server dialog in an MCP settings screen",
+    "A row in the server list offering to connect and register another server",
+    "The final step of setup where a new server is registered for the model"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP server add icon mean?",
+      "a": "It stands for connecting and registering another server so the model can use it. The icon marks the action that starts that process, not an existing server."
+    },
+    {
+      "q": "Where should the add server icon go in an interface?",
+      "a": "Put it on the control that begins connecting a new server, such as a settings button or a list row, and on the step where the server is registered for the model."
+    }
+  ]
+}

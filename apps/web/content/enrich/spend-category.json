@@ -1,0 +1,24 @@
+{
+  "slug": "spend-category",
+  "sourceHash": "e579c0b4d3046cf1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Spend category icon for expense breakdowns",
+  "description": "The spend category icon represents money split into kinds, and it marks the filter or label that groups expenses in a finance view.",
+  "overview": "A spend category is how a product groups money going out, so a total can be read as parts: travel, software, meals, and whatever else a team tracks. The icon marks the field, filter or label that carries that grouping, and it appears wherever someone sorts or reports on expenses. Developers and designers also search for it as expense category when they need a tag for that control.",
+  "useCases": [
+    "The category column of an expense list in a finance dashboard",
+    "A filter control that narrows a spending report to one kind of cost",
+    "The label picker on a new expense entry form"
+  ],
+  "faqs": [
+    {
+      "q": "What does a spend category icon mean?",
+      "a": "It stands for spending divided into kinds. The wallet with a pie in it signals that money going out is grouped, so the icon marks the field, filter or label that holds that grouping."
+    },
+    {
+      "q": "Where should a spending category icon go in an app?",
+      "a": "Put it next to the control that sets or shows the grouping: a category column in an expense table, a filter on a spending report, or the label picker on an expense form."
+    }
+  ]
+}

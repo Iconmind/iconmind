@@ -1,0 +1,24 @@
+{
+  "slug": "calendar-sync",
+  "sourceHash": "94da3d80c68e3a03",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Calendar sync icon for mirroring events",
+  "description": "A calendar sync icon marks the control that keeps one calendar in step with another, such as a subscription feed.",
+  "overview": "Calendar sync covers the link between two calendars, where events added on one side appear on the other. In a product it shows up in subscription settings, account connection screens and any control that refreshes events from a source. A developer searching for sync calendar or calendar subscription can use it to mark the place where that link is set up or renewed.",
+  "useCases": [
+    "The subscribe button on a shared team calendar settings page",
+    "A status row showing the last refresh of a mirrored events feed",
+    "The account connection step where an outside calendar is linked"
+  ],
+  "faqs": [
+    {
+      "q": "What does the calendar sync icon mean?",
+      "a": "It stands for keeping one calendar in step with another, so events added on one side show up on the other. It is used on controls for subscription, mirroring and refresh."
+    },
+    {
+      "q": "Where should a calendar sync icon go in an interface?",
+      "a": "Put it on the control that sets up or renews the link between two calendars, such as a subscribe button, a connection step or a refresh action for events."
+    }
+  ]
+}

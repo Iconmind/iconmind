@@ -1,0 +1,24 @@
+{
+  "slug": "stop-search",
+  "sourceHash": "c7d211f44f9240e0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stop search icon to cancel a query",
+  "description": "Cancelling a running query is what the stop search icon stands for, shown in a search bar while results load.",
+  "overview": "When a query takes a moment to return, people need a visible way to call it off. The stop search icon marks that control: it replaces the submit button while a request is in flight and returns to normal once results land. It shows up in search bars, filter panels and any list view that loads results from a query.",
+  "useCases": [
+    "The search field in a dashboard header while a query is still loading",
+    "A filter panel on a results list that lets people abort a slow query",
+    "The command palette of an editor during a lookup that has not returned yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the stop search icon mean?",
+      "a": "It means cancel a search that is already in progress. The magnifying glass stands for the query and the stop square stands for ending it, so the two together label a control that aborts a running lookup."
+    },
+    {
+      "q": "When should a search bar show this instead of a submit button?",
+      "a": "Show it while a query is running and results have not arrived, so people can abort the request. Once results load, the control goes back to its usual search state."
+    }
+  ]
+}

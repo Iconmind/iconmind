@@ -1,0 +1,24 @@
+{
+  "slug": "trunk-based",
+  "sourceHash": "bf0f505ca94114d2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Trunk-based icon for short-lived branches",
+  "description": "Committing to main is what the trunk-based icon stands for, used in repository settings and branch policy screens.",
+  "overview": "Trunk-based development means everyone commits to main, and branches stay short-lived so integration happens often. For a product team, the concept shapes how repository settings, branch protection and merge rules are configured. The trunk-based icon marks those places in a DevOps or CI/CD interface.",
+  "useCases": [
+    "The branching model section of a repository settings page",
+    "A branch protection rule that requires pull requests before merging to main",
+    "The merge strategy picker in a CI/CD pipeline configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the trunk-based icon mean?",
+      "a": "It represents one trunk with short branches folding back into it, the workflow where everyone commits to main rather than keeping long-running branches."
+    },
+    {
+      "q": "Where does the trunk-based icon appear in a DevOps tool?",
+      "a": "It fits repository settings, branch policy screens and CI/CD configuration pages where a team chooses or explains its branching model."
+    }
+  ]
+}

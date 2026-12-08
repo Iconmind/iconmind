@@ -1,0 +1,24 @@
+{
+  "slug": "calendar-alert",
+  "sourceHash": "9538fbea6cd14b39",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Calendar alert icon for double booked dates",
+  "description": "Scheduling screens use the calendar alert icon to flag a clash, a reminder or a warning attached to a date.",
+  "overview": "A calendar alert tells someone that a date needs attention: two events land on the same slot, a reminder is due, or a booking has run past its time. Teams building scheduling tools use it wherever a date carries a warning rather than a plain entry. It also fits notification lists and detail panels, so a conflict or an overdue item is visible before someone opens the full record.",
+  "useCases": [
+    "The date field of an event form when the chosen slot is already taken",
+    "A notification row that warns a booking is overdue",
+    "The agenda view header when two meetings overlap on the same day"
+  ],
+  "faqs": [
+    {
+      "q": "What does a calendar alert icon mean?",
+      "a": "It signals that a date needs attention: a clash between events, a reminder that is due, or a warning such as an overdue booking. It is not a plain calendar entry."
+    },
+    {
+      "q": "When should I use the calendar alert icon instead of a calendar icon?",
+      "a": "Use it when the date carries a problem or a prompt, such as a double booked slot or an overdue item. A plain calendar icon suits ordinary date fields and pickers."
+    }
+  ]
+}

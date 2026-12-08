@@ -1,0 +1,24 @@
+{
+  "slug": "data-residency",
+  "sourceHash": "48abe0317290616c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data residency icon for region-locked data",
+  "description": "Data residency icon: it stands for data held in a set region by law, used on storage and compliance settings.",
+  "overview": "Data residency matters when a product has to keep records inside a country or region because the law says so. Teams building storage, account and compliance screens use this symbol to show where data is held and that it cannot move. It also appears wherever a region pin or sovereignty rule has to be made clear to the person reading the screen.",
+  "useCases": [
+    "The region selector on a cloud storage settings page",
+    "A compliance badge on the account details screen",
+    "The locked state shown beside a region that cannot be changed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the data residency icon mean?",
+      "a": "It shows that data lives in a set region by law and may not leave it. The pin and the region in the drawing point to a fixed location rather than a preference."
+    },
+    {
+      "q": "When should I use the data residency icon instead of a general storage icon?",
+      "a": "Use it when the point is the legal region, not the amount of storage. A general storage icon says data is kept; this one says where it is kept and that the location is fixed."
+    }
+  ]
+}

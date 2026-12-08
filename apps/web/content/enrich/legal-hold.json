@@ -1,0 +1,24 @@
+{
+  "slug": "legal-hold",
+  "sourceHash": "3ad74b79606c8f9c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Legal hold icon for frozen records",
+  "description": "A legal hold icon marks records that must not be deleted while litigation is under way, shown on file and case screens.",
+  "overview": "A legal hold keeps records from being deleted while litigation or an investigation is under way, so the interface has to show which items are frozen and why. It appears wherever people manage files, cases or retention settings, marking items that cannot be removed until the hold is lifted. Developers and designers also search for it as litigation hold when building compliance tooling.",
+  "useCases": [
+    "The status column of a records list showing which files are under hold",
+    "A case detail panel where the hold is applied or released",
+    "The delete confirmation dialog that blocks removal of held records"
+  ],
+  "faqs": [
+    {
+      "q": "What does a legal hold icon mean in an interface?",
+      "a": "It marks a record that is frozen by court order or litigation, so it cannot be deleted until the hold is lifted."
+    },
+    {
+      "q": "When should the legal hold icon appear instead of a plain lock?",
+      "a": "Use it on records held for litigation or investigation, where the block on deletion comes from a legal process rather than general access control."
+    }
+  ]
+}

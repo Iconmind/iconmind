@@ -1,0 +1,24 @@
+{
+  "slug": "cloud-cover",
+  "sourceHash": "6666d11ae7a1bf61",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cloud cover icon for sky amount and octas",
+  "description": "Cloud cover icon showing the cloud with the fraction of sky it covers, used in weather readouts and sky condition panels.",
+  "overview": "Cloud cover describes how much of the sky is hidden by cloud, often reported in eighths called octas. In a weather app or station dashboard, the icon marks the field where that fraction is shown next to the current observation.",
+  "useCases": [
+    "The sky condition row of a current weather observation panel",
+    "A forecast summary card listing cloud amount in octas",
+    "The station detail view on an aviation weather dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cloud cover icon represent?",
+      "a": "It stands for the fraction of the sky covered by cloud, drawn as a cloud with that amount shown beneath it. Weather reports often give the figure in octas, eighths of the sky."
+    },
+    {
+      "q": "Where should a cloud cover icon appear in a weather interface?",
+      "a": "Place it beside the sky cover or cloud amount value in an observation panel, forecast summary or station detail view, so the number reads as a share of the sky rather than a plain description."
+    }
+  ]
+}

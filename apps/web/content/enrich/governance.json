@@ -1,0 +1,24 @@
+{
+  "slug": "governance",
+  "sourceHash": "01df29e2fbbf70d2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Governance icon for data policy and control",
+  "description": "Governance icon: the rules, policies and controls data has to follow, shown where a catalog lists its policies and owners.",
+  "overview": "Governance covers the rules, policies and controls that data has to follow, so a catalog can show who owns a dataset and which policy applies to it. Teams building a data platform use it to point at the screens where those rules are set and checked. It also fits compliance views where stewardship of a dataset is recorded.",
+  "useCases": [
+    "The policy tab of a data catalog entry, next to the dataset owner",
+    "A compliance checklist row that records which rules a table follows",
+    "The stewardship panel where a data owner is assigned to a dataset"
+  ],
+  "faqs": [
+    {
+      "q": "What does the governance icon stand for?",
+      "a": "It stands for data governance: the rules, policies and controls that data has to follow. It is used where a product records policy, ownership and compliance for a dataset."
+    },
+    {
+      "q": "Where does a governance icon belong in a data catalog?",
+      "a": "It fits the policy tab of a dataset entry, a compliance checklist row, or the stewardship panel where an owner is assigned, marking where rules and controls are set."
+    }
+  ]
+}

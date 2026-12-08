@@ -1,0 +1,24 @@
+{
+  "slug": "poll",
+  "sourceHash": "10576a18802be86a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Poll icon for survey answers and vote results",
+  "description": "The poll icon marks where survey answers and vote counts are shown, from a results panel to a share of responses chart.",
+  "overview": "A poll collects what people said when they were asked, and the icon marks anywhere those answers are shown. In a product it appears next to response totals, answer breakdowns and share of answers charts, so a reader can tell a poll result apart from other analytics. Use it when the data comes from votes or a survey rather than from tracked behaviour.",
+  "useCases": [
+    "The results panel of a poll that closed after a set number of votes",
+    "A share of answers chart in a survey responses dashboard",
+    "The vote count beside each option on a team decision page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the poll icon mean?",
+      "a": "It stands for a poll: what people said when they were asked, covering votes and survey answers. It is used to label results, response totals and answer breakdowns."
+    },
+    {
+      "q": "When should I use a poll icon instead of a chart icon?",
+      "a": "Use it when the data comes from votes or a survey, such as a share of answers or a response count. A chart icon suits tracked metrics, while the poll icon points to what people were asked and answered."
+    }
+  ]
+}

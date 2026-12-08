@@ -1,0 +1,24 @@
+{
+  "slug": "return-received",
+  "sourceHash": "c82f54171f220038",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Return received icon for a returned parcel",
+  "description": "Return received icon shows a returned parcel has arrived back and been recorded. Use it in order status and returns queues.",
+  "overview": "Return received covers the moment a parcel has travelled back and been logged in by the team handling it. In a product it marks the end of the customer's side of a return and the start of the warehouse or support side, so people can see the item has arrived. Searchers also phrase it as return accepted or we got your return.",
+  "useCases": [
+    "The status badge on an order detail page once a returned parcel is logged in",
+    "A step in the returns timeline showing the parcel has arrived back",
+    "The row state in a support queue for returns waiting on a refund"
+  ],
+  "faqs": [
+    {
+      "q": "What does Return received mean as an order status?",
+      "a": "It means the parcel has come back and been recorded by the team handling returns. It sits after the customer sends the item and before any refund or replacement is issued."
+    },
+    {
+      "q": "When should I use Return received instead of a shipping icon?",
+      "a": "Use it once the parcel is travelling back or has arrived, not while it is on its way out to the customer. It fits returns timelines, order status badges and support queues."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "directory-sync",
+  "sourceHash": "02ebf1f2a286ca97",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Directory sync icon for identity provisioning",
+  "description": "Directory sync icon stands for copying users and groups from a directory, shown on identity and provisioning screens.",
+  "overview": "Directory sync covers the job of copying users and groups from a directory into your product, so accounts and access match what the identity team already maintains. Teams often search for it as SCIM or LDAP sync, and it turns up on provisioning settings, connection status pages and admin screens where someone checks that the copy ran.",
+  "useCases": [
+    "The provisioning settings page where an admin connects a directory and starts the first sync",
+    "A connection status row showing the last directory sync and any users it could not copy",
+    "The setup step that maps directory groups to roles before accounts are copied over"
+  ],
+  "faqs": [
+    {
+      "q": "What does the directory sync icon mean?",
+      "a": "It stands for copying users and groups over from a directory, so the accounts in your product match the ones the identity team already manages."
+    },
+    {
+      "q": "Where does a directory sync icon appear in an admin interface?",
+      "a": "It usually marks provisioning settings, connection status rows and setup steps where an admin connects a directory and checks that users and groups were copied."
+    }
+  ]
+}

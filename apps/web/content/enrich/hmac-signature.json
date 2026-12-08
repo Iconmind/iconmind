@@ -1,0 +1,24 @@
+{
+  "slug": "hmac-signature",
+  "sourceHash": "c9e86d0912f5cc1e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "HMAC signature icon for signed payloads",
+  "description": "A signed payload checked against a shared secret is what the HMAC signature icon stands for in API and webhook verification screens.",
+  "overview": "For anyone building an API, an HMAC signature is how a sender proves a message came from someone holding the shared secret and that nothing changed on the way. Products show it wherever payloads cross a trust boundary: request signing settings, webhook delivery logs and verification steps in integration docs. Developers searching for message integrity often land on this symbol first.",
+  "useCases": [
+    "The signature verification step in an API gateway request pipeline",
+    "Webhook delivery logs that flag a payload failing its integrity check",
+    "The shared secret field on an integration's signing settings page"
+  ],
+  "faqs": [
+    {
+      "q": "What does an HMAC signature prove about a message?",
+      "a": "It shows the message was produced by someone holding the shared secret and that the payload has not been altered since signing, so a receiver can reject tampered or forged requests."
+    },
+    {
+      "q": "Where should the HMAC signature icon appear in an API dashboard?",
+      "a": "Next to signing and verification controls, on webhook delivery records that report integrity results, and in docs that explain how a receiver checks a signed payload."
+    }
+  ]
+}

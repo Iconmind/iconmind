@@ -1,0 +1,24 @@
+{
+  "slug": "last-seen",
+  "sourceHash": "864fb834656af515",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Last seen icon for activity timestamps",
+  "description": "The last seen icon marks the moment a person was most recently active, shown beside a name in a chat list or profile.",
+  "overview": "Last seen tells people when someone was most recently active in an app. It appears beside a contact's name in a chat list or profile, so a reader can judge whether a reply is likely soon. The clock shape keeps that timestamp readable without adding a second line of text.",
+  "useCases": [
+    "The contact row in a chat list, beside the name and the time of last activity",
+    "The header of a direct message thread, next to the other person's name",
+    "A member profile panel showing when that person was last active"
+  ],
+  "faqs": [
+    {
+      "q": "What does a last seen icon mean?",
+      "a": "It marks the point when a person was most recently active, and it usually sits beside their name with a short timestamp such as a time or a relative phrase."
+    },
+    {
+      "q": "When should the last seen icon be shown?",
+      "a": "Show it beside a contact's name in a chat list, a message thread header or a profile, wherever the reader needs to know when that person was last active."
+    }
+  ]
+}

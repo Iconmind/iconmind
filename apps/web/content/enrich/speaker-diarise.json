@@ -1,0 +1,24 @@
+{
+  "slug": "speaker-diarise",
+  "sourceHash": "4b7857488b30ce9e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Speaker diarisation icon for speaker labels",
+  "description": "The speaker diarisation icon marks where a recording is split by speaker, as seen in meeting transcripts and call review tools.",
+  "overview": "Speaker diarisation answers the question of who spoke when: it splits a recording into stretches of speech and assigns each one to a speaker. In a product it appears wherever a transcript or recording is reviewed, marking the point where speech is attributed and labelled by speaker. Teams building meeting notes, call review or voice analysis reach for it when speaker labels need a place in the interface.",
+  "useCases": [
+    "The speaker labels column in a meeting transcript view",
+    "A call review screen where each turn is tagged with its speaker",
+    "The processing step that splits a recording into two speakers"
+  ],
+  "faqs": [
+    {
+      "q": "What does speaker diarisation mean?",
+      "a": "It is the task of splitting a recording into stretches of speech and assigning each stretch to the speaker who said it, so a transcript can carry speaker labels."
+    },
+    {
+      "q": "Where does a speaker diarisation icon belong in an interface?",
+      "a": "Anywhere speech is attributed to people: transcript views, call review screens, and the processing step that produces speaker labels from a recording."
+    }
+  ]
+}

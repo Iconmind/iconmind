@@ -1,0 +1,24 @@
+{
+  "slug": "leakage-check",
+  "sourceHash": "44cb5f8240101fac",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Leakage check icon for train-test split audits",
+  "description": "Before a model ships, a leakage check icon flags labels that crept into the inputs. It sits in validation and dataset review screens.",
+  "overview": "Leakage happens when information a model should not see at prediction time ends up in its inputs, and the results look better than they are. A leakage check is the review step that catches this before a model is trusted. In a product it shows up in dataset review, training pipeline status and model sign-off screens.",
+  "useCases": [
+    "The dataset review panel where a flagged column is marked as possible target leakage",
+    "A training pipeline status row that reports whether the leakage check passed",
+    "The model sign-off checklist item confirming train-test leakage was reviewed"
+  ],
+  "faqs": [
+    {
+      "q": "What does label leakage mean in a model?",
+      "a": "Label leakage is when the target or a value derived from it appears among the inputs, so the model learns the answer instead of a pattern. A leakage check looks for this before training results are accepted."
+    },
+    {
+      "q": "Where should a leakage check appear in an ML tool?",
+      "a": "Place it where people review datasets and training runs: a dataset review panel, a pipeline status row or a sign-off checklist. The icon marks the check itself, not the model."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "probe-safety",
+  "sourceHash": "810d09b56321a3a4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Safety probe icon for model inspection tests",
+  "description": "A safety probe icon stands for testing what a model knows by lowering a question into it, shown in inspection and audit views.",
+  "overview": "A safety probe is a check that lowers a thin question into a model to find out what it knows. For a team building or reviewing a model, it represents the point where a test question goes in and an answer comes back for inspection. It shows up in evaluation tools, audit logs and model inspection panels.",
+  "useCases": [
+    "The evaluation panel where a test question is sent into a model",
+    "An audit log entry recording a probe run against a model",
+    "The inspection view that shows what a model returned for a probe"
+  ],
+  "faqs": [
+    {
+      "q": "What does a safety probe icon mean?",
+      "a": "It stands for a safety probe, a thin question lowered into a model to test what it knows. The icon marks that check in evaluation, audit and inspection screens."
+    },
+    {
+      "q": "When should I use the safety probe icon instead of a general test icon?",
+      "a": "Use it when the check is a question sent into a model to see what it knows, as in evaluation and audit views. A general test icon does not carry the idea of probing a model's knowledge."
+    }
+  ]
+}

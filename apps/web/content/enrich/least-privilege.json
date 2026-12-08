@@ -1,0 +1,24 @@
+{
+  "slug": "least-privilege",
+  "sourceHash": "5a1603b6a50496dc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Least privilege icon for minimal permissions",
+  "description": "Least privilege icon: it marks settings where an account gets only the access its task needs, such as role editors.",
+  "overview": "Least privilege means an account or service gets only the access its task requires, nothing wider. For a product team it shapes how roles, scopes and API tokens are set up, so a permission screen has to make the minimum clear. People also search for this idea as minimal permissions, and the icon gives that setting a recognisable mark.",
+  "useCases": [
+    "The role editor where an admin trims a service account to the scopes it needs",
+    "A permissions summary on the API token creation screen",
+    "The warning shown when a request asks for broader access than the task requires"
+  ],
+  "faqs": [
+    {
+      "q": "What does the least privilege icon mean?",
+      "a": "It stands for granting only the access a task needs. The upright key with a minus in its bow marks settings where permissions are kept to a minimum rather than granted broadly."
+    },
+    {
+      "q": "Where should the least privilege icon appear in an interface?",
+      "a": "Use it wherever access is scoped: role editors, API token screens and permission summaries. It signals that the setting limits an account to the access its task requires."
+    }
+  ]
+}

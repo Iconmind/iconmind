@@ -1,0 +1,24 @@
+{
+  "slug": "tool-permission",
+  "sourceHash": "1ddc4021d4df59bf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tool permission icon for agent consent gates",
+  "description": "Tool permission icon marks the consent gate where an agent asks before it uses a tool, shown on approval prompts and settings screens.",
+  "overview": "Tool permission covers the moment an agent asks whether it may use a tool, and the answer is recorded as a gate rather than assumed. Builders show it wherever a person grants, reviews or withholds that access, so the request and the decision stay visible. Searches for requires approval often land here, since the icon marks the point where a run pauses until consent arrives.",
+  "useCases": [
+    "The approval prompt shown when an agent requests access to a tool mid-run",
+    "An allow list in agent settings where each tool is switched on or off",
+    "A run log entry recording that a tool call was gated and then allowed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tool permission icon mean?",
+      "a": "It represents a consent gate: an agent may use a tool only after permission is granted. The icon marks the prompt or setting where that decision is made."
+    },
+    {
+      "q": "When should a tool permission prompt appear?",
+      "a": "Before an agent uses a tool that requires approval. The prompt names the tool, and the run waits until someone allows or declines the request."
+    }
+  ]
+}

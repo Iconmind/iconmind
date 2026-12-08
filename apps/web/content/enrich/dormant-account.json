@@ -1,0 +1,24 @@
+{
+  "slug": "dormant-account",
+  "sourceHash": "7ccf4581085fddb1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dormant account icon for inactive billing",
+  "description": "A dormant account icon marks an account that has gone quiet with no recent activity, shown in billing lists and account settings.",
+  "overview": "A dormant account has gone quiet: no recent activity, so a team needs to see it before it is billed again or quietly forgotten. The concept shows up in billing lists, account settings and cost dashboards, where a sleeping account sits among active ones and needs a clear marker. Use it wherever someone has to spot an inactive billing state at a glance.",
+  "useCases": [
+    "The account status column of a billing dashboard, next to accounts with no recent activity",
+    "A filter chip on the accounts list for showing only sleeping accounts",
+    "The warning row in account settings when an account has gone quiet"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dormant account icon mean?",
+      "a": "It stands for an account that has gone quiet, with no recent activity. The banknote with a Z on it ties the state to billing, so the marker reads as an inactive account rather than a paused user."
+    },
+    {
+      "q": "Where should the dormant account icon appear in a billing interface?",
+      "a": "Put it next to the account name or status in billing lists, cost dashboards and account settings, wherever someone needs to tell an inactive billing state apart from an active one."
+    }
+  ]
+}

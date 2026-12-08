@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-logging",
+  "sourceHash": "904f8458e5dd3c6e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP logging icon for server diagnostics",
+  "description": "A server's diagnostics and records are what the MCP logging icon stands for. It labels trace and stderr output in a session view.",
+  "overview": "MCP logging covers what a server reported as it ran: its diagnostics, trace messages and records. For anyone building a client or a transport layer, it is the place to look when a session behaves unexpectedly and you need the server's own account of events. In a product it usually appears as a log panel, a trace viewer or a diagnostics drawer attached to a connection.",
+  "useCases": [
+    "The log panel of an MCP session viewer, showing stderr lines as a server runs",
+    "A diagnostics drawer opened from a failed tool call to read the server's trace",
+    "The records tab of a transport debug screen, filtered by message level"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP logging icon represent?",
+      "a": "It represents what a server reported as it ran: its diagnostics, trace messages and records, the output a client shows when someone needs to inspect a session."
+    },
+    {
+      "q": "Where should an MCP logging icon appear in an interface?",
+      "a": "On the controls and screens that surface server output: a log panel, a trace viewer, a diagnostics drawer or a records tab attached to a connection."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "coverage",
+  "sourceHash": "8f9653b939acf792",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Coverage icon for test coverage percentage",
+  "description": "Coverage icon marks the share of code the tests touch, shown as a percentage on a testing dashboard or build report.",
+  "overview": "Coverage tells a team how much of the code the tests actually touch, expressed as a percentage. In a product it appears on testing dashboards, build reports and pull request checks, where a falling number points to gaps worth filling. People also search for it as lines covered, since line counts are often what the percentage is built from.",
+  "useCases": [
+    "The summary card on a CI build report that shows the coverage percentage for the branch",
+    "A pull request check that flags a drop in lines covered before merge",
+    "The testing dashboard widget that lists modules with the lowest coverage"
+  ],
+  "faqs": [
+    {
+      "q": "What does the coverage icon mean?",
+      "a": "It stands for test coverage, the percentage of the code that the tests actually touch. Teams use it to see how much of a codebase is exercised by the test suite."
+    },
+    {
+      "q": "Where should a coverage icon appear in a testing tool?",
+      "a": "On build reports, pull request checks and testing dashboards, next to the percentage or the lines covered figure, so the number reads as a measure of tested code."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "tab-pin",
+  "sourceHash": "a886bcfd5afabfaa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pin tab icon for a tab that stays put",
+  "description": "A Pin tab icon shows a tab that stays at the front of the bar and cannot be lost. It belongs on the tab strip and its pin control.",
+  "overview": "A pin tab is a browser tab that stays put at the front of the tab bar and cannot be lost. For anyone building a browser or a tabbed workspace, the icon gives that state a fixed, recognisable mark on the tab strip. It also works in the menu where a tab is pinned or unpinned, so people can see at a glance which tabs are locked in place.",
+  "useCases": [
+    "The pin control in a tab's context menu, showing the pinned-tab state",
+    "A pinned tab at the front of the browser tab bar",
+    "The tab strip of a tabbed workspace where some tabs stay put"
+  ],
+  "faqs": [
+    {
+      "q": "What does a pinned tab mean in a browser?",
+      "a": "A pinned tab stays put at the front of the tab bar and cannot be lost. The Pin tab icon marks that state on the tab itself and in the menu where the tab is pinned."
+    },
+    {
+      "q": "Where should the Pin tab icon appear in an interface?",
+      "a": "Put it on the tab strip to mark tabs that are pinned, and in the context menu or control that pins and unpins a tab. Both places show the same state."
+    }
+  ]
+}

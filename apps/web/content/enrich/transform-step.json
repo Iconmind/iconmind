@@ -1,0 +1,24 @@
+{
+  "slug": "transform-step",
+  "sourceHash": "2213fff0b3218b95",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Transform step icon for data conversion stages",
+  "description": "Transform step icon: the middle stage of a pipeline that changes the shape of the data before it moves on to the next stage.",
+  "overview": "A transform step is the middle stage of a pipeline, the point where data is converted or reshaped before it continues. For anyone building automation or data tooling, the icon gives that stage a consistent marker in flow diagrams, job lists and step editors. It also fits the conversion stage of a sequence, so people reading the diagram can see where the data changes shape.",
+  "useCases": [
+    "The middle node of a pipeline diagram in a workflow builder",
+    "A step list in a job editor, marking the stage that reshapes the data",
+    "The conversion stage shown in a data flow summary panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the transform step icon represent?",
+      "a": "It represents the middle stage of a pipeline, the step that changes the shape of the data as it passes from one stage to the next."
+    },
+    {
+      "q": "Where should the transform step icon appear in a workflow?",
+      "a": "Between the input and output stages, in flow diagrams, job lists and step editors, so the middle of the line is visible at a glance."
+    }
+  ]
+}

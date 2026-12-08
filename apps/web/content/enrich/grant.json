@@ -1,0 +1,24 @@
+{
+  "slug": "grant",
+  "sourceHash": "9f3450e17623489c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Grant icon for permission and access scopes",
+  "description": "Grant icon stands for handing a permission or scope to a user, shown next to access controls in admin and settings screens.",
+  "overview": "Granting means giving a user, role or app a permission it did not have before, or widening the scope it can reach. In a product this shows up wherever access is managed: role editors, API key settings and approval flows that record who allowed what. The upright key with a plus in its bow reads as adding access rather than holding it, so it suits the control that adds a scope.",
+  "useCases": [
+    "The add permission button on a role editor in an admin console",
+    "An approval step that records who granted access and when",
+    "The action that adds a new scope to an API key in developer settings"
+  ],
+  "faqs": [
+    {
+      "q": "What does the grant icon mean?",
+      "a": "It stands for giving a permission or adding a new scope, so it marks the action that lets a user, role or app reach something it could not before."
+    },
+    {
+      "q": "When should I use a grant icon instead of a plain key?",
+      "a": "Use it where the action is adding access, such as a button that grants a permission or adds a scope. A plain key suits places that only show that access exists."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "attribute-based",
+  "sourceHash": "924b58590c2e9fdb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Attribute-based access icon for policy rules",
+  "description": "Access decided by user attributes, not role alone: the attribute-based access icon marks policy rules in an admin console.",
+  "overview": "Attribute-based access means a product decides what a user can do from what is true of them, such as team, location or clearance, rather than from a single role. Builders use it when permissions must follow context, so policy rules need a clear marker in admin screens. It shows up wherever access rules are written, reviewed or audited.",
+  "useCases": [
+    "The policy rule list in an admin console, next to each condition on team, location or clearance",
+    "A permission editor where an admin adds attribute conditions to a resource",
+    "The audit log entry recording why a request was allowed or denied"
+  ],
+  "faqs": [
+    {
+      "q": "What does attribute-based access mean?",
+      "a": "Access is decided by what is true of the user, such as team, location or clearance, not just their role. The icon marks that kind of rule, also searched as attribute-based access control or ABAC."
+    },
+    {
+      "q": "Where should the attribute-based access icon appear in a product?",
+      "a": "Wherever policy rules are written or reviewed: the rule list in an admin console, a permission editor with attribute conditions, and audit entries that record why a request was allowed."
+    }
+  ]
+}

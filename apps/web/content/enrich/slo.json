@@ -1,0 +1,24 @@
+{
+  "slug": "slo",
+  "sourceHash": "9598807dbca552e9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SLO icon for service level objective targets",
+  "description": "An SLO icon stands for a service level objective, the target your team holds itself to for an indicator on a reliability dashboard.",
+  "overview": "An SLO is the target a team commits to for a service indicator, such as a latency or availability threshold measured over a window. In a product it shows up wherever reliability is defined and watched: dashboards that compare current performance against the goal, and alert rules that fire when the target is at risk. People also search for it as a service level objective, so the label needs to read clearly next to the metric it governs.",
+  "useCases": [
+    "The objective summary card at the top of a reliability dashboard",
+    "A column header in the table that lists each service and its target",
+    "The threshold field in an alert rule that fires when a target is missed"
+  ],
+  "faqs": [
+    {
+      "q": "What does an SLO icon represent?",
+      "a": "It represents a service level objective: the target a team holds itself to for an indicator, such as a latency or availability threshold measured over a set window."
+    },
+    {
+      "q": "Where should the SLO icon appear in an interface?",
+      "a": "Next to the target itself: on a reliability dashboard, in a list of services and their objectives, or in the alert rule that watches whether the target is being met."
+    }
+  ]
+}

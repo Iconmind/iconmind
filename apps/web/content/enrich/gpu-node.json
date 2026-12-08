@@ -1,0 +1,24 @@
+{
+  "slug": "gpu-node",
+  "sourceHash": "b55e923be6995702",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "GPU node icon for accelerator scheduling",
+  "description": "Scheduling screens use the GPU node icon to stand for a machine that carries accelerators for pods that request them.",
+  "overview": "A GPU node is a machine in a cluster that carries accelerators, so pods that request one land on hardware that can run them. Teams building orchestration tools show it wherever nodes are listed or counted, and where an accelerator pool is sized or drained. Searchers also look for it as an accelerator node when they check which machines carry GPUs.",
+  "useCases": [
+    "The node list in a cluster dashboard, marking which machines carry accelerators",
+    "The pool size control where an accelerator pool is scaled up or down",
+    "A pending pod state showing it waits for a GPU node with free capacity"
+  ],
+  "faqs": [
+    {
+      "q": "What does a GPU node mean in a cluster?",
+      "a": "It is a node that carries accelerators, so pods requesting a GPU are placed on it rather than on ordinary nodes."
+    },
+    {
+      "q": "When should the GPU node icon appear in an interface?",
+      "a": "Wherever nodes are listed, counted or grouped into pools, and where a pod is shown waiting for accelerator capacity."
+    }
+  ]
+}

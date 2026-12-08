@@ -1,0 +1,24 @@
+{
+  "slug": "showback",
+  "sourceHash": "9d68c1354afbea60",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Showback icon for cost visibility across teams",
+  "description": "A showback icon marks a cost shown to a team without a bill, used where cloud spend is reported back to the people who generate it.",
+  "overview": "Showback means reporting cloud spend back to the teams that generate it, so people can see what their work costs without being billed for it. It appears in cost dashboards, team reports and spend summaries where the figure is informational rather than a charge.",
+  "useCases": [
+    "The cost visibility panel of a cloud dashboard, showing each team its own spend",
+    "A monthly team report that lists cloud costs with no invoice attached",
+    "The informational charge row in a shared services breakdown"
+  ],
+  "faqs": [
+    {
+      "q": "What does showback mean in cloud cost management?",
+      "a": "Showback reports cloud spending back to the teams that generate it so they can see the cost of their work. The figure is informational: it is shown to the team, not billed to it."
+    },
+    {
+      "q": "When should I use the showback icon instead of a billing icon?",
+      "a": "Use it where a cost is displayed for awareness only, such as a team spend report or a cost visibility panel. A billing icon fits places where money is actually charged."
+    }
+  ]
+}

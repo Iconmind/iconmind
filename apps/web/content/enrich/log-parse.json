@@ -1,0 +1,24 @@
+{
+  "slug": "log-parse",
+  "sourceHash": "4db848275b3fdfad",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Log parse icon for splitting raw log lines",
+  "description": "Log parse icon stands for breaking a raw log line into named fields, used in pipeline editors and query builders.",
+  "overview": "Log parsing turns an unstructured line into named fields a query or alert can use. For a product team this is the step between collecting logs and doing anything useful with them, so the icon marks where a pattern is defined and its parts are pulled out. It shows up in pipeline builders, parsing rule editors and anywhere a raw line is mapped to fields.",
+  "useCases": [
+    "The pattern editor where a grok rule maps a raw line to named fields",
+    "A pipeline step card in a log processing flow, between ingest and indexing",
+    "The preview panel that shows a sample line split into its extracted fields"
+  ],
+  "faqs": [
+    {
+      "q": "What does the log parse icon mean?",
+      "a": "It represents taking a raw log line and breaking it into separate named fields, the step that makes collected logs searchable and usable in queries."
+    },
+    {
+      "q": "Where does a log parse icon belong in an interface?",
+      "a": "Next to parsing rules, pipeline steps and field extraction previews, wherever a user defines how a raw line is split into its parts."
+    }
+  ]
+}

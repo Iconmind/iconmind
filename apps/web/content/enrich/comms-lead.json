@@ -1,0 +1,24 @@
+{
+  "slug": "comms-lead",
+  "sourceHash": "d8e5b4ee71e8d496",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Comms lead icon for incident status updates",
+  "description": "A comms lead icon marks the role that keeps everyone informed during an incident, shown beside the owner field on a status page.",
+  "overview": "During an incident, someone has to own the messages that go out to customers, support and the rest of the company. The comms lead is that role, and the icon marks it wherever a team records who is doing what. It appears in incident channels, on status pages and in postmortem notes, so the name and the updates stay tied to one person.",
+  "useCases": [
+    "The role picker on an incident dashboard, next to the incident commander",
+    "A status page banner naming who is posting customer updates",
+    "The assignments section of a postmortem, listing who handled communications"
+  ],
+  "faqs": [
+    {
+      "q": "What does the comms lead role mean in an incident?",
+      "a": "It is the person who tells everyone else what is going on: customers, support and internal teams. The icon marks that role in incident records and status updates."
+    },
+    {
+      "q": "Where should a comms lead icon appear in an incident tool?",
+      "a": "Next to the role assignment on the incident view, on the status page where updates are published, and in the postmortem notes that record who handled communications."
+    }
+  ]
+}

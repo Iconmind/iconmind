@@ -1,0 +1,24 @@
+{
+  "slug": "invoice-void",
+  "sourceHash": "05ff43b1cb40e8dd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Void invoice icon for cancelled bills",
+  "description": "A void invoice icon stands for a bill cancelled before it was paid, used in billing tables to mark a record as closed.",
+  "overview": "A void invoice is a bill that was cancelled before anyone paid it, and the record stays in the system so the history is complete. In a billing product it appears wherever someone reviews invoices: the account's invoice list, a single invoice's detail view, and the audit trail of billing changes.",
+  "useCases": [
+    "The status column of an account's invoice history, where a cancelled bill is flagged",
+    "The detail view of a single invoice that was cancelled before payment",
+    "A billing audit log entry recording that an invoice was voided"
+  ],
+  "faqs": [
+    {
+      "q": "What does a void invoice mean?",
+      "a": "It is an invoice cancelled before it was paid. The record stays in the billing system so the history shows the bill was issued and then voided."
+    },
+    {
+      "q": "When should a billing screen use the void invoice icon?",
+      "a": "Use it wherever an invoice has been cancelled before payment, such as the status column of an invoice list or the detail view of a single voided bill."
+    }
+  ]
+}

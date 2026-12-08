@@ -1,0 +1,24 @@
+{
+  "slug": "gps-fix",
+  "sourceHash": "e717fb3b240cf0f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "GPS fix icon for position locked status",
+  "description": "The GPS fix icon stands for a confirmed position lock, used in map headers and location apps while a signal is acquired.",
+  "overview": "A GPS fix means the device has locked onto a position, so the coordinates it reports can be trusted. In a product, that state decides when a map can centre on the user, when a route can start, and when location data is safe to save. The icon appears wherever the app reports its location status.",
+  "useCases": [
+    "Status bar of a navigation app while it waits for a signal to be acquired",
+    "Header of a map screen once the position is locked and centring can start",
+    "Setup step of a delivery app that confirms the driver's location before a route"
+  ],
+  "faqs": [
+    {
+      "q": "What does a GPS fix icon mean?",
+      "a": "It shows that the device has locked onto a position, so the location it reports is known and can be used for mapping or routing."
+    },
+    {
+      "q": "When should the GPS fix icon replace a searching state?",
+      "a": "Switch to it once the signal is acquired and the position is locked, so the user knows the map can centre on them and a route can start."
+    }
+  ]
+}

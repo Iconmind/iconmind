@@ -1,0 +1,24 @@
+{
+  "slug": "certificate-x509",
+  "sourceHash": "01cf13c95b87b325",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "X.509 certificate icon for TLS chain of trust",
+  "description": "The X.509 certificate icon marks a signed TLS certificate presented in a chain, used in certificate viewers and trust checks.",
+  "overview": "An X.509 certificate is the signed TLS certificate a machine presents as part of its chain. For anyone building a product, it is the object behind certificate viewers, chain displays and trust checks, and the thing users inspect when a connection needs to be verified. Teams often search for it as part of the chain of trust.",
+  "useCases": [
+    "The certificate details panel in a TLS connection inspector",
+    "The chain order view in a certificate management console",
+    "A trust status badge beside a host in a server inventory"
+  ],
+  "faqs": [
+    {
+      "q": "What does the X.509 certificate icon represent?",
+      "a": "It represents an X.509 certificate, the signed TLS certificate a machine presents in its chain. The tags tls, chain and signed describe the same object."
+    },
+    {
+      "q": "Where should an X.509 certificate icon appear in an interface?",
+      "a": "Put it where a certificate itself is shown or acted on: a certificate details panel, a chain order view or a trust status badge for a host."
+    }
+  ]
+}

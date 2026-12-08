@@ -1,0 +1,24 @@
+{
+  "slug": "git-branch-remove",
+  "sourceHash": "9b0b58567ad573c1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Git branch remove icon for branch cleanup",
+  "description": "Git branch remove icon stands for deleting a branch that is finished, shown in branch lists and merge cleanup steps.",
+  "overview": "Deleting a branch is routine housekeeping in version control: once work is merged, the branch stays around until someone removes it. The Git branch remove icon marks that action wherever a product lists branches or offers cleanup after a merge. It reads as a branch with a minus beside it, so the meaning carries without a label.",
+  "useCases": [
+    "The delete action on each row of a repository branch list",
+    "A cleanup prompt shown after a pull request is merged",
+    "The prune option in a repository settings panel for stale branches"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Git branch remove icon mean?",
+      "a": "It shows a branch with a minus beside it, meaning delete a branch that is done with. It is used for the action that removes a branch once its work is finished."
+    },
+    {
+      "q": "When should a delete branch action appear in an interface?",
+      "a": "Where a branch list or a merge result is shown, so someone can remove a branch that is done with. The minus marks removal rather than switching to the branch."
+    }
+  ]
+}

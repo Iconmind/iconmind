@@ -1,0 +1,24 @@
+{
+  "slug": "volume-mount",
+  "sourceHash": "720fa10120287e6a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Volume mount icon for container storage",
+  "description": "The volume mount icon marks persistent storage attached to a container, shown on storage settings and service configuration screens.",
+  "overview": "A volume mount is where persistent storage is attached to a container, so data written by the service survives restarts and redeploys. Teams building or operating container-based products meet it in service configuration, storage settings and deployment details, often labelled docker volume.",
+  "useCases": [
+    "The storage section of a container service configuration page",
+    "A deployment form field for attaching a named volume to a service",
+    "The mounted volume row in a container detail panel showing storage state"
+  ],
+  "faqs": [
+    {
+      "q": "What does a volume mount mean in a container setup?",
+      "a": "It is persistent storage attached to a container at the path the container expects, so data written there outlives the container itself."
+    },
+    {
+      "q": "Where does the volume mount icon appear in a product?",
+      "a": "On screens that configure or inspect container storage: service settings, deployment forms and container detail panels that list attached volumes."
+    }
+  ]
+}

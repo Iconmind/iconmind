@@ -1,0 +1,24 @@
+{
+  "slug": "tombstone",
+  "sourceHash": "f75a4b6af6952771",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tombstone icon for deleted row markers",
+  "description": "A tombstone icon labels a delete marker left behind by a removed row. It shows up in table views and change logs that track deletions.",
+  "overview": "A tombstone is a placeholder that keeps the position of a row after the row itself is gone, so downstream readers can tell a deletion happened rather than a gap. Teams building streaming pipelines, sync jobs or audit views use it to separate live records from removed ones. It also covers the soft delete case, where a row is flagged as gone but kept for history.",
+  "useCases": [
+    "The change feed panel of a streaming table, marking rows removed since the last sync",
+    "A replication status screen that lists deleted row markers waiting to be applied",
+    "The audit view of a customer record showing a soft delete entry alongside live rows"
+  ],
+  "faqs": [
+    {
+      "q": "What does a tombstone mean in a data set?",
+      "a": "It is a marker that stands in for a deleted row. The row's data is gone, but the marker keeps its place so readers of the table or stream know a deletion occurred."
+    },
+    {
+      "q": "How is a tombstone different from a soft delete?",
+      "a": "A soft delete flags a row as removed while keeping its data. A tombstone replaces the row with a marker, so the original values are no longer present in the table."
+    }
+  ]
+}

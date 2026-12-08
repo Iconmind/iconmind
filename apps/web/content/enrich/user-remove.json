@@ -1,0 +1,24 @@
+{
+  "slug": "user-remove",
+  "sourceHash": "4a98c6402c067f65",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User remove icon for deleting an account",
+  "description": "Use the user remove icon where someone is taken out of a group or has their account deleted, such as a member list or admin panel.",
+  "overview": "User remove covers the action of taking a person out of a group or closing their account. In a product it usually sits next to a name in a member list, on an admin screen, or in the menu for leaving a shared space. The minus beside the person makes the direction of the action clear at a glance, so the control reads as removal rather than a general settings change.",
+  "useCases": [
+    "The remove button beside a member's name in a team or group member list",
+    "The delete account option in a user's own account settings",
+    "The leave group action in the menu of a shared workspace or channel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the user remove icon mean?",
+      "a": "It shows a person with a minus beside them, meaning take this user out: remove them from the group or delete their account. It is used for actions that take a person away rather than add or edit one."
+    },
+    {
+      "q": "When should I use user remove instead of a plain delete icon?",
+      "a": "Use it when the thing being removed is a person, such as a member of a group or an account. A plain delete icon does not say what is being removed, while the minus beside the person names the target of the action."
+    }
+  ]
+}

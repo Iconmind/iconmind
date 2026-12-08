@@ -1,0 +1,24 @@
+{
+  "slug": "agent-report",
+  "sourceHash": "3a3f6b189c93c82c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent report icon for run summary views",
+  "description": "The agent report icon marks the summary an agent files on its work, used where a run's results and chart are shown.",
+  "overview": "An agent report is the summary an agent files on the work it has done, often with a chart that shows how a run went. In a product it belongs on the screens where someone reviews a run's results, compares outcomes or checks what an agent completed. Developers often search for it as agent analytics when they need a marker for those summary views.",
+  "useCases": [
+    "The results panel that opens when an agent run finishes",
+    "A run summary card in an agent activity feed",
+    "The analytics tab that charts outcomes across recent agent runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent report icon represent?",
+      "a": "It stands for the report an agent files on its work: a summary of a run, drawn as an agent beside a pie chart."
+    },
+    {
+      "q": "Where should an agent report icon appear in an interface?",
+      "a": "On screens that show a run's results, such as a results panel, a run summary card or an analytics view that charts outcomes."
+    }
+  ]
+}

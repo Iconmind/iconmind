@@ -1,0 +1,24 @@
+{
+  "slug": "agent-lock",
+  "sourceHash": "caafe0ec0d8bd1e2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent lock icon for permission scope",
+  "description": "Agent lock icon: an agent bound to its permissions and scope. Use it in agent settings, access lists and permission checks.",
+  "overview": "An agent lock means the agent runs only within the permissions and scope assigned to it, and cannot act beyond them. For anyone building an agent product, the concept covers how access is bounded and where that boundary is shown. It appears in agent settings, permission lists and access reviews, and it answers the question of what a given agent is allowed to do.",
+  "useCases": [
+    "The permissions panel of an agent settings screen, next to the scope a locked agent is held to",
+    "Access review tables that flag which agents are restricted to a fixed scope",
+    "A status badge on an agent detail page showing the agent is locked to its permissions"
+  ],
+  "faqs": [
+    {
+      "q": "What does a locked agent mean?",
+      "a": "A locked agent is one held to a fixed set of permissions and a defined scope. The lock marks that the agent cannot act outside those bounds, which matters when reviewing what an agent is allowed to reach."
+    },
+    {
+      "q": "When should the agent lock icon be used instead of a general lock?",
+      "a": "Use it where the lock refers to an agent's permissions and scope, such as agent settings or access reviews. A general lock icon covers other kinds of restriction and does not name the agent."
+    }
+  ]
+}

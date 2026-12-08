@@ -1,0 +1,24 @@
+{
+  "slug": "data-map",
+  "sourceHash": "f098bd08bcfbd6a9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data map icon for tracking personal data",
+  "description": "Use the data map icon to label screens that show where personal data travels. It fits data inventory and privacy review work.",
+  "overview": "A data map records where personal data is collected, stored and shared across a product. Builders use it to answer privacy questions and keep a data inventory current. It shows up in compliance documentation, review screens and flow diagrams that trace personal data between systems.",
+  "useCases": [
+    "The data inventory screen listing each store of personal data",
+    "A privacy review page that traces personal data from collection to sharing",
+    "Diagram nodes in a data flow map for a compliance audit"
+  ],
+  "faqs": [
+    {
+      "q": "What does a data map icon represent?",
+      "a": "It represents a map of personal data: where it is collected, where it is stored and where it is shared. The route across the window stands for that path through a system."
+    },
+    {
+      "q": "Where does the data map icon belong in a privacy tool?",
+      "a": "Common places are a data inventory list, a data flow diagram and a review screen that traces personal data from collection to sharing. It labels the view rather than a single record."
+    }
+  ]
+}

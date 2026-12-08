@@ -1,0 +1,24 @@
+{
+  "slug": "think-longer",
+  "sourceHash": "25e0b17679ff9c43",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Think longer icon for reasoning time budgets",
+  "description": "Give the model more time to answer: the Think longer icon stands for reasoning time and budget controls in an inference interface.",
+  "overview": "Reasoning time is a setting builders expose when a model can spend longer working out an answer before it replies. The Think longer control lets a user raise that budget, so the interface needs a mark that reads as waiting on purpose rather than a stalled request. It shows up wherever inference options are set, from a chat composer to an evaluation run.",
+  "useCases": [
+    "The reasoning effort slider in an inference settings panel",
+    "A chat composer option to allow extended thinking before the reply",
+    "The time budget field on a model evaluation run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Think longer icon mean?",
+      "a": "It marks a control that gives the model more time to answer, covering reasoning effort and the thinking budget behind an extended thinking mode."
+    },
+    {
+      "q": "Where does a Think longer control belong in an interface?",
+      "a": "Next to inference options such as a reasoning effort slider or a time budget field, and in a chat composer where a user can allow extended thinking before the reply."
+    }
+  ]
+}

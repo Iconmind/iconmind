@@ -1,0 +1,24 @@
+{
+  "slug": "aisle",
+  "sourceHash": "5023159ba189ba79",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Aisle icon for store layout and aisle numbers",
+  "description": "The aisle icon marks a shelving run inside a store, used on floor plans and wayfinding screens to show where products sit.",
+  "overview": "An aisle is a shelving run inside a shop, and it is the unit most store layouts are organised around. For a product team, the concept matters when a store map, a pick list or a shelf label has to point someone to a specific section of the floor. It shows up in wayfinding screens, staff picking tools and planograms that describe where goods are kept.",
+  "useCases": [
+    "The store map screen of a shopping app, marking each shelving run a shopper can walk down",
+    "A pick list in a staff app that names the aisle number for each item on an order",
+    "The floor plan editor used by store managers to lay out shelving runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the aisle icon represent in a store layout?",
+      "a": "It stands for one shelving run inside a shop, the space a shopper walks down to reach products. On a floor plan or store map it marks that run and the goods kept in it."
+    },
+    {
+      "q": "When should a store map use an aisle icon instead of a shop icon?",
+      "a": "Use the aisle icon when the screen points to a specific shelving run, such as an aisle number on a pick list. A shop icon suits a whole storefront or store entry, not a single run inside it."
+    }
+  ]
+}

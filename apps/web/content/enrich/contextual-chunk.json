@@ -1,0 +1,24 @@
+{
+  "slug": "contextual-chunk",
+  "sourceHash": "3b1ce6ec7c4943c4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Contextual chunk icon for situated retrieval",
+  "description": "Contextual chunk icon: a retrieved passage shown with the header that explains it. It marks chunk previews and retrieval debug panels.",
+  "overview": "A contextual chunk is a passage that travels with the context explaining it, so a retrieval step can return text that still makes sense once it is lifted out of the source document. In a product it shows up wherever chunks are listed, previewed or configured, such as retrieval settings and search debugging panels.",
+  "useCases": [
+    "The chunk preview panel in a retrieval settings screen",
+    "A search debugging view listing each retrieved passage with its header",
+    "The document indexing step where chunks are prepared for retrieval"
+  ],
+  "faqs": [
+    {
+      "q": "What does a contextual chunk mean in retrieval?",
+      "a": "It is a chunk sent together with the context that explains it, such as a header, so the passage keeps its meaning after it is pulled from the source document."
+    },
+    {
+      "q": "Where would a contextual chunk icon appear in a search product?",
+      "a": "Next to any passage shown with its explaining context, including chunk preview lists, retrieval settings and search debugging views."
+    }
+  ]
+}

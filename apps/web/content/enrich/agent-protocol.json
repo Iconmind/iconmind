@@ -1,0 +1,24 @@
+{
+  "slug": "agent-protocol",
+  "sourceHash": "23f27cd633ee4292",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent protocol icon for message exchange rules",
+  "description": "Agent protocol icon: the agreed rules two agents follow when they exchange messages, used where a handshake or contract is configured.",
+  "overview": "When two agents exchange messages, they need a shared set of rules both sides accept: what a message looks like, what counts as a valid reply, and when the exchange is done. This concept covers that agreement, often called a contract or schema, and the handshake that confirms both sides are ready. It appears in setup screens and connection status views.",
+  "useCases": [
+    "The connection setup screen where two agents confirm a shared message schema",
+    "A handshake status indicator on an agent to agent integration panel",
+    "The contract details view for an established agent channel"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent protocol mean in an interface?",
+      "a": "It is the agreed set of rules two agents follow when they exchange messages, covering message shape, valid replies and when the exchange is complete. The icon marks where that agreement is set up or shown."
+    },
+    {
+      "q": "Is this icon the same as an a2a handshake?",
+      "a": "It can represent that: people searching for a2a, contract or handshake are looking at the same idea, two agents agreeing on how they talk before messages flow. Use it wherever that agreement is configured or confirmed."
+    }
+  ]
+}

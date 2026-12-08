@@ -1,0 +1,24 @@
+{
+  "slug": "dedupe-window",
+  "sourceHash": "99c005de7d4345c2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dedupe window icon for duplicate suppression",
+  "description": "The dedupe window icon marks a duplicate dropped inside the window. It labels automation triggers and suppression settings.",
+  "overview": "A dedupe window is the span of time in which a repeat of the same event is treated as a duplicate and dropped. For someone building an automation product, it is the setting that stops one alert or ticket from firing twice. It shows up in trigger configuration, event filter rules and suppression settings.",
+  "useCases": [
+    "The window length field on an automation trigger form",
+    "An event filter rule that drops repeated alerts",
+    "A suppression settings panel for duplicate notifications"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dedupe window mean?",
+      "a": "It is the window in which a repeat of the same event is recognised as a duplicate. Anything seen again inside that window is dropped rather than processed a second time."
+    },
+    {
+      "q": "When should I show the dedupe window icon?",
+      "a": "Show it wherever duplicate suppression is configured or explained: trigger settings, event filter rules and suppression panels, so the drop rule is clear at a glance."
+    }
+  ]
+}

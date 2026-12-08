@@ -1,0 +1,24 @@
+{
+  "slug": "shared-memory",
+  "sourceHash": "37b04d2923ff1b6b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shared memory icon for multi-agent context",
+  "description": "Shared memory icon stands for one memory store that several agents read from, shown in agent setup screens and context panels.",
+  "overview": "Shared memory means several agents work from the same stored context instead of each keeping its own copy. For a product team it marks the place where that common store is set up, inspected or pointed at, so agents stay consistent. Searches for common memory and team memory lead here.",
+  "useCases": [
+    "The context panel of an agent configuration screen where a shared store is selected",
+    "A settings row that toggles a common memory on for a group of agents",
+    "The status area of a multi-agent run that shows which memory the agents read"
+  ],
+  "faqs": [
+    {
+      "q": "What does the shared memory icon mean?",
+      "a": "It marks one memory store that several agents read from, rather than a separate memory kept by each agent."
+    },
+    {
+      "q": "Where does a shared memory icon appear in an agent tool?",
+      "a": "It usually sits in agent configuration and context panels, next to the control that selects or shows the common memory the agents read."
+    }
+  ]
+}

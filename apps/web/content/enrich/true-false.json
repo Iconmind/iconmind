@@ -1,0 +1,24 @@
+{
+  "slug": "true-false",
+  "sourceHash": "4ce1c23f87dbec66",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "True or false icon for quiz answer choices",
+  "description": "The true or false icon marks a two-option question where one answer is correct, used in quizzes and forms.",
+  "overview": "For anyone building a course or a quiz, true or false means a question with two answers where exactly one is correct. The icon shows that choice as a tick and a cross, so a learner can tell at a glance what kind of question they are on. It appears in question lists, answer buttons and result summaries.",
+  "useCases": [
+    "The answer buttons on a quiz question that offers a tick or a cross",
+    "A question type label in the course builder's question list",
+    "The result summary that marks each answer right or wrong"
+  ],
+  "faqs": [
+    {
+      "q": "What does the true or false icon mean?",
+      "a": "It stands for a question with two possible answers, one true and one false. The tick and cross show that only one of the two is correct."
+    },
+    {
+      "q": "Where should a true or false icon go in a quiz interface?",
+      "a": "Place it beside the question text or on the answer controls, so the learner sees that the choice is between two options before answering."
+    }
+  ]
+}

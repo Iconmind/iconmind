@@ -1,0 +1,24 @@
+{
+  "slug": "cascade-delete",
+  "sourceHash": "93b0a6c376e8d0c9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cascade delete icon for parent and child rows",
+  "description": "Removing a parent row takes its children with it. The cascade delete icon labels that rule in schema editors and delete confirmations.",
+  "overview": "Cascade delete describes what happens to child rows when their parent row is removed: they go too. For anyone building a product on a relational database, it is a decision to make on every foreign key, because a delete can quietly spread through linked tables. It shows up in schema editors, migration files and delete confirmation dialogs that warn a removal will take dependent records with it. Developers also search for it as on delete cascade when writing constraints.",
+  "useCases": [
+    "The foreign key settings panel in a schema editor, next to the on delete rule",
+    "A delete confirmation dialog warning that dependent child rows will also be removed",
+    "A migration file annotation marking the cascade rule on a parent table constraint"
+  ],
+  "faqs": [
+    {
+      "q": "What does cascade delete mean in a relational database?",
+      "a": "It is a referential action: when a parent row is deleted, the database also deletes the child rows that reference it, rather than blocking the delete or leaving them orphaned."
+    },
+    {
+      "q": "Where would I use a cascade delete icon in a product?",
+      "a": "Next to foreign key options in a schema editor, in warnings on delete dialogs, and in migration notes, anywhere a developer needs to see that child rows will go with the parent."
+    }
+  ]
+}

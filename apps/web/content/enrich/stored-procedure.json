@@ -1,0 +1,24 @@
+{
+  "slug": "stored-procedure",
+  "sourceHash": "35bc608544d1cff6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stored procedure icon for database routines",
+  "description": "A stored procedure icon stands for logic kept and run in the database. It marks saved routines in schema browsers and query editors.",
+  "overview": "A stored procedure is a named block of logic that lives in the database and executes there, so teams can call it repeatedly without resending the code. In a product it appears wherever people browse or manage database objects: schema trees, migration scripts and query editors. Developers who search for sproc or routine use it to tell saved server-side logic apart from tables and views.",
+  "useCases": [
+    "The routines folder in a database schema browser",
+    "A migration script that creates or drops a saved routine",
+    "The call statement in a query editor's autocomplete list"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stored procedure icon represent?",
+      "a": "It represents a saved routine: logic that lives in the database and runs there when called. It is used to mark these routines in schema browsers, migration scripts and query editors."
+    },
+    {
+      "q": "When should I use the stored procedure icon instead of a table icon?",
+      "a": "Use it for named routines that execute on the database server, such as a sproc listed in a schema tree. Tables and views hold data, while a stored procedure holds callable logic."
+    }
+  ]
+}

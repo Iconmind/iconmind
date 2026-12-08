@@ -1,0 +1,24 @@
+{
+  "slug": "database-add",
+  "sourceHash": "fb9ba4adfdff2878",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Database add icon for inserting a new record",
+  "description": "Insert a row or start another store: the database add icon labels the control that writes new data into a table.",
+  "overview": "For anyone building a product that stores data, adding a record or standing up another store is a routine action that needs a clear label. The database add icon marks that action wherever a user writes new data or creates a new store, so the control reads as a write rather than a view. It suits admin panels, data tools and setup screens where insert and create sit next to browse and query.",
+  "useCases": [
+    "The insert row button on a table editor in an admin panel",
+    "A create form for standing up another store in a data tool",
+    "The add record action in a database management screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the database add icon mean?",
+      "a": "It shows a database with a plus, marking the action that adds a record to a table or stands up another store. Use it for controls that write new data rather than view it."
+    },
+    {
+      "q": "When should I use it instead of a plain plus icon?",
+      "a": "Use it when the thing being added is a record or a store, so the plus reads in context. A plain plus fits generic adds, while this one names the data target."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "landing",
+  "sourceHash": "16d2b85f5284c7b4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Landing icon for arrival and descent states",
+  "description": "The landing icon marks the point where a flight reaches the ground, used on arrival boards and flight status rows.",
+  "overview": "Landing covers the moment a flight reaches the ground, the end state of a trip rather than the start. In a travel product it appears wherever a journey is closing out: arrival boards, flight status timelines and airport wayfinding. Searchers also look for it as an arriving flight or descent marker, so keep the meaning tied to that final stage.",
+  "useCases": [
+    "The arrivals column of an airport departures and arrivals board",
+    "A flight status timeline showing the descent and touchdown steps",
+    "The arrival time row on a booking confirmation screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the landing icon mean?",
+      "a": "It shows a plane coming down to the ground, so it stands for arrival, descent and the point where a flight lands."
+    },
+    {
+      "q": "When should I use the landing icon instead of a takeoff icon?",
+      "a": "Use it for arriving flights and arrival times. A takeoff icon covers departures and the start of a journey, which is a different state."
+    }
+  ]
+}

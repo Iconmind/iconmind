@@ -1,0 +1,24 @@
+{
+  "slug": "stacked-bar",
+  "sourceHash": "5368daa6c64bf436",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stacked bar icon for composition charts",
+  "description": "A stacked bar icon stands for a chart where each bar is split into segments that add up to a total, used in reports and dashboards.",
+  "overview": "A stacked bar chart shows how a total breaks into parts, with each bar split into segments that add up to the full value. In a product it appears wherever someone compares composition across categories, such as a breakdown of revenue by source or time spent by activity. The stacked bar icon labels that view in menus, chart pickers and report headers, and it is also searched as a composition chart.",
+  "useCases": [
+    "The chart type picker in a reporting tool, next to line and pie options",
+    "A dashboard panel header showing revenue split by source",
+    "The empty state of an analytics page before any segments are added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stacked bar icon represent?",
+      "a": "It represents a stacked bar chart, where each bar is built from segments on a baseline and the segments add up to the total for that bar."
+    },
+    {
+      "q": "When should I use a stacked bar icon instead of another chart icon?",
+      "a": "Use it when the view compares totals across categories and also shows how each total divides into parts, which is what segmented bars communicate."
+    }
+  ]
+}

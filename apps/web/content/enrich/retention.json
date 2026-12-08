@@ -1,0 +1,24 @@
+{
+  "slug": "retention",
+  "sourceHash": "bee838288320e498",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retention icon for cohort tracking",
+  "description": "The retention icon marks the share of a cohort still active after a set period, shown on cohort tables and lifecycle reports.",
+  "overview": "Retention measures who is still here later: the share of a cohort that stayed active after a set period. For a product team it is the counterweight to acquisition, showing whether people who signed up keep coming back. It appears on cohort tables, lifecycle reports and segment breakdowns where kept users are compared over time.",
+  "useCases": [
+    "The cohort table column that shows the share of each signup group still active",
+    "A lifecycle report card comparing kept users across weekly segments",
+    "The segment detail panel where churn inverse is tracked beside new signups"
+  ],
+  "faqs": [
+    {
+      "q": "What does the retention icon mean?",
+      "a": "It represents the share of a cohort that stayed active after a set period, so it marks kept users rather than new ones."
+    },
+    {
+      "q": "Where does a retention icon belong in an analytics interface?",
+      "a": "On cohort tables, lifecycle reports and segment panels, next to figures for kept users or the churn inverse."
+    }
+  ]
+}

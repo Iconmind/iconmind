@@ -1,0 +1,24 @@
+{
+  "slug": "description",
+  "sourceHash": "8025b7cf62874f3d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Description icon for notes and detail fields",
+  "description": "A description icon marks the longer text field where notes and detail go, used on forms and record pages.",
+  "overview": "A description field holds the longer text that does not fit in a name or a single line: notes, detail, body text. In a product it shows up wherever someone records context on a record, so the label and its icon need to read clearly next to the shorter fields above it. Searchers also reach this icon through notes and textarea.",
+  "useCases": [
+    "The notes field on a contact or company record page",
+    "A textarea in a create form, below the name input",
+    "The detail section of a task or ticket editing screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the description icon mean?",
+      "a": "It labels a longer text field beneath a name, the place where notes, detail or body text are written rather than a short single-line value."
+    },
+    {
+      "q": "When should I use it instead of a plain text field icon?",
+      "a": "Use it where the field takes several lines of notes or detail, and keep the single-line field for short values like a name or a title."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "flagged-message",
+  "sourceHash": "4b466066fe3ed008",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Flagged message icon for message review",
+  "description": "The flagged message icon marks a chat item someone reported or set aside for follow-up, used in moderation queues and inboxes.",
+  "overview": "A flagged message is a chat item that a person has marked for attention, either by a moderator reviewing a report or by a user who wants to come back to it. In a product, the symbol shows up wherever those marked items are listed, counted or reviewed, so people can find them again without searching the whole conversation. Teams building chat often add it next to the action that reports a message or flags it for follow-up.",
+  "useCases": [
+    "The moderation queue where reported messages wait for a reviewer",
+    "A badge beside a chat message a user flagged for follow-up",
+    "The filtered list of flagged messages on a support inbox"
+  ],
+  "faqs": [
+    {
+      "q": "What does a flagged message icon mean?",
+      "a": "It marks a speech bubble with a flag, standing for a message that someone flagged or reported. It signals attention: the message needs a review, a reply or a later look."
+    },
+    {
+      "q": "When should I use the flagged message icon in an interface?",
+      "a": "Use it next to actions that report or flag a message, and on badges, filters and queue rows that hold flagged or reported messages, so people can spot them at a glance."
+    }
+  ]
+}

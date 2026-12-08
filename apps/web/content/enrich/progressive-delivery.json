@@ -1,0 +1,24 @@
+{
+  "slug": "progressive-delivery",
+  "sourceHash": "6833908ed7156a98",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Progressive delivery icon for staged rollouts",
+  "description": "The progressive delivery icon marks a staged rollout, where a change reaches a larger share of users with each step.",
+  "overview": "Progressive delivery means letting a change out to a small share of users first, then raising that share step by step as confidence grows. For a product team it is the control that sits between a finished build and a full release, so a bad change reaches few people before anyone stops it. It appears in release pipelines, feature flag panels and rollout dashboards, often labelled as a gradual rollout or percentage rollout.",
+  "useCases": [
+    "The rollout step of a CI/CD pipeline, where a release is set to reach a share of users",
+    "A feature flag panel showing the current percentage of users receiving a change",
+    "The release detail screen where a staged rollout is paused or advanced to the next step"
+  ],
+  "faqs": [
+    {
+      "q": "What does progressive delivery mean?",
+      "a": "It is the practice of letting a change out to more users a step at a time. The icon shows a pipe with bars rising in it, standing for that staged release from a small share of users up to the full audience."
+    },
+    {
+      "q": "Where does a progressive delivery icon belong in an interface?",
+      "a": "Put it where a rollout is set or watched: the release step of a pipeline, a feature flag panel, or a dashboard tracking a gradual rollout as it moves from one percentage to the next."
+    }
+  ]
+}

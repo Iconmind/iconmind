@@ -1,0 +1,24 @@
+{
+  "slug": "payment-pending",
+  "sourceHash": "79417f69e6ee3abd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Payment pending icon for processing payment",
+  "description": "The payment pending icon marks a card payment that has been sent but not yet settled, shown on checkout screens and order status rows.",
+  "overview": "A payment pending state tells the person paying that the charge has gone through to the card but has not settled yet. It appears on checkout confirmation screens, order summaries and transaction lists, where the status needs to read as in progress rather than failed or complete.",
+  "useCases": [
+    "The order confirmation screen shown right after a card is charged",
+    "A transaction row in a customer's billing history marked as processing payment",
+    "The status badge on an admin order list for payments awaiting payment"
+  ],
+  "faqs": [
+    {
+      "q": "What does the payment pending icon mean?",
+      "a": "It shows a payment card with a pause under the band, standing for a card payment that has been sent but not yet settled."
+    },
+    {
+      "q": "When should I show a payment as pending rather than paid?",
+      "a": "Show it while the charge has been sent to the card but has not settled, so the status reads as in progress rather than complete."
+    }
+  ]
+}

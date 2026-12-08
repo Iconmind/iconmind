@@ -1,0 +1,24 @@
+{
+  "slug": "histogram-quantile",
+  "sourceHash": "ac645168e565f7c7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Histogram quantile icon for percentile charts",
+  "description": "The histogram quantile icon marks the estimated percentile read from bucketed data, used on metric dashboards and latency panels.",
+  "overview": "When a metric is recorded as buckets rather than raw values, a quantile has to be estimated by interpolating within the bucket that holds the target rank. That is what histogram_quantile computes, and this icon marks the result wherever it appears. Expect it on latency panels, SLO reports and alert rules that quote a percentile from a histogram.",
+  "useCases": [
+    "The latency percentile panel on a service metrics dashboard",
+    "A query editor row where histogram_quantile is applied to a bucket series",
+    "The threshold line on an alert rule that fires on an estimated percentile"
+  ],
+  "faqs": [
+    {
+      "q": "What does histogram_quantile mean?",
+      "a": "It is the name of the operation that estimates a quantile from a histogram's buckets, interpolating inside the bucket that contains the target rank."
+    },
+    {
+      "q": "Why is the result called an estimated percentile?",
+      "a": "Buckets group values into ranges, so the exact value is unknown. The quantile is estimated by interpolating within the bucket that holds the rank."
+    }
+  ]
+}

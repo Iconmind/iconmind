@@ -1,0 +1,24 @@
+{
+  "slug": "hurricane",
+  "sourceHash": "4af8417ead4c56dc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hurricane icon for storm tracking maps",
+  "description": "On weather maps and alert panels, a hurricane icon shows a tropical storm track and its eye at the centre of the spiral.",
+  "overview": "For a weather product, a hurricane icon gives a storm a single visual marker that reads at a glance on a map or in a list. It shows up in forecast maps, storm tracking views and alert banners, where the spiral and eye signal a tropical storm rather than a routine shower. Teams building weather apps also use it wherever a storm needs to stand apart from ordinary conditions.",
+  "useCases": [
+    "The storm tracking layer of a weather map, marking the eye and its path",
+    "A severe weather alert banner at the top of a forecast screen",
+    "The tropical storm entry in a list of active weather warnings"
+  ],
+  "faqs": [
+    {
+      "q": "What does the eye in the hurricane icon mean?",
+      "a": "The eye is the calm centre of the spiral. In the drawing it marks the middle of the storm, which is how a hurricane is usually shown on a weather map."
+    },
+    {
+      "q": "When should I use a hurricane icon instead of a general weather icon?",
+      "a": "Use it when the subject is a tropical storm: a storm track, a hurricane warning or an active storm list. For rain, sun or cloud, a general weather icon fits better."
+    }
+  ]
+}

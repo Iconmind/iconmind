@@ -1,0 +1,24 @@
+{
+  "slug": "filter-by-label",
+  "sourceHash": "7110d0a30398e7a7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Filter by label icon for tag filters",
+  "description": "The filter by label icon shows the control that narrows a list to items with one tag. It belongs in list headers and filter bars.",
+  "overview": "Filtering by label lets someone cut a long list down to the records that carry one tag, so a project board or inbox shows only the work that matches. The control usually opens a picker of available labels and shows the active one beside the list. Search results and admin tables use the same idea when a tag is the fastest way to narrow the set.",
+  "useCases": [
+    "The label picker above a project board that shows only cards with one tag",
+    "A filter bar on a search results page where users narrow hits by tag",
+    "The active filter chip in an inbox that limits messages to one label"
+  ],
+  "faqs": [
+    {
+      "q": "What does filter by label mean?",
+      "a": "It means narrowing a list to the items that carry one tag, so everything without that label drops out of view. The control usually opens a picker of labels and shows the chosen one beside the list."
+    },
+    {
+      "q": "When should I use a tag filter instead of search?",
+      "a": "Use it when the tag is already known and the list is long: picking a label shows the matching subset in one step. Search suits open questions where the exact term is not yet decided."
+    }
+  ]
+}

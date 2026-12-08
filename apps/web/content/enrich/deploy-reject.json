@@ -1,0 +1,24 @@
+{
+  "slug": "deploy-reject",
+  "sourceHash": "0c39e6e8b7bb39a9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reject deploy icon for a blocked release",
+  "description": "The reject deploy icon marks a deployment that was turned back at the gate, shown in release lists and pipeline status rows.",
+  "overview": "A reject deploy marker tells a team that a release was stopped at the gate rather than shipped, so the pipeline history reads correctly at a glance. It appears wherever deployment outcomes are listed: release dashboards, pipeline run rows and approval queues. Teams also search for it as a no go signal when a gate check fails and the deploy is turned back.",
+  "useCases": [
+    "The status column of a release dashboard where a deployment was turned back at the gate",
+    "An approval queue row showing a release that a reviewer blocked before it shipped",
+    "The pipeline run history, marking a deploy that stopped at the gate check"
+  ],
+  "faqs": [
+    {
+      "q": "What does the reject deploy icon mean?",
+      "a": "It stands for a deploy turned back at the gate: the release was stopped before it shipped, so the pipeline shows it as rejected rather than deployed."
+    },
+    {
+      "q": "When should a deployment be marked with this icon?",
+      "a": "Use it when a gate check or reviewer stops a deploy before release. The pipeline run and release list then show that outcome instead of a completed deployment."
+    }
+  ]
+}

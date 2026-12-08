@@ -1,0 +1,24 @@
+{
+  "slug": "cite-sources",
+  "sourceHash": "fa8d92eff8687466",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cite sources icon for referenced answers",
+  "description": "The cite sources icon marks an answer that shows where its claims came from, used beside generated text and reference lists.",
+  "overview": "When a product generates text, readers need a way to check where the claims came from. The cite sources concept covers that link between an answer and its references: a superscript mark in the text and a source list the reader can follow. It shows up in chat answers, research summaries and any generated response that points back to its references.",
+  "useCases": [
+    "The reference list under a generated answer in a chat assistant",
+    "A superscript mark beside a claim in an AI research summary",
+    "The sources panel of a referenced answer in a document tool"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cite sources icon mean?",
+      "a": "It stands for an answer that cites where its claims came from, shown as text with a superscript reference mark that points to a source."
+    },
+    {
+      "q": "Where should a citations icon appear in an interface?",
+      "a": "Next to a reference mark in generated text, at the head of a source list under an answer, or on the control that opens the sources for a claim."
+    }
+  ]
+}

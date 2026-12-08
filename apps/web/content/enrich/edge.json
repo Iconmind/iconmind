@@ -1,0 +1,24 @@
+{
+  "slug": "edge",
+  "sourceHash": "6e6fa22161f3af3a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Edge icon for compute near the user",
+  "description": "Edge icon represents compute at the network boundary near the user, used to label regions and latency settings.",
+  "overview": "Edge means compute placed at the network boundary, close to the user, instead of in a central cloud. For a product team it marks the places where requests are served locally, so a dashboard can show regions, points of presence and the latency each one adds.",
+  "useCases": [
+    "The region picker in a deployment dashboard, where each location is served at the edge",
+    "A points of presence list showing where traffic enters the network near the user",
+    "The latency panel that compares edge locations against a central cloud region"
+  ],
+  "faqs": [
+    {
+      "q": "What does the edge icon mean?",
+      "a": "It stands for compute that runs at the network boundary near the user rather than in a central cloud. It is also searched as edge compute or pop."
+    },
+    {
+      "q": "Where should the edge icon appear in an interface?",
+      "a": "Next to region and points of presence entries, in latency settings, and anywhere a dashboard shows where compute runs relative to the user."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "retention-curve",
+  "sourceHash": "6d1c79738b13305f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retention curve icon for returning user charts",
+  "description": "The retention curve icon marks a chart of returning users over time. Use it in cohort retention reports and analytics dashboards.",
+  "overview": "A retention curve shows how many users come back after their first visit, dropping at first and then levelling off. For product teams it is the quick read on whether people find a reason to return. It appears in analytics dashboards, cohort reports and the summary cards of a growth or product metrics view.",
+  "useCases": [
+    "The cohort retention chart on a product analytics dashboard",
+    "A summary card showing week one returning users",
+    "The user retention tab of a growth metrics report"
+  ],
+  "faqs": [
+    {
+      "q": "What does a retention curve show?",
+      "a": "It shows the share of users who return over time after signing up or first using a product. The curve drops and then holds steady, marking the point where a core group keeps coming back."
+    },
+    {
+      "q": "What is the difference between retention curve and cohort retention?",
+      "a": "A cohort retention chart plots a retention curve for one group of users who started at the same time. The curve is the shape of that data, and the cohort is the group it is measured on."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "customer-impact",
+  "sourceHash": "f4901dcd16804b9c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Customer impact icon for incident reports",
+  "description": "Incident views use the customer impact icon to show who is affected. It sits beside severity on status pages and postmortems.",
+  "overview": "For teams running a product, customer impact is the part of an incident that says who is being affected, not just what broke. It shows up in incident records, status pages and postmortems, where responders and support staff need to see the affected customers alongside severity. People also search for it as user impact when they want to point at the people behind an outage.",
+  "useCases": [
+    "The impact summary at the top of an incident record, beside severity",
+    "A status page update naming which customers are affected",
+    "The customer impact section of a postmortem write-up"
+  ],
+  "faqs": [
+    {
+      "q": "What does the customer impact icon mean in an incident?",
+      "a": "It marks the part of an incident that names who is being affected, so responders and support staff can see the people behind the outage rather than only the failing system."
+    },
+    {
+      "q": "When should I use the customer impact icon instead of a severity icon?",
+      "a": "Use it where the incident record or status page talks about affected customers. Severity describes how bad the incident is; customer impact describes who is feeling it."
+    }
+  ]
+}

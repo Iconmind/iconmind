@@ -1,0 +1,24 @@
+{
+  "slug": "socket-timeout",
+  "sourceHash": "1dea36b2b898023f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Socket timeout icon for no response",
+  "description": "The socket timeout icon marks a connection that got no response before the deadline. It suits timeout states in network views.",
+  "overview": "A socket timeout is what a client reports when it stops waiting for the far end to answer. For anyone building a product, it is a distinct failure: the request was sent, the deadline passed, and no response came back. It shows up in connection and read timeout settings, in request logs and in status panels that flag a host as unreachable.",
+  "useCases": [
+    "The timeout row in a connection settings form, next to the read and connect values",
+    "A request log entry flagged as a socket timeout after the deadline passed",
+    "The status badge on a host detail page showing no response from the far end"
+  ],
+  "faqs": [
+    {
+      "q": "What does a socket timeout mean?",
+      "a": "It means the far end never answered and the wait was given up once the deadline passed. The request was sent, but no response came back in time."
+    },
+    {
+      "q": "Is a socket timeout the same as a connection timeout?",
+      "a": "People search for both terms, but they describe different waits: a connection timeout is the limit on opening the connection, while a socket timeout covers waiting for the answer."
+    }
+  ]
+}

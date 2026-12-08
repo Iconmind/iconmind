@@ -1,0 +1,24 @@
+{
+  "slug": "sort",
+  "sourceHash": "b1e428bcf5e40521",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sort icon for ordering and ranking lists",
+  "description": "Sort icon marks the control that puts items in order or ranks them by a chosen key. It sits in table headers and list toolbars.",
+  "overview": "Sorting is how a product lets people decide which item comes first, whether that means alphabetical order, size or rank. The control usually sits in a table header or a list toolbar, and the icon signals that clicking it changes the sequence rather than filtering or searching. Developers also search for it as arrow-down-a-z when they need a mark for alphabetical ordering.",
+  "useCases": [
+    "The column header of a data table, showing which column currently sets the order",
+    "A list toolbar button that opens a menu of sort keys such as name, date or size",
+    "The state where a saved report is ranked by score before it is exported"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Sort icon mean?",
+      "a": "It represents putting items in order, arranging or ranking them by a chosen key. In an interface it marks the control that changes the sequence of a list or table."
+    },
+    {
+      "q": "Where should a Sort icon go in a table?",
+      "a": "In the column header that currently sets the order, or in a toolbar button that opens a menu of keys such as name, date or size. It should read as a change of sequence, not as a filter."
+    }
+  ]
+}

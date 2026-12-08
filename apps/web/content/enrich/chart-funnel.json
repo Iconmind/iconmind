@@ -1,0 +1,24 @@
+{
+  "slug": "chart-funnel",
+  "sourceHash": "daabc99e5214a2da",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Funnel chart icon for conversion stages",
+  "description": "A funnel chart icon marks the view that shows how many records survive each stage, narrowing toward conversion on dashboards.",
+  "overview": "A funnel chart answers a question product teams ask often: where do people or records fall out between the first stage and the last. It appears in analytics dashboards and reporting screens, usually next to a conversion rate or a stage by stage breakdown. Teams watching leads or a pipeline read it as drop off from one step to the next.",
+  "useCases": [
+    "The conversion summary card on an analytics dashboard",
+    "A stage by stage drop off view in a leads report",
+    "The pipeline tab of a sales reporting screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a funnel chart icon mean in an analytics interface?",
+      "a": "It marks a view where each stage is counted and the flow narrows toward conversion, so you can see how many records survive each step and where drop off happens."
+    },
+    {
+      "q": "When should I use a funnel chart instead of another chart?",
+      "a": "Use it when the data has ordered stages that narrow, such as leads moving through a pipeline. It shows the count at each stage and the drop off between them."
+    }
+  ]
+}

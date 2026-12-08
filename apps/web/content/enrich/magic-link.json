@@ -1,0 +1,24 @@
+{
+  "slug": "magic-link",
+  "sourceHash": "519e4b1288936bea",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Magic link icon for passwordless email sign-in",
+  "description": "The Magic link icon stands for a sign-in sent as a clickable link by email, so the account screen can offer passwordless entry.",
+  "overview": "A magic link lets someone sign in by clicking a link sent to their email instead of typing a password. Teams building auth flows use the symbol on login forms, email templates and account screens to show that entry happens through a link. It also appears wherever a passwordless option sits beside a standard sign-in.",
+  "useCases": [
+    "The passwordless option on a sign-in form, next to the password field",
+    "The confirmation screen telling someone to check their inbox for the sign-in link",
+    "The account settings row where email login is enabled or turned off"
+  ],
+  "faqs": [
+    {
+      "q": "What does a magic link icon mean in a login flow?",
+      "a": "It marks a sign-in method where the user enters an email address and receives a link to click, so no password is typed. The symbol usually sits on the button or option that starts that flow."
+    },
+    {
+      "q": "When should I use the magic link icon instead of a password field?",
+      "a": "Use it where the interface offers email login as the way in, such as a passwordless sign-in option or a screen asking the user to check their inbox. A password field calls for a different symbol."
+    }
+  ]
+}

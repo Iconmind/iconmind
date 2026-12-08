@@ -1,0 +1,24 @@
+{
+  "slug": "page-verified",
+  "sourceHash": "81a022dfa15117e6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Page verified icon for passed checks",
+  "description": "The Page verified icon marks a window whose checks have passed, so a page can show a clear pass state instead of a warning.",
+  "overview": "Page verified means a page has been checked and nothing failed. Teams building dashboards, admin panels or review screens use it to mark a document, record or view that came back clean, so readers can tell a passed page from one still waiting on checks. It also answers the search page ok, the plain way people describe a screen with no problems.",
+  "useCases": [
+    "The status column of a page list, on rows whose checks have passed",
+    "A confirmation banner shown after a page finishes its checks",
+    "The summary panel of a review screen, next to a page marked as ok"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Page verified icon mean?",
+      "a": "It shows a window with a check inside, standing for a page that passed its checks. Use it wherever a screen needs to report that a page came back clean."
+    },
+    {
+      "q": "When should I use Page verified instead of a warning icon?",
+      "a": "Use it when the page's checks passed and there is nothing to fix. A warning icon belongs on pages that still have problems to resolve."
+    }
+  ]
+}

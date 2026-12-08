@@ -1,0 +1,24 @@
+{
+  "slug": "wind-chill",
+  "sourceHash": "4d08f50db270d376",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Wind chill icon for feels colder temperature",
+  "description": "Wind chill icon marks the gap between the measured air temperature and how cold the moving air feels on exposed skin.",
+  "overview": "Wind chill describes how much colder the air feels once wind carries heat away from exposed skin, so a reading can sit well below the measured temperature. In a weather product it appears wherever a forecast needs to warn people about the felt cold, and it is also searched as the chill factor.",
+  "useCases": [
+    "The felt temperature line on a daily forecast card",
+    "A cold weather alert banner on a weather app home screen",
+    "The wind and temperature detail panel of a location view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the wind chill icon mean?",
+      "a": "It marks the temperature a person feels when wind moves across exposed skin, which is lower than the measured air temperature. The flake with wind lines through it shows that wind is part of the reading."
+    },
+    {
+      "q": "When should I show a wind chill icon instead of a plain temperature?",
+      "a": "Show it when the interface reports felt cold rather than the measured air temperature, such as on a forecast card or a cold weather alert. A plain temperature figure suits the raw reading."
+    }
+  ]
+}

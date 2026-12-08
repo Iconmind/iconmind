@@ -1,0 +1,24 @@
+{
+  "slug": "document-remove",
+  "sourceHash": "c6350158f116f8d1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document remove icon for deleting a file",
+  "description": "File lists use the document remove icon to show the control that drops a file from the set. It stands for deletion, not editing.",
+  "overview": "Document remove covers the moment a file leaves a set: a row in a list, an attachment, a saved item. In a product it appears wherever someone manages files and needs a clear way to drop one, so the control should read as removal rather than editing or moving. Searches for file-minus and delete document usually point here.",
+  "useCases": [
+    "The delete action on each row of a saved documents list",
+    "An attachment chip in a message composer with a control to drop the file",
+    "The confirmation step before a document is removed from a project folder"
+  ],
+  "faqs": [
+    {
+      "q": "Does the document remove icon mean delete or detach?",
+      "a": "It stands for taking a file out of a set, so it fits both deleting a document and dropping it from a list. The surrounding label and confirmation decide which one the user understands."
+    },
+    {
+      "q": "Where should a document remove icon sit in a file list?",
+      "a": "Place it on the row or attachment it affects, next to the file name, so the action reads as removing that one file rather than clearing the whole list."
+    }
+  ]
+}

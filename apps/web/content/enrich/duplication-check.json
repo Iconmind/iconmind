@@ -1,0 +1,24 @@
+{
+  "slug": "duplication-check",
+  "sourceHash": "c25bda66e2078054",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Duplication check icon for duplicate code",
+  "description": "A duplication check icon marks the step where copied code is flagged before it spreads, shown in code review and quality reports.",
+  "overview": "Duplication check covers the review step that finds code copied where it should have been shared, often called DRY. It shows up in code review panels, quality reports and refactoring tasks so a team can see repeated blocks before they spread.",
+  "useCases": [
+    "The duplication warning shown on a pull request review panel",
+    "A quality report row listing repeated blocks in a module",
+    "The refactoring task card for merging copied functions"
+  ],
+  "faqs": [
+    {
+      "q": "What does a duplication check icon mean?",
+      "a": "It marks a check that finds code copied where it should have been shared, which is the DRY principle in practice."
+    },
+    {
+      "q": "Where does a duplication check icon appear in a tool?",
+      "a": "It appears in code review panels, quality reports and refactoring tasks, next to any finding about repeated blocks."
+    }
+  ]
+}

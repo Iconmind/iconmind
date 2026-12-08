@@ -1,0 +1,24 @@
+{
+  "slug": "status-code",
+  "sourceHash": "1fb74c90b815d822",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Status code icon for HTTP response results",
+  "description": "Showing how a request went, the status code icon labels the 200, 404 or 500 result in an API response view.",
+  "overview": "A status code is the number a server sends back to say how a request went: 200 for success, 404 when nothing matches, 500 when the server fails. In a product it labels the outcome of each call, so developers can read a result at a glance without opening the raw response. It turns up in request logs, API consoles and error screens.",
+  "useCases": [
+    "The response row of an API console, next to the returned 200 or 404",
+    "A request log table where each entry shows its result code",
+    "The error state of a failed page load, showing the 500 returned"
+  ],
+  "faqs": [
+    {
+      "q": "What does a status code icon represent?",
+      "a": "It represents the number a server returns to say how a request went, such as 200 for success, 404 when no resource matches, or 500 when the server fails."
+    },
+    {
+      "q": "Where should a status code icon appear in an interface?",
+      "a": "Beside the result of a request: in an API console response row, in a request log entry, or on an error screen that reports the code returned."
+    }
+  ]
+}

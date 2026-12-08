@@ -1,0 +1,24 @@
+{
+  "slug": "fuzz",
+  "sourceHash": "f7e6b4ebb363e452",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fuzz icon for random input testing",
+  "description": "Random input testing that feeds a program chaotic data until a bug surfaces, marked by the Fuzz icon on test run screens.",
+  "overview": "Fuzz testing feeds a program random, chaotic inputs until a bug surfaces. For teams building software, it is a way to find failures that hand-written test cases miss. The icon marks fuzz runs, their configuration and the crashes they report, so a run is easy to spot in a test dashboard.",
+  "useCases": [
+    "The run configuration panel where a fuzzing job sets its input source",
+    "A results list entry for a crash found by a fuzz-test run",
+    "The status badge on a test dashboard showing a fuzz job in progress"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Fuzz icon stand for?",
+      "a": "It stands for fuzz testing: feeding a program random, chaotic inputs until it confesses a bug. The icon marks the runs, settings and crashes tied to that kind of testing."
+    },
+    {
+      "q": "Where should a fuzz-test icon appear in a test dashboard?",
+      "a": "Put it on the run configuration panel, on result entries for crashes a fuzz run found, and on the status badge of a fuzz job in progress, so random input testing is distinct from other test types."
+    }
+  ]
+}

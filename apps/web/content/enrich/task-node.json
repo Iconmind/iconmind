@@ -1,0 +1,24 @@
+{
+  "slug": "task-node",
+  "sourceHash": "7f72c59a12b20e0d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Task node icon for automation steps",
+  "description": "A task node icon marks one unit of work in a workflow graph, showing its place between the steps that come before and after it.",
+  "overview": "A task node represents a single unit of work inside a graph, making clear what comes before and after it. In product interfaces it appears wherever steps are connected, such as automation builders, job schedulers and process maps. People also search for it as a work item or step.",
+  "useCases": [
+    "The step palette in a workflow automation builder",
+    "A job scheduler timeline where each unit of work is shown as a node",
+    "The process map view that links tasks in sequence"
+  ],
+  "faqs": [
+    {
+      "q": "What does a task node represent in a workflow?",
+      "a": "It represents one piece of work in a graph, with connections showing what comes before and after it."
+    },
+    {
+      "q": "Where should the task node icon appear in an interface?",
+      "a": "Use it wherever a single step or job is shown in a connected graph, such as an automation editor or a job scheduler."
+    }
+  ]
+}

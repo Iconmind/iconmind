@@ -1,0 +1,24 @@
+{
+  "slug": "backup-tier",
+  "sourceHash": "5b6d4227ee7621fc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Backup tier icon for secondary storage copies",
+  "description": "The backup tier icon stands for a second copy held on lower-cost storage, shown in storage settings and recovery screens.",
+  "overview": "A backup tier is the copy you keep one shelf further from the fire: the same data written to cheaper storage so the primary system is not the only place it lives. In a product it appears wherever storage is planned or reviewed, from tier configuration to recovery checks, and it tells the reader that a second copy exists away from the main one.",
+  "useCases": [
+    "The storage tier list in a cloud console, next to the primary volume",
+    "A recovery plan screen that names where the secondary copy is held",
+    "The archive settings panel where a cheaper destination is chosen for copies"
+  ],
+  "faqs": [
+    {
+      "q": "What does a backup tier mean in storage?",
+      "a": "It is a copy of data kept on cheaper storage, one step away from the primary system, so the data survives if the main location is lost."
+    },
+    {
+      "q": "When should the backup tier icon appear in an interface?",
+      "a": "Wherever a second copy or secondary storage is configured, listed or checked, such as tier settings, archive destinations and recovery screens."
+    }
+  ]
+}

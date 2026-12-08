@@ -1,0 +1,24 @@
+{
+  "slug": "tab-complete",
+  "sourceHash": "1c819172d427346c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tab complete icon for accepting suggestions",
+  "description": "The Tab complete icon stands for accepting an inline suggestion with Tab, shown where autocomplete text appears in an editor.",
+  "overview": "For anyone building an editor, a prompt field or a search box, tab complete is the small contract between the product and the person typing: a suggestion is visible, and one key turns it into real text. The icon marks that moment, so it belongs wherever inline completion is offered and the user needs to know how to take it. People also reach it by searching for tab to accept.",
+  "useCases": [
+    "The inline completion hint shown at the end of a line in a code editor",
+    "A keyboard shortcut row in the settings panel for autocomplete suggestions",
+    "The prompt field of an AI assistant, where a suggested continuation waits for Tab"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Tab complete icon mean?",
+      "a": "It stands for accepting an inline suggestion with the Tab key. The drawing shows text with a tab arrow at the end of the last line, which is the point where the suggestion becomes part of what you typed."
+    },
+    {
+      "q": "Where should a tab to accept hint appear in an interface?",
+      "a": "Next to the inline completion itself, or in a shortcut list where autocomplete behaviour is explained. It tells the user that the greyed suggestion is not final until they press Tab."
+    }
+  ]
+}

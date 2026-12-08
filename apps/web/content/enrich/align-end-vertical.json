@@ -1,0 +1,24 @@
+{
+  "slug": "align-end-vertical",
+  "sourceHash": "1c8232346ec66fe3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Align end vertical icon for right edges",
+  "description": "Use the Align end vertical icon to line up selected objects against their right edge in a layout toolbar.",
+  "overview": "Align end vertical covers the action of snapping several objects to a shared right edge so a layout reads as one column. It appears in the alignment group of a design or diagram toolbar, next to the other edge and centre options, and applies to whatever selection is active on the canvas.",
+  "useCases": [
+    "The alignment group in a design toolbar, applied to a multi-object selection",
+    "A diagram editor's arrange menu, aligning cards to the right edge of the canvas",
+    "The right edge option in a layout panel for a stack of form fields"
+  ],
+  "faqs": [
+    {
+      "q": "What does align end vertical actually align?",
+      "a": "It aligns the selected objects to their right edge, so each one moves until its right side meets the same vertical line. The line sits to the right of the two boxes in the drawing."
+    },
+    {
+      "q": "When should I use align end vertical instead of align start vertical?",
+      "a": "Pick align end vertical when the right sides of your objects should share a line, such as a column of cards against a panel edge. Align start vertical does the same job on the left side."
+    }
+  ]
+}

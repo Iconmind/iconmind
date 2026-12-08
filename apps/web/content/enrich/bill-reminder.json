@@ -1,0 +1,24 @@
+{
+  "slug": "bill-reminder",
+  "sourceHash": "290a73b8d32d9b25",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bill reminder icon for payment due dates",
+  "description": "A bill reminder icon flags an unpaid slip so it stays visible, used on payment screens and wallet lists.",
+  "overview": "A bill reminder is a marker that keeps an unpaid slip in front of the person who owes it, so a due date does not pass unnoticed. In a finance or wallet product it appears wherever a bill is listed, flagged or scheduled, and it tells the user at a glance that action is still needed. Teams often search for it as a payment reminder when building alerts and due date views.",
+  "useCases": [
+    "The flagged row in a wallet's list of upcoming bills",
+    "A due date badge on a scheduled payment card",
+    "The alert banner shown when a bill is close to its deadline"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bill reminder icon mean?",
+      "a": "It stands for a bill that has been flagged so it is not forgotten, usually because it is unpaid or approaching its due date."
+    },
+    {
+      "q": "Where should a bill reminder icon appear in a wallet app?",
+      "a": "Next to unpaid bills in a list, on scheduled payment cards, and in alerts that warn about an approaching due date."
+    }
+  ]
+}

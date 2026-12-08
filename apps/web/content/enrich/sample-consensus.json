@@ -1,0 +1,24 @@
+{
+  "slug": "sample-consensus",
+  "sourceHash": "19bb23f47c71228f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sample consensus icon for majority vote",
+  "description": "The sample consensus icon marks the step where sampled answers are compared and the agreed answer is checked.",
+  "overview": "Sample consensus covers the step in inference where a model produces several sampled answers and a vote decides which one the run returns. It gives builders a way to mark that comparison in evaluation tooling, inference settings and result views, so the agreed answer is easy to tell apart from the individual samples. Teams also call this self-consistency or a majority vote.",
+  "useCases": [
+    "The voting step of an inference settings panel where the number of samples is chosen",
+    "A results view that lists each sampled answer beside the one the vote selected",
+    "An evaluation report row showing how often the samples agreed on an answer"
+  ],
+  "faqs": [
+    {
+      "q": "What does sample consensus mean in an LLM pipeline?",
+      "a": "It is the step where several sampled answers are collected and compared, and the answer they agree on is checked and returned as the result of the run."
+    },
+    {
+      "q": "How is sample consensus different from a single sample?",
+      "a": "A single sample returns one answer from the model. Sample consensus collects several sampled answers, then uses a vote to pick the one they agree on."
+    }
+  ]
+}

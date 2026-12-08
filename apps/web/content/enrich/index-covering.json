@@ -1,0 +1,24 @@
+{
+  "slug": "index-covering",
+  "sourceHash": "3dc48ccacbe64d12",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Covering index icon for index-only scans",
+  "description": "A covering index icon stands for a query answered from the index alone. It appears in query plans and index tuning views.",
+  "overview": "A covering index holds every column a query needs, so the database can answer from the index alone and skip the table read. For anyone building data tools, that is a plan detail worth surfacing: it explains why one query is fast and another is not. It shows up in query plan viewers, index tuning screens and schema documentation.",
+  "useCases": [
+    "The plan node in a query viewer that reports an index-only scan",
+    "An index tuning panel listing included columns for a proposed index",
+    "Schema documentation noting which queries a table's indexes already cover"
+  ],
+  "faqs": [
+    {
+      "q": "What does a covering index mean?",
+      "a": "It is an index that contains every column a query needs, so the query is answered from the index without touching the table."
+    },
+    {
+      "q": "When would I show this icon in a query plan?",
+      "a": "When the plan reports an index-only scan, meaning the index alone answered the query and no table read took place."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "run-faster",
+  "sourceHash": "b4c9ca76e2c905bd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Run faster icon for speeding up a job",
+  "description": "The run faster icon marks the control that speeds up a job or switches a run into fast mode in a testing or build interface.",
+  "overview": "When a build or test job can take a long time, people look for a way to push it through sooner. The run faster concept covers the control that starts a quicker run or turns on fast mode for a job, so the action reads clearly next to a standard run button. It appears on run cards and job toolbars where speed matters more than a full pass.",
+  "useCases": [
+    "The run card of a test job, beside the play button that starts it",
+    "A job toolbar button that switches the current run into fast mode",
+    "The confirmation step before re-running a slow job with speed turned up"
+  ],
+  "faqs": [
+    {
+      "q": "What does the run faster icon mean?",
+      "a": "It stands for quicker execution: a run card with a double chevron under its play, used to speed a run up or turn on fast mode for a job."
+    },
+    {
+      "q": "Where should a speed up job control sit in an interface?",
+      "a": "Put it on the run card or job toolbar, next to the standard play control, so people can see the faster option at the point where they start a run."
+    }
+  ]
+}

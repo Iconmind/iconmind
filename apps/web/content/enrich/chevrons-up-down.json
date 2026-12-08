@@ -1,0 +1,24 @@
+{
+  "slug": "chevrons-up-down",
+  "sourceHash": "36b3759aaa19f27f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chevrons up down icon for sorting lists",
+  "description": "Sorting a table column or opening a collapsed panel: the chevrons up down icon signals that a control works in both directions.",
+  "overview": "A chevrons up down icon tells people that a control can move in two directions: sorting a column ascending or descending, or opening and closing a section. It belongs on table headers, dropdown triggers and disclosure rows, where the direction is not fixed until the user chooses. Searchers also reach it as an expand collapse symbol, so keep the meaning consistent wherever it appears.",
+  "useCases": [
+    "The sortable header of a data table, showing that a column can be ordered either way",
+    "The trigger of a select field that opens a list of options",
+    "A disclosure row in a settings panel that expands to show more fields"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chevrons up down icon mean?",
+      "a": "It represents a control that works in both directions, such as sorting a column ascending or descending, or expanding and collapsing a section."
+    },
+    {
+      "q": "When should I use it instead of a single arrow?",
+      "a": "Use it where the direction is not fixed yet, like a sortable table header or a select trigger. A single arrow suits a control that only moves one way."
+    }
+  ]
+}

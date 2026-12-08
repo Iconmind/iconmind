@@ -1,0 +1,24 @@
+{
+  "slug": "unfollow",
+  "sourceHash": "9855f60ff939e9e2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Unfollow icon for stop following a person",
+  "description": "Unfollow icon shows the action that stops following an account. It appears on profile screens and in follower lists.",
+  "overview": "Unfollow means removing an account from the set of people whose posts appear in your feed, without blocking or reporting them. In a product it shows up wherever a follow state can be reversed: profile headers, follower and following lists, and the menus attached to a post or a suggested account. People also arrive here searching for stop following or drop them, so the icon should read as a reversal of the follow control rather than a removal of the person.",
+  "useCases": [
+    "The follow button on a profile header, toggled to its unfollow state",
+    "The row menu in a following list, next to each account you already follow",
+    "A suggested accounts card, where a followed account offers stop following"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Unfollow icon mean?",
+      "a": "It marks the action that stops following an account, so its posts no longer appear in your feed. The line taken through it signals a reversal of the follow state, not a block or a report."
+    },
+    {
+      "q": "When should I show an unfollow icon instead of a follow icon?",
+      "a": "Show it wherever the current state is already following: profile headers, following lists and menus on suggested accounts. The same control switches between the two states as the person follows or stops following."
+    }
+  ]
+}

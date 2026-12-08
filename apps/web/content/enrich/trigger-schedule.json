@@ -1,0 +1,24 @@
+{
+  "slug": "trigger-schedule",
+  "sourceHash": "c66a66cf81719e9e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scheduled trigger icon for cron and timers",
+  "description": "A scheduled trigger icon stands for work that starts on a clock rather than a person, as used in cron and timer settings.",
+  "overview": "A scheduled trigger is the point where a clock, not a person, starts a job. In a product it shows up as the trigger type on an automation step, as a badge on a job that runs on a cron, and as a marker on recurring or nightly tasks in a run history.",
+  "useCases": [
+    "The trigger type selector on an automation step that runs on a cron",
+    "The status badge on a job listed as nightly or every hour in the run history",
+    "The schedule field in a settings panel where a recurring task is set to a timer"
+  ],
+  "faqs": [
+    {
+      "q": "What does the scheduled trigger icon mean?",
+      "a": "It stands for a trigger that a clock fires, on a cron or a timer, rather than one a person starts. Use it to label timed and recurring automation."
+    },
+    {
+      "q": "When should I use the scheduled trigger icon instead of a manual trigger?",
+      "a": "Use it where the job starts on a cron or a timer, such as a nightly run or an every hour task. A manual trigger means someone starts the job by hand."
+    }
+  ]
+}

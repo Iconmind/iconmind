@@ -1,0 +1,24 @@
+{
+  "slug": "dependency-audit",
+  "sourceHash": "27f4e93691a21b90",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dependency audit icon for package checks",
+  "description": "A dependency audit icon stands for checking every package in a project against known problems, shown on report and scan screens.",
+  "overview": "A dependency audit is the step that compares every package a project pulls in against known problems, so a team can see which ones need attention. In a product it appears wherever that check is run or reported: scan controls, results tables and the summary a build shows before release. People also reach for it when they search for npm audit or an SBOM check.",
+  "useCases": [
+    "The results table of a dependency audit report, beside each flagged package",
+    "A scan button in the security panel of a package manager",
+    "The build summary that lists vulnerable packages before a release"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dependency audit icon mean?",
+      "a": "It shows a clipboard with a shield on it: every package in a project checked against known problems. Use it wherever a scan or its results are shown."
+    },
+    {
+      "q": "Where does a dependency audit icon belong in an interface?",
+      "a": "On the controls and screens for the check itself: the button that starts a scan, the report that lists flagged packages, and any summary that warns about vulnerable packages before a release."
+    }
+  ]
+}

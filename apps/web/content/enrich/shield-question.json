@@ -1,0 +1,24 @@
+{
+  "slug": "shield-question",
+  "sourceHash": "7eacafdb6da50444",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shield question icon for unverified security",
+  "description": "The shield question icon marks protection that is unknown or a policy not yet decided, shown beside items awaiting review.",
+  "overview": "When a product cannot yet say whether something is protected, the shield question icon gives that state a visible mark. It fits review queues, policy drafts and asset lists where the security decision is still open. Developers and designers also search for it as unknown protection, a label that reads clearly at a glance.",
+  "useCases": [
+    "The pending row of a security review queue where no policy has been set",
+    "A policy draft screen showing a rule that is not yet decided",
+    "Asset inventory entries whose protection status is still unknown"
+  ],
+  "faqs": [
+    {
+      "q": "What does the shield question icon mean?",
+      "a": "It shows a shield with a question mark on it, standing for protection that is unknown or a policy that has not been decided yet."
+    },
+    {
+      "q": "When should I use the shield question icon instead of a plain shield?",
+      "a": "Use it when the security state is unverified or undecided, and a plain shield when protection is confirmed."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "summarise-turn",
+  "sourceHash": "7f7c8a636539448d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Summarise turn icon for summary memory",
+  "description": "The summarise turn icon stands for keeping a conversation turn as its gist, used where a chat history is condensed to save context.",
+  "overview": "Conversation turns pile up, and at some point the context window has to hold less than everything that was said. Summarising a turn keeps its gist and drops the rest, so later prompts still carry the thread without the bulk. In a product this shows up in chat history views, memory settings and any place where stored turns are condensed before the next request.",
+  "useCases": [
+    "The memory settings panel where older turns are condensed before the next request",
+    "A chat history view marking turns that were stored as a summary rather than full text",
+    "The context window meter showing which turns were condensed to fit the budget"
+  ],
+  "faqs": [
+    {
+      "q": "What does the summarise turn icon mean?",
+      "a": "It marks a conversation turn that has been boiled down to its gist, so the context window carries the point of the exchange instead of the full text."
+    },
+    {
+      "q": "Where does a summarise turn action belong in an interface?",
+      "a": "Usually next to stored turns in a chat history or memory panel, where a developer or user decides which turns to condense before the next request."
+    }
+  ]
+}

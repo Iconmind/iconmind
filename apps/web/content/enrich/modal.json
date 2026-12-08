@@ -1,0 +1,24 @@
+{
+  "slug": "modal",
+  "sourceHash": "bac997ce82a82d34",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Modal icon for dialog overlays",
+  "description": "Use the modal icon where a dialog must be dismissed first, such as a confirmation step or a blocking overlay.",
+  "overview": "A modal is a dialog that sits above the page and holds the user's attention until it is closed. In a product it marks the moment a task pauses for a decision, a short form or a warning, so the screen behind stays visible but inactive. Teams also search for it as an overlay window when they mean the same pattern.",
+  "useCases": [
+    "The delete confirmation dialog in a file manager, where the choice must be made before anything else",
+    "A settings panel opened over a dashboard that the user closes to return to the page",
+    "The sign-in prompt shown over a checkout page when a session has expired"
+  ],
+  "faqs": [
+    {
+      "q": "What does a modal icon mean in an interface?",
+      "a": "It stands for a dialog card floating over the page behind it, a modal that must be dismissed before the user can carry on with the screen underneath."
+    },
+    {
+      "q": "When should I use a modal icon instead of a plain window icon?",
+      "a": "Use it when the dialog blocks the page until it is closed, as in a confirmation or sign-in prompt. A plain window icon suits a panel that sits alongside the work rather than over it."
+    }
+  ]
+}

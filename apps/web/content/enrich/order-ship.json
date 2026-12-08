@@ -1,0 +1,24 @@
+{
+  "slug": "order-ship",
+  "sourceHash": "d61abed16600179c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Ship order icon for order shipped status",
+  "description": "Marking an order as shipped is what the ship order icon means, and it sits on order rows and fulfilment screens.",
+  "overview": "For a merchant building order management, shipping an order is the moment a paid order becomes a delivery in progress. The icon marks that state on order lists, status timelines and fulfilment queues, so staff and customers can see at a glance that the parcel has left. It also suits the action that sets the state, such as a button that marks an order as shipped.",
+  "useCases": [
+    "The status column of a merchant order list, next to orders already dispatched",
+    "A button on an order detail page that marks the order as shipped",
+    "The shipped step of a customer-facing order tracking timeline"
+  ],
+  "faqs": [
+    {
+      "q": "What does the ship order icon mean?",
+      "a": "It shows an order that has been sent: the truck carries a check in its cargo, marking the point where the order leaves the merchant and is on its way to the customer."
+    },
+    {
+      "q": "When should I use it instead of a plain truck icon?",
+      "a": "Use it where the meaning is a completed handoff, such as a shipped status or a mark as shipped action. A plain truck suits shipping settings or delivery options, where no order has been sent yet."
+    }
+  ]
+}

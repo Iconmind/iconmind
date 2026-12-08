@@ -1,0 +1,24 @@
+{
+  "slug": "saved-filter",
+  "sourceHash": "c804d438d1077416",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Saved filter icon for reusable filter views",
+  "description": "A saved filter icon stands for a filter kept for reuse, shown next to stored views in toolbars and filter panels.",
+  "overview": "A saved filter lets someone keep a set of filter conditions and apply them again without rebuilding the selection each time. In a product it usually appears in list toolbars and filter panels, next to the control that stores the current filter or opens a saved view. Use the icon where a stored filter is created, listed or applied.",
+  "useCases": [
+    "The save control in a filter panel that stores the current filter conditions",
+    "A list of saved views in the sidebar of a records table",
+    "The toolbar button that applies a reusable filter to a task list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the saved filter icon mean?",
+      "a": "It shows a bookmark with a funnel inside, standing for a filter that has been saved so it can be reused later. The funnel represents the filter and the bookmark represents the act of keeping it."
+    },
+    {
+      "q": "When should I use a saved filter icon instead of a plain filter icon?",
+      "a": "Use it when the action or state is about a filter that has been stored for reuse, such as a saved view in a sidebar or a save control in a filter panel. A plain filter icon suits opening or editing filter conditions."
+    }
+  ]
+}

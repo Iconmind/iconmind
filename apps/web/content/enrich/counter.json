@@ -1,0 +1,24 @@
+{
+  "slug": "counter",
+  "sourceHash": "86b63c6193555905",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Counter icon for running tallies and totals",
+  "description": "The counter icon marks a running tally, a number that only ever goes up. Use it beside totals and increment controls.",
+  "overview": "A counter is a number that only ever goes up, so a developer uses it to track a running tally without a reset. In a product it appears beside totals on analytics screens, next to increment controls, and on readouts that record how many times something has happened. People also search for it as an odometer.",
+  "useCases": [
+    "The total row of an analytics dashboard that sums events since launch",
+    "A plus button that increments a quantity field in a settings form",
+    "The visit count readout on a link tracking panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does a counter icon represent?",
+      "a": "It represents a number that only ever goes up, a running tally. It is used wherever a total accumulates, such as event counts or quantity fields."
+    },
+    {
+      "q": "When should I use a counter icon instead of a gauge?",
+      "a": "Use it for a value that only goes up and never resets, such as a running tally or total. A gauge suits a value that moves up and down within a range."
+    }
+  ]
+}

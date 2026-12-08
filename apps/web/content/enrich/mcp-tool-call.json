@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-tool-call",
+  "sourceHash": "146b86e93d51c7b5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP tool call icon for invoking a server tool",
+  "description": "An MCP tool call icon marks the moment the model asks a server to run one of its tools, shown in request logs and call traces.",
+  "overview": "An MCP tool call is the request a model sends to a server asking it to run one of the tools that server exposes. For anyone building an agent or a tool-using assistant, it is the unit you log, trace and debug when a request goes out and a result comes back. It shows up in call traces, request logs and the panels where arguments are inspected before a tool runs.",
+  "useCases": [
+    "The request log of an agent session, listing each call the model sent to a server",
+    "A trace view that expands one call to show the arguments passed to the tool",
+    "The approval step where a person reviews a pending tool request before it runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does an MCP tool call mean?",
+      "a": "It is the model asking a server to run one of the tools that server provides. The request carries the tool name and the arguments the model wants to pass."
+    },
+    {
+      "q": "Where does a tool call appear in a developer tool?",
+      "a": "Usually in a trace or request log, where each call is listed with its arguments and the result the server returned, so a failed or slow request can be found."
+    }
+  ]
+}

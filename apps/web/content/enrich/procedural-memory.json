@@ -1,0 +1,24 @@
+{
+  "slug": "procedural-memory",
+  "sourceHash": "e4ae31d9b00d64fd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Procedural memory icon for agent skill memory",
+  "description": "The procedural memory icon marks skills an agent keeps and can replay, shown in panels that list stored routines and their steps.",
+  "overview": "Procedural memory covers the routines an agent has learned and can run again without being taught from the start. In a product it appears wherever those stored procedures are listed, inspected or replayed, so a person can see what the agent knows how to do and which steps each skill follows. Searches for learned procedures often lead here.",
+  "useCases": [
+    "The skills list in an agent memory panel, showing each stored procedure",
+    "A procedure detail view that lists the steps a stored skill runs",
+    "The empty state shown before an agent has recorded any learned procedures"
+  ],
+  "faqs": [
+    {
+      "q": "What does the procedural memory icon mean?",
+      "a": "It stands for the procedures an agent remembers how to run: the skills it has learned and can replay, rather than facts it stores about the world."
+    },
+    {
+      "q": "Where should a procedural memory icon appear in an agent product?",
+      "a": "Next to any list or detail view of stored skills and their steps, such as a memory panel, a procedure detail screen or a state where no procedures have been recorded yet."
+    }
+  ]
+}

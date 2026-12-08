@@ -1,0 +1,24 @@
+{
+  "slug": "overfit-gap",
+  "sourceHash": "384fbc3e56ac1084",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Overfit gap icon for model generalisation",
+  "description": "Training loss falls while validation turns away: the overfit gap icon labels that divergence on a training dashboard.",
+  "overview": "The overfit gap is the divergence between a training curve that keeps improving and a validation curve that stops or turns upward. For anyone building a model, it is the signal to check generalisation before trusting the result. It appears on training dashboards, evaluation reports and experiment comparison views where both loss curves are plotted together.",
+  "useCases": [
+    "The loss chart on a training run dashboard, where the two curves split apart",
+    "An evaluation report section flagging a model that generalises poorly",
+    "The experiment comparison table, marking runs with a widening train val gap"
+  ],
+  "faqs": [
+    {
+      "q": "What does the overfit gap icon mean?",
+      "a": "It represents the divergence between training loss and validation loss: training keeps falling while validation turns away, which points to overfitting."
+    },
+    {
+      "q": "Where should the overfit gap icon appear in a training tool?",
+      "a": "Next to loss charts, evaluation summaries and experiment comparisons, anywhere a developer needs to see that training and validation results have separated."
+    }
+  ]
+}

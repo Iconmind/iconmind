@@ -1,0 +1,24 @@
+{
+  "slug": "desktop-agent",
+  "sourceHash": "301e57f138d5d93f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Desktop agent icon for computer use tasks",
+  "description": "Where computer use is configured, the desktop agent icon marks the agent that operates a desktop computer and its screen.",
+  "overview": "A desktop agent is an agent that operates a desktop computer, working through the screen rather than a chat window. For product teams this means a place to start, watch and stop that agent, and a clear signal of which machine it is acting on. It shows up in setup screens, run controls and activity logs for computer use and screen automation.",
+  "useCases": [
+    "The agent setup screen where a user grants access to a desktop computer",
+    "A run control panel that starts and stops screen automation tasks",
+    "The activity log entry showing which screen an agent acted on"
+  ],
+  "faqs": [
+    {
+      "q": "What does a desktop agent icon mean?",
+      "a": "It stands for an agent that operates a desktop computer, the kind of agent that carries out tasks through the screen rather than through a chat reply."
+    },
+    {
+      "q": "Where should the desktop agent icon appear in an interface?",
+      "a": "Use it wherever an agent is tied to a desktop computer: setup and permission screens, run controls, and logs that record which screen an agent worked on."
+    }
+  ]
+}

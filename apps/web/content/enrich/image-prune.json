@@ -1,0 +1,24 @@
+{
+  "slug": "image-prune",
+  "sourceHash": "3c649c848370fed7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image prune icon for removing unused images",
+  "description": "Cleanup screens use the image prune icon to mark the action that removes unused images from the host and frees space.",
+  "overview": "Image prune covers the housekeeping step in a container workflow: images that nothing references any more are removed from the host so they stop taking up space. Product teams surface it in admin and dashboard areas where storage is managed, usually as a button or menu item beside a list of images. Developers also search for it as docker prune when they want the cleanup action in a CLI companion or management tool.",
+  "useCases": [
+    "The cleanup button on a container host dashboard that lists unused images",
+    "A disk usage panel where the prune action sits beside the space each image holds",
+    "The maintenance menu of a CI runner that clears old build images between jobs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the image prune icon mean?",
+      "a": "It stands for removing images that nobody uses any more from the host, the cleanup step that clears unreferenced images and the space they take up."
+    },
+    {
+      "q": "Where should the image prune icon appear in a container tool?",
+      "a": "Place it on the action that runs the prune, such as a cleanup button on a host dashboard, a disk usage panel or a maintenance menu that clears old images."
+    }
+  ]
+}

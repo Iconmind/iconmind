@@ -1,0 +1,24 @@
+{
+  "slug": "early-checkin",
+  "sourceHash": "dde325cd8168ddc6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Early check-in icon for early hotel arrival",
+  "description": "The early check-in icon marks a request to reach the room before the standard hour, shown on booking and front desk screens.",
+  "overview": "Early check-in covers the request a guest makes to reach the room before the standard hour, and the answer the front desk gives. In a booking flow it appears as an option beside the arrival time, and on a reservation record it marks that the request was made. Staff screens use the same symbol to flag rooms that must be ready sooner, which is why the phrase check in early turns up in both guest and reception contexts.",
+  "useCases": [
+    "The arrival time field on a hotel booking form, with an option to request the room before the standard hour",
+    "A reservation record in the front desk system, flagged when the guest asked to arrive early",
+    "The room readiness list on a housekeeping screen, marking rooms needed before the usual hour"
+  ],
+  "faqs": [
+    {
+      "q": "What does the early check-in icon mean?",
+      "a": "It stands for a request to reach a hotel room before the standard arrival hour, shown as a key card with a clock whose hands sit before the hour."
+    },
+    {
+      "q": "Where should the early check-in icon appear in a booking flow?",
+      "a": "Beside the arrival time on the booking form, on the reservation record once the request is made, and on staff screens that track which rooms must be ready sooner."
+    }
+  ]
+}

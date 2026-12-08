@@ -1,0 +1,24 @@
+{
+  "slug": "fail-secure",
+  "sourceHash": "a694e65e66f05d2e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fail secure icon for safe failure states",
+  "description": "A fail secure icon marks the state where a system breaks closed, so access stays denied when something fails.",
+  "overview": "Fail secure means a system that breaks closed: if a check fails or a component stops responding, access stays denied rather than opening. For anyone building a product, the icon marks the safe failure state in security settings, access rules and error handling, and it pairs with the deny by default behaviour teams configure on purpose.",
+  "useCases": [
+    "The access policy screen where an administrator sets what happens when a check fails",
+    "An error state banner reporting that a request was denied because verification failed",
+    "The security settings panel that lists safe failure behaviour for a door or service"
+  ],
+  "faqs": [
+    {
+      "q": "What does fail secure mean?",
+      "a": "It describes a system that breaks closed: when something fails, access stays denied instead of opening. The shield with a lock shows that the safe outcome on failure is a closed state."
+    },
+    {
+      "q": "How is fail secure different from deny by default?",
+      "a": "Deny by default is the rule that access is refused unless it is granted. Fail secure is the behaviour on failure, where a fault keeps that denial in place rather than letting a request through."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "build-artifact",
+  "sourceHash": "d4c615df497e4fc3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Build artifact icon for build output",
+  "description": "A build artifact icon stands for the output a build produces, shown on release pages and download lists.",
+  "overview": "A build artifact is the file a pipeline leaves behind after a build, ready to be shipped or stored. Teams label it in release pages, download lists and pipeline summaries so people can find the output without digging through logs. It also covers the binary or bundle that a build produces and keeps for later use.",
+  "useCases": [
+    "The artifacts section of a finished pipeline run, listing the files it produced",
+    "A release page download list where each build output is offered to users",
+    "The stored output panel of a build job, showing the binary kept after the run"
+  ],
+  "faqs": [
+    {
+      "q": "What does a build artifact icon represent?",
+      "a": "It stands for the output a build leaves behind, such as a binary or bundle, kept so it can be shipped or downloaded later."
+    },
+    {
+      "q": "Where should a build artifact icon appear in a pipeline interface?",
+      "a": "Place it next to the artifacts a run produced, on release download lists, and in the panel that shows the stored output of a build job."
+    }
+  ]
+}

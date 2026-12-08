@@ -1,0 +1,24 @@
+{
+  "slug": "hybrid-weight",
+  "sourceHash": "59e72d3cf4fa195f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hybrid weight icon for search balance",
+  "description": "The hybrid weight icon stands for the split between keyword and vector search. It marks the control that sets that balance.",
+  "overview": "Hybrid search combines keyword matching with vector similarity, and the hybrid weight sets how much each side counts. For anyone building retrieval, that single value decides whether results follow exact terms or meaning, so it belongs on the settings screen where the balance is tuned and in any readout that explains why a result ranked where it did. Teams also call this alpha weighting.",
+  "useCases": [
+    "The retrieval settings panel where alpha weighting is set for a search index",
+    "A results debug view showing the keyword and vector share behind a ranking",
+    "The search configuration step of a RAG pipeline setup screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the hybrid weight control change in search?",
+      "a": "It sets how much a result depends on keyword matching and how much on vector similarity, so moving it shifts results toward exact terms or toward meaning."
+    },
+    {
+      "q": "Is hybrid weight the same as alpha weighting?",
+      "a": "Yes, alpha weighting is another name for the same setting: the balance between keyword and vector weight in a hybrid search."
+    }
+  ]
+}

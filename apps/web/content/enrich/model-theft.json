@@ -1,0 +1,24 @@
+{
+  "slug": "model-theft",
+  "sourceHash": "6105a75158ebf6b9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model theft icon for stolen weights",
+  "description": "Model theft icon: a whole trained model extracted and carried off, used in security alerts and audit logs about stolen weights.",
+  "overview": "Model theft covers the case where an entire trained model is extracted and removed, not just a copy of its outputs. For a team building an AI product, it names the risk that sits behind access controls, export limits and monitoring on model artifacts. It shows up in security dashboards, incident records and policy pages that describe extraction and stolen weights.",
+  "useCases": [
+    "The incident record for a suspected extraction of a production model",
+    "A security dashboard tile counting alerts about stolen weights",
+    "The policy page section on export limits for trained model artifacts"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model theft icon mean?",
+      "a": "It stands for the case where a whole model is extracted and walked out the door, as opposed to a partial leak. The tags steal, extract and gone describe that single event."
+    },
+    {
+      "q": "Where should I use the model theft icon in a product?",
+      "a": "Use it wherever extraction is reported or prevented: incident records, alert tiles and policy pages about stolen weights. It labels the event, so keep it off general AI feature screens."
+    }
+  ]
+}

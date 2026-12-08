@@ -1,0 +1,24 @@
+{
+  "slug": "cell",
+  "sourceHash": "5023e2cd6d7e9bac",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cell icon for one value at a row and column",
+  "description": "A cell icon marks one value at a given row and column, used in table editors, spreadsheet views and data grids.",
+  "overview": "A cell is the smallest unit of a table: one value fixed at a row and column. For anyone building a data product, it is the point where a record and a field meet, so it comes up wherever a single value is selected, edited or inspected. You will see it in spreadsheet views, data grids and schema browsers, often beside a coordinate or a single stored value.",
+  "useCases": [
+    "The selected cell in an editable data grid, shown with its row and column",
+    "A coordinate label beside one value in a spreadsheet view",
+    "The single value panel in a schema browser when a field is inspected"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cell icon represent in a table?",
+      "a": "It stands for one value at exactly this row and column, the smallest unit of a table, rather than a whole row, column or dataset."
+    },
+    {
+      "q": "Where does a cell icon appear in a data tool?",
+      "a": "It marks a selected or edited value in a data grid, a spreadsheet view or a schema browser, and often sits beside a coordinate label."
+    }
+  ]
+}

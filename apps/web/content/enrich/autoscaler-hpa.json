@@ -1,0 +1,24 @@
+{
+  "slug": "autoscaler-hpa",
+  "sourceHash": "a16079288932fe24",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Horizontal autoscaler icon for replica scaling",
+  "description": "The horizontal autoscaler icon marks replica scaling: more pods added as load climbs, seen on a cluster dashboard.",
+  "overview": "For a team running workloads on a cluster, the horizontal autoscaler is the rule that adds pods when load climbs, so capacity follows demand without manual changes. It shows up where operators watch replica counts and scaling events: workload detail panels, cluster dashboards and alert rules. Searches for scale out and HPA usually lead to this same concept.",
+  "useCases": [
+    "The replica count row on a workload detail panel, next to the current and desired pod numbers",
+    "A cluster dashboard tile listing autoscaling rules and the workloads they target",
+    "The scaling event log entry that records pods added as load climbed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the horizontal autoscaler icon mean?",
+      "a": "It stands for replica scaling: a pod with an arrow pointing sideways, showing more pods added as load climbs. It marks the rule that adjusts pod count for a workload."
+    },
+    {
+      "q": "Where does an HPA icon belong in an interface?",
+      "a": "Next to replica counts, autoscaling rules and scaling events, so operators can see at a glance which workloads scale out and how many pods they run."
+    }
+  ]
+}

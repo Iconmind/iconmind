@@ -1,0 +1,24 @@
+{
+  "slug": "calendar-down",
+  "sourceHash": "0f4008485fa8929c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Calendar down icon for moving events later",
+  "description": "Moving an event later or importing a calendar: the calendar down icon labels both actions in date pickers and event menus.",
+  "overview": "For product teams, calendar down covers two related actions: pushing an event to a later date, and pulling an outside calendar into the app. It shows up in event menus, date pickers and settings screens where a user reschedules something or subscribes to another calendar. Developers also search for it as calendar-arrow-down when wiring up a reschedule control.",
+  "useCases": [
+    "The reschedule option in an event's context menu, next to edit and delete",
+    "The import step in calendar settings where a user adds an outside calendar feed",
+    "A date picker control that shifts a task's due date to a later day"
+  ],
+  "faqs": [
+    {
+      "q": "What does the calendar down icon mean?",
+      "a": "It represents moving an event to a later date, or importing a calendar into the app. The arrow pointing down on the calendar carries both readings, so the surrounding label decides which one applies."
+    },
+    {
+      "q": "When should I use calendar down instead of a plain calendar icon?",
+      "a": "Use it for an action, such as rescheduling an event or importing a calendar, rather than for opening a date view. A plain calendar icon suits navigation to the calendar screen."
+    }
+  ]
+}

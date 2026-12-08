@@ -1,0 +1,24 @@
+{
+  "slug": "llm-trace",
+  "sourceHash": "a333b6f9c154de1b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "LLM trace icon for inspecting model spans",
+  "description": "Use the LLM trace icon on the screen that lays out each step of a model call as spans, making the whole run inspectable.",
+  "overview": "An LLM trace records every step a model call took and lays those steps out as spans, so a team can open one run and see what happened in order. In a product it usually appears in an observability view, next to a run list or a detail panel, as the entry point to inspecting a single call. People often reach it while searching for a trace view or a latency breakdown.",
+  "useCases": [
+    "The run detail panel of an LLM observability dashboard, opened from a completed call",
+    "A span waterfall on the trace view, where each step of the model call is listed in order",
+    "The inspect action on a logged run, used to step through what a model call did"
+  ],
+  "faqs": [
+    {
+      "q": "What does an LLM trace show?",
+      "a": "It lays out every step a model call took as spans, so you can inspect the run in order and see how the call was put together."
+    },
+    {
+      "q": "Where does an LLM trace icon belong in an interface?",
+      "a": "On the entry point to a trace view, such as a run list row, a detail panel header or an inspect action, where someone opens a single model call to look at its spans."
+    }
+  ]
+}

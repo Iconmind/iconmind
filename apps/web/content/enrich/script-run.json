@@ -1,0 +1,24 @@
+{
+  "slug": "script-run",
+  "sourceHash": "afe7fdf15f0995af",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Run script icon for execute and start commands",
+  "description": "Run script icon marks the control that starts a script from the first line, seen on run buttons and task lists.",
+  "overview": "For anyone building developer tools, the run script concept covers the moment a script is executed and starts going from its first line. It shows up wherever a person triggers that action: a run button above an editor, a task list in a build panel or a terminal toolbar. People also reach for it when they search for execute or npm run, since both describe the same step of starting a script.",
+  "useCases": [
+    "The run button above a code editor that executes the open file from its first line",
+    "A task list in a build panel where each entry starts a script on click",
+    "The terminal toolbar control that invokes a saved shell script"
+  ],
+  "faqs": [
+    {
+      "q": "What does the run script icon mean?",
+      "a": "It represents executing a script and starting it going from the first line. In an interface it marks the control that triggers that action, such as a run button or a task entry."
+    },
+    {
+      "q": "Where should a run script icon go in a developer tool?",
+      "a": "Place it on the control that starts execution: a run button above an editor, an entry in a task list or a terminal toolbar action. Keep it on the trigger itself so the action is clear."
+    }
+  ]
+}

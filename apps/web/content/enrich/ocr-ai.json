@@ -1,0 +1,24 @@
+{
+  "slug": "ocr-ai",
+  "sourceHash": "b9740005447e8687",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "OCR icon for reading scanned documents",
+  "description": "Use the OCR icon where a scanned page becomes editable text, such as a document import control or an extraction status row.",
+  "overview": "OCR, or optical character recognition, is the step that reads the text inside a scanned page and turns it into something a user can select, search or edit. In a product it usually sits at the start of a document workflow, on the import screen or the action that starts extraction. Label it with the OCR icon wherever a user hands over a scan and expects text back.",
+  "useCases": [
+    "The upload control on a document scanning screen that accepts a scanned page",
+    "An extraction status row showing that optical character recognition has finished",
+    "The import action in a records tool that reads text from a photographed form"
+  ],
+  "faqs": [
+    {
+      "q": "What does the OCR icon mean?",
+      "a": "It stands for optical character recognition, the process that reads a scanned page and converts the text on it into editable or searchable content."
+    },
+    {
+      "q": "Where should the OCR icon appear in an interface?",
+      "a": "Place it on the control or status that starts or reports text extraction from a scan, such as a document import button or an extraction result row."
+    }
+  ]
+}

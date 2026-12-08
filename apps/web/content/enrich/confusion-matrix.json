@@ -1,0 +1,24 @@
+{
+  "slug": "confusion-matrix",
+  "sourceHash": "6b46da53263be29a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Confusion matrix icon for class mix-ups",
+  "description": "Evaluation screens use the confusion matrix icon to show correct predictions against mixed-up classes in a classifier's results.",
+  "overview": "A confusion matrix shows, class by class, what a classifier got right and which classes it mixed up. For anyone building or reviewing a model, it turns raw predictions into a grid you can read at a glance, with true positives and false negatives visible per class. It shows up in evaluation dashboards, model reports and error analysis views.",
+  "useCases": [
+    "The evaluation dashboard of a classification model, showing correct predictions against mixed-up classes",
+    "A per-class error analysis panel where true positives and false negatives are reviewed",
+    "The model report screen summarising which classes a classifier confused most often"
+  ],
+  "faqs": [
+    {
+      "q": "What does a confusion matrix show?",
+      "a": "It lays out a classifier's predictions against the actual classes, so you can see what it got right and which classes it mixed up, including true positives and false negatives."
+    },
+    {
+      "q": "When should I use the confusion matrix icon in an interface?",
+      "a": "Use it wherever a model's classification results are reviewed: evaluation dashboards, per-class error analysis panels and model reports that break down correct and mixed-up predictions."
+    }
+  ]
+}

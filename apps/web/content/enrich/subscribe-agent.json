@@ -1,0 +1,24 @@
+{
+  "slug": "subscribe-agent",
+  "sourceHash": "99b0e552953a0299",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Subscribe agent icon for listening to feeds",
+  "description": "The subscribe agent icon marks an agent that listens to a feed and reports changes, shown in places where update alerts are set.",
+  "overview": "A subscribe agent watches a feed and wakes you when something changes, so people do not have to check back by hand. In a product it marks the place where a listener is turned on, the state of a running subscription, or the event listener agent that reports updates to a team.",
+  "useCases": [
+    "The toggle that turns on change alerts for a saved feed",
+    "A subscriptions list showing which listeners are active",
+    "The notification settings screen where a user picks what wakes them"
+  ],
+  "faqs": [
+    {
+      "q": "What does the subscribe agent icon mean?",
+      "a": "It stands for an agent that listens to a feed and wakes you when something changes, so the icon marks subscriptions and update alerts rather than a one-time action."
+    },
+    {
+      "q": "Where should a subscribe agent icon appear in an interface?",
+      "a": "Use it where a listener is switched on or shown as active: alert toggles, subscription lists and notification settings that decide what wakes a user."
+    }
+  ]
+}

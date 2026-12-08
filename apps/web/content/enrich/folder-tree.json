@@ -1,0 +1,24 @@
+{
+  "slug": "folder-tree",
+  "sourceHash": "ca54dfa4f280af6a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder tree icon for nested folders",
+  "description": "The folder tree icon stands for nested folders. It marks the sidebar or view where a directory hierarchy is shown and expanded.",
+  "overview": "A folder tree describes how a project's folders sit inside one another, from the top-level directory down to the deepest subfolder. For anyone building a file browser, code editor or document manager, the icon marks the place where that structure is shown and navigated. It also appears wherever users pick a destination folder or review where a file lives.",
+  "useCases": [
+    "The sidebar of a code editor that lists a project's folders and subfolders",
+    "The folder picker in a save dialog, showing the directory hierarchy to browse",
+    "A file manager panel where nested folders expand and collapse in place"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder tree icon mean?",
+      "a": "It represents a directory tree: folders nested inside other folders. It is used to label views and controls where that hierarchy is browsed, expanded or chosen."
+    },
+    {
+      "q": "When should I use a folder tree icon instead of a plain folder icon?",
+      "a": "Use the folder tree icon when the point is the structure of nested folders, such as a sidebar listing a project's directories. A plain folder icon suits a single folder or a simple file action."
+    }
+  ]
+}

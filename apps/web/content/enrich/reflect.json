@@ -1,0 +1,24 @@
+{
+  "slug": "reflect",
+  "sourceHash": "99cd95f9a182c7ac",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reflect icon for reviewing your own work",
+  "description": "The Reflect icon marks the point where an agent looks back at what it just did and reviews it before going on.",
+  "overview": "Reflect covers the moment an agent pauses to look back at what it just produced and check it before continuing. It appears in agent interfaces wherever a run includes a review step, so people can see that output was examined rather than passed straight on. Searches for self review or critique own work point here.",
+  "useCases": [
+    "The review step in an agent run timeline, shown after a task completes",
+    "A checkpoint marker where an agent critiques its own output",
+    "The look back stage in a reflection loop before the next action"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Reflect icon mean in an agent interface?",
+      "a": "It marks a step where the agent looks back at what it just did and reviews it before going on, so the run includes a check on its own output."
+    },
+    {
+      "q": "When should I show the Reflect icon?",
+      "a": "Show it wherever a run pauses to review finished work, such as a self review step or a checkpoint before the next action, so the look back is visible in the timeline."
+    }
+  ]
+}

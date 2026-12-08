@@ -1,0 +1,24 @@
+{
+  "slug": "shield-off",
+  "sourceHash": "2def0fa7391e4876",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shield off icon for disabled protection states",
+  "description": "Shield off icon: use it where a security control is disabled and the system is left exposed, such as a status row.",
+  "overview": "When a security control is turned off, the interface needs a clear way to say the system is now exposed. The shield off icon carries that meaning: protection is disabled, not merely paused or pending. Product teams use it wherever a user or admin can toggle a safeguard and needs to see the resulting state at a glance, such as a policy summary or an account status panel.",
+  "useCases": [
+    "Status row in a security settings page showing that endpoint protection is disabled",
+    "Warning banner on an admin dashboard when a policy has been bypassed",
+    "Account overview tile marking a profile as unprotected"
+  ],
+  "faqs": [
+    {
+      "q": "What does the shield off icon mean?",
+      "a": "It shows that protection is disabled and the system is exposed. Use it to mark a state, not an action: the safeguard is off, and the interface should make that clear to whoever is looking."
+    },
+    {
+      "q": "Where should a shield off icon appear in an interface?",
+      "a": "Anywhere a security control can be switched off and the resulting state matters: settings pages, policy summaries, status rows and warning banners that report an unprotected or disabled system."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "precision-recall",
+  "sourceHash": "112e161082c9593d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Precision-recall icon for model evaluation",
+  "description": "Precision-recall icon for the chart that shows how a classifier trades precision against recall as its threshold moves.",
+  "overview": "Precision-recall curves help a team see how a classifier behaves as its decision threshold shifts, since precision and recall pull against each other. The icon marks the chart in evaluation reports, experiment tracking views and model comparison screens, so a reader knows the plot shows that trade-off rather than plain accuracy.",
+  "useCases": [
+    "The evaluation report section that plots precision against recall for a trained classifier",
+    "A model comparison screen where two PR curves are overlaid for review",
+    "The threshold tuning panel that shows how precision and recall move together"
+  ],
+  "faqs": [
+    {
+      "q": "What does a precision-recall curve show?",
+      "a": "It plots precision against recall across the possible decision thresholds of a classifier, so you can see how the two measures trade off as the threshold moves."
+    },
+    {
+      "q": "Where does the precision-recall icon belong in a model dashboard?",
+      "a": "Next to the chart itself, in the evaluation or experiment tracking view, so readers can tell the plot apart from accuracy or loss charts."
+    }
+  ]
+}

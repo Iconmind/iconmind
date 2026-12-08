@@ -1,0 +1,24 @@
+{
+  "slug": "chart-bubble",
+  "sourceHash": "c787b07af97864ce",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bubble chart icon for three-variable plots",
+  "description": "Bubble chart icon marks a plot where point size adds a third measure to the two axes, common in analytics dashboards.",
+  "overview": "A bubble chart puts three measures on one plot: two on the axes and the third as the size of each point. For a product team it signals a view where an extra variable matters, such as volume alongside position. It appears in analytics dashboards, report builders and chart type pickers, often listed near scatter and size options.",
+  "useCases": [
+    "The chart type picker in a report builder, next to scatter and bar options",
+    "A market or segment comparison panel where each point is sized by volume",
+    "The empty state of a dashboard inviting the user to add a three-variable plot"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bubble chart icon represent?",
+      "a": "It represents a bubble chart, a plot with three measures on two axes where the size of each point carries the third value."
+    },
+    {
+      "q": "When should I use the bubble chart icon instead of a scatter icon?",
+      "a": "Use it when the chart adds size as a third variable; a plain scatter plot shows two measures only, so the bubble version signals the extra dimension."
+    }
+  ]
+}

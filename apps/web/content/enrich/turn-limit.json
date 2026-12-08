@@ -1,0 +1,24 @@
+{
+  "slug": "turn-limit",
+  "sourceHash": "0bcc351e59564b11",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Turn limit icon for capping agent turns",
+  "description": "The turn limit icon stands for a conversation budget that ends the exchange once its turns are spent, used in agent run controls.",
+  "overview": "A turn limit sets how many turns a conversation can take before it stops, which matters when you build agents that must end on a known budget. It appears in agent configuration screens and in run summaries that report why an exchange ended. Developers also search for it as max turns when they set the cap in code.",
+  "useCases": [
+    "The max turns field in an agent configuration panel",
+    "A run summary line that reports the conversation ended at its turn limit",
+    "The warning shown when a session is about to hit its conversation cap"
+  ],
+  "faqs": [
+    {
+      "q": "What does a turn limit mean for an agent conversation?",
+      "a": "It means the conversation has a budget of turns, and once that budget is spent the conversation stops rather than continuing."
+    },
+    {
+      "q": "Where does the turn limit icon appear in a product?",
+      "a": "It marks settings that cap turns and run summaries that report a conversation ended because its turn budget ran out."
+    }
+  ]
+}

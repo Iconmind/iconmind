@@ -1,0 +1,24 @@
+{
+  "slug": "context-window",
+  "sourceHash": "75ae37dc452a0e12",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context window icon for token limits",
+  "description": "Context window icon representing how many tokens a model can see and reason over at once, used in model settings and chat headers.",
+  "overview": "The context window sets how much text a model can take in and reason over in one pass, so it shapes what fits in a single request. Product teams surface it wherever people pick a model, load a long document or watch a conversation approach its limit. Searches for context length or window size usually point to the same idea.",
+  "useCases": [
+    "Model picker showing the context window next to each available model",
+    "Chat header indicator that warns when a conversation nears the token limit",
+    "Document upload screen noting how much text fits in one request"
+  ],
+  "faqs": [
+    {
+      "q": "What does the context window icon represent?",
+      "a": "It stands for how many tokens a model can see and reason over at once, which covers the prompt, the conversation so far and any documents included in the request."
+    },
+    {
+      "q": "When should a context window indicator appear in an interface?",
+      "a": "Show it wherever people choose a model, add a long document or approach the limit of a conversation, so the token span stays visible before a request is cut short."
+    }
+  ]
+}

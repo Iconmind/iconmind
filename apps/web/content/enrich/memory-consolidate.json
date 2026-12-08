@@ -1,0 +1,24 @@
+{
+  "slug": "memory-consolidate",
+  "sourceHash": "db421b9a13baef2d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory consolidate icon for compact memories",
+  "description": "Memory consolidate icon: use it where an agent merges notes into one compact memory after a session.",
+  "overview": "Memory consolidation is the step where an agent turns a pile of separate notes into one compact memory it can carry forward. For anyone building agent tools, the memory consolidate icon marks that step in settings, run logs and memory panels, so users can see when learning is being summarised rather than stored raw. It also fits controls that trigger compaction on demand.",
+  "useCases": [
+    "The memory panel of an agent settings screen, beside the control that compacts stored notes",
+    "A run log entry showing that memory consolidation finished after a session",
+    "The action menu on a saved memory, offering to summarise it into a shorter entry"
+  ],
+  "faqs": [
+    {
+      "q": "What does the memory consolidate icon mean?",
+      "a": "It stands for consolidating what an agent has learned: several notes folding into one compact memory. Use it wherever that merge or summarise step happens."
+    },
+    {
+      "q": "Where should I place a memory consolidate icon?",
+      "a": "Put it on the control or status that performs the merge, such as a compact memories button in a memory panel or a log line reporting that consolidation ran."
+    }
+  ]
+}

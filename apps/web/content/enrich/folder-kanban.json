@@ -1,0 +1,24 @@
+{
+  "slug": "folder-kanban",
+  "sourceHash": "b88dcb79b65b9d33",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder kanban icon for board directories",
+  "description": "A folder kanban icon stands for a project directory whose work is sorted into lanes, used in board views and task lists.",
+  "overview": "A folder kanban icon represents a container of work that is organised into columns rather than a flat list. Teams building project tools use it where a folder holds tasks grouped by stage, so people can tell a board directory apart from a plain file folder. It appears in sidebars, board headers and file trees.",
+  "useCases": [
+    "The sidebar entry that opens a project's board directory",
+    "A column header in a task board showing the folder that holds each lane",
+    "The empty state of a board view before any lanes are added"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder kanban icon mean?",
+      "a": "It shows a folder of work in progress sorted into lanes, so the icon stands for a project directory whose tasks are grouped into columns rather than listed flat."
+    },
+    {
+      "q": "When should I use a kanban folder icon instead of a plain folder icon?",
+      "a": "Use it when the folder opens into a board with columns, such as a project lanes view. A plain folder icon suits directories with no lane structure."
+    }
+  ]
+}

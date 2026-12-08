@@ -1,0 +1,24 @@
+{
+  "slug": "oci-artifact",
+  "sourceHash": "b6675c60b9c12455",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "OCI artifact icon for stored blobs",
+  "description": "Registry screens use the OCI artifact icon to label stored content that is not a container image, such as a chart or config blob.",
+  "overview": "An OCI artifact is any content pushed to a registry using the same distribution rules as a container image, so a chart, config file or other blob can sit next to images and be pulled the same way. For a team building a product, the concept separates image content from everything else a registry now holds. It shows up in registry browsers, artifact listings and push or pull tooling that handles non-image content.",
+  "useCases": [
+    "The artifact list in a registry browser, marking entries that are not container images",
+    "A push result in a CLI or pipeline log confirming a non-image blob was stored",
+    "The detail panel of a stored chart or config file in an artifact registry"
+  ],
+  "faqs": [
+    {
+      "q": "What does the OCI artifact icon mean?",
+      "a": "It marks content stored in a registry the way a container image is, covering anything at all, including non-image artifacts such as charts and config blobs."
+    },
+    {
+      "q": "When should I use the OCI artifact icon instead of an image icon?",
+      "a": "Use it for registry entries that are not container images, such as a chart or config blob pushed with a tool like ORAS, and keep image icons for image content."
+    }
+  ]
+}

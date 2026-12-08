@@ -1,0 +1,24 @@
+{
+  "slug": "adversarial-example",
+  "sourceHash": "08cba61d1b940e6e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Adversarial example icon for model attacks",
+  "description": "The adversarial example icon stands for input that fools a classifier while looking unchanged to a person.",
+  "overview": "An adversarial example is input that a person reads the same way as a normal sample, while the model classifies it as something else. For a team building or testing a model, it is the case that shows where a classifier can be pushed off course by small changes. It appears in security reviews, evaluation reports and dataset notes, often next to the perturbed input that caused the misclassification.",
+  "useCases": [
+    "The attack sample column of a model evaluation report",
+    "A flagged row in a dataset review where perturbed input sits beside its original label",
+    "The threat model section of an AI security assessment"
+  ],
+  "faqs": [
+    {
+      "q": "What does an adversarial example icon mean?",
+      "a": "It marks a sample that looks the same to a person but is classified as something else by a model, so the icon points to input that has been perturbed to cause a misclassification."
+    },
+    {
+      "q": "Where should the adversarial example icon appear in a product?",
+      "a": "Use it beside attack samples in evaluation reports, dataset review rows and security assessments, so readers can tell perturbed input apart from ordinary test data."
+    }
+  ]
+}

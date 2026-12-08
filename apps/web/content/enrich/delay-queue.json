@@ -1,0 +1,24 @@
+{
+  "slug": "delay-queue",
+  "sourceHash": "8ef8f9cb1448874f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delay queue icon for held messages",
+  "description": "The delay queue icon marks a queue where messages wait and are delivered later, used on scheduling and delivery screens.",
+  "overview": "A delay queue accepts a message now and delivers it at a later time, so the sender does not have to wait or reschedule by hand. In a product it shows up wherever queued work is held back: delivery settings, retry and backoff rules, and the list of messages waiting for their release time. Developers also search for it as delayed delivery, since the same concept covers any message held for later.",
+  "useCases": [
+    "The scheduled delivery field on a message composer",
+    "A queue dashboard row showing messages held until their release time",
+    "The retry delay setting on a background job configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a delay queue icon represent?",
+      "a": "It represents a delay queue: a message that has been delivered to the queue but is not yet released, held back for later. The icon marks that waiting state rather than immediate delivery."
+    },
+    {
+      "q": "Where should a delay queue icon appear in an interface?",
+      "a": "Use it wherever a queue holds messages for later, such as delivery scheduling controls, the list of messages waiting for release, and retry or backoff settings on a job configuration screen."
+    }
+  ]
+}

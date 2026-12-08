@@ -1,0 +1,24 @@
+{
+  "slug": "status-page",
+  "sourceHash": "4b53e8f2e0649227",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Status page icon for public system status",
+  "description": "The status page icon marks the public view of system health that customers check during an incident.",
+  "overview": "A status page gives customers one place to see whether each service is up, degraded or down, so support does not have to answer the same question during an incident. Teams link to it from their app, their docs and their incident updates, and it often carries a short history of recent incidents. People also find it by searching for public status or system status.",
+  "useCases": [
+    "The header link to the public status page on a SaaS dashboard",
+    "The banner shown during an outage that points customers to live service health",
+    "The incident history section listing past outages and their resolution times"
+  ],
+  "faqs": [
+    {
+      "q": "What does a status page icon mean?",
+      "a": "It stands for a public view of system health: a panel listing services with lights that show what is up and what is not, so customers can check during an incident."
+    },
+    {
+      "q": "Where should a status page icon link in a product?",
+      "a": "Common places are the app header, the footer, the documentation and any incident banner, so customers can reach live service health from wherever they notice a problem."
+    }
+  ]
+}

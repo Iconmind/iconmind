@@ -1,0 +1,24 @@
+{
+  "slug": "breach-notification",
+  "sourceHash": "5d2f315e14bad48e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Breach notification icon for regulator alerts",
+  "description": "The breach notification icon marks the alert that personal data got out. It appears on incident screens and in user notices.",
+  "overview": "Breach notification covers the moment a product has to tell people that their data got out, and do it in time. For a team building the incident side of a product, the icon marks the record of an exposure, the notice sent to affected users and the report filed with a regulator. Searches for 72 hours usually point to the deadline that drives this work.",
+  "useCases": [
+    "The alert banner on an incident record confirming that affected users were told",
+    "A compliance dashboard row showing the regulator notice was filed within 72 hours",
+    "The confirmation screen after an admin sends a data breach notice to account holders"
+  ],
+  "faqs": [
+    {
+      "q": "What does the breach notification icon mean?",
+      "a": "It stands for telling people, in time, that their data got out. The alarm bell with a bolt in it marks the alert itself, not the breach record or the fix."
+    },
+    {
+      "q": "Where should a breach notification icon appear in a product?",
+      "a": "On incident screens, in the notice sent to affected users and on compliance views that track the report to a regulator, so the alert is easy to find and act on."
+    }
+  ]
+}

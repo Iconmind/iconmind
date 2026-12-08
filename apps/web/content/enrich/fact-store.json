@@ -1,0 +1,24 @@
+{
+  "slug": "fact-store",
+  "sourceHash": "a78acc300643650d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fact store icon for agent memory",
+  "description": "The fact store icon marks the place where an agent keeps the statements it may cite, shown in memory and context panels.",
+  "overview": "A fact store holds the statements an agent is allowed to cite, kept apart from the conversation so they can be checked and reused. In a product it appears wherever someone reviews or edits what the agent knows: memory panels, context settings and the sources listed under an answer. Teams often search for it as fact memory when they want a single place to see structured facts.",
+  "useCases": [
+    "The memory panel where a user reviews the facts an agent has stored",
+    "A context settings screen for editing or removing known facts",
+    "The sources list shown beneath an agent answer that cites stored facts"
+  ],
+  "faqs": [
+    {
+      "q": "What does the fact store icon mean?",
+      "a": "It represents a store of statements an agent may cite, drawn as a statement with a full stop over a tray. It marks memory and context areas rather than a chat action."
+    },
+    {
+      "q": "Where should a fact store icon appear in an interface?",
+      "a": "Use it to label memory panels, context settings and the list of known facts behind an answer. It helps users find where structured facts are kept and edited."
+    }
+  ]
+}

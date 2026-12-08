@@ -1,0 +1,24 @@
+{
+  "slug": "refund-request",
+  "sourceHash": "94ee593d6ffe38d9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Refund request icon for money back",
+  "description": "A refund request icon stands for asking for money back on a payment card, and it appears in order history and support screens.",
+  "overview": "A refund request is the step where a customer asks for money back on a payment, and the request usually starts a review before any money moves. In a product it shows up in order history, billing pages and support flows, where it labels the action that opens a refund claim. Developers often search for it as request a refund when they need a marker for that state.",
+  "useCases": [
+    "The action button on an order detail page that opens a refund claim",
+    "A status label on a billing history row waiting for a refund decision",
+    "The support ticket category for customers asking for money back"
+  ],
+  "faqs": [
+    {
+      "q": "What does a refund request icon mean?",
+      "a": "It stands for asking for money back on a payment. The card with an arrow pointing back shows the money returning to the payer, so the icon marks the request step rather than a completed refund."
+    },
+    {
+      "q": "Where should a refund request icon go in an order screen?",
+      "a": "Place it on the control that starts the claim, such as a button on the order detail page, or beside a status label that shows a request is waiting for review. It labels the request, not the payout."
+    }
+  ]
+}

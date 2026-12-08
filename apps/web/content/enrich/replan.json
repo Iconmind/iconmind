@@ -1,0 +1,24 @@
+{
+  "slug": "replan",
+  "sourceHash": "53aa545468c4e658",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Replan icon for a discarded plan",
+  "description": "Where a plan is discarded and replaced before the next step, the Replan icon marks the decision on an agent's planning view.",
+  "overview": "Replan covers the decision to abandon a plan that will not work and write a new one before anything runs. For a team building agent tools, it labels the point where the previous approach is dropped rather than patched, so the run history shows why the next steps differ. It appears in agent planning views, run timelines and retry controls, and people often reach for it when they search for a way to course correct.",
+  "useCases": [
+    "The planning step of an agent run where the earlier plan is marked as discarded",
+    "A retry control that asks the agent to draft a fresh plan instead of repeating the failed one",
+    "The run timeline entry that records a rethink before the next action starts"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Replan icon mean?",
+      "a": "It stands for a plan that is no good: the current one is discarded and another is made before acting. It fits agent planning screens where the previous approach is dropped."
+    },
+    {
+      "q": "When should I show the Replan icon instead of a retry icon?",
+      "a": "Show it when the plan itself is being replaced rather than the last step being run again. It marks the rethink before the next action, so the run history shows a new plan was drawn up."
+    }
+  ]
+}

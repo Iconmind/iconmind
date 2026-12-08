@@ -1,0 +1,24 @@
+{
+  "slug": "following",
+  "sourceHash": "13fd1d2c9549505d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Following icon for who you keep up with",
+  "description": "The following icon marks the accounts a person keeps up with, shown beside a profile or in a feed filter.",
+  "overview": "Following describes the relationship between a user and the accounts they keep up with. In a product it appears as a state on a profile, a label on a feed tab and a marker in lists of people. Use it wherever someone needs to see at a glance that they already follow an account, or to switch between their own feed and the accounts they follow.",
+  "useCases": [
+    "The Following tab on a home feed that switches between followed accounts and recommendations",
+    "A profile header button that shows the user already follows this account",
+    "The follower and following counts on a member profile page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the following icon mean?",
+      "a": "It marks the accounts a user keeps up with. The arrow pointing at them signals the direction of the relationship: the user follows the account, rather than the other way round."
+    },
+    {
+      "q": "When should I show a following icon instead of a follow button?",
+      "a": "Show it once the relationship exists, on a profile or in a people list, so the user can see they already follow that account. Keep the follow button for accounts they do not follow yet."
+    }
+  ]
+}

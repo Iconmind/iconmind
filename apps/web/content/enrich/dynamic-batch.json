@@ -1,0 +1,24 @@
+{
+  "slug": "dynamic-batch",
+  "sourceHash": "c7dd6e8c8275fbd9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dynamic batching icon for grouped requests",
+  "description": "The dynamic batching icon marks request batching: requests that arrive together ride through the model together.",
+  "overview": "Dynamic batching groups requests that arrive close together so they ride through the model as one batch instead of one at a time. For teams building serving infrastructure, it is a throughput setting, and the icon marks where that grouping is configured or observed. Searchers also reach it as request batching or inference batch.",
+  "useCases": [
+    "The batching toggle in an inference server configuration panel",
+    "A throughput chart that shows requests grouped into batches",
+    "The queue view where pending requests wait to be batched"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dynamic batching icon mean?",
+      "a": "It represents grouping requests that arrive together so they ride through the model together, a common way to raise inference throughput."
+    },
+    {
+      "q": "Where does a request batching icon belong in a serving dashboard?",
+      "a": "Next to the setting that controls how requests are grouped, and on any chart or queue view that shows batches forming before they reach the model."
+    }
+  ]
+}

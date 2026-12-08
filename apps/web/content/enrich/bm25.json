@@ -1,0 +1,24 @@
+{
+  "slug": "bm25",
+  "sourceHash": "2c566b958d5d39e7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "BM25 icon for keyword ranking scores",
+  "description": "A BM25 icon marks the lexical relevance score behind ranked search results, shown beside each hit in a results list.",
+  "overview": "BM25 gives each document a score for how well the query's words match it, and that score decides the order of the results. A product that runs keyword search shows the value next to each hit so people can see why one result sits above another. It is the lexical side of a search stack, often paired with a separate ranking stage.",
+  "useCases": [
+    "The score column in a search results table, next to each matched document",
+    "A result row in a keyword search panel showing its BM25 score",
+    "The ranking detail view opened from a single search hit"
+  ],
+  "faqs": [
+    {
+      "q": "What does the BM25 score measure?",
+      "a": "It measures how well the query's words match a document. Results are ranked by that value, so a higher score means the document matches the query more closely."
+    },
+    {
+      "q": "Is BM25 the same as tf-idf?",
+      "a": "BM25 is a keyword ranking method related to tf-idf, and people often search for it under that name. It scores documents by term match to order search results."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "partial-response",
+  "sourceHash": "fb6409a8bd6d6e85",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Partial response icon for truncated API bodies",
+  "description": "A partial response icon marks a body that stops early, used in API clients and response viewers to flag truncated content.",
+  "overview": "A partial response is what a client receives when a server returns only part of a body, often with a 206 status, leaving the rest unfetched. Teams building API tools use this symbol to flag that state in response viewers, request histories and transfer logs, so nobody mistakes a short body for the complete one.",
+  "useCases": [
+    "The status column of a request history that lists a 206 partial content reply",
+    "A response body panel where the payload stops before the full document arrives",
+    "A transfer progress row showing bytes fetched and bytes still left"
+  ],
+  "faqs": [
+    {
+      "q": "What does a partial response mean in an API?",
+      "a": "It means the server sent only part of the body, so the client holds a truncated payload and the remaining content was never fetched."
+    },
+    {
+      "q": "When should a truncated body be marked with this icon?",
+      "a": "Mark it whenever a response viewer or log shows less than the full body, so the short payload is not read as the complete one."
+    }
+  ]
+}

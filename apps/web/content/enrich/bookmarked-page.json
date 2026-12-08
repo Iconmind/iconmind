@@ -1,0 +1,24 @@
+{
+  "slug": "bookmarked-page",
+  "sourceHash": "f161dfbff19d31ec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bookmarked page icon for saved content",
+  "description": "The Bookmarked page icon marks a window whose page has been saved to return to, used in reading lists and browser toolbars.",
+  "overview": "A bookmarked page is a page a person has saved to come back to, so the icon has to read as a window with a mark on it at small sizes. It appears wherever saved content is listed or toggled: browser toolbars, reading lists, saved tabs and account menus. Developers often label it with the phrase saved page so the action is clear next to a bookmark toggle.",
+  "useCases": [
+    "The bookmark toggle in a browser address bar, shown in its saved state",
+    "A reading list panel that groups pages a user kept for later",
+    "The saved page row in a history or account menu"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bookmarked page icon mean?",
+      "a": "It stands for a page that has been saved to come back to. The window shape refers to the page itself and the bookmark inside marks it as kept for later."
+    },
+    {
+      "q": "When should I use the bookmarked page icon instead of a plain bookmark?",
+      "a": "Use it when the thing being saved is a whole page, such as in a reading list or saved tabs view. A plain bookmark suits the action of saving, while this icon names the saved page."
+    }
+  ]
+}

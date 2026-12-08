@@ -1,0 +1,24 @@
+{
+  "slug": "foreign-key",
+  "sourceHash": "4da6bf6eb4809dc4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Foreign key icon for relation and reference",
+  "description": "The foreign key icon stands for a column that references a row in another table, used where table relations are drawn.",
+  "overview": "A foreign key is a column whose values point to a row in another table, so it carries the relation between two tables in a schema. In a product, the symbol appears wherever that relation is defined or read: column lists, model diagrams and constraint editors. Developers also search for it as a reference or join key when they trace how two tables connect.",
+  "useCases": [
+    "The column list of a table in a schema browser, marking the field that references another table",
+    "A data model diagram, on the line drawn between a foreign key column and the row it points to",
+    "The constraint editor where a relation between two tables is defined or changed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a foreign key icon mean in a data model?",
+      "a": "It marks a column that references a row in another table. The icon shows that the column holds a relation to another table rather than a value stored only in its own row."
+    },
+    {
+      "q": "Is a foreign key the same as a join key?",
+      "a": "A foreign key is the column defined to reference a row in another table. People often call it a join key because queries use that relation to join the two tables together."
+    }
+  ]
+}

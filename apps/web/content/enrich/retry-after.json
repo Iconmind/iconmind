@@ -1,0 +1,24 @@
+{
+  "slug": "retry-after",
+  "sourceHash": "214358e958a7d75c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retry after icon for rate limit wait periods",
+  "description": "A rate limited request needs a clear wait period, and the retry after icon labels that countdown in error panels and API consoles.",
+  "overview": "When an API answers with a rate limit, the client has to wait a set period before trying again. The retry after icon labels that wait period wherever a product shows it: countdowns, error panels and request logs. Developers also search for it as the 429 retry marker, since the response header carrying the wait is usually attached to that status code.",
+  "useCases": [
+    "The 429 error state in an API client, showing how long until the next request is allowed",
+    "A countdown timer beside a disabled resend button in a sign-in form",
+    "The request log row that records the backoff window applied after a throttled call"
+  ],
+  "faqs": [
+    {
+      "q": "What does the retry after icon mean?",
+      "a": "It marks a wait period: the time a client must let pass before sending a request again, usually after a rate limit response tells it to back off."
+    },
+    {
+      "q": "Where should a retry after indicator appear in an interface?",
+      "a": "Next to any countdown or disabled action that depends on a wait period, such as a resend button, a 429 error panel or a throttled request in a log."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-lease",
+  "sourceHash": "3b19f645d4c77566",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent lease icon for time-boxed agent access",
+  "description": "The agent lease icon marks a borrowed agent held for a set period, shown wherever a session or task carries an expiry.",
+  "overview": "An agent lease is a temporary hold on an agent: it is borrowed for a while and given back when the lease expires. For anyone building an agent platform, the concept covers start time, expiry and the return of the agent to the pool. It shows up in session lists, task details and status badges where a developer checks how long a run has left.",
+  "useCases": [
+    "The session detail panel that shows when an agent lease expires",
+    "A status badge on a running task marking the agent as borrowed",
+    "The lease column of an agent pool table listing time-boxed runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent lease mean?",
+      "a": "It means an agent is borrowed for a set period and given back when the lease expires, so the hold is temporary rather than permanent."
+    },
+    {
+      "q": "Where does the agent lease icon appear in a product?",
+      "a": "On screens that track temporary agent access, such as session lists, task details and status badges that show a time-boxed run and its expiry."
+    }
+  ]
+}

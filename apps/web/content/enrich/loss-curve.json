@@ -1,0 +1,24 @@
+{
+  "slug": "loss-curve",
+  "sourceHash": "bd95541504cc8b5f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Loss curve icon for model training error",
+  "description": "The loss curve icon marks training error over time, and it appears on run charts and metrics panels in a machine learning tool.",
+  "overview": "A loss curve is how a training run reports itself: error against time, falling as the model converges and flattening when it plateaus. For anyone building a training tool, the curve is the first thing a user checks after starting a run, so it earns a place in run lists, metric panels and job detail views. It also gives gradient descent a visual anchor, since the shape of the curve tells a user more than the final number alone.",
+  "useCases": [
+    "The training metrics panel of a model run dashboard, beside the loss value for the current step",
+    "A run history table row that links to the saved loss curve for a finished job",
+    "The empty state of a chart view before a training run has logged its first steps"
+  ],
+  "faqs": [
+    {
+      "q": "What does a loss curve icon represent?",
+      "a": "It represents training error coming down over time as a model converges. The curve is the usual way a training run shows its progress, and a flat stretch points to a plateau."
+    },
+    {
+      "q": "Where should a loss curve icon appear in a training tool?",
+      "a": "Put it where a run reports its progress: metric panels, run history rows and job detail views. It also suits a chart placeholder before the first steps are logged."
+    }
+  ]
+}

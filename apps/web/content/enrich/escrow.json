@@ -1,0 +1,24 @@
+{
+  "slug": "escrow",
+  "sourceHash": "c902aee6a444f0e6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Escrow icon for held funds and payment",
+  "description": "Payment screens use the escrow icon to show funds held until both sides deliver, so the money is released only on agreed terms.",
+  "overview": "Escrow means money is held by a third party until both sides of a deal deliver what they promised. In a product, the escrow icon marks the states and screens where funds are conditional: a payment waiting on delivery, a release step, or a balance the user cannot withdraw yet. People also search for it as held funds, so the label should make clear that the money is safe but not yet released.",
+  "useCases": [
+    "The payment status row of an order where funds are held until delivery is confirmed",
+    "A release funds button on the transaction detail screen for the buyer",
+    "The balance summary showing money held in escrow and not yet available to withdraw"
+  ],
+  "faqs": [
+    {
+      "q": "What does the escrow icon mean?",
+      "a": "It stands for money held by a third party until both sides deliver. The coin beside the padlock shows funds that are locked and released only when the agreed terms are met."
+    },
+    {
+      "q": "When should I use the escrow icon in an interface?",
+      "a": "Use it wherever funds are conditional: payment status rows, release steps and balances that are held rather than available. It tells the user the money is safe but not yet theirs to withdraw."
+    }
+  ]
+}

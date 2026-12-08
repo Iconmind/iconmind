@@ -1,0 +1,24 @@
+{
+  "slug": "api-key-rotate",
+  "sourceHash": "3ec08a7ee0d89348",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "API key rotate icon for credential replacement",
+  "description": "Use the API key rotate icon to label the control that swaps an existing credential for a new one in key management screens.",
+  "overview": "Key rotation is the routine of replacing a live credential with a fresh one so the old value stops working. Teams building developer tools show it wherever keys are listed and managed, giving people a clear action for rollover without hunting through documentation. The API key rotate icon marks that action, and it also fits audit and security review screens where rotation history matters.",
+  "useCases": [
+    "The rotate action beside each key in an account's API credentials list",
+    "A confirmation dialog before an old key is retired and a new one issued",
+    "The key rotation entry in a security audit log or review checklist"
+  ],
+  "faqs": [
+    {
+      "q": "What does the API key rotate icon mean?",
+      "a": "It represents replacing an existing API key with a new one, so the old credential is retired and its replacement takes over."
+    },
+    {
+      "q": "Where should a key rotation control appear in a product?",
+      "a": "Place it next to each key in the credentials list, in the confirmation step before rollover, and in any audit view that records when a key was replaced."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "dunning",
+  "sourceHash": "2a168c97657d327d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dunning icon for overdue payment reminders",
+  "description": "The dunning icon marks the reminder a billing product sends when an invoice goes unpaid, shown on account and invoice screens.",
+  "overview": "Dunning covers the reminders a billing system sends once an invoice passes its due date and payment has not arrived. Teams building subscription or invoicing products use it to mark the state between an unpaid bill and a suspended account, so support and finance staff can see which customers are being chased. It appears wherever an overdue notice is created, scheduled or reviewed.",
+  "useCases": [
+    "The overdue invoice row in a customer's billing history",
+    "A collections queue listing accounts with unpaid balances",
+    "The reminder schedule step in a dunning campaign setup screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dunning icon represent?",
+      "a": "It represents dunning: the payment reminder or overdue notice a billing system sends after a bill goes unpaid. The receipt with an exclamation mark stands for that reminder, not for the payment itself."
+    },
+    {
+      "q": "When should an interface show the dunning icon?",
+      "a": "Show it on invoices that are past due, on accounts with an outstanding balance, and on the screens where reminder schedules are set up. It signals that a notice has been or will be sent."
+    }
+  ]
+}

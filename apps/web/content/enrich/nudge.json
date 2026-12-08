@@ -1,0 +1,24 @@
+{
+  "slug": "nudge",
+  "sourceHash": "70a9ae279b094886",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Nudge icon for gentle prompts to resume work",
+  "description": "A nudge icon marks a soft prompt to resume work, used on stalled tasks and agent queues that need a light tap rather than an order.",
+  "overview": "A nudge is a tap rather than an order: a small prompt that asks someone or something to carry on with work that has paused. In a product it appears wherever a task or agent has gone quiet and the interface offers a light way to start it again, without escalating to a full reassignment.",
+  "useCases": [
+    "The resume control on a paused agent task card",
+    "A reminder row in an agent queue where a run has stalled",
+    "The prompt button beside an idle agent in a run history list"
+  ],
+  "faqs": [
+    {
+      "q": "What does a nudge icon mean in an agent interface?",
+      "a": "It marks a gentle prompt to resume work: a tap rather than an order, used where an agent or task has paused and needs a small push to carry on."
+    },
+    {
+      "q": "When should I use the nudge icon instead of a restart control?",
+      "a": "Use it where the work has only paused and a light prompt is enough to get it going again. A restart implies starting over, which a nudge does not."
+    }
+  ]
+}

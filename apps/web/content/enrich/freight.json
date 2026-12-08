@@ -1,0 +1,24 @@
+{
+  "slug": "freight",
+  "sourceHash": "22a480a20f9e485b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Freight icon for shipping container cargo",
+  "description": "Shipping screens use the Freight icon to label container cargo, from load planning to freight rate tables.",
+  "overview": "Freight covers goods carried as full containers rather than single parcels, so the icon suits screens where a shipment is counted in boxes. It appears wherever a product handles container cargo: quoting, booking, load planning and tracking. Teams building shipping tools also use it to separate container freight from parcel or pallet flows.",
+  "useCases": [
+    "The container column of a freight quote comparison table",
+    "A load planning board where each block is one shipping container",
+    "The cargo type selector on a shipment booking form"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Freight icon represent?",
+      "a": "It shows a shipping container with its corrugations, standing for cargo carried by the box-load rather than as individual parcels."
+    },
+    {
+      "q": "When should I use the Freight icon instead of a parcel icon?",
+      "a": "Use it when the shipment is a whole container of goods, such as a booked container load or a freight quote, and keep parcel icons for single-package orders."
+    }
+  ]
+}

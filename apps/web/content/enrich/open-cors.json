@@ -1,0 +1,24 @@
+{
+  "slug": "open-cors",
+  "sourceHash": "5e71093843e342d8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Open CORS icon for wildcard origin headers",
+  "description": "The Open CORS icon marks a response that lets any origin read it, shown on security reviews and header checks.",
+  "overview": "An open CORS setting means the server answers with a wildcard origin, so any site can read the response. For a team building a product, that is a decision to review: it may be intended for a public API, or it may be a misconfiguration left in place. The icon marks that state wherever response headers, security findings or API settings are listed, so the wildcard is visible before it ships.",
+  "useCases": [
+    "The response headers panel of an API debugging tool, flagging a wildcard origin",
+    "A security review checklist row for permissive CORS on a public endpoint",
+    "The finding detail view of a scanner report about access-control-allow-origin *"
+  ],
+  "faqs": [
+    {
+      "q": "What does an open CORS policy mean?",
+      "a": "The server sends a wildcard origin in its CORS headers, which allows any origin to read the response. It is a deliberate choice for some public APIs and a risk when set by accident."
+    },
+    {
+      "q": "Where would I use the Open CORS icon in a product?",
+      "a": "Use it wherever a wildcard origin needs to stand out: header inspectors, API configuration screens and security findings that list permissive CORS settings."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "environment-var",
+  "sourceHash": "2b026489c1290dfe",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Environment variable icon for config values",
+  "description": "An environment variable icon stands for a config value or secret handed to a process at startup, shown in settings and deploy screens.",
+  "overview": "An environment variable is a config value or secret a process receives when it starts, so the value lives outside the code that reads it. In a product this shows up wherever someone sets or reviews those values: deploy settings, local setup files and secret stores. Developers often search for it as env-var when they need a marker for that kind of setting.",
+  "useCases": [
+    "The environment variables section of a project's deploy settings",
+    "A dotenv file listed in a repository's setup instructions",
+    "The secret entry field on a service's configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the environment variable icon represent?",
+      "a": "It represents a config value or secret handed to a process when it starts, so the value sits outside the code and can differ per environment."
+    },
+    {
+      "q": "Where should an environment variable icon appear in an interface?",
+      "a": "Use it to label deploy settings, dotenv setup steps or secret entry fields, anywhere a value is passed to a process at startup rather than written in code."
+    }
+  ]
+}

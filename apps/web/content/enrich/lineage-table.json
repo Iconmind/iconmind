@@ -1,0 +1,24 @@
+{
+  "slug": "lineage-table",
+  "sourceHash": "6e7eb75d5ea79b4f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Table lineage icon for data flow graphs",
+  "description": "A table lineage icon shows where a table comes from and what depends on it. It fits data modelling screens and dependency graphs.",
+  "overview": "Table lineage answers the question of where a table's data comes from and what breaks if it changes. For anyone building a data product, it turns a dependency graph into something a person can read: upstream tables on one side, downstream tables on the other. It shows up on data modelling screens and in catalogues where people trace a dataset back to its sources.",
+  "useCases": [
+    "The lineage graph tab on a table's detail page in a data catalogue",
+    "An upstream sources panel beside a dataset in a modelling tool",
+    "A dependency warning shown before a schema change is published"
+  ],
+  "faqs": [
+    {
+      "q": "What does the table lineage icon mean?",
+      "a": "It stands for the upstream tables a table was built from and the downstream tables built from it. The tags upstream, downstream and graph describe the same idea: a dependency graph around one table."
+    },
+    {
+      "q": "When should I use a table lineage icon?",
+      "a": "Use it wherever someone needs to trace where a table's data comes from or what depends on it, such as a lineage graph tab, an upstream sources panel or a warning before a schema change."
+    }
+  ]
+}

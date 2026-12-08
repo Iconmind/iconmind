@@ -1,0 +1,24 @@
+{
+  "slug": "greedy-decode",
+  "sourceHash": "d675f5666ca1353a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Greedy decode icon for argmax token choice",
+  "description": "A Greedy decode icon marks the deterministic path where each step takes the top token. It appears beside argmax and sampling controls.",
+  "overview": "Greedy decoding means the model takes the highest scoring token at each step instead of sampling from the distribution. For a product team, that choice makes generation deterministic: the same prompt and settings return the same output, which helps when you need repeatable results. It shows up wherever decoding strategy is chosen, such as inference settings, generation parameters or an evaluation run.",
+  "useCases": [
+    "The decoding strategy selector on a model inference settings panel",
+    "A generation parameters form where argmax is one option among several",
+    "The run configuration summary on an evaluation results screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does greedy decoding mean in an LLM?",
+      "a": "At every step the model picks the single highest scoring token, so the output follows one straight path. Nothing is sampled, which makes the result deterministic for a given prompt and set of settings."
+    },
+    {
+      "q": "Is greedy decoding the same as argmax?",
+      "a": "Yes. Taking the argmax of the next-token scores at each step is what greedy decoding does, which is why argmax and argmax-decode are common search terms for the same idea."
+    }
+  ]
+}

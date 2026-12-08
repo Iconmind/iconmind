@@ -1,0 +1,24 @@
+{
+  "slug": "socket-close",
+  "sourceHash": "9d3a3b2c9475cd38",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Socket close icon for a torn down connection",
+  "description": "A socket close icon stands for a connection torn down at both ends, shown in connection lists and network panels.",
+  "overview": "A socket close represents the end of a network connection, where both ends have torn it down. For anyone building a product, it gives a clear marker for a link that is no longer open, so a list or diagram can separate live connections from finished ones. It shows up in connection tables, network diagrams and logs that record a teardown or a fin.",
+  "useCases": [
+    "The status column of a connection table, marking rows where the link has closed",
+    "A network diagram showing a teardown step between two hosts",
+    "The event log of a socket monitor, tagging a fin or connection closed entry"
+  ],
+  "faqs": [
+    {
+      "q": "What does the socket close icon mean?",
+      "a": "It stands for a socket closed, meaning the connection has been torn down at both ends. The tags closed, teardown and fin describe the same end state."
+    },
+    {
+      "q": "Where should a socket close icon appear in a network interface?",
+      "a": "In connection lists, network diagrams and logs, anywhere you need to mark a link that has closed rather than one still open."
+    }
+  ]
+}

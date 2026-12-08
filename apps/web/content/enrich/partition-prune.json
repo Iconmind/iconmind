@@ -1,0 +1,24 @@
+{
+  "slug": "partition-prune",
+  "sourceHash": "c1a858c428d584b6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Partition pruning icon for query scan limits",
+  "description": "Partition pruning icon marks the step where a query skips partitions it cannot need, so only the relevant data is scanned.",
+  "overview": "Partition pruning keeps a query from opening partitions its filters rule out, which cuts the data read and the time a scan takes. In a product it appears wherever people inspect query plans, tune table layouts or watch scan volume, often labelled partition elimination.",
+  "useCases": [
+    "The scan summary panel of a query plan viewer, showing partitions skipped",
+    "A table settings screen where partition columns and filter rules are defined",
+    "The row count estimate in a query editor after a filter is applied"
+  ],
+  "faqs": [
+    {
+      "q": "What does partition pruning mean in a query?",
+      "a": "It means the query engine reads only the partitions its filters can match. Partitions the query cannot need are never opened, so less data is scanned."
+    },
+    {
+      "q": "How is partition pruning different from predicate pushdown?",
+      "a": "Predicate pushdown moves filter conditions closer to the data source. Partition pruning is the result when those filters let the engine skip whole partitions before reading them."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "scoped-token",
+  "sourceHash": "ccdb4eb2280a2819",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scoped token icon for restricted access",
+  "description": "A scoped token icon marks a credential that reaches only one part of a system, shown where API permissions are reviewed.",
+  "overview": "A scoped token gives a client access to one defined part of a system rather than everything behind the API. Teams building auth screens use it to show that a credential is restricted, so reviewers can tell a narrow token from a broad one at a glance. It appears in token lists, permission summaries and scope pickers.",
+  "useCases": [
+    "The scope column of an API token list, marking credentials limited to one resource",
+    "A permissions summary on the screen where a new access token is created",
+    "The row for a limited access token in an integration settings table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a scoped token icon mean?",
+      "a": "It stands for an access token limited to one scope, so the credential can reach only the part of the system that scope covers rather than the whole API."
+    },
+    {
+      "q": "When should I use the scoped token icon instead of a general token icon?",
+      "a": "Use it when the point is the restriction itself, such as a scope column or a permissions summary. A general token icon suits places where the credential type is not the subject."
+    }
+  ]
+}

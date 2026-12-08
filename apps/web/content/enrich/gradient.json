@@ -1,0 +1,24 @@
+{
+  "slug": "gradient",
+  "sourceHash": "73eab0297d9c9c41",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Gradient icon for optimiser slope and descent",
+  "description": "A gradient icon marks the slope that points an optimiser downhill. It labels descent and derivative readouts in training views.",
+  "overview": "For anyone building training tools, a gradient is the slope that tells the optimiser which direction lowers the loss. Products show it wherever descent steps, derivatives or backprop are explained or inspected. Use the icon to label that slope in a diagram, a readout or a control, so the direction of the step is clear at a glance.",
+  "useCases": [
+    "The descent step diagram in a training run explainer",
+    "A derivative readout beside the loss curve on a model dashboard",
+    "Backprop settings panel where the slope direction is chosen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the gradient icon mean in training?",
+      "a": "It stands for the slope that says which way is downhill for the optimiser, the direction a descent step should take to lower the loss."
+    },
+    {
+      "q": "Where does a gradient icon belong in a training interface?",
+      "a": "Next to descent steps, derivative readouts or backprop controls, and in diagrams that explain how the optimiser follows the slope downhill."
+    }
+  ]
+}

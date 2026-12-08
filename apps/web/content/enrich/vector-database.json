@@ -1,0 +1,24 @@
+{
+  "slug": "vector-database",
+  "sourceHash": "7cba1c67e510b582",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vector database icon for embedding stores",
+  "description": "The vector database icon marks where embeddings are stored and compared by similarity in search and retrieval screens.",
+  "overview": "A vector database keeps embeddings and returns the nearest neighbours by similarity, so a product can match items by meaning rather than exact text. It appears in retrieval and search tooling, in index configuration screens, and wherever a team connects a store such as pgvector or faiss to its pipeline.",
+  "useCases": [
+    "The index settings panel where an ANN index is built over stored embeddings",
+    "A retrieval pipeline step that queries the vector store for nearest neighbours",
+    "The data source picker when connecting pgvector or faiss to a search feature"
+  ],
+  "faqs": [
+    {
+      "q": "What does a vector database do?",
+      "a": "It stores embeddings and finds the nearest neighbours by similarity, so results are matched by how close the vectors are rather than by exact wording."
+    },
+    {
+      "q": "Where does the vector database icon belong in an interface?",
+      "a": "On screens that deal with embeddings and similarity search: index configuration, retrieval pipeline steps, and the place where a store is connected to a search feature."
+    }
+  ]
+}

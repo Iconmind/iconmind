@@ -1,0 +1,24 @@
+{
+  "slug": "kpi",
+  "sourceHash": "fd1a9265a798409d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "KPI icon for headline number and target trend",
+  "description": "A KPI icon marks the single headline number a dashboard leads with, showing which way it is moving against its target.",
+  "overview": "A KPI is the one number a team agrees to watch, paired with the target it is measured against. In a product, that usually means a summary card at the top of a dashboard, where the headline figure and its direction sit together. Teams tracking a north star or an OKR often give that figure its own labelled slot so it stays visible above the detail.",
+  "useCases": [
+    "The summary card at the top of an analytics dashboard showing the headline number",
+    "A trend badge beside the target line on a weekly metrics report",
+    "The pinned metric row on an OKR progress screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a KPI icon mean on a dashboard?",
+      "a": "It marks the one headline number a dashboard leads with, together with the direction it is moving against its target. It signals that this figure is the key metric to watch, not one of the supporting charts."
+    },
+    {
+      "q": "When should I use a KPI icon instead of a chart icon?",
+      "a": "Use it when the element shows a single headline number and its trend against a target. A chart icon suits a graph or breakdown, while the KPI icon points to the summary figure itself."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "timing-attack",
+  "sourceHash": "06e7cabfcdce4f8b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Timing attack icon for side channel risk",
+  "description": "A timing attack icon shows a secret leaking through check duration. Place it on constant time guidance and timing side channel notes.",
+  "overview": "A timing attack is a side channel: an attacker learns about a secret by measuring how long a check takes rather than by breaking the check itself. For teams building a product, the icon marks where comparison code, token checks or password verification need constant time behaviour so duration reveals nothing. It appears in security review notes, threat models and developer guidance about timing side channels.",
+  "useCases": [
+    "The finding row for a timing side channel in a security review report",
+    "A constant time comparison note beside password or token verification code",
+    "The threat model entry for a check whose duration could leak a secret"
+  ],
+  "faqs": [
+    {
+      "q": "What does a timing attack icon mean?",
+      "a": "It represents a timing side channel, where a secret is read from how long a check takes. The open lock and clock together point to a comparison whose duration reveals information."
+    },
+    {
+      "q": "Where should a timing attack icon appear in a product?",
+      "a": "Use it in security review findings, threat models and developer notes about constant time comparisons, so the risk of a timing side channel stays visible next to the code it concerns."
+    }
+  ]
+}

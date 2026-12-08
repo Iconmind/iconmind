@@ -1,0 +1,24 @@
+{
+  "slug": "exit-ramp",
+  "sourceHash": "6b70cb2379b41fba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Exit icon for slip roads and off-ramps",
+  "description": "The exit icon marks a slip road where a vehicle leaves the main route, used on navigation screens and junction diagrams.",
+  "overview": "An exit is the point where a driver leaves the main route for a slip road, so the icon needs to read clearly at a glance on a moving map. It appears in turn-by-turn guidance, junction diagrams and route summaries, where the next departure from the current road has to be obvious before the driver reaches it.",
+  "useCases": [
+    "The next manoeuvre panel in a turn-by-turn navigation app",
+    "A junction diagram showing where the slip road leaves the motorway",
+    "The route summary listing each off-ramp along a planned drive"
+  ],
+  "faqs": [
+    {
+      "q": "What does the exit icon mean on a map?",
+      "a": "It marks the place where a road leaves the main route along a slip road, the point a driver takes to leave the current road."
+    },
+    {
+      "q": "When should I use an exit icon instead of an arrow?",
+      "a": "Use it when the screen refers to leaving a route at a junction, such as an off-ramp in directions, rather than to general movement or direction."
+    }
+  ]
+}

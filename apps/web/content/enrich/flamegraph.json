@@ -1,0 +1,24 @@
+{
+  "slug": "flamegraph",
+  "sourceHash": "dce77e2011bfd1fc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Flame graph icon for stack profile views",
+  "description": "Profile screens use the flame graph icon to open the view where time is split stack by stack and the hot path becomes clear.",
+  "overview": "A flame graph turns a profile into a picture of where time went: each stack is drawn as a bar, and the widest bars are the calls that cost the most. For anyone building an observability product, it is the view people open when a service is slow and they need to find the hot path rather than guess. It usually sits behind a Profiling tab or a link from a trace, next to the raw stack samples.",
+  "useCases": [
+    "The Profiling tab of a service page, opening the CPU time breakdown",
+    "A hot path callout inside a slow trace, linking to the full profile",
+    "The empty state of a profiler panel before the first sample is collected"
+  ],
+  "faqs": [
+    {
+      "q": "What does a flame graph icon represent in a profiler?",
+      "a": "It marks the view that draws a profile stack by stack, so the widest bars show where CPU time was spent and which call is the hot path."
+    },
+    {
+      "q": "When should the flame graph icon appear instead of a chart icon?",
+      "a": "Use it when the screen shows sampled stack data from a profiler, such as CPU time per call. A plain chart icon fits metrics and time series better."
+    }
+  ]
+}

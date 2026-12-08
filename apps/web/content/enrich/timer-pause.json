@@ -1,0 +1,24 @@
+{
+  "slug": "timer-pause",
+  "sourceHash": "5e2e7bed3f2e3ad7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Timer pause icon for pausing a countdown",
+  "description": "The timer pause icon marks the control that stops a countdown where it stands, so the remaining time is kept and can be resumed later.",
+  "overview": "A timer pause control stops a countdown at its current value instead of clearing it, so the time left is kept and the user can pick up where they stopped. In a product it appears wherever a running clock can be held: a countdown widget, a session timer or a quiz clock. People also search for hold countdown when they want this state rather than a reset.",
+  "useCases": [
+    "The control beside a running countdown that holds the clock without clearing it",
+    "A session timer panel where the user pauses the clock during a break",
+    "The paused state shown on a quiz countdown after the host stops the clock"
+  ],
+  "faqs": [
+    {
+      "q": "What does the timer pause icon mean?",
+      "a": "It shows a timer dial with a pause on its face: the countdown is held at its current value rather than reset, and the remaining time is kept until the user resumes it."
+    },
+    {
+      "q": "When should I use a timer pause icon instead of a stop icon?",
+      "a": "Use it when the action holds the countdown and keeps the time left, so it can be resumed. A stop control ends the timer, and a reset control clears it back to the start."
+    }
+  ]
+}

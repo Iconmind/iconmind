@@ -1,0 +1,24 @@
+{
+  "slug": "key-event",
+  "sourceHash": "a9eb591a417698a1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key event icon for credential activity",
+  "description": "The key event icon stands for one recorded change to a credential, and it sits in audit logs, activity feeds and security timelines.",
+  "overview": "A key event is one recorded moment in the life of a credential: it was created, used to sign in, or revoked. Teams building security tooling show it as a single line in an activity feed or audit log, so a reader can scan a list of credential activity and spot the entry that matters.",
+  "useCases": [
+    "The activity feed on a security dashboard, marking each entry where a key was created or revoked",
+    "A row in the audit log that records a credential being used to sign in",
+    "The confirmation state shown after an administrator revokes an API key"
+  ],
+  "faqs": [
+    {
+      "q": "What does the key event icon mean?",
+      "a": "It represents a single recorded moment in the life of a credential, such as a key being created, used or revoked, and is used to label that entry in a log or activity feed."
+    },
+    {
+      "q": "Where should a key event icon appear in an interface?",
+      "a": "In audit logs, security activity feeds and timelines, next to the entry that records the credential change, so readers can tell that kind of entry apart from other events in the list."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "alert-threshold",
+  "sourceHash": "69eea0c33cba8420",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Alert threshold icon for alert condition",
+  "description": "The alert threshold icon marks the value at which a metric starts an alert, used in rules, monitors and notification settings.",
+  "overview": "An alert threshold is the value you set so a metric raises an alert once it crosses that line. For anyone building a monitoring product, the concept covers the rule itself, the level it compares against and the state that follows when it fires. It shows up in rule builders, threshold editors and the settings where a team decides when notifications should go out.",
+  "useCases": [
+    "The threshold field in an alert rule builder, where a user types the value that fires above",
+    "A monitor setup screen that pairs a metric chart with the level line it must cross",
+    "The notification settings panel where a team confirms the alert condition for a metric"
+  ],
+  "faqs": [
+    {
+      "q": "What does an alert threshold mean in a monitoring tool?",
+      "a": "It is the value a metric must reach before an alert fires. The icon shows a bell with a level line and a point rising to meet it, which is the moment the condition is met."
+    },
+    {
+      "q": "When should I use the alert threshold icon instead of a plain bell?",
+      "a": "Use it where the setting is the level that triggers the alert, such as a rule builder or threshold editor. A plain bell suits general notifications, while this icon points to the condition itself."
+    }
+  ]
+}

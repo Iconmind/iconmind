@@ -1,0 +1,24 @@
+{
+  "slug": "selection-box",
+  "sourceHash": "8ba959abba2088bb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Selection box icon for resize handles",
+  "description": "The selection box icon marks an object that is currently selected on a canvas, showing the handles used to resize or move it.",
+  "overview": "A selection box tells a user which object on a canvas is active, and the corner handles show where to drag to resize it. In an editor it appears around the item that was just clicked, and it disappears when the user clicks empty space. Use it wherever the current selection needs to be visible, such as a design tool or a diagram editor.",
+  "useCases": [
+    "The canvas state after a user clicks a shape in a diagram editor",
+    "A properties panel header naming the selected object",
+    "The resize handles shown around an image placed on a slide"
+  ],
+  "faqs": [
+    {
+      "q": "What does a selection box icon mean?",
+      "a": "It stands for a selected object on a canvas, drawn as a box with a handle at each corner. The handles are the points a user drags to resize or move the selection."
+    },
+    {
+      "q": "When should I show selection handles in an editor?",
+      "a": "Show them around the object the user has just clicked, so it is clear what the next edit will affect. Clear the box when the user clicks empty space or selects something else."
+    }
+  ]
+}

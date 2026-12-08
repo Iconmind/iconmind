@@ -1,0 +1,24 @@
+{
+  "slug": "waypoint",
+  "sourceHash": "fff09f5d74885e1e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Waypoint icon for a stop on the way",
+  "description": "The waypoint icon marks a via point on a route, the stop between start and end, and it labels that stop in route lists.",
+  "overview": "A waypoint is a point on a route that is not the start or the end, a place the traveller passes through or stops at on the way. In a product it marks that intermediate stop in a route list, a map pin or a trip summary, so people can tell the via point apart from the origin and the destination.",
+  "useCases": [
+    "The via point row in a trip planner's route list",
+    "A map pin for an intermediate stop on a planned journey",
+    "The stop on the way field in a delivery route form"
+  ],
+  "faqs": [
+    {
+      "q": "What does a waypoint mean on a route?",
+      "a": "It is a point on the line between the start and the end, a stop on the way or an intermediate point the route passes through before it reaches the destination."
+    },
+    {
+      "q": "When should I use a waypoint icon instead of a pin?",
+      "a": "Use it where the point is an intermediate stop on a route rather than a single place of interest, such as a via point in a route list or a stop on the way in a trip summary."
+    }
+  ]
+}

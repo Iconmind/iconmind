@@ -1,0 +1,24 @@
+{
+  "slug": "lawful-basis",
+  "sourceHash": "946b37e27c27f65f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lawful basis icon for GDPR article 6 records",
+  "description": "Lawful basis icon: the legal ground behind a processing activity, used on a record of processing activities and in consent settings.",
+  "overview": "Every processing activity needs a stated legal ground, and a lawful basis is that ground written down. Product teams use the concept when they record why data is collected: consent, contract, legitimate interest or another ground under article 6. It appears on records of processing activities, in consent settings and in compliance review screens.",
+  "useCases": [
+    "The legal ground field on a record of processing activities",
+    "Consent settings where a user picks the basis for each purpose",
+    "A compliance review screen listing activities with no basis recorded"
+  ],
+  "faqs": [
+    {
+      "q": "What does a lawful basis mean in data protection?",
+      "a": "It is the legal ground that allows a processing activity to take place, such as consent, contract or legitimate interest. Article 6 of the GDPR lists the grounds a team can rely on."
+    },
+    {
+      "q": "When should the lawful basis icon be used in an interface?",
+      "a": "Use it wherever a legal ground is recorded or reviewed: on a record of processing activities, in consent settings, or in a compliance review that flags activities with no basis."
+    }
+  ]
+}

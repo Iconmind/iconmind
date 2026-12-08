@@ -1,0 +1,24 @@
+{
+  "slug": "experiment-arm",
+  "sourceHash": "5588b4ed6a9fda9b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Experiment arm icon for test variant branches",
+  "description": "In a test, the experiment arm icon marks the branch of users that gets the new thing, as on a variant column header.",
+  "overview": "An experiment arm is the branch of users that gets the new thing in a test, while the other branch keeps the current experience. Product teams use it to tell treatment from control when they read results. In a product it shows up as a label on variant columns, a selector for the group being viewed, and a badge on rows in an experiment list.",
+  "useCases": [
+    "The variant column header in an A/B test results table",
+    "A group selector on an experiment detail page, set to the treatment arm",
+    "A badge on rows of an experiment list showing which branch a user is in"
+  ],
+  "faqs": [
+    {
+      "q": "What does an experiment arm mean in an A/B test?",
+      "a": "It is the branch of users that gets the new thing being tested. The other branch, the control, keeps the current experience, so results can be compared between the two."
+    },
+    {
+      "q": "Is an experiment arm the same as a treatment group?",
+      "a": "Yes. Treatment group and treatment arm are other names for the experiment arm, the branch of users that receives the new version in a test."
+    }
+  ]
+}

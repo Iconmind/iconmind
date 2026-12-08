@@ -1,0 +1,24 @@
+{
+  "slug": "event-label",
+  "sourceHash": "9db236710fe78d9b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event label icon for named triggers",
+  "description": "An event label icon marks an event that has been given a name or a type, used in automation trigger lists and event logs.",
+  "overview": "When you build automation, each trigger needs a name so people can pick it and read it later. An event label is that name or type attached to an event, which is why it appears in trigger pickers, event logs and rule builders. Developers also search for it as a named event when they wire a trigger to a specific event type.",
+  "useCases": [
+    "The trigger picker in an automation rule builder, where each event is listed by name",
+    "An event log table row that shows the event type next to the timestamp",
+    "The label field on a form that names a new event before it is saved"
+  ],
+  "faqs": [
+    {
+      "q": "What does an event label mean in automation?",
+      "a": "It is the name or type given to an event so it can be identified. In automation it marks the event a trigger listens for, and in a log it marks the event that fired."
+    },
+    {
+      "q": "When should I use the event label icon instead of a plain event icon?",
+      "a": "Use it when the point is that the event has a name or type, such as a trigger picker or a label field. A plain event icon suits a general event entry with no naming involved."
+    }
+  ]
+}

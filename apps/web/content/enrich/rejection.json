@@ -1,0 +1,24 @@
+{
+  "slug": "rejection",
+  "sourceHash": "52709fe63d907e7c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rejection icon for a refused or failed step",
+  "description": "The Rejection icon marks a step or sample that did not pass and was discarded, shown beside failed runs and refused results.",
+  "overview": "Rejection marks the outcome where a step or sample did not pass and was discarded. In a product it sits beside run results and review queues, so a person can see at a glance which items were refused rather than kept. It also fits retry flows, where a discarded attempt is shown before the next one starts.",
+  "useCases": [
+    "The result column of an agent run list, marking a step that failed and was discarded",
+    "A review queue row where a sample was refused and dropped from the batch",
+    "The retry prompt after an attempt was discarded, showing which try was invalid"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Rejection icon mean?",
+      "a": "It marks a step or sample that did not pass and was discarded, so the outcome is refused or failed rather than kept."
+    },
+    {
+      "q": "Where should a rejection state appear in an interface?",
+      "a": "Next to the result it applies to: a run list row, a review queue entry or a retry prompt, so the discarded item is easy to find."
+    }
+  ]
+}

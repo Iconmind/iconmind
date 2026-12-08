@@ -1,0 +1,24 @@
+{
+  "slug": "embedding-compare",
+  "sourceHash": "25ee85ed45b4f05f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Embedding compare icon for cosine similarity",
+  "description": "The embedding compare icon stands for the cosine between a pair of vectors. It marks the similarity score shown for two embeddings.",
+  "overview": "Embedding compare gives a product a way to show how close two meanings sit, expressed as the cosine between a pair of vectors. It belongs wherever someone inspects a similarity score, such as a search result, a duplicate check or a pair ranking. Teams that search for cosine-similarity often want this mark next to the number.",
+  "useCases": [
+    "The similarity score column in an embedding comparison table",
+    "A pair detail panel showing the cosine between two vectors",
+    "The result list of a duplicate detection check"
+  ],
+  "faqs": [
+    {
+      "q": "What does the embedding compare icon represent?",
+      "a": "It represents the cosine similarity between a pair of vectors, the measure of how close two meanings sit. The icon marks that comparison wherever a score is shown."
+    },
+    {
+      "q": "Where should a cosine similarity score appear in an interface?",
+      "a": "Next to the pair being compared, in a table column, a detail panel or a result row. The embedding compare icon labels the score so readers know it comes from the cosine between two vectors."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "shield-ban",
+  "sourceHash": "1ad01789cf24ef18",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shield ban icon for blocked and denied access",
+  "description": "A shield ban icon stands for protection refused and a block in place, used on policy and access screens. It marks a denied request.",
+  "overview": "A shield ban means protection was refused or a block was put in place, so the thing behind it is not covered. In a product it shows up on policy and access screens, where a rule has denied a request or stopped traffic. Teams also use it to label a blocked state in a security dashboard so the refusal is visible at a glance.",
+  "useCases": [
+    "The denied state on a firewall policy rule list",
+    "A blocked connection row in a network access log",
+    "The refusal badge on an account permission review screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a shield ban icon mean?",
+      "a": "It stands for protection refused or a block put in place. The shield suggests protection and the slash shows it has been denied, so the icon marks a request or rule that was stopped."
+    },
+    {
+      "q": "Where should a shield ban icon appear in an interface?",
+      "a": "Use it where a rule denies access or a block is active: policy rule lists, access logs and permission review screens. It reads as a refusal, so place it next to the state it describes."
+    }
+  ]
+}

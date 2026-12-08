@@ -1,0 +1,24 @@
+{
+  "slug": "machine-identity",
+  "sourceHash": "35055b886dbc1e04",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Machine identity icon for non-human accounts",
+  "description": "Machine identity icon: a credential owned by a workload, not a person. It appears in service account and secret listings.",
+  "overview": "Machine identity covers the credentials a workload uses to prove what it is, separate from the accounts people sign in with. Teams building auth and platform tooling show it wherever service accounts, workload tokens or non-human identity records are listed and reviewed.",
+  "useCases": [
+    "The service account row in an access control table",
+    "A workload identity record on its detail page",
+    "Token review step when a deployment authenticates to an API"
+  ],
+  "faqs": [
+    {
+      "q": "What does the machine identity icon mean?",
+      "a": "It stands for an identity that belongs to a workload rather than a person, such as a service account or a token a deployment uses to authenticate."
+    },
+    {
+      "q": "When should I use it instead of a user icon?",
+      "a": "Use it wherever the credential belongs to software, for example in service account lists, workload token screens or non-human identity records, and keep the user icon for people."
+    }
+  ]
+}

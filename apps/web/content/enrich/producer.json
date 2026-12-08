@@ -1,0 +1,24 @@
+{
+  "slug": "producer",
+  "sourceHash": "48a09d797e51bd47",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Producer icon for a message emitter",
+  "description": "A queue writer that emits messages for consumers to take: the producer icon labels the source side of a streaming pipeline.",
+  "overview": "In a streaming system the producer is the writer that emits messages onto a queue so consumers can take them later. Teams building data pipelines use the term when they map out who sends events and who receives them, so a single symbol for the producer keeps those diagrams readable. It shows up in pipeline editors, architecture drawings and monitoring screens that list the source of events.",
+  "useCases": [
+    "The source node in a streaming pipeline diagram, labelled as the producer",
+    "A queue configuration screen that names the writer publishing to a topic",
+    "Architecture documentation showing the emitter that feeds consumers"
+  ],
+  "faqs": [
+    {
+      "q": "What does the producer icon mean in a streaming pipeline?",
+      "a": "It stands for the writer that puts messages on the queue for consumers to take. It marks the source side of the pipeline, the part that emits events."
+    },
+    {
+      "q": "When should I use the producer icon instead of a consumer icon?",
+      "a": "Use it wherever a screen or diagram shows the side that writes to the queue and emits messages. The consumer side is the one that takes messages off the queue."
+    }
+  ]
+}

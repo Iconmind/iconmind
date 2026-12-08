@@ -1,0 +1,24 @@
+{
+  "slug": "tokenise-data",
+  "sourceHash": "e5be128015f4e29b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tokenise data icon for token vault workflows",
+  "description": "Replacing a sensitive value with a stand-in is what the tokenise data icon marks, seen in privacy and compliance screens.",
+  "overview": "Tokenisation swaps a sensitive value for a stand-in and keeps the real one elsewhere, so screens can show and pass around the substitute without exposing what it replaces. Product teams use it wherever data privacy and compliance work happens: settings that turn tokenisation on, records that show a surrogate value, and admin views tied to the token vault.",
+  "useCases": [
+    "The privacy settings panel where an admin enables tokenisation for a data field",
+    "A record view that displays a surrogate value in place of the stored original",
+    "The token vault section of a compliance dashboard listing stand-ins and their sources"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tokenise data icon mean?",
+      "a": "It represents replacing a real value with a stand-in, or token, while the original is kept elsewhere, so the substitute can be used without exposing the real data."
+    },
+    {
+      "q": "Where does a tokenise data icon appear in a product?",
+      "a": "It marks controls and views for data privacy and compliance, such as a setting that turns tokenisation on, a field showing a surrogate value, or a token vault screen."
+    }
+  ]
+}

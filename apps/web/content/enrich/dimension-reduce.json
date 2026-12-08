@@ -1,0 +1,24 @@
+{
+  "slug": "dimension-reduce",
+  "sourceHash": "105b06ce5a32dcde",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dimension reduce icon for vector compression",
+  "description": "Projection and compression tasks use the dimension reduce icon, shown in vector pipeline settings and embedding controls.",
+  "overview": "Dimensionality reduction takes a shape described by many numbers and rewrites it with fewer, so storage and comparison get cheaper. For a product team working with embeddings, the concept shows up wherever vectors are projected, compressed or trimmed before search. Developers often search for it as dimensionality reduction when they look for a way to mark that step in a pipeline.",
+  "useCases": [
+    "The projection step in a vector pipeline builder, next to the output dimension field",
+    "A settings panel where an embedding model is set to produce smaller vectors",
+    "The compression stage listed in a RAG indexing run before the index is written"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dimension reduce icon mean?",
+      "a": "It represents dimensionality reduction: the same shape expressed in fewer numbers, projected smaller. Use it wherever a pipeline or setting reduces the dimensions of a vector."
+    },
+    {
+      "q": "Where does a dimension reduce icon belong in a vector interface?",
+      "a": "Place it on the control or stage that performs the reduction, such as a projection step, a compression stage or a field that sets the output size of an embedding."
+    }
+  ]
+}

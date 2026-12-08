@@ -1,0 +1,24 @@
+{
+  "slug": "migrate",
+  "sourceHash": "171f908aee5399df",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Migrate icon for moving data and cutting over",
+  "description": "Moving data or a system to a new place and cutting over is what the migrate icon marks. It shows up in pipeline and schema tools.",
+  "overview": "Migration work means taking data or a running system from its old home to a new one, then switching over to it. For a product team this is a staged operation with a clear point of no return, so the interface has to show progress, the cutover moment and what happens after. The icon marks those places: migration jobs, transfer steps and the switch itself.",
+  "useCases": [
+    "The run button on a database schema migration job",
+    "A cutover step in a data pipeline transfer wizard",
+    "The status badge on a completed data move in an admin panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the migrate icon mean?",
+      "a": "It represents moving data or a system to a new place and cutting over to it. Teams use it wherever a transfer or schema migration is started, tracked or confirmed."
+    },
+    {
+      "q": "Where should a migrate icon appear in an interface?",
+      "a": "Next to actions that start a transfer, on pipeline steps that move data, and on the state that confirms a cutover has happened."
+    }
+  ]
+}

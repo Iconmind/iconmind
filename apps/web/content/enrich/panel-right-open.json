@@ -1,0 +1,24 @@
+{
+  "slug": "panel-right-open",
+  "sourceHash": "e5dd30ad1467fa0d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Panel right open icon for inspector panels",
+  "description": "Use the panel right open icon where a hidden side panel can be revealed, as in an inspector or details view next to the main content.",
+  "overview": "When a product keeps a side panel hidden to save room, the control that brings it back needs a clear mark. This icon shows a window with its right panel and a chevron pointing into the content, so it reads as opening the inspector rather than closing it. It shows up in toolbars, window headers and settings screens where people expand details alongside their work.",
+  "useCases": [
+    "The toolbar button that opens the inspector beside a selected element in a design editor",
+    "A window header control that reveals a details panel next to a list",
+    "The collapsed state of a settings drawer, offering to expand details into view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the panel right open icon mean?",
+      "a": "It shows a window with its right panel and a chevron pointing into the content, meaning the action opens the inspector or side panel rather than hiding it."
+    },
+    {
+      "q": "How is it different from a panel close icon?",
+      "a": "The chevron points into the content, so the control reveals the right panel. A close control points the other way and hides the panel instead."
+    }
+  ]
+}

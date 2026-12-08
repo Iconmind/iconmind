@@ -1,0 +1,24 @@
+{
+  "slug": "api-key",
+  "sourceHash": "7ab86436c55431f5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "API key icon for tokens and credentials",
+  "description": "The API key icon marks the secret string that proves a request comes from you, shown beside token fields and credential settings.",
+  "overview": "An API key is the secret string a client sends to prove a request comes from you, so the interface has to treat it as sensitive. In a product it appears wherever a developer copies, stores or rotates a token, and in the header of every authenticated call. Teams often search for it as a bearer token or auth header when wiring up an integration.",
+  "useCases": [
+    "The token field on an integration setup screen where a developer pastes a key",
+    "A credentials list in account settings showing each stored secret key",
+    "The warning state shown when a saved token has been revoked or expired"
+  ],
+  "faqs": [
+    {
+      "q": "What does an API key icon represent?",
+      "a": "It represents the secret string that proves a request comes from you, the credential a client sends with each call so the server knows who is asking."
+    },
+    {
+      "q": "When should the icon appear next to a token field?",
+      "a": "Place it beside any input where a secret key or bearer token is entered, and in the settings area where stored credentials are listed and managed."
+    }
+  ]
+}

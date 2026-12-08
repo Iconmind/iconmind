@@ -1,0 +1,24 @@
+{
+  "slug": "align-horizontal-space-between",
+  "sourceHash": "ecbf64d3b645c02c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Align horizontal space between icon",
+  "description": "Spacing controls use the align horizontal space between icon to push objects to the outer edges and share the gap between them.",
+  "overview": "For anyone building a layout tool, this concept covers the action that pushes selected objects to the outer edges and divides the leftover room evenly between them. It shows up in alignment and distribution toolbars, in spacing panels and in the controls above a canvas where objects are arranged. Designers reach for it when a row of elements needs even gaps rather than a fixed position.",
+  "useCases": [
+    "The distribute controls in a design tool's alignment toolbar",
+    "A spacing panel for a row of cards in a page builder",
+    "The arrange menu of a diagram editor with several shapes selected"
+  ],
+  "faqs": [
+    {
+      "q": "What does align horizontal space between mean?",
+      "a": "It means moving objects to the lines at either side and spreading the space between them, so the gap is shared evenly across the row instead of sitting at one end."
+    },
+    {
+      "q": "When should I use this instead of aligning to one edge?",
+      "a": "Use it when objects should reach both outer edges and the leftover room should sit between them. Aligning to one edge keeps objects together and leaves the space on one side."
+    }
+  ]
+}

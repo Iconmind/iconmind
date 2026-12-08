@@ -1,0 +1,24 @@
+{
+  "slug": "data-quality",
+  "sourceHash": "e1aeeeea2f593c8e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data quality icon for record validation",
+  "description": "A data quality icon marks checks that records are complete and valid, seen in validation steps and schema check views.",
+  "overview": "Data quality covers the checks that confirm records are complete, valid and what they claim to be. In a product it shows up wherever someone reviews a dataset: validation runs, profiling results and the counts of nulls or failed schema checks that decide whether data can move on.",
+  "useCases": [
+    "The validation results panel of a data pipeline run",
+    "A profiling summary showing null counts per column",
+    "The schema check step before a table is published"
+  ],
+  "faqs": [
+    {
+      "q": "What does the data quality icon mean?",
+      "a": "It stands for checks that records are complete, valid and what they claim to be, so it labels validation, profiling and cleaning steps in a data tool."
+    },
+    {
+      "q": "Where does a data quality icon belong in an interface?",
+      "a": "Next to validation results, profiling summaries and schema checks, and anywhere a user reviews nulls or decides whether a dataset is clean enough to use."
+    }
+  ]
+}

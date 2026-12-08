@@ -1,0 +1,24 @@
+{
+  "slug": "usage-quota",
+  "sourceHash": "c211c0e3406c6ce9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Usage quota icon for used of allowed limits",
+  "description": "The usage quota icon marks how much has been used against a cap. It appears beside the meter that reports what remains.",
+  "overview": "A usage quota shows how much of an allowance has been consumed and how much is left, which is the question a customer asks when a plan has limits. In a product it sits on billing and account screens, on resource dashboards, and anywhere a cap can be reached, so people can see the remaining amount before they hit it.",
+  "useCases": [
+    "The plan summary card on a billing page, showing used against allowed",
+    "A storage dashboard row that reports the remaining space on an account",
+    "The warning state shown when a resource nears its cap"
+  ],
+  "faqs": [
+    {
+      "q": "What does a usage quota icon mean?",
+      "a": "It represents an amount used against an allowed total, with what remains. Products use it to label meters, caps and remaining allowance on billing and resource screens."
+    },
+    {
+      "q": "When should I show a usage quota icon next to a number?",
+      "a": "When the number reports consumption against a limit, such as storage used of allowed or requests remaining. It helps readers tell a quota from a plain count."
+    }
+  ]
+}

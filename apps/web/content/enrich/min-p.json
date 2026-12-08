@@ -1,0 +1,24 @@
+{
+  "slug": "min-p",
+  "sourceHash": "7860e7ebf3ff3e37",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Min-p icon for probability floor sampling",
+  "description": "Tokens below the probability floor are dropped, and the Min-p icon marks that sampling cutoff in the interface.",
+  "overview": "Min-p sets a probability floor for sampling, so any token below the cutoff is treated as if it does not exist. For someone building an inference product, the concept is a single threshold that shapes which tokens can be chosen. It shows up where sampling settings are configured, next to the control that fixes the floor.",
+  "useCases": [
+    "The sampling settings panel where the probability floor is set",
+    "A generation options form beside the cutoff value field",
+    "The inference configuration screen that lists sampling thresholds"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Min-p icon mean?",
+      "a": "It stands for a probability floor in sampling: tokens whose probability falls below the cutoff do not exist for the sampling step, so they are never chosen."
+    },
+    {
+      "q": "Where should the Min-p icon appear in an interface?",
+      "a": "Next to the control that sets the probability floor, such as a sampling settings panel or a generation options form where the cutoff value is entered."
+    }
+  ]
+}

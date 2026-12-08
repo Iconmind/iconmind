@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-tool",
+  "sourceHash": "340567d11871f6f5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP tool icon for model function calls",
+  "description": "The MCP tool icon marks a function a server exposes so a model can call it, shown in tool lists and call logs.",
+  "overview": "An MCP tool is a function a server exposes so a model can call it and act beyond the conversation. In a product, the icon marks where people browse available tools, check what a server offers, or read a record of calls that were made. It also fits settings where a handler is enabled or turned off.",
+  "useCases": [
+    "The tool list on a server's detail page, showing each function the model can call",
+    "A call log row recording which handler was invoked and when",
+    "The capability picker where a user enables a function for an assistant"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP tool icon represent?",
+      "a": "It represents a function that a server lets a model call, so the model can act in the world rather than only reply with text."
+    },
+    {
+      "q": "Where should the MCP tool icon appear in an interface?",
+      "a": "Use it wherever a function is listed, chosen or recorded: tool lists, capability pickers and call logs, so people can tell a callable function from other items."
+    }
+  ]
+}

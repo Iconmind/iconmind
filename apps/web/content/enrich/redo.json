@@ -1,0 +1,24 @@
+{
+  "slug": "redo",
+  "sourceHash": "ddef1d0f7c0cac88",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Redo icon for stepping forward through history",
+  "description": "Redo icon marks the action that steps forward through history after an undo. It sits in editor toolbars and menus beside undo.",
+  "overview": "Redo covers the moment a user decides to go forward again after reversing a change. For anyone building an editor, it belongs in the toolbar and the edit menu, paired with undo, and it should show as unavailable when there is nothing to reapply. People also reach for it through the keyboard shortcut Ctrl-Y, so the control needs a clear label that matches that behaviour.",
+  "useCases": [
+    "The edit menu of a text editor, listed under undo and greyed out when history is empty",
+    "A toolbar button in a design canvas that reapplies the last change a user undid",
+    "The keyboard shortcut hint shown beside the redo command in a settings panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the redo icon mean?",
+      "a": "It represents doing something again after an undo, stepping forward through the history of changes rather than back."
+    },
+    {
+      "q": "Where should a redo control sit in an interface?",
+      "a": "Next to undo in the toolbar or edit menu, so the two directions of history read as a pair, and disabled when there is nothing to reapply."
+    }
+  ]
+}

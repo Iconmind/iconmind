@@ -1,0 +1,24 @@
+{
+  "slug": "right-to-portability",
+  "sourceHash": "ff92597727d7fc43",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Right to portability icon for data export",
+  "description": "A right to portability icon labels the export control that lets someone take their data out in a machine-readable file.",
+  "overview": "Data portability is a right people can exercise: they ask for the data they gave a product and receive it in a machine-readable file they can take elsewhere. For a team building that flow, the concept covers the request, the export format and the handover. It shows up in account settings, in privacy and compliance screens, and in support replies that point people to the export control.",
+  "useCases": [
+    "The download my data button in an account settings privacy section",
+    "A compliance checklist row tracking whether a data portability request was answered",
+    "The confirmation screen after a machine-readable export has been prepared for download"
+  ],
+  "faqs": [
+    {
+      "q": "What does the right to portability icon mean?",
+      "a": "It stands for a person's right to receive the data they provided and take it to another service, drawn as a folder with an arrow leaving it."
+    },
+    {
+      "q": "Where should a data portability control sit in a product?",
+      "a": "Usually in account settings next to privacy and data controls, so someone looking to take my data can find the export without contacting support."
+    }
+  ]
+}

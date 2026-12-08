@@ -1,0 +1,24 @@
+{
+  "slug": "syntax",
+  "sourceHash": "260cca9f7f2078bc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Syntax icon for grammar rules and valid code",
+  "description": "Syntax icon: the grammar rules that make code valid. It appears beside parse errors and editor warnings about malformed statements.",
+  "overview": "Syntax covers the grammar rules a language enforces before any code can run, so a product uses it wherever it reports that a statement does not parse. Expect it beside compiler errors, linter warnings and editor squiggles that point at malformed code. Searches for parse rules often land here too.",
+  "useCases": [
+    "The error list panel of an editor, next to each parse failure",
+    "A compiler output log marking lines that fail the grammar check",
+    "Inline warning in a code review showing a malformed statement"
+  ],
+  "faqs": [
+    {
+      "q": "What does the syntax icon mean?",
+      "a": "It represents the grammar rules that words in code must follow for the code to be valid. Use it to label parse errors, grammar warnings and messages about malformed statements."
+    },
+    {
+      "q": "When should I show a syntax icon instead of a general error icon?",
+      "a": "Show it when the problem is the form of the code, such as a missing bracket or a misplaced keyword, rather than a runtime failure or a failed request."
+    }
+  ]
+}

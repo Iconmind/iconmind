@@ -1,0 +1,24 @@
+{
+  "slug": "cumulative-metric",
+  "sourceHash": "450fb81a777a8879",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cumulative metric icon for monotonic totals",
+  "description": "Cumulative metric icon: a staircase that only climbs, used for running totals and monotonic sums in analytics dashboards.",
+  "overview": "A cumulative metric represents a value that only increases, such as a running total of events or a sum that never resets. In product analytics, it appears in dashboards and reports where users need to see growth over time without dips. The staircase line in the icon reflects that monotonic behavior, making it easy to spot cumulative sums in a list of metrics.",
+  "useCases": [
+    "The running total widget on an analytics dashboard",
+    "A cumulative sum series in a time-series chart legend",
+    "The monotonic metric selector in a reporting tool"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cumulative metric icon mean?",
+      "a": "It represents a value that only goes up, like a running total or cumulative sum. The staircase shape shows that the metric never decreases, which helps users identify monotonic metrics in analytics interfaces."
+    },
+    {
+      "q": "Where should I use the cumulative metric icon?",
+      "a": "Use it next to running totals, cumulative sums, or any metric that never decreases. It fits in dashboards, report builders, and metric pickers to signal that the value is monotonic."
+    }
+  ]
+}

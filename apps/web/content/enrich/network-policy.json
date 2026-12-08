@@ -1,0 +1,24 @@
+{
+  "slug": "network-policy",
+  "sourceHash": "f4c47e25c141359d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Network policy icon for workload traffic rules",
+  "description": "Network policy icon: the rules that decide which workloads may talk to which, used wherever traffic between services is reviewed.",
+  "overview": "A network policy records which workloads may talk to which, and the platform enforces those rules. For anyone building a product, the icon marks the place where that traffic control is defined, reviewed or explained, such as a security settings page or a diagram of service connections. Teams that practise microsegmentation often look for it when they describe east west rules between services.",
+  "useCases": [
+    "The rules list on a cluster security settings page",
+    "An allow and deny editor for traffic between two workloads",
+    "A diagram edge showing east west rules between services"
+  ],
+  "faqs": [
+    {
+      "q": "What does a network policy icon represent?",
+      "a": "It represents a network policy: the written rules that state which workloads may talk to which, and that the platform then enforces."
+    },
+    {
+      "q": "Where does the network policy icon appear in a product?",
+      "a": "It appears where traffic rules are defined or reviewed, such as a security settings page, a rules editor or a diagram of connections between workloads."
+    }
+  ]
+}

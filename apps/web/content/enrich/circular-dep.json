@@ -1,0 +1,24 @@
+{
+  "slug": "circular-dep",
+  "sourceHash": "7ecb1e3442771f00",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Circular dependency icon for import cycles",
+  "description": "Where a module graph closes on itself, the circular dependency icon flags the import cycle in build output and dependency reports.",
+  "overview": "A circular dependency is what you get when two modules import each other, so neither can be loaded first. For anyone building a product, it is a signal to break the knot: move shared code out, invert one import, or merge the pair. It shows up in build errors, linter warnings and dependency graph views.",
+  "useCases": [
+    "The build error panel that names the two modules forming the import cycle",
+    "A dependency graph view where a loop between packages is highlighted",
+    "The lint report row warning about a dependency loop in the codebase"
+  ],
+  "faqs": [
+    {
+      "q": "What does a circular dependency mean?",
+      "a": "It means two modules depend on each other: A needs B and B needs A. Imports are tied in a knot, so the load order cannot be resolved cleanly."
+    },
+    {
+      "q": "Where should the circular dependency icon appear in a tool?",
+      "a": "Next to the import cycle warning in build output, on the highlighted loop in a dependency graph, and in lint reports that list the modules involved."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-tool-add",
+  "sourceHash": "53f1cc9ce71ac9af",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP tool add icon for exposing a new tool",
+  "description": "On a server setup screen, the MCP tool add icon labels the control that registers another capability for the model to call.",
+  "overview": "When you build an MCP server, each capability you expose becomes a tool the model can call, and adding one is a distinct step in that setup. The MCP tool add icon marks that step: registering a new tool, publishing it from the server and making it visible in the list the model reads. Developers also search for it as register tool, which is the same action seen from the server side.",
+  "useCases": [
+    "The add control at the top of an MCP server tool list",
+    "A registration form where a new capability is named and exposed",
+    "The empty state of a server with no tools yet, prompting the first add"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP tool add icon mean?",
+      "a": "It stands for the action of exposing another capability from an MCP server so the model can call it. The tags new, expose and register describe the same step."
+    },
+    {
+      "q": "Where does a tool add control appear in an MCP interface?",
+      "a": "It sits where tools are managed: at the top of a server tool list, inside a registration form, or in the empty state of a server that has no tools yet."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "event-reminder",
+  "sourceHash": "2f860573e54c0b8a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reminder icon for event alerts and clock cues",
+  "description": "The reminder icon marks a ticket with a clock on it, so a due date reads at a glance. It sits in alert rows and event lists.",
+  "overview": "A reminder tells someone that a ticket or event is coming up, so the clock on it carries the timing and the ticket carries the thing being tracked. In a product, it marks rows and cards where a date is close enough to act on, and it gives alert lists a consistent symbol for anything due soon. Teams building event tools often label it event reminder in their own menus.",
+  "useCases": [
+    "The upcoming events list on an organizer dashboard, beside each entry due soon",
+    "An alert row in a notification centre flagging a ticket that closes today",
+    "The empty state of a task list when nothing is scheduled for the week"
+  ],
+  "faqs": [
+    {
+      "q": "What does the reminder icon mean?",
+      "a": "It shows a ticket with a clock on it, so it stands for something that is due soon and should not be forgotten, such as an event or a ticket with a closing time."
+    },
+    {
+      "q": "When should I use the reminder icon instead of a calendar icon?",
+      "a": "Use it when the point is that time is running out on a specific item, as in an alert row. A calendar icon suits picking or showing a date, while this one points at a deadline."
+    }
+  ]
+}

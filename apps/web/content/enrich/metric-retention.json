@@ -1,0 +1,24 @@
+{
+  "slug": "metric-retention",
+  "sourceHash": "e08fc62deec91032",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Metric retention icon for sample keep duration",
+  "description": "A storage policy screen uses the metric retention icon to label the window during which collected samples remain available.",
+  "overview": "Metric retention sets how long a time series database holds onto the samples it collects before they are dropped. For anyone building observability or monitoring tooling, the setting decides how far back queries and dashboards can reach. It shows up in storage policy forms, retention period fields and the settings that govern how long samples are kept.",
+  "useCases": [
+    "The retention period field in a time series database storage policy form",
+    "A monitoring settings page where an operator sets how long samples are kept",
+    "The storage summary panel that reports the current sample keep duration"
+  ],
+  "faqs": [
+    {
+      "q": "What does metric retention mean?",
+      "a": "It is the period during which a time series database keeps the samples it has collected. Once that window passes, older samples are dropped and no longer available to queries."
+    },
+    {
+      "q": "Where should the metric retention icon appear in an interface?",
+      "a": "Next to any control that sets or reports how long samples are kept, such as a retention period field, a storage policy form or a storage summary panel."
+    }
+  ]
+}

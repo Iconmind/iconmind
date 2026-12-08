@@ -1,0 +1,24 @@
+{
+  "slug": "vision-model",
+  "sourceHash": "e7f1bfbb71ea7641",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vision model icon for image understanding",
+  "description": "Use the vision model icon to mark the step where an image goes to a model that reads it, such as an upload field in a chat panel.",
+  "overview": "A vision model takes an image as input and returns a reading of what the image contains, which makes it the multimodal part of an AI product. Teams building chat tools, search or review screens use it to label the point where a picture is sent to the model and where the answer comes back. People also search for image understanding when they mean the same capability.",
+  "useCases": [
+    "The image upload control in an AI chat composer, next to the text field",
+    "A results panel that lists what the model found in a submitted photo",
+    "The model picker in a playground, marking the option that accepts pictures"
+  ],
+  "faqs": [
+    {
+      "q": "What does a vision model icon mean?",
+      "a": "It marks a model that looks at images and understands what it sees. In an interface it labels the control or step where a picture is sent to the model, or the place where the model's reading of that picture appears."
+    },
+    {
+      "q": "When should I use the vision model icon instead of a plain image icon?",
+      "a": "Use it when the point is that a model reads the picture, not just that a file is an image. A plain image icon suits galleries and uploads; the vision model icon suits the step where the model interprets what it sees."
+    }
+  ]
+}

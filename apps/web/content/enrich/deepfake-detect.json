@@ -1,0 +1,24 @@
+{
+  "slug": "deepfake-detect",
+  "sourceHash": "f900286c1b7b183c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Deepfake detect icon for synthetic face checks",
+  "description": "Deepfake detect icon marks the review step where a synthetic face is flagged before an image is trusted or published.",
+  "overview": "Deepfake detection is the check that separates a real photo from a synthetic face, the kind that never had a body behind it. In a product it appears wherever images are reviewed or trusted: upload flows, moderation queues and trust and safety tools. Teams building media review often search for it as synthetic face detection.",
+  "useCases": [
+    "The review step of an image upload flow where a submitted portrait is checked for synthetic faces",
+    "A moderation queue row that flags a suspicious face for a human reviewer",
+    "The trust and safety dashboard panel that counts images caught as deepfakes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the deepfake detect icon mean?",
+      "a": "It stands for deepfake detection: the act of spotting a synthetic face, an image that never had a body behind it, and flagging it before the image is trusted."
+    },
+    {
+      "q": "Where should a deepfake detect icon appear in an interface?",
+      "a": "Place it where images are checked or trusted, such as an upload review step, a moderation queue or a trust and safety panel that reports flagged synthetic faces."
+    }
+  ]
+}

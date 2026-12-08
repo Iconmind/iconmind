@@ -1,0 +1,24 @@
+{
+  "slug": "folder-git",
+  "sourceHash": "53f58895d86ebb7c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder git icon for a repository directory",
+  "description": "The folder git icon marks a directory that is tracked by version control, shown in file trees and repository pickers.",
+  "overview": "A folder git icon labels a directory that is a repository, so people can tell a version-controlled project folder from an ordinary one at a glance. It shows up in file trees, repository pickers and project lists where several folders sit side by side. Developers also search for it as a git folder when they want to mark the root of a repo.",
+  "useCases": [
+    "The project folder list in an editor sidebar, marking which directories are repositories",
+    "A repository picker dialog where a user chooses which local folder to open",
+    "The file tree row that shows a folder is tracked by version control"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder git icon mean?",
+      "a": "It represents a folder that is a repository, a directory under version control. It is used to tell a tracked project folder apart from an ordinary folder."
+    },
+    {
+      "q": "When should I use the folder git icon instead of a plain folder icon?",
+      "a": "Use it when the folder is a repository and that fact matters on the screen, such as in a file tree or a repository picker. A plain folder icon suits directories that are not under version control."
+    }
+  ]
+}

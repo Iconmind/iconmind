@@ -1,0 +1,24 @@
+{
+  "slug": "external-table",
+  "sourceHash": "d8be92239b5a462c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "External table icon for foreign read only data",
+  "description": "An external table icon marks a table the warehouse reads but does not own, shown in data modelling views and source lists.",
+  "overview": "In data engineering, an external table points at data the warehouse can query but does not own or store. Teams use it to bring a foreign source into a model without copying it, so the read only nature of the source stays visible. It appears in modelling views, source lists and lineage diagrams where someone needs to tell owned tables from outside ones.",
+  "useCases": [
+    "The source list in a data modelling tool, marking tables that live outside the warehouse",
+    "A lineage diagram where a foreign table feeds into a modelled dataset",
+    "The table details panel showing that a source is read only"
+  ],
+  "faqs": [
+    {
+      "q": "What does an external table mean in data modelling?",
+      "a": "It is a table the warehouse reads but does not own. The data stays in its outside source, and the warehouse queries it as a foreign table rather than storing a copy."
+    },
+    {
+      "q": "When should I use the external table icon instead of a regular table icon?",
+      "a": "Use it when the table is read only and lives outside the warehouse, so people can see at a glance that the source is foreign and not owned by the modelling layer."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "batch-number",
+  "sourceHash": "47b180570a4f4404",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Batch number icon for lot tracking",
+  "description": "The batch number icon marks the lot a product came from, used on stock records and product detail pages.",
+  "overview": "A batch number ties a single unit back to the lot it was made or received in, which matters when a seller has to trace stock, handle a recall or check stock from one run. In a merchant product it appears on product and inventory records, on receiving forms and on any screen where staff record or look up a lot code.",
+  "useCases": [
+    "The lot code field on a product record in an inventory system",
+    "A receiving form where warehouse staff log the production batch of incoming goods",
+    "The stock detail panel that lists which lot a unit belongs to"
+  ],
+  "faqs": [
+    {
+      "q": "What does a batch number icon mean?",
+      "a": "It stands for the lot a product came from. The drawing shows a listing with a hash under the picture, marking the lot number attached to that item."
+    },
+    {
+      "q": "When should I use a batch number icon instead of a plain number field?",
+      "a": "Use it where staff record or look up the lot a unit came from, such as receiving forms or stock records, so the lot code is easy to spot next to the product."
+    }
+  ]
+}

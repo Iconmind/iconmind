@@ -1,0 +1,24 @@
+{
+  "slug": "chart-museum",
+  "sourceHash": "a1169064e7c52558",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chart repository icon for packaged charts",
+  "description": "A chart repository icon marks the place where packaged charts are published and found, shown in package listings and install dialogs.",
+  "overview": "A chart repository is the place packaged charts are published and found, so a product that works with charts needs a way to point at one. The icon marks that location in source lists, sync status rows and install dialogs, letting people tell a repository apart from a single chart. Some teams also call it a chart museum or a chart repo.",
+  "useCases": [
+    "The source list in a chart install dialog, next to the repository a chart comes from",
+    "A sync status row showing when a chart repository was last indexed",
+    "The empty state of a chart browser before any repository is added"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chart repository icon represent?",
+      "a": "It stands for the place where packaged charts are published and found, such as a Helm repository or an OCI registry that serves charts."
+    },
+    {
+      "q": "Where should the chart repository icon appear in a UI?",
+      "a": "Next to any entry that names a repository rather than a single chart: source lists, sync status rows, and the empty state before a repository is added."
+    }
+  ]
+}

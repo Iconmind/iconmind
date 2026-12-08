@@ -1,0 +1,24 @@
+{
+  "slug": "mfa",
+  "sourceHash": "80d7c158fdc4611b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Multi-factor icon for second factor sign-in",
+  "description": "Multi-factor icon stands for signing in with two proofs instead of one, and it marks the step where a code from a device is entered.",
+  "overview": "Multi-factor means a sign-in needs two proofs instead of one: a password plus a second factor on a device. For a product team it marks the step where that second proof is collected, and the settings where it is turned on. People also reach it by searching for 2FA or an authenticator code.",
+  "useCases": [
+    "The code entry field on the second step of a sign-in form",
+    "A security settings row that turns on two-factor for an account",
+    "The prompt asking for a code from an authenticator app during account recovery"
+  ],
+  "faqs": [
+    {
+      "q": "What does the multi-factor icon mean?",
+      "a": "It stands for multi-factor authentication: two proofs instead of one, with a second factor on a device. It is used where a sign-in asks for that second proof."
+    },
+    {
+      "q": "Where should a multi-factor icon appear in a sign-in flow?",
+      "a": "On the step that collects the second factor, such as the code field after a password, and in account security settings where two-factor is switched on."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "schema-diff",
+  "sourceHash": "e246e07e1e179584",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Schema diff icon for migration column changes",
+  "description": "A schema diff icon marks the comparison of a table before and after a change, used in migration reviews and database release checks.",
+  "overview": "A schema diff is the comparison of a table definition between two versions, so a team can see which columns were added, removed or altered before a change ships. In a product it appears wherever database changes are reviewed, from migration pull requests to release checklists. Developers also search for it as a migration diff when tracing what a deploy will do to existing data.",
+  "useCases": [
+    "The comparison panel in a migration review that lists added and removed columns",
+    "A release checklist entry flagging pending column changes before deploy",
+    "The change summary tab on a database version history screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a schema diff show?",
+      "a": "It shows the same table one column later, compared for changes, so you can see how the definition differs between two versions."
+    },
+    {
+      "q": "When should a schema diff icon appear in a tool?",
+      "a": "Wherever a table definition is compared across versions, such as migration reviews, release checks or a database change list."
+    }
+  ]
+}

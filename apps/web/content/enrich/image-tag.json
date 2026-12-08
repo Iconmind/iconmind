@@ -1,0 +1,24 @@
+{
+  "slug": "image-tag",
+  "sourceHash": "8d6feefff3109ab6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image tag icon for container version labels",
+  "description": "Image tag icon: the human name an image is pushed and pulled by, shown beside image names in a registry.",
+  "overview": "A tag is the human name an image is pushed and pulled by, so it is what people type when they pull a version or check which build is deployed. In a product it turns up beside image names in a registry list, in version pickers and in deploy forms, where the label has to be read and chosen quickly.",
+  "useCases": [
+    "The tag column of a container registry list, beside each image name",
+    "A version picker in a deploy form where a tag is chosen before rollout",
+    "The image name field on a pull command reference panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does an image tag mean?",
+      "a": "It is the human name an image is pushed and pulled by. The tag labels a version so people can refer to it by name rather than by a long identifier."
+    },
+    {
+      "q": "Is the image tag the same as the latest tag?",
+      "a": "Latest is one tag people search for, but a tag is any human name an image is pushed and pulled by. The icon stands for the label itself, whatever name it carries."
+    }
+  ]
+}

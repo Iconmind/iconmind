@@ -1,0 +1,24 @@
+{
+  "slug": "multiple-choice",
+  "sourceHash": "315a029840a3bf8b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Multiple choice icon for pick-one questions",
+  "description": "A multiple choice icon for quiz and form screens, showing one filled circle among the options. It marks the answer a person selected.",
+  "overview": "Multiple choice covers any question where a person picks one answer from a short list of options. In a product it appears beside radio-style answer lists, so the filled circle shows which option is selected. Use it to label quiz questions, survey steps and settings that accept a single choice.",
+  "useCases": [
+    "The answer list on a quiz question screen, with the selected option marked",
+    "A survey step where the respondent picks one option from a short list",
+    "The single-choice setting in a preferences form, showing the current selection"
+  ],
+  "faqs": [
+    {
+      "q": "What does the multiple choice icon mean?",
+      "a": "It stands for a pick-one question: a list of options where a single answer is selected, shown by the one filled circle."
+    },
+    {
+      "q": "When should I use a multiple choice icon instead of a checkbox?",
+      "a": "Use it where only one answer can be chosen from the options. A checkbox suits questions where several answers can be selected at once."
+    }
+  ]
+}

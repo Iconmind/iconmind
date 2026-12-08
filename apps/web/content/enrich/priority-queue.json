@@ -1,0 +1,24 @@
+{
+  "slug": "priority-queue",
+  "sourceHash": "3534fcc2e6f4e481",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Priority queue icon for urgent first ordering",
+  "description": "A priority queue icon marks the ordered structure where urgent items move ahead of the rest, used in schedulers and task lists.",
+  "overview": "A priority queue keeps items ordered so the most urgent one is handled first, which matters when work arrives faster than it can be processed. In a product it appears wherever jobs, messages or tasks are ranked and picked in turn, such as a scheduler view or a backlog. People also search for it as a heap, the structure often used to build one.",
+  "useCases": [
+    "The job scheduler panel that lists queued tasks in the order they will run",
+    "A backlog view where urgent tickets are marked to jump the queue",
+    "The message processing settings screen that sets the order items are handled"
+  ],
+  "faqs": [
+    {
+      "q": "What does a priority queue icon represent?",
+      "a": "It represents a queue where urgent items go first, ordered ahead of the rest rather than served in arrival order."
+    },
+    {
+      "q": "Where does the priority queue icon belong in an interface?",
+      "a": "Next to any list or setting that controls processing order, such as a job scheduler, a message queue panel or a backlog sorted by urgency."
+    }
+  ]
+}

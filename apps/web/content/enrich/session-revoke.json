@@ -1,0 +1,24 @@
+{
+  "slug": "session-revoke",
+  "sourceHash": "28abd98b54df3e60",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Revoke session icon for ending a login",
+  "description": "A revoke session icon stands for ending an active login. It belongs on security settings next to a session or device entry.",
+  "overview": "Ending a login is a security action, and the revoke session icon gives that action a clear mark in account settings. Product teams use it where a user reviews active logins and needs to cut one off, such as a device they no longer hold or a session they do not recognise. The same mark covers a forced sign-out applied by an administrator.",
+  "useCases": [
+    "The sign-out control on an active sessions list in account security settings",
+    "A device entry in a login history panel, with the action to end that session",
+    "The admin action that forces a signed-in user out of a compromised account"
+  ],
+  "faqs": [
+    {
+      "q": "What does the revoke session icon mean?",
+      "a": "It marks the action that ends an active login, signing a user out of a session. It is used for forced sign-outs, such as cutting off a device or ending a session an administrator does not trust."
+    },
+    {
+      "q": "When should I use a revoke session icon instead of a logout icon?",
+      "a": "Use it where the action ends a login other than the current one, such as a device in a session list or a forced sign-out. A plain logout icon fits the control that ends the user's own current session."
+    }
+  ]
+}

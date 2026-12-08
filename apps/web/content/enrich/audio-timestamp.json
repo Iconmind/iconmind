@@ -1,0 +1,24 @@
+{
+  "slug": "audio-timestamp",
+  "sourceHash": "ec1018f31b588054",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Audio timestamps icon for word timing",
+  "description": "Audio timestamps icon marks the point in a recording where each word was spoken, used in transcript and caption editors.",
+  "overview": "Audio timestamps tie each word in a transcript to the second it was spoken, so a reader can jump from text back to the audio. In a product they appear beside transcript lines, caption tracks and playback controls, letting someone check timing or correct an alignment. Searches for word timestamps and timecodes usually land on this concept.",
+  "useCases": [
+    "The timing column of a transcript editor, showing when each word starts and ends",
+    "Caption track rows in a video editor where each cue is matched to the audio",
+    "A playback control that seeks to the moment a selected transcript word was spoken"
+  ],
+  "faqs": [
+    {
+      "q": "What do audio timestamps mean in a transcript?",
+      "a": "They record the point in the recording where each word was spoken, so the text can be matched back to the audio and played from that moment."
+    },
+    {
+      "q": "When should an interface show word timestamps instead of plain text?",
+      "a": "Show them when someone needs to check or edit alignment between speech and text, such as in a transcript editor or a caption track that has to match the audio."
+    }
+  ]
+}

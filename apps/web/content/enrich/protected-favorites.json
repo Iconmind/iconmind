@@ -1,0 +1,24 @@
+{
+  "slug": "protected-favorites",
+  "sourceHash": "876722c68d604d21",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Protected favourites icon for saved items",
+  "description": "Saved items that a shield keeps safe from changes or sharing get a protected favourites icon. It shows up in lists and detail views.",
+  "overview": "For a product team, protected favourites means saved items a user has guarded against edits or sharing, so the state has to be visible wherever those items are listed. The icon pairs a heart with a shield, which makes the lock readable at a glance next to an ordinary favourite. It shows up in saved lists, item detail views and settings where a user decides what stays private.",
+  "useCases": [
+    "The saved items list where a locked favourite sits beside ordinary ones",
+    "A detail view header showing that a favourite cannot be shared",
+    "Account settings where a user turns protection on for a saved item"
+  ],
+  "faqs": [
+    {
+      "q": "What does the protected favourites icon mean?",
+      "a": "It marks a favourite that is kept safe from being changed or shared. The heart stands for the saved item and the shield for the guard around it."
+    },
+    {
+      "q": "When should I show it instead of a plain heart?",
+      "a": "Show it wherever a saved item is locked against edits or sharing, so the state is clear in lists and detail views. A plain heart suits favourites without that guard."
+    }
+  ]
+}

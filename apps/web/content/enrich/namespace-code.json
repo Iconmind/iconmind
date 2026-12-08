@@ -1,0 +1,24 @@
+{
+  "slug": "namespace-code",
+  "sourceHash": "009f06b803f60af2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Code namespace icon for module scope",
+  "description": "A code namespace icon marks names that belong together under one scope or prefix, used in package lists and module settings.",
+  "overview": "A code namespace groups names that belong together under one scope or prefix, so a developer reading a tree or a settings panel can tell which names share a home. It shows up wherever a product lists modules, packages or prefixes and needs a marker for the scope those names sit in. People also search for it as module scope.",
+  "useCases": [
+    "The package list in a dependency manager, beside each package name",
+    "A module settings panel showing the prefix applied to its exports",
+    "Project tree rows where names belong to one scope"
+  ],
+  "faqs": [
+    {
+      "q": "What does the code namespace icon mean?",
+      "a": "It stands for names that belong together under one scope or prefix, such as the entries that share a module or package name."
+    },
+    {
+      "q": "Where should a namespace icon appear in a developer tool?",
+      "a": "Next to a module, package or prefix label, in a project tree, a dependency list or a settings panel that shows the scope a set of names belongs to."
+    }
+  ]
+}

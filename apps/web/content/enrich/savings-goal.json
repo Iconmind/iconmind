@@ -1,0 +1,24 @@
+{
+  "slug": "savings-goal",
+  "sourceHash": "a1246da14d1228f4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Savings goal icon for a target amount in a jar",
+  "description": "A savings goal icon marks the amount a person is saving toward. It fits a progress bar, a target label or a summary of a jar balance.",
+  "overview": "A savings goal is the amount someone decides to put aside, and the interface has to show how far along they are. The icon marks that target wherever a balance is compared against it, such as a progress bar or a jar summary. Developers also search for it as a saving target when labelling the field where the amount is entered.",
+  "useCases": [
+    "The progress bar on a savings goal screen showing how much of the target is met",
+    "A target amount field on the form where a new savings goal is set up",
+    "The summary row that lists an account balance against its saving target"
+  ],
+  "faqs": [
+    {
+      "q": "What does the savings goal icon represent?",
+      "a": "It stands for an amount someone is aiming to save, drawn as a jar with a flag in it. Use it wherever a balance is shown against that target."
+    },
+    {
+      "q": "When should I use the savings goal icon instead of a plain money icon?",
+      "a": "Use it when the screen is about reaching a set amount, such as a progress bar or a target field. A plain money icon suits a general balance or transaction."
+    }
+  ]
+}

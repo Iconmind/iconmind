@@ -1,0 +1,24 @@
+{
+  "slug": "merge-into",
+  "sourceHash": "8f1434de9145b651",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Merge into icon for upsert statements",
+  "description": "Writing an upsert in a SQL editor or pipeline step: the Merge into icon marks matched rows updated and new rows inserted.",
+  "overview": "Merge into covers the upsert pattern: one statement compares incoming rows against a target table, updates the ones that match and inserts the ones that do not. It appears wherever someone writes or reviews that logic, from a SQL editor tab to a data pipeline step in a modelling tool. Searchers also reach for it as the merge-statement or when matched keyword.",
+  "useCases": [
+    "The SQL editor tab where a developer writes a merge-statement against a target table",
+    "A pipeline step in a data modelling tool that loads changed rows into a warehouse table",
+    "The review comment on a pull request that changes when matched logic in a load script"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Merge into icon mean?",
+      "a": "It stands for a single statement that updates rows matching the target and inserts the ones that do not, the upsert pattern known as merge into."
+    },
+    {
+      "q": "Where would I use a Merge into icon in an interface?",
+      "a": "Next to a SQL editor tab, a pipeline load step or a diff of when matched logic, anywhere a developer reads or edits an upsert."
+    }
+  ]
+}

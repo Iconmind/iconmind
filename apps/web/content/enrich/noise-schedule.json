@@ -1,0 +1,24 @@
+{
+  "slug": "noise-schedule",
+  "sourceHash": "728d80b89d6164bb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Noise schedule icon for diffusion steps",
+  "description": "Training views use the noise schedule icon to label the step sequence that controls how much noise a diffusion model adds or removes.",
+  "overview": "A noise schedule sets how much noise is added or removed at each step of a diffusion process, so anyone reading a training or sampling view needs to find that setting quickly. The icon marks the step sequence itself, which makes it useful wherever the schedule is chosen, compared or traced across a run.",
+  "useCases": [
+    "The schedule setting panel in a diffusion model training run",
+    "A sampling view that lists each denoising step in order",
+    "The run summary that records which noise schedule was used"
+  ],
+  "faqs": [
+    {
+      "q": "What does the noise schedule icon represent?",
+      "a": "It stands for the ordered sequence of steps that control how much noise a diffusion process adds or removes, which is also called the denoising schedule."
+    },
+    {
+      "q": "Where should a noise schedule icon appear in a training tool?",
+      "a": "Next to the setting where the schedule is chosen, in a sampling view that lists the diffusion steps, and in any summary that records the schedule used for a run."
+    }
+  ]
+}

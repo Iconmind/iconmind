@@ -1,0 +1,24 @@
+{
+  "slug": "refactor",
+  "sourceHash": "c2be062bfed05574",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Refactor icon for restructuring code",
+  "description": "Restructure work in a code editor: the refactor icon marks actions that reshape code while its behaviour stays the same.",
+  "overview": "Refactoring means reshaping existing code without altering what it does, so a team can tidy a module, extract a method or simplify a structure while tests keep passing. In a product, the concept appears wherever developers act on code: editor menus, review comments and maintenance tasks on a backlog. Searches for restructure and tidy up usually point to the same action.",
+  "useCases": [
+    "The context menu item in a code editor that extracts a selected block into its own method",
+    "A pull request label marking changes that tidy code without altering behaviour",
+    "A maintenance ticket on the backlog for restructuring a module before new work starts"
+  ],
+  "faqs": [
+    {
+      "q": "Does the refactor icon mean the code's behaviour changes?",
+      "a": "No. It stands for the same behaviour with a different shape: code restructured and tidied, with what the program does left as it was."
+    },
+    {
+      "q": "Where does a refactor icon usually appear in a code editor?",
+      "a": "It marks actions and states around restructuring code, such as a menu command that extracts a method, a review label for cleanup changes, or a maintenance task."
+    }
+  ]
+}

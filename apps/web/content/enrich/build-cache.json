@@ -1,0 +1,24 @@
+{
+  "slug": "build-cache",
+  "sourceHash": "e37a4b75da6ce480",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Build cache icon for reused build layers",
+  "description": "Build cache icon: it marks stored build output that a later run can reuse, shown in pipeline and container build settings.",
+  "overview": "A build cache holds the pieces of the last build so the next run can reuse them instead of starting over. For a team building a product, that means faster repeat builds and a clear signal of what was kept and what was thrown away. It shows up in pipeline configuration, container build settings and build logs, where a cache hit or miss changes how long the run takes.",
+  "useCases": [
+    "The cache settings panel of a container build configuration",
+    "A pipeline run summary showing a cache hit or miss for each step",
+    "The layer reuse section of a build log viewer"
+  ],
+  "faqs": [
+    {
+      "q": "What does the build cache icon mean?",
+      "a": "It stands for the pieces of the last build kept in a tray, ready to be reused. In a product it marks stored build output that a later run can pick up instead of rebuilding from scratch."
+    },
+    {
+      "q": "Where does a build cache icon belong in a pipeline interface?",
+      "a": "It fits build settings, run summaries and log views, wherever a team checks whether cached output was reused. It also suits container build configuration screens, since cached layers are what those builds reuse."
+    }
+  ]
+}

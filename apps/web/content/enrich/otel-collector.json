@@ -1,0 +1,24 @@
+{
+  "slug": "otel-collector",
+  "sourceHash": "835a47cbe48ccff3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "OTel collector icon for telemetry routing",
+  "description": "The OTel collector icon stands for the component that receives and routes telemetry. It belongs in observability pipeline diagrams.",
+  "overview": "For teams running observability, the collector is the middle stage: signals arrive from instrumented services, get processed, and leave for a backend. The icon gives that stage a consistent mark in architecture diagrams, deployment manifests and configuration screens, so a reader can follow where telemetry goes. It also covers the receiver side, where data first enters the pipeline.",
+  "useCases": [
+    "The collector node in a service-to-backend telemetry architecture diagram",
+    "The receiver section of a collector configuration screen in an observability tool",
+    "A deployment step that rolls out the collector as a sidecar or agent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the OTel collector icon represent?",
+      "a": "It represents the OpenTelemetry collector, the component that receives telemetry from instrumented services, processes it, and exports it to a backend."
+    },
+    {
+      "q": "Where does the collector sit in a telemetry pipeline?",
+      "a": "Between the services that emit traces, metrics and logs and the backend that stores them. Receivers take data in, processors handle it, and exporters send it on."
+    }
+  ]
+}

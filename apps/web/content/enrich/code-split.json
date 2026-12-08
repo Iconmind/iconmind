@@ -1,0 +1,24 @@
+{
+  "slug": "code-split",
+  "sourceHash": "845b6403a02b515c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Code split icon for lazy load chunks",
+  "description": "Code split icon for a build that breaks one bundle into chunks loaded lazily, shown in bundler settings and load reports.",
+  "overview": "Code splitting means one bundle is broken into chunks that load lazily as needed, so a page fetches only the code its current route or feature requires. People searching for code splitting, chunks or dynamic import are usually building or reviewing a bundler setup, and the icon marks the setting, the report or the import call that controls it.",
+  "useCases": [
+    "The bundler configuration panel where chunk splitting rules are set",
+    "A build report row listing each output chunk and its size",
+    "The dynamic import call in a route definition that loads a feature on demand"
+  ],
+  "faqs": [
+    {
+      "q": "What does the code split icon mean?",
+      "a": "It stands for one bundle broken into chunks that load lazily as needed, the concept behind code splitting and dynamic import."
+    },
+    {
+      "q": "Where does a code split icon belong in a build interface?",
+      "a": "Next to bundler settings that control chunking, in build reports that list output chunks, and beside dynamic import calls that load a feature on demand."
+    }
+  ]
+}

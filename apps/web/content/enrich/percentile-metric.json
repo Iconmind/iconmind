@@ -1,0 +1,24 @@
+{
+  "slug": "percentile-metric",
+  "sourceHash": "eeec049aa2da405b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Percentile icon for p95 and p99 metrics",
+  "description": "Percentile icon: a cut through a distribution showing the value most requests stay under, used on latency and performance dashboards.",
+  "overview": "A percentile answers a question teams ask constantly: how slow are the slowest requests? Instead of an average that hides the tail, it names the value most requests stay under, so a p95 or p99 figure tells you what a small share of users actually experience. In a product it shows up on latency and performance dashboards, in service level reports and beside any metric that describes a distribution rather than a single number.",
+  "useCases": [
+    "The p95 and p99 readouts on a service latency dashboard",
+    "A percentile band drawn over a request duration histogram",
+    "The tail latency column in a performance report table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a percentile icon mean in a monitoring dashboard?",
+      "a": "It marks a cut through a distribution: the value most requests stay under. A p95 figure, for example, is the latency that 95 percent of requests fall below, which makes the slow tail visible."
+    },
+    {
+      "q": "When should I use a percentile instead of an average?",
+      "a": "Use a percentile when the slow requests matter, since an average blends them into the middle. A p95 or p99 value describes what a small share of users actually experience."
+    }
+  ]
+}

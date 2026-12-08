@@ -1,0 +1,24 @@
+{
+  "slug": "watermark-column",
+  "sourceHash": "5de3ccc977869e76",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Watermark column icon for load timestamps",
+  "description": "A load reads the watermark column to know where it stopped; the icon marks that timestamp in pipeline settings and table views.",
+  "overview": "A watermark column holds the timestamp a load reads to decide where it stopped and where the next run begins. Teams building pipelines use it to make incremental loads repeatable, so a table or job can pick up from the last loaded point instead of starting over. It appears wherever that cursor is set or reviewed, such as table configuration, pipeline settings and run history.",
+  "useCases": [
+    "The incremental settings panel where a table's watermark column is chosen",
+    "A pipeline run history row showing the last loaded at timestamp",
+    "The table schema view that flags which column drives the cursor"
+  ],
+  "faqs": [
+    {
+      "q": "What does a watermark column do in an incremental load?",
+      "a": "It stores the timestamp the load reads to know where it stopped, so the next run can continue from that point rather than reading the whole table again."
+    },
+    {
+      "q": "Is a watermark column the same as an incremental cursor?",
+      "a": "Yes. The watermark column, also called the high-watermark or incremental cursor, is the field that records the last loaded point a pipeline resumes from."
+    }
+  ]
+}

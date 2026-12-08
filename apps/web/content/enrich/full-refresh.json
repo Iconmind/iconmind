@@ -1,0 +1,24 @@
+{
+  "slug": "full-refresh",
+  "sourceHash": "14dc4cb1e623f623",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Full refresh icon for truncate and load",
+  "description": "Full refresh icon: the table is dropped and rebuilt from the source on every run. It labels load mode selectors and job logs.",
+  "overview": "A full refresh replaces the whole target table with a fresh copy of the source on every run, rather than applying only what changed. Teams pick it when the source is small, when history does not matter, or when a partial update would leave stale rows behind. In a product it appears next to load mode settings, scheduled job definitions and run history, so people can see at a glance which jobs rebuild from scratch.",
+  "useCases": [
+    "The load mode selector on a pipeline configuration form, set to full refresh instead of incremental",
+    "A run history row showing a job that dropped and rebuilt its target table",
+    "The confirmation step before a manual reload replaces an entire table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a full refresh do to the target table?",
+      "a": "It drops the table and rebuilds it from the source every time the job runs, so the result matches the source rather than carrying over rows from earlier loads."
+    },
+    {
+      "q": "How is full refresh different from truncate and load?",
+      "a": "Both terms describe the same rebuild: the existing table is cleared out and loaded again from the source. Full refresh is the name used for the load mode in pipeline settings."
+    }
+  ]
+}

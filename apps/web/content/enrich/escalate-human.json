@@ -1,0 +1,24 @@
+{
+  "slug": "escalate-human",
+  "sourceHash": "ab0fed4ff7d4c904",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Escalate to human icon for agent handoff",
+  "description": "The escalate to human icon stands for handing a task from an agent up to a person. It marks handoff buttons and support queues.",
+  "overview": "Escalate to human covers the moment a task leaves an agent and goes to a person, because the decision is past what the agent should make alone. In a product it shows up on handoff buttons, in agent run logs and in support queues where a person picks the task up. Teams also label the step an ask a person request when the agent pauses and waits for a person to answer.",
+  "useCases": [
+    "The handoff button on an agent run that has paused for a person to decide",
+    "A support queue where escalated conversations wait for a person to pick them up",
+    "The run log entry recording that a task was handed from an agent to a person"
+  ],
+  "faqs": [
+    {
+      "q": "What does escalate to human mean?",
+      "a": "It means the task has gone past what the agent should decide alone and is handed up to a person. The icon marks that handoff wherever it happens in a product."
+    },
+    {
+      "q": "Where should the escalate to human icon appear?",
+      "a": "Put it on the control that hands a task to a person, in the queue where those tasks wait, and in the log that records the handoff, so the step is easy to find."
+    }
+  ]
+}

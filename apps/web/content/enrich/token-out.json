@@ -1,0 +1,24 @@
+{
+  "slug": "token-out",
+  "sourceHash": "7aa8aead4d1d8161",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Token out icon for completion token output",
+  "description": "Token out icon marks a completion token leaving the model, shown where inference output is counted or streamed in a developer console.",
+  "overview": "Token out covers the completion side of inference: the tokens a model generates and returns to the caller. Teams building on an API watch this number because output tokens drive both latency and cost, so it appears wherever usage is reported or a response is streamed. Developers also search for it as output tokens when reading billing or rate limit screens.",
+  "useCases": [
+    "The output token count in an API usage breakdown panel",
+    "A streaming response view that tallies completion tokens as they arrive",
+    "The cost summary row that separates input tokens from output tokens"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Token out icon mean?",
+      "a": "It represents a completion token leaving the model, the output side of inference rather than the input prompt."
+    },
+    {
+      "q": "Where should a Token out icon appear in an interface?",
+      "a": "Beside completion token counts, in usage and billing breakdowns, and in streaming response views where output is tallied as it is generated."
+    }
+  ]
+}

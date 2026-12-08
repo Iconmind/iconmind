@@ -1,0 +1,24 @@
+{
+  "slug": "encryption-in-transit",
+  "sourceHash": "043c7fa5ba478472",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Encryption in transit icon for TLS connections",
+  "description": "The encryption in transit icon stands for data kept unreadable while it travels across a network, used in transport security settings.",
+  "overview": "Encryption in transit covers the protection applied to data while it moves between a client and a server, so anyone intercepting the traffic cannot read it. For a product team it is a claim to make visible: a settings row, a status badge or a certificate panel that tells users their connection is encrypted. Searchers often look for it as tls or encrypted connection, and the icon gives that state a consistent mark.",
+  "useCases": [
+    "The transport security row in an application's security settings",
+    "A connection status badge on a network or API dashboard",
+    "The certificate details panel shown when a user checks a site's HTTPS setup"
+  ],
+  "faqs": [
+    {
+      "q": "What does the encryption in transit icon mean?",
+      "a": "It represents data that stays unreadable while it travels across a network, such as a connection protected with TLS, so the icon marks the transport layer rather than data stored on disk."
+    },
+    {
+      "q": "Where should I place this icon in an interface?",
+      "a": "Put it next to labels and states that describe a connection: security settings rows, connection status badges and certificate panels, so users can tell transport encryption apart from storage encryption."
+    }
+  ]
+}

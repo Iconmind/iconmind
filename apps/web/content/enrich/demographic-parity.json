@@ -1,0 +1,24 @@
+{
+  "slug": "demographic-parity",
+  "sourceHash": "a8656e8a8a4271ed",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Demographic parity icon for fairness checks",
+  "description": "Fairness dashboards use the demographic parity icon to mark a check that compares positive rates across groups.",
+  "overview": "Demographic parity means a model gives the same positive rate to every group, so a fairness review can compare outcomes side by side. Teams building or auditing AI features use it when they document how a classifier treats each group, and the icon marks that check in a report or review screen. Some people also search for it as statistical parity.",
+  "useCases": [
+    "The fairness summary row of a model evaluation report",
+    "A parity check control in a bias review panel",
+    "The results table where positive rates per group are compared"
+  ],
+  "faqs": [
+    {
+      "q": "What does demographic parity mean in a model review?",
+      "a": "It means the positive rate is the same for every group. A fairness check compares those rates, and the icon marks where that comparison is shown."
+    },
+    {
+      "q": "Is demographic parity the same as statistical parity?",
+      "a": "Yes, statistical parity and equal rates are other names people use for demographic parity, so the same icon fits a check labelled with any of them."
+    }
+  ]
+}

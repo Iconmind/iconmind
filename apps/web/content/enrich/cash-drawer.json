@@ -1,0 +1,24 @@
+{
+  "slug": "cash-drawer",
+  "sourceHash": "446289bd79993631",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cash drawer icon for the open till",
+  "description": "The cash drawer icon marks the open till at checkout, used where staff count change or hand back notes during a sale.",
+  "overview": "For anyone building a point of sale, the cash drawer is the part of the counter that opens for change. The icon marks that moment in a checkout flow: the till pulled out, notes and coins ready to hand back. It also fits back office screens that track what sits in the drawer.",
+  "useCases": [
+    "The change due step on a point of sale checkout screen",
+    "A back office panel listing the cash held in each till",
+    "The button that opens the drawer at the start of a shift"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cash drawer icon mean?",
+      "a": "It stands for the till and its open drawer, the point in a sale where change is counted and handed back to the customer."
+    },
+    {
+      "q": "Where should I place a cash drawer icon in a checkout flow?",
+      "a": "Put it at the step where change is due, or on any control that opens the till, so staff can tell it apart from card and receipt actions."
+    }
+  ]
+}

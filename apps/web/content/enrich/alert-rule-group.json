@@ -1,0 +1,24 @@
+{
+  "slug": "alert-rule-group",
+  "sourceHash": "49369bcbea20e181",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Alert rule group icon for evaluation rules",
+  "description": "The Alert rule group icon stands for a set of alert rules evaluated together. It appears in monitoring and alerting interfaces.",
+  "overview": "An alert rule group is a collection of alert rules that are evaluated together, so you can manage and route related alerts as one unit. In a product, it appears wherever users configure alerting logic, such as rule group lists, evaluation settings and alert routing. The icon helps users spot grouped rules quickly, especially when they search for alerting rules or an evaluation group.",
+  "useCases": [
+    "The rule group list in an alerting configuration panel",
+    "The evaluation group settings screen for a monitoring service",
+    "The alert routing section where grouped rules are assigned"
+  ],
+  "faqs": [
+    {
+      "q": "What does the alert rule group icon represent?",
+      "a": "It represents a set of alert rules that are evaluated together, often called an evaluation group. The bell and list inside show that the rules trigger alerts as a group."
+    },
+    {
+      "q": "Where should I use the alert rule group icon?",
+      "a": "Use it in monitoring dashboards, alerting configuration screens or rule group lists to label grouped alerting rules. It helps users identify where related rules are managed together."
+    }
+  ]
+}

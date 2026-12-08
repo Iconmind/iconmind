@@ -1,0 +1,24 @@
+{
+  "slug": "form-fill",
+  "sourceHash": "6ec7fb832ae72b34",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Form fill icon for web form automation",
+  "description": "The form fill icon marks an agent completing a web form, used where a tool-use step shows fields being filled and ticked.",
+  "overview": "Form fill covers the moment an agent completes a web form on a user's behalf, entering values into fields and confirming them with a tick. In a product it appears in agent activity logs, tool-use traces and task timelines, so people can see that a form was filled rather than submitted blindly. Searches for auto fill and web form automation usually land here.",
+  "useCases": [
+    "The tool-use step in an agent trace that shows a web form being completed",
+    "A task timeline entry recording that an agent filled out a contact form",
+    "The activity log row for an auto fill run on a checkout page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the form fill icon mean in an agent trace?",
+      "a": "It marks a step where the agent entered values into a web form and ticked the fields, showing that the form was completed as part of a tool call."
+    },
+    {
+      "q": "When should I use the form fill icon instead of a submit icon?",
+      "a": "Use it when the agent is filling in fields and confirming them. A submit icon fits the later step where the completed form is sent."
+    }
+  ]
+}

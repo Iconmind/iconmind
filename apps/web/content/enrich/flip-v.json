@@ -1,0 +1,24 @@
+{
+  "slug": "flip-v",
+  "sourceHash": "155b6a43b4bbe6c4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Flip vertical icon for mirroring layers",
+  "description": "Flip vertical icon: mirror a selected object or layer across a horizontal axis, as used in transform and arrange panels.",
+  "overview": "Flipping vertically means reflecting a selected object or layer across a horizontal axis, so its top and bottom swap places while its left and right sides stay put. Designers reach for it when a shape, image or text block needs to face the other way without being rotated. It usually sits in transform and arrange menus, close to the other mirror and rotate actions.",
+  "useCases": [
+    "The transform menu in a vector editor, next to rotate and flip horizontal",
+    "The arrange panel of a slide editor, applied to a selected shape or image",
+    "A layer actions toolbar in a design tool, mirroring the current selection"
+  ],
+  "faqs": [
+    {
+      "q": "What does flip vertical do to an object?",
+      "a": "It mirrors the object or layer across a horizontal axis, swapping its top and bottom while its left and right sides stay in place. It is a reflection, not a rotation."
+    },
+    {
+      "q": "Is flip vertical the same as mirror vertically?",
+      "a": "Yes. Mirror vertically and transform object are other ways people search for the same action: reflecting a selection across a horizontal axis. The icon marks that action in transform and arrange menus."
+    }
+  ]
+}

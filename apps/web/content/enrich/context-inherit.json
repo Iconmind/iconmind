@@ -1,0 +1,24 @@
+{
+  "slug": "context-inherit",
+  "sourceHash": "ad2b75889c69ac21",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context inherit icon for child agent memory",
+  "description": "The context inherit icon shows a child agent born knowing what its parent knew, used in agent tree and delegation screens.",
+  "overview": "When one agent spawns another, the child can start with the context its parent already holds instead of beginning empty. The context inherit icon marks that relationship in a product, so people can tell which agents share memory and which start fresh. It shows up in agent trees, delegation settings and run logs where parent and child are compared.",
+  "useCases": [
+    "The agent tree view where a spawned child is listed under its parent",
+    "A delegation settings panel that sets whether a child starts with parent context",
+    "The run log entry recording that a child agent inherited its parent's context"
+  ],
+  "faqs": [
+    {
+      "q": "What does context inherit mean for a child agent?",
+      "a": "It means the child agent starts with the context its parent already had, rather than beginning with an empty context of its own."
+    },
+    {
+      "q": "Where should the context inherit icon appear in an agent interface?",
+      "a": "Place it wherever parent and child agents are shown together, such as an agent tree, a delegation panel or a run log, so the inherited context is visible."
+    }
+  ]
+}

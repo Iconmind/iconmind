@@ -1,0 +1,24 @@
+{
+  "slug": "split-payment",
+  "sourceHash": "a946df5fff4c8221",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Split payment icon for splitting a bill",
+  "description": "Split payment icon stands for one bill divided between two payers, shown on checkout screens and group order summaries.",
+  "overview": "Split payment covers the case where one bill is divided between two payers rather than charged to a single card. In a product it appears wherever a total has to be shared, such as a group order summary or a checkout option for paying separately. Developers also search for it as split the bill when labelling that choice.",
+  "useCases": [
+    "The payment method list at checkout, beside the option to pay separately",
+    "A group order summary showing each person's share of the total",
+    "The confirmation step after a bill is divided between two cards"
+  ],
+  "faqs": [
+    {
+      "q": "What does the split payment icon mean?",
+      "a": "It shows a payment card with a divider and a share on each side, standing for one bill paid by two people rather than a single payer."
+    },
+    {
+      "q": "Where should a split payment icon appear in a checkout flow?",
+      "a": "Next to the option to pay separately, on a shared order summary, or at the step where a bill is divided between two payers."
+    }
+  ]
+}

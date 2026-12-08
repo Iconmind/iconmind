@@ -1,0 +1,24 @@
+{
+  "slug": "summarize-agent",
+  "sourceHash": "31ea8bbfdc945401",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Summarise agent icon for text digest output",
+  "description": "Screens that condense a document into a digest use the summarise agent icon. It signals long text in, a short summary out.",
+  "overview": "A summarise agent takes a long piece of text and returns a shorter version that keeps the gist. In a product it marks the control or step that runs that reduction, so people know the output will be condensed rather than copied in full. It appears beside generated summaries and in the panels where a digest is produced.",
+  "useCases": [
+    "The run button on a panel that condenses a long document into a digest",
+    "A generated summary card showing the shortened output of a summarise agent",
+    "The agent picker in a workflow builder, on the entry for text shortening"
+  ],
+  "faqs": [
+    {
+      "q": "What does the summarise agent icon mean?",
+      "a": "It stands for an agent that takes long text in and returns a short digest with the gist kept, so the output is shorter than the source rather than a full copy."
+    },
+    {
+      "q": "When should I use the summarise agent icon instead of a plain text icon?",
+      "a": "Use it where the action condenses long text into a digest, such as a run control or a summary card. A plain text icon suits fields that hold or edit the full text."
+    }
+  ]
+}

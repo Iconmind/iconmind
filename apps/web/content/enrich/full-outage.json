@@ -1,0 +1,24 @@
+{
+  "slug": "full-outage",
+  "sourceHash": "994e77d0d1d6b713",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Full outage icon for service down alerts",
+  "description": "A full outage icon marks a service that is down for everyone, shown on status pages and incident banners during a major outage.",
+  "overview": "A full outage means the service is down for everyone, not just a subset of users, so the status page and the incident channel need a marker that reads as total rather than partial. Teams use it on public status pages, in incident timelines and on dashboards that track availability, where it sits beside degraded and maintenance states. Searchers also look for it as major outage or hard down.",
+  "useCases": [
+    "The banner at the top of a public status page when a service is down for everyone",
+    "An incident timeline entry recording the moment a major outage was declared",
+    "The availability column of an internal dashboard showing a service marked as hard down"
+  ],
+  "faqs": [
+    {
+      "q": "What does a full outage icon mean?",
+      "a": "It marks a service that is down for everyone, rather than slow or partly unavailable. It is the strongest state shown on a status page or incident timeline."
+    },
+    {
+      "q": "When should I use it instead of a partial outage marker?",
+      "a": "Use it when the whole service is unavailable to all users. If only some users or features are affected, a partial or degraded marker fits better."
+    }
+  ]
+}

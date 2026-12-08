@@ -1,0 +1,24 @@
+{
+  "slug": "folder",
+  "sourceHash": "28c7b57e1828b518",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder icon for directories in a project tree",
+  "description": "A folder icon stands for a directory that keeps related files together. It marks a closed folder in a project tree or file browser.",
+  "overview": "A folder is the basic unit for grouping related files, so a folder icon signals a directory rather than a single file. In a product it appears wherever people browse or organise content: a file tree, a workspace sidebar, a saved project list. The closed shape reads as a container you can open, which makes it the default marker for a directory before its contents are shown.",
+  "useCases": [
+    "The directory rows of a file browser or project tree",
+    "A workspace sidebar entry that groups a project's files",
+    "The empty state shown when a folder has no files yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does a folder icon mean in a file tree?",
+      "a": "It marks a directory: a container that keeps related files together, as opposed to a single file. In a project tree or workspace it shows where a group of files lives."
+    },
+    {
+      "q": "When should I use a folder icon instead of a file icon?",
+      "a": "Use it for anything that holds other items, such as a directory, a project folder or a grouped set of files. A file icon is for a single document or asset that has no contents of its own."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "approval-grant",
+  "sourceHash": "49b7179ae752aea9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Approval granted icon for human yes",
+  "description": "Approval granted icon stands for the human yes that opens a gate, shown where an agent waits for sign-off before it runs.",
+  "overview": "Approval granted covers the point where a person reviews what an agent wants to do and says yes, so the gate opens and the run can continue. It appears wherever a pending action waits on a human decision, from a review queue to a confirmation dialog. Teams also search for it as human yes, the short label for that sign-off.",
+  "useCases": [
+    "The confirmation dialog an agent shows before a gated action runs",
+    "A review queue row where a person has just approved a pending step",
+    "The status badge on a run that waited for human sign-off and can now continue"
+  ],
+  "faqs": [
+    {
+      "q": "What does approval granted mean for an agent?",
+      "a": "It means a human reviewed the pending step and said yes, so the gate opens and the agent is allowed to continue. It marks the decision, not the action itself."
+    },
+    {
+      "q": "When should I show an approval granted state rather than a plain check?",
+      "a": "Use it where a person had to sign off before an agent could proceed, such as a review queue or a confirmation dialog. A plain check reads as done; this one reads as cleared to run."
+    }
+  ]
+}

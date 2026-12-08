@@ -1,0 +1,24 @@
+{
+  "slug": "model-trend",
+  "sourceHash": "8a2893cdc1f436ca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model trend icon for quality over versions",
+  "description": "The model trend icon marks a chart of a model's quality across versions, used on evaluation and release screens.",
+  "overview": "Model trend covers the question of whether a model is getting better as versions ship. For a team building or training a model, it labels the view that plots quality against each release so regressions and gains are visible at a glance. It appears on evaluation dashboards, release notes and model comparison screens.",
+  "useCases": [
+    "The evaluation dashboard panel that plots quality against each model version",
+    "A release notes entry marking a quality change between two versions",
+    "The model comparison screen where two versions are set side by side"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model trend icon mean?",
+      "a": "It stands for a model's quality changing over versions, drawn as a model core beside a rising line. Teams use it wherever progress across releases is tracked."
+    },
+    {
+      "q": "Where does a model trend icon belong in an interface?",
+      "a": "On evaluation dashboards, release notes and model comparison screens, anywhere a team checks whether quality moved between versions."
+    }
+  ]
+}

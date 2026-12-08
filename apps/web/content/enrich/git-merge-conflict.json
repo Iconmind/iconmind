@@ -1,0 +1,24 @@
+{
+  "slug": "git-merge-conflict",
+  "sourceHash": "40c3d1b7afd5ce5f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Git merge conflict icon for resolve conflict",
+  "description": "Git merge conflict icon: two branches that cannot merge alone. It marks the screen where someone picks which change to keep.",
+  "overview": "A merge conflict happens when two branches change the same lines and version control cannot combine them without a decision. For a team building a product, the icon marks the state where work pauses until someone chooses what to keep. It appears in source control panels, pull request views and file lists that flag conflicting changes.",
+  "useCases": [
+    "The conflicting changes badge in a pull request file list",
+    "A merge conflict warning on the branch comparison screen",
+    "The resolve conflict action in a source control side panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does a Git merge conflict mean?",
+      "a": "It means two branches changed the same lines and the merge cannot complete on its own. Someone has to open the files, choose which changes to keep, and finish the merge by hand."
+    },
+    {
+      "q": "When should the merge conflict icon appear in a version-control interface?",
+      "a": "Show it wherever a merge or pull request is blocked by conflicting changes, such as the file list, the branch comparison view or a status badge, so the person knows a decision is required."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "model-fast",
+  "sourceHash": "997010e28a0ef7be",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model fast icon for low latency model mode",
+  "description": "The Model fast icon marks a model's low latency mode, shown in model pickers and speed tier switches across an AI product.",
+  "overview": "Model fast represents the low latency mode of a model, the setting a product offers when a user needs an answer quickly rather than a longer, deeper response. It shows up wherever that choice is made: model pickers, inference settings and speed tier switches. Searches for fast model and low latency mode usually land here.",
+  "useCases": [
+    "The speed tier selector in an AI assistant's model picker",
+    "A latency setting on the inference configuration screen",
+    "The mode badge shown on a chat session running in low latency mode"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Model fast icon mean?",
+      "a": "It stands for the low latency mode of a model, the faster setting a user can choose when response time matters. It is a single-colour line drawing of a model core beside a lightning bolt."
+    },
+    {
+      "q": "Where should the Model fast icon appear in an interface?",
+      "a": "Put it where users choose or see a model's speed: model pickers, inference settings and speed tier switches, or as a badge on a session already running in the low latency mode."
+    }
+  ]
+}

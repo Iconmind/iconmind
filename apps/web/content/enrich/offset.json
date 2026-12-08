@@ -1,0 +1,24 @@
+{
+  "slug": "offset",
+  "sourceHash": "78d84feb74892278",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Offset icon for stream consumer read position",
+  "description": "The offset icon marks how far a consumer has read into a stream, so a dashboard can show the cursor position for each partition.",
+  "overview": "An offset records how far a consumer has read into a stream, so it is the cursor position that tells a reader where to resume. In a streaming product it shows up wherever a team checks consumption: partition detail views, lag figures and the point a consumer will pick up from next. People often search for a kafka offset when they need to point at that read position.",
+  "useCases": [
+    "The partition detail panel that lists the current offset and the end of the log",
+    "A consumer group status table with a column for the last committed position",
+    "The resume point shown when a stream reader restarts from where it stopped"
+  ],
+  "faqs": [
+    {
+      "q": "What does an offset mean in a stream?",
+      "a": "It is the cursor position of a consumer: how far into the stream that consumer has read. The offset marks where reading stopped and where it continues."
+    },
+    {
+      "q": "When should the offset icon appear in an interface?",
+      "a": "Use it wherever a screen reports read position, such as a partition detail view, a consumer group table or the resume point after a restart."
+    }
+  ]
+}

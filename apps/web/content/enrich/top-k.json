@@ -1,0 +1,24 @@
+{
+  "slug": "top-k",
+  "sourceHash": "0c645780e95c87bc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Top-k icon for keeping best candidates",
+  "description": "A Top-k icon stands for keeping the k best candidates and dropping the rest before sampling, as shown in ranking and search controls.",
+  "overview": "Top-k sets how many candidates survive a ranking step: keep the k best and drop the rest before sampling. In a product it shows up where retrieval or generation settings are tuned, so a developer can see and change the cut-off without reading the code. People also search for it as how many results, which is the practical question the setting answers.",
+  "useCases": [
+    "The retrieval settings panel where the number of candidates kept before sampling is set",
+    "A ranking results table with a column showing which candidates passed the cut-off",
+    "The sampling step of a generation pipeline, labelled with the k value in use"
+  ],
+  "faqs": [
+    {
+      "q": "What does Top-k mean in a search or ranking pipeline?",
+      "a": "It means keeping the k best candidates from a ranked list and dropping the rest before sampling, so only that many results move on to the next step."
+    },
+    {
+      "q": "Where does a Top-k control belong in an interface?",
+      "a": "Next to the ranking or retrieval settings, where the k value is chosen, and in any results view that shows which candidates passed the cut-off."
+    }
+  ]
+}

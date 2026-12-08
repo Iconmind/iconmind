@@ -1,0 +1,24 @@
+{
+  "slug": "run-scan",
+  "sourceHash": "a5cde5a98ebf3891",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Run scan icon for starting a security sweep",
+  "description": "A run scan icon stands for starting a security sweep on demand, and it sits on the button that begins a check.",
+  "overview": "A run scan control lets someone start a security check on demand instead of waiting for a scheduled pass. In a product it usually appears as the primary button on a scan or findings screen, and it may also sit in a toolbar beside the target being checked. People often search for it as start security scan, and the icon keeps that action easy to find among other controls.",
+  "useCases": [
+    "The primary button on a security scan dashboard that begins a check on the selected target",
+    "A toolbar action in a repository or build view that starts a sweep before release",
+    "The confirm step in a modal where a user triggers a scan on an endpoint"
+  ],
+  "faqs": [
+    {
+      "q": "What does the run scan icon mean?",
+      "a": "It shows a shield with a play inside, meaning start a security scan right now. Use it to label the control that begins a scan rather than one that changes settings or views results."
+    },
+    {
+      "q": "When should I use the run scan icon instead of a settings icon?",
+      "a": "Use it where the action starts a security sweep immediately, such as the button that triggers a check. Settings icons belong on controls that configure the scan, not on the one that runs it."
+    }
+  ]
+}

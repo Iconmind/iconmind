@@ -1,0 +1,24 @@
+{
+  "slug": "warm-standby",
+  "sourceHash": "83b82a228322d328",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Warm standby icon for half ready backup",
+  "description": "The warm standby icon stands for a scaled down copy kept half ready. Teams use it in failover and redundancy diagrams.",
+  "overview": "A warm standby is a spare system that stays partly running, so when the primary fails the switch takes less time than starting from cold. For anyone building a product, the concept matters when planning redundancy and explaining how quickly a service can recover. It shows up in cloud and network status views, failover diagrams and capacity planning screens, often labelled as a half ready or scaled down copy of the main system.",
+  "useCases": [
+    "The redundancy status column of a cloud infrastructure dashboard",
+    "A failover diagram showing the primary and its half ready spare",
+    "The capacity planning screen where a scaled down copy is listed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a warm standby icon mean?",
+      "a": "It represents a spare system that is partly running, so it can take over when the primary fails with a shorter wake-up than a cold backup."
+    },
+    {
+      "q": "When should I use the warm standby icon instead of a backup icon?",
+      "a": "Use it when the spare is kept partly running and ready to take over on failover, rather than a copy that is only stored and restored later."
+    }
+  ]
+}

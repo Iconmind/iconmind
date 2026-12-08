@@ -1,0 +1,24 @@
+{
+  "slug": "conditional-request",
+  "sourceHash": "9313e2e598740368",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Conditional request icon for guarded API calls",
+  "description": "Conditional request icon: a request that only proceeds when its condition holds, used in API clients and header editors.",
+  "overview": "A conditional request is a call that only proceeds when its stated condition holds, so the client and server agree on what state the resource is in before anything changes. In an API client or header editor it shows up beside if-match and precondition fields, and a failed check typically comes back as a 412 response.",
+  "useCases": [
+    "The if-match header field in an API client request builder",
+    "A precondition row in a saved request collection",
+    "The 412 response state in an API response viewer"
+  ],
+  "faqs": [
+    {
+      "q": "What does a conditional request mean in an API?",
+      "a": "It is a request that only proceeds if its condition holds, such as an if-match header checking the resource version. If the check fails, the server returns a 412 response instead of applying the change."
+    },
+    {
+      "q": "When should an interface show the conditional request icon?",
+      "a": "Use it where a request carries a precondition, like an if-match field or a guarded call in a request builder, and where a 412 response is reported back to the user."
+    }
+  ]
+}

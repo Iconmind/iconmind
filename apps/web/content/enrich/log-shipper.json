@@ -1,0 +1,24 @@
+{
+  "slug": "log-shipper",
+  "sourceHash": "b72e28a5eaa95297",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Log shipper icon for log forwarding",
+  "description": "The log shipper icon marks the step where logs leave a host and move to storage. It fits an agent status row or a pipeline stage.",
+  "overview": "For anyone building observability tooling, a log shipper is the agent that takes logs off a host and forwards them to a central place for keeping. The icon marks that forwarding step in a pipeline, so people can see where records leave the machine. It also appears in agent settings and status views, often labelled log forwarder or fluentbit.",
+  "useCases": [
+    "The forwarding stage of a log pipeline diagram, between the host and the store",
+    "An agent status row showing logs being sent off the machine",
+    "The log forwarder setting in an observability agent configuration panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the log shipper icon mean?",
+      "a": "It shows logs being forwarded off the host to wherever they are kept. The receipt with an arrow across it stands for records leaving the machine and moving to central storage."
+    },
+    {
+      "q": "When should I use a log shipper icon instead of a plain log icon?",
+      "a": "Use it when the point is the forwarding step, not the log record itself. A plain log icon covers the entries; the shipper icon marks the agent sending them off the host."
+    }
+  ]
+}

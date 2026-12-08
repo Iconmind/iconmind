@@ -1,0 +1,24 @@
+{
+  "slug": "agentic-rag",
+  "sourceHash": "93e645022807d26d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agentic RAG icon for agent retrieval loops",
+  "description": "Agent retrieval steps appear in a search interface under the Agentic RAG icon, which stands for an agent choosing its next lookup.",
+  "overview": "Agentic RAG covers retrieval where the agent, not a fixed pipeline, decides what to look up next and keeps looping until it has enough. For a product team this means the search step is a decision point that can repeat, so the interface has to show progress and let people follow the loop. It shows up in agent configuration screens, run traces and search panels.",
+  "useCases": [
+    "The agent settings panel where retrieval depth and loop limits are configured",
+    "A run trace that lists each lookup the agent chose during a retrieval loop",
+    "The search panel of a chat product, marking steps the agent took before answering"
+  ],
+  "faqs": [
+    {
+      "q": "What does agentic RAG mean in a retrieval interface?",
+      "a": "It means the agent decides what to look up next inside a retrieval loop, instead of following a fixed sequence of searches. The icon marks that decision step."
+    },
+    {
+      "q": "When should I use the Agentic RAG icon instead of a plain search icon?",
+      "a": "Use it where the agent chooses its next lookup and may repeat the search, such as a run trace or agent settings panel. A plain search icon fits a single query field."
+    }
+  ]
+}

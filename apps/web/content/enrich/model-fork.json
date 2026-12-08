@@ -1,0 +1,24 @@
+{
+  "slug": "model-fork",
+  "sourceHash": "ed7f1aa1718714cf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model fork icon for custom weights",
+  "description": "A model fork icon marks a copied set of weights that heads into its own fine-tune, used in model version trees.",
+  "overview": "A model fork is the moment a team copies a set of weights and trains them along a different path, so the original model and the new branch both keep going. In a product it shows up wherever model lineage is drawn: version trees, branch pickers and the detail panel for a derivative checkpoint. People also arrive searching for custom weights, which is the same idea seen from the training side.",
+  "useCases": [
+    "The branch action in a model version tree that starts a diverging fine-tune",
+    "A lineage graph node marking where a derivative checkpoint split from its base model",
+    "The detail panel of a fine-tuned checkpoint showing the weights it was copied from"
+  ],
+  "faqs": [
+    {
+      "q": "What does a model fork mean?",
+      "a": "It means taking a copy of a model's weights and training them along a different path, so the new branch diverges from the original while the original stays as it was."
+    },
+    {
+      "q": "When should a fork be shown instead of a plain copy?",
+      "a": "Use the fork when the copied weights are going on to a diverging fine-tune. A plain copy keeps the same behaviour, while a fork marks the start of a separate training path."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "profiler",
+  "sourceHash": "f9fb17fde275a47e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Profiler icon for flame graphs and hot paths",
+  "description": "Where time went in a run: the profiler icon labels flame graphs, traces and hot path views in a performance panel.",
+  "overview": "A profiler answers the question a developer asks when something is slow: where did the time actually go. In a product it marks the performance view, the panel that breaks a run into hot paths and shows which calls took the most CPU time. Teams reach for it during debugging and tuning, when a trace or flame graph has to be read quickly.",
+  "useCases": [
+    "The performance tab of a debugging dashboard, next to the flame graph",
+    "A CPU time breakdown panel in an application performance tool",
+    "The hot path section of a trace detail view during a slow request"
+  ],
+  "faqs": [
+    {
+      "q": "What does a profiler icon represent in a developer tool?",
+      "a": "It represents the view that shows where a program spent its time, including hot paths, CPU time and flame graphs collected during a run."
+    },
+    {
+      "q": "When should the profiler icon appear in an interface?",
+      "a": "Use it to label performance screens: a flame graph, a trace detail view or a timing report opened while debugging a slow request."
+    }
+  ]
+}

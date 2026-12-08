@@ -1,0 +1,24 @@
+{
+  "slug": "cross-join",
+  "sourceHash": "7ba2fb3b4854ad15",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cross join icon for cartesian product queries",
+  "description": "Use the cross join icon where a query pairs every row on the left with every row on the right, such as a join type picker.",
+  "overview": "A cross join pairs every row on the left with every row on the right, so the result grows with each side of the table. People building a query tool or a data catalog use it to label the join type that has no condition, and to warn when a cartesian product is about to run. It appears wherever join types are chosen or explained.",
+  "useCases": [
+    "The join type selector in a visual SQL query builder",
+    "A warning banner shown before a query runs without a join condition",
+    "The result preview panel that lists every combination of two tables"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cross join do?",
+      "a": "It pairs every row on the left with every row on the right, producing every combination of the two sides with no join condition applied."
+    },
+    {
+      "q": "Why is a cross join also called a cartesian product?",
+      "a": "The result is the cartesian product of the two tables: each left row appears once for every right row, so the row count is the two table sizes multiplied."
+    }
+  ]
+}

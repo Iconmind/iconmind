@@ -1,0 +1,24 @@
+{
+  "slug": "prewarm-pool",
+  "sourceHash": "27189626a0cc1e6c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Prewarm pool icon for warm standby capacity",
+  "description": "A prewarm pool holds empty seats that are already warm, so the prewarm pool icon marks capacity kept ready for incoming requests.",
+  "overview": "A prewarm pool is capacity kept running before anyone needs it, so a request lands on a seat that is already warm instead of waiting for one to start. Teams building infrastructure tooling use it to remove cold start delay from the first request after a quiet period. In a product it shows up wherever standby capacity is configured, watched or scaled.",
+  "useCases": [
+    "The capacity settings panel where a team sets how many warm seats stay in reserve",
+    "A scaling dashboard chart that plots warm standby capacity against live traffic",
+    "The status badge on a service page that reports the pool is warm and waiting"
+  ],
+  "faqs": [
+    {
+      "q": "What does a prewarm pool mean for a service?",
+      "a": "It means capacity is started and held before requests arrive, so the first request after a quiet period does not wait for a new instance to boot. The pool holds empty seats that are already warm."
+    },
+    {
+      "q": "When should I show the prewarm pool icon in an interface?",
+      "a": "Use it wherever warm capacity is configured or reported: pool size settings, standby status badges and charts that compare warm seats with live demand. It signals readiness rather than a running workload."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "list-collapse",
+  "sourceHash": "c56fc7613a92b73c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "List collapse icon for hiding list items",
+  "description": "Folding a long list to its heading is what the list collapse icon marks, used on section headers and grouping controls.",
+  "overview": "List collapse covers the control that folds a list down to its heading so the items below stop taking up space. In a product it sits on section headers, grouped rows and sidebars, letting someone hide items they are not reading and bring them back later. Developers searching for list-chevrons-down-up or a way to fold list items are usually after exactly this toggle.",
+  "useCases": [
+    "The header row of a grouped settings list that folds its items away",
+    "A sidebar section control that hides the entries under a heading",
+    "The expanded state of a long results list, offering to hide the items"
+  ],
+  "faqs": [
+    {
+      "q": "What does the list collapse icon mean?",
+      "a": "It marks a control that folds a list down to its heading, hiding the items below so only the heading stays visible."
+    },
+    {
+      "q": "When should I show a collapse control instead of a chevron alone?",
+      "a": "Use it on a list header where the action hides several items at once, so the meaning reads as folding a list rather than moving to another page."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "policy-allow",
+  "sourceHash": "8951dd703e802745",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Policy allow icon for permit rules",
+  "description": "A request that passes the ruleset gets the policy allow icon. Teams place it on allowlist rows and access review screens.",
+  "overview": "Policy allow stands for the outcome where the rules read yes and a request may go ahead as asked. In a product it shows up wherever access decisions are recorded: allowlist entries, rule evaluation results and audit logs that state a request was permitted. Seeing it clearly separated from a deny result is what lets reviewers trust the ruleset at a glance.",
+  "useCases": [
+    "The allowlist table in an admin console, marking each entry that permits a request",
+    "An access review screen where a reviewer confirms a request was permitted by the ruleset",
+    "The result column of a rule evaluation log, showing the requests that read yes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the policy allow icon mean?",
+      "a": "It represents the decision where the rules read yes and the request may go ahead as asked. It is used to label permitted outcomes and allowlist entries rather than denied ones."
+    },
+    {
+      "q": "When should I use the policy allow icon instead of a checkmark?",
+      "a": "Use it when the point is that a policy or ruleset permitted the request, not that a task finished. A checkmark reads as done; this icon reads as allowed by the rules."
+    }
+  ]
+}

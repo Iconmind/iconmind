@@ -1,0 +1,24 @@
+{
+  "slug": "retrieval-cache",
+  "sourceHash": "38615c9233ee726c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retrieval cache icon for cached search results",
+  "description": "A search that reuses an earlier result is what the retrieval cache icon stands for. It labels cache hit counts in retrieval settings.",
+  "overview": "A retrieval cache keeps the results of earlier searches so the same query can be answered without fetching again. For a team building a search or RAG pipeline, this icon marks the setting that turns that reuse on, and the counts that show how often it happened. It also labels the state of a single query that was served from stored results.",
+  "useCases": [
+    "The cache hit counter on a retrieval pipeline dashboard",
+    "A toggle for semantic cache reuse in search settings",
+    "The badge on a query result served from stored results"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cache hit mean for a retrieval query?",
+      "a": "A cache hit means the query was answered from results fetched earlier, so no new retrieval ran. The retrieval cache icon marks that state and the counts that track it."
+    },
+    {
+      "q": "Where does the retrieval cache icon belong in a search interface?",
+      "a": "It fits beside cache hit counts, next to the setting that enables a semantic cache, and on any result marked as served from stored results."
+    }
+  ]
+}

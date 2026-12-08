@@ -1,0 +1,24 @@
+{
+  "slug": "threat-model",
+  "sourceHash": "73d1336a0897067c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Threat model icon for security design reviews",
+  "description": "A threat model icon marks the step where a team maps what could go wrong before building, used in security review and design screens.",
+  "overview": "Threat modelling is the work of naming what could go wrong with a system before it ships, so the team can decide what to defend and what to accept. In a product it appears wherever security decisions are recorded: design review checklists, architecture pages and risk registers. Search results often file it under data flow diagram, since mapping how data moves is where the analysis usually starts.",
+  "useCases": [
+    "The design review checklist where a new service is assessed before build",
+    "A risk register row that records an accepted threat and its owner",
+    "The architecture page section that links each component to its known threats"
+  ],
+  "faqs": [
+    {
+      "q": "What does a threat model icon mean in a security tool?",
+      "a": "It marks the part of the tool where a team records what could go wrong with a system and how it will be defended, usually alongside a data flow diagram."
+    },
+    {
+      "q": "When should a threat model be done?",
+      "a": "Before the system is built, during design, so the team can change the plan while changes are still cheap rather than after release."
+    }
+  ]
+}

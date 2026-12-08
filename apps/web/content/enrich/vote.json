@@ -1,0 +1,24 @@
+{
+  "slug": "vote",
+  "sourceHash": "7fd209606113a367",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vote icon for ballot and majority choice",
+  "description": "The vote icon stands for a recorded choice, used on ballot screens and wherever a tally decides the result.",
+  "overview": "A vote is how a group settles on one option: each participant records a choice, the choices are counted, and the majority wins. In a multi-agent product, that pattern shows up wherever agents or people pick between alternatives and the result is tallied. The icon marks the ballot step, the tally, and the state where a majority has decided the outcome.",
+  "useCases": [
+    "The ballot step where each agent records its choice among the options",
+    "A tally panel showing the count after the votes are in",
+    "The result state where the majority choice is confirmed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the vote icon mean in a multi-agent system?",
+      "a": "It stands for a recorded choice: each agent casts one vote and the majority wins the decision. Use it wherever a ballot is taken and the tally settles the outcome."
+    },
+    {
+      "q": "When should I use the vote icon instead of a general check or tick?",
+      "a": "Use it when the point is a choice among options that is counted, such as a ballot or a tally. A check marks something done; a vote marks a choice being made and counted."
+    }
+  ]
+}

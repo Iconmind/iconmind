@@ -1,0 +1,24 @@
+{
+  "slug": "rolling-update",
+  "sourceHash": "9c9bdf33e1f871b8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rolling update icon for rollout strategy",
+  "description": "A rolling update icon marks a rollout strategy where pods are swapped gradually, shown in deployment settings and progress panels.",
+  "overview": "A rolling update is how a deployment replaces pods a few at a time until every one runs the new version, so the service keeps serving traffic during the change. Teams building orchestration tools show it wherever a rollout strategy is chosen or a deployment's progress is watched. It is also searched as zero downtime, because the gradual swap is what keeps the service available.",
+  "useCases": [
+    "The strategy picker in a deployment form where rolling update is chosen over recreate",
+    "The progress panel of a rollout showing old pods replaced one by one",
+    "A cluster dashboard row marking a deployment that is mid rollout"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rolling update actually do?",
+      "a": "It swaps pods a few at a time until all of them are new, so the workload keeps running on a mix of old and new pods during the change."
+    },
+    {
+      "q": "When would I choose a rolling update over other strategies?",
+      "a": "Choose it when you want pods replaced gradually while the service stays up, rather than stopping everything and starting the new version at once."
+    }
+  ]
+}

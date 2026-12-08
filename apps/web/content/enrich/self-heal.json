@@ -1,0 +1,24 @@
+{
+  "slug": "self-heal",
+  "sourceHash": "5e299b0ee0d9eac5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Self-heal icon for automatic repair",
+  "description": "The Self-heal icon marks automatic repair, where a system patches itself back to health with no manual step.",
+  "overview": "Self-heal covers the moment a system notices damage and repairs itself, so a team can see recovery happened without a person stepping in. In a product it belongs wherever automatic repair is configured, triggered or reported, from policy settings to the timeline of an incident. Engineers also search for it as auto remediation when they look for the control that patches a service back to health.",
+  "useCases": [
+    "The auto remediation policy panel where an engineer sets which failures repair themselves",
+    "A recovery entry in the incident timeline marking a service patched back to health",
+    "The status badge on a service card showing it healed without manual action"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Self-heal icon mean?",
+      "a": "It stands for automatic repair: a system that is cracked at noon and whole again by one, patching itself back to health without a manual step."
+    },
+    {
+      "q": "Where should a self-heal or auto-heal icon appear in an interface?",
+      "a": "Wherever automatic repair is set up or reported: remediation policy settings, recovery entries in an incident timeline, and status badges that show a service healed on its own."
+    }
+  ]
+}

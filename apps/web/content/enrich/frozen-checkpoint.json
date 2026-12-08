@@ -1,0 +1,24 @@
+{
+  "slug": "frozen-checkpoint",
+  "sourceHash": "07f14af37d79a2e8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Frozen checkpoint icon for locked weights",
+  "description": "Training tools use the frozen checkpoint icon to mark a saved model state that stays locked against edits.",
+  "overview": "A frozen checkpoint is a saved model state that is held fixed, so training runs and downstream jobs read the same weights every time. Teams building training tools use it to show which checkpoint is locked and which is still being updated. It appears in run histories, model version lists and anywhere a saved state is selected for reuse.",
+  "useCases": [
+    "The checkpoint list in a training run history, marking the entry that no longer updates",
+    "A model version picker where the locked entry is chosen for evaluation",
+    "The run detail panel showing which saved state is held fixed for the next job"
+  ],
+  "faqs": [
+    {
+      "q": "What does a frozen checkpoint mean in model training?",
+      "a": "It is a saved model state that is locked so its weights cannot change. Later training or evaluation jobs read the same values each time they load it."
+    },
+    {
+      "q": "When should I show the frozen checkpoint icon instead of a plain save icon?",
+      "a": "Use it when the saved state is locked against further updates, not just stored. A plain save icon says a file was written; this one says the weights are held fixed."
+    }
+  ]
+}

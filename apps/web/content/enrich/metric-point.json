@@ -1,0 +1,24 @@
+{
+  "slug": "metric-point",
+  "sourceHash": "fb4d5a33d181859f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Metric point icon for a single data reading",
+  "description": "Charts and data tables use the metric point icon to mark one reading at one moment, a single datum in a series.",
+  "overview": "A metric point is one reading taken at one moment, the smallest unit a series is built from. For anyone building a product it is the thing a chart plots, a table row holds or a tooltip explains, so the icon marks where a single value sits before it joins a trend. It shows up in analytics views wherever one sample at a time needs to be named.",
+  "useCases": [
+    "The tooltip that opens on a plotted dot in a line chart",
+    "A row in a data table listing one reading and its timestamp",
+    "The empty state of a chart before the first sample arrives"
+  ],
+  "faqs": [
+    {
+      "q": "What does a metric point represent?",
+      "a": "One reading at one moment: a single datum in a series, rather than the whole trend. It is also called a data point, one reading or a sample at time."
+    },
+    {
+      "q": "When should I use the metric point icon instead of a chart icon?",
+      "a": "Use it when the subject is one value, such as a table row or a tooltip on a plotted dot. A chart icon suits the whole series or the graph view."
+    }
+  ]
+}

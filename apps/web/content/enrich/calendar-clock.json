@@ -1,0 +1,24 @@
+{
+  "slug": "calendar-clock",
+  "sourceHash": "b1f1ea3288298ec0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Calendar clock icon for scheduled events",
+  "description": "A calendar clock icon marks a date that carries a time, used beside fields and labels for scheduled events and appointments.",
+  "overview": "A calendar clock pairs a date with a time, so it reads as one scheduled moment rather than a whole day. Teams building scheduling, booking or reminder flows use it to label the field or row where both values are chosen together. It also fits anywhere a record carries a start time, such as an appointment time shown in a list.",
+  "useCases": [
+    "The datetime picker trigger in a booking form",
+    "A scheduled event row in a team calendar list",
+    "The start time field on an appointment record"
+  ],
+  "faqs": [
+    {
+      "q": "What does the calendar clock icon mean?",
+      "a": "It stands for a date with a time attached: a scheduled moment rather than a whole day. Use it where both a date and a time are chosen or shown together."
+    },
+    {
+      "q": "When should I use it instead of a plain calendar icon?",
+      "a": "Use the calendar clock when the value includes a time, as in a scheduled event or an appointment time. A plain calendar suits a date on its own, such as a deadline or a single-day view."
+    }
+  ]
+}

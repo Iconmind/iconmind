@@ -1,0 +1,24 @@
+{
+  "slug": "list-remove",
+  "sourceHash": "211a45a16654c8f4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "List remove icon for delete item actions",
+  "description": "Use the list remove icon on the action that drops a single item from a list, such as a row menu or a saved items panel.",
+  "overview": "List remove covers the action of taking a single item off a list without touching the rest, which is a common need in tables, menus and saved collections. It appears next to a row, in a context menu, or as a clear control near a list header. People also search for it as remove from list when they want the row-level delete affordance rather than a full clear.",
+  "useCases": [
+    "Row action menu in a data table, next to each record",
+    "Clear control on a saved items panel that drops one entry",
+    "Context menu item for deleting a single line from a playlist"
+  ],
+  "faqs": [
+    {
+      "q": "What does the list remove icon mean?",
+      "a": "It shows three lines with a minus beside them, standing for taking one item off a list. It marks the action that deletes a single entry rather than clearing the whole list."
+    },
+    {
+      "q": "How is list remove different from a plain delete icon?",
+      "a": "List remove points at removing one entry from a list, so it fits row actions and list menus. A plain delete icon is broader and can apply to any object, not just list items."
+    }
+  ]
+}

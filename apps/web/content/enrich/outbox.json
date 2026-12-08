@@ -1,0 +1,24 @@
+{
+  "slug": "outbox",
+  "sourceHash": "1aff0b58fa8552c9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Outbox icon for queued message sending",
+  "description": "A written-first, sent-from-here store: the outbox icon marks queued messages waiting to be dispatched.",
+  "overview": "An outbox holds records a service writes before anything leaves the system, so a send can be retried without losing the message. Teams building integrations use it to keep writes and dispatches consistent. In a product it shows up as a queue view, a delivery log or a status on each pending message.",
+  "useCases": [
+    "The pending message list in an integration dashboard, showing records written but not yet sent",
+    "A delivery status column on each message in a transactional outbox table",
+    "The retry control on a failed dispatch in the outbox queue"
+  ],
+  "faqs": [
+    {
+      "q": "What does the outbox pattern mean?",
+      "a": "A service writes each message to an outbox store in the same step as its data change, then a separate process reads the store and sends the messages. The record exists before anything leaves."
+    },
+    {
+      "q": "When should a message show the outbox icon?",
+      "a": "Use it for records that are written but not yet dispatched, and for the queue or log views that list them. A message already sent belongs under a sent or delivered state instead."
+    }
+  ]
+}

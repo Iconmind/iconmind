@@ -1,0 +1,24 @@
+{
+  "slug": "database-zap",
+  "sourceHash": "fb97f2e3eebbf091",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Database zap icon for query spikes",
+  "description": "A database zap icon stands for fast reads or a sudden burst of query traffic. It appears on storage performance and caching panels.",
+  "overview": "For anyone building a data product, database zap signals a store that answers quickly or takes a sudden burst of traffic. It is a shorthand for performance, so people reading a screen know the data behind it is tuned for speed or under heavy load. It shows up on caching layers, query performance panels and storage health views where a spike needs to be visible at a glance.",
+  "useCases": [
+    "The caching layer row of a storage overview, showing which tables are served fast",
+    "A query performance panel that flags a sudden spike in read traffic",
+    "The load indicator on a database status card during a traffic surge"
+  ],
+  "faqs": [
+    {
+      "q": "What does the database zap icon mean?",
+      "a": "It stands for a database that is fast, or one hit by a spike in traffic. The bolt on the store carries the idea of speed and sudden load."
+    },
+    {
+      "q": "When should I use a database zap icon instead of a plain database icon?",
+      "a": "Use it when the point of the label is performance or a traffic spike, such as a caching layer or a query load panel. A plain database icon suits a general storage entry."
+    }
+  ]
+}

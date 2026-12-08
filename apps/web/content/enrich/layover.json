@@ -1,0 +1,24 @@
+{
+  "slug": "layover",
+  "sourceHash": "5007bd1241250786",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Layover icon for stopover and transit time",
+  "description": "The layover icon stands for the wait between two flights, shown on a boarding pass, and marks stopover details in a trip timeline.",
+  "overview": "A layover is the gap between two flights on one journey, and travellers need to see how long that gap is before they plan the rest of the day. In a booking flow or trip timeline, this icon labels the stopover segment so the wait reads as part of the route rather than a gap in the data. It also fits alerts about transit time when a connection is tight.",
+  "useCases": [
+    "The connection details row on a multi-leg flight itinerary card",
+    "A tight connection warning banner on a flight status screen",
+    "The stopover segment marker in a trip timeline view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the layover icon mean?",
+      "a": "It represents the wait between two flights, drawn as a boarding pass with an hourglass. Use it wherever a journey includes a stopover and the time on the ground needs to be shown."
+    },
+    {
+      "q": "Where should a layover icon go in a flight booking flow?",
+      "a": "Place it beside the stopover segment in the itinerary summary, next to the connection warning on a status screen, or on the transit time line of a trip timeline."
+    }
+  ]
+}

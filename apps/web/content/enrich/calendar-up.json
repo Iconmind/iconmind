@@ -1,0 +1,24 @@
+{
+  "slug": "calendar-up",
+  "sourceHash": "3d7f044590b67d69",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Calendar up icon for moving an event earlier",
+  "description": "The calendar up icon stands for shifting an event earlier or exporting a calendar. It sits next to date fields and export actions.",
+  "overview": "Calendar up covers two related actions in a scheduling interface: moving an event to an earlier date, and exporting or uploading a calendar. Developers place it on date controls and export menus where the direction of the change needs to read at a glance. Search results also list it as calendar-arrow-up, so the same glyph serves both the move earlier and the export calendar meanings.",
+  "useCases": [
+    "The reschedule control on an event detail panel, used to shift the date earlier",
+    "An export calendar button in the toolbar of a month view",
+    "The upload events option in the import and export section of calendar settings"
+  ],
+  "faqs": [
+    {
+      "q": "Does the calendar up icon mean move earlier or export?",
+      "a": "Both readings are in use. The arrow pointing up can mean shifting an event to an earlier date, or sending the calendar out through export or upload, so the surrounding label decides which one it carries."
+    },
+    {
+      "q": "Where should a calendar up icon sit in a scheduling screen?",
+      "a": "Put it next to the control it acts on: a date field or reschedule button for moving an event earlier, or an export and upload menu for sending the calendar out. A visible label keeps the meaning clear."
+    }
+  ]
+}

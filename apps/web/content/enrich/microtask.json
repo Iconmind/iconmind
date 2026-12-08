@@ -1,0 +1,24 @@
+{
+  "slug": "microtask",
+  "sourceHash": "226f9e9a6361b36a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Microtask icon for event loop queue order",
+  "description": "Microtask icon: a small job that cuts in line ahead of the next event-loop turn, drawn for queue and scheduling views.",
+  "overview": "A microtask is a small unit of work that runs before the event loop moves on to its next turn, so anything queued as one gets handled ahead of timers and rendering. For people building a product, that ordering matters when a screen shows pending work and the order it will run in. The icon fits scheduling and queue views where developers check what runs next, and it is also searched as event loop tasks.",
+  "useCases": [
+    "The pending work list in a JavaScript runtime inspector",
+    "A queue panel that separates microtasks from timers",
+    "The scheduling step of an async task debugger"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Microtask icon represent?",
+      "a": "It represents a microtask: the little jobs that cut in line ahead of the next event-loop turn. Use it wherever a queue or scheduling view needs to show work that runs before the loop moves on."
+    },
+    {
+      "q": "When does a microtask run compared with other queued work?",
+      "a": "A microtask runs ahead of the next event-loop turn, so it cuts in line before that turn begins. Timers and other work waiting for the next turn come after it."
+    }
+  ]
+}

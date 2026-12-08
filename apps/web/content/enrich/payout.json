@@ -1,0 +1,24 @@
+{
+  "slug": "payout",
+  "sourceHash": "b7b9d15e69c4a490",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Payout icon for seller earnings and transfers",
+  "description": "The payout icon represents money leaving a platform and going to a seller, shown where earnings are transferred out.",
+  "overview": "A payout is the moment money leaves a platform and reaches the seller who earned it. For anyone building a marketplace or merchant product, the payout icon marks the screens where balances turn into transfers: earnings summaries, withdrawal requests and transfer history. Searchers looking to withdraw earnings will recognise it as the action that moves funds out.",
+  "useCases": [
+    "The withdraw earnings button on a seller balance page",
+    "A row in the merchant transfer history showing a completed payout",
+    "The confirmation step after a seller requests a withdrawal"
+  ],
+  "faqs": [
+    {
+      "q": "What does the payout icon mean?",
+      "a": "It stands for money sent from a platform to a seller. The banknote with an arrow leaving it shows a transfer out, so the icon marks actions like withdrawing earnings or paying a seller."
+    },
+    {
+      "q": "Where should a payout icon appear in a merchant dashboard?",
+      "a": "Place it on balance and earnings screens, on the button that requests a withdrawal, and in transfer history rows. It helps sellers tell money going out to them apart from sales coming in."
+    }
+  ]
+}

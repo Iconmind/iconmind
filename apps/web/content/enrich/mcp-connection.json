@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-connection",
+  "sourceHash": "e5660d1cd2d10476",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP connection icon for transport sessions",
+  "description": "The MCP connection icon marks a live client and server session over a transport, for status and handshake controls.",
+  "overview": "An MCP connection is a live session between a client and a server over a transport, so the icon belongs wherever a product shows that a session is up, still negotiating its handshake, or has dropped. Teams building MCP tooling often search for it as stdio or SSE, the transports a session can run over.",
+  "useCases": [
+    "The connection status row of an MCP server dashboard, showing a live session",
+    "A transport picker in a client setup screen, next to the stdio and SSE options",
+    "The handshake step of a session log viewer, marking when a client and server connect"
+  ],
+  "faqs": [
+    {
+      "q": "What does an MCP connection mean in a client and server setup?",
+      "a": "It is a live session between a client and a server over a transport. The icon marks that session, so it suits status rows, transport pickers and handshake steps rather than a one-off action."
+    },
+    {
+      "q": "Where should the MCP connection icon appear in an interface?",
+      "a": "Anywhere a session's state matters: a connection status row, a transport picker, or a session log that records the handshake between client and server."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "long-polling",
+  "sourceHash": "416401f500072921",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Long polling icon for held request waits",
+  "description": "The long polling icon marks a request held open until there is something to answer with. It appears in network and sync settings.",
+  "overview": "Long polling keeps a request open until the server has something to send back, so the client receives updates without asking again on a timer. For a product team it marks the place where a connection is deliberately left waiting, which matters when showing connection state or explaining why a client seems idle. It shows up in network settings, sync status panels and API documentation for hanging gets.",
+  "useCases": [
+    "The connection status panel that shows a request still waiting for a response",
+    "A sync settings screen where the client holds a request open between updates",
+    "API documentation explaining how a hanging get returns when new data arrives"
+  ],
+  "faqs": [
+    {
+      "q": "What does the long polling icon mean?",
+      "a": "It stands for a request held open until the server has something to answer with, so the client waits instead of asking again on a timer."
+    },
+    {
+      "q": "Where does a held request icon belong in an interface?",
+      "a": "On screens that report connection state, such as a status panel showing a request still waiting, or in docs that explain how a hanging get returns."
+    }
+  ]
+}

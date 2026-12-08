@@ -1,0 +1,24 @@
+{
+  "slug": "helm-chart",
+  "sourceHash": "750cf9fe65c74f02",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Helm chart icon for packaged app releases",
+  "description": "A Helm chart icon marks the packaged application definition you install as one unit, used in release and deployment screens.",
+  "overview": "A Helm chart bundles the Kubernetes resources an application needs so a team can install and version it as one unit. In a product, the symbol turns up wherever releases are listed, installed or rolled back, giving a quick visual cue for the package itself rather than a single resource.",
+  "useCases": [
+    "The release list in a Kubernetes dashboard, marking each installed chart and its version",
+    "An install button on the chart repository page that deploys the package to a cluster",
+    "The rollback dialog where a previous chart revision is selected"
+  ],
+  "faqs": [
+    {
+      "q": "What does a Helm chart represent?",
+      "a": "It represents a packaged application definition: the set of Kubernetes resources that install together as one release, so the chart is the unit you version, install and upgrade."
+    },
+    {
+      "q": "When should the chart symbol appear instead of a generic package icon?",
+      "a": "Use it where the item is specifically a Helm chart being installed or versioned, such as a release list or repository page, so readers can tell it apart from other packaged artifacts."
+    }
+  ]
+}

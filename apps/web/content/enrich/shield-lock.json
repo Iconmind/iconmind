@@ -1,0 +1,24 @@
+{
+  "slug": "shield-lock",
+  "sourceHash": "808f6c1bd5c4849c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shield lock icon for locked down security",
+  "description": "A shield lock icon marks protection that stays in place, used on security settings and status rows to show a policy is locked down.",
+  "overview": "For a product team, a shield lock means protection that is not meant to be lifted: a policy, setting or account state that has been secured and should stay that way. It shows up in admin security panels, on account status rows and next to settings that are locked down by policy.",
+  "useCases": [
+    "The security policy panel in an admin console, beside a setting that is locked down",
+    "An account status row showing that protection is active and secured",
+    "The confirmation step when a team applies a hardened security profile"
+  ],
+  "faqs": [
+    {
+      "q": "What does a shield lock icon mean in a security setting?",
+      "a": "It marks protection that is locked down: a policy or account state that has been secured and is not meant to be lifted. The padlock on the shield carries the locked meaning."
+    },
+    {
+      "q": "When should I use the shield lock icon instead of a plain shield?",
+      "a": "Use it where the point is that protection is locked down or hardened, such as a policy that cannot be changed. A plain shield suits general protection without the locked state."
+    }
+  ]
+}

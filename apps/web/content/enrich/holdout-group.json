@@ -1,0 +1,24 @@
+{
+  "slug": "holdout-group",
+  "sourceHash": "aab9cd21446c42e3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Holdout group icon for untouched control users",
+  "description": "A holdout group icon shows the control set kept apart from the experiment, used wherever a test needs an untouched comparison.",
+  "overview": "A holdout group is the part of an audience an experiment leaves alone, kept apart so results can be compared against something unchanged. In an analytics or experiment product it appears wherever a test is set up and reviewed, marking which users stay untouched. Also searched as control-group, it helps teams confirm the comparison set before reading results.",
+  "useCases": [
+    "The audience split step of an experiment setup screen, marking the share kept as a holdout",
+    "A results dashboard panel that compares the test variant against the untouched control group",
+    "The status label on a running experiment that shows a holdout group is in place"
+  ],
+  "faqs": [
+    {
+      "q": "What does a holdout group mean in an experiment?",
+      "a": "It is the group of users the experiment never touches. They stay apart from the test variants so the results have an unchanged control to compare against."
+    },
+    {
+      "q": "When should I use the holdout group icon instead of a general control icon?",
+      "a": "Use it when the point is that a set of users is deliberately left untouched during a test. A general control icon does not carry that sense of being kept apart from the experiment."
+    }
+  ]
+}

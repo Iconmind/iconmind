@@ -1,0 +1,24 @@
+{
+  "slug": "clipboard-check",
+  "sourceHash": "1a90eb70e2379782",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Clipboard check icon for approved task lists",
+  "description": "A clipboard check icon marks a list that has been reviewed and signed off, and it appears beside completed tasks and approval states.",
+  "overview": "For a product team, the clipboard check stands for closure: a list that has been reviewed and every item signed off. It shows up in task trackers, approval flows and status columns where a record moves from pending to done. People also search for it as a task complete marker when they need a clear sign that nothing is left open.",
+  "useCases": [
+    "The status column of a task tracker, next to rows marked complete",
+    "A confirmation banner after a reviewer approves a submitted checklist",
+    "The summary step of an onboarding flow once every required item is ticked"
+  ],
+  "faqs": [
+    {
+      "q": "What does the clipboard check icon mean?",
+      "a": "It shows a clipboard with a check on it, meaning the list is done and every item has been signed off. Use it for completed tasks and approved lists."
+    },
+    {
+      "q": "When should I use a clipboard check instead of a plain check mark?",
+      "a": "Use the clipboard check when the thing being confirmed is a list or a set of items, such as an approved checklist. A plain check mark suits a single item or a simple confirmation."
+    }
+  ]
+}

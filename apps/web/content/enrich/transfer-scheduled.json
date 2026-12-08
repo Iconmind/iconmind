@@ -1,0 +1,24 @@
+{
+  "slug": "transfer-scheduled",
+  "sourceHash": "c3af29776779cea4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scheduled transfer icon for future payments",
+  "description": "Scheduled transfer icon: it stands for money that will move on a set day, shown in payment lists and account activity.",
+  "overview": "A scheduled transfer is money that leaves an account on a date chosen in advance, not immediately. For anyone building banking or payment software, the icon labels entries that are queued rather than completed, so people can tell a planned transfer from one already sent. It appears in payment lists, account activity and confirmation steps where a future date is set.",
+  "useCases": [
+    "The pending payments section of a banking app, next to transfers dated for later",
+    "A confirmation screen after a user sets a future payment date",
+    "Account activity rows that show a transfer waiting to run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the scheduled transfer icon mean?",
+      "a": "It stands for money that will move on a chosen day rather than at once, so it marks transfers that are planned or queued in a banking interface."
+    },
+    {
+      "q": "When should I use it instead of a plain transfer icon?",
+      "a": "Use it wherever the date matters: on future payment entries, planned transfer rows and confirmation screens that show a transfer set for a later day."
+    }
+  ]
+}

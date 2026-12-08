@@ -1,0 +1,24 @@
+{
+  "slug": "stock",
+  "sourceHash": "8c0f55ff051bd955",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stock icon for share and equity labels",
+  "description": "A stock icon marks a single share in a company, used in portfolio lists and watchlists where holdings are shown.",
+  "overview": "A stock is a share in a company, and the candle drawn here is the unit a portfolio is built from. Product teams use it wherever a holding, position or watchlist entry needs a marker that reads as equity rather than cash. It also works as a label for market data sections that list stocks and shares.",
+  "useCases": [
+    "The holdings column of a portfolio table, beside each stock's ticker",
+    "A watchlist row where a user adds a company to follow",
+    "The empty state of a stock search field before a ticker is entered"
+  ],
+  "faqs": [
+    {
+      "q": "What does the stock icon represent?",
+      "a": "It shows one candle of a price chart with wicks above and below, standing for a single share in a company, so it reads as equity rather than a fund or a currency."
+    },
+    {
+      "q": "Where should a stock icon appear in a finance app?",
+      "a": "Use it beside holdings in a portfolio, on watchlist rows and in search results for tickers, anywhere the item is a company's share rather than cash or an account."
+    }
+  ]
+}

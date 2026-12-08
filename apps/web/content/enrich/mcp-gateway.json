@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-gateway",
+  "sourceHash": "607714ce43131adb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Gateway icon for MCP server routing",
+  "description": "A gateway icon marks the single entry point where requests reach the servers behind it, used in routing and connection setup screens.",
+  "overview": "A gateway is the one address a client connects to when several servers sit behind it, so the client does not track each one. In a product it appears wherever connections are configured or monitored: the entry point in a server list, the routing step of a setup flow, or a status row showing what sits behind the door. People also search for this as an MCP gateway, the aggregating gateway that fronts several MCP servers.",
+  "useCases": [
+    "The entry point row in a list of configured MCP servers",
+    "The routing step of a connection setup flow, where a client picks the gateway address",
+    "A status panel showing which servers sit behind the gateway"
+  ],
+  "faqs": [
+    {
+      "q": "What does a gateway icon mean in a server list?",
+      "a": "It marks the single entry point that clients connect to, standing in for the group of servers behind it rather than any one server."
+    },
+    {
+      "q": "When should I use the gateway icon instead of a server icon?",
+      "a": "Use it when the thing being shown is the shared entry point that routes to several servers, and a server icon when the item is one individual server."
+    }
+  ]
+}

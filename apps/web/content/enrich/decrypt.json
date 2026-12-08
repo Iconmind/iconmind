@@ -1,0 +1,24 @@
+{
+  "slug": "decrypt",
+  "sourceHash": "1a00404c6c3e307d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Decrypt icon for unlocking encrypted data",
+  "description": "Decrypt icon, used where a person supplies a key to turn ciphertext back into readable plaintext in a security tool.",
+  "overview": "Decrypt covers the step where a person supplies a key and encrypted data comes back as readable plain text. In a product it marks the action that reverses encryption, so it belongs next to controls that restore access to protected content. People also search for this as plaintext or decipher, which points to the same meaning: locked data made readable again.",
+  "useCases": [
+    "The key entry form in a file decryption tool",
+    "A context menu action that reveals an encrypted message as plaintext",
+    "The confirmation step before a backup archive is unsealed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the decrypt icon mean?",
+      "a": "It stands for opening encrypted data back up into plain text with the key, the reverse of the action that encrypted it."
+    },
+    {
+      "q": "Where should a decrypt icon appear in an interface?",
+      "a": "Next to the control that takes a key and restores readable content, such as a key entry form or a menu action on an encrypted message."
+    }
+  ]
+}

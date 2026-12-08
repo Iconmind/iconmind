@@ -1,0 +1,24 @@
+{
+  "slug": "path-param",
+  "sourceHash": "21eeec95e8efaa8f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Path param icon for route placeholders",
+  "description": "The path param icon stands for a bracketed placeholder in a URL that is filled in at request time, as seen in API docs.",
+  "overview": "A path param is the part of a route or URL that is left open and filled in when a request arrives, so one endpoint pattern can serve many concrete addresses. Teams building or documenting an API use this marker to show readers which segment they must supply themselves. You will see it beside endpoint patterns, in request examples and in route tables where a placeholder stands in for a real value.",
+  "useCases": [
+    "The endpoint pattern column of an API reference page, marking the segment the caller supplies",
+    "A route table in a backend dashboard where each row shows a bracketed placeholder",
+    "The request URL example in an API guide, flagging the part the reader must replace"
+  ],
+  "faqs": [
+    {
+      "q": "What does a path param mean in a URL?",
+      "a": "It is a segment of the path that is left as a placeholder and filled in at request time, so the same route pattern can match many different addresses."
+    },
+    {
+      "q": "How is a path param different from a query string value?",
+      "a": "A path param sits inside the path itself, between slashes, while a query value follows the question mark. The icon marks the bracketed segment of the path."
+    }
+  ]
+}

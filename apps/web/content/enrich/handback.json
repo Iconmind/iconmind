@@ -1,0 +1,24 @@
+{
+  "slug": "handback",
+  "sourceHash": "bbb4befda991a1f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Handback icon for human takeover",
+  "description": "An agent handing control back to a person. The Handback icon marks takeover buttons and escalation notices in agent interfaces.",
+  "overview": "Handback covers the point where an agent stops acting and a person takes over. Teams building agent products use it to make that transfer visible, so someone can see when a session has moved from automated handling to a human. It appears on takeover controls, escalation notices and status labels that show who currently holds control.",
+  "useCases": [
+    "The takeover button on a live agent session panel",
+    "An escalation notice telling the operator that control has returned to them",
+    "A status label in a support queue showing a conversation is back with a person"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Handback icon mean?",
+      "a": "It shows an agent giving control back to a person. The icon marks the moment a session returns to human handling, so people can see who currently holds control."
+    },
+    {
+      "q": "Where should a handback control appear in an agent interface?",
+      "a": "Place it where the transfer happens: a takeover button on a live session, an escalation notice, or a status label showing a conversation is back with a person."
+    }
+  ]
+}

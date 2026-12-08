@@ -1,0 +1,24 @@
+{
+  "slug": "gauge",
+  "sourceHash": "46b659e13d31dde5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Gauge icon for dashboard metrics and readings",
+  "description": "The gauge icon represents a dial or meter and the needle position that shows a current reading, used in dashboards and status panels.",
+  "overview": "A gauge gives a reading at a glance: the needle position tells you where a value sits right now, without a chart to interpret. In a product it belongs wherever a single current level matters more than a trend, such as a health score, a capacity meter or a live rate. Teams also search for it as a speedometer or needle when labelling that kind of readout.",
+  "useCases": [
+    "The capacity meter on a service health dashboard",
+    "A live rate readout in an analytics summary panel",
+    "The status tile showing current load on a settings screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a gauge icon mean in an interface?",
+      "a": "It stands for a dial or meter and the needle position that shows a current reading, so it labels a value at a glance rather than a trend over time."
+    },
+    {
+      "q": "Where should a gauge icon be used instead of a chart icon?",
+      "a": "Use it where one current level matters more than change over time, such as a health score, a capacity meter or a live rate readout."
+    }
+  ]
+}

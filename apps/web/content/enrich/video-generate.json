@@ -1,0 +1,24 @@
+{
+  "slug": "video-generate",
+  "sourceHash": "f65d0dd736e2fb61",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Video generation icon for AI clip output",
+  "description": "Video generation icon marks the step where a model turns a written prompt into a moving clip, shown on the output panel of an AI tool.",
+  "overview": "Video generation covers the step where a model takes a written prompt and returns a moving clip. In a product it marks the controls and states around that step: the prompt box, the generate action, the render queue and the finished clip. Teams building multimodal tools use it to separate clip output from image or text output, and it fits the text to video model workflow where a prompt is the only input.",
+  "useCases": [
+    "The generate button on a text to video model panel, next to the prompt field",
+    "A render queue row showing a clip still in progress",
+    "The clip preview card in a media library, labelled as AI video"
+  ],
+  "faqs": [
+    {
+      "q": "What does the video generation icon mean?",
+      "a": "It stands for moving pictures made from a prompt. The camcorder with a bolt in it marks the action or output of a model that turns written text into a clip."
+    },
+    {
+      "q": "Where should the video generation icon go in an AI tool?",
+      "a": "Put it on the generate action beside the prompt field, on render queue rows, and on finished clip cards so users can tell video output apart from image or text output."
+    }
+  ]
+}

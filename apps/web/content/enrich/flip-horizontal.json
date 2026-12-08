@@ -1,0 +1,24 @@
+{
+  "slug": "flip-horizontal",
+  "sourceHash": "7ded8611eb07c870",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Flip horizontal icon for mirror and reverse",
+  "description": "A flip horizontal icon marks the control that mirrors a selection left to right across a vertical axis.",
+  "overview": "Flip horizontal means mirroring an object left to right across a vertical axis, so the result reads as a reflection rather than a rotation. In a product it usually appears as a transform action on a selected layer, shape or image, and it is often paired with a vertical counterpart. Developers and designers reach for it when a layout, sprite or drawing needs to face the other way without being redrawn.",
+  "useCases": [
+    "The transform section of an image editor toolbar, next to rotate and flip vertical",
+    "A right-click context menu on a selected layer in a design tool",
+    "The sprite settings panel in a game editor, where a character can be reversed"
+  ],
+  "faqs": [
+    {
+      "q": "What does flip horizontal do compared with rotate?",
+      "a": "Flip horizontal mirrors an object left to right across a vertical axis, so the result is a reflection. Rotating turns the object around a point instead, which changes its orientation rather than mirroring it."
+    },
+    {
+      "q": "When should a toolbar show a flip horizontal control?",
+      "a": "Show it when the current selection can be mirrored, such as a layer, shape or image in an editor. Keeping it near rotate and flip vertical helps people find the transform they want."
+    }
+  ]
+}

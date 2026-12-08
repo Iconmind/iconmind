@@ -1,0 +1,24 @@
+{
+  "slug": "energy-level",
+  "sourceHash": "0322cf40e325c39d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Energy level icon for remaining reserves",
+  "description": "A battery status row or a health tracker uses the energy level icon to show how much charge is left in the cell.",
+  "overview": "Energy level covers the question of how much charge is left in a cell, a reading people check before deciding to plug in or keep working. In a product it belongs wherever a device, sensor or wearable reports its remaining reserves, from a status bar to a settings panel. Teams also search for it as how much energy, so the same glyph can label a health or activity readout that tracks a person's reserves.",
+  "useCases": [
+    "The battery status row in a device settings screen",
+    "A wearable dashboard card showing charge left in the cell",
+    "Low reserves warning shown before a sensor stops reporting"
+  ],
+  "faqs": [
+    {
+      "q": "What does the energy level icon mean?",
+      "a": "It represents the cell and how much is left in it, so it reads as the remaining charge or reserves in a device or reading."
+    },
+    {
+      "q": "Where should an energy level icon go in an interface?",
+      "a": "Place it next to any readout of charge left, such as a status bar, a device settings row or a health tracker card that reports remaining reserves."
+    }
+  ]
+}

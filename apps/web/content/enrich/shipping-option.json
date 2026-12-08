@@ -1,0 +1,24 @@
+{
+  "slug": "shipping-option",
+  "sourceHash": "41ec1a90e7adadf3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shipping option icon for delivery choice",
+  "description": "A shipping option icon stands for the delivery method chosen at checkout. It marks each choice in the delivery step before payment.",
+  "overview": "A shipping option is the delivery method a shopper selects before paying, and the interface has to make that choice clear without slowing the order down. The icon marks each method in the delivery step of checkout, and it can also label the chosen method again in the order summary. Shoppers who search for choose shipping often want exactly this: a quick way to tell the options apart.",
+  "useCases": [
+    "The delivery method list in the checkout, beside each radio button",
+    "The order summary panel that repeats the chosen shipping method",
+    "The shipping method field on an order confirmation screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the shipping option icon mean?",
+      "a": "It stands for the delivery method a shopper chooses at checkout. The truck with a check in its cargo shows a delivery that has been selected, not one already on its way."
+    },
+    {
+      "q": "Where should a shipping option icon appear in checkout?",
+      "a": "Put it beside the list of delivery methods in the checkout step, and again wherever the chosen method is shown, such as the order summary or confirmation screen."
+    }
+  ]
+}

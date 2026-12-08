@@ -1,0 +1,24 @@
+{
+  "slug": "abandoned-cart",
+  "sourceHash": "572ee8c31a25721f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Abandoned cart icon for left in cart states",
+  "description": "A filled cart left behind: the abandoned cart icon flags an unfinished checkout in recovery flows and store admin lists.",
+  "overview": "For a merchant tool, an abandoned cart is a basket a shopper filled and then left before paying. The icon gives that state a quick visual marker, so recovery emails, saved-cart lists and store dashboards can point to it without a label. Searchers also reach it through cart abandonment and unfinished checkout.",
+  "useCases": [
+    "The recovery email row in a store's marketing dashboard",
+    "A saved-cart list in the merchant admin, filtered to unpaid baskets",
+    "The reminder banner shown when a shopper returns with items still in the cart"
+  ],
+  "faqs": [
+    {
+      "q": "What does the abandoned cart icon mean?",
+      "a": "It stands for a cart a shopper filled and then left without completing the purchase. The exclamation inside the cart marks it as unfinished rather than active."
+    },
+    {
+      "q": "Where should an abandoned cart icon appear in a store admin?",
+      "a": "Use it to label saved or unpaid baskets in a cart list, to mark rows in a recovery report, and in the subject or header area of a reminder email sent to the shopper."
+    }
+  ]
+}

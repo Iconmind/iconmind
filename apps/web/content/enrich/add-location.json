@@ -1,0 +1,24 @@
+{
+  "slug": "add-location",
+  "sourceHash": "8be1a128fac8c5d2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Add location icon for a new map point",
+  "description": "The add location icon marks the control that drops a new point on a map, used in address forms and saved places lists.",
+  "overview": "Adding a location is how a product lets someone put a new place on a map: a delivery address, a saved spot, a branch. The icon pairs a pin with a plus, so it reads as one action rather than a plain marker. It shows up beside address fields, in saved places lists and on map toolbars where a point is dropped.",
+  "useCases": [
+    "The button that drops a new pin on an interactive map",
+    "The add address control in a checkout delivery step",
+    "An empty saved places list offering to add the first location"
+  ],
+  "faqs": [
+    {
+      "q": "What does the add location icon mean?",
+      "a": "It stands for adding a new place to a map. The pin marks the location and the plus marks the add action, so the icon reads as one step: place a new point."
+    },
+    {
+      "q": "When should I use add location instead of a plain pin icon?",
+      "a": "Use add location when the control creates a new place, such as an address field or a saved places list. A plain pin fits showing or selecting a place that already exists."
+    }
+  ]
+}

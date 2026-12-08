@@ -1,0 +1,24 @@
+{
+  "slug": "pipeline-gate",
+  "sourceHash": "98586fc457f2e3f7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pipeline gate icon for CI/CD conditions",
+  "description": "A pipeline gate icon marks a required condition in a CI/CD flow, used on run views and release approval screens.",
+  "overview": "A pipeline gate is the checkpoint a change has to clear before it moves to the next stage. Teams use it to make quality or promotion checks explicit, so a build, test result or approval has to pass before anything ships. In a product it appears wherever a run or release is shown, marking the stage that is waiting on a condition.",
+  "useCases": [
+    "The stage row of a CI/CD run view where a change waits on a required check",
+    "The release approval screen where a promotion gate must pass before deploy",
+    "A pipeline editor node that blocks the next stage until its condition is met"
+  ],
+  "faqs": [
+    {
+      "q": "What does a pipeline gate mean in CI/CD?",
+      "a": "It marks a condition a change must meet before it goes on, such as a check that has to pass before the next stage runs."
+    },
+    {
+      "q": "When should I use the pipeline gate icon instead of a general pipeline icon?",
+      "a": "Use it when the point you are marking is the condition itself, like a quality gate or promotion gate, rather than the pipeline as a whole."
+    }
+  ]
+}

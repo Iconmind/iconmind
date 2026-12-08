@@ -1,0 +1,24 @@
+{
+  "slug": "queue",
+  "sourceHash": "7dd418cc72df5bf4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Queue icon for pending jobs and backlog",
+  "description": "A queue icon shows work waiting in line, like pending jobs or a backlog. It marks what has not been processed yet.",
+  "overview": "A queue is the holding area between arrival and processing: jobs, messages or tasks that have been accepted but not yet handled. In a product it appears wherever work is buffered, from a job list to a message backlog, so people can see what is waiting and in what order. Searches for backlog or FIFO usually land here.",
+  "useCases": [
+    "The pending jobs list on a background processing dashboard",
+    "A badge on the message buffer showing items waiting to be handled",
+    "The backlog column of a workflow board where queued tasks sit before pickup"
+  ],
+  "faqs": [
+    {
+      "q": "What does a queue icon mean in a workflow tool?",
+      "a": "It marks work that has been accepted but not yet processed, such as pending jobs, buffered messages or a backlog. The order of the line is usually first in, first out."
+    },
+    {
+      "q": "When should I use a queue icon instead of a list icon?",
+      "a": "Use the queue icon when the point is waiting and order, such as jobs held before processing. A list icon fits a plain set of items with no sense of a line."
+    }
+  ]
+}

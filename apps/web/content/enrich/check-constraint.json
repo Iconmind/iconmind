@@ -1,0 +1,24 @@
+{
+  "slug": "check-constraint",
+  "sourceHash": "ea5ad56c13bdf1d1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Check constraint icon for row validation",
+  "description": "The check constraint icon stands for a predicate every row has to pass, used in table schemas and migration files.",
+  "overview": "A check constraint is the predicate a database enforces on every row before it is stored, so a schema view needs a symbol that reads as validation rather than as a generic warning. Place it next to column definitions, constraint lists and migration diffs where a developer is confirming which rule guards a field. Searches for a validation rule or a column check usually land on this same idea: a condition the data has to meet.",
+  "useCases": [
+    "The constraint list on a table schema page in a database admin tool",
+    "A migration diff marking a new column check added to an existing table",
+    "The rule editor where a predicate is written for a column"
+  ],
+  "faqs": [
+    {
+      "q": "What does a check constraint icon represent?",
+      "a": "It represents a rule that every row has to satisfy to be stored, so the icon stands for validation of data rather than for an error or a warning."
+    },
+    {
+      "q": "Where should the check constraint icon appear in a schema view?",
+      "a": "Beside a column definition, in a constraint list or in a migration diff, wherever a developer needs to see which predicate guards a field before rows are written."
+    }
+  ]
+}

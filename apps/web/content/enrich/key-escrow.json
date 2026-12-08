@@ -1,0 +1,24 @@
+{
+  "slug": "key-escrow",
+  "sourceHash": "413a167c2a0cbe74",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key escrow icon for key recovery and held keys",
+  "description": "A key escrow icon marks a copy of an encryption key held by a trusted party, shown in recovery and compliance screens.",
+  "overview": "Key escrow means a copy of an encryption key is held by a trusted party, so access can be restored when the original is lost. In a product it appears in security and compliance settings, where administrators set up key recovery and record who holds the held key.",
+  "useCases": [
+    "The key recovery section of an encryption settings page",
+    "A compliance record listing who holds an escrowed key",
+    "The admin step that sets up a held key for a team"
+  ],
+  "faqs": [
+    {
+      "q": "What does a key escrow icon mean?",
+      "a": "It stands for a copy of an encryption key set down with a trusted party, held so it can be used when the original key is unavailable."
+    },
+    {
+      "q": "Where does the key escrow icon appear in an interface?",
+      "a": "In security and compliance screens: key recovery settings, records of who holds a held key, and the admin steps that set escrow up."
+    }
+  ]
+}

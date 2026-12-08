@@ -1,0 +1,24 @@
+{
+  "slug": "document-output",
+  "sourceHash": "81af702f8c862ac9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document output icon for written files",
+  "description": "A document output icon marks a file a program or process writes as its result, shown on export screens and run summaries.",
+  "overview": "Document output stands for the file a program, job or step writes when it finishes, as opposed to the input it reads. In a product it shows up wherever a run ends: an export panel, a batch job summary, or a report screen that names the file just produced. Developers searching for an output file symbol use it to point at that result rather than at the data going in.",
+  "useCases": [
+    "The result row of a batch job summary that names the file just written",
+    "An export panel button that saves the generated document",
+    "The completed state of a report step in a workflow run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the document output icon mean?",
+      "a": "It represents a document produced as output, a file written by a program or a step rather than one supplied as input."
+    },
+    {
+      "q": "When should I use a document output icon instead of a plain file icon?",
+      "a": "Use it when the point is that a step wrote the file, such as a job result or export, and a plain file icon when the file is just an item in a list."
+    }
+  ]
+}

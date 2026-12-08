@@ -1,0 +1,24 @@
+{
+  "slug": "similarity",
+  "sourceHash": "0ededa05e00df924",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Similarity icon for embedding distance",
+  "description": "Similarity icon: it stands for the distance between embeddings and marks the score that shows how close two meanings are.",
+  "overview": "For anyone building search, retrieval or recommendation features, similarity is the number that decides what comes back first. It is the distance between two embeddings, so a smaller distance means the meanings are closer. In a product it turns up beside match scores, ranked result lists and the threshold settings that filter weak matches out.",
+  "useCases": [
+    "The match score column in a semantic search results table",
+    "A threshold slider that sets the minimum similarity for returned results",
+    "The nearest neighbour panel in an embedding explorer"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Similarity icon mean in an embedding tool?",
+      "a": "It stands for how close two meanings are, measured as the distance between their embeddings. A smaller distance means the two are more alike."
+    },
+    {
+      "q": "Where should a similarity score appear in an interface?",
+      "a": "Next to each ranked result, in a match score column, or on the control that sets the cutoff below which matches are dropped."
+    }
+  ]
+}

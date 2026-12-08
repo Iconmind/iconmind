@@ -1,0 +1,24 @@
+{
+  "slug": "diff",
+  "sourceHash": "a754b18332fcf9b9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Diff icon for comparing file versions",
+  "description": "A diff icon stands for the patch that shows what changed between two versions of a file, used in review screens and commit views.",
+  "overview": "A diff is the record of what changed between two versions of a file, shown as a patch with added and removed lines. For anyone building a product, the diff is the place where a change gets checked before it lands, so the view needs to make additions and removals easy to scan. It shows up in commit views, merge request pages and review tools, and often in file history screens.",
+  "useCases": [
+    "The patch panel of a merge request where reviewers read added and removed lines",
+    "A commit detail page listing the files changed in a single push",
+    "The compare view that opens when two branches are set against each other"
+  ],
+  "faqs": [
+    {
+      "q": "What does a diff icon mean?",
+      "a": "It stands for a patch: the comparison of two versions of a file that shows which lines were added and which were removed."
+    },
+    {
+      "q": "When should I use the diff icon instead of a history icon?",
+      "a": "Use it where the screen compares two versions line by line, such as a merge request or commit view. A history icon fits a list of past commits rather than a comparison."
+    }
+  ]
+}

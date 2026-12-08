@@ -1,0 +1,24 @@
+{
+  "slug": "generative-test",
+  "sourceHash": "f96ce3b828b30ccd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Generative test icon for random inputs",
+  "description": "Generative test icon: property-based tests that roll random inputs against your code instead of fixed cases.",
+  "overview": "Generative testing checks a property against many random inputs rather than a handful of hand-written cases, so a suite can find edge cases nobody wrote down. In a product, the concept shows up wherever generated cases and their shrinking results are reported. Developers also search for it as fuzzing when random input is fed to a parser or API.",
+  "useCases": [
+    "The generated cases tab in a property-based test report",
+    "A fuzzing run summary showing inputs that failed a property",
+    "The test type badge on a suite that rolls random inputs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Generative test icon mean?",
+      "a": "It stands for property-based tests that roll random inputs. The die showing three points to generated cases rather than a fixed list of examples."
+    },
+    {
+      "q": "Is generative testing the same as fuzzing?",
+      "a": "They overlap: both feed random inputs to code. Fuzzing usually targets crashes and parsers, while property-based testing checks that a stated property holds for every generated input."
+    }
+  ]
+}

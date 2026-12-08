@@ -1,0 +1,24 @@
+{
+  "slug": "step",
+  "sourceHash": "8a0852b566f85fd0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Step icon for a single workflow action",
+  "description": "A step icon marks one action in a longer sequence, shown beside the current stage of a workflow or a progress list.",
+  "overview": "A step is one unit of work in a sequence, the point a workflow has reached before the next one begins. Teams building automation and approval flows use it to label a single action, so people can see where they are without reading the whole chain. It also appears in progress lists and setup wizards, where each stage is a separate step.",
+  "useCases": [
+    "The stage marker on a workflow run timeline that shows the current step",
+    "A setup wizard progress list where each step is checked off as it completes",
+    "The single action row in an automation builder before it is added to a sequence"
+  ],
+  "faqs": [
+    {
+      "q": "What does a step icon mean in a workflow?",
+      "a": "It marks one action in a longer sequence, a single increment that a workflow completes before moving to the next one."
+    },
+    {
+      "q": "When should I use a step icon instead of a progress bar?",
+      "a": "Use it where the sequence is a list of separate actions, such as a setup wizard or an automation run, and each one needs its own label."
+    }
+  ]
+}

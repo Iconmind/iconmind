@@ -1,0 +1,24 @@
+{
+  "slug": "transport",
+  "sourceHash": "5e29a11ac34a3f38",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Transport icon for message channel and wire",
+  "description": "A transport icon marks the channel or wire that carries messages. Use it where a screen shows how a message travels between services.",
+  "overview": "Transport covers how messages travel: the channel or wire that carries them between systems. In a product it appears wherever someone configures or inspects the path a message takes, such as a connection setting or a diagram of services. People also search for it as the message channel, the wire that links two sides of a conversation.",
+  "useCases": [
+    "The connection settings screen where a message channel is chosen",
+    "A diagram of services with the wire between two systems labelled",
+    "The status row showing which transport carries a message"
+  ],
+  "faqs": [
+    {
+      "q": "What does the transport icon mean in MCP?",
+      "a": "It stands for how messages travel between systems: the channel or wire that carries them. The icon marks that part of a setup rather than the messages themselves."
+    },
+    {
+      "q": "When should I use a transport icon instead of a message icon?",
+      "a": "Use it when the screen is about the path a message takes, such as a channel or wire setting. A message icon suits the content itself, while transport names how it gets there."
+    }
+  ]
+}

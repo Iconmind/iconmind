@@ -1,0 +1,24 @@
+{
+  "slug": "event-escalate",
+  "sourceHash": "5534b3b699c81eb9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event escalate icon for raising priority",
+  "description": "The event escalate icon marks an action that raises an event's priority, used on alert cards and automation steps.",
+  "overview": "Event escalate covers the moment an event is pushed to a higher priority, so a team can see that an alert has moved up a tier. In a product it appears on event cards, in automation builders and in alert queues where someone decides an event needs more attention. Developers searching to escalate event or raise priority will recognise the double chevron under the card.",
+  "useCases": [
+    "The action button on an event card that raises the alert to a higher tier",
+    "An automation step that escalates an event when no one responds in time",
+    "The priority column of an alert queue showing events that were tiered up"
+  ],
+  "faqs": [
+    {
+      "q": "What does the event escalate icon mean?",
+      "a": "It stands for raising an event's priority, shown as an event card with a double chevron rising under its bolt. It marks the action or the state of an event that has moved up a tier."
+    },
+    {
+      "q": "Where should I place the event escalate icon in an interface?",
+      "a": "Put it on the control that raises an event's priority, on the automation step that does the same, or beside an event in a queue to show it was tiered up."
+    }
+  ]
+}

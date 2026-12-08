@@ -1,0 +1,24 @@
+{
+  "slug": "log-index-obs",
+  "sourceHash": "622c3e4b3e94f1e4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Log index icon for searchable log storage",
+  "description": "A log index icon stands for logs stored so a query can find them, and it marks the search and storage views in an observability tool.",
+  "overview": "A log index is the structure that lets a query find the right entries in a log store instead of scanning everything. In a product it appears wherever logs are searched, filtered or inspected, and it helps people tell indexed logs apart from raw output. It is also searched as an inverted index, the lookup structure behind fast log search.",
+  "useCases": [
+    "The search bar of a log explorer, next to the query field",
+    "A storage settings panel showing which logs are indexed",
+    "The empty state of a log search view before a query runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does a log index icon mean?",
+      "a": "It represents logs that are indexed so a query can find them, rather than a raw stream that has to be read in full. It is used to mark search and storage views in an observability tool."
+    },
+    {
+      "q": "Where should the log index icon appear in an interface?",
+      "a": "Place it on log search and filter controls, on storage or retention settings that show which logs are indexed, and on empty or loading states of a log explorer."
+    }
+  ]
+}

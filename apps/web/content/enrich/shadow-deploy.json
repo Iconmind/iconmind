@@ -1,0 +1,24 @@
+{
+  "slug": "shadow-deploy",
+  "sourceHash": "09b5be5b4389bd61",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shadow deploy icon for dark launch traffic",
+  "description": "Release screens use the shadow deploy icon to mark a new version running beside the old on mirrored traffic, unseen by users.",
+  "overview": "A shadow deploy lets a new version run beside the old one on mirrored traffic, so the team can watch how it behaves while users stay on the current release. For someone building a product, it is the state to show when a release is live but not yet serving real requests. It shows up in release pipelines, traffic routing settings and dark launch checklists.",
+  "useCases": [
+    "The release pipeline stage that marks a build as running on mirrored traffic",
+    "Traffic routing settings where copied requests are sent to the new version",
+    "A dark launch checklist item confirming users still reach the old version"
+  ],
+  "faqs": [
+    {
+      "q": "What does a shadow deploy mean?",
+      "a": "The new version runs beside the old one on mirrored traffic, unseen by users. Real requests still go to the current release while the team watches how the new one behaves."
+    },
+    {
+      "q": "How is shadow traffic different from a normal release?",
+      "a": "With shadow traffic, requests are copied to the new version while users stay on the old one. A normal release sends real users to the new version instead."
+    }
+  ]
+}

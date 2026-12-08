@@ -1,0 +1,24 @@
+{
+  "slug": "assert-pass",
+  "sourceHash": "49fc3a13f78eb359",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Assert pass icon for passing test assertions",
+  "description": "The Assert pass icon marks an assertion that held true, shown in test runners and assertion libraries when a check succeeds.",
+  "overview": "An assertion is a check in code that a condition holds true, and the Assert pass icon marks the case where it did. Teams building test runners, assertion libraries or CI dashboards use it to show a passing check in results, logs and reports, so a reader can tell a held assertion from a failed one without reading the message text.",
+  "useCases": [
+    "The results column of a test runner listing each assertion and its outcome",
+    "A CI pipeline summary that counts passed and failed assertions per build",
+    "The log line in an assertion library that reports a check held true"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Assert pass icon mean?",
+      "a": "It marks an assertion that held true: a check in code that was evaluated and passed. It is the counterpart to a failed assertion, so the two outcomes can be told apart in test output."
+    },
+    {
+      "q": "Where does an assert pass indicator appear in testing tools?",
+      "a": "In test runner output, assertion library logs and CI build summaries, next to each assertion or group of assertions whose condition held true."
+    }
+  ]
+}

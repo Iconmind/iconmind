@@ -1,0 +1,24 @@
+{
+  "slug": "folder-off",
+  "sourceHash": "6df5ebd65aab99cb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder off icon for disabled folders",
+  "description": "The folder off icon marks a directory that is missing, disabled or excluded from view, and it appears in file trees and sync panels.",
+  "overview": "Folder off marks a directory that is missing, disabled or excluded from view, so people reading a file tree know the entry cannot be opened or synced. It shows up in file browsers, backup and sync tools, and settings screens where a path has been turned off or left out of a scan. Developers also search for it as folder-x or unavailable when a directory has been removed from a project.",
+  "useCases": [
+    "The file tree row for a directory that has been excluded from a sync job",
+    "A settings list showing a disabled include path in a backup tool",
+    "The empty state of a project browser when a linked folder is missing"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder off icon mean?",
+      "a": "It marks a directory that is missing, disabled or excluded from view. The folder still has a place in the interface, but it cannot be opened or included in the current operation."
+    },
+    {
+      "q": "When should I use folder off instead of a plain folder icon?",
+      "a": "Use it when a directory is unavailable, ignored or turned off, so the state is visible at a glance. A plain folder icon is for directories that are present and can be opened."
+    }
+  ]
+}

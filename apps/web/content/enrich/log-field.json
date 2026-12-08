@@ -1,0 +1,24 @@
+{
+  "slug": "log-field",
+  "sourceHash": "0f7a7bb2fc3a6376",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Log field icon for parsed log attributes",
+  "description": "The Log field icon stands for one key pulled out of a log line, and it marks the parsed attribute columns in a log viewer.",
+  "overview": "A log field is one named value parsed out of a raw log line, such as a status code or a request id. For anyone building observability tooling, the concept is what turns a wall of text into columns you can filter and group by. It shows up in log viewers, query builders and alert rules where a single attribute is selected.",
+  "useCases": [
+    "The parsed attribute column headers in a log viewer table",
+    "A field picker in a log query builder for filtering by one key",
+    "The condition row of an alert rule that watches a single log attribute"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Log field icon represent?",
+      "a": "It represents one field marked on a log line: a single key pulled out of the raw text, the unit you filter, group and alert on in a log viewer."
+    },
+    {
+      "q": "When should I use the Log field icon instead of a general log icon?",
+      "a": "Use it when the action or label concerns one extracted attribute, such as a column header or a filter condition. A general log icon suits the whole log stream or entry."
+    }
+  ]
+}

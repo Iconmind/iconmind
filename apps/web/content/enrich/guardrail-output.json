@@ -1,0 +1,24 @@
+{
+  "slug": "guardrail-output",
+  "sourceHash": "5472aaf7f41e892e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Output guardrail icon for response moderation",
+  "description": "The output guardrail icon stands for checking a model's response before it reaches the user, as shown in AI safety settings.",
+  "overview": "An output guardrail is the check a model's response passes through before the user sees it. For a team building an AI product, the icon marks where that post-check happens and where a response can be held back or filtered. It shows up in moderation logs, safety settings and review queues.",
+  "useCases": [
+    "The response moderation step in an AI safety settings panel",
+    "A review queue listing outputs held back by the filter",
+    "The post-check status shown on a chat response before delivery"
+  ],
+  "faqs": [
+    {
+      "q": "What does an output guardrail check?",
+      "a": "It marks the point where a model's response is checked after generation and before the user sees it, so a filter can hold back or moderate what goes out."
+    },
+    {
+      "q": "When should the output guardrail icon appear in a product?",
+      "a": "Use it wherever a response is filtered or held for review: moderation logs, safety settings and review queues that list outputs stopped before delivery."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "sort-code",
+  "sourceHash": "b5f2c78306ca2ecf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sort code icon for bank branch routing numbers",
+  "description": "Payment forms use the sort code icon to label the branch routing number that directs money to the correct bank branch.",
+  "overview": "A sort code is the number that identifies which bank branch an account belongs to, so payments reach the right place. In a product that handles money, it shows up wherever someone enters or checks account details, such as a payout setup screen or a saved payee record. Showing the icon next to the field makes the routing number easy to tell apart from the account number.",
+  "useCases": [
+    "The branch routing number field on a payout setup form",
+    "A saved payee record showing the bank code beside the account number",
+    "The account details review step before a transfer is confirmed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a sort code icon mean in a payment form?",
+      "a": "It labels the field for the branch routing number, the code that tells the bank which branch holds the account. It sits beside the account number so the two are not confused."
+    },
+    {
+      "q": "Is a sort code the same as a routing number?",
+      "a": "They serve the same purpose: naming the bank branch that holds an account. The term sort code is common in some countries and routing number in others, and the icon marks that field either way."
+    }
+  ]
+}

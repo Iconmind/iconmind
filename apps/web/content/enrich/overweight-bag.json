@@ -1,0 +1,24 @@
+{
+  "slug": "overweight-bag",
+  "sourceHash": "d3e3eca333400c14",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Overweight bag icon for weight limits",
+  "description": "The overweight bag icon marks luggage that has gone past the weight limit, and it appears beside a warning on a check-in screen.",
+  "overview": "An overweight bag is luggage that has gone past the weight limit an airline or carrier allows, so the traveller has to pay a fee, move items or repack before it can be checked. In a booking or check-in flow, the icon sits next to the warning that names the excess weight and the charge that follows. It also works in a packing checklist where the estimated weight is already close to the limit.",
+  "useCases": [
+    "The baggage warning shown after a traveller enters the weight of a checked suitcase",
+    "A packing checklist row where the estimated total has passed the airline limit",
+    "The alert beside a booking summary when excess baggage fees apply"
+  ],
+  "faqs": [
+    {
+      "q": "What does the overweight bag icon mean?",
+      "a": "It stands for a suitcase that is heavier than the allowed weight limit, so it signals excess baggage and the fee or repacking that follows."
+    },
+    {
+      "q": "Where should the overweight bag icon appear in a booking flow?",
+      "a": "Next to the warning that names the excess weight and charge, usually on the baggage step or in the booking summary before payment."
+    }
+  ]
+}

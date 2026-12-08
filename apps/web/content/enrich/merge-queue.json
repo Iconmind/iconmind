@@ -1,0 +1,24 @@
+{
+  "slug": "merge-queue",
+  "sourceHash": "e9483bb7ea439908",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Merge queue icon for queued merges",
+  "description": "The merge queue icon marks the ordered list of changes waiting to land, shown on pull request and branch protection screens.",
+  "overview": "A merge queue keeps changes landing one at a time, in order, so a busy branch does not break when several pull requests arrive together. Teams building developer tools show it wherever merges are scheduled or held back. People also search for it as a merge train, and the icon marks that serialised merges view.",
+  "useCases": [
+    "The queued merges list on a repository's branch protection settings",
+    "A pull request page showing its position in the merge queue",
+    "The merge train status panel in a CI dashboard after a failed build"
+  ],
+  "faqs": [
+    {
+      "q": "What does the merge queue icon mean?",
+      "a": "It stands for changes merged one at a time, in order. The pipe with three bars queued in it shows that merges wait their turn rather than landing together."
+    },
+    {
+      "q": "Where should a merge queue icon appear in a developer tool?",
+      "a": "Put it on pull request pages, branch protection settings and CI dashboards, next to any list of queued merges or a merge train status."
+    }
+  ]
+}

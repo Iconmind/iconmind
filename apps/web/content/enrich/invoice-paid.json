@@ -1,0 +1,24 @@
+{
+  "slug": "invoice-paid",
+  "sourceHash": "11af00bdef2e8a51",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Invoice paid icon for settled accounts",
+  "description": "An invoice paid icon marks a bill that has been settled, shown on invoice lists and payment status badges.",
+  "overview": "When a bill has been settled, the interface needs a mark that says so at a glance. The invoice paid icon gives accounting and billing screens a single symbol for that state, so a list of invoices can show which ones are closed and which still need attention. It also appears in payment status badges and in the confirmation step after a payment is received.",
+  "useCases": [
+    "The status column of an accounts receivable invoice list",
+    "A payment received confirmation shown after a bank transfer clears",
+    "The paid badge on a client invoice opened from the billing history"
+  ],
+  "faqs": [
+    {
+      "q": "What does the invoice paid icon mean?",
+      "a": "It marks a bill that has been sent out and settled. The envelope stands for the invoice itself, and the check on its note shows that payment has been received."
+    },
+    {
+      "q": "When should I show this icon instead of a pending one?",
+      "a": "Show it once the payment has cleared and the invoice is closed. Until then, the invoice is still open, so a pending or unpaid state fits the record better."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "stock-low",
+  "sourceHash": "2b0b7e8f97bb63be",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Low stock icon for inventory warning states",
+  "description": "The low stock icon marks an item that is running out, so it appears beside inventory counts and restock warnings.",
+  "overview": "Low stock tells a store team that an item is nearly gone and needs attention before it sells out. It shows up beside product counts in inventory tables, on restock alerts, and in the warnings that appear when only a few units remain.",
+  "useCases": [
+    "The quantity column of an inventory dashboard when a product drops below its reorder point",
+    "A restock warning banner on the product detail page in an admin panel",
+    "The stock status badge on a storefront listing showing only a few left"
+  ],
+  "faqs": [
+    {
+      "q": "What does the low stock icon mean?",
+      "a": "It represents a product with only a few units left, so teams can spot items that need restocking before they run out."
+    },
+    {
+      "q": "Where should a low stock icon appear in a store interface?",
+      "a": "Next to inventory counts, in restock alerts, and on product listings that are running low, so the warning sits where staff and shoppers check quantity."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "sequential-job",
+  "sourceHash": "50d3b68b7c21d8b1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sequential jobs icon for pipeline run order",
+  "description": "The sequential jobs icon marks tasks that run one after another, each waiting on the one before, as seen in pipeline run views.",
+  "overview": "Sequential jobs describe work that runs one after another, where each job waits for the one before it to finish. For someone building a product, the concept shows up wherever run order matters: pipeline run views, job queues and dependency settings. It also covers what people search for as serial jobs, the same idea of tasks chained in a fixed order.",
+  "useCases": [
+    "The run timeline of a CI pipeline, showing each job waiting on the one before",
+    "A job queue panel where serial jobs are listed in the order they will run",
+    "The dependency settings of a job, marking that it needs the previous job to finish"
+  ],
+  "faqs": [
+    {
+      "q": "What does the sequential jobs icon mean?",
+      "a": "It stands for jobs that run one after another, where each job waits for the one before it to finish before it starts."
+    },
+    {
+      "q": "When should I use the sequential jobs icon instead of a general pipeline icon?",
+      "a": "Use it where the order of jobs matters, such as a run timeline or a job's dependency setting, rather than for the pipeline as a whole."
+    }
+  ]
+}

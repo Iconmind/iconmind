@@ -1,0 +1,24 @@
+{
+  "slug": "chip",
+  "sourceHash": "e96cfcd07d25ab46",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chip icon for filter pills and tokens",
+  "description": "A chip icon stands for a small labelled pill that shows a selected value or active filter. It appears in filter bars and tag rows.",
+  "overview": "A chip is a compact labelled pill that holds one value: an applied filter, a chosen tag or a token in an input field. In a product it gives people a visible, removable record of what they have picked, so a filter bar or a tag row can show several selections at once. Teams also search for it as a filter-chip when they need a small control that can be cleared.",
+  "useCases": [
+    "The active filter row above a search results list, where each applied filter shows as a removable pill",
+    "A tag input field that turns each entered keyword into a chip with a clear button",
+    "The selected values summary on a saved report, listing the chips that define the current view"
+  ],
+  "faqs": [
+    {
+      "q": "What does a chip icon represent in an interface?",
+      "a": "It represents a small labelled pill that holds one value, such as an applied filter, a tag or a token. The pill usually carries a label and a way to remove it."
+    },
+    {
+      "q": "When should I use a chip icon instead of a plain label?",
+      "a": "Use it where the pill is something the user picked and can clear, like an active filter or a token in an input. A plain label suits static text that cannot be removed."
+    }
+  ]
+}

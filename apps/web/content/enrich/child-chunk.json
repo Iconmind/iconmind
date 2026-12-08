@@ -1,0 +1,24 @@
+{
+  "slug": "child-chunk",
+  "sourceHash": "4fc6a0f706af48b7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Child chunk icon for retrieved pieces",
+  "description": "Child chunk icon: the small piece that gets retrieved and matched. It shows up in retrieval results and chunk hierarchy views.",
+  "overview": "In a chunking pipeline, a parent is split into smaller child chunks, and the child is the piece that actually gets retrieved and matched at query time. Placing this icon next to a chunk makes that role clear, so a reader can tell a retrieved piece apart from the larger block it came from. It shows up in retrieval results, chunk inspectors and hierarchy views, often where a small chunk is listed under its parent.",
+  "useCases": [
+    "The retrieved results list in a search debugging view, marking each matched child chunk",
+    "A chunk inspector panel that shows a parent split into its child chunks",
+    "The hierarchy view where a small chunk sits under the larger block it came from"
+  ],
+  "faqs": [
+    {
+      "q": "What does a child chunk mean in a chunking pipeline?",
+      "a": "It is the small piece that actually gets retrieved and matched. The larger block it belongs to is split into child chunks, and the child is the part returned when a query matches."
+    },
+    {
+      "q": "When should I use the child chunk icon instead of a general chunk icon?",
+      "a": "Use it when the point is the retrieved piece itself, such as in retrieval results or a hierarchy view where a small chunk sits under its parent. A general chunk icon fits a plain list of chunks."
+    }
+  ]
+}

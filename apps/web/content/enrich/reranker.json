@@ -1,0 +1,24 @@
+{
+  "slug": "reranker",
+  "sourceHash": "d15c2a45d8fe8aca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reranker icon for search result ordering",
+  "description": "A reranker icon stands for a model that reorders retrieved results by true relevance, shown in search pipelines and ranking settings.",
+  "overview": "A reranker takes the results a first retrieval pass returned and puts them back in the order of true relevance, so the best match sits at the top. For a team building a RAG or search product, the icon marks that second ranking stage in pipeline diagrams, settings and run logs. People also search for it as a cross-encoder, the model type often used for this step.",
+  "useCases": [
+    "The ranking stage of a RAG pipeline diagram, between retrieval and generation",
+    "A search settings panel where the reranker model is switched on or off",
+    "The results list of a search debug view, showing scores after reordering"
+  ],
+  "faqs": [
+    {
+      "q": "What does a reranker do to search results?",
+      "a": "It takes the results a retrieval step returned and puts them back in the order of true relevance, so the most relevant items come first."
+    },
+    {
+      "q": "Where does the reranker sit in a RAG pipeline?",
+      "a": "It comes after retrieval and before generation: retrieved results pass through it to be reordered, then the top ones go on to the model."
+    }
+  ]
+}

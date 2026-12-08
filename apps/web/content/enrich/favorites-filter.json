@@ -1,0 +1,24 @@
+{
+  "slug": "favorites-filter",
+  "sourceHash": "df59827afa5d51d1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Favourites filter icon for starred items",
+  "description": "Narrowing a list to starred items is what the favourites filter icon marks, usually as a toggle in a toolbar or list header.",
+  "overview": "A favourites filter lets someone cut a long list down to the items they have marked with a heart, so the things they return to most stay within reach. It appears as a toggle in the toolbar or header of a list, table or gallery, and the view it produces is often labelled favourites only.",
+  "useCases": [
+    "Toolbar toggle above a saved items list that switches the view to hearted entries",
+    "Filter row in a media gallery that hides everything not marked with a heart",
+    "Empty state prompt shown when the favourites filter returns no results"
+  ],
+  "faqs": [
+    {
+      "q": "What does the favourites filter icon mean?",
+      "a": "It marks a control that filters a list so only the items a person has marked as favourites, usually with a heart, remain visible."
+    },
+    {
+      "q": "When should a favourites filter be a toggle rather than a menu item?",
+      "a": "When it is used often on the same screen, a toggle in the list header keeps the favourites only view one click away and shows whether it is on."
+    }
+  ]
+}

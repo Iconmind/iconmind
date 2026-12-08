@@ -1,0 +1,24 @@
+{
+  "slug": "overlay-network",
+  "sourceHash": "53405c86b5675aff",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Overlay network icon for VXLAN tunnels",
+  "description": "The overlay network icon stands for a virtual network built over another one, shown in topology views and encapsulation settings.",
+  "overview": "An overlay network is a virtual network built on top of an existing one, which carries its traffic without knowing the overlay exists. For anyone building network tooling, the concept matters when tunnels, encapsulation or VXLAN segments are configured and shown. It appears in topology diagrams, tunnel settings and virtual network lists, where the overlay is drawn as a separate layer above the physical links.",
+  "useCases": [
+    "The tunnel configuration panel of a virtual network settings screen",
+    "A topology diagram that draws the virtual layer above the physical links",
+    "The VXLAN segment list in a cloud network console"
+  ],
+  "faqs": [
+    {
+      "q": "What does an overlay network icon represent?",
+      "a": "It represents a network drawn on top of another one, where the underlying network carries the traffic but knows nothing about the overlay. Tunnels, virtual networks and encapsulation are the usual contexts."
+    },
+    {
+      "q": "When should I use the overlay network icon instead of a general network icon?",
+      "a": "Use it when the point is the virtual layer above the physical network, such as a tunnel or a VXLAN segment. A general network icon suits the underlying links and connections."
+    }
+  ]
+}

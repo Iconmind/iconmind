@@ -1,0 +1,24 @@
+{
+  "slug": "vat-number",
+  "sourceHash": "1d31a8302261a289",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "VAT number icon for tax IDs on invoices",
+  "description": "A VAT number icon labels the tax ID field on invoices and billing forms, so businesses can enter the registration the document needs.",
+  "overview": "A VAT number is the tax registration a business puts on its invoices, and the field that collects it needs a label people recognise at a glance. The icon appears wherever a customer or account holder supplies that ID: billing details, invoice settings and checkout forms for business buyers. Searches for tax id or vat registration usually land here, since the tag and hash make the tax reference readable at 24px.",
+  "useCases": [
+    "The billing address form at checkout, beside the field for a company tax ID",
+    "Invoice settings in an account dashboard, where the registration is stored for future documents",
+    "The business details step of a supplier onboarding form"
+  ],
+  "faqs": [
+    {
+      "q": "What does a VAT number icon represent?",
+      "a": "It stands for the tax registration number a business supplies so its invoices carry the correct tax ID. The price tag with a hash shows it is a reference tied to a transaction."
+    },
+    {
+      "q": "Where should a VAT number icon go on a form?",
+      "a": "Place it beside the field where the tax ID is entered, such as billing details or invoice settings, so the label reads as a tax reference rather than an order or account number."
+    }
+  ]
+}

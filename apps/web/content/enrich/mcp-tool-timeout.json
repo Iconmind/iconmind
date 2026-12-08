@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-tool-timeout",
+  "sourceHash": "9e19ef4f36186ab9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tool timeout icon for a call deadline",
+  "description": "The tool timeout icon stands for a call that is abandoned once its time runs out. Place it beside a slow tool waiting on a deadline.",
+  "overview": "A tool timeout is what happens when a tool call is given up on after so long, and this icon gives that state a mark you can place in a server view. It suits any screen where a slow tool is waiting on a deadline and the interface has to show that the call stopped rather than finished.",
+  "useCases": [
+    "The status column of a server dashboard where a slow tool call has passed its deadline",
+    "A log row showing a tool call timeout next to the time it was abandoned",
+    "An alert on a tool call detail panel when the deadline passes with no response"
+  ],
+  "faqs": [
+    {
+      "q": "What does a tool timeout mean?",
+      "a": "It means a tool call was given up on after so long. The plug with a clock on it shows that the call reached its deadline and stopped instead of returning a result."
+    },
+    {
+      "q": "When should a slow tool be marked with this icon?",
+      "a": "Mark the call once it passes its deadline and is abandoned. The icon then reads as a tool timeout in logs, status columns and detail panels, so a slow tool is easy to tell apart from one still running."
+    }
+  ]
+}

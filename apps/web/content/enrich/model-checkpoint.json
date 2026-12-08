@@ -1,0 +1,24 @@
+{
+  "slug": "model-checkpoint",
+  "sourceHash": "e262783957239b96",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model checkpoint icon for saved weights",
+  "description": "A model checkpoint icon marks a saved snapshot of training weights, used where runs are listed and restored.",
+  "overview": "A checkpoint is a saved copy of a model's weights taken during training, so a run can be resumed or compared later. In a product it appears wherever runs are listed, restored or kept for later use, giving people a quick way to tell a saved state from a live one. Developers often search for it as a training checkpoint when they need a marker for stored weights.",
+  "useCases": [
+    "The saved runs list in a training dashboard, marking each stored checkpoint",
+    "A restore control that loads saved weights back into a run",
+    "The run history timeline, separating checkpoints from live training steps"
+  ],
+  "faqs": [
+    {
+      "q": "What does a model checkpoint icon represent?",
+      "a": "It stands for a checkpoint saved during training: a stored copy of the model's weights at a given point, kept so the run can be resumed or compared later."
+    },
+    {
+      "q": "Where should a training checkpoint icon appear in a UI?",
+      "a": "Anywhere saved weights are shown or acted on: run lists, restore controls and run history, so people can tell a stored checkpoint from a live training state."
+    }
+  ]
+}

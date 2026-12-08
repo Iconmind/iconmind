@@ -1,0 +1,24 @@
+{
+  "slug": "editor",
+  "sourceHash": "6cc7e5b41afd5860",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Editor icon for the code editing window",
+  "description": "The Editor icon represents the window or IDE where code is written and edited, shown in menus and workspace switchers.",
+  "overview": "An editor is the window or IDE where code is written and edited, so a single mark for it helps people spot the place they type and change files. It turns up in app menus, workspace switchers and tab bars, and searches for ide, vscode or text editor usually lead here.",
+  "useCases": [
+    "The workspace switcher in a desktop IDE, marking the open code window",
+    "A tab bar entry for a file open in the text editor",
+    "The app menu item that opens the code editing window"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Editor icon represent?",
+      "a": "It represents an editor: the window or IDE where code is written and edited. People also search for it as ide, vscode, workspace, buffer or text editor."
+    },
+    {
+      "q": "Where does an Editor icon belong in an interface?",
+      "a": "It fits wherever the code editing window is named or selected, such as an app menu, a workspace switcher or a tab bar entry for an open file."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "trace-request",
+  "sourceHash": "2bb3de9730ea10f8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Request trace icon for distributed trace views",
+  "description": "A request trace icon stands for following a single call along its whole path, and it marks the trace view where that journey is read.",
+  "overview": "A request trace follows one call along its whole path, so a team can see where time goes and where a failure starts. In a product it marks the trace view, the link from a log line to its trace, and the panel that lists each step of a single request. People also search for it as a distributed trace, since the path often crosses more than one service.",
+  "useCases": [
+    "The trace detail view that lists each step of one request in order",
+    "A link from a log line that opens the trace for that call",
+    "The span timeline panel in an llm observability dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a request trace icon mean?",
+      "a": "It stands for one call followed all the way along its path, so the icon marks the place where that single journey is shown rather than a summary of many calls."
+    },
+    {
+      "q": "Where does the request trace icon belong in an interface?",
+      "a": "It fits the trace detail view, the span timeline and any link that jumps from a log line or error to the trace of that one request."
+    }
+  ]
+}

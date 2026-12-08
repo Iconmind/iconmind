@@ -1,0 +1,24 @@
+{
+  "slug": "ensemble",
+  "sourceHash": "35c1c1b82e4736ee",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Ensemble icon for combined model outputs",
+  "description": "Where several models vote on one answer, the Ensemble icon labels the combined result in a model dashboard or settings screen.",
+  "overview": "An ensemble combines the answers of several models into one result, so a product can show a single output rather than separate ones. The Ensemble icon marks that combined result and the place where the group of models is configured or compared. It suits model dashboards, run summaries and settings screens where teams manage more than one model.",
+  "useCases": [
+    "The result panel of a model dashboard where several models vote on one answer",
+    "A run summary listing the models that took part in a combined output",
+    "The settings screen where a team chooses which models join an ensemble"
+  ],
+  "faqs": [
+    {
+      "q": "What does an ensemble mean for a model product?",
+      "a": "It means several models are run together and their answers are combined into one result. The Ensemble icon marks that combined output and the place where the group is set up."
+    },
+    {
+      "q": "Where does the Ensemble icon belong in an interface?",
+      "a": "Next to a combined result, in a run summary that lists the models involved, or on the settings screen where the models in the group are chosen."
+    }
+  ]
+}

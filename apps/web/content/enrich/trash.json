@@ -1,0 +1,24 @@
+{
+  "slug": "trash",
+  "sourceHash": "1096dc4249606df4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Trash icon for delete and discard actions",
+  "description": "The trash icon marks a delete or discard action, moving an item to the bin for later removal. It appears on rows and cards in a list.",
+  "overview": "For a product team, the trash icon is the standard way to offer removal without spelling it out in words. It marks the action that deletes an item or moves it to the bin for later removal, and it shows up on list rows, cards, toolbars and detail views wherever a user can discard something. People also search for it as a bin or discard symbol, so it reads the same across those screens.",
+  "useCases": [
+    "The delete action on each row of a saved items list",
+    "A toolbar button that moves selected records to the bin",
+    "The discard option in the footer of an edit form"
+  ],
+  "faqs": [
+    {
+      "q": "What does the trash icon mean in an interface?",
+      "a": "It stands for throwing something away: deleting an item or moving it to the bin for later removal. The same symbol covers delete, bin, discard and remove actions."
+    },
+    {
+      "q": "When should I use a trash icon instead of a text button?",
+      "a": "Use it where space is tight, such as list rows, cards and toolbars, and keep a text label or tooltip nearby so the delete action stays clear."
+    }
+  ]
+}

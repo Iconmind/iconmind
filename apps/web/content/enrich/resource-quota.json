@@ -1,0 +1,24 @@
+{
+  "slug": "resource-quota",
+  "sourceHash": "e936f0451e32704b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Resource quota icon for CPU and memory limits",
+  "description": "Set the ceiling on CPU and memory a team may claim: the resource quota icon labels limit settings and usage views.",
+  "overview": "A resource quota caps how much CPU and memory a team may claim, so a product needs a clear marker wherever those limits are set, checked or exceeded. It shows up in namespace settings, capacity dashboards and the alerts that fire when usage nears the ceiling. Developers also search for it as a quota object when they wire limits into a manifest.",
+  "useCases": [
+    "The limits field of a namespace settings form where CPU and memory ceilings are entered",
+    "A capacity dashboard row that compares claimed resources against the quota",
+    "The warning state shown when a team's usage approaches its memory quota"
+  ],
+  "faqs": [
+    {
+      "q": "What does a resource quota icon represent?",
+      "a": "It represents the ceiling on CPU and memory that a team may claim, so it marks the place where those limits are defined or compared with current usage."
+    },
+    {
+      "q": "Where should a quota object icon appear in a cluster UI?",
+      "a": "Next to namespace limit settings, on capacity and usage views, and in alerts that report when claimed resources reach the ceiling."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "tax-included",
+  "sourceHash": "9a93601353a0f998",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tax included icon for tax inclusive pricing",
+  "description": "The Tax included icon marks a price that already contains tax, so a receipt or checkout total needs no separate tax line added on top.",
+  "overview": "For anyone building a checkout or a pricing page, tax included means the amount a customer sees already contains the tax, so no extra charge appears at the end. The icon marks that state on a receipt, a product price or an order summary, and it helps a shopper read a total without wondering whether tax will be added later.",
+  "useCases": [
+    "The order total row of a checkout summary, next to the amount",
+    "A product price label on a storefront page where tax is part of the listed price",
+    "The total line of a digital receipt shown after payment"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Tax included icon mean?",
+      "a": "It marks a price or total that already contains tax, so the amount shown is the full amount and no separate tax is added at checkout or on the receipt."
+    },
+    {
+      "q": "When should I use the Tax included icon instead of a separate tax line?",
+      "a": "Use it where the tax is already part of the amount, such as a tax inclusive price or a receipt total, rather than where tax is calculated and shown as its own line."
+    }
+  ]
+}

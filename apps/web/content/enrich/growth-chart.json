@@ -1,0 +1,24 @@
+{
+  "slug": "growth-chart",
+  "sourceHash": "7aaf944aebd55e3b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Growth chart icon for height records",
+  "description": "Height tracked year by year is what the growth chart icon stands for. It marks the chart view of a child's growth record.",
+  "overview": "A growth chart gives a clinician or parent a view of height measured year by year, so a single measurement can be read against the ones before it. In a product it appears wherever a child health record keeps those measurements, as the entry point to the chart and as the label on a plotted line. Searchers often arrive with the word centiles, which is the reading a chart of this kind supports.",
+  "useCases": [
+    "The chart tab of a child health record that plots height year by year",
+    "A growth entry form where a clinician records a new height measurement",
+    "The summary card on a patient timeline that links to the full growth history"
+  ],
+  "faqs": [
+    {
+      "q": "What does the growth chart icon mean?",
+      "a": "It stands for height going up year by year. The icon labels a chart that plots a series of height measurements so the change between them can be read."
+    },
+    {
+      "q": "Where should a growth chart icon go in a health record?",
+      "a": "Put it on the control that opens the chart, on the tab that holds plotted measurements, and beside a single growth entry that links to the full history."
+    }
+  ]
+}

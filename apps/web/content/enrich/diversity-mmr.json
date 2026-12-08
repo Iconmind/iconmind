@@ -1,0 +1,24 @@
+{
+  "slug": "diversity-mmr",
+  "sourceHash": "488a4e4a9e1d97f2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Diversity icon for spread-out search results",
+  "description": "Diversity icon: results chosen for being unlike the rest, spread by MMR. It shows up in ranking controls and result lists.",
+  "overview": "Diversity in retrieval means the results returned are picked for being unlike the rest rather than being near copies of the top hit. MMR, maximal marginal relevance, is the usual way to spread a result set this way. In a product, the concept shows up wherever a search or RAG pipeline exposes ranking controls, and in the result list itself when a varied set is returned.",
+  "useCases": [
+    "The ranking settings panel where MMR is switched on for a search pipeline",
+    "A result list header noting that results were spread for variety",
+    "The retrieval step of a RAG builder that lets you choose how varied the results are"
+  ],
+  "faqs": [
+    {
+      "q": "What does diversity mean in search results?",
+      "a": "It means the results are picked for being unlike the rest, so the list is not filled with near copies of the top hit. MMR, maximal marginal relevance, is the method that spreads results this way."
+    },
+    {
+      "q": "When should I use the Diversity icon instead of a plain ranking icon?",
+      "a": "Use it where the interface is about how varied the results are, such as an MMR toggle or a spread result list. A plain ranking icon suits ordering by score alone."
+    }
+  ]
+}

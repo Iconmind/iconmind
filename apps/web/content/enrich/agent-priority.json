@@ -1,0 +1,24 @@
+{
+  "slug": "agent-priority",
+  "sourceHash": "29a3783ae0cd24cd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent priority icon for urgent queue order",
+  "description": "The agent priority icon marks an agent that runs ahead of the queue, shown wherever task order is set or reviewed.",
+  "overview": "When several agents share a queue, one sometimes has to run before the rest. The agent priority marker records that decision, so anyone reading the task list can see which agent goes first and why the order differs. It appears in agent configuration and in queue views where precedence is set or checked.",
+  "useCases": [
+    "The ordering control in an agent configuration panel where one agent is raised above the rest",
+    "A queue view that flags the urgent agent scheduled to run before the others",
+    "The precedence column of an agent list in an operations dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent priority icon mean?",
+      "a": "It marks an agent that goes first, raised ahead of the queue. The tag is about precedence: this agent runs before the others rather than waiting its turn."
+    },
+    {
+      "q": "Where does an agent priority marker belong in an interface?",
+      "a": "Anywhere task order is set or read: agent configuration, queue views and lists that show which agent runs first. It tells the reader that the order was chosen, not accidental."
+    }
+  ]
+}

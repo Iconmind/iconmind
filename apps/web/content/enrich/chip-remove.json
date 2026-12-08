@@ -1,0 +1,24 @@
+{
+  "slug": "chip-remove",
+  "sourceHash": "b090ddda1babe854",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chip remove icon for clearing a filter",
+  "description": "A chip remove icon shows the action that dismisses a chip and removes it from the current set, used beside filters and tags.",
+  "overview": "Chip remove covers the small control that dismisses a chip and takes it back out of the set. Builders use it wherever a user has added something to a group and may want it gone again, most often on filter bars and tag fields. It reads as remove filter or clear tag at a glance, so the action stays obvious without a label.",
+  "useCases": [
+    "The x button on each applied filter chip in a search results toolbar",
+    "Tag fields in a record editor, where a chip is dismissed to drop that tag",
+    "The active filters row above a data table, clearing one condition at a time"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chip remove icon mean?",
+      "a": "It stands for dismissing a chip and taking it back out of the set, so the item it represents no longer applies to what the user is viewing."
+    },
+    {
+      "q": "Where should a chip remove icon sit?",
+      "a": "Inside or at the trailing edge of the chip itself, so the control reads as belonging to that one item and removes only it from the set."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "claim-pending",
+  "sourceHash": "144d9b8c8588be35",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Claim pending icon for a claim under review",
+  "description": "A claim pending icon marks a claim that is still being looked at, shown beside a status label on a claims list or detail view.",
+  "overview": "A claim pending marker tells someone that a submitted claim has not been decided yet, so it is still being looked at. In a product it appears on claims lists, on the claim detail view and in status updates, wherever a person needs to see that a decision is still open. People also search for it as claim under review.",
+  "useCases": [
+    "The status column of a claims list, next to a claim that has no decision yet",
+    "The header of a claim detail view while the claim is still being looked at",
+    "A filter option for claims awaiting decision in a claims dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the claim pending icon mean?",
+      "a": "It marks a claim that is still being looked at, so no decision has been made on it yet. It is used wherever a claim's status is shown, such as a claims list or a claim detail view."
+    },
+    {
+      "q": "When should I show a claim as pending rather than approved?",
+      "a": "Show it as pending while the claim is still being looked at and no decision has been reached. Once a decision is made, the status changes and the pending marker no longer applies."
+    }
+  ]
+}

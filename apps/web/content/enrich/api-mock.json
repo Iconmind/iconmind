@@ -1,0 +1,24 @@
+{
+  "slug": "api-mock",
+  "sourceHash": "1c8b330bf081113a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "API mock icon for test doubles and stubs",
+  "description": "A stand-in that answers while the real API is unbuilt: the API mock icon labels stub servers and fake responses in test setups.",
+  "overview": "An API mock lets a team keep building when the real endpoint is not ready yet, returning canned responses so the front end and tests can move ahead. In a product it shows up wherever a stub server or test double is configured, and in docs it flags which responses are simulated rather than live.",
+  "useCases": [
+    "The stub server entry in a project's test configuration screen",
+    "A fake response badge on an endpoint in the API reference",
+    "The test double toggle in a local development environment panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does an API mock icon represent?",
+      "a": "It represents a stand-in that answers requests while the real API is unbuilt, covering what people search for as a mock api, stub server or fake response."
+    },
+    {
+      "q": "When should a mock be shown in an interface?",
+      "a": "Show it wherever a response is simulated rather than live: on a stub server entry, a fake response in the API reference, or a test double in a local environment."
+    }
+  ]
+}

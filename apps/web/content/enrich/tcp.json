@@ -1,0 +1,24 @@
+{
+  "slug": "tcp",
+  "sourceHash": "99968b2bdec3c457",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "TCP icon for reliable ordered packet delivery",
+  "description": "Use the TCP icon where a connection must be reliable: each packet is acknowledged and kept in order, or sent again.",
+  "overview": "TCP carries data so that every packet is acknowledged and arrives in order, with anything lost sent again. For a product team it marks the reliable transport behind a connection, so a status panel or settings screen can say which protocol is in use and what guarantees come with it. People also search for it as reliable transport when they need to label ordered delivery.",
+  "useCases": [
+    "The protocol selector on a connection settings screen, with TCP chosen over other options",
+    "A connection status panel showing that packets are acknowledged and ordered",
+    "The transport row in a network diagnostics view where retransmits are counted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the TCP icon mean?",
+      "a": "It stands for TCP, a transport where every packet is acknowledged, kept in order, or sent again, so the connection delivers data reliably."
+    },
+    {
+      "q": "Where should the TCP icon appear in an interface?",
+      "a": "Anywhere a connection's protocol or its guarantees are shown: a protocol selector, a connection status panel, or a diagnostics view that reports retransmits."
+    }
+  ]
+}

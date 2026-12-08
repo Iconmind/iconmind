@@ -1,0 +1,24 @@
+{
+  "slug": "agent-shield",
+  "sourceHash": "bf0c523fcb35f266",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent shield icon for agent guardrails",
+  "description": "Guardrails and agent safety are what the Agent shield icon stands for, and it appears beside protection settings in an agent console.",
+  "overview": "Agent shield covers the guardrails around an agent and the people it serves, so it suits the parts of a product where limits and safety settings are set. Teams building agents use it to mark where protection is configured or shown as active. It also fits status views that report whether an agent is running with its guardrails in place.",
+  "useCases": [
+    "The guardrails section of an agent configuration screen",
+    "A status badge showing that a protected agent is running with its safety settings on",
+    "The safety review step in an agent deployment checklist"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Agent shield icon mean?",
+      "a": "It represents the guardrails that protect an agent and the people it serves. The shield stands for protection, and the agent beside it ties that protection to the agent itself."
+    },
+    {
+      "q": "Where should an agent guardrails icon appear in a product?",
+      "a": "Put it where guardrails are set or reported: the safety section of an agent configuration screen, a badge showing a protected agent is active, or a step in a deployment checklist."
+    }
+  ]
+}

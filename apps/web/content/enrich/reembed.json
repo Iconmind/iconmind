@@ -1,0 +1,24 @@
+{
+  "slug": "reembed",
+  "sourceHash": "dfcefd4327728183",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Re-embed icon for rebuilding a vector index",
+  "description": "Re-embed icon: recomputing every vector in the corpus with a new model. It belongs on index refresh and migration controls.",
+  "overview": "Re-embedding is the work of running a new model over the same corpus so every vector is computed again, which teams do when they swap models or change how text is chunked. In a product it shows up as a job you start, watch and confirm, often next to a reindex vectors action on a collection settings page.",
+  "useCases": [
+    "The reindex vectors action on a collection settings page",
+    "A migration job card showing re-embed progress across a corpus",
+    "The confirmation step before a new model replaces the current one"
+  ],
+  "faqs": [
+    {
+      "q": "What does re-embedding mean for a vector index?",
+      "a": "It means a new model runs over the same corpus and every vector is computed again, so the stored vectors match the model now in use."
+    },
+    {
+      "q": "When should a re-embed control appear in an interface?",
+      "a": "When a team changes the embedding model or how the corpus is split, the interface should offer a re-embed action and show the job running until every vector is computed again."
+    }
+  ]
+}

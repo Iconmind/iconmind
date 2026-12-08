@@ -1,0 +1,24 @@
+{
+  "slug": "arbiter",
+  "sourceHash": "b4776c73b4f4ac98",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Arbiter icon for the deciding judge",
+  "description": "The arbiter icon stands for the judge that settles a dispute when agents disagree, shown wherever a decision has to be made.",
+  "overview": "When several agents produce conflicting results, something has to pick one. An arbiter is that deciding party: it weighs the disagreement and settles on a single outcome. In a multi-agent product, the arbiter icon marks the step, panel or role where that resolution happens, so users can see who or what made the call.",
+  "useCases": [
+    "The resolution step in a multi-agent run where one result is chosen",
+    "A judge role label in an agent configuration panel",
+    "The tie break control shown when two agents return conflicting answers"
+  ],
+  "faqs": [
+    {
+      "q": "What does an arbiter mean in a multi-agent system?",
+      "a": "It is the judge that decides the outcome when agents disagree. Rather than letting conflicting results stand, the arbiter settles on one answer."
+    },
+    {
+      "q": "When should the arbiter icon appear in an interface?",
+      "a": "Wherever a disagreement is being resolved: the step that picks a winning result, a judge role in agent settings, or a tie break control."
+    }
+  ]
+}

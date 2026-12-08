@@ -1,0 +1,24 @@
+{
+  "slug": "paused-goal",
+  "sourceHash": "5ca16903c12690c1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Paused goal icon for a target put on hold",
+  "description": "A paused goal icon marks a target that has been set aside for now, shown in goal trackers and status lists.",
+  "overview": "A paused goal is a target someone has stopped working toward for the moment but has not abandoned. In a product, it tells people the goal still exists and is waiting, which keeps it apart from goals that are done or dropped. It shows up in goal trackers, metric dashboards and status columns where a target can be put on hold.",
+  "useCases": [
+    "The status column of a goal tracker where a target is marked as on hold",
+    "A metric dashboard row showing a deferred objective next to active ones",
+    "The goal detail panel where someone pauses a target until later"
+  ],
+  "faqs": [
+    {
+      "q": "What does a paused goal mean?",
+      "a": "It means a goal has been put on hold for now. The target is still recorded, but work toward it has stopped until someone resumes it later."
+    },
+    {
+      "q": "How is a paused goal different from a dropped goal?",
+      "a": "A paused goal is set aside for now and can be picked up again. A dropped goal has been given up, so the paused state keeps the target visible as one that is waiting."
+    }
+  ]
+}

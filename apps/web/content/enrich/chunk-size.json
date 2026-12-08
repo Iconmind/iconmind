@@ -1,0 +1,24 @@
+{
+  "slug": "chunk-size",
+  "sourceHash": "986e6769af1e3b24",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chunk size icon for tokens per chunk settings",
+  "description": "Chunk size icon: the measure of how big each piece of a split document is, shown in tokens or characters.",
+  "overview": "Chunk size sets how much text each piece of a split document carries, counted in tokens or characters. For a team building retrieval or search, it is the number that decides where a document gets cut and how much context each piece keeps. It shows up in chunking settings, ingestion pipelines and index configuration screens, often next to a field for tokens per chunk.",
+  "useCases": [
+    "The chunking settings panel of a document ingestion pipeline",
+    "A tokens per chunk field in an index configuration form",
+    "The length column of a table listing the pieces of a split document"
+  ],
+  "faqs": [
+    {
+      "q": "What does chunk size measure?",
+      "a": "It measures how big each piece of a split document is, counted in tokens or characters. The icon marks that length wherever a chunking step is configured."
+    },
+    {
+      "q": "Where does a chunk size control appear in a product?",
+      "a": "It appears in chunking settings, ingestion pipelines and index configuration screens, usually as a field for tokens per chunk or a window size next to the split document preview."
+    }
+  ]
+}

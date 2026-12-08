@@ -1,0 +1,24 @@
+{
+  "slug": "histogram-bucket",
+  "sourceHash": "ce6396250187752b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Histogram bucket icon for metric bins",
+  "description": "The histogram bucket icon stands for one bin in a distribution chart, used to label metric ranges on analytics screens.",
+  "overview": "When a metric is grouped into ranges, each range is a bucket, and this icon marks one of them. It gives a chart legend, a threshold setting or a query builder a consistent symbol for a single bin, so readers know the value shown covers a range rather than one point.",
+  "useCases": [
+    "The bucket boundary labels on the x-axis of a latency distribution chart",
+    "A threshold setting that defines the range of each bin in a metrics query",
+    "The legend entry naming a single bin in a response time histogram"
+  ],
+  "faqs": [
+    {
+      "q": "What does a histogram bucket represent?",
+      "a": "It represents one range, or bin, of values in a histogram. Every value that falls inside the range is counted in that bucket, and the bars show how many values landed in each one."
+    },
+    {
+      "q": "When should I use the histogram bucket icon instead of a chart icon?",
+      "a": "Use it when the thing being labelled is a single bin or range, such as a bucket boundary or an le bucket in a query. A chart icon suits the whole distribution view."
+    }
+  ]
+}

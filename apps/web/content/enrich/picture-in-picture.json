@@ -1,0 +1,24 @@
+{
+  "slug": "picture-in-picture",
+  "sourceHash": "43bbb56c09f5ce4b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Picture in picture icon for video overlays",
+  "description": "A player toolbar uses the Picture in picture icon to move video into a small window that stays visible while you work in other apps.",
+  "overview": "Picture in picture lets someone keep watching a video while they move to another app, with the video shrinking into a small window that stays on top. In a product, the concept shows up as a toggle in a video player or call toolbar and as a state indicator once the window is floating. People often search for it as pip, so the icon needs to read clearly at toolbar size next to play and fullscreen controls.",
+  "useCases": [
+    "The toolbar of a video player, beside the fullscreen and volume controls",
+    "A video call window, as the control that pops the call out while notes are open",
+    "The corner of a floating video window, showing that PiP mode is active"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Picture in picture icon mean?",
+      "a": "It stands for the small video window that follows you around the screen, keeping playback visible while you use other apps. It usually sits in a player or call toolbar as the control that starts that mode."
+    },
+    {
+      "q": "When should a player show the Picture in picture icon?",
+      "a": "Show it wherever video plays and the app can hand off to a floating window, such as a player toolbar or a call screen. Hide it when the current view cannot be popped out."
+    }
+  ]
+}

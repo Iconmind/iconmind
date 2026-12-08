@@ -1,0 +1,24 @@
+{
+  "slug": "statefulset",
+  "sourceHash": "8a52e64ce78f1301",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "StatefulSet icon for ordered pods and storage",
+  "description": "The StatefulSet icon marks workloads whose pods keep a stable identity and their own storage through restarts.",
+  "overview": "A StatefulSet groups pods that must come up in a fixed order and keep their own storage, so each replica stays tied to the same identity across restarts. Teams building on orchestration platforms reach for it when a workload cannot be treated as interchangeable. It appears in cluster views, workload lists and scaling panels where that ordering and identity matter.",
+  "useCases": [
+    "The workload kind selector in a cluster resource form, set to StatefulSet",
+    "A replica list showing each pod's stable identity and attached storage",
+    "The scaling panel for a database workload that must start in order"
+  ],
+  "faqs": [
+    {
+      "q": "What does the StatefulSet icon mean?",
+      "a": "It represents a workload whose pods keep a fixed order and their own storage, so each replica holds a stable identity instead of being interchangeable."
+    },
+    {
+      "q": "When should a workload be marked with this icon?",
+      "a": "When its pods need stable identity and persistent storage across restarts, such as databases or other ordered services, rather than a set of identical pods."
+    }
+  ]
+}

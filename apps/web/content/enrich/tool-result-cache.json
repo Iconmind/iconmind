@@ -1,0 +1,24 @@
+{
+  "slug": "tool-result-cache",
+  "sourceHash": "245a2a73ca1e7c5c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tool result cache icon for cached calls",
+  "description": "Cached tool call output is what this tool result cache icon stands for. It marks a stored answer in agent traces and tool settings.",
+  "overview": "A tool result cache holds the answer from an earlier tool call so the same request can be served again without repeating the work. For anyone building an agent, that means a visible distinction between a fresh call and one answered from storage, which matters when reading traces or checking why a step ran quickly. The plug with a bolt marks that stored answer wherever tool calls are listed.",
+  "useCases": [
+    "The step detail panel of an agent trace, marking a call answered from storage",
+    "A tool settings screen where caching of call output is switched on or off",
+    "The run summary row that counts cached tool calls against fresh ones"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cached tool call mean?",
+      "a": "It means the same tool call was answered from a result stored earlier instead of running again, so the output comes back from the cache."
+    },
+    {
+      "q": "Where should a tool result cache icon appear in an agent trace?",
+      "a": "Beside each tool call in the trace, so a reader can tell a stored answer from a fresh one, and in the step detail panel for that call."
+    }
+  ]
+}

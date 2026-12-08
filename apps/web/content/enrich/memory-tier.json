@@ -1,0 +1,24 @@
+{
+  "slug": "memory-tier",
+  "sourceHash": "7492939b2f462551",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory tier icon for hot warm and cold storage",
+  "description": "A memory tier icon stands for hot, warm and cold storage laid out in steps. It marks tiering controls in cache and data settings.",
+  "overview": "Memory tiering splits stored data across hot, warm and cold layers so frequently used items stay close and rarely used ones move further out. For anyone building a product, the concept describes how a system decides what to keep fast and what to push to slower storage. The icon marks the place in an interface where that layout is configured or reviewed, such as a storage policy panel or a cache settings page.",
+  "useCases": [
+    "The storage policy panel where an admin sets which data stays in the hot tier",
+    "A cache settings screen showing how warm and cold layers are split",
+    "The tiering summary row in a data platform's storage overview"
+  ],
+  "faqs": [
+    {
+      "q": "What does the memory tier icon mean?",
+      "a": "It stands for tiered memory: hot, warm and cold layers drawn as bars stepping down over a tray, used wherever a product shows how data is split across storage tiers."
+    },
+    {
+      "q": "Where does a memory tier icon belong in an interface?",
+      "a": "On screens that deal with storage layout: cache configuration, storage policy panels and overviews that show how much data sits in each tier."
+    }
+  ]
+}

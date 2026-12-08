@@ -1,0 +1,24 @@
+{
+  "slug": "client",
+  "sourceHash": "bcc860c1952470f3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Client icon for the caller that asks a server",
+  "description": "The client icon marks the caller that sends a request to a service. It appears in API diagrams and request flow views.",
+  "overview": "In a request and response system, the client is the side that asks: a frontend, a script or another service that sends a call and waits for an answer. Use the icon wherever a product shows that role, such as architecture diagrams, request flow views or a list of API consumers. People also search for it as the consumer or caller of a service.",
+  "useCases": [
+    "The caller box in an API request flow diagram",
+    "A list of registered consumers on an API access page",
+    "The frontend step in a request and response walkthrough"
+  ],
+  "faqs": [
+    {
+      "q": "What does the client icon represent in an API diagram?",
+      "a": "It stands for the caller: the frontend, script or service that sends a request and waits for the server to answer."
+    },
+    {
+      "q": "When should I use the client icon instead of a server icon?",
+      "a": "Use it for the side that asks, such as a frontend or consumer. The server icon belongs to the side that receives the request and responds."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "release-candidate",
+  "sourceHash": "4042bde1821c7dfb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Release candidate icon for pre-release builds",
+  "description": "A release candidate icon stands for the build that may become the release. It shows up on version tags and CI pipeline status rows.",
+  "overview": "A release candidate is the build a team puts forward as the one that may become the release, often tagged rc1 or similar before final sign-off. In a product this concept shows up on version tags, pipeline status rows and release notes, where people need to tell a candidate apart from a finished release. Searches for rc or pre-release usually mean the same thing.",
+  "useCases": [
+    "The version tag on a build that is waiting for final sign-off",
+    "A CI pipeline status row showing a candidate build that passed its checks",
+    "The release notes entry for a pre-release version before it is promoted"
+  ],
+  "faqs": [
+    {
+      "q": "What does a release candidate mean in a CI/CD pipeline?",
+      "a": "It is the build that may become the release. Teams tag it as a candidate, often as rc1, and promote it to the final release once it passes sign-off."
+    },
+    {
+      "q": "When should I use the release candidate icon instead of a release icon?",
+      "a": "Use it for builds that are still candidates and have not been promoted. Once the build becomes the release, a release icon fits better."
+    }
+  ]
+}

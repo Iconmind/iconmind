@@ -1,0 +1,24 @@
+{
+  "slug": "one-off",
+  "sourceHash": "ee0c283329d90258",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "One-off icon for a run-once ad-hoc job",
+  "description": "The One-off icon marks a job that runs once and never again, used where a task sits outside any recurring schedule.",
+  "overview": "A one-off is a job you start by hand and expect to finish once, with no repeat and no place in a recurring schedule. In a product it shows up wherever tasks are queued or scheduled, marking the entry that will not come back on its own. Teams also search for it as an ad hoc run, so the label needs to read clearly next to scheduled jobs.",
+  "useCases": [
+    "The schedule type selector when a task is set to run once instead of on a repeat",
+    "A job list row that flags an ad-hoc run started outside the normal schedule",
+    "The confirmation step before a single shot task is queued by hand"
+  ],
+  "faqs": [
+    {
+      "q": "What does a one-off mean in a scheduling interface?",
+      "a": "It is a job that runs once and never again. It sits outside any schedule, so nothing repeats it unless someone starts it again by hand."
+    },
+    {
+      "q": "When should I use the One-off icon instead of a schedule icon?",
+      "a": "Use it on entries that run once and are not part of a repeating schedule, such as an ad hoc run started by hand. Schedule icons fit tasks that come back on their own."
+    }
+  ]
+}

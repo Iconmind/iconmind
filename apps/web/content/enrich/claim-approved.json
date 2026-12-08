@@ -1,0 +1,24 @@
+{
+  "slug": "claim-approved",
+  "sourceHash": "d1a15fcbca73e9d0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Claim approved icon for accepted claim status",
+  "description": "Claim approved icon: an umbrella with a check for an accepted insurance claim. It marks the settled state in claim dashboards.",
+  "overview": "An accepted claim is a decision point for anyone building insurance software: the request has been reviewed and the payout or coverage is confirmed. The umbrella with a check gives that state a clear, recognisable mark. It belongs wherever a claim's progress is shown, from a customer's claim history to an adjuster's queue of settled cases.",
+  "useCases": [
+    "The status badge on a customer's claim history screen after an adjuster approves the claim",
+    "A confirmation banner on the claim details page when the claim is accepted",
+    "The approved filter option in an adjuster's list of settled claims"
+  ],
+  "faqs": [
+    {
+      "q": "What does the claim approved icon mean?",
+      "a": "It represents an insurance claim that has been accepted. The umbrella stands for insurance cover and the check confirms the claim has been approved or settled."
+    },
+    {
+      "q": "When should I show the claim approved icon?",
+      "a": "Show it once a claim has moved from review to an accepted state, such as on a status badge, in a confirmation message, or in a list of settled claims."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "chaos-test",
+  "sourceHash": "194c994c0be9523a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chaos test icon for deliberate breakage",
+  "description": "Screens for planned breakage use the chaos test icon to label an experiment that checks how a system responds.",
+  "overview": "Chaos testing means breaking something on purpose to see what happens, so a team learns how its system behaves when a dependency fails. In a product, the chaos test icon labels the area where experiments are defined, scheduled and reviewed, and it marks the results that show which failures the system survived.",
+  "useCases": [
+    "The experiment list on a resilience testing dashboard",
+    "A schedule control for injecting a failure during a test run",
+    "The results panel that reports how a system recovered from a deliberate fault"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chaos test icon mean?",
+      "a": "It represents a deliberate failure introduced to observe how a system responds. The flask with a bolt in it signals something broken on purpose, which is the idea behind chaos engineering and resilience testing."
+    },
+    {
+      "q": "When should I use the chaos test icon instead of a general test icon?",
+      "a": "Use it when the test injects a fault on purpose to check recovery, not when it confirms expected behaviour. A general test icon covers ordinary checks, while this one marks experiments built around deliberate breakage."
+    }
+  ]
+}

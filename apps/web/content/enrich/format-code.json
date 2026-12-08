@@ -1,0 +1,24 @@
+{
+  "slug": "format-code",
+  "sourceHash": "05c6d0c85392a5aa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Format icon for aligning code with a formatter",
+  "description": "A Format icon labels the command that tidies indentation and spacing in a file. Editors show it in toolbars and save hooks.",
+  "overview": "Formatting is the step that takes a file someone edited by hand and lines it up again, so indentation, spacing and wrapping follow one set of rules. In an editor it shows up as a toolbar button, a command palette entry or a hook that runs on save, and teams often wire it to Prettier or gofmt so every commit looks the same.",
+  "useCases": [
+    "The Format button in an editor toolbar, next to the save action",
+    "A command palette entry that runs Prettier over the open file",
+    "A save hook setting that formats code before the file is written"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Format icon mean in an editor?",
+      "a": "It marks the command that runs a formatter over the current file, lining up indentation and spacing so the code reads tidily. Prettier and gofmt are common formatters behind it."
+    },
+    {
+      "q": "Is Format the same as lint fix?",
+      "a": "Not quite. Formatting rearranges whitespace and layout, while a lint fix changes code to resolve reported problems. Some editors place both commands near each other in the toolbar."
+    }
+  ]
+}

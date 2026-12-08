@@ -1,0 +1,24 @@
+{
+  "slug": "entity-memory",
+  "sourceHash": "72c8647ccc31aa12",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Entity memory icon for stored entities",
+  "description": "Entity memory icon: the place an agent's notes about named things are kept, used on context and recall screens.",
+  "overview": "An agent rarely works with a single blank slate. It carries notes about the people, accounts and objects it has met, and entity memory is the store that holds those notes so a later turn can look them up by name. The concept shows up wherever a product lets you inspect or edit what the agent remembers: a context panel, a record list, or a settings screen for clearing stored entities.",
+  "useCases": [
+    "The context panel that lists every entity the agent has stored so far",
+    "A record row showing what is remembered about one named account",
+    "The settings control for clearing remembered entities between sessions"
+  ],
+  "faqs": [
+    {
+      "q": "What does entity memory mean for an agent?",
+      "a": "It is the store where an agent keeps what it has learned about each named thing it encounters, such as a person or an account, so a later turn can recall that record by name."
+    },
+    {
+      "q": "When should the entity memory icon appear in an interface?",
+      "a": "Use it wherever someone inspects or manages the records an agent holds about named things: a context panel, an entity store list, or the control that clears them."
+    }
+  ]
+}

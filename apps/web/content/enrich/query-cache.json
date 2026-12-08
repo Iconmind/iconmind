@@ -1,0 +1,24 @@
+{
+  "slug": "query-cache",
+  "sourceHash": "75e9817d13e5fd8d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Query cache icon for reused database results",
+  "description": "A query cache icon stands for a stored answer kept so the same question is not asked twice, shown in database and performance tooling.",
+  "overview": "A query cache holds the answer to a request so the same question is not asked twice. For teams building data tools, it marks the point where a repeated lookup returns a stored result instead of running again. It shows up in query editors, database dashboards and monitoring views, where a result cache or plan cache is switched on, inspected or cleared.",
+  "useCases": [
+    "The cache status line in a SQL query editor after a repeated lookup",
+    "A database monitoring panel listing cached query results and their hit counts",
+    "The settings toggle that turns the result cache on or off for a connection"
+  ],
+  "faqs": [
+    {
+      "q": "What does a query cache icon mean?",
+      "a": "It stands for a query cache: the answer to a query is kept so the same question is not asked twice. The icon marks where a stored result is reused."
+    },
+    {
+      "q": "Where does a query cache icon appear in a database tool?",
+      "a": "It appears next to cache status in a query editor, in monitoring panels that count reused results, and on settings that enable or clear the result cache."
+    }
+  ]
+}

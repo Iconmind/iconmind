@@ -1,0 +1,24 @@
+{
+  "slug": "jailbreak-attempt",
+  "sourceHash": "a614844c8590b67f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Jailbreak attempt icon for bypass safety",
+  "description": "The jailbreak attempt icon marks a prompt written to get past what a model refuses, and it appears in AI safety review screens.",
+  "overview": "A jailbreak attempt is a prompt written to get past what the model refuses, so teams building AI products need a way to mark it in their own records. The icon shows up where prompts are reviewed, flagged or reported, including the bypass safety cases a moderation queue has to sort.",
+  "useCases": [
+    "The flagged prompt row in an AI safety review queue",
+    "A moderation dashboard filtering bypass safety reports",
+    "The incident report form for a prompt that got past a refusal"
+  ],
+  "faqs": [
+    {
+      "q": "What does the jailbreak attempt icon mean?",
+      "a": "It stands for a prompt written to get past what the model refuses, so it marks the attempt itself rather than a successful break."
+    },
+    {
+      "q": "Where does a jailbreak prompt icon belong in a product?",
+      "a": "In safety review and moderation screens, such as a flagged prompt list, a report form or a log of attempts that were caught."
+    }
+  ]
+}

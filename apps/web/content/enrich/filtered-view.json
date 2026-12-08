@@ -1,0 +1,24 @@
+{
+  "slug": "filtered-view",
+  "sourceHash": "4e02a19f6b9a3394",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Filtered view icon for narrowed page results",
+  "description": "The filtered view icon stands for a window with a filter applied. Use it in list headers and toolbars to show results are narrowed.",
+  "overview": "A filtered view tells someone that what they are looking at is a subset, not the whole set. In a product, the icon sits where filters are set or summarised, so people can see at a glance that a page is narrowed and remember to clear the filter when they need everything back.",
+  "useCases": [
+    "The filter chip row above a results table, marking that a filter is active",
+    "A list header showing the current page is a narrowed view of all records",
+    "The empty state shown when a filter returns no matching rows"
+  ],
+  "faqs": [
+    {
+      "q": "What does a filtered view icon mean?",
+      "a": "It represents a window with a funnel inside: a page or view where a filter has been applied, so the content shown is a narrowed subset rather than the full set."
+    },
+    {
+      "q": "When should I show the filtered view icon in an interface?",
+      "a": "Show it wherever filters are set or summarised, such as a toolbar or list header, so people can tell the results are narrowed and know a filter is active."
+    }
+  ]
+}

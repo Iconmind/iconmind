@@ -1,0 +1,24 @@
+{
+  "slug": "handoff-shift",
+  "sourceHash": "e6ed4ec6591d57a6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shift handoff icon for on-call duty changes",
+  "description": "Shift handoff icon: the moment on-call duty moves to the next person, shown in rotation schedules and incident timelines.",
+  "overview": "A shift handoff is the point where on-call responsibility moves from one person to the next, and the incoming engineer needs to know what happened during the previous shift. In a product it appears in rotation schedules, incident timelines and handover notes, marking where one person's duty ends and another's begins. Teams also search for it as an on-call handoff when they document the end of a shift.",
+  "useCases": [
+    "The rotation schedule row where one engineer's on-call shift ends and the next begins",
+    "A handover note attached to an open incident at the end of a shift",
+    "The status banner on an incident page showing that duty has passed to a new responder"
+  ],
+  "faqs": [
+    {
+      "q": "What does the shift handoff icon mean?",
+      "a": "It represents on-call duty passing from one person to the next, drawn as a ring with an arrow pointing both ways to show the exchange going in either direction."
+    },
+    {
+      "q": "Where does a handover icon belong in an incident tool?",
+      "a": "Common places are rotation schedules, incident timelines and handover notes, wherever the record needs to show that responsibility moved from one responder to another."
+    }
+  ]
+}

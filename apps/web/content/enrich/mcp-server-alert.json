@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-server-alert",
+  "sourceHash": "a6a07100ad799779",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP server alert icon for server errors",
+  "description": "Monitoring screens use the MCP server alert icon to flag a server that is failing, unreachable or degraded.",
+  "overview": "When an MCP server stops responding or returns errors, the people running it need to see that before users do. This icon marks that state: something is wrong with the server and it needs attention. It belongs on status lists, connection settings and monitoring views where a degraded or timed-out server has to stand apart from healthy ones.",
+  "useCases": [
+    "The server status row of an MCP monitoring dashboard when a connection times out",
+    "A connection settings panel showing an MCP server that is unreachable",
+    "The alert banner on an admin screen when a server returns errors"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP server alert icon mean?",
+      "a": "It marks an MCP server that is failing, unreachable, degraded or timing out, so the problem is visible wherever the server is listed or configured."
+    },
+    {
+      "q": "Where should an MCP server alert icon appear?",
+      "a": "On status lists, connection settings and monitoring views, next to the server that needs attention, so it stands apart from servers that are working."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "schema",
+  "sourceHash": "e5f86237951df129",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Schema icon for data structure and types",
+  "description": "The Schema icon marks schema definitions and structure views where tables, fields and types are laid out.",
+  "overview": "A schema is the contract a dataset has to meet: which tables exist, which fields they hold and what type each field carries. For anyone building a data product, it is the reference point that keeps pipelines, queries and stored records consistent as the data changes. Schema views, definition editors and structure panels are where it appears, often beside the tables and columns it describes.",
+  "useCases": [
+    "The structure panel of a data catalog that lists each table and its fields",
+    "A schema definition editor where a DDL statement is written and reviewed",
+    "The validation step of an import that checks incoming columns against expected types"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Schema icon represent?",
+      "a": "It represents a schema: the shape the data has to have, covering its tables, fields and types. It is used where that structure is defined, viewed or checked."
+    },
+    {
+      "q": "Where does a schema icon belong in a data tool?",
+      "a": "Next to schema definitions, structure panels and validation steps, so people can tell a schema view apart from the data itself or from a query editor."
+    }
+  ]
+}

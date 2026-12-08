@@ -1,0 +1,24 @@
+{
+  "slug": "message-split",
+  "sourceHash": "b1f562697208a156",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Message split icon for fan out routing",
+  "description": "Message split icon for automation flows where one incoming message is divided into two outgoing paths, each routed its own way.",
+  "overview": "A message split represents the point in an automation or integration flow where a single incoming message is divided into two outgoing branches, and each branch is routed its own way. Teams building pipelines use it to mark where one input fans out into parallel paths, so the diagram shows clearly that the flow forks rather than continues as one line.",
+  "useCases": [
+    "The fan out step in an integration flow diagram where one message becomes two",
+    "A routing rule in an automation builder that sends a copy of each message to two destinations",
+    "The branch point on a pipeline canvas where a single input splits into separate paths"
+  ],
+  "faqs": [
+    {
+      "q": "What does a message split mean in an integration flow?",
+      "a": "It marks the point where one incoming message is divided into two outgoing messages, and each one is routed its own way from there."
+    },
+    {
+      "q": "Is message split the same as a splitter-flow?",
+      "a": "Yes, splitter-flow and message splitter describe the same idea: one input fans out into two outputs that follow separate routes."
+    }
+  ]
+}

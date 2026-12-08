@@ -1,0 +1,24 @@
+{
+  "slug": "report-user",
+  "sourceHash": "8ea1c0fb8531225d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Report icon for flagging a person or content",
+  "description": "A report icon marks the action for flagging someone or something for review. It sits in profile menus and on comments.",
+  "overview": "Reporting is how people hand a problem to whoever moderates a space: a profile, a comment or a post gets flagged, and a reviewer picks it up later. The flag is the long-standing shorthand for that handoff, which is why it reads instantly in a menu. Expect it in profile overflow menus, beside comments and posts, and in the confirmation step after someone reports a person.",
+  "useCases": [
+    "The overflow menu on a user profile, next to block and mute",
+    "The action row under a comment where readers flag abusive replies",
+    "The confirmation screen shown after someone reports a person"
+  ],
+  "faqs": [
+    {
+      "q": "What does the report icon mean?",
+      "a": "It shows the flag put up beside someone, the action for reporting a person or a piece of content so a moderator can review it."
+    },
+    {
+      "q": "Where should a report icon go in an interface?",
+      "a": "Put it where the thing being reported lives: in a profile menu, on a comment action row, or as the confirm step after someone reports a person."
+    }
+  ]
+}

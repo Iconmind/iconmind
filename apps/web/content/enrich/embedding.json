@@ -1,0 +1,24 @@
+{
+  "slug": "embedding",
+  "sourceHash": "79594cf263c7d43e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Embedding icon for vector search",
+  "description": "The embedding icon marks meaning encoded as vectors. Use it for search by similarity and for retrieval steps in a model pipeline.",
+  "overview": "An embedding is a piece of meaning turned into coordinates, so a model can compare items and search by similarity rather than by exact words. In a product it shows up wherever text, images or records are encoded and matched, from a retrieval pipeline to a similarity search panel. Teams also use it to label the latent space view where those coordinates are plotted.",
+  "useCases": [
+    "The similarity search panel where a query is matched against stored vectors",
+    "A retrieval step in a RAG pipeline that encodes documents before search",
+    "The latent space view that plots encoded items as points"
+  ],
+  "faqs": [
+    {
+      "q": "What does an embedding icon represent in a product?",
+      "a": "It represents meaning turned into coordinates a model can compare and search, so it suits vector search, retrieval steps and latent space views."
+    },
+    {
+      "q": "Where should the embedding icon appear in an interface?",
+      "a": "Place it next to anything that encodes or compares vectors: a similarity search panel, a retrieval step in a pipeline, or a view of the latent space."
+    }
+  ]
+}

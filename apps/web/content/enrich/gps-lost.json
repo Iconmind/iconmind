@@ -1,0 +1,24 @@
+{
+  "slug": "gps-lost",
+  "sourceHash": "5b591f9632ebe49e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "GPS lost icon for no signal states",
+  "description": "A map or tracking screen uses the GPS lost icon to show that the current position is not known and no signal is available.",
+  "overview": "When a device cannot get a fix, the interface has to say so plainly, and the GPS lost icon carries that meaning: the position is unknown and no signal is coming in. It appears in navigation apps, delivery tracking screens and any product that reads a location, usually next to a status label or over a map that has stopped updating.",
+  "useCases": [
+    "The status row of a navigation app when the device has no fix",
+    "A banner over a live map that has stopped updating the current position",
+    "The location field of a delivery tracking screen showing position unknown"
+  ],
+  "faqs": [
+    {
+      "q": "What does the GPS lost icon mean?",
+      "a": "It shows a broken crosshair, meaning the position is not known. Use it wherever a product needs to tell someone that no location fix is available."
+    },
+    {
+      "q": "When should I show the GPS lost icon instead of a location marker?",
+      "a": "Show it when the device has no signal and cannot report a position. A location marker implies a known point, so it does not fit the no signal state."
+    }
+  ]
+}

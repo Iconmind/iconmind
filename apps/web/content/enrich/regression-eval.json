@@ -1,0 +1,24 @@
+{
+  "slug": "regression-eval",
+  "sourceHash": "befb27b04a736ac9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Regression icon for eval quality dips",
+  "description": "The regression icon shows a metric that got worse after a run of better results, used on eval trend charts and alerts.",
+  "overview": "A regression is a run of results that improves and then drops, the kind of dip that needs a person to look at it. For a team shipping a product, it is the signal that a recent change made output worse, so it usually appears on eval trend charts and in the alerts raised when a metric falls below its earlier level.",
+  "useCases": [
+    "The eval trend chart on an LLM observability dashboard, marking the point where scores fell",
+    "An alert row in a quality monitoring feed flagging a regression after a release",
+    "The summary panel of an experiment report showing a metric that got worse"
+  ],
+  "faqs": [
+    {
+      "q": "What does a regression icon mean in an eval dashboard?",
+      "a": "It marks a point where a metric improved and then fell, so the dip stands out on a trend line and can be tied to the alert raised for it."
+    },
+    {
+      "q": "When should I use the regression icon instead of a warning icon?",
+      "a": "Use it when the point is a drop from an earlier, better level in a series of results, such as a quality dip on an eval chart, rather than a general warning."
+    }
+  ]
+}

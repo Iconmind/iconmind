@@ -1,0 +1,24 @@
+{
+  "slug": "group",
+  "sourceHash": "d689564305557f35",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Group icon for binding objects together",
+  "description": "A Group icon marks the action that binds several objects into one unit that moves and selects as a whole.",
+  "overview": "Grouping lets a user treat several objects as one, so a move or a selection applies to the whole set instead of a single item. In a product it shows up as a toolbar action, a layers panel entry or a context menu item that binds the current selection into a container. People often search for it as merge objects, since the result behaves like a single unit until it is ungrouped.",
+  "useCases": [
+    "The toolbar button that binds the current selection into one unit",
+    "A layers panel row that marks a container of grouped objects",
+    "The context menu action that combines several selected objects"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Group icon mean?",
+      "a": "It represents treating several objects as one, so they move and select together. The concept covers combine, bind and container actions in an editor."
+    },
+    {
+      "q": "When should a Group icon appear instead of a merge action?",
+      "a": "Use it where objects stay separate but act as one unit for moving and selecting. A merge action implies the objects become a single object."
+    }
+  ]
+}

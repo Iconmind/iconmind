@@ -1,0 +1,24 @@
+{
+  "slug": "break-loop",
+  "sourceHash": "7fbfa66cbbab6c4c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Break icon for exiting a loop early",
+  "description": "A Break icon marks an early exit from a loop. It shows where iteration stops and the flow continues after the loop.",
+  "overview": "Break means control leaves a loop before its condition would normally end it, and execution resumes after the loop. In a flow editor or automation builder it labels the branch or step that stops iterating, so a reader can see where repetition ends and the next stage begins.",
+  "useCases": [
+    "The exit branch of a loop node in a visual flow editor",
+    "A break statement block inside a script step in an automation builder",
+    "The stop condition row in a loop configuration panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Break icon mean in a flow?",
+      "a": "It marks an early exit from a loop: iteration stops at that point and the flow carries on with the steps after the loop, instead of running to the loop's normal end."
+    },
+    {
+      "q": "When should I use a Break icon instead of a stop icon?",
+      "a": "Use Break when only the loop ends and the rest of the flow continues. A stop icon ends the whole run, so the two mean different things on the same canvas."
+    }
+  ]
+}

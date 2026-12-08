@@ -1,0 +1,24 @@
+{
+  "slug": "dataset-card",
+  "sourceHash": "c7ec71319663b4c2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dataset card icon for data provenance and docs",
+  "description": "Dataset card icon stands for the page describing a dataset's contents, origin and usage. It marks dataset entries in a catalog.",
+  "overview": "A dataset card keeps the facts about a dataset in one place: what it contains, where it came from and how it should be used. Teams building data products link to it so anyone opening the data can check its origin and limits first. It shows up in data catalogs, model documentation and internal data quality reviews, often under the heading datasheet.",
+  "useCases": [
+    "The link column of a data catalog table, opening each dataset's card",
+    "A provenance panel on a model page that lists the training data source",
+    "The header of an internal datasheet page for a shared table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dataset card icon mean?",
+      "a": "It stands for the one-page record of a dataset: what the data is, where it came from and how to use it. The icon marks links and pages that hold that documentation."
+    },
+    {
+      "q": "Where should a dataset card icon appear in a product?",
+      "a": "Next to dataset entries in a catalog, on provenance panels that cite training data, and at the top of internal datasheet pages, so readers can reach the documentation from where the data is listed."
+    }
+  ]
+}

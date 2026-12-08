@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-server-test",
+  "sourceHash": "4c18ce88d59fbf42",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP server test icon for a dry run",
+  "description": "An MCP server test icon marks the step where a server is run against a pretend client to check it before it goes live.",
+  "overview": "Before an MCP server goes live, a test run against a pretend client shows how it responds without touching real traffic. Teams reach for this icon when they want the verification step to read clearly in a build or release flow. Searchers also look for it as inspector run, the moment a server is checked by hand.",
+  "useCases": [
+    "The verification step in an MCP server release checklist",
+    "A run button on the panel where a pretend client connects to the server",
+    "A status badge on a server build that has passed its test run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP server test icon mean?",
+      "a": "It stands for running an MCP server against a pretend client to verify it before the server goes live."
+    },
+    {
+      "q": "Where does a test run of an MCP server belong in an interface?",
+      "a": "It fits release checklists, panels where a pretend client connects, and status badges that show a server build has passed its test run."
+    }
+  ]
+}

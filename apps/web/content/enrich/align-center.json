@@ -1,0 +1,24 @@
+{
+  "slug": "align-center",
+  "sourceHash": "4beb200391bfa4fd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Align center icon for text alignment",
+  "description": "Text editors show the Align center icon in the alignment group to set a paragraph centred on the line.",
+  "overview": "Align center sets text centred on the line, ragged on both sides, which suits headings, short statements and captions. In a product it appears in the alignment group of a text toolbar, next to the left, right and justify options, and it reflects the current state of the selected paragraph. Developers also meet the same idea as text-align-center when styling a block of copy.",
+  "useCases": [
+    "The alignment group in a rich text editor toolbar",
+    "A paragraph style panel where a heading is set to centre",
+    "The toolbar state shown when a selected caption is centred"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Align center icon mean?",
+      "a": "It stands for text centred on the line, ragged on both sides. It is the control that applies that alignment to the selected paragraph."
+    },
+    {
+      "q": "When should I use centred text instead of justified text?",
+      "a": "Centred text leaves both edges ragged and suits headings, short statements and captions. Justified text squares both edges and is used for longer body copy."
+    }
+  ]
+}

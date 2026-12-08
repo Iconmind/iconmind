@@ -1,0 +1,24 @@
+{
+  "slug": "move-label",
+  "sourceHash": "aed35cf5d8e5e4c5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Move label icon for reassigning a tag",
+  "description": "The move label icon marks the action that reassigns a tag to a different group. It appears on the control that relocates a label.",
+  "overview": "Reorganising tags is routine work in any product that lets people group their own content, and the move label action is how a tag changes hands from one group to another. The icon marks that control in tag managers, label lists and bulk edit toolbars, so people can tell a reassignment apart from a rename or a delete. Searches for reassign tag usually land here.",
+  "useCases": [
+    "The row action in a tag manager that sends a label to a different group",
+    "A bulk edit toolbar where several selected tags are reassigned at once",
+    "The confirmation step after dragging a label from one group to another"
+  ],
+  "faqs": [
+    {
+      "q": "What does the move label icon mean?",
+      "a": "It shows a label with an arrow inside, and it stands for moving a tag to another group. Use it for the control that reassigns a label rather than renaming or deleting it."
+    },
+    {
+      "q": "When should I use it instead of a rename or delete icon?",
+      "a": "Use it when the tag stays the same but its group changes. Renaming keeps the group and changes the text, and deleting removes the tag, so neither fits a reassignment."
+    }
+  ]
+}

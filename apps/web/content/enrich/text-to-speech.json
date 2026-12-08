@@ -1,0 +1,24 @@
+{
+  "slug": "text-to-speech",
+  "sourceHash": "d612d7d62f032a86",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Text to speech icon for voice playback",
+  "description": "Text to speech icon stands for written words turned into a spoken voice by a model, used beside play controls that read content aloud.",
+  "overview": "Text to speech covers the step where a model turns written words into a spoken voice, so a reader can listen instead of read. In a product it appears wherever that conversion starts or plays back: a read aloud button on an article, a voice picker before narration, or a player that streams the generated audio.",
+  "useCases": [
+    "The read aloud button in the toolbar of a long article or document viewer",
+    "A voice selection step before generating narration for a script",
+    "The play control on a player that streams generated audio for a page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the text to speech icon mean?",
+      "a": "It marks written words turned into a spoken voice by a model, so it labels the control or step where text becomes audio you can listen to."
+    },
+    {
+      "q": "Where does a text to speech icon belong in an interface?",
+      "a": "Next to a read aloud button, in a voice picker before narration is generated, or on the player that plays the resulting audio back."
+    }
+  ]
+}

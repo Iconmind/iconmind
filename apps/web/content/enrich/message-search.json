@@ -1,0 +1,24 @@
+{
+  "slug": "message-search",
+  "sourceHash": "d51c5652fe541929",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Message search icon for chat lookup",
+  "description": "Message search icon: a control for finding text inside a conversation, shown in chat headers and thread toolbars.",
+  "overview": "Message search lets someone jump to a phrase inside a long thread instead of scrolling back through it. In a product, the concept covers the search field, the results list and the empty state when nothing matches. People also reach for it as find in conversation, so the label and the icon should agree on that meaning.",
+  "useCases": [
+    "The search field at the top of an open chat thread",
+    "A results panel listing matching messages with their dates",
+    "The no results state after a search inside a conversation"
+  ],
+  "faqs": [
+    {
+      "q": "What does the message search icon mean?",
+      "a": "It stands for searching inside a conversation: a speech bubble with a magnifying glass inside, used wherever someone looks for a phrase in a thread."
+    },
+    {
+      "q": "Where should a chat search control sit in a thread?",
+      "a": "In the conversation header or toolbar, next to the thread it searches, so the field and its results stay tied to that one conversation."
+    }
+  ]
+}

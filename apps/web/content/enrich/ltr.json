@@ -1,0 +1,24 @@
+{
+  "slug": "ltr",
+  "sourceHash": "b22b9f2a283f80d3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Left to right icon for text direction settings",
+  "description": "The left to right icon marks a text direction setting for scripts that read from the left edge, shown in language and layout menus.",
+  "overview": "Text direction decides which edge a line of text starts from, and some scripts read right to left instead. For anyone building an editor or a localized interface, a left to right control lets people set the reading order for a paragraph, a field or a whole locale. It appears in language settings, paragraph formatting menus and translation tools.",
+  "useCases": [
+    "The paragraph direction toggle in a rich text editor toolbar",
+    "Language settings for choosing the reading order of an interface locale",
+    "The direction column in a translation management table"
+  ],
+  "faqs": [
+    {
+      "q": "What does the left to right icon mean?",
+      "a": "It stands for left-to-right text direction, the reading order used by scripts such as Latin, where each line starts at the left edge and runs to the right."
+    },
+    {
+      "q": "Where does a text direction control belong in an editor?",
+      "a": "Usually in the paragraph formatting menu or a toolbar toggle, so a writer can set the reading order of the current block without leaving the document."
+    }
+  ]
+}

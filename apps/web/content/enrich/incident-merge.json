@@ -1,0 +1,24 @@
+{
+  "slug": "incident-merge",
+  "sourceHash": "db847a813688a792",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Merge incidents icon for duplicate reports",
+  "description": "Merging two reports into one incident is what the merge incidents icon marks on an incident dashboard.",
+  "overview": "When two people report the same outage, the incident queue fills with duplicates. The merge incidents icon marks the control that joins those reports into a single incident record, so responders work from one timeline instead of several. It belongs on the incident dashboard, next to the actions for linking incidents and closing duplicates.",
+  "useCases": [
+    "The merge action on an incident dashboard when two reports describe the same outage",
+    "A duplicate report banner that offers to link the report to an existing incident",
+    "The review step where an on-call engineer confirms two reports are one incident"
+  ],
+  "faqs": [
+    {
+      "q": "What does the merge incidents icon mean?",
+      "a": "It shows two lines joining into one, standing for two incident reports that are found to be the same incident and combined into a single record."
+    },
+    {
+      "q": "When should I use the merge incidents icon instead of a link icon?",
+      "a": "Use it when the two reports become one incident record. A link icon suggests a related incident that stays separate, which is a different action on the dashboard."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "chat-more",
+  "sourceHash": "bf758bce2c64c75e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat more icon for typing and pending messages",
+  "description": "The Chat more icon marks a speech bubble with three dots, used where a thread is still being written or more replies are on the way.",
+  "overview": "Chat more covers the moments in a conversation when something is on the way but not yet there: a person typing, a reply still loading, or a thread that continues past what is on screen. Product teams use it to show that a chat is active rather than stalled, so people wait instead of assuming the conversation has ended. It appears in message threads, conversation lists and any control that opens the rest of a discussion.",
+  "useCases": [
+    "The typing indicator at the bottom of an open direct message thread",
+    "A conversation list row showing a reply is still being written",
+    "The load more control at the end of a long message history"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Chat more icon mean?",
+      "a": "It stands for a speech bubble with three dots, meaning someone is typing or that more of the conversation is still to come. It signals pending activity rather than a finished message."
+    },
+    {
+      "q": "When should I show a typing indicator instead of a static icon?",
+      "a": "Use it while a reply is being written or a thread is loading, then replace it with the message itself once it arrives. Leaving it visible after the message lands makes the state unclear."
+    }
+  ]
+}

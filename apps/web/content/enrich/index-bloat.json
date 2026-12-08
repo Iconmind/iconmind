@@ -1,0 +1,24 @@
+{
+  "slug": "index-bloat",
+  "sourceHash": "1529fd2b6e1b9db4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Index bloat icon for oversized index size",
+  "description": "Index bloat icon marking an index that has grown far past the data it points at, shown on storage and maintenance screens.",
+  "overview": "Index bloat means an index has grown far past the data it points at, so it takes more space and work than it should. For anyone building a product on a relational database, the icon marks that condition on storage and maintenance screens, next to a table or index that needs attention. Teams also search for it as bloated index when they look for a way to flag the state before a rebuild.",
+  "useCases": [
+    "The index size column of a table storage view, marking an entry that has grown past its data",
+    "A maintenance panel row where a bloated index is listed with a reindex action beside it",
+    "The warning state on a database health dashboard when an index passes its expected size"
+  ],
+  "faqs": [
+    {
+      "q": "What does the index bloat icon mean?",
+      "a": "It stands for an index grown far past the data it points at. The icon marks that state in a product, so a developer can see which index is oversized and needs a rebuild."
+    },
+    {
+      "q": "Where does an index bloat icon appear in a database tool?",
+      "a": "Usually on storage and maintenance screens: a table or index list with a size column, a health dashboard, or a panel where a reindex action sits next to the affected entry."
+    }
+  ]
+}

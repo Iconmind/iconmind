@@ -1,0 +1,24 @@
+{
+  "slug": "daemonset",
+  "sourceHash": "356f63cf8ddde627",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "DaemonSet icon for one pod per node workloads",
+  "description": "The DaemonSet icon marks a workload scheduled once on each node, shown in cluster and node detail views.",
+  "overview": "A DaemonSet describes a workload that places one pod on every node in a cluster, so each machine runs its own copy. Teams use it for node-level jobs such as a log collector or monitoring agent that must be present everywhere. In a product it appears in cluster and node views, where it tells an operator that the workload spans the whole fleet rather than a fixed number of replicas.",
+  "useCases": [
+    "The workload type column in a cluster resource list, next to Deployments and StatefulSets",
+    "A node detail panel showing which agent pods run on that machine",
+    "The scheduling summary on a cluster overview page when a workload covers every node"
+  ],
+  "faqs": [
+    {
+      "q": "What does a DaemonSet mean in a cluster?",
+      "a": "It is a workload that runs one pod on every node, so each machine gets its own copy. That suits node agents and log collectors that must be present across the whole cluster."
+    },
+    {
+      "q": "When should a node agent be drawn with this icon?",
+      "a": "Use it wherever the interface names the workload type behind an agent, such as a log collector listed in a node panel or a workload table, so the reader sees that it runs once per node."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "key-pair",
+  "sourceHash": "b1328263432f6c94",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key pair icon for asymmetric encryption keys",
+  "description": "Key pair icon for asymmetric encryption, where a public key locks and a private key opens, used in key management and signing screens.",
+  "overview": "A key pair is the basis of asymmetric encryption: one public key that anyone can use to lock data, and one private key that only the holder uses to open it. For a product team, the icon marks the places where users create, view or hand out those keys. It appears in key management settings, signing flows and setup steps where a public and private key are generated or paired.",
+  "useCases": [
+    "The key management settings page where a user generates a public and private key pair",
+    "The signing step of a release pipeline, next to the private key chosen to sign an artifact",
+    "An account security screen showing the public key shared with others and the private key kept local"
+  ],
+  "faqs": [
+    {
+      "q": "What does a key pair icon mean in an interface?",
+      "a": "It marks asymmetric encryption: a public key that locks data and a private key that opens it. You see it where keys are created, shown or used for signing."
+    },
+    {
+      "q": "When should I use the key pair icon instead of a single key icon?",
+      "a": "Use it when the screen involves both halves of the pair, such as generating or viewing a public and private key together. A single key fits a password or one shared secret."
+    }
+  ]
+}

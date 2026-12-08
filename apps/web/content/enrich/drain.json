@@ -1,0 +1,24 @@
+{
+  "slug": "drain",
+  "sourceHash": "08a89849056d4ada",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Drain icon for node maintenance and eviction",
+  "description": "The drain icon marks the action that moves every pod off a node before maintenance, shown on cluster and node controls.",
+  "overview": "Draining takes a node out of service by moving its workloads elsewhere, so the machine can be updated, repaired or removed without leaving pods stranded. In a cluster console it appears next to node actions and in confirmation dialogs, often beside cordon, which stops new pods from landing first. Teams also search for it as node maintenance when they plan a rolling replacement.",
+  "useCases": [
+    "The action menu on a node row in a cluster inventory table",
+    "A confirmation dialog before a node is emptied for a kernel upgrade",
+    "The maintenance banner shown while a node is cordoned and drained"
+  ],
+  "faqs": [
+    {
+      "q": "What does the drain icon mean in a cluster console?",
+      "a": "It marks the action that moves every pod off a node so the node can be taken away or serviced. It is usually paired with cordon, which stops new pods from scheduling there first."
+    },
+    {
+      "q": "How is drain different from cordon?",
+      "a": "Cordon only marks a node as unschedulable, so existing pods stay put. Drain goes further and evicts the pods already running on the node, emptying it before maintenance."
+    }
+  ]
+}

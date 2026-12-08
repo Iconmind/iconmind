@@ -1,0 +1,24 @@
+{
+  "slug": "prompt-chain",
+  "sourceHash": "126db268e84733fd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Prompt chain icon for multi-step LLM workflows",
+  "description": "Prompt chain icon: it stands for a sequence of prompts where each output feeds the next, shown in workflow and agent builders.",
+  "overview": "A prompt chain is a sequence of prompts where the output of one step becomes the input of the next, so a task is broken into linked stages instead of a single call. For teams building with LLMs, the concept shows up in workflow editors, agent builders and run logs, where each step can be inspected on its own. People also search for it as chained prompts when they describe a multi-step setup.",
+  "useCases": [
+    "The step list in a workflow editor where each prompt node links to the next",
+    "A run log showing each stage of a chained prompt and the output it passed on",
+    "The template picker entry for a sequential multi-step prompt setup"
+  ],
+  "faqs": [
+    {
+      "q": "What does a prompt chain mean?",
+      "a": "It is a sequence of prompts in which the output of one prompt is passed as the input to the next, so a larger task runs as a series of linked steps."
+    },
+    {
+      "q": "Where would I use the prompt chain icon in an interface?",
+      "a": "Anywhere a multi-step LLM setup is shown: workflow nodes, run logs, template lists or documentation that explains how one step feeds the next."
+    }
+  ]
+}

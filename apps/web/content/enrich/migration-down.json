@@ -1,0 +1,24 @@
+{
+  "slug": "migration-down",
+  "sourceHash": "eedd01be9b89ed02",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Migration down icon for rollback steps",
+  "description": "A migration down icon stands for the change undone and the schema restored, used beside rollback actions and version history entries.",
+  "overview": "A migration down is the step that reverses a schema change, returning the database to the state it held before. In a product it appears wherever developers track versions: migration lists, deploy logs and the controls that run a rollback. Teams also search for it as rollback migration when they need to mark the path back to an earlier schema.",
+  "useCases": [
+    "The rollback button on a migration detail panel",
+    "Version history rows that pair each up step with its down step",
+    "A deploy log entry recording that a schema change was reverted"
+  ],
+  "faqs": [
+    {
+      "q": "What does a migration down mean?",
+      "a": "It is the step that undoes a migration, putting the schema back as it was before the change was applied."
+    },
+    {
+      "q": "Where should a migration down icon appear in an interface?",
+      "a": "Next to rollback actions, in migration lists beside the matching up step, and in deploy logs that record a revert."
+    }
+  ]
+}

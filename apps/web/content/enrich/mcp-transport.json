@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-transport",
+  "sourceHash": "9652da865d9f07c4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP transport icon for stdio and SSE links",
+  "description": "Connection settings use the MCP transport icon to mark how a client and server exchange messages over stdio or a network channel.",
+  "overview": "MCP transport covers how the two ends of a Model Context Protocol connection actually talk, over stdio or a network channel such as HTTP, SSE or WebSocket. For anyone building a client or server, it is the setting that decides which pipe the messages travel through. It shows up in server configuration forms, connection status panels and logs that record which channel was chosen.",
+  "useCases": [
+    "The transport selector in an MCP server connection form, listing stdio and network options",
+    "A connection status panel showing which channel a running MCP session uses",
+    "The log line that records the transport chosen when a client starts a session"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP transport icon represent?",
+      "a": "It represents how the two ends of an MCP connection talk to each other, over stdio or a network channel such as HTTP, SSE or WebSocket."
+    },
+    {
+      "q": "Where should a transport icon appear in an MCP client?",
+      "a": "Next to the setting that picks the channel for a server, and in status or log views that report which transport an active session is using."
+    }
+  ]
+}

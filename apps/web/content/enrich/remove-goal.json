@@ -1,0 +1,24 @@
+{
+  "slug": "remove-goal",
+  "sourceHash": "a5a31e5f6370cb96",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Remove goal icon for deleting an objective",
+  "description": "Deleting a tracked objective from a dashboard or scorecard: the remove goal icon shows the action that drops it from the list.",
+  "overview": "Teams track objectives in dashboards, scorecards and planning views, and those lists change as priorities move. The remove goal action lets someone take a single objective off that list without touching the rest. It appears in metric editors, goal detail panels and the row menus of a tracked targets table.",
+  "useCases": [
+    "The row menu of a tracked objectives table in an analytics dashboard",
+    "A goal detail panel where an owner clears an objective that is no longer tracked",
+    "The confirmation step after choosing to delete objective from a scorecard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the remove goal icon mean?",
+      "a": "It stands for dropping a goal from the list of objectives. The trophy represents the objective, and the minus in its bowl signals that the goal is being taken off the list rather than edited."
+    },
+    {
+      "q": "When should I use the remove goal icon instead of a plain delete icon?",
+      "a": "Use it where the action removes a tracked objective specifically, so the button reads as dropping a target rather than deleting any record. A plain delete icon fits generic rows that are not goals."
+    }
+  ]
+}

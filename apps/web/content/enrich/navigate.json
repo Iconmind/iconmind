@@ -1,0 +1,24 @@
+{
+  "slug": "navigate",
+  "sourceHash": "d220586d56da408e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Navigate icon for start directions to a place",
+  "description": "Starting directions is what the Navigate icon stands for, so it sits on map panels and place cards as the action that begins a route.",
+  "overview": "Navigate covers the moment a person commits to a destination and asks for guidance to get there. In a product it is the action that turns a selected place into an active route, so it belongs on map views, place details and saved lists. People also search for it as start directions, which is the job the control does.",
+  "useCases": [
+    "The primary button on a place detail card that begins a route to that address",
+    "A row action in a saved places list that opens guidance to the chosen entry",
+    "The map toolbar control shown once a destination pin has been dropped"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Navigate icon mean?",
+      "a": "It shows a location pin with a play in its head, standing for the action that starts navigating to a place. Use it where a person confirms a destination and begins guidance."
+    },
+    {
+      "q": "Where should the Navigate icon go in an interface?",
+      "a": "Put it on the control that starts directions to a selected place, such as a place detail card, a saved places row or a map toolbar after a destination is set."
+    }
+  ]
+}

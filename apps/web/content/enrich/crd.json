@@ -1,0 +1,24 @@
+{
+  "slug": "crd",
+  "sourceHash": "01f91c7d080a1eeb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Custom resource icon for CRD and API extension",
+  "description": "The custom resource icon marks a new kind of object a cluster stores, used in CRD and API extension screens.",
+  "overview": "A custom resource is a new kind of object that a cluster learns to keep, so a platform team can model its own domain alongside the built-in types. It shows up in the places where that definition is registered, reviewed and listed, such as a CRD catalog or an API extension view.",
+  "useCases": [
+    "The CRD catalog page where platform teams review the custom kinds a cluster accepts",
+    "The API extension panel that lists every custom resource definition installed",
+    "An empty state shown when a cluster has no custom resource definitions yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does a custom resource mean in Kubernetes?",
+      "a": "It is a new kind of object that a cluster learns to keep, defined through a custom resource definition so the API accepts and stores it like a built-in type."
+    },
+    {
+      "q": "When should I use the custom resource icon instead of a built-in object icon?",
+      "a": "Use it wherever the object is one your team defined rather than one the cluster ships with, such as a CRD list or an API extension view."
+    }
+  ]
+}

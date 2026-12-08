@@ -1,0 +1,24 @@
+{
+  "slug": "overdraft",
+  "sourceHash": "7503b25c018e61c7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Overdraft icon for a negative balance",
+  "description": "An overdraft icon stands for a negative balance, shown next to account totals and alerts when spending passes the available funds.",
+  "overview": "An overdraft is what happens when a payment takes an account below zero, and the bank allows it to stand. For anyone building a banking product, the concept needs a clear marker so a negative balance is not mistaken for an error or a zero balance. It shows up on account summaries, transaction lists and limit warnings, wherever the customer needs to see that they are overdrawn.",
+  "useCases": [
+    "The balance line on a current account summary when the total drops below zero",
+    "A warning banner on the payment review screen before an overdrawn transfer is confirmed",
+    "The account row in a transaction list where the running balance turns negative"
+  ],
+  "faqs": [
+    {
+      "q": "What does the overdraft icon mean?",
+      "a": "It marks a balance that has gone below zero and is allowed to stand, so the account is overdrawn rather than simply empty."
+    },
+    {
+      "q": "Where should an overdraft icon appear in a banking app?",
+      "a": "Next to any balance that has gone negative, on account summaries, payment review screens and transaction lists, so the state is visible at a glance."
+    }
+  ]
+}

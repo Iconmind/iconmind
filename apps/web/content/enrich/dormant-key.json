@@ -1,0 +1,24 @@
+{
+  "slug": "dormant-key",
+  "sourceHash": "eb5df091c1723a61",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dormant key icon for unused credential states",
+  "description": "The dormant key icon marks a credential that has gone a long time without use, shown in key inventories and access reviews.",
+  "overview": "A dormant key is a credential that has not been used in a long time but still exists and may still grant access. For anyone building a security product, it is a state worth surfacing, because an unused credential is easy to forget and hard to notice without a marker. It shows up in key inventories, access reviews and account settings where old credentials are listed.",
+  "useCases": [
+    "The status column of a key inventory that flags credentials with no recent use",
+    "An access review checklist where an admin confirms a stale key can be revoked",
+    "The account security settings page listing keys that have gone unused"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dormant key mean?",
+      "a": "It is a credential that has not been used in a long time. The icon marks that state in a list or status column, so an unused key can be found and reviewed."
+    },
+    {
+      "q": "When should the dormant key icon appear instead of a plain key?",
+      "a": "Use it wherever a credential is shown with its usage state, such as an inventory or access review, to separate keys that have gone unused from those still in active use."
+    }
+  ]
+}

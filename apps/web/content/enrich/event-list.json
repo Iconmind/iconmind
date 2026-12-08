@@ -1,0 +1,24 @@
+{
+  "slug": "event-list",
+  "sourceHash": "7949afc9ca9ccde9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event list icon for fired trigger history",
+  "description": "The Event list icon marks the ordered record of events that have fired, used in automation logs and trigger history.",
+  "overview": "When a product runs automations, people need to see which events actually fired and in what order. The event list icon marks that record: a card with rows under its bolt, standing for fired events kept in sequence. It appears wherever a team reviews trigger history, from a run log to a panel listing recent activity.",
+  "useCases": [
+    "The run history panel of an automation builder, listing each trigger that fired",
+    "A trigger log table row that opens the details of one fired event",
+    "The activity feed on a workflow dashboard, showing recent automation runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Event list icon mean?",
+      "a": "It stands for the events that have fired, in order: a card with rows under its bolt. Use it wherever a product shows a record of triggers that ran."
+    },
+    {
+      "q": "Where should an event list icon go in an automation interface?",
+      "a": "Put it on the control or heading that opens the fired events record, such as a run history panel, a trigger log table or an activity feed on a workflow dashboard."
+    }
+  ]
+}

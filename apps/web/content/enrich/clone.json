@@ -1,0 +1,24 @@
+{
+  "slug": "clone",
+  "sourceHash": "eae5ad9d4ff9b456",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Clone icon for a full repository copy",
+  "description": "A clone icon marks the action that takes a full copy of a repository, its history and all its branches, as shown in git tools.",
+  "overview": "Clone means taking a full copy of a repository, its history and all its branches, so a developer can work on it locally. In a product it shows up wherever someone starts from an existing project, such as a repository page or a setup screen. People also search for it as git clone or a local copy.",
+  "useCases": [
+    "The clone button on a repository page, next to the remote URL",
+    "A first-run setup screen that offers to pull down an existing project",
+    "The checkout step in a version-control client after choosing a branch"
+  ],
+  "faqs": [
+    {
+      "q": "What does the clone icon mean?",
+      "a": "It stands for taking a full copy of a repository, its history and all its branches, so the whole project comes across rather than a single file or commit."
+    },
+    {
+      "q": "Where should a clone icon go in a version-control interface?",
+      "a": "Put it on the control that starts a local copy, such as the clone button on a repository page or the step that pulls down an existing project during setup."
+    }
+  ]
+}

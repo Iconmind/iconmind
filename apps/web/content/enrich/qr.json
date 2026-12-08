@@ -1,0 +1,24 @@
+{
+  "slug": "qr",
+  "sourceHash": "966a1ca4b58dc9f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "QR code icon for scan and link actions",
+  "description": "A QR code icon stands for a square a camera reads to open a link or a payload. It marks scan and share actions in an interface.",
+  "overview": "A QR code gives someone a way to move from a screen to a link or a payload by pointing a camera at a square. In a product it marks the controls that show, scan or share that code, so people know a camera read is what happens next. It also turns up wherever a link needs to travel from one device to another.",
+  "useCases": [
+    "The scan button on a mobile app that opens a link from a printed square",
+    "A share panel that shows a code for opening the same page on another device",
+    "The camera step of an event check-in screen that reads a code from a ticket"
+  ],
+  "faqs": [
+    {
+      "q": "What does a QR code icon mean in an interface?",
+      "a": "It marks a square that a camera can read to open a link or a payload. Placed on a button or a share panel, it tells people that scanning is the action available there."
+    },
+    {
+      "q": "When should I use a QR code icon instead of a barcode icon?",
+      "a": "Use it when the code is the square kind a camera reads to open a link or a payload. A barcode icon suits the striped code read by a scanner at a till or a warehouse."
+    }
+  ]
+}

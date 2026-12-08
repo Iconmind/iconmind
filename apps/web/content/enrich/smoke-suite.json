@@ -1,0 +1,24 @@
+{
+  "slug": "smoke-suite",
+  "sourceHash": "e76ee93870cc6d5a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Smoke suite icon for quick build sanity checks",
+  "description": "A smoke suite icon marks the small set of tests that confirm a build starts and core paths respond before deeper checks run.",
+  "overview": "A smoke suite is the short run of checks a team does right after a build or deploy to confirm the basics still work. In a product it appears wherever CI results, release gates or deploy status are shown, so people can see quickly whether the app boots and responds. Searchers often arrive asking does it boot, which is exactly the question this label answers.",
+  "useCases": [
+    "The post-deploy status panel that reports whether the smoke suite passed",
+    "A release checklist step that blocks promotion when the smoke suite fails",
+    "The CI pipeline stage summary showing smoke tests before the full test run"
+  ],
+  "faqs": [
+    {
+      "q": "What does a smoke suite check?",
+      "a": "It covers the small set of tests that confirm the basics work: that the build starts and the main paths respond. If it fails, deeper tests are usually not worth running yet."
+    },
+    {
+      "q": "When should the smoke suite run in a pipeline?",
+      "a": "Right after a build or deploy, before the full test run. It gives a fast answer on whether the release is worth testing further."
+    }
+  ]
+}

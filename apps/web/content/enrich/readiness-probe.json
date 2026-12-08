@@ -1,0 +1,24 @@
+{
+  "slug": "readiness-probe",
+  "sourceHash": "33869894d45e6846",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Readiness probe icon for pod traffic",
+  "description": "A readiness probe icon stands for a pod that is ready to serve traffic, used in deployment and endpoint status views.",
+  "overview": "A readiness probe tells an orchestrator whether a pod should receive traffic, so a failing check removes it from the endpoint list until it passes again. In a product, the concept appears wherever teams watch deployments: pod status tables, service endpoint lists and rollout progress screens. It answers a plain question for an on-call engineer: is this container ready to serve, or should traffic go elsewhere?",
+  "useCases": [
+    "The pod status column of a Kubernetes workload dashboard",
+    "A service endpoint list showing which containers are ready to serve",
+    "The rollout progress screen during a deployment, next to each pod"
+  ],
+  "faqs": [
+    {
+      "q": "What does a readiness probe check?",
+      "a": "It checks whether a pod's container is ready to take traffic. When the check fails, the pod is kept out of the endpoint list until it passes again."
+    },
+    {
+      "q": "How is a readiness probe different from a health check?",
+      "a": "A health check is the general idea of testing whether something works. A readiness probe is the specific check that decides if a pod is ready to serve traffic right now."
+    }
+  ]
+}

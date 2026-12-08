@@ -1,0 +1,24 @@
+{
+  "slug": "semantic-chunk",
+  "sourceHash": "d67abcb4b6800eda",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Semantic chunk icon for meaning-aware splits",
+  "description": "A semantic chunk icon marks the point where a passage is cut because the meaning changes, used in chunking and retrieval screens.",
+  "overview": "A semantic chunk is a passage split where the meaning shifts, not at an arbitrary character count or page break. For teams building retrieval and search features, the concept decides how documents get divided before embedding, so each piece stays a coherent passage about one topic. It appears in chunking settings, preview panes and boundary review screens.",
+  "useCases": [
+    "The chunk preview pane in a retrieval pipeline editor",
+    "A boundary marker on a split document in a chunking view",
+    "Chunking settings where split strategy is chosen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a semantic chunk mean in a RAG pipeline?",
+      "a": "It is a passage cut at a point where the meaning changes, so the split follows topic shifts instead of a fixed length or a page end. Each chunk then holds one coherent passage."
+    },
+    {
+      "q": "When should I use a semantic split instead of a fixed-size split?",
+      "a": "Use a semantic split when the text has clear topic shifts you want kept apart, since cutting at those boundaries keeps each chunk about one subject. A fixed-size split ignores meaning and can cut a passage in half."
+    }
+  ]
+}

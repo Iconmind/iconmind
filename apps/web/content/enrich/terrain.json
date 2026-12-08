@@ -1,0 +1,24 @@
+{
+  "slug": "terrain",
+  "sourceHash": "4a619840a5ce0829",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Terrain icon for relief and ground shape maps",
+  "description": "A terrain icon stands for the shape of the ground, hills and valleys included, and appears in map layers and route planning screens.",
+  "overview": "Terrain covers the shape of the ground: hills, valleys and the relief of a landscape. In a product it usually marks a map layer, a route profile or a place where elevation matters to the user. People also search for it as topography or ground shape.",
+  "useCases": [
+    "The relief layer toggle in a hiking or trail map",
+    "The elevation profile panel of a route planner",
+    "A trip planning screen that lists the terrain along a route"
+  ],
+  "faqs": [
+    {
+      "q": "What does the terrain icon represent?",
+      "a": "It represents the shape of the ground, hills and a valley, so it reads as relief or topography rather than a single landmark."
+    },
+    {
+      "q": "Where should a terrain icon go in a map interface?",
+      "a": "Next to a layer toggle, an elevation profile or a route summary, anywhere the user needs to see or switch the shape of the ground."
+    }
+  ]
+}

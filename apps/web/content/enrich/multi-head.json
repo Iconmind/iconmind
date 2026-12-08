@@ -1,0 +1,24 @@
+{
+  "slug": "multi-head",
+  "sourceHash": "d9af271e41b2d3c8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Multi-head icon for attention heads",
+  "description": "Model configuration screens use the multi-head icon to stand for several attention heads running from one core in parallel.",
+  "overview": "Multi-head attention lets a transformer model read its input through several attention heads at once, each one learning a different relation, then combine the results. For anyone building or inspecting a model, the concept shows up wherever attention is configured or explained: the layer settings, the architecture diagram, the notes on how a model was trained.",
+  "useCases": [
+    "The attention settings panel of a model configuration screen",
+    "An architecture diagram showing attention heads branching from one core",
+    "A tooltip explaining parallel attention heads in a transformer model"
+  ],
+  "faqs": [
+    {
+      "q": "What does multi-head mean in a transformer?",
+      "a": "It means the model runs several attention heads in parallel from one core, so each head can pick up a different relation in the input before the results are combined."
+    },
+    {
+      "q": "Where should the multi-head icon appear in a model UI?",
+      "a": "Next to any control or label that sets the number of attention heads, and in architecture diagrams or notes that explain how attention is split across heads."
+    }
+  ]
+}

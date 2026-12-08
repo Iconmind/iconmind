@@ -1,0 +1,24 @@
+{
+  "slug": "pause",
+  "sourceHash": "8f1c9294c6f8c51a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pause icon to hold playback",
+  "description": "Pause icon marks a control that suspends playback or a running process without ending it, common in media players.",
+  "overview": "Pause means stopping something for now without ending it, so the user can pick up where they left off. In a product it marks the control that suspends playback or a running process, and it shows the state while that thing is held. People also search for it as hold or suspend, which is the same idea: the work stays open, just waiting.",
+  "useCases": [
+    "The transport bar of an audio or video player, next to play and stop",
+    "A running import or export job in a progress panel, with a resume option",
+    "A live dashboard feed that a user suspends while reading a chart"
+  ],
+  "faqs": [
+    {
+      "q": "What does a pause icon mean?",
+      "a": "It marks a control that holds playback or a running process where it is, without ending it. The user can resume from the same point later."
+    },
+    {
+      "q": "When should I show a pause icon instead of stop?",
+      "a": "Use pause when the action suspends the work and keeps it resumable. Stop ends the process, so the two controls should not be swapped."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "operator-k8s",
+  "sourceHash": "d5b793fe10dbdc6f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Operator icon for Kubernetes reconcile loops",
+  "description": "The operator icon marks a controller that reconciles state continuously, used in cluster dashboards and resource status panels.",
+  "overview": "An operator is a controller that watches a resource and keeps reconciling it until the live state matches the desired state. Teams building on Kubernetes use the term for custom controllers that encode operational knowledge, so the icon turns up wherever that loop is configured or observed. Searches for reconcile loop and desired state often lead here.",
+  "useCases": [
+    "The custom resource status panel in a cluster dashboard",
+    "A reconcile loop indicator on an operator detail page",
+    "The controller settings section of an orchestration console"
+  ],
+  "faqs": [
+    {
+      "q": "What does the operator icon represent?",
+      "a": "It represents a controller that keeps reconciling until the state it observes matches the desired state, the loop that defines an operator in orchestration tooling."
+    },
+    {
+      "q": "Where does an operator icon belong in an interface?",
+      "a": "Next to custom resource status, reconcile state or controller settings, so people can tell a managed resource apart from one configured by hand."
+    }
+  ]
+}

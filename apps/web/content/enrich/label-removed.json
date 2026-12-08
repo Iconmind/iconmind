@@ -1,0 +1,24 @@
+{
+  "slug": "label-removed",
+  "sourceHash": "a4cc83a2a2d8abaf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Label removed icon for untagging items",
+  "description": "The Label removed icon marks a tag that has been taken off an item, shown in lists and detail views where tags can be cleared.",
+  "overview": "Label removed covers the moment a tag comes off an item, so people can see that an item no longer carries a tag. It appears in tag lists, detail views and confirmation messages where untagging happens, and it pairs with the untag action itself.",
+  "useCases": [
+    "The untag button beside each tag in an item's tag list",
+    "A confirmation message after a tag is removed from a record",
+    "The empty state of a tag list once every tag has been cleared"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Label removed icon mean?",
+      "a": "It shows a label with an X inside, meaning a tag has been taken off an item and removed. Use it wherever untagging happens."
+    },
+    {
+      "q": "When should I use this instead of a plain tag icon?",
+      "a": "Use it for the untag action or the state after a tag is removed. A plain tag icon fits adding or showing a tag that is still attached."
+    }
+  ]
+}

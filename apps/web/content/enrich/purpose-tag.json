@@ -1,0 +1,24 @@
+{
+  "slug": "purpose-tag",
+  "sourceHash": "92089f924840a2cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Purpose tag icon for processing purpose labels",
+  "description": "A purpose tag icon stands for the stated reason a record was collected, shown beside consent entries and data inventory rows.",
+  "overview": "A purpose tag records why a piece of data was collected, so the reason travels with the record instead of living in someone's memory. Product teams put it on consent records, data inventory rows and processing registers, where each entry needs a stated purpose attached to it. It is also searched as a processing purpose label.",
+  "useCases": [
+    "The purpose field on a consent record in a privacy dashboard",
+    "A data inventory table where each row carries a processing purpose label",
+    "The review step of a data collection request, confirming why the record is held"
+  ],
+  "faqs": [
+    {
+      "q": "What does a purpose tag record?",
+      "a": "It records the reason a record was collected, written on the record itself so the stated purpose stays attached to the data wherever it is listed or reviewed."
+    },
+    {
+      "q": "Where does a purpose tag appear in a privacy tool?",
+      "a": "Beside consent entries, on data inventory rows and in processing registers, wherever an entry needs its stated reason shown next to the data it applies to."
+    }
+  ]
+}

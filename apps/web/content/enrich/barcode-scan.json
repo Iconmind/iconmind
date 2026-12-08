@@ -1,0 +1,24 @@
+{
+  "slug": "barcode-scan",
+  "sourceHash": "74ff879bf9da2cb1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Barcode scan icon for reading product codes",
+  "description": "The barcode scan icon stands for reading a product by its code, and it marks the lookup step in checkout and stock screens.",
+  "overview": "Barcode scan covers the moment a product is identified by reading its code, which is the step that turns a physical item into a record a system can act on. In a product it shows up wherever staff or customers bring a code into the software: point of sale, stock counts, receiving and order lookup. Searchers also arrive with scan barcode and scanner in mind, so the icon should read clearly at the control that starts the read.",
+  "useCases": [
+    "The scan control on a point of sale screen, next to the field for a product code",
+    "Stock count rows in a warehouse app, marking items that still need reading",
+    "The receiving step of an order, where an incoming product is matched to its code"
+  ],
+  "faqs": [
+    {
+      "q": "What does the barcode scan icon mean?",
+      "a": "It stands for reading a product by its code. The bracket pair with bars between shows a code being captured, so the icon marks the action or the state where a product is identified."
+    },
+    {
+      "q": "Where should a barcode scan icon go in an interface?",
+      "a": "Put it on the control that starts a read, or beside a field that takes a product code. It also fits stock count rows and receiving steps where an item is matched to its code."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "call-stack",
+  "sourceHash": "5af779456835a0ae",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Call stack icon for debugger frames",
+  "description": "A call stack icon represents the frames a debugger walks when execution pauses, used in debugger panels and crash reports.",
+  "overview": "A call stack is the ordered list of frames a program is executing at any moment, and a debugger walks it to show how execution reached the current line. In a product, the concept appears wherever developers inspect a paused session or read a stack trace: the frames panel, the crash report, and the step controls that move between frames.",
+  "useCases": [
+    "The frames list in a debugger panel while execution is paused",
+    "A crash report detail view that shows the stack trace of a failure",
+    "Step controls that move up and down the call stack during a session"
+  ],
+  "faqs": [
+    {
+      "q": "What does a call stack icon mean in a debugger?",
+      "a": "It marks the list of frames a debugger walks, from the current function outward, so a developer can see how execution reached the line where it paused."
+    },
+    {
+      "q": "Is a call stack the same as a stack trace?",
+      "a": "A stack trace is the printed record of the call stack at a moment in time, such as when an error is thrown. The call stack is the live set of frames the debugger walks."
+    }
+  ]
+}

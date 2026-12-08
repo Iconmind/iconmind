@@ -1,0 +1,24 @@
+{
+  "slug": "coverage-branch",
+  "sourceHash": "4015970ebc45e563",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Branch coverage icon for test coverage reports",
+  "description": "Branch coverage icon marking the report that shows both sides of every if, so a team can see which conditions were run.",
+  "overview": "Branch coverage tells a team which decisions in the code were run on both sides, not just once. It appears in coverage reports and test dashboards, where each condition is listed with the branches that were taken. Teams use it to find decisions that only ever ran one way.",
+  "useCases": [
+    "The coverage summary panel in a test report",
+    "A file row showing condition coverage per module",
+    "The empty state when no branch data has been collected yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does branch coverage mean in a test report?",
+      "a": "It records which decisions in the code were run on both sides, so a report can show the conditions that only ever took one path."
+    },
+    {
+      "q": "Is branch coverage the same as condition coverage?",
+      "a": "People search for both terms, and the icon marks the same idea: the report of decisions and the branches taken on each side of an if."
+    }
+  ]
+}

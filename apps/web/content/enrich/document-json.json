@@ -1,0 +1,24 @@
+{
+  "slug": "document-json",
+  "sourceHash": "3c229eef48b8a442",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document JSON icon for structured data files",
+  "description": "The Document JSON icon marks a file of structured data written as text, shown wherever a project lists config files or data exports.",
+  "overview": "A JSON file holds structured data as plain text, so a product that reads or writes configuration, exports or saved records needs a way to show that file type at a glance. The Document JSON icon appears in file trees, upload fields and attachment lists, giving structured data files a mark that separates them from images, documents and code. Developers also search for it as file-braces when they want the braces to read as JSON rather than as generic text.",
+  "useCases": [
+    "The file type column in a project explorer that lists config files",
+    "An upload field that accepts structured data files for import",
+    "The attachment list on a record that stores its settings as JSON"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Document JSON icon represent?",
+      "a": "It represents a JSON file: structured data written as text. The braces on the document are the shorthand developers read as JSON, so the icon marks a data file rather than a plain text note."
+    },
+    {
+      "q": "Where should a JSON file icon appear in an interface?",
+      "a": "Anywhere a file of structured data is listed or chosen: a project tree, an import dialog, an attachment list or a settings screen that points to a config file."
+    }
+  ]
+}

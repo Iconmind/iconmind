@@ -1,0 +1,24 @@
+{
+  "slug": "page-resolve",
+  "sourceHash": "d47a74440a6b5f49",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Resolve page icon for closing an on-call alert",
+  "description": "A Resolve page icon shows a page has been cleared. Put it on the button that closes an alert after the fix.",
+  "overview": "On-call teams need a clear way to close an alert once the underlying cause is fixed. The Resolve page icon represents that final step: the alarm bell with a check in it, showing the page has stopped ringing. It appears on incident screens and alert lists wherever someone confirms a page is cleared.",
+  "useCases": [
+    "The button that clears an active page in an on-call incident view",
+    "A status label on an alert list showing the page resolved",
+    "The confirmation step after an engineer fixes the cause of a page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Resolve page icon mean?",
+      "a": "It shows the alarm bell with a check in it, meaning the cause of the page is fixed and it stops ringing. Use it wherever an alert is closed out."
+    },
+    {
+      "q": "When should I use the Resolve page icon instead of a plain bell?",
+      "a": "Use it for the action that clears a page, not for the alert itself. A plain bell marks an active page; this icon marks the point where the page is resolved."
+    }
+  ]
+}

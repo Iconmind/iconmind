@@ -1,0 +1,24 @@
+{
+  "slug": "home-wifi",
+  "sourceHash": "0eddfa0a049d60fc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Home wifi icon for household network signal",
+  "description": "The home wifi icon stands for a wireless network covering a household, and it appears in setup screens and connection status rows.",
+  "overview": "Home wifi covers the wireless network that runs through a household, the one people join when they are at home. In a product it marks the step where a device or account is linked to that network, and the state that shows the link is up. Searchers also arrive by way of the house network, so the icon reads as a signal under a roof rather than a general connection symbol.",
+  "useCases": [
+    "The network selection step in a smart home device setup flow",
+    "A connection status row on a household router admin screen",
+    "The empty state shown when no home network has been saved yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the home wifi icon mean?",
+      "a": "It shows the signal under the roof: a wireless network that covers a household, used to mark the home network rather than a general connection."
+    },
+    {
+      "q": "When should I use the home wifi icon instead of a general wifi icon?",
+      "a": "Use it when the network in question is the one inside a home, such as during device setup or in a status row for the house network. A general wifi icon fits public or unspecified networks."
+    }
+  ]
+}

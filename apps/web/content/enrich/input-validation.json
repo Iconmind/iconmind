@@ -1,0 +1,24 @@
+{
+  "slug": "input-validation",
+  "sourceHash": "b81af3917c459115",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Input validation icon for checked form data",
+  "description": "The input validation icon marks data checked before the server takes it, such as a sign-up form or an API request handler.",
+  "overview": "Input validation covers the checks that run on what a user or client sends before the server acts on it: required fields, allowed values and expected formats. Teams use it to label the validation step in a form flow, the error state beside a rejected field, or the allowlist rules applied to an API request.",
+  "useCases": [
+    "The validation step of a sign-up form, shown beside a field that failed its check",
+    "An error state on a checkout form where the submitted value is rejected",
+    "The allowlist rules section of an API request handler's settings"
+  ],
+  "faqs": [
+    {
+      "q": "What does the input validation icon mean?",
+      "a": "It stands for data checked before the server takes it, covering required fields, allowed values and expected formats on anything a user or client submits."
+    },
+    {
+      "q": "When should I use the input validation icon instead of an error icon?",
+      "a": "Use it to label the validation step itself, such as the check applied to a form or request. An error icon marks the failure after a check has already run."
+    }
+  ]
+}

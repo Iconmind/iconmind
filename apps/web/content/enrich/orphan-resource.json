@@ -1,0 +1,24 @@
+{
+  "slug": "orphan-resource",
+  "sourceHash": "80427f9c145b1123",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Orphan resource icon for unused cloud spend",
+  "description": "An orphan resource icon marks an asset that is still billed but no longer used, shown in cost and cleanup views.",
+  "overview": "An orphan resource is an asset that still exists and still appears on the bill, but nothing in the environment uses it. For teams building a cloud product, that means a cost view has to separate spend that does work from spend that only sits there. The icon appears in cost dashboards, cleanup lists and inventory screens where someone decides what to delete.",
+  "useCases": [
+    "The unused volumes section of a cloud cost dashboard",
+    "A cleanup queue listing assets with no attached instance",
+    "The warning badge on an inventory row that has no owner"
+  ],
+  "faqs": [
+    {
+      "q": "What counts as an orphan resource?",
+      "a": "An asset that is still billed but nothing uses, such as a volume left behind after its instance is deleted. It keeps costing money until someone finds and removes it."
+    },
+    {
+      "q": "When should an orphan resource icon appear in a cost view?",
+      "a": "Use it where a row or card shows spend that no workload accounts for, so a reader can tell unused assets apart from resources that are in active use."
+    }
+  ]
+}

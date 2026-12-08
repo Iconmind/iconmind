@@ -1,0 +1,24 @@
+{
+  "slug": "component-instance",
+  "sourceHash": "85fd255c403d1506",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Component instance icon for placed symbols",
+  "description": "A component instance icon marks a placed copy of a design component on the canvas, shown in layers panels and design system libraries.",
+  "overview": "A component instance is a placed copy of a design component that stays linked to its source, so edits to the main component flow through to every instance. Teams building a design system use the concept to keep repeated elements consistent across screens. In a product, it shows up in layer panels, asset browsers and anywhere a placed symbol needs to be told apart from its master.",
+  "useCases": [
+    "The layers panel entry for a placed button symbol on a design canvas",
+    "An asset browser row where a linked component copy is listed",
+    "The properties panel state shown when a designer selects a symbol instance"
+  ],
+  "faqs": [
+    {
+      "q": "What does a component instance icon mean in a design tool?",
+      "a": "It marks a copy of a design component that has been placed on the canvas and stays linked to the main component, so changes to the source can update the copy."
+    },
+    {
+      "q": "How is a component instance different from the main component?",
+      "a": "The main component defines the element, while an instance is a placed copy that follows it. The icon helps tell the linked copy apart from its source in layer lists and libraries."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "nerf",
+  "sourceHash": "0013fa4f82e4cff2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Radiance field icon for neural rendering views",
+  "description": "Rendering a novel view from a trained scene: the radiance field icon marks the render control in a 3D viewer.",
+  "overview": "A radiance field is a learned representation of a scene that can be rendered from new camera positions. For a product team, the concept matters when a viewer or pipeline has to show a scene from angles the captured images never covered. It shows up in 3D viewers, training dashboards and export steps for novel view synthesis.",
+  "useCases": [
+    "The render button in a 3D scene viewer that draws a view from a trained radiance field",
+    "A training dashboard row showing the current neural radiance field run",
+    "The novel view synthesis step in a scene export pipeline"
+  ],
+  "faqs": [
+    {
+      "q": "What does a radiance field icon represent?",
+      "a": "It represents rays converging on a point and leaving as one, the way a neural radiance field renders a view from sampled rays."
+    },
+    {
+      "q": "Where does a radiance field icon appear in a product?",
+      "a": "Usually next to render controls in a 3D viewer, on training run rows, or at the novel view synthesis step of an export."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "anomaly-band",
+  "sourceHash": "d4b2db1735f5e150",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Anomaly band icon for outlier detection charts",
+  "description": "The anomaly band icon marks a point outside the expected corridor, used in alert lists and chart tooltips.",
+  "overview": "An anomaly band represents the expected corridor of values and the single point that falls outside it, a common way to show an outlier in a time series. In a product, it appears wherever teams need to separate normal variation from something that needs attention, such as a monitoring chart or an alert summary. The icon gives that idea a compact visual cue, often searched as confidence band or out of bounds.",
+  "useCases": [
+    "The threshold settings panel where analysts define the expected range for a metric",
+    "A chart legend entry that explains the shaded corridor and the escaped point",
+    "The alert list row for a data point that falls outside its bounds"
+  ],
+  "faqs": [
+    {
+      "q": "What does the anomaly band icon mean?",
+      "a": "It shows an expected corridor of values with one point that has escaped it, representing an outlier or out of bounds reading in a chart."
+    },
+    {
+      "q": "Where should I use the anomaly band icon in an interface?",
+      "a": "Use it in chart legends, threshold settings and alert rows to mark data that falls outside the expected range."
+    }
+  ]
+}

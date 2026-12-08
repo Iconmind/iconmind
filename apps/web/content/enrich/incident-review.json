@@ -1,0 +1,24 @@
+{
+  "slug": "incident-review",
+  "sourceHash": "f3cb35f2676b7ce4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Incident review icon for postmortem write-ups",
+  "description": "On a postmortem list or incident page, the incident review icon marks the write-up a team reads together.",
+  "overview": "An incident review is the written record of what happened during an outage, kept so the team can read it together afterwards. In a product it appears wherever incidents are tracked: a list of past reviews, a detail page for one incident, or a link from an alert to its write-up. Teams often run these sessions as a blameless review, so the icon should read as a document to open and discuss, not a warning.",
+  "useCases": [
+    "The postmortem list in an incident dashboard, next to each closed incident",
+    "A link from an alert detail page to its written incident review",
+    "The empty state of a team's review history before any incident is logged"
+  ],
+  "faqs": [
+    {
+      "q": "What does the incident review icon mean?",
+      "a": "It stands for the written record of an incident that a team reads together after the fact, the document itself rather than the alert or the outage."
+    },
+    {
+      "q": "When should I use it instead of a warning icon?",
+      "a": "Use it for the write-up and the reading of it, such as a postmortem page or a review list. A warning icon suits the live alert, where something is still wrong."
+    }
+  ]
+}

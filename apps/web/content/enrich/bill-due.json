@@ -1,0 +1,24 @@
+{
+  "slug": "bill-due",
+  "sourceHash": "2da688c560215d19",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bill due icon for payment due dates",
+  "description": "A bill due icon shows a payment with a date approaching. It marks upcoming bills in wallet screens, payment lists and reminders.",
+  "overview": "A bill due marks a payment with a date coming up, so the person paying knows what is scheduled and when. In a product it shows up on wallet screens, in lists of scheduled payments and in reminders sent before the date. The same idea covers an upcoming bill and a payment due, which people search for by those names.",
+  "useCases": [
+    "The scheduled payments list in a wallet, next to each bill's date",
+    "A reminder banner shown a few days before a payment due date",
+    "The upcoming bill row on an account summary screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bill due icon mean?",
+      "a": "It stands for a bill whose day is coming, shown as a slip with a clock on it. Use it wherever a payment has a due date attached."
+    },
+    {
+      "q": "Where should a bill due icon go in a wallet interface?",
+      "a": "Place it next to scheduled payments, in reminder banners before a due date, and on account summary rows that list upcoming bills."
+    }
+  ]
+}

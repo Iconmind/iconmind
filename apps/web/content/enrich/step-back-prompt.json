@@ -1,0 +1,24 @@
+{
+  "slug": "step-back-prompt",
+  "sourceHash": "e06adba77ae4eacc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Step-back prompt icon for broader queries",
+  "description": "Step-back prompt icon stands for asking a wider question first, shown in retrieval settings and query configuration screens.",
+  "overview": "Step-back prompting means asking a wider question before the narrow one, so a retrieval system can pull in background that the specific query would miss. In a product it appears wherever someone configures how queries are formed, such as a retrieval settings panel or a query builder, and marks the step where the broader question is generated. Teams also file it under abstract the question when they describe the same technique.",
+  "useCases": [
+    "The query builder step where a broader question is generated before the specific one",
+    "Retrieval settings panel for turning step-back prompting on or off",
+    "Run log entry showing the abstracted question that preceded the final query"
+  ],
+  "faqs": [
+    {
+      "q": "What does a step-back prompt do in retrieval?",
+      "a": "It asks a broader question first, so the system can gather background context before answering the specific query. The icon marks that step in a query builder or retrieval settings panel."
+    },
+    {
+      "q": "Is step-back prompting the same as abstracting the question?",
+      "a": "Yes, abstract the question is another way people describe the same technique: restating a specific query as a wider one so retrieval can reach more relevant context."
+    }
+  ]
+}

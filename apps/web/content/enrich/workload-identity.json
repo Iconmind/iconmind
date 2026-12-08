@@ -1,0 +1,24 @@
+{
+  "slug": "workload-identity",
+  "sourceHash": "4b6443d520eba78f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Workload identity icon for pod identity",
+  "description": "A workload identity icon stands for a pod's own identity to the cloud, used in service account federation and keyless auth settings.",
+  "overview": "Workload identity lets a pod prove who it is to a cloud provider without a key file stored in the cluster. Teams that configure service account federation reach for this symbol when they map a Kubernetes service account to a cloud role. It appears in cluster configuration screens and in the identity sections of deployment settings.",
+  "useCases": [
+    "The service account federation panel in a cluster's identity settings",
+    "A pod details view showing which cloud role the workload assumes",
+    "The keyless auth step of a cloud integration setup wizard"
+  ],
+  "faqs": [
+    {
+      "q": "What does workload identity mean in Kubernetes?",
+      "a": "It is a pod's own identity to the cloud, so the workload authenticates without a key file. A service account is federated with the cloud provider, and the pod presents that identity instead of a stored secret."
+    },
+    {
+      "q": "When would I use the workload identity icon instead of a key icon?",
+      "a": "Use it where access is granted through a federated service account rather than a stored key file. A key icon suits static credentials, while this one marks the keyless auth path a pod takes to the cloud."
+    }
+  ]
+}

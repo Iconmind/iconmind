@@ -1,0 +1,24 @@
+{
+  "slug": "order-failed",
+  "sourceHash": "34b53b3f47b7db48",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Order failed icon for checkout error states",
+  "description": "The order failed icon marks a checkout that did not go through, shown beside the error message on the payment step.",
+  "overview": "When a purchase does not go through, the interface has to say so plainly and point the shopper to what to do next. The order failed icon gives that state a single mark: a cart with a cross, placed next to the message that the order could not be placed. It appears in checkout flows, order history and any status list where a transaction ended in an error.",
+  "useCases": [
+    "The payment error banner shown after a card is declined at checkout",
+    "An order history row where the purchase did not complete",
+    "The status column of an admin list of failed checkout attempts"
+  ],
+  "faqs": [
+    {
+      "q": "What does the order failed icon mean?",
+      "a": "It stands for an order that did not go through. The cart carries a cross, so the mark reads as a checkout that ended in an error rather than a completed purchase."
+    },
+    {
+      "q": "Where should the order failed icon appear?",
+      "a": "Next to the message that tells a shopper the order could not be placed, in order history rows for failed attempts, and in admin lists that track checkout errors."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "stride-model",
+  "sourceHash": "dbe6620580377a32",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "STRIDE icon for threat model categories",
+  "description": "STRIDE icon marks the six threat categories in a threat model. It is used in security review and design documents.",
+  "overview": "STRIDE gives teams a shared vocabulary for the kinds of threat a system can face, from spoofing to tampering, repudiation, information disclosure, denial of service and elevation of privilege. In a product, it shows up wherever a threat model is written, reviewed or tracked, helping architects and reviewers group findings by category rather than by incident. The icon marks those category lists and the screens where each threat is recorded.",
+  "useCases": [
+    "The category column of a threat modelling worksheet in a design review",
+    "A security review dashboard that groups open threats by STRIDE category",
+    "The threat classification step in an architecture review checklist"
+  ],
+  "faqs": [
+    {
+      "q": "What does STRIDE stand for?",
+      "a": "STRIDE is an acronym for six threat categories: spoofing, tampering, repudiation, information disclosure, denial of service and elevation of privilege. The icon represents that set of categories."
+    },
+    {
+      "q": "Where does the STRIDE icon belong in a product?",
+      "a": "It fits screens where threats are listed or grouped by category, such as a threat model worksheet, a security review dashboard or an architecture checklist."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "cache-build",
+  "sourceHash": "fe60d7adf4fbd85d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cache build icon for cache warm and prefill",
+  "description": "A Cache build icon shows a cache being warmed and filled before requests arrive. It suits build and deploy interfaces.",
+  "overview": "A cache build is the step that warms and fills a cache before anyone asks for anything, so the first request does not pay the cost of loading data. Teams building a product show it in build pipelines, deploy screens and infrastructure dashboards where a cache is primed or prefilled as part of a run.",
+  "useCases": [
+    "The cache warm step in a build pipeline view",
+    "A deploy screen showing the cache being prefilled before traffic",
+    "The precompute stage listed in an infrastructure dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Cache build icon mean?",
+      "a": "It represents warming and filling a cache before requests arrive, so data is already there when someone asks for it. The tags warm, prefill and prime describe the same step."
+    },
+    {
+      "q": "Where does a cache build icon belong in an interface?",
+      "a": "Use it wherever a cache is primed as part of a run: build pipeline steps, deploy screens and infrastructure dashboards that show prefill or precompute work."
+    }
+  ]
+}

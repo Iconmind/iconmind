@@ -1,0 +1,24 @@
+{
+  "slug": "agent-model",
+  "sourceHash": "1326487e4dd4f9f9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent model icon for model selection",
+  "description": "The agent model icon stands for the underlying model an agent runs on, shown where a product names or switches that backend.",
+  "overview": "Every agent runs on some underlying model, and this icon marks that relationship in a product. It appears where a team names the backend behind an agent, compares options, or shows which model is currently in use. Use it to make the model selection step legible rather than hiding it in a settings list.",
+  "useCases": [
+    "The model selection dropdown in an agent's configuration panel",
+    "A backend summary card on the agent detail screen",
+    "The LLM field in an agent's setup form, before the first run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent model icon mean?",
+      "a": "It shows an agent beside a model core, standing for the underlying model that the agent runs on. Use it wherever a product refers to that backend."
+    },
+    {
+      "q": "Where does the agent model icon belong in an interface?",
+      "a": "Anywhere the underlying model is named or chosen: model selection controls, agent configuration panels, and summaries that show which backend an agent uses."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "page-turn",
+  "sourceHash": "00b1f02874de723e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Turn the page icon for the next page action",
+  "description": "Use the turn the page icon for the control that advances to the next page in a reader, pager or step sequence.",
+  "overview": "For anyone building a reading or paging interface, the turn the page concept covers the single action of moving forward to the next page. It belongs wherever a reader advances through content: book readers, document viewers, previews and multi-step flows. People often search for it as next-page, so the control should read as forward motion at a glance.",
+  "useCases": [
+    "The next button in an e-book reader toolbar",
+    "A pager control at the foot of a document viewer",
+    "The forward step in a multi-page form or wizard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the turn the page icon mean?",
+      "a": "It stands for moving forward to the next page. The corner lifting suggests a page being turned, so the control reads as an advance action rather than a back or close action."
+    },
+    {
+      "q": "Where should a next-page control sit in a reader?",
+      "a": "Place it where readers expect to advance: beside the back control in a toolbar, or at the edge of the page area. Keep it separate from controls that close or exit the document."
+    }
+  ]
+}

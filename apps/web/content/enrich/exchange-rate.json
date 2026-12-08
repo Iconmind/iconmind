@@ -1,0 +1,24 @@
+{
+  "slug": "exchange-rate",
+  "sourceHash": "27917ff86a2bd163",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Exchange rate icon for fx and currency rates",
+  "description": "Exchange rate icon: it stands for the rate at which one currency converts into another, shown next to amount fields and rate rows.",
+  "overview": "An exchange rate is the value of one currency expressed in another, and it changes as markets move. In a product it shows up wherever money crosses a currency boundary: a transfer form, a pricing table, a wallet balance. The icon gives those places a single marker, so a rate row reads as a rate at a glance.",
+  "useCases": [
+    "The rate line under the amount field on an international transfer form",
+    "A currency pair row in a rates table on a banking dashboard",
+    "The converted total shown beside the original amount at checkout"
+  ],
+  "faqs": [
+    {
+      "q": "What does the exchange rate icon mean?",
+      "a": "It stands for the rate at which one currency converts into another. The coin over a two-way arrow shows a value moving between two currencies, which is why it is also searched as fx rate or conversion rate."
+    },
+    {
+      "q": "Where should an exchange rate icon go in an interface?",
+      "a": "Next to any figure that depends on a currency pair: the rate line on a transfer form, a row in a rates table, or the converted total at checkout. It labels the figure as a rate rather than a fixed amount."
+    }
+  ]
+}

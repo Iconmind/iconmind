@@ -1,0 +1,24 @@
+{
+  "slug": "supply-chain",
+  "sourceHash": "f781b44c79099629",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Supply chain icon for delivery and provenance",
+  "description": "A supply chain icon stands for the chain of dependencies a build passes through. Use it on provenance and delivery screens.",
+  "overview": "A supply chain covers everything a build depends on before it runs: the packages it pulls in, where each one came from, and the steps that carried it to release. Teams use the concept to track provenance and spot a dependency that changed unexpectedly. The icon marks the screens where that chain is listed or checked.",
+  "useCases": [
+    "The dependency chain panel of a build details page",
+    "A provenance check shown on the release approval screen",
+    "The security review queue listing packages awaiting sign-off"
+  ],
+  "faqs": [
+    {
+      "q": "What does a supply chain icon represent in software?",
+      "a": "It stands for the path a piece of software takes before it runs: the dependencies it pulls in, where each came from, and the delivery steps in between. Teams use it to mark provenance and dependency views."
+    },
+    {
+      "q": "Where should a supply chain icon appear in a release dashboard?",
+      "a": "Put it on the screens that list dependencies, show where a build came from, or flag a package that changed. It works as a label on a panel, a tab or a review queue entry."
+    }
+  ]
+}

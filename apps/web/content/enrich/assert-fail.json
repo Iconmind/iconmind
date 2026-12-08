@@ -1,0 +1,24 @@
+{
+  "slug": "assert-fail",
+  "sourceHash": "2c33a641a7983042",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Assert fail icon for failing test results",
+  "description": "The assert fail icon marks the point in a test run where an assertion did not hold, shown beside the failing check in a results list.",
+  "overview": "An assertion is a check a test makes about what the code should do, and when that check does not hold the run reports a failure. For someone building test tooling, the assert fail mark is the clearest signal that a case broke, so it belongs wherever results are listed and triaged. Developers often reach for it when reading an assertion failed message and tracing it back to the case that produced it.",
+  "useCases": [
+    "The results row of a single test case that did not pass its check",
+    "A run summary panel counting failed assertions across a suite",
+    "The inline marker beside an assertion failed message in a test log"
+  ],
+  "faqs": [
+    {
+      "q": "What does the assert fail icon mean?",
+      "a": "It represents an assertion in the code that failed its check, so it marks a test case whose expected condition did not hold during a run."
+    },
+    {
+      "q": "When should I use the assert fail icon instead of a general error icon?",
+      "a": "Use it where the failure comes from a test assertion, such as a results list or a run summary, so the reader knows a check failed rather than a runtime error."
+    }
+  ]
+}

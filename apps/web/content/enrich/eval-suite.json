@@ -1,0 +1,24 @@
+{
+  "slug": "eval-suite",
+  "sourceHash": "3343fe021cb5200c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Eval suite icon for test harness runs",
+  "description": "An eval suite icon stands for a whole battery of checks run together as one harness, shown on the run history and results screens.",
+  "overview": "An eval suite groups a set of checks so they run together as one harness, giving a single result for the whole battery rather than for each check alone. Teams building AI and LLM products use it to track benchmark runs and spot regressions between versions. It appears wherever suites are listed, started or compared over time.",
+  "useCases": [
+    "The run history table where each row is one full eval suite execution",
+    "A regression report comparing suite results across two model versions",
+    "The start button that launches a whole battery of checks as one harness"
+  ],
+  "faqs": [
+    {
+      "q": "What does an eval suite icon represent?",
+      "a": "It represents a whole battery of checks run together as one harness, so the icon marks a grouped run rather than a single test."
+    },
+    {
+      "q": "Where should the eval suite icon appear in a product?",
+      "a": "On screens that list, start or compare suite runs, such as run history, regression reports and the control that launches a battery of checks."
+    }
+  ]
+}

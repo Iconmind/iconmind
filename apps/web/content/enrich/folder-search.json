@@ -1,0 +1,24 @@
+{
+  "slug": "folder-search",
+  "sourceHash": "544d115c7ffc58a8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder search icon for search inside a folder",
+  "description": "Folder search icon: a lookup inside one directory. It marks the field or button that finds a file within that folder.",
+  "overview": "When a product lets people browse a directory, a search that stays inside that folder saves them from scanning the list by hand. The folder search icon labels that control, so the scope of the lookup is clear before anyone types. It appears on file pickers, document managers and any panel that lists the contents of a directory.",
+  "useCases": [
+    "The search field above a file list in a document manager",
+    "A find in directory action in the toolbar of a folder view",
+    "The empty state shown when no file in the open folder matches the query"
+  ],
+  "faqs": [
+    {
+      "q": "What does a folder search icon mean?",
+      "a": "It stands for a search inside one folder: a lookup that finds a file within that directory rather than across every location in the product."
+    },
+    {
+      "q": "When should I use it instead of a general search icon?",
+      "a": "Use it when the lookup is limited to the open directory, as on a file picker or folder view. A general search icon suits queries that span all files."
+    }
+  ]
+}

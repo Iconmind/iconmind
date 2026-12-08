@@ -1,0 +1,24 @@
+{
+  "slug": "checkpoint",
+  "sourceHash": "9e681cc455eb972a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Checkpoint icon for saving model weights",
+  "description": "The checkpoint icon marks weights saved at a moment in training, used wherever a run's saved states are listed.",
+  "overview": "A checkpoint is a model's weights captured exactly as they were at one moment in training, so a run can be picked up again from that point rather than from the start. For anyone building training tooling, the icon labels saved states in a run's history and the actions that create or restore them. Developers also search for it as a snapshot of the weights.",
+  "useCases": [
+    "The saved states list in a training run dashboard",
+    "A save checkpoint button beside the current step count",
+    "The resume point picker shown when restarting a stopped run"
+  ],
+  "faqs": [
+    {
+      "q": "What does a checkpoint icon mean in a training tool?",
+      "a": "It marks a saved copy of a model's weights, captured at a specific moment in training. The icon labels where that saved state is listed, created or restored."
+    },
+    {
+      "q": "When should I use the checkpoint icon instead of a plain save icon?",
+      "a": "Use it where the saved item is a model's weights at a point in training, such as a run's saved states or a resume point. A plain save icon suits ordinary file saving."
+    }
+  ]
+}

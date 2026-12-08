@@ -1,0 +1,24 @@
+{
+  "slug": "folder-key",
+  "sourceHash": "54d44fdb66aa187e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder key icon for credentials directories",
+  "description": "The folder key icon marks the directory where keys and credentials are stored, used in settings and file browsers.",
+  "overview": "A folder key marks the place in a product where keys and credentials live, so people can find the directory that holds secrets without opening it. It appears in file trees, settings screens and admin panels, usually beside a path or a storage location. Developers often search for it as a secrets folder when they are wiring up configuration.",
+  "useCases": [
+    "The credentials directory row in a project settings file tree",
+    "A storage location picker in an admin panel for key files",
+    "The empty state of a secrets folder before any key is added"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder key icon mean?",
+      "a": "It represents a folder that holds keys and credentials, so the directory is recognisable as the place where secrets are kept."
+    },
+    {
+      "q": "Where should a folder key icon appear in an interface?",
+      "a": "Beside the directory that stores keys and credentials, in a file tree, a settings path or an admin panel listing storage locations."
+    }
+  ]
+}

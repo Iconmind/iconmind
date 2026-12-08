@@ -1,0 +1,24 @@
+{
+  "slug": "chunk-overlap",
+  "sourceHash": "984e2cd8bb1f96ba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chunk overlap icon for sliding window setup",
+  "description": "Chunk overlap icon stands for the shared text between neighbouring chunks, keeping context across a boundary.",
+  "overview": "When a document is split into chunks, the overlap is the stretch of text that two neighbouring chunks both contain, so meaning is not cut off at a boundary. For anyone building a retrieval pipeline, it is the setting that trades index size against how much context survives each split. It shows up in chunking configuration panels, next to stride and window controls, and in diagrams that explain how a sliding window moves through a document.",
+  "useCases": [
+    "The chunking settings panel where stride and window size are set",
+    "A retrieval pipeline diagram showing a sliding window across a document",
+    "The boundary preview that highlights text two neighbouring chunks share"
+  ],
+  "faqs": [
+    {
+      "q": "What does chunk overlap mean?",
+      "a": "It is the stretch of text that two neighbouring chunks both contain. The shared part keeps context from being lost when a document is split at a boundary."
+    },
+    {
+      "q": "How is chunk overlap related to stride and a sliding window?",
+      "a": "Stride and sliding window describe how the split moves through the text, and the overlap is the shared stretch that movement leaves between neighbouring chunks."
+    }
+  ]
+}

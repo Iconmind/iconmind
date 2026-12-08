@@ -1,0 +1,24 @@
+{
+  "slug": "savings-plan",
+  "sourceHash": "9fe8e36b171da3cf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Savings plan icon for committed use discount",
+  "description": "Use the savings plan icon wherever a discount is tied to a reserved commitment on cloud cost screens.",
+  "overview": "A savings plan is a billing arrangement where a team commits to a reserved level of usage and pays less per unit in return. In a cloud console it shows up next to pricing pages, cost summaries and purchase flows, so people can tell a committed rate apart from on-demand spend. It is also searched as reserved instances or committed use.",
+  "useCases": [
+    "The commitment selector on a cloud pricing page, next to on-demand rates",
+    "A cost summary row that separates committed spend from on-demand spend",
+    "The confirmation step when a team buys a one year savings plan"
+  ],
+  "faqs": [
+    {
+      "q": "What does a savings plan icon mean?",
+      "a": "It represents a reserved commitment: a team agrees to a set level of usage and gets a discount on compute in return. The icon marks where that committed rate appears."
+    },
+    {
+      "q": "Where does the savings plan icon appear in a cloud console?",
+      "a": "It turns up on pricing pages, cost summaries and purchase flows, usually beside a committed rate or a reserved instance option, so committed spend is easy to tell apart from on-demand spend."
+    }
+  ]
+}

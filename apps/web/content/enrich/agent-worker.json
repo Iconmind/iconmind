@@ -1,0 +1,24 @@
+{
+  "slug": "agent-worker",
+  "sourceHash": "a5abdd371e160af3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Worker agent icon for sub-agent tasks",
+  "description": "Worker agent icon for the sub-agent that runs one assigned task inside a multi-agent setup, used in orchestration views.",
+  "overview": "In a multi-agent system, a worker agent is the child agent that takes one piece of the work handed down by an orchestrator and carries it out. The icon marks that role wherever a product shows which agent owns a task, so people can tell the delegated piece from the parent job. It fits orchestration views, run logs and task boards where several agents work at once.",
+  "useCases": [
+    "The task assignment row in a multi-agent orchestration view",
+    "A run log entry showing which sub-agent handled a step",
+    "The agent list on a task board where each child agent owns one item"
+  ],
+  "faqs": [
+    {
+      "q": "What does the worker agent icon mean?",
+      "a": "It stands for the agent that does the piece it was given: a sub-agent, also called a child agent or task agent, running one assigned task inside a larger multi-agent job."
+    },
+    {
+      "q": "When should I use the worker agent icon instead of a general agent icon?",
+      "a": "Use it when the point is the delegated role, such as a task list or orchestration view where a child agent owns one piece of work rather than the whole job."
+    }
+  ]
+}

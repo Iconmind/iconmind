@@ -1,0 +1,24 @@
+{
+  "slug": "refund-deny",
+  "sourceHash": "8a365db23c6252d2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Deny refund icon for rejected refund requests",
+  "description": "A deny refund icon stands for a refund that was refused. Use it in merchant dashboards where staff reject a refund request.",
+  "overview": "A deny refund means a customer's request to send money back has been turned down, so the payment stays with the merchant. Product teams use the symbol to label the action that rejects a request and the status that follows it. It also fits order and payment screens where a refused refund needs a clear marker.",
+  "useCases": [
+    "The reject action on a pending refund request in a merchant dashboard",
+    "The status badge shown on an order after a refund is refused",
+    "The confirmation dialog before a support agent denies a refund"
+  ],
+  "faqs": [
+    {
+      "q": "What does the deny refund icon mean?",
+      "a": "It represents a refund request that has been turned down, so the money is not sent back. The receipt with money going back and a cross makes the refusal clear next to the action or status."
+    },
+    {
+      "q": "Where should a refund denied status appear?",
+      "a": "Place it on the order or payment record once a request is rejected, and beside the control staff use to refuse a refund. The label keeps the outcome visible to anyone reviewing the account."
+    }
+  ]
+}

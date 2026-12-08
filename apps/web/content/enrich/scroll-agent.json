@@ -1,0 +1,24 @@
+{
+  "slug": "scroll-agent",
+  "sourceHash": "0180792cc3ebef4e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scroll agent icon for page scrolling",
+  "description": "An agent that reads down a page like a person is what the scroll agent icon stands for. Use it in agent run lists and browsing steps.",
+  "overview": "A scroll agent reads a page the way a person does, moving down it rather than fetching the whole document at once. For a product team, that means the agent's progress can be shown step by step as it works through a page. It shows up in agent activity panels, run logs and browsing steps where a user follows what the agent has read so far.",
+  "useCases": [
+    "The activity feed of an agent run, marking each step where the agent scrolls further down a page",
+    "A browsing step in a task timeline that shows the agent reading past the first screen",
+    "The status label on a page-reading job that is still moving down the document"
+  ],
+  "faqs": [
+    {
+      "q": "What does the scroll agent icon mean?",
+      "a": "It stands for an agent that reads the way people read, scrolling down a page as it goes. It is used to mark that kind of browsing step in agent interfaces."
+    },
+    {
+      "q": "Where should a scrolling agent icon appear in an interface?",
+      "a": "Put it where a user follows agent progress: activity feeds, run logs and browsing steps. It marks the point where the agent scrolls down a page rather than finishing it in one pass."
+    }
+  ]
+}

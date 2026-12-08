@@ -1,0 +1,24 @@
+{
+  "slug": "table-scan",
+  "sourceHash": "6ef2514fe290b0b6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Table scan icon for reading every row",
+  "description": "Reading every row because no index applies is what the table scan icon stands for, as seen in query plan and tuning screens.",
+  "overview": "A table scan means the database reads every row in a table because no index could serve the query. For anyone building data tools, it marks the step worth investigating in a query plan, where a sequential scan often explains slow response on large tables. It also appears in monitoring views and tuning advice as the signal to check indexes or rewrite the query.",
+  "useCases": [
+    "The plan node list in a query explain view, marking a step that reads the whole table",
+    "A slow query report row where the scan type column shows a full scan",
+    "The performance warning panel of a database dashboard flagging sequential scans"
+  ],
+  "faqs": [
+    {
+      "q": "What does a table scan mean in a query plan?",
+      "a": "It means the database read every row in the table because no index could be used for that query, which is also called a full scan or sequential scan."
+    },
+    {
+      "q": "When should a table scan icon appear in a database tool?",
+      "a": "Wherever a query plan, slow query report or monitoring view shows that a statement read all rows of a table instead of using an index."
+    }
+  ]
+}

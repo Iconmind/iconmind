@@ -1,0 +1,24 @@
+{
+  "slug": "dataset-split",
+  "sourceHash": "5d8ac286e8901f12",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dataset split icon for train and test portions",
+  "description": "Use the dataset split icon to mark where records are divided into a training portion and a held-back test portion in a data pipeline.",
+  "overview": "A dataset split is the step where records are divided so most rows are used for learning and some are held back to be judged on. For anyone building a data pipeline or a model training flow, the icon marks that division point in a configuration screen or a run summary. Teams often search for it as train-test-split when they need to label the portion controls.",
+  "useCases": [
+    "The split ratio control in a model training configuration form",
+    "The summary panel of a data preparation run showing the train and test portions",
+    "A pipeline step card that marks where records are partitioned before evaluation"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dataset split icon mean?",
+      "a": "It stands for dividing a dataset so most rows go to learning and some are held back to be judged on, the common train and test arrangement."
+    },
+    {
+      "q": "Where does a dataset split icon belong in an interface?",
+      "a": "It fits configuration forms, pipeline step cards and run summaries where records are divided into a training portion and a held-back test portion."
+    }
+  ]
+}

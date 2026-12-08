@@ -1,0 +1,24 @@
+{
+  "slug": "rest-endpoint",
+  "sourceHash": "723dca85032b3838",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "REST endpoint icon for API route paths",
+  "description": "A REST endpoint icon marks a path and HTTP verb that together name one operation, used in API reference pages and route lists.",
+  "overview": "A REST endpoint is a path plus an HTTP verb, and together they name one thing a client can do. Teams building or documenting an API use the concept to keep routes, methods and resources aligned, so a reader can tell GET /users from POST /users at a glance. It appears in API reference pages, route tables and request builders.",
+  "useCases": [
+    "The route list in an API reference page, one row per path and verb",
+    "A request builder where the user picks the HTTP verb before sending",
+    "The resource path field in an integration settings screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a REST endpoint icon represent?",
+      "a": "It represents a REST endpoint: a path and a verb that together name one thing to do, such as fetching or creating a resource."
+    },
+    {
+      "q": "Where should the REST endpoint icon appear in API docs?",
+      "a": "Next to each route in a reference page or route table, and in request builders where a path and an HTTP verb are chosen together."
+    }
+  ]
+}

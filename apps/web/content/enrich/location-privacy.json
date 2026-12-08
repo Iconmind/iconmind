@@ -1,0 +1,24 @@
+{
+  "slug": "location-privacy",
+  "sourceHash": "647fcb50b06bf6df",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Location privacy icon for hiding location",
+  "description": "Screens that ask for geolocation consent use the Location privacy icon to show that a position stays on the device.",
+  "overview": "Location privacy covers the choices a product makes about where a person is and who gets to know it. Teams use it when they build consent prompts, sharing toggles and permission screens, so a position stays on the device unless the person agrees to send it. It also appears wherever stored location data is reviewed or cleared.",
+  "useCases": [
+    "The geolocation consent prompt shown the first time an app asks for a position",
+    "A settings row where someone hides their location from a shared map",
+    "The data controls screen where stored location data can be reviewed or deleted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Location privacy icon mean?",
+      "a": "It stands for keeping a person's whereabouts to themselves. The shield says protection and the pin says location, so the icon marks a control or a notice about location data and who can see it."
+    },
+    {
+      "q": "When should I use it instead of a plain pin icon?",
+      "a": "Use it where the point is consent or protection rather than a place on a map, such as a geolocation consent prompt or a setting that hides location. A plain pin suits a map marker or an address field."
+    }
+  ]
+}

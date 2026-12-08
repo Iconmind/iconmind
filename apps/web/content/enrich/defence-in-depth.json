@@ -1,0 +1,24 @@
+{
+  "slug": "defence-in-depth",
+  "sourceHash": "dd0ce687724fdb7c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Defence in depth icon for layered controls",
+  "description": "Security architecture screens use the defence in depth icon to show more than one control standing between an attacker and the data.",
+  "overview": "Defence in depth means a product does not rely on a single control to keep attackers away from data. Teams plan several layers, so a failure in one still leaves another in place. The concept turns up in security architecture diagrams, control coverage reviews and risk registers, where each layer is mapped to the threats it addresses.",
+  "useCases": [
+    "The layered controls section of a security architecture diagram",
+    "A control coverage view that maps each layer to the threats it addresses",
+    "Risk register entries that record which layers protect a given data store"
+  ],
+  "faqs": [
+    {
+      "q": "What does defence in depth mean in security?",
+      "a": "It means placing more than one control between an attacker and the data, so that a single failure does not expose everything. The icon shows this as a shield inside a shield."
+    },
+    {
+      "q": "Is it spelled defence in depth or defense in depth?",
+      "a": "Both spellings are used. Defence in depth is the British form and defense in depth the American one, and people also search for layered security or multiple controls."
+    }
+  ]
+}

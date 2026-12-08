@@ -1,0 +1,24 @@
+{
+  "slug": "forecast-metric",
+  "sourceHash": "5b0eefbe5311e44f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Forecast icon for projected metric trends",
+  "description": "The forecast icon marks a projected metric trend, used on charts and dashboards where a line shows where a value is heading.",
+  "overview": "A forecast tells people where a metric is likely to go next, based on the data collected so far. In a product it marks the part of a chart that is projected rather than measured, so viewers can tell the estimate from the actuals. Teams reach for it when a dashboard needs to show a prediction, a projection or a trend line that extends past the latest reading.",
+  "useCases": [
+    "The projected section of a revenue chart on an analytics dashboard",
+    "A trend panel where the line continues past the latest data point",
+    "The label on a capacity planning view that estimates next month's usage"
+  ],
+  "faqs": [
+    {
+      "q": "What does the forecast icon mean?",
+      "a": "It stands for a projected metric: a line that shows where a value is heading beyond the data already recorded. It marks the estimated part of a chart, separate from measured results."
+    },
+    {
+      "q": "When should I use a forecast icon instead of a plain chart icon?",
+      "a": "Use it when the view shows predicted points rather than only recorded ones, such as a projection or a trend line that extends past the latest reading. A plain chart icon suits historical data with no estimate."
+    }
+  ]
+}

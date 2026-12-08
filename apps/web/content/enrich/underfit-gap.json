@@ -1,0 +1,24 @@
+{
+  "slug": "underfit-gap",
+  "sourceHash": "d8b7dfbc24a08282",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Underfit icon for a model that has not learned",
+  "description": "Training charts use the underfit icon to flag a model that has not learned enough, with both curves still high on the plot.",
+  "overview": "Underfitting is the state where a model has too little capacity or too little training to capture the pattern in its data, so both curves stay high instead of dropping. For anyone building a training dashboard or reviewing a run, it is the label that says the model has not learned enough yet and needs more capacity or a longer run. People also reach for it when they search for both curves high.",
+  "useCases": [
+    "The loss chart panel of a training run dashboard, marking a run where both curves stay high",
+    "A model review checklist item for flagging a run that has not learned enough",
+    "The run comparison table, labelling the entry whose training and validation curves never drop"
+  ],
+  "faqs": [
+    {
+      "q": "What does underfitting mean in a training run?",
+      "a": "It means the model has not learned enough yet: both training and validation curves stay high rather than falling, which points to too little capacity or too little training."
+    },
+    {
+      "q": "When should I show the underfit icon instead of a warning?",
+      "a": "Use it on charts and run summaries where both curves stay high, so reviewers can tell an underfit run apart from one that is still training or has overfit."
+    }
+  ]
+}

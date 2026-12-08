@@ -1,0 +1,24 @@
+{
+  "slug": "uncertainty-flag",
+  "sourceHash": "dc404d080b6b35f4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Uncertainty flag icon for unsure answers",
+  "description": "Use the uncertainty flag icon to show a model answer is unsure, so people reading a response know to check it.",
+  "overview": "An uncertainty flag gives a product a way to show that a model's answer is not settled, so people reading it know to check before acting. It usually appears next to a reply in a chat, review or evaluation screen, marking low confidence output.",
+  "useCases": [
+    "A warning marker beside a chat reply the model marked as unsure",
+    "The review queue of an evaluation dashboard, flagging low confidence answers",
+    "A tooltip on a generated answer that says the model is not certain"
+  ],
+  "faqs": [
+    {
+      "q": "What does the uncertainty flag icon mean?",
+      "a": "It stands for an answer the model marks as unsure. The speech bubble with a question mark signals low confidence, so people know the reply may need checking."
+    },
+    {
+      "q": "When should an interface show an uncertainty flag?",
+      "a": "Show it when a model reply is marked as low confidence, such as beside a chat answer or in a review queue, so readers can tell an unsure answer from a settled one."
+    }
+  ]
+}

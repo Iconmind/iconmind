@@ -1,0 +1,24 @@
+{
+  "slug": "thread-dump",
+  "sourceHash": "6ac0e75abe60f984",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Thread dump icon for stack snapshots",
+  "description": "A thread dump icon marks the action that captures every thread's stack at one instant, used in debuggers and JVM monitoring panels.",
+  "overview": "A thread dump records the stack of every thread at one instant, which makes it the starting point for diagnosing hangs, deadlocks and stalled workers. In a product it appears wherever an engineer triggers or inspects that capture: a JVM diagnostics panel, a running process view, or a support tool that collects evidence from a live service. Searches for jstack and thread stacks usually lead to the same action.",
+  "useCases": [
+    "The capture button on a JVM diagnostics panel that records all thread stacks",
+    "A running process view where an engineer inspects thread stacks during a hang",
+    "The evidence collection step in a support tool for a stalled service"
+  ],
+  "faqs": [
+    {
+      "q": "What does a thread dump capture?",
+      "a": "It records the stack of every thread at one instant, so you can see what each thread was doing at that moment, including threads that are blocked or waiting."
+    },
+    {
+      "q": "When would I use a thread dump icon in an interface?",
+      "a": "Use it on any control that triggers or opens a capture of all thread stacks, such as a diagnostics panel or a process view during an investigation."
+    }
+  ]
+}

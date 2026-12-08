@@ -1,0 +1,24 @@
+{
+  "slug": "lazy-import",
+  "sourceHash": "22d8cfe37023b6d1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lazy import icon for deferred module loading",
+  "description": "A lazy import icon stands for a module that is fetched only when it is first needed. Use it in bundle settings and load timing panels.",
+  "overview": "A lazy import means a module is fetched only when somebody finally asks for it, so the code stays out of the initial load until it is needed. For anyone building a product, it marks the difference between what ships up front and what waits. It shows up in bundle configuration, code splitting settings and load timing panels.",
+  "useCases": [
+    "The code splitting section of a bundle configuration screen",
+    "A load timing panel that lists modules fetched on demand",
+    "The deferred load row in a module dependency list"
+  ],
+  "faqs": [
+    {
+      "q": "What does a lazy import mean?",
+      "a": "It means a module is fetched only when somebody finally asks for it, rather than being loaded up front with the rest of the code."
+    },
+    {
+      "q": "When should the lazy import icon be used in a UI?",
+      "a": "Use it wherever a module is deferred, such as bundle configuration, code splitting settings or a list of modules fetched on demand."
+    }
+  ]
+}

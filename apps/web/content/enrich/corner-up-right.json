@@ -1,0 +1,24 @@
+{
+  "slug": "corner-up-right",
+  "sourceHash": "d34b0736b870e817",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Corner up right icon for redo actions",
+  "description": "The corner up right icon marks a redo action or a step up and onward in a flow, and it appears on toolbars and in editor menus.",
+  "overview": "A corner up right arrow tells people that an action moves forward and upward at once, so it suits controls that repeat or advance a step. In an editor it marks redo, sending the user back to work they undid. Elsewhere it can label a step up in a sequence, such as moving to the next stage of a flow.",
+  "useCases": [
+    "The redo button in a text editor toolbar, next to undo",
+    "A step up control in a multi-stage setup wizard",
+    "The onward link at the end of a guided tutorial panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the corner up right icon mean?",
+      "a": "It shows an arrow that goes up and then turns right, a step up and onward. Teams use it for redo actions and for controls that move a user forward to the next stage."
+    },
+    {
+      "q": "When should I use it instead of a plain right arrow?",
+      "a": "Use it when the action both advances and raises the user's position, as redo does by restoring undone work. A plain right arrow suits simple forward navigation with no step up."
+    }
+  ]
+}

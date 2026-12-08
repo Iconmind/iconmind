@@ -1,0 +1,24 @@
+{
+  "slug": "rack",
+  "sourceHash": "819b4ed1b3280a0f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rack icon for server cabinet diagrams",
+  "description": "A rack icon stands for a datacentre cabinet holding stacked machines, and it appears in infrastructure views and capacity screens.",
+  "overview": "A rack is the physical home of compute in a datacentre: a cabinet that holds machines stacked one above the other, often counted in units such as 1u. In a product it shows up wherever infrastructure is drawn or counted, from a topology map of a datacentre to the placement of a machine in a cabinet.",
+  "useCases": [
+    "The cabinet column of a datacentre inventory table listing each machine",
+    "A topology map node that groups machines by the rack they sit in",
+    "The placement step when assigning a new machine to a free slot in a cabinet"
+  ],
+  "faqs": [
+    {
+      "q": "What does the rack icon mean?",
+      "a": "It stands for a datacentre cabinet with machines stacked one above the other, the unit often counted in 1u slots when hardware is placed."
+    },
+    {
+      "q": "When should I use a rack icon instead of a single server?",
+      "a": "Use it when the point is the cabinet or the group of machines inside it, such as a datacentre view or a slot count, rather than one machine on its own."
+    }
+  ]
+}

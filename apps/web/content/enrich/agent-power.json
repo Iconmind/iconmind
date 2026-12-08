@@ -1,0 +1,24 @@
+{
+  "slug": "agent-power",
+  "sourceHash": "91280f27bacdd7bd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent power icon for on and off states",
+  "description": "Switching an agent on or off is the job of the Agent power icon, shown in agent settings and status panels.",
+  "overview": "Agent power covers the moment a person decides an agent should run or stop running. In a product it belongs wherever an agent's state is shown and changed, such as a settings panel, a status list or a control beside the agent's name. The icon pairs the agent with a power symbol so the action reads as a single press, and the same mark can show the current on or off state.",
+  "useCases": [
+    "The toggle beside an agent's name in the agent settings panel",
+    "A status list row where a running agent can be switched off",
+    "The confirmation step shown before an agent is turned back on"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Agent power icon mean?",
+      "a": "It stands for switching an agent on or off in one press. The agent is drawn beside a power symbol, so the control reads as the agent's own power switch rather than a general setting."
+    },
+    {
+      "q": "Where should I place the Agent power icon?",
+      "a": "Put it on the control that changes an agent's running state, such as a toggle in agent settings or a row in a status list. The same mark can indicate whether the agent is currently on or off."
+    }
+  ]
+}

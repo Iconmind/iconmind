@@ -1,0 +1,24 @@
+{
+  "slug": "namespace-vector",
+  "sourceHash": "291c14053fbe18bc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vector namespace icon for per-tenant vectors",
+  "description": "The vector namespace icon marks partitioned vectors in a search index. It shows up where you manage index namespaces.",
+  "overview": "A vector namespace keeps vectors separated by owner, so each tenant or group has its own set. In a retrieval or RAG product, it appears when you configure index namespaces, inspect per-tenant vectors, or check that search results stay within the right partition.",
+  "useCases": [
+    "The namespace selector in a vector index configuration panel",
+    "A per-tenant vector count column in a retrieval admin table",
+    "The partition filter on a search results page for a RAG app"
+  ],
+  "faqs": [
+    {
+      "q": "What does a vector namespace icon represent?",
+      "a": "It represents a vector namespace: a way to keep vectors apart by whose they are, so each owner or tenant has a separate set within an index."
+    },
+    {
+      "q": "Where would I use the vector namespace icon in an interface?",
+      "a": "Use it wherever partitioned vectors are managed: index settings, tenant isolation controls, or search filters that scope results to one namespace."
+    }
+  ]
+}

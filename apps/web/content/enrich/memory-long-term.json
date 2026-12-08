@@ -1,0 +1,24 @@
+{
+  "slug": "memory-long-term",
+  "sourceHash": "94191bb141209771",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Long-term memory icon for stored agent recall",
+  "description": "Long-term memory icon stands for what an agent keeps between runs and can recall later, shown in memory settings and profile panels.",
+  "overview": "Long-term memory covers what an agent keeps between runs and can recall later, so a product team has to show users what is stored and what comes back. It appears in agent memory settings, profile views and session summaries where stored recall is listed or cleared. People also search for it as vector memory when they mean the stored form an agent retrieves from.",
+  "useCases": [
+    "The memory section of an agent settings page, listing what is kept between runs",
+    "A profile panel showing the stored details an agent can recall across sessions",
+    "The clear memory control on a session summary screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the long-term memory icon mean?",
+      "a": "It represents what an agent keeps between runs and can recall later, as opposed to what exists only within a single session."
+    },
+    {
+      "q": "Where does a long-term memory icon belong in an interface?",
+      "a": "Anywhere stored recall is shown or managed: agent memory settings, profile panels and session summaries that list what is kept between runs."
+    }
+  ]
+}

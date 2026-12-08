@@ -1,0 +1,24 @@
+{
+  "slug": "access-review",
+  "sourceHash": "a759f60cf6fbaf3f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Access review icon for access certification",
+  "description": "An access review icon stands for the scheduled check of who still holds which permissions, shown on audit and compliance screens.",
+  "overview": "An access review is the scheduled pass over accounts and permissions to confirm that everyone still needs what they have. Product teams building admin or compliance tooling use it to mark the screen where a reviewer approves, changes or revokes each person's access. It also appears wherever quarterly review cycles are tracked to completion.",
+  "useCases": [
+    "The recertify access step in an identity admin console",
+    "A compliance dashboard row showing the quarterly review is due",
+    "The approve or revoke control beside each account in a review queue"
+  ],
+  "faqs": [
+    {
+      "q": "What does the access review icon mean?",
+      "a": "It represents a scheduled check of who still has which permissions, drawn as a clipboard with a key. Teams use it to mark the screen where access is recertified."
+    },
+    {
+      "q": "Where should the access review icon appear in an admin tool?",
+      "a": "Place it on the review queue, on the recertify access step and on any compliance dashboard row that tracks a quarterly review cycle."
+    }
+  ]
+}

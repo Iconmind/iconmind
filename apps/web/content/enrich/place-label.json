@@ -1,0 +1,24 @@
+{
+  "slug": "place-label",
+  "sourceHash": "2260233c636eeb39",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Place label icon for named locations on a map",
+  "description": "A place label icon marks a location that carries its own name, used on map pins and saved place lists.",
+  "overview": "A place label gives a location a name of its own, so people can find it again by reading rather than by coordinates. In a product it appears wherever a spot on a map is saved, renamed or listed, from a personal favourites list to a store locator. Look for it when a custom place name needs to sit beside its pin.",
+  "useCases": [
+    "The saved places list in a maps app, where each entry shows a custom place name",
+    "A store locator result card that labels a branch with its own name",
+    "The rename field on a map pin when a user gives a spot a personal name"
+  ],
+  "faqs": [
+    {
+      "q": "What does a place label icon mean?",
+      "a": "It stands for a location that has a name of its own, such as a saved spot or a named branch, rather than a bare point on a map."
+    },
+    {
+      "q": "When should I use a place label instead of a plain pin?",
+      "a": "Use it where the name matters, like a saved place list or a rename field, and keep a plain pin for an unnamed point on the map."
+    }
+  ]
+}

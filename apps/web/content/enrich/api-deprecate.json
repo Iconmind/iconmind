@@ -1,0 +1,24 @@
+{
+  "slug": "api-deprecate",
+  "sourceHash": "082f4b70f7ba63c1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "API deprecate icon for retiring an endpoint",
+  "description": "Marking an endpoint for removal, the API deprecate icon appears in developer docs and changelogs beside a retirement notice.",
+  "overview": "When an endpoint is scheduled for removal, teams need a visible marker so callers know to stop using it. This icon labels that state in API reference pages, changelogs and migration guides, so a reader can tell a retiring route from a supported one at a glance. It is also searched as a removal notice, which is the message it usually sits beside.",
+  "useCases": [
+    "A deprecation banner at the top of an API reference page for a retiring endpoint",
+    "The changelog entry announcing that a legacy route will be removed",
+    "A migration guide step telling integrators to switch off a deprecated API call"
+  ],
+  "faqs": [
+    {
+      "q": "What does the API deprecate icon mean?",
+      "a": "It marks an endpoint that is being retired. The document with an X below its title signals that the route is marked for removal and should no longer be used in new work."
+    },
+    {
+      "q": "Where should a deprecation marker appear in API docs?",
+      "a": "Put it beside the endpoint heading, in the changelog entry that announces the removal, and in any migration guide that tells integrators which call to replace."
+    }
+  ]
+}

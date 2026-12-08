@@ -1,0 +1,24 @@
+{
+  "slug": "preempt",
+  "sourceHash": "2159cf515e83953b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Preempt icon for job eviction and priority",
+  "description": "The Preempt icon marks a job that lost its slot to something more important, as seen in scheduler logs and spot reclaim notices.",
+  "overview": "Preempt covers the moment a running job is stopped because a higher-priority task needs the slot it held. Teams building schedulers, batch runners or spot capacity tooling use it to flag evictions in logs, queue views and job detail pages, so an operator can tell a reclaim apart from a failure.",
+  "useCases": [
+    "The eviction reason badge on a job detail page in a batch scheduler",
+    "A queue view row showing a job replaced by a higher-priority task",
+    "The spot reclaim notice in a cluster capacity dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Preempt icon mean in a scheduler?",
+      "a": "It marks a job that was evicted because something more important took its slot. The job did not fail on its own; a higher-priority task claimed the capacity."
+    },
+    {
+      "q": "Is a preempted job the same as a failed job?",
+      "a": "No. A preempted job was pushed out of its slot by a more important task, which is different from a job that failed. The icon helps operators tell the two apart in logs and queue views."
+    }
+  ]
+}

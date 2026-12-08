@@ -1,0 +1,24 @@
+{
+  "slug": "sandbox",
+  "sourceHash": "18f89d94dae32684",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sandbox icon for running untrusted code safely",
+  "description": "The Sandbox icon marks a contained space for untrusted code, used on execution settings and test environment screens.",
+  "overview": "A sandbox is a boundary that lets code or content run while keeping it away from the rest of the system. For a product team, the icon signals that a run, a preview or a test happens in isolation, so a user can tell contained work apart from live work. It appears wherever execution settings, environment choices or untrusted input are handled.",
+  "useCases": [
+    "The execution settings panel where a script is set to run in an isolated environment",
+    "A preview pane that renders untrusted content away from the main application",
+    "The environment picker on a test run screen, marking the contained option"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Sandbox icon mean in a security interface?",
+      "a": "It marks an isolated space where something runs without reaching out to the rest of the system. Teams use it to show that code or content is contained rather than running against live data."
+    },
+    {
+      "q": "When should I use the Sandbox icon instead of a general security icon?",
+      "a": "Use it where a specific run, preview or environment is isolated, such as execution settings or a test environment picker. A general security icon covers policy and protection as a whole, not one contained space."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "callout",
+  "sourceHash": "8eac182acc689e30",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Callout icon for annotation and notes",
+  "description": "A callout icon marks an annotation box that points at the part of the screen it explains, used in docs and walkthroughs.",
+  "overview": "A callout ties a piece of explanation to the exact spot it refers to, so a reader knows which part of a screen a note is about. In a product it appears wherever something needs annotating: help articles, onboarding tours and review comments. Teams also search for it as an annotation box when they need a label for notes attached to a design or a screenshot.",
+  "useCases": [
+    "The annotation layer of a design review tool, where a note points at one element",
+    "Help article screenshots that label a single field with a side note",
+    "The step tooltip in a product tour that explains one control"
+  ],
+  "faqs": [
+    {
+      "q": "What does a callout icon mean in an interface?",
+      "a": "It stands for an annotation box with a pointer, a note attached to a specific element on the screen. Use it to mark where an explanation or side note belongs."
+    },
+    {
+      "q": "When should I use a callout icon instead of a plain note icon?",
+      "a": "Pick the callout when the note points at something specific, such as a field or a step in a screenshot. A plain note icon suits general comments that are not tied to one spot."
+    }
+  ]
+}

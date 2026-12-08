@@ -1,0 +1,24 @@
+{
+  "slug": "balance-show",
+  "sourceHash": "1335d46f5b5c79a2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Show balance icon for card amount visibility",
+  "description": "The show balance icon marks the control that reveals a card amount kept hidden on screen, common in banking and wallet apps.",
+  "overview": "Show balance covers the moment a card amount is hidden and someone chooses to see it. In banking and wallet products it sits on account summaries and payment screens, next to a masked figure, so the person can reveal the number on demand. It also appears wherever a balance is toggled back to visible after being concealed.",
+  "useCases": [
+    "The eye control beside a masked card balance on a mobile banking home screen",
+    "A reveal balance toggle on a prepaid card details page",
+    "The view balance action on a wallet screen after the amount was hidden"
+  ],
+  "faqs": [
+    {
+      "q": "What does the show balance icon mean?",
+      "a": "It stands for making a hidden card amount visible. The drawing is a payment card with an open eye under the band, so the meaning is the amount, shown."
+    },
+    {
+      "q": "When should I use a show balance icon instead of a plain eye?",
+      "a": "Use it where the thing being revealed is a card balance, since the card shape ties the action to payment amounts. A plain eye is less specific about what becomes visible."
+    }
+  ]
+}

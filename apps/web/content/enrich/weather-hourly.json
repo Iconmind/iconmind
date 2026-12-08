@@ -1,0 +1,24 @@
+{
+  "slug": "weather-hourly",
+  "sourceHash": "2cca5a47ff2c7f4c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hourly weather icon for hour by hour forecasts",
+  "description": "The hourly weather icon marks the hour by hour breakdown of conditions, used in forecast panels and timeline views.",
+  "overview": "For a weather product, hourly weather covers the hour by hour reading rather than the daily summary. It appears where someone checks the next few hours before heading out, so the icon usually sits beside a timeline, a tab or a section heading that switches the view from days to hours.",
+  "useCases": [
+    "The tab that switches a forecast screen from daily to hourly",
+    "A scrollable timeline of conditions for the next few hours",
+    "The section heading above each hour in a day detail view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the hourly weather icon mean?",
+      "a": "It stands for the hour by hour forecast: conditions listed for each hour rather than a single daily summary. It is used in weather interfaces to label hourly views and timelines."
+    },
+    {
+      "q": "Where should the hourly weather icon go in a forecast screen?",
+      "a": "Next to the control or heading that switches to the hour by hour view, such as a tab, a timeline label or a section title above the next few hours."
+    }
+  ]
+}

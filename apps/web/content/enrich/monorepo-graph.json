@@ -1,0 +1,24 @@
+{
+  "slug": "monorepo-graph",
+  "sourceHash": "8e130ee93bd670f4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Monorepo graph icon for repo structure",
+  "description": "The monorepo graph icon marks views that map how packages in one repository depend on each other, such as a project graph panel.",
+  "overview": "A monorepo graph shows how the packages inside one repository relate, which project depends on which, and where a change is likely to reach. Teams building developer tooling use it to explain build order, affected projects and shared libraries without reading config files by hand. It appears wherever a repo's structure is visualised, from a project graph panel to the output of a build tool.",
+  "useCases": [
+    "The project graph panel in a build tool's dashboard, showing which packages a change affects",
+    "A dependency graph view on the repository settings screen",
+    "The affected projects summary printed after a CI run on a monorepo"
+  ],
+  "faqs": [
+    {
+      "q": "What does a monorepo graph icon represent?",
+      "a": "It represents the relationships between packages in one repository: which project sits on top and which packages it depends on. Use it wherever a product visualises repo structure or a dependency graph."
+    },
+    {
+      "q": "Where should a project graph icon appear in a developer tool?",
+      "a": "Put it on the control or tab that opens the graph view, and beside summaries that list affected or dependent projects after a build. It signals structure and relationships rather than a single file or command."
+    }
+  ]
+}

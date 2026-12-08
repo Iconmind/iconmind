@@ -1,0 +1,24 @@
+{
+  "slug": "row-count-check",
+  "sourceHash": "9ea4f0a8ae335c9f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Row count check icon for verifying table rows",
+  "description": "Row count check icon: it stands for confirming that a table holds the number of rows it should, a common step in data quality checks.",
+  "overview": "A row count check confirms that a table or dataset holds the number of rows it was supposed to, which is often the first signal that a load or transformation behaved correctly. In a product it appears wherever data quality is reported: test results, pipeline run details and validation summaries.",
+  "useCases": [
+    "The data quality results panel of a pipeline run",
+    "A validation summary listing each check and its status",
+    "The test detail view for a single table after a load"
+  ],
+  "faqs": [
+    {
+      "q": "What does a row count check verify?",
+      "a": "It verifies that a table or dataset contains as many rows as it was supposed to, so a mismatch between expected and actual counts is visible."
+    },
+    {
+      "q": "Where does a row count check appear in a data pipeline?",
+      "a": "It usually shows up as one entry in a set of data quality tests, listed alongside the run or table it was applied to, with a pass or fail state."
+    }
+  ]
+}

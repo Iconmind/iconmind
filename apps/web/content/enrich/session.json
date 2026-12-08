@@ -1,0 +1,24 @@
+{
+  "slug": "session",
+  "sourceHash": "cab15190586f3176",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Session icon for logged-in and active state",
+  "description": "Session icon for the signed-in state of a user, shown where an interface marks an account as logged in and active until it ends.",
+  "overview": "A session is the window of use that starts when someone signs in and ends when they leave or it expires. Screens that manage sign-in state use this mark to show the current user and how long the session stays active.",
+  "useCases": [
+    "The active sessions list on an account security page",
+    "A header badge showing the current user is logged in",
+    "The expiry notice shown before a session ends"
+  ],
+  "faqs": [
+    {
+      "q": "What does the session icon mean?",
+      "a": "It represents a signed-in state: an active window of use that lasts until the user leaves or it expires. It is used wherever an interface shows the current user."
+    },
+    {
+      "q": "When should a session icon appear in an interface?",
+      "a": "Use it where the logged-in state matters: the active sessions list, a header showing the current user, or a notice that the session will expire."
+    }
+  ]
+}

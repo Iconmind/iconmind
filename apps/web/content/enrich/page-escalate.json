@@ -1,0 +1,24 @@
+{
+  "slug": "page-escalate",
+  "sourceHash": "e72b754e456650f9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Escalate page icon for on-call alerts",
+  "description": "An unanswered alert passed up the chain: the escalate page icon marks that handoff on on-call screens.",
+  "overview": "An escalation happens when a page goes unanswered and the alert moves to the next person on call. For anyone building an on-call product, that handoff is a state worth showing clearly, because it tells responders the first attempt failed and someone else now owns the alert. It shows up in paging dashboards, incident timelines and alert detail views.",
+  "useCases": [
+    "The alert detail view showing a page that moved to the next on-call responder",
+    "A row in the on-call schedule where an unanswered page was passed up the chain",
+    "The incident timeline entry recording when an escalation fired"
+  ],
+  "faqs": [
+    {
+      "q": "What does the escalate page icon mean?",
+      "a": "It stands for a page nobody answered that has been sent up the chain to the next responder. The bell with a rising arrow shows the alert moving on after the first attempt went unanswered."
+    },
+    {
+      "q": "When should an escalation icon appear in an on-call interface?",
+      "a": "Use it wherever a page has been passed to the next person on call, such as the alert detail view or the incident timeline, so responders can see the handoff at a glance."
+    }
+  ]
+}

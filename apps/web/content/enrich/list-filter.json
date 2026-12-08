@@ -1,0 +1,24 @@
+{
+  "slug": "list-filter",
+  "sourceHash": "bee94d99525bfab8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "List filter icon for narrowing results",
+  "description": "A list filter icon marks the control that narrows results down to matching items, placed above a table or list.",
+  "overview": "A list filter lets someone cut a long set of records down to the rows that match a condition, so the screen shows only what they need to act on. In a product it usually appears as a control in the toolbar above a table, a results list or a set of search hits, and it often opens a small panel of conditions. The funnel and lines drawing makes the action readable at a glance, which helps when the control sits among sort, search and view options.",
+  "useCases": [
+    "The toolbar above an admin table, next to sort and search, where a list filter narrows the rows shown",
+    "A results page control that opens a panel of conditions to narrow the matching items",
+    "The empty state of a filtered list, offering a way to clear the filter and show all rows"
+  ],
+  "faqs": [
+    {
+      "q": "What does a list filter icon mean?",
+      "a": "It marks the control that narrows a list down to the items that match a condition. The funnel and lines show that the visible rows are a filtered subset rather than the full set."
+    },
+    {
+      "q": "When should I show the list filter icon instead of a text label?",
+      "a": "Use it in a compact toolbar where space is tight and the funnel is already familiar, and keep a text label or tooltip nearby so the control stays clear to people who do not recognise the symbol."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "not-null-constraint",
+  "sourceHash": "c0a19c4d96bf2d28",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Not null icon for required column constraints",
+  "description": "A not null icon stands for a mandatory column or field that cannot be left empty, used in schema editors and form validation.",
+  "overview": "A not null constraint tells the database that a column must always hold a value, so every row written to that table needs an entry there. For anyone building a product, the concept carries over to forms and imports, where a required field blocks submission until it is filled. The icon shows up in schema editors, migration tools and validation messages where the rule needs a visible marker.",
+  "useCases": [
+    "The column list in a table schema editor, marking fields that reject empty values",
+    "A form field label where the required attribute is set and submission is blocked",
+    "An import error report flagging rows that left a mandatory column blank"
+  ],
+  "faqs": [
+    {
+      "q": "What does a not null constraint mean?",
+      "a": "It means the column must hold a value in every row. An insert or update that leaves it empty is rejected, so the rule is enforced by the database rather than by the application."
+    },
+    {
+      "q": "When should I show this icon instead of a plain asterisk?",
+      "a": "Use it where the rule is about data structure, such as a schema editor or migration tool. On a form, a plain asterisk next to the label is usually enough for people filling it in."
+    }
+  ]
+}

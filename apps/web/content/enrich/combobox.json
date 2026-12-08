@@ -1,0 +1,24 @@
+{
+  "slug": "combobox",
+  "sourceHash": "e07f93991c7c156e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Combobox icon for searchable dropdown fields",
+  "description": "A field where the user types to filter a list of options, the combobox icon marks searchable dropdowns in forms and filters.",
+  "overview": "A combobox lets someone type into a field and pick from a list of matching options, so a long set of choices stays quick to narrow down. In a product it appears wherever a plain select would be too slow: address fields, tag pickers, filters and settings forms. Designers also search for it as an autocomplete select when the list is filled from a search rather than fixed.",
+  "useCases": [
+    "The country field of a checkout form, where typing narrows the list",
+    "A filter bar on a results page with a searchable dropdown",
+    "The assignee picker on a task or ticket detail screen"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a combobox and a select?",
+      "a": "A select only lets you choose from the list. A combobox adds a text field, so the user can type to narrow the options before choosing one."
+    },
+    {
+      "q": "When should I use a combobox icon in an interface?",
+      "a": "Use it to label or mark a field that opens a list of options as the user types, such as a searchable dropdown in a form, a filter or a picker."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-alert",
+  "sourceHash": "90e61e0304640d31",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent alert icon for warning state",
+  "description": "The agent alert icon marks an agent that is failing or needs attention. It appears in agent lists and status panels to flag problems.",
+  "overview": "When an agent is not working as expected, the agent alert icon gives you a clear visual warning. It is used in agent dashboards, lists and detail views to show that an agent is failing, degraded or otherwise needs attention. Also searched as error, this icon helps teams spot problems quickly.",
+  "useCases": [
+    "The status column of an agent management table when an agent is failing",
+    "A notification banner on an agent detail page warning of degraded performance",
+    "The alert count badge in an agent monitoring dashboard header"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent alert icon mean?",
+      "a": "It represents an agent that has a problem and needs attention, such as a failing or degraded state. The alert mark beside the agent signals that something is wrong."
+    },
+    {
+      "q": "Where should I use the agent alert icon?",
+      "a": "Use it in agent lists, status panels or detail views to flag an agent that is failing, degraded or otherwise requires attention, so users can quickly identify issues."
+    }
+  ]
+}

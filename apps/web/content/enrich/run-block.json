@@ -1,0 +1,24 @@
+{
+  "slug": "run-block",
+  "sourceHash": "988757196c470d32",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Run block icon for execute cell and selection",
+  "description": "Editors and notebooks use the Run block icon to show the control that executes the selected cell or code block.",
+  "overview": "When a product lets people execute code in pieces rather than all at once, the interface needs a clear control for running the current block. The Run block icon labels that action, so a developer can tell it apart from running the whole file or stopping a process. It shows up in notebook cell toolbars, editor gutter menus and selection actions, and it is often searched as execute cell.",
+  "useCases": [
+    "The play control in a notebook cell toolbar that executes only that cell",
+    "A gutter menu item in a code editor that runs the highlighted selection",
+    "The toolbar button that executes the current block during a debugging session"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Run block icon mean?",
+      "a": "It stands for running one block of code: executing the current cell, the highlighted selection or the block the cursor sits in, rather than the whole file."
+    },
+    {
+      "q": "When should I use the Run block icon instead of a general run icon?",
+      "a": "Use it where the action applies to a single block, such as a notebook cell toolbar or a selection menu, so it reads differently from a control that runs the entire program."
+    }
+  ]
+}

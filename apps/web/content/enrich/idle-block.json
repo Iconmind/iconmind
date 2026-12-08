@@ -1,0 +1,24 @@
+{
+  "slug": "idle-block",
+  "sourceHash": "679436932003f967",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Idle block icon for unreached and dormant code",
+  "description": "Coverage tools use the idle block icon to mark code that never runs. It shows dormant branches and unused paths in a report.",
+  "overview": "An idle block is a stretch of code that never runs: a branch no input reaches, a handler nothing calls, a path left behind after a refactor. For anyone building a product, marking these blocks matters because they add maintenance cost while doing no work. The icon turns up in coverage reports, static analysis results and code review annotations, where a reader needs to spot dormant code at a glance.",
+  "useCases": [
+    "The unreached branch list in a test coverage report",
+    "A code review comment flagging a handler that nothing calls",
+    "Static analysis results marking dormant code after a refactor"
+  ],
+  "faqs": [
+    {
+      "q": "What does an idle block mean in code coverage?",
+      "a": "It marks a block of code that no test or input reaches, so it never runs. Coverage tools list these blocks so you can decide whether to test, remove or keep them."
+    },
+    {
+      "q": "Is an idle block the same as unreached code?",
+      "a": "Yes. Idle block, unreached code and dormant block describe the same thing: a section of code that execution never enters, often a branch or handler left after a change."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-proxy",
+  "sourceHash": "f3e3b7eefe9f7747",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Proxy icon for MCP relay and pass-through",
+  "description": "A proxy icon marks the server that passes calls on to another, used in MCP connection settings and relay status panels.",
+  "overview": "A proxy sits between a client and another server, taking each call and passing it on. For teams building with MCP, the proxy icon marks the hop in a connection chain, so people can see that a request reaches its target through a relay rather than directly. It appears in server lists, connection settings and status views where routing is configured or checked.",
+  "useCases": [
+    "The server list in an MCP client, marking an entry that forwards to another host",
+    "Connection settings for a pass-through server, next to the address it relays to",
+    "A routing status panel showing calls passing through a relay point"
+  ],
+  "faqs": [
+    {
+      "q": "What does the proxy icon mean in an MCP server list?",
+      "a": "It marks a server that does not answer calls itself but passes them on to another server. The icon shows that a request travels through a relay point before reaching its target."
+    },
+    {
+      "q": "When should a proxy icon be used instead of a plain server icon?",
+      "a": "Use it when the entry forwards calls to another host, such as an MCP proxy or relay server. A plain server icon fits a host that handles the request directly."
+    }
+  ]
+}

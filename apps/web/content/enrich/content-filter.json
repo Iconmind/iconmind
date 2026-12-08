@@ -1,0 +1,24 @@
+{
+  "slug": "content-filter",
+  "sourceHash": "749bbed3cc083f76",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Content filter icon for moderation",
+  "description": "Moderation screens use a content filter icon to mark the step that screens input and blocks what policy does not allow.",
+  "overview": "A content filter is the moderation step that decides what is not allowed through, so anything a product lets users submit or generate can be screened before it reaches the rest of the interface. It shows up wherever that decision is configured or reviewed, from safety settings to the queue of blocked items. Searches for nsfw and policy often land on the same concept.",
+  "useCases": [
+    "The safety settings panel where an admin sets which categories the filter blocks",
+    "A review queue listing items the filter held back before they were published",
+    "The toggle row that turns content screening on or off for a workspace"
+  ],
+  "faqs": [
+    {
+      "q": "What does a content filter icon mean?",
+      "a": "It marks the moderation step that screens incoming content and blocks whatever policy does not allow, so the same symbol appears on settings and review screens."
+    },
+    {
+      "q": "Where should the content filter icon appear in an interface?",
+      "a": "Put it on the control that enables screening, on the queue of blocked items, and on any panel where someone sets which categories are not allowed through."
+    }
+  ]
+}

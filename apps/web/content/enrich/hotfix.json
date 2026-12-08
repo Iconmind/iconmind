@@ -1,0 +1,24 @@
+{
+  "slug": "hotfix",
+  "sourceHash": "243c8121089d87d0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hotfix icon for urgent release patches",
+  "description": "The Hotfix icon marks an urgent repair that could not wait for the next release, shown on release notes and patch status views.",
+  "overview": "A hotfix is a repair pushed out because waiting for the next scheduled release was not an option. For a product team it signals a change that bypassed the normal release train, so it usually needs its own review and a clear record. It appears on release notes, patch trackers and deployment history, often next to a cherry-pick entry.",
+  "useCases": [
+    "The patch entry in a release notes feed that went out ahead of schedule",
+    "A status label on a deployment record showing an emergency fix",
+    "The urgent row in a changelog filtered to out-of-band releases"
+  ],
+  "faqs": [
+    {
+      "q": "What does a hotfix icon mean in a release list?",
+      "a": "It marks a repair that could not wait for the next release and was shipped on its own, so the entry stands apart from the regular release cycle."
+    },
+    {
+      "q": "When should I use the hotfix icon instead of a general patch icon?",
+      "a": "Use it when the fix bypassed the normal release schedule because the problem was urgent. For routine patches that ship with a planned release, a general patch icon fits better."
+    }
+  ]
+}

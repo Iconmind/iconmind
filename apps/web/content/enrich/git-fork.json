@@ -1,0 +1,24 @@
+{
+  "slug": "git-fork",
+  "sourceHash": "e22f660b540cd845",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Git fork icon for diverging repository history",
+  "description": "The Git fork icon shows a commit forking into two paths. It marks where a repository's history diverges on branch screens.",
+  "overview": "A fork is the point where a repository's history stops being one line and becomes two, so a developer can carry work forward without touching the original. In a product it usually sits next to branch names, commit graphs and the control that copies a repository into a new one. People also reach for it when they mean diverge or split history.",
+  "useCases": [
+    "The branch selector on a repository page, marking where history splits",
+    "A commit graph in a version-control client, labelling the fork point",
+    "The action that copies a repository into your own account"
+  ],
+  "faqs": [
+    {
+      "q": "What does a Git fork mean in version control?",
+      "a": "It is one commit splitting into two, so the history goes two ways from that point. The original line continues while the new branch carries separate work."
+    },
+    {
+      "q": "When should the Git fork icon be used instead of a branch icon?",
+      "a": "Use it where the emphasis is on history diverging or a repository being copied, such as a commit graph's split point or a fork action. A plain branch icon fits ordinary branch lists."
+    }
+  ]
+}

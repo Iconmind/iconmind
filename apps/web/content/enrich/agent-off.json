@@ -1,0 +1,24 @@
+{
+  "slug": "agent-off",
+  "sourceHash": "98e9e2d8d6cf4778",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent off icon for disabled or inactive agents",
+  "description": "Agent off icon marks an agent that is disabled, inactive or shut down, as shown in a status column or a settings toggle.",
+  "overview": "Agent off marks an agent that is not running: it has been disabled, stopped or shut down. Teams building agent tooling use it wherever the state of an agent has to be read at a glance, from a status column in a list to the toggle that turns an agent back on. It also covers the suspended case, where an agent exists but is held out of service.",
+  "useCases": [
+    "Status badge beside an agent's name in the agents list",
+    "Toggle control in agent settings that disables an agent",
+    "Empty state shown when a stopped agent has no activity to report"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent off icon mean?",
+      "a": "It marks an agent that is disabled, inactive or shut down, so the state reads at a glance in a list, a badge or a settings control."
+    },
+    {
+      "q": "When should I show the agent off icon instead of a running state?",
+      "a": "Show it when the agent is stopped, suspended or otherwise out of service, and switch back to the active state once the agent is enabled again."
+    }
+  ]
+}

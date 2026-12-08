@@ -1,0 +1,24 @@
+{
+  "slug": "stepper-input",
+  "sourceHash": "d7c8cdb080bcc521",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stepper icon for numeric input controls",
+  "description": "The stepper icon stands for a numeric control with one less on the left and one more on the right, placed next to a count or amount.",
+  "overview": "A stepper is the small control that raises or lowers a number by one step, with a less button on the left and a more button on the right. In a product it appears wherever a person sets a count or amount without typing: quantities, limits, retries, offsets. Use the icon to label the control in a design system or to point at it in documentation about number input.",
+  "useCases": [
+    "The quantity field on a product or ticket order, with the stepper beside the number",
+    "A settings row where a retry count or limit is raised and lowered one step at a time",
+    "The number input in a form builder, shown in the field type list as a plus and minus control"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stepper icon represent in a user interface?",
+      "a": "It represents a numeric control: one less on the left, one more on the right, used to change a value by a single step without typing a number."
+    },
+    {
+      "q": "When should I use a stepper icon instead of a plain number field?",
+      "a": "Use it where the value moves in small whole steps and the range is known, such as a quantity or a count, so the less and more buttons show the direction of change."
+    }
+  ]
+}

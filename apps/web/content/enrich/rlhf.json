@@ -1,0 +1,24 @@
+{
+  "slug": "rlhf",
+  "sourceHash": "e7c607a418a9c6e9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "RLHF icon for human feedback in model training",
+  "description": "RLHF icon: reinforcement learning from human feedback, used where human ratings shape a model during training.",
+  "overview": "RLHF covers reinforcement learning from human feedback, the training step where people rate model output and those ratings steer the model. For a product team it marks the place where human judgement enters the pipeline, from collecting ratings to reviewing reward signals. Screens that track alignment work or explain how training data is gathered often use it.",
+  "useCases": [
+    "The annotation queue where raters score model responses before training",
+    "A training run dashboard showing the reward signal collected from human feedback",
+    "The alignment section of a model card that explains how feedback was gathered"
+  ],
+  "faqs": [
+    {
+      "q": "What does RLHF stand for?",
+      "a": "Reinforcement learning from human feedback. People rate or rank model output, and those ratings become the reward signal that guides further training."
+    },
+    {
+      "q": "When should the RLHF icon be used in an interface?",
+      "a": "Wherever human feedback enters training: rating queues, reward signal charts, alignment notes and documentation of how training data was collected."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "delivery-eta",
+  "sourceHash": "d03571f2731d7210",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delivery ETA icon for estimated arrival times",
+  "description": "Delivery ETA icon marks the expected arrival time of a parcel. It belongs beside delivery estimates on tracking screens.",
+  "overview": "Delivery ETA covers the estimate a customer sees for when a parcel will reach them. Teams building commerce and shipping flows use it to label arrival times on tracking pages, order summaries and notification settings, so the expected date reads as a distinct piece of information rather than plain text.",
+  "useCases": [
+    "The estimated arrival line on an order tracking page",
+    "A delivery time field in the checkout summary",
+    "The arrival estimate shown in a shipping notification"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Delivery ETA icon mean?",
+      "a": "It represents the estimated time a delivery will arrive. The drawing pairs a door with a clock, so it reads as the moment a parcel reaches its destination."
+    },
+    {
+      "q": "Where should I place the Delivery ETA icon in an interface?",
+      "a": "Put it next to any arrival estimate: the tracking page, the order confirmation summary or a shipping notification. Keeping it beside the time makes the estimate easy to scan."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "chat-remove",
+  "sourceHash": "2129b34f27abba26",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat remove icon for deleting a conversation",
+  "description": "Chat remove icon marks a conversation being deleted, shown next to a thread in a message list or in its options menu.",
+  "overview": "Chat remove gives a developer a single mark for taking a conversation out of a message list, so the action reads the same wherever a thread can be dropped. It belongs beside a thread row, inside an options menu, or on a confirmation step before the conversation is gone. Searches for message-square-minus and delete chat point to the same idea.",
+  "useCases": [
+    "The delete action in the options menu of an open conversation",
+    "A remove button on each row of a recent messages list",
+    "The confirmation dialog shown before a thread is dropped"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Chat remove icon mean?",
+      "a": "It shows a speech bubble with a minus inside, standing for removing a conversation or dropping a thread from a list of messages."
+    },
+    {
+      "q": "When should I use Chat remove instead of a plain delete icon?",
+      "a": "Use it where the thing being removed is a conversation, such as a thread row or its options menu, so the minus sits inside a speech bubble and the target is clear."
+    }
+  ]
+}

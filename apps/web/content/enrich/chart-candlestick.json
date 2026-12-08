@@ -1,0 +1,24 @@
+{
+  "slug": "chart-candlestick",
+  "sourceHash": "236c4e4435779358",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Candlestick chart icon for OHLC trading data",
+  "description": "Traders read open, high, low and close per period on a candlestick chart icon. The symbol labels market views and finance panels.",
+  "overview": "A candlestick chart shows four prices for each trading period: open, high, low and close. For a product team, the symbol marks the view where that price data is plotted, so people scanning a menu or toolbar know it leads to market movement rather than a single summary figure. It turns up in trading terminals, finance dashboards and anywhere OHLC data is reviewed.",
+  "useCases": [
+    "The market overview panel of a trading terminal, next to the price table",
+    "A chart type switcher on a finance dashboard, beside line and bar options",
+    "An empty state on a stock detail screen before any OHLC data loads"
+  ],
+  "faqs": [
+    {
+      "q": "What does OHLC mean on a candlestick chart?",
+      "a": "OHLC stands for open, high, low and close: the four prices recorded for each trading period. A candlestick chart plots all four together, so one mark shows the range and where the period started and ended."
+    },
+    {
+      "q": "When should I use a candlestick chart icon instead of a line chart icon?",
+      "a": "Use it when the view shows open, high, low and close for each period. A line chart icon fits a single value tracked over time, while the candlestick mark signals the fuller price range of trading data."
+    }
+  ]
+}

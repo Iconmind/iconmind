@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-notification",
+  "sourceHash": "7d5aa4921e3207b4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP notification icon for one-way messages",
+  "description": "MCP notification icon for a one-way message that expects no answer. It marks the point where a server emits a tell to a client.",
+  "overview": "In MCP, a notification is a one-way message: one side emits it and the other receives it, with no answer sent back. If you build tooling around MCP transport, this icon marks the difference between a call that waits for a reply and a tell that does not. It appears in logs, message inspectors and transport diagrams.",
+  "useCases": [
+    "The message type column in an MCP transport log, marking entries that expect no response",
+    "A server activity feed where an emitted notification is listed without a reply",
+    "The transport diagram in MCP documentation, labelling the one-way arrow from server to client"
+  ],
+  "faqs": [
+    {
+      "q": "What does an MCP notification mean?",
+      "a": "It is a one-way message in MCP transport: one side emits it and the other receives it, and no answer is expected. It differs from a request, which waits for a reply."
+    },
+    {
+      "q": "When should I use the MCP notification icon instead of a request icon?",
+      "a": "Use it wherever the interface shows a message that expects no response, such as a log entry for an emitted notification or a transport diagram. A request, by contrast, expects an answer."
+    }
+  ]
+}

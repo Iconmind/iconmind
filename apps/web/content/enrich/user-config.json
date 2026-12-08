@@ -1,0 +1,24 @@
+{
+  "slug": "user-config",
+  "sourceHash": "87d9f8476349d525",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User config icon for account preferences",
+  "description": "Account settings screens use the user config icon to point to a single user's preferences and the controls that change them.",
+  "overview": "User config covers the settings that belong to one person rather than to a whole workspace: the preferences a signed-in user changes for their own account. In a product it usually sits at the top of an account or profile menu, or as the tab that opens a personal settings page. Searches for user-cog or user-round-cog lead to the same concept.",
+  "useCases": [
+    "The account settings entry in the avatar menu of a signed-in user",
+    "A preferences tab on a profile page where a person edits their own defaults",
+    "The personal settings section of an admin console, kept apart from workspace settings"
+  ],
+  "faqs": [
+    {
+      "q": "What does the user config icon mean?",
+      "a": "It shows a person with sliders beside them, meaning one user's settings and preferences. It is used to mark personal account options rather than shared or workspace-wide configuration."
+    },
+    {
+      "q": "When should I use user config instead of a general settings icon?",
+      "a": "Use it when the settings belong to a single signed-in user, such as their own preferences and profile options. A general settings icon fits configuration that applies to the whole product or team."
+    }
+  ]
+}

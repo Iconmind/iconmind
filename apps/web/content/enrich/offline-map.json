@@ -1,0 +1,24 @@
+{
+  "slug": "offline-map",
+  "sourceHash": "fe324090a3627c46",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Offline map icon for saved navigation areas",
+  "description": "An offline map icon marks an area saved to the device for navigation without a connection, shown in download prompts and saved lists.",
+  "overview": "For anyone building a navigation or travel product, the offline map concept covers areas a person has stored on their device ahead of time, so routing and place details stay available when there is no signal. It appears wherever saved areas are managed: download prompts, storage lists and the state of a map that is already kept locally.",
+  "useCases": [
+    "The download button on a region preview screen before a trip",
+    "A saved maps list in the account or settings area",
+    "The banner shown when the device loses signal mid route"
+  ],
+  "faqs": [
+    {
+      "q": "What does an offline map icon mean?",
+      "a": "It stands for a map area kept on the phone for later, so it can be viewed and used when there is no connection."
+    },
+    {
+      "q": "When should the offline map icon appear in an app?",
+      "a": "Use it wherever a saved area is offered or confirmed, such as a download prompt, a saved maps list, or a notice that the current map works without signal."
+    }
+  ]
+}

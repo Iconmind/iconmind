@@ -1,0 +1,24 @@
+{
+  "slug": "goroutine-dump",
+  "sourceHash": "54a17496c1273cc0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Goroutine dump icon for Go stack traces",
+  "description": "Debugging a Go service starts with the goroutine dump, the list of every routine and what it was doing. The icon labels that view.",
+  "overview": "A goroutine dump gives a Go developer a snapshot of every routine running at a moment, along with what each one was doing. In a product it belongs to the debugging and observability surface, next to stack traces and profiling output, so a stalled service can be inspected routine by routine. Developers often reach for it after a pprof goroutine capture.",
+  "useCases": [
+    "The goroutine list panel in a Go profiling view",
+    "A stack trace detail screen opened from an alert on a stalled service",
+    "The capture step of a debugging session for a Go process"
+  ],
+  "faqs": [
+    {
+      "q": "What does a goroutine dump show?",
+      "a": "It lists every goroutine in a running Go program together with what each one was doing at the moment the dump was taken, so you can see where work is blocked or waiting."
+    },
+    {
+      "q": "When would I use the goroutine dump icon in an interface?",
+      "a": "Use it to label the screen or control that shows a captured goroutine stack, such as a profiling panel or a debugging view for a Go service."
+    }
+  ]
+}

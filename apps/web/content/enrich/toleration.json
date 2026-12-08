@@ -1,0 +1,24 @@
+{
+  "slug": "toleration",
+  "sourceHash": "c75dfc5872d74a20",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Toleration icon for taint matching",
+  "description": "The Toleration icon stands for a pod that accepts a node other pods are kept off, shown where scheduling rules are set.",
+  "overview": "A toleration lets a pod accept a node that carries a taint, so the scheduler can place it where other pods are kept off. Teams set tolerations alongside taints when they want particular workloads on dedicated or cordoned nodes. The icon appears wherever scheduling rules are configured or reviewed.",
+  "useCases": [
+    "The tolerations field in a pod spec editor, next to the taints it matches",
+    "A node detail panel listing which workloads tolerate the node's taint",
+    "The scheduling rules step of a cluster setup form"
+  ],
+  "faqs": [
+    {
+      "q": "What does a toleration mean in scheduling?",
+      "a": "It is a rule on a pod that lets the pod accept a node carrying a matching taint, so the scheduler may place it on a node other pods are kept off."
+    },
+    {
+      "q": "How is a toleration different from a taint?",
+      "a": "A taint sits on the node and keeps pods away unless they tolerate it. A toleration sits on the pod and states which taints it accepts, so the two are set on opposite sides of the match."
+    }
+  ]
+}

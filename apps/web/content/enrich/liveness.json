@@ -1,0 +1,24 @@
+{
+  "slug": "liveness",
+  "sourceHash": "13edcf42d426f39a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Liveness icon for agent heartbeat status",
+  "description": "The liveness icon stands for an agent that is alive and reporting in, used in heartbeat monitors and status badges.",
+  "overview": "Liveness tells you whether an agent process is still running and answering on its expected schedule. In a product it appears wherever operators watch agent health: status columns, heartbeat monitors and alerts that fire when a check goes quiet. A missing heartbeat is the signal, so the icon often sits beside a last-seen time or a failing check.",
+  "useCases": [
+    "The status column of an agent list, marking which agents are still alive",
+    "A heartbeat monitor panel that shows the last check received from each agent",
+    "The alert detail for an agent that stopped reporting on schedule"
+  ],
+  "faqs": [
+    {
+      "q": "What does liveness mean for an agent?",
+      "a": "It means the agent process is alive and answering on schedule. A heartbeat that stops arriving is the usual sign that liveness has failed."
+    },
+    {
+      "q": "When should a liveness icon appear in an interface?",
+      "a": "Wherever agent health is watched: status columns, heartbeat monitors and alert details. It pairs well with a last-seen time so the reader sees how fresh the check is."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "quic",
+  "sourceHash": "bcbb251f41ece05b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "QUIC icon for multiplexed UDP streams",
+  "description": "Many streams over one UDP connection is what the QUIC icon stands for. Network panels use it to label the transport behind HTTP/3.",
+  "overview": "QUIC carries many independent streams over a single UDP connection, so a lost packet stalls only the stream it belongs to. For anyone building a product, that means network settings and diagnostics need a way to name the transport separately from TCP. The icon appears wherever a connection is labelled or configured: protocol pickers, transport status rows and HTTP/3 settings.",
+  "useCases": [
+    "Protocol selector in a connection settings panel, next to TCP and TLS options",
+    "Transport status row on a network diagnostics screen showing active streams",
+    "Badge on an HTTP/3 endpoint entry in an API gateway configuration"
+  ],
+  "faqs": [
+    {
+      "q": "What does the QUIC icon represent?",
+      "a": "It represents QUIC as a transport: many streams carried over one UDP connection, with loss on one stream not stalling the others."
+    },
+    {
+      "q": "Where should a QUIC icon appear in an interface?",
+      "a": "Anywhere a connection's transport is named or chosen: protocol pickers, network diagnostics rows, and HTTP/3 endpoint settings."
+    }
+  ]
+}

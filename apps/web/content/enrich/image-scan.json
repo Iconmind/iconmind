@@ -1,0 +1,24 @@
+{
+  "slug": "image-scan",
+  "sourceHash": "e629072c54be6339",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image scan icon for vulnerability checks",
+  "description": "An image scan icon stands for checking an image for known vulnerabilities before it ships, seen in pipeline and registry views.",
+  "overview": "An image scan is the check that looks through a container image for known vulnerabilities before it is shipped. For a team building a product, that means the result of the scan has to be visible at the point where someone decides to release or promote an image. It shows up in pipeline run logs, registry image details and security dashboards that list findings by severity.",
+  "useCases": [
+    "The security findings panel on a container image's detail page in a registry",
+    "A failed scan gate in a build pipeline run, next to the step that blocked the release",
+    "The vulnerability summary column in a list of images awaiting promotion to production"
+  ],
+  "faqs": [
+    {
+      "q": "What does an image scan check for?",
+      "a": "It looks for known vulnerabilities in a container image before the image ships, so the findings can be reviewed while the build is still in progress."
+    },
+    {
+      "q": "Where should an image scan result appear in a product?",
+      "a": "Next to the image it belongs to: on the registry detail page, in the pipeline step that ran it, and in any list where someone decides whether to promote the image."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "rate-limit",
+  "sourceHash": "6930cebecc47f535",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rate limit icon for 429 and throttling",
+  "description": "When a client exceeds its quota, the rate limit icon shows the 429 response and the throttle that follows it.",
+  "overview": "A rate limit is the ceiling a server puts on how many requests a client may send in a period. When that ceiling is crossed, the server returns 429 and the client has to slow down or back off. Teams building or consuming an API use this symbol wherever traffic is counted, capped or refused.",
+  "useCases": [
+    "The 429 error row in an API response log",
+    "A quota panel showing requests per second against the allowed limit",
+    "The retry and backoff settings on an API client configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a 429 response mean?",
+      "a": "It means the client has sent more requests than the rate limit allows in the given period. The server refuses the request and the client should slow down, wait, or back off before trying again."
+    },
+    {
+      "q": "Where does the rate limit icon belong in an API dashboard?",
+      "a": "Next to quota figures, on the row for a refused request, and wherever a client's requests per second are shown against the cap. It labels the throttle rather than a general error."
+    }
+  ]
+}

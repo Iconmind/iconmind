@@ -1,0 +1,24 @@
+{
+  "slug": "more-vertical",
+  "sourceHash": "d92ab385b0da9b12",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "More vertical icon for hidden options",
+  "description": "Use the more vertical icon to show that more actions sit behind three stacked dots. It belongs on list rows, cards and toolbars.",
+  "overview": "When a row, card or toolbar has more actions than fit, the more vertical icon opens a kebab menu holding the rest. Developers also call it the overflow or context menu trigger, and it keeps dense lists readable without crowding every action into view. Place it at the end of a row or the edge of a toolbar, where people expect to find the options for that item.",
+  "useCases": [
+    "The trailing button on each row of a data table that opens row actions",
+    "A toolbar overflow control when the window is too narrow for every button",
+    "The context menu trigger in the header of a dashboard card"
+  ],
+  "faqs": [
+    {
+      "q": "What does the more vertical icon mean?",
+      "a": "It stands for a kebab menu, the three stacked dots that open a list of the other options available for the item or screen it sits on."
+    },
+    {
+      "q": "When should I use a more vertical icon instead of a more horizontal one?",
+      "a": "Use the vertical version in tight vertical spaces such as table rows and card headers, where a horizontal ellipsis would take more width than the layout allows."
+    }
+  ]
+}

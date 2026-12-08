@@ -1,0 +1,24 @@
+{
+  "slug": "pkce",
+  "sourceHash": "1496ef8758cbd219",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "PKCE icon for OAuth code exchange security",
+  "description": "Sign-in screens use the PKCE icon to mark the code flow where a proof key makes a stolen code useless on its own.",
+  "overview": "PKCE, proof key for code exchange, protects the OAuth authorization code flow by pairing each code with a secret the client generates. For anyone building sign-in, it is the setting that keeps an intercepted code from being redeemed by someone else. It shows up in app registration settings, OAuth client configuration and documentation for public clients such as mobile and single-page apps.",
+  "useCases": [
+    "The OAuth client settings page where a public client is registered",
+    "A sign-in flow diagram showing the code verifier and code challenge steps",
+    "The security notes panel of an authentication library's setup guide"
+  ],
+  "faqs": [
+    {
+      "q": "What does the PKCE icon represent?",
+      "a": "It stands for proof key for code exchange, an OAuth extension where a code verifier and its derived code challenge tie an authorization code to the client that started the flow."
+    },
+    {
+      "q": "When should a sign-in flow use PKCE?",
+      "a": "Public clients such as mobile and single-page apps use PKCE so that an intercepted authorization code cannot be redeemed without the matching code verifier."
+    }
+  ]
+}

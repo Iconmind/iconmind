@@ -1,0 +1,24 @@
+{
+  "slug": "debt-payoff",
+  "sourceHash": "9ea24aefd6251d95",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Debt paid off icon for cleared balances",
+  "description": "The debt paid off icon marks a balance that was owed and is now cleared, shown on account summaries and payment confirmations.",
+  "overview": "A debt paid off state tells a customer that money owed has been settled and nothing remains on that balance. Product teams use it to close the loop after a payment clears, so the account view, the confirmation step and the history list all agree that the debt is gone. Searches for debt free often land on this symbol.",
+  "useCases": [
+    "The balance summary on a customer account page after the final payment clears",
+    "A confirmation screen shown once a repayment is settled",
+    "The status column of a payment history list marking cleared debts"
+  ],
+  "faqs": [
+    {
+      "q": "What does the debt paid off icon mean?",
+      "a": "It stands for a balance that was owed and has now been cleared. The wallet with a check shows the debt is settled, so it fits account summaries and payment confirmations rather than new charges."
+    },
+    {
+      "q": "Where should a debt cleared icon appear in an app?",
+      "a": "Put it where a customer checks the state of what they owe: the balance summary on an account page, a confirmation after a repayment, or the status column of a payment history list."
+    }
+  ]
+}

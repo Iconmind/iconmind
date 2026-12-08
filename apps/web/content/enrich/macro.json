@@ -1,0 +1,24 @@
+{
+  "slug": "macro",
+  "sourceHash": "bf2995bad06ae2c2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Macro icon for code expansion",
+  "description": "A macro icon stands for a saved sequence of steps or a snippet that expands into code, shown in editor menus and automation settings.",
+  "overview": "In a codebase a macro is a named shortcut that expands into a longer block of code or replays a set of recorded actions. Developers meet it in editor menus, keybinding settings and build tooling, where the icon signals that a short name stands in for something longer. Use it wherever a user defines, records or runs one of these shortcuts.",
+  "useCases": [
+    "The keybinding settings row where a developer assigns a shortcut to a recorded action",
+    "A build configuration panel listing macros that expand into generated code",
+    "The editor menu entry for recording a new macro from recent steps"
+  ],
+  "faqs": [
+    {
+      "q": "What does a macro icon represent in a code editor?",
+      "a": "It represents a macro: a named shortcut that expands into a longer block of code, or a set of recorded actions replayed on demand."
+    },
+    {
+      "q": "When should I use the macro icon instead of a generic code icon?",
+      "a": "Use it when the control defines, records or runs a macro that expands into code or replays recorded actions, rather than for plain source code."
+    }
+  ]
+}

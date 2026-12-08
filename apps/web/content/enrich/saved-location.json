@@ -1,0 +1,24 @@
+{
+  "slug": "saved-location",
+  "sourceHash": "60f371ac439f8bb6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Saved location icon for a bookmarked place",
+  "description": "A saved location icon marks a place a user has bookmarked for later, appearing in map apps and address lists.",
+  "overview": "A saved location lets someone keep a place on hand without searching for it again. In a product, the icon marks the action that stores a spot and the state that shows it is already kept, so a person can tell at a glance what has been bookmarked. It appears in map views, place lists and account settings where saved places are managed.",
+  "useCases": [
+    "The save button on a place details panel in a map app",
+    "A saved places list in the user's account settings",
+    "The bookmark toggle on a search result for a business address"
+  ],
+  "faqs": [
+    {
+      "q": "What does the saved location icon mean?",
+      "a": "It shows a location pin beside a bookmark, standing for a place a user has saved for later on a map. Use it for the action that stores a place and for the state that shows it is kept."
+    },
+    {
+      "q": "Where should a saved location icon appear in an interface?",
+      "a": "Put it on the control that saves a place, on the confirmation that the place is stored, and in any list of saved places, such as a map-pinned collection in account settings."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "model-alias",
+  "sourceHash": "2632e80b0fe703af",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model alias icon for latest tag pointers",
+  "description": "Where a version picker lists models, a model alias icon marks the named pointer that resolves to a specific version.",
+  "overview": "A model alias is a stable name, such as latest, that points at a specific model version, so callers can reference a name instead of a version string. In a product it appears wherever models are listed or chosen: deployment settings, version pickers and API key configuration. The label tag in the drawing reflects the model label role the alias plays.",
+  "useCases": [
+    "The model selector in a deployment settings panel, marking the alias entry that resolves to a version",
+    "A version history table where the latest pointer is tagged beside the current release",
+    "The API key configuration screen, showing which alias a key calls by default"
+  ],
+  "faqs": [
+    {
+      "q": "What does a model alias mean in an interface?",
+      "a": "It is a stable name, such as latest, that points at a specific model version. The icon marks that named pointer wherever models are listed, chosen or referenced."
+    },
+    {
+      "q": "Is a model alias the same as a model label?",
+      "a": "The two terms describe the same idea: a name attached to a model version. People also search for it as a latest pointer, since the alias resolves to whichever version it targets."
+    }
+  ]
+}

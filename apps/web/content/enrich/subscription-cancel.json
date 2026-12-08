@@ -1,0 +1,24 @@
+{
+  "slug": "subscription-cancel",
+  "sourceHash": "814fbab82c51b201",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cancel subscription icon for stopping a plan",
+  "description": "On billing and account screens, the cancel subscription icon labels the action that ends a paid plan and stops recurring charges.",
+  "overview": "For a product team, cancel subscription is the action a customer takes to end a paid plan and stop being billed for it. It appears in account and billing settings, usually behind a confirmation step, and in the flows that follow a cancellation. People also reach for it when they search for unsubscribe or stop subscription, since both describe the same intent to end a plan.",
+  "useCases": [
+    "The cancel subscription button at the bottom of a billing settings page",
+    "A confirmation dialog shown after a customer chooses to end their plan",
+    "The unsubscribe link in the footer of a recurring payment receipt email"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cancel subscription icon mean?",
+      "a": "It stands for ending a paid plan so that recurring charges stop. The calendar with the day struck out shows that no further billing period will follow."
+    },
+    {
+      "q": "Where should the cancel subscription icon appear in an interface?",
+      "a": "Place it next to the control that ends a plan, on billing or account settings, and in the confirmation step that follows. It can also mark an unsubscribe link in a receipt."
+    }
+  ]
+}

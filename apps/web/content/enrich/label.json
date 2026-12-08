@@ -1,0 +1,24 @@
+{
+  "slug": "label",
+  "sourceHash": "41d4077dbca18d3b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Label icon for class tags and annotations",
+  "description": "A label icon stands for the class or tag a row is taught under, used in annotation tools and quality review screens.",
+  "overview": "A label is the class or tag a row is taught under, so it carries the ground truth a model learns from. In a product it shows up wherever people assign, inspect or correct those tags: annotation workspaces, review queues and dataset tables. The icon gives that field a consistent mark across screens.",
+  "useCases": [
+    "The class field on a row in an annotation workspace",
+    "A tag column in a dataset table during quality review",
+    "The annotation step where a reviewer confirms ground truth"
+  ],
+  "faqs": [
+    {
+      "q": "What does a label icon mean in a dataset tool?",
+      "a": "It marks the class or tag a row is taught under. Teams also call this the annotation or ground truth, so the icon labels the field that holds it."
+    },
+    {
+      "q": "Where should a label icon appear in an interface?",
+      "a": "Put it next to the field or column that holds the class or tag, such as the annotation form, the tag column in a dataset table, or the review step where someone confirms the assigned class."
+    }
+  ]
+}

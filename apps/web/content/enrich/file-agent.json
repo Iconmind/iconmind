@@ -1,0 +1,24 @@
+{
+  "slug": "file-agent",
+  "sourceHash": "5c02a0884b5ab4b5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "File agent icon for document operations",
+  "description": "File agent icon stands for an agent that reads, writes and organises documents, shown wherever file operations are started or listed.",
+  "overview": "A file agent is an agent that reads, writes and organises files on a user's behalf, so the icon marks the point where a person hands document work to it. In a product it appears next to the control that starts a file operation, in the panel that lists what the agent has done, and in settings that decide which documents it may touch. Searches for document agent usually lead here.",
+  "useCases": [
+    "The button that starts an agent reading a batch of uploaded documents",
+    "A run log listing each file the agent has written or reorganised",
+    "Permissions settings that set which folders the agent may open"
+  ],
+  "faqs": [
+    {
+      "q": "What does the file agent icon mean?",
+      "a": "It stands for an agent that reads, writes and organises files. The drawing places an agent beside a document, so the icon refers to document work carried out by an agent rather than to a plain file."
+    },
+    {
+      "q": "Where should a file agent icon appear in an interface?",
+      "a": "Put it where file operations begin or are reported: the control that starts an agent on a document, the list of files it has handled, and the settings that limit which documents it can open."
+    }
+  ]
+}

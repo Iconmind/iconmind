@@ -1,0 +1,24 @@
+{
+  "slug": "code-interpreter",
+  "sourceHash": "4ee506931c82b1e8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Code interpreter icon for sandboxed code runs",
+  "description": "A code execution tool needs a clear marker: the code interpreter icon shows where generated code is run in a sandbox.",
+  "overview": "When a model writes code, someone has to run it somewhere safe. The code interpreter stands for that sandbox: the place where generated code executes and returns a result. In a product it appears beside the run action, in the output panel of a chat, and in any setting that controls whether the model may execute what it writes.",
+  "useCases": [
+    "The run button above a generated code block in an AI chat panel",
+    "The output pane that shows the result of a sandboxed execution",
+    "A settings toggle that allows the model to run code it writes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the code interpreter icon mean?",
+      "a": "It marks the sandbox where a model runs the code it writes, so the icon stands for the execution step rather than for writing or editing code."
+    },
+    {
+      "q": "When should I show a code execution tool icon?",
+      "a": "Show it wherever generated code is run: on the run control, next to execution output, or on the setting that enables sandboxed runs for a model."
+    }
+  ]
+}

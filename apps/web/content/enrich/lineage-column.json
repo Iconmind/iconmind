@@ -1,0 +1,24 @@
+{
+  "slug": "lineage-column",
+  "sourceHash": "30e6fa6fec45003f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Column lineage icon for tracing fields",
+  "description": "Column lineage icon showing which column fed which through every model between, used in data catalog and pipeline views.",
+  "overview": "Column lineage answers a narrow question: which column fed which, through every model between. For anyone building data tooling, it is the field level view that sits under table lineage, letting an analyst follow one field from its source to the columns it reaches downstream. It shows up in catalog and model detail screens, usually beside a field name or a trace path.",
+  "useCases": [
+    "The field detail panel of a data catalog, next to a column name",
+    "A model detail view showing downstream columns reached by one field",
+    "The trace path step in a pipeline explorer when a column is selected"
+  ],
+  "faqs": [
+    {
+      "q": "What does column lineage mean?",
+      "a": "It records which column fed which, through every model between, so you can follow a single field from its source through each model to the columns it reaches downstream."
+    },
+    {
+      "q": "How is field level lineage different from table lineage?",
+      "a": "Table lineage tracks whole tables, while field level lineage follows one column and the path it takes through each model, which is the trace this icon marks."
+    }
+  ]
+}

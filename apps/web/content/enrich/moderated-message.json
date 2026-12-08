@@ -1,0 +1,24 @@
+{
+  "slug": "moderated-message",
+  "sourceHash": "8671b8d8908ad06e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Moderated message icon for checked messages",
+  "description": "The moderated message icon stands for a message checked by moderation. Use it in inboxes and review lists to mark screened content.",
+  "overview": "Moderation sits between a message arriving and a person reading it. For product teams, a moderated message icon gives that state a visible marker, so reviewers and end users can tell screened content apart from what still needs a look. It appears in moderation queues, message lists and status labels, and is also searched as content moderation or safe message.",
+  "useCases": [
+    "The status column of a content moderation queue, marking items already checked",
+    "A message row in an inbox that shows the message passed screening",
+    "The review step of a reporting flow where a moderator confirms a safe message"
+  ],
+  "faqs": [
+    {
+      "q": "What does a moderated message icon mean?",
+      "a": "It stands for a message that has been checked by moderation. The speech bubble carries a shield to show the message passed a moderation check rather than sitting unreviewed."
+    },
+    {
+      "q": "Where should a moderated message icon appear in an interface?",
+      "a": "Place it wherever a message's moderation state is shown: moderation queues, message lists, status labels and review screens. It helps reviewers and users tell screened messages from ones still waiting."
+    }
+  ]
+}

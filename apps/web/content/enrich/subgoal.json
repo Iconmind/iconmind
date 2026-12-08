@@ -1,0 +1,24 @@
+{
+  "slug": "subgoal",
+  "sourceHash": "622dcfceb29caf93",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Subgoal icon for planning intermediate steps",
+  "description": "A subgoal icon stands for an intermediate target inside a larger plan, used where a goal is split into smaller steps.",
+  "overview": "Planning screens often break a large objective into smaller targets an agent can work through in order. A subgoal marks one of those intermediate targets, so a reader can see which step is being pursued and how it sits under the main goal. You will find it in task breakdowns, progress lists and agent planning views.",
+  "useCases": [
+    "The task breakdown panel where a large objective is split into smaller targets",
+    "A progress list showing which intermediate step an agent is working on",
+    "The planning view of an agent run, with subtasks nested under the main goal"
+  ],
+  "faqs": [
+    {
+      "q": "What does a subgoal mean in an agent plan?",
+      "a": "It is a smaller target an agent chases on the way to the big one. Plans split a larger goal into subgoals so each step can be tracked and worked through in order."
+    },
+    {
+      "q": "When should I use the subgoal icon instead of a general goal icon?",
+      "a": "Use it where a step sits under a larger objective, such as a nested item in a task breakdown. A general goal icon suits the top-level target, while the subgoal marks one intermediate target inside it."
+    }
+  ]
+}

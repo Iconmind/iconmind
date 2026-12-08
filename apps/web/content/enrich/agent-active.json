@@ -1,0 +1,24 @@
+{
+  "slug": "agent-active",
+  "sourceHash": "633c00af48c37569",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent active icon for running agent status",
+  "description": "The agent active icon shows an agent that is awake and running, and it sits in status badges and agent lists.",
+  "overview": "An agent that is awake and running needs a state you can read without opening its details, and this icon carries that meaning in a single line drawing. Product teams put it on status badges, agent lists and monitoring views so an operator can tell at a glance which agents are live. It covers the running agent state only, so pair it with other states when a list shows agents that are stopped or idle.",
+  "useCases": [
+    "The status badge on an agent detail page showing that the agent is awake and running",
+    "A column in the agents list that marks each live agent",
+    "The header of a monitoring view that tracks which agents are currently running"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent active icon mean?",
+      "a": "It stands for an agent that is awake and running. The point lit at its centre marks the live state, so the icon reads as running rather than stopped or idle."
+    },
+    {
+      "q": "Where should the agent active icon appear in an interface?",
+      "a": "Put it where a live agent state has to be visible: status badges on agent detail pages, columns in an agent list, and headers of monitoring views that track running agents."
+    }
+  ]
+}

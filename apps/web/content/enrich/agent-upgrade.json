@@ -1,0 +1,24 @@
+{
+  "slug": "agent-upgrade",
+  "sourceHash": "d56528f798d957b5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent upgrade icon for moving to a newer model",
+  "description": "Agent upgrade icon: use it where an agent is moved to a newer model or version, such as an upgrade button or a version change row.",
+  "overview": "Agent upgrade covers the moment an agent is moved to a newer model or version. For a product team it marks a lifecycle step: the agent keeps its role, but the thing behind it changes. It shows up in agent settings, version history and release notes, next to the control that starts the move and the state that records it.",
+  "useCases": [
+    "The upgrade button in an agent's settings panel",
+    "A version history row recording a move to a newer model",
+    "The release notes entry announcing an agent upgrade"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Agent upgrade icon mean?",
+      "a": "It stands for moving an agent to a newer model or version. The double chevron rising beside the agent shows the change upward, so the icon labels an upgrade action or the version it leads to."
+    },
+    {
+      "q": "Where should an agent upgrade be shown in a product?",
+      "a": "Place it where the change happens or is recorded: the upgrade control in agent settings, a row in version history, or a release notes entry. The icon then reads as a lifecycle step rather than a general settings mark."
+    }
+  ]
+}

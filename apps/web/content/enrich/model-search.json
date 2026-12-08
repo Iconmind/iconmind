@@ -1,0 +1,24 @@
+{
+  "slug": "model-search",
+  "sourceHash": "29231cb9aaf9bfab",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model search icon for finding models",
+  "description": "Model search icon stands for looking up a model in a catalogue. It marks the field where you filter or find a model by name.",
+  "overview": "Model search covers the moment someone needs to locate one model among many in a catalogue, by name or by a term they remember. In a product it appears wherever a catalogue is browsed: a picker that opens before a session starts, a filter bar above a list, or a field that narrows results as you type. The concept is about getting to a known model quickly rather than comparing everything on offer.",
+  "useCases": [
+    "The search field at the top of a model catalogue page",
+    "A model picker that opens before a new session starts",
+    "The empty state shown when a catalogue search returns no results"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model search icon mean?",
+      "a": "It represents finding a model in a catalogue. The model core sits beside a magnifying glass, so the symbol reads as a lookup rather than as the model itself."
+    },
+    {
+      "q": "When should I use a model search icon instead of a plain magnifying glass?",
+      "a": "Use it where the search is specifically for a model, such as a catalogue filter or a model picker. A plain magnifying glass suits a general search across the whole product."
+    }
+  ]
+}

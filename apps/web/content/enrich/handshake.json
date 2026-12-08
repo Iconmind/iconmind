@@ -1,0 +1,24 @@
+{
+  "slug": "handshake",
+  "sourceHash": "e9b3777a76b49795",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Handshake icon for connection setup",
+  "description": "Connection setup screens use the handshake icon to stand for the negotiation that happens before the first byte of a message is sent.",
+  "overview": "Before a client and server exchange any message data, they go through a back and forth to agree on how they will talk. That step is the handshake, and it is where connection setup succeeds or fails. In a product it appears in connection status views, TLS configuration screens and logs that trace the opening of a session.",
+  "useCases": [
+    "The connection status panel of a network debugging tool, shown while a session is still negotiating",
+    "A TLS settings page where an administrator reviews how a client and server agree on a session",
+    "The setup stage of a log viewer that traces a connection from client hello to first message"
+  ],
+  "faqs": [
+    {
+      "q": "What does a handshake icon mean in a network interface?",
+      "a": "It stands for the back and forth between client and server before a single byte of the message moves, the negotiation step that sets up a connection."
+    },
+    {
+      "q": "When should I show a handshake icon instead of a connected state?",
+      "a": "Use it while the two sides are still negotiating, before any message data moves. Once the session is established, a connected state fits better."
+    }
+  ]
+}

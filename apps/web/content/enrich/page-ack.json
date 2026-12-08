@@ -1,0 +1,24 @@
+{
+  "slug": "page-ack",
+  "sourceHash": "bb227779094e84d5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Acknowledge page icon for on-call alerts",
+  "description": "On-call dashboards use the acknowledge page icon to show an alert someone has seen and taken, distinct from one still waiting.",
+  "overview": "When an alert fires, someone on the on-call rotation has to see it and take it, and the acknowledge page icon is how a product shows that step is done. It separates alerts still waiting for a response from those an engineer has picked up, so a team can see at a glance what is covered and what is not. It appears in alert queues, incident timelines and paging tools, often labelled ack or on it.",
+  "useCases": [
+    "The alert queue on an on-call dashboard, marking which pages an engineer has already taken",
+    "An incident timeline entry recording when the page was acknowledged and by whom",
+    "The status column of a paging tool, next to alerts still waiting for a response"
+  ],
+  "faqs": [
+    {
+      "q": "What does an acknowledge page icon mean?",
+      "a": "It shows that a page or alert has been seen and taken by someone, usually the on-call engineer. It marks the point where an alert moves from waiting to being handled."
+    },
+    {
+      "q": "When should a product show the acknowledge page icon?",
+      "a": "Show it once an on-call engineer has seen an alert and taken ownership of it, in an alert queue, incident timeline or paging tool, so the team can tell taken alerts from ones still waiting."
+    }
+  ]
+}

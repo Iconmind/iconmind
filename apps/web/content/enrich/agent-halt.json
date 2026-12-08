@@ -1,0 +1,24 @@
+{
+  "slug": "agent-halt",
+  "sourceHash": "1d7c810170a396fa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent halt icon for stopping a running agent",
+  "description": "Agent halt icon stands for stopping an agent where it stands. Use it on the control that aborts a run from a monitoring screen.",
+  "overview": "Agent halt covers the moment a person decides a running agent should not continue. For anyone building agent tooling, it is the stop control that ends execution at the current step rather than letting the run finish. It shows up on run monitoring screens, in agent status rows, and on the confirmation step before an abort takes effect.",
+  "useCases": [
+    "The stop button on a live agent run panel while a task is in progress",
+    "A row action in the agent activity list that aborts a single run",
+    "The confirmation dialog shown after someone chooses to halt an agent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Agent halt icon mean?",
+      "a": "It represents halting an agent where it stands: the stop action that ends a run at its current step instead of letting it continue."
+    },
+    {
+      "q": "When should I show a halt control instead of a cancel?",
+      "a": "Use it when someone needs to stop a running agent mid-task, such as from a run monitor or activity list, so the abort is clear at the point of action."
+    }
+  ]
+}

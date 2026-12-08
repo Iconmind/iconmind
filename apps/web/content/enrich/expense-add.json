@@ -1,0 +1,24 @@
+{
+  "slug": "expense-add",
+  "sourceHash": "d0c9ab0205f0d83f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Add expense icon for logging a new cost",
+  "description": "The Add expense icon marks the action that writes a new cost into a ledger, used on finance screens and wallet views.",
+  "overview": "For anyone building a finance or wallet product, this icon marks the action that writes a new cost into the record. It shows up wherever a person starts an entry, from a wallet balance screen to a spending log, and it reads as a receipt with a plus on it. Developers often search for it as log expense when they wire up that action.",
+  "useCases": [
+    "The primary button on a wallet screen that opens a new cost entry form",
+    "A row action in a spending log for recording a cost against a category",
+    "The empty state of an expense list, prompting the first entry"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Add expense icon mean?",
+      "a": "It stands for writing a new cost into a record. The drawing is a receipt with a plus on it, so it reads as an action rather than a category."
+    },
+    {
+      "q": "Where should the Add expense icon go in a finance app?",
+      "a": "Put it on the control that starts a new cost entry, such as a button on a wallet screen or a row action in a spending log. Keep it on the action, not on a report or summary."
+    }
+  ]
+}

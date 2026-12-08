@@ -1,0 +1,24 @@
+{
+  "slug": "test-file",
+  "sourceHash": "ad188d17137afa5b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test file icon for a spec ready to run",
+  "description": "The test file icon stands for one spec in a suite, shown in file trees and run panels where a runner lists what it will execute.",
+  "overview": "A test file is one spec in a suite, the unit a runner loads and executes when a run starts. In a product, the concept shows up wherever developers browse or select specs: a file tree, a run panel, or a list of files queued for the next run. The file-play phrasing people search for points at the same idea, a file that is ready to run.",
+  "useCases": [
+    "The file tree of a test runner, marking specs that are ready to run",
+    "A run panel listing the test files queued for the next execution",
+    "The empty state of a suite that has no spec files added yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does a test file icon mean?",
+      "a": "It represents a single spec in a suite, a file that holds tests and can be run. It marks that file in a tree or list rather than the whole suite."
+    },
+    {
+      "q": "When should I use a test file icon instead of a run icon?",
+      "a": "Use it when the item is a file that holds tests, such as in a file tree or a list of specs. A plain run icon fits a button that starts execution."
+    }
+  ]
+}

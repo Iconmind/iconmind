@@ -1,0 +1,24 @@
+{
+  "slug": "no-results",
+  "sourceHash": "9c290489c3e5a661",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "No results icon for empty search states",
+  "description": "The no results icon marks a search that returned nothing, shown in empty state panels and list placeholders.",
+  "overview": "When a query matches nothing, the interface still needs to say so clearly. The no results concept covers that moment: the search ran, and the result set is empty. It appears in search result pages, filtered lists and any panel that has nothing to display after a query.",
+  "useCases": [
+    "The empty state panel after a site search returns nothing found",
+    "A filtered table view where no rows match the selected filters",
+    "The results area of a documentation search with no matching pages"
+  ],
+  "faqs": [
+    {
+      "q": "What does the no results icon mean?",
+      "a": "It shows a search that found nothing: a magnifying glass with an X beside it, marking an empty result set rather than a failed request."
+    },
+    {
+      "q": "When should I show a no results state instead of an error?",
+      "a": "Show it when the search ran and returned nothing, so the user knows the query worked and can adjust it. Errors cover requests that did not complete."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "pipeline-retry",
+  "sourceHash": "2a4bd7a53957e121",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retry pipeline icon for rerunning failed jobs",
+  "description": "Retry pipeline icon marks a run that starts again from the top. It appears on build and job screens beside the rerun control.",
+  "overview": "When a build or job fails, someone has to decide whether to start it again, and the Retry pipeline icon gives that action a single recognisable mark. It belongs on the screen that lists runs and their results, next to the control that sends a failed job back through from the start. Searchers also reach it through phrases like rerun failed jobs.",
+  "useCases": [
+    "The rerun button on a failed build's summary panel",
+    "A retry action in the row menu of a failed job in the pipeline list",
+    "The empty state shown after every job in a run has failed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Retry pipeline icon mean?",
+      "a": "It shows a pipe with an arrow looping back inside it, meaning the run starts over. Use it for the action that sends a failed build or job through the pipeline again."
+    },
+    {
+      "q": "When should I show a retry control instead of a new run?",
+      "a": "Show it when the same pipeline and the same commit are run again after a failure. A new run, by contrast, starts from a fresh trigger."
+    }
+  ]
+}

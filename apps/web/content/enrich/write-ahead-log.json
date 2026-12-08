@@ -1,0 +1,24 @@
+{
+  "slug": "write-ahead-log",
+  "sourceHash": "59aba44ba8dc1685",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Write-ahead log icon for append-only records",
+  "description": "The write-ahead log icon stands for durability: each change is appended to the log before it touches the page, shown in storage views.",
+  "overview": "A write-ahead log is the append-only record a database writes before a change reaches its page, so the change survives a crash. In a product it appears wherever storage or recovery is explained: log settings, replication status, checkpoint activity. People also search for it as a redo log, and the icon marks those screens where the log is configured or inspected.",
+  "useCases": [
+    "The durability settings panel of a relational database configuration screen",
+    "A replication status view showing how far the log has been shipped",
+    "The recovery step of a storage dashboard after an unclean shutdown"
+  ],
+  "faqs": [
+    {
+      "q": "What does a write-ahead log actually do?",
+      "a": "It records each change to an append-only log before the change is written to its page, so the change can be replayed after a crash."
+    },
+    {
+      "q": "When should I use the write-ahead log icon instead of a generic database icon?",
+      "a": "Use it when the screen is about the log itself: its settings, its shipping to replicas, or recovery from it. A generic database icon fits a screen about the database as a whole."
+    }
+  ]
+}

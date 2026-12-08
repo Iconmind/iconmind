@@ -1,0 +1,24 @@
+{
+  "slug": "shield-remove",
+  "sourceHash": "fec7bb6fc2c0d1b4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shield remove icon for reducing protection",
+  "description": "The shield remove icon stands for reducing protection or removing a rule from a policy, and marks that action in security settings.",
+  "overview": "Shield remove covers the moment a policy gets looser: a rule is taken off, a restriction is dropped, or the protection a setting applies is reduced. In a product it marks the control that performs that change, so people see the consequence before they confirm it. It also labels the state that follows, where a policy now carries fewer rules than before.",
+  "useCases": [
+    "The remove rule action in a policy editor, next to each entry in the rule list",
+    "A security settings row where an admin lowers the protection level for a group",
+    "The confirmation dialog shown after a restriction is dropped from a policy"
+  ],
+  "faqs": [
+    {
+      "q": "What does the shield remove icon mean?",
+      "a": "It stands for reducing protection or taking a rule off a policy. The shield carries a minus, so it reads as a shield with something removed rather than a shield that is active."
+    },
+    {
+      "q": "When should I use shield remove instead of a plain minus?",
+      "a": "Use it when the action changes a policy or a protection level, since the shield ties the removal to security. A plain minus fits deleting an item that has nothing to do with protection."
+    }
+  ]
+}

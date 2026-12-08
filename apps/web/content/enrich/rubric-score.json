@@ -1,0 +1,24 @@
+{
+  "slug": "rubric-score",
+  "sourceHash": "822a84045bad87bf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rubric score icon for criteria based grading",
+  "description": "The rubric score icon stands for a score built up line by line from criteria, shown in grading and evaluation screens.",
+  "overview": "A rubric score is a result assembled from separate criteria, each one judged and marked on its own rather than folded into a single number. For a team building evaluation or grading tools, the concept covers the breakdown view: which criteria were applied, what each one scored, and how those marks add up. It appears wherever per-criterion results are reviewed, from model output checks to assignment feedback.",
+  "useCases": [
+    "The results panel of an LLM evaluation run, listing each criterion with its mark",
+    "A grading view for written work that shows the rubric line by line",
+    "The summary step of a review flow where per-criterion scores are confirmed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rubric score icon mean?",
+      "a": "It stands for a score built up from separate criteria, each marked on its own. The icon is used where a product shows how a result was graded line by line."
+    },
+    {
+      "q": "When should I use the rubric score icon instead of a single score icon?",
+      "a": "Use it when the interface shows criteria scores, meaning the breakdown of marks per criterion. A single score icon suits a total or average with no per-criterion detail."
+    }
+  ]
+}

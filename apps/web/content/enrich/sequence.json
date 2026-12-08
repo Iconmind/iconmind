@@ -1,0 +1,24 @@
+{
+  "slug": "sequence",
+  "sourceHash": "47341b98b4040891",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sequence icon for steps in a fixed order",
+  "description": "A Sequence icon marks steps that follow one another in a set order, shown on workflow builders and setup screens.",
+  "overview": "A sequence means the steps run in a set order: this, then that, then the next. For anyone building a product, the concept covers any process where the order matters and a step cannot start before the one before it finishes. It shows up in workflow builders, setup wizards and run histories, where people need to see the order at a glance.",
+  "useCases": [
+    "The step list in a workflow builder, showing each stage in the order it runs",
+    "A setup wizard that walks a new user through the stages one after another",
+    "The run history of an automation, listing the steps in the order they ran"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Sequence icon mean?",
+      "a": "It stands for a series of steps in a fixed order, where each one follows the one before it. Use it wherever the order of the steps is the point."
+    },
+    {
+      "q": "When should I use the Sequence icon instead of a single step icon?",
+      "a": "Use it when the screen is about the whole ordered series, such as a step list or a run history, rather than one stage on its own."
+    }
+  ]
+}

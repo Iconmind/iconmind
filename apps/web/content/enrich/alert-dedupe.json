@@ -1,0 +1,24 @@
+{
+  "slug": "alert-dedupe",
+  "sourceHash": "4cec9bd254501f39",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Alert dedupe icon for repeated alert signals",
+  "description": "Alert dedupe icon signals a rule that sends the same alert once, shown in alert routing and on-call configuration.",
+  "overview": "Alert dedupe covers the rule that stops the same alert arriving many times when several sources raise it. For a product team it means an on-call engineer gets one notification instead of a burst of duplicates. It appears in alert routing settings, notification rules and anywhere a team configures how repeated signals are grouped before they are sent.",
+  "useCases": [
+    "The grouping rule in an alert routing settings panel that merges repeated signals",
+    "A notification policy screen where duplicate alerts are sent once per incident",
+    "The on-call configuration page listing which sources feed a single alert"
+  ],
+  "faqs": [
+    {
+      "q": "What does the alert dedupe icon mean?",
+      "a": "It marks a rule that takes the same alert from many sources and sends it once, so a person receives a single notification rather than a set of duplicates."
+    },
+    {
+      "q": "Where does an alert dedupe icon appear in a product?",
+      "a": "Usually in alert routing and notification settings, next to the option that groups repeated signals from several sources before they are sent."
+    }
+  ]
+}

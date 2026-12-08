@@ -1,0 +1,24 @@
+{
+  "slug": "visual-diff",
+  "sourceHash": "c54f7ae484af7459",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Visual diff icon for screenshot comparison",
+  "description": "A visual diff icon marks where two renderings are compared pixel by pixel. It appears in review screens for screenshot changes.",
+  "overview": "A visual diff is how a team sees what changed between two renderings of the same screen, with each side shown for comparison. In a product, it appears wherever screenshot comparisons are reviewed, such as a test report or a change review screen. People often reach for it when searching for visual regression or pixel diff tooling.",
+  "useCases": [
+    "The comparison panel in a visual regression test report",
+    "A review screen listing screenshots that differ from the baseline",
+    "The status badge on a failing screenshot diff check in a build"
+  ],
+  "faqs": [
+    {
+      "q": "What does the visual diff icon mean?",
+      "a": "It stands for comparing two renderings side by side, pixel by pixel. The split window with a point on each side shows the two versions being checked against each other."
+    },
+    {
+      "q": "Where should a visual diff icon appear in a test interface?",
+      "a": "Use it wherever two renderings are compared: a visual regression report, a screenshot review screen, or a build check that flags a mismatch against the baseline."
+    }
+  ]
+}

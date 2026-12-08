@@ -1,0 +1,24 @@
+{
+  "slug": "vacuum-db",
+  "sourceHash": "e64869045a0cc508",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vacuum icon for dead tuple cleanup",
+  "description": "Reclaiming space from dead rows is what the vacuum icon marks. It appears on maintenance and table health screens in a database tool.",
+  "overview": "In a relational database, deleted or updated rows leave dead tuples behind, and the space they held stays allocated until a vacuum run hands it back. For anyone building database tooling, the vacuum concept covers that maintenance pass: finding dead rows, compacting the table and returning free space. It shows up in maintenance schedules, table health panels and storage reports where an operator decides when a cleanup should run.",
+  "useCases": [
+    "The maintenance schedule row that triggers an autovacuum run on a busy table",
+    "A table health panel showing dead tuples waiting to be reclaimed",
+    "The storage report column for space handed back after compaction"
+  ],
+  "faqs": [
+    {
+      "q": "What does the vacuum icon mean in a database tool?",
+      "a": "It marks the maintenance operation that removes dead rows and returns the space they held, so a table can be compacted and reused."
+    },
+    {
+      "q": "When would I use the vacuum icon instead of a general settings icon?",
+      "a": "Use it wherever an operator acts on dead rows or storage: a maintenance schedule, a table health panel or a reclaim space action."
+    }
+  ]
+}

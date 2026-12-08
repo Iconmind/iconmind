@@ -1,0 +1,24 @@
+{
+  "slug": "post-deploy-check",
+  "sourceHash": "e39ffb70fdf5b3e8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Post-deploy check icon for deploy health",
+  "description": "The Post-deploy check icon stands for looking at a service after a release lands, and it marks the verification step in a pipeline.",
+  "overview": "A post-deploy check is the point where a team looks at a running service after a release has landed, rather than trusting the build alone. In a product it shows up in pipeline views and release dashboards, where the result of that check decides whether the deploy is treated as done. People also search for it as deploy verification, which is the same step under another name.",
+  "useCases": [
+    "The verification stage of a CI/CD pipeline view, shown after the deploy step",
+    "A release dashboard row that records the health result for each deploy",
+    "The status panel of a service page, marking the check that runs once a release lands"
+  ],
+  "faqs": [
+    {
+      "q": "What does a post-deploy check confirm?",
+      "a": "It confirms that a service is healthy after a release has landed. The check looks at the running service, so a deploy is not treated as finished until that look has happened."
+    },
+    {
+      "q": "Where does a post-deploy check appear in a pipeline?",
+      "a": "It sits after the deploy step, as the verification stage of the pipeline. Its result decides whether the release is recorded as done on the dashboard."
+    }
+  ]
+}

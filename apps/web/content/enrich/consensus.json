@@ -1,0 +1,24 @@
+{
+  "slug": "consensus",
+  "sourceHash": "5d010155b6dd3751",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Consensus icon for agent agreement and quorum",
+  "description": "A vote that reached a quorum is what the consensus icon stands for. Use it where agents must agree before a step proceeds.",
+  "overview": "Consensus means a group of agents has agreed, a vote that reached a quorum. For a product team, it is the state to show when a decision is settled and work can move on, and the state to check when it is not. It appears in agent coordination views, voting panels and status lines that report whether agreement has been reached.",
+  "useCases": [
+    "The agreement status line on a multi-agent run summary",
+    "A quorum reached badge beside a completed vote in a coordination panel",
+    "Voting step of an agent workflow, shown while results are counted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the consensus icon mean?",
+      "a": "It stands for agreement: a vote that reached a quorum, where all the agents involved agree. Use it to mark a settled decision rather than a pending one."
+    },
+    {
+      "q": "When should I show this icon instead of a pending state?",
+      "a": "Show it once a vote has reached a quorum and the agents agree. Before that point, a pending or counting state fits better, since agreement has not been reached."
+    }
+  ]
+}

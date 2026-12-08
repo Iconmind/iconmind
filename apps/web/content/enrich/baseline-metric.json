@@ -1,0 +1,24 @@
+{
+  "slug": "baseline-metric",
+  "sourceHash": "3f801582163cd5a8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Baseline icon for normal range and metrics",
+  "description": "A Baseline icon labels the expected value on a chart, giving readers a fixed reference level to compare a current metric against.",
+  "overview": "A baseline is the reference level a metric is read against, the expected value you compare a current reading to. In an analytics product it appears wherever a chart or stat needs to show what normal looks like next to where things stand now, so a reader can tell a real change from ordinary movement.",
+  "useCases": [
+    "The reference line drawn across a trend chart on a metrics dashboard",
+    "A threshold setting in an alert rule that defines the normal range",
+    "The comparison label beside a current value on a weekly report"
+  ],
+  "faqs": [
+    {
+      "q": "What does a baseline icon mean in a metrics dashboard?",
+      "a": "It marks the reference level a metric is compared against, the expected value that shows what normal looks like. It sits beside a current reading so the reader can judge how far that reading has moved."
+    },
+    {
+      "q": "When should I use the baseline icon instead of a trend arrow?",
+      "a": "Use it where the point is the reference level itself, such as the line a chart is measured from. A trend arrow says which way a value moved; the baseline shows what it moved away from."
+    }
+  ]
+}

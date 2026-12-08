@@ -1,0 +1,24 @@
+{
+  "slug": "chart-column-stacked",
+  "sourceHash": "6e45ab13777c83f3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chart column stacked icon for parts of a whole",
+  "description": "The chart column stacked icon marks a view where each bar is split into parts, so a total and its shares read together in one column.",
+  "overview": "For a product team, a stacked column chart answers two questions at once: how large each category is and what it is made of. The chart column stacked icon labels the view or toggle that opens it, so people know the bars carry parts rather than a single value. It appears in dashboards and reports where a total and its shares need to be read together.",
+  "useCases": [
+    "The view switcher on a revenue dashboard, next to the plain column option",
+    "A report section breaking spend down by team and category",
+    "The legend area of a chart showing parts of a whole across quarters"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stacked column chart show that a plain one does not?",
+      "a": "Each bar is split into two parts, so the column shows the whole and its share at the same time. A plain column only gives the total for each category."
+    },
+    {
+      "q": "When should I use the stacked bar chart icon instead of a single bar icon?",
+      "a": "Use it wherever the chart splits a total into parts, such as a view toggle or a report heading. A single bar icon suggests one value per category, not a breakdown."
+    }
+  ]
+}

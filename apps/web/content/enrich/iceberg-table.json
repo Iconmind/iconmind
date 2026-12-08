@@ -1,0 +1,24 @@
+{
+  "slug": "iceberg-table",
+  "sourceHash": "fa9afc765f2e6237",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Iceberg icon for open table formats",
+  "description": "Use the Iceberg icon to denote an open table format with hidden metadata. It marks tables in data catalogs and lakehouse interfaces.",
+  "overview": "An Iceberg table is an open table format where most of the metadata is kept under the waterline, hidden from plain view. For teams building data platforms, it signals a table that follows this format, often seen in catalogs and lakehouse interfaces. The icon helps users spot these tables quickly, especially when browsing a data catalog or managing a data lake.",
+  "useCases": [
+    "The table list in a data catalog, marking entries that use the Iceberg format",
+    "A lakehouse query editor, showing the format of the selected table",
+    "The metadata panel of a table, indicating hidden metadata layers"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Iceberg icon represent?",
+      "a": "It represents an Iceberg table, an open table format where most metadata sits under the waterline. The icon is used to mark tables that follow this format in data tools."
+    },
+    {
+      "q": "Where does the Iceberg icon appear in a data product?",
+      "a": "It typically appears in data catalogs, lakehouse interfaces, and table browsers to label tables that use the Iceberg format, helping users identify them at a glance."
+    }
+  ]
+}

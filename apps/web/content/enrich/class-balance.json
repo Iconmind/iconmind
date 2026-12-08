@@ -1,0 +1,24 @@
+{
+  "slug": "class-balance",
+  "sourceHash": "5a1c3a1c3e58dbe8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Class balance icon for balanced classes",
+  "description": "The class balance icon marks a dataset where one class has as many examples as the other, shown on quality and summary screens.",
+  "overview": "Class balance matters when a dataset needs as many examples of one class as of the other, since uneven counts can skew what a model learns. In a product, the concept shows up on dataset summary panels, quality checks and reports that compare class counts before training begins. Teams also search for balanced classes when they want a quick way to confirm equal representation at a glance.",
+  "useCases": [
+    "The dataset summary panel that compares counts for each class before training",
+    "A quality check row that flags when one class has fewer examples than the other",
+    "The class distribution report opened from a data quality dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does class balance mean in a dataset?",
+      "a": "It means there are as many examples of one class as of the other, so both classes carry equal representation in the data."
+    },
+    {
+      "q": "Where should a class balance icon appear in an interface?",
+      "a": "On dataset summary panels, quality check rows and class distribution reports, anywhere a team compares counts for two classes."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "run-next",
+  "sourceHash": "b4567a5a17bdcff6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Run next icon for queued test jobs",
+  "description": "The run next icon marks the control that starts the next job waiting in a queue, used on test runners and CI dashboards.",
+  "overview": "Run next covers the moment a queue moves forward: one job finishes or is skipped, and the next waiting job starts. Build and test tools put it on queue screens and runner panels, where someone needs to start the next job without opening each one. It also fits a small action on a job row, so a person can advance the queue by hand when an automatic step stalls.",
+  "useCases": [
+    "The queue panel of a CI dashboard, as the button that starts the job at the front",
+    "A job row in a test runner list, as the action that advances to the next job",
+    "The empty state of a build queue, offering to start the next waiting job"
+  ],
+  "faqs": [
+    {
+      "q": "What does the run next icon mean?",
+      "a": "It shows a run card with an arrow under its play, meaning start the next run in the queue. Use it for the action that advances a job queue by one."
+    },
+    {
+      "q": "Where should a run next icon go in a build tool?",
+      "a": "Put it on the control that starts the next waiting job, such as a queue panel button or a job row action, so the meaning matches the click."
+    }
+  ]
+}

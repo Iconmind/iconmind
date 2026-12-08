@@ -1,0 +1,24 @@
+{
+  "slug": "structured-log",
+  "sourceHash": "823c707076416b16",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Structured log icon for key value log fields",
+  "description": "A structured log icon for field based logging. Use it in log viewers and filters that read key value pairs.",
+  "overview": "Structured logging records each event as a set of key and value fields instead of a sentence, so tools can filter, group and search the output. In a product, the icon marks the log viewer, the field filter controls and any screen that shows raw JSON log or logfmt entries.",
+  "useCases": [
+    "The log viewer panel of an observability dashboard, next to the toggle between raw and field views",
+    "A filter control that narrows entries by key such as service or level",
+    "The empty state of a search that returns no matching log fields"
+  ],
+  "faqs": [
+    {
+      "q": "What does a structured log icon mean?",
+      "a": "It stands for a log written as key and value fields rather than prose, the format behind JSON log and logfmt output that tools can filter and search."
+    },
+    {
+      "q": "When should I use the structured log icon instead of a plain log icon?",
+      "a": "Use it when the screen deals with fields, keys and values, such as a log viewer with field filters. A plain log icon suits a general list of messages with no field structure."
+    }
+  ]
+}

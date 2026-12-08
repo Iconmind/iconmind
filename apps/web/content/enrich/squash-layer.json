@@ -1,0 +1,24 @@
+{
+  "slug": "squash-layer",
+  "sourceHash": "818b94dbbc9051c3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Squash layers icon for flattening an image",
+  "description": "Squash layers icon: it marks the action that merges many container image layers into a single one, shown in build and image tooling.",
+  "overview": "Squash layers means taking a container image built from many stacked layers and merging them into a single one. Build pipelines and image tooling show it as an action next to an image, so a team can cut the layer count before pushing to a registry. You will also find it in documentation that explains how an image is assembled.",
+  "useCases": [
+    "The action button that squashes an image's layers before it is pushed to a registry",
+    "A build pipeline step that flattens the image produced by the previous stage",
+    "The image detail panel that reports how many layers remain after a squash"
+  ],
+  "faqs": [
+    {
+      "q": "What does squashing layers do to a container image?",
+      "a": "It merges the stacked layers of an image into one, so the image carries a single layer instead of many. Build and image tooling offer it as an action on an existing image."
+    },
+    {
+      "q": "When would a team squash an image's layers?",
+      "a": "Usually before pushing an image to a registry, when the layer count matters. The squash layers icon marks that step in a build pipeline or an image detail screen."
+    }
+  ]
+}

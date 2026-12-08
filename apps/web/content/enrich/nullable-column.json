@@ -1,0 +1,24 @@
+{
+  "slug": "nullable-column",
+  "sourceHash": "36a6d80c5ade847f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Nullable column icon for optional fields",
+  "description": "A nullable column icon marks a field that is allowed to hold no value at all, shown in schema views and table editors.",
+  "overview": "A nullable column is one a database allows to hold nothing at all, so a row can exist without a value in that field. Developers and designers use the term when reading schemas, writing migrations or checking why a record came back empty. In a product it shows up beside column names in table editors and schema browsers, and in forms that accept an optional field.",
+  "useCases": [
+    "The column list in a database schema browser, marking which fields allow null",
+    "A table editor row where an optional column is toggled on for a migration",
+    "Form validation hints on a field that may be left empty before saving"
+  ],
+  "faqs": [
+    {
+      "q": "What does a nullable column mean in a database?",
+      "a": "It is a column that is allowed to hold nothing at all, so a row can be saved without a value in that field. A column that is not nullable must always have a value."
+    },
+    {
+      "q": "When should a nullable column icon appear in an interface?",
+      "a": "Use it wherever a field may be left empty: beside column names in a schema browser, in table editors, and next to optional inputs in forms that save to that column."
+    }
+  ]
+}

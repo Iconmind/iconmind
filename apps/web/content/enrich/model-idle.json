@@ -1,0 +1,24 @@
+{
+  "slug": "model-idle",
+  "sourceHash": "675ae1bc5e3e8a52",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model idle icon for a warm but idle model",
+  "description": "The model idle icon marks a model that is loaded and ready but currently doing nothing, used in status rows and dashboards.",
+  "overview": "A model idle state tells you the model is loaded into memory and ready, but no request is running against it right now. Teams use it on status panels and dashboards to tell a warm but idle model apart from one that is busy or unloaded, so capacity and cost are easy to read at a glance.",
+  "useCases": [
+    "The status row of a model serving dashboard, next to a loaded model with no active requests",
+    "An idle badge on a model card in a list of deployed models",
+    "The health panel of an inference service showing a warm but idle model"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model idle state mean?",
+      "a": "It means the model is loaded into memory but is not doing anything right now. It is ready to take a request, which is different from a model that has not been loaded at all."
+    },
+    {
+      "q": "When should I show the model idle icon instead of a busy state?",
+      "a": "Show it when the model is loaded and no request is running against it. Once work starts, switch to a busy state so the dashboard reflects what the model is actually doing."
+    }
+  ]
+}

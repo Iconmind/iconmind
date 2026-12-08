@@ -1,0 +1,24 @@
+{
+  "slug": "severity-lower",
+  "sourceHash": "8020106ef03838b7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lower severity icon for incident downgrades",
+  "description": "Lower severity icon: it shows an incident judged less bad than first thought, and it sits in the severity field of an incident record.",
+  "overview": "Lower severity covers the moment an incident is reassessed and found less bad than first thought. For someone building an incident tool, it is the state that follows a downgrade, so the record, the timeline and any alerts should show that the judgement changed. It shows up on incident records, in severity pickers and in the history of a response.",
+  "useCases": [
+    "The severity field on an incident record after responders agree the impact is smaller",
+    "A dropdown option for downgrading an incident during triage",
+    "The timeline entry that logs when an incident was de-escalated"
+  ],
+  "faqs": [
+    {
+      "q": "What does the lower severity icon mean?",
+      "a": "It marks an incident that has been judged less bad than first thought. The arrow dropping shows the move to a lower level, so the record reflects the downgrade rather than the original call."
+    },
+    {
+      "q": "When should an incident be marked as lower severity?",
+      "a": "When responders reassess the impact and find it smaller than first reported. The icon then labels that state on the incident record, and the change can be logged so the timeline shows the downgrade."
+    }
+  ]
+}

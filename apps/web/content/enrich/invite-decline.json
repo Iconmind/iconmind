@@ -1,0 +1,24 @@
+{
+  "slug": "invite-decline",
+  "sourceHash": "cca096b2f29a88ca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Declined icon for an invite turned down",
+  "description": "The Declined icon marks an invitation the guest has turned down, shown on RSVP lists and event attendee screens.",
+  "overview": "Declined records a guest's answer when they cannot come to an event. Product teams use it to separate people who said no from those still waiting or attending, so hosts can plan numbers and follow up. It appears in guest lists, RSVP summaries and the status shown next to each invitee's name.",
+  "useCases": [
+    "The status column of a guest list, marking each invitee who said no",
+    "An RSVP summary card that counts declined responses apart from accepted ones",
+    "The attendee row on an event dashboard after a guest selects cannot come"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Declined icon mean on an RSVP list?",
+      "a": "It marks an invitation the guest has turned down, so hosts can tell a no apart from a pending reply or an accepted one."
+    },
+    {
+      "q": "When should I show the Declined icon instead of a pending state?",
+      "a": "Show it once the guest has answered no to the invite. Until a reply arrives, the invitation is still pending, not declined."
+    }
+  ]
+}

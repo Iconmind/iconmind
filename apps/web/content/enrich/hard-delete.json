@@ -1,0 +1,24 @@
+{
+  "slug": "hard-delete",
+  "sourceHash": "57dc209c25fd3211",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hard delete icon for permanent row removal",
+  "description": "The hard delete icon marks a row removed for good. Place it on purge controls and cleanup screens where nothing remains.",
+  "overview": "A hard delete means the row is actually gone, not flagged or hidden: after the action runs there is nothing left to read. In a product it shows up on destructive controls, confirmation dialogs and admin tools where a record is purged rather than archived. Teams often search for it as physical delete when they need to tell it apart from a soft delete that only hides a row.",
+  "useCases": [
+    "The confirm button in a dialog that purges a record for good",
+    "A row action menu in an admin table offering physical delete",
+    "The empty state after a cleanup job removes old rows"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between hard delete and soft delete?",
+      "a": "A hard delete removes the row so nothing is left to read. A soft delete keeps the row and marks it as removed, so the record can still be found and restored."
+    },
+    {
+      "q": "When should a hard delete control appear in an interface?",
+      "a": "Show it where a record is meant to be purged for good, such as an admin table or a cleanup screen, and pair it with a confirmation step so the action is not taken by accident."
+    }
+  ]
+}

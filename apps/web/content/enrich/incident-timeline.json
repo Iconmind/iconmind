@@ -1,0 +1,24 @@
+{
+  "slug": "incident-timeline",
+  "sourceHash": "171d6b90eb0dff4c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Incident timeline icon for sequence of events",
+  "description": "The incident timeline icon represents the order in which events happened during an outage, used in postmortem and status views.",
+  "overview": "An incident timeline records what happened and when across the life of an outage, from the first alert through each update to resolution. Teams building incident tooling use it to reconstruct the sequence of events for a postmortem and to show responders the current state of a response.",
+  "useCases": [
+    "The postmortem view that replays each event of an outage in order",
+    "A status page section listing updates as a response unfolds",
+    "The activity log on an incident detail screen, ordered by time"
+  ],
+  "faqs": [
+    {
+      "q": "What does an incident timeline show?",
+      "a": "It shows the sequence of events during an incident: what happened, in order, from the first signal through each update to the point where the incident is resolved."
+    },
+    {
+      "q": "Where does a timeline belong in an incident tool?",
+      "a": "On the incident detail screen and in the postmortem, so responders and reviewers can follow the order of events and see what happened when."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "document-search",
+  "sourceHash": "d8550f9a1005426b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document search icon for find in document",
+  "description": "Use the document search icon where a file's contents are searched, such as a find bar or a results list.",
+  "overview": "Document search covers the moment a user needs to locate a word or phrase inside a file rather than in a list of files. In a product it appears wherever content search starts: a find field above a document viewer, a results panel listing matches, or a menu entry that opens the search. Teams also label it file-search when the action is scoped to one open document.",
+  "useCases": [
+    "The find bar above an open PDF in a document viewer",
+    "A results panel listing each match inside the current file",
+    "The menu item that starts a search of the open document"
+  ],
+  "faqs": [
+    {
+      "q": "What does the document search icon mean?",
+      "a": "It stands for finding text inside a file, not searching across a folder or drive. The magnifying glass sits on the document to show the search is scoped to that file's contents."
+    },
+    {
+      "q": "When should I use it instead of a general search icon?",
+      "a": "Use it when the search runs inside one open document, such as a find bar or a match list. A plain search icon fits searches across files, folders or the whole product."
+    }
+  ]
+}

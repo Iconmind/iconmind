@@ -1,0 +1,24 @@
+{
+  "slug": "prompt-injection",
+  "sourceHash": "75ffab76e37d1f6c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Prompt injection icon for hijacked input",
+  "description": "Prompt injection icon marking input that carries hidden instructions, shown on review screens where untrusted text reaches a model.",
+  "overview": "Prompt injection covers the case where instructions hidden in text a model reads take over what it does. For a team building with models, the concept marks the boundary between trusted instructions and untrusted input, so review steps and alerts can point at the risky part. It appears wherever untrusted input is inspected before it reaches a model.",
+  "useCases": [
+    "The input review panel of an AI gateway, flagging text that carries hidden instructions",
+    "A security alert row in a monitoring feed for a model endpoint",
+    "The untrusted input warning shown before a prompt is sent to a model"
+  ],
+  "faqs": [
+    {
+      "q": "What does prompt injection mean?",
+      "a": "It is the practice of smuggling malicious instructions into a model's input so the model follows them instead of its intended task. The icon marks that risk."
+    },
+    {
+      "q": "Where should a prompt injection warning appear?",
+      "a": "Anywhere untrusted text is reviewed before it reaches a model, such as an input review panel, a monitoring alert or a warning shown before a prompt is sent."
+    }
+  ]
+}

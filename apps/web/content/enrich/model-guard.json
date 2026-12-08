@@ -1,0 +1,24 @@
+{
+  "slug": "model-guard",
+  "sourceHash": "dbb255108147dde7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model guard icon for model safety layers",
+  "description": "The Model guard icon stands for guardrails and a safety layer around a model, marking where protection is shown in an interface.",
+  "overview": "Model guard stands for the guardrails and safety layer placed around a model, the part of a product that keeps a model's behaviour within set limits. Teams building AI features use it to mark the place where those limits are configured, reviewed or reported. It also fits settings and status views that show a model running with its guardrails in place, often labelled as model guardrails.",
+  "useCases": [
+    "The safety settings panel where guardrails around a model are switched on or adjusted",
+    "A model detail page showing that a safety layer is active for the selected model",
+    "The review step where a team checks guardrail coverage before a model goes live"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Model guard icon mean?",
+      "a": "It stands for guardrails and a safety layer around a model: a model core beside a shield. Use it wherever a product shows that protection around a model is in place."
+    },
+    {
+      "q": "Where does a model guard icon belong in an interface?",
+      "a": "In places that deal with a model's safety layer: settings where guardrails are configured, a model detail page showing the layer is active, or a review step before a model goes live."
+    }
+  ]
+}

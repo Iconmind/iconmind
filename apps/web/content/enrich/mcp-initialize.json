@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-initialize",
+  "sourceHash": "16e078d74b5ae107",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP initialize icon for the first handshake",
+  "description": "A connection screen uses the MCP initialize icon to mark the first handshake between client and server before anything else runs.",
+  "overview": "Before an MCP client and server can exchange anything else, they run an initialize step: the first handshake that establishes the connection and settles what each side supports. In a product, that moment shows up wherever a connection is being set up or checked, so the icon marks the point where a session starts rather than the work that follows. Developers also search for it as the mcp-handshake step, since it is the opening exchange between the two sides.",
+  "useCases": [
+    "The connect step of an MCP client setup screen, shown while the first handshake runs",
+    "A server status panel that reports whether initialization has completed",
+    "The startup log view where the negotiated capabilities are listed after connecting"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP initialize step actually do?",
+      "a": "It is the first handshake between client and server, run before anything else. The two sides connect and negotiate capabilities, so later requests rest on an agreed starting point."
+    },
+    {
+      "q": "When should a product show the MCP initialize icon?",
+      "a": "Use it wherever the opening handshake is the subject: a connect screen, a startup status row, or a log entry that records the negotiated capabilities after the connection is established."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "xss",
+  "sourceHash": "33eed72d3eae2277",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "XSS icon for cross-site scripting injection",
+  "description": "The XSS icon stands for script injection into a page that other users load, as flagged in a security report.",
+  "overview": "Cross-site scripting happens when a script gets planted in a page that other people will load, so the XSS label points at input that was not treated as text. In a product it turns up wherever findings are listed and triaged: a scanner report, a review checklist or a vulnerability queue. Teams also search for it as stored xss when the planted script is saved on the server and served to every visitor.",
+  "useCases": [
+    "A finding row in a web vulnerability scanner report",
+    "The triage queue where injection issues are assigned to an engineer",
+    "An input validation warning on a form that renders user content"
+  ],
+  "faqs": [
+    {
+      "q": "What does the XSS icon mean?",
+      "a": "It stands for cross-site scripting, the case where a script is slipped into a page that other people will load. The icon marks that finding in a security report or review."
+    },
+    {
+      "q": "When should I use the XSS icon instead of a general warning?",
+      "a": "Use it when the issue is specifically script injection into a page others load. A general warning suits unknown risks, while this label names the injection case."
+    }
+  ]
+}

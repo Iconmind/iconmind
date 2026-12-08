@@ -1,0 +1,24 @@
+{
+  "slug": "move-diagonal",
+  "sourceHash": "ce5fd3eef6b13e2c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Move diagonal icon for resizing from a corner",
+  "description": "Drag a corner to resize width and height together: the Move diagonal icon labels that handle on panels, windows and image frames.",
+  "overview": "Move diagonal covers the corner handle that changes width and height together, so a user can resize a panel, window or image frame from one point. It shows up on the edges of resizable containers, in layout editors and wherever a drag corner affordance needs a clear label. People also search for it as resize diagonally when they want the two-way handle rather than a single-edge one.",
+  "useCases": [
+    "The bottom-right corner handle of a resizable dashboard panel",
+    "Corner grips on an image frame in a layout or design editor",
+    "A window edge control that resizes width and height at once"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Move diagonal icon mean?",
+      "a": "It stands for a diagonal arrow with a head at each end, the handle you drag to resize something in both directions at once, such as a corner grip on a panel or image frame."
+    },
+    {
+      "q": "When should I use it instead of a single-direction resize icon?",
+      "a": "Use it on corner handles that change width and height together. A single-direction arrow fits an edge that only changes one dimension, while this one signals a two-way drag from a corner."
+    }
+  ]
+}

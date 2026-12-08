@@ -1,0 +1,24 @@
+{
+  "slug": "pipeline-ci",
+  "sourceHash": "990ed15f9d04e489",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "CI pipeline icon for build test deploy stages",
+  "description": "The CI pipeline icon stands for build, test and ship as ordered stages, and it labels the run view in a delivery tool.",
+  "overview": "A CI pipeline is the ordered path a change takes from commit to release: build, then test, then ship, stage by stage. For a product team, the concept gives everyone a shared way to talk about where a run stopped and which stage failed. It shows up in delivery tools, build status panels and release checklists, often labelled ci-cd or build test deploy.",
+  "useCases": [
+    "The stage column of a pipeline run view, showing build, test and ship in order",
+    "A build status badge on a repository's main branch page",
+    "The empty state of a new pipeline before its first run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the CI pipeline icon mean?",
+      "a": "It stands for the sequence of stages a change passes through, build, test and ship, in that order. The icon marks the pipeline as a whole rather than a single stage."
+    },
+    {
+      "q": "Where should a CI pipeline icon appear in a delivery tool?",
+      "a": "Place it on the pipeline run view, on build status badges and on release checklists, so the ordered stages are easy to recognise at a glance."
+    }
+  ]
+}

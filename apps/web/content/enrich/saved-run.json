@@ -1,0 +1,24 @@
+{
+  "slug": "saved-run",
+  "sourceHash": "01d72144b76d5fb4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Saved run icon for run presets",
+  "description": "A saved run icon stands for a stored run configuration. It marks run presets in test panels and launch dialogs.",
+  "overview": "A saved run is a run configuration kept so it can be launched again without rebuilding the setup each time. For a team building a test tool, the saved run icon gives that stored configuration a visible marker in lists, toolbars and menus. It shows up wherever runs are chosen or managed, from a run dialog to a test panel listing presets.",
+  "useCases": [
+    "The preset list in a test runner's run dialog, next to each stored configuration",
+    "A toolbar button that launches the currently selected saved run",
+    "The saved runs section of a project settings screen for test configurations"
+  ],
+  "faqs": [
+    {
+      "q": "What does the saved run icon mean?",
+      "a": "It stands for a run configuration saved to reuse. The bookmark with a play inside shows that a run setup has been stored, so it can be launched again without being rebuilt."
+    },
+    {
+      "q": "Where should a saved run icon appear in a test tool?",
+      "a": "Place it where stored configurations are listed or launched: the run dialog's preset list, a toolbar button for the selected saved run, or the saved runs section of project settings."
+    }
+  ]
+}

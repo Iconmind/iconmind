@@ -1,0 +1,24 @@
+{
+  "slug": "lint-run",
+  "sourceHash": "455b00fe54b0dbe7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lint icon for style warnings",
+  "description": "A lint icon stands for the style warnings a check reports, and it marks the lines that need fixing in an editor or a review.",
+  "overview": "Lint covers the warnings a style check raises about code, the ones a developer reads and clears before merging. It appears wherever those results surface: an editor gutter beside the flagged line, a warnings panel, or a report from a static analysis run. Searches for eslint or squiggle usually land here, since the marks under the text are what people picture.",
+  "useCases": [
+    "The warnings panel of an editor after a style check runs on save",
+    "A pull request check that lists lint failures before merge",
+    "The gutter marker beside a line flagged by static analysis"
+  ],
+  "faqs": [
+    {
+      "q": "What does the lint icon mean?",
+      "a": "It stands for style warnings from a check: the marks under whatever needs fixing, as reported by a linter or a static analysis pass."
+    },
+    {
+      "q": "Where should a lint icon appear in an interface?",
+      "a": "Next to a warnings list, a gutter marker on a flagged line, or a build or pull request check that reports lint results."
+    }
+  ]
+}

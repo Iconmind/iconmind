@@ -1,0 +1,24 @@
+{
+  "slug": "user-search",
+  "sourceHash": "7a4650aa10ea1faf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "User search icon for finding people",
+  "description": "The user search icon represents finding a person or account. Use it in a directory to open a lookup field.",
+  "overview": "Finding a specific person is a common task in any product with accounts. The user search icon marks the control that opens a lookup, so people know where to type a name or email. It shows up in admin panels, member directories and team management screens, often as the entry point for searching people.",
+  "useCases": [
+    "The search field at the top of a member directory",
+    "An admin panel button that opens an account lookup",
+    "The empty state of a people search with no results"
+  ],
+  "faqs": [
+    {
+      "q": "What does the user search icon mean?",
+      "a": "It stands for finding a user or looking someone up. The person and magnifying glass together signal a search action aimed at people or accounts, not content."
+    },
+    {
+      "q": "Where should a user search icon go in an interface?",
+      "a": "Put it on the control that starts a people lookup: a search field in a directory, a button in an admin panel, or the empty state when no person matches the query."
+    }
+  ]
+}

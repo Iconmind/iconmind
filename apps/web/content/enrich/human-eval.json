@@ -1,0 +1,24 @@
+{
+  "slug": "human-eval",
+  "sourceHash": "533e1d82c25c9246",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Human evaluation icon for model answer scoring",
+  "description": "Human evaluation icon stands for a person reading a model's answers and scoring them, used in review queues and annotation tools.",
+  "overview": "Human evaluation covers the step where a person reads a model's answers and gives each one a score or a preference. In a product it appears wherever that judgement is collected: review queues, annotation tools and rating forms. Teams use it to separate human judgement from automatic scoring, and it is often labelled as the human rater step in an evaluation pipeline.",
+  "useCases": [
+    "The scoring form a rater fills in after reading two model answers side by side",
+    "A review queue listing model outputs that still need a human score",
+    "The annotation toolbar where a labeller marks an answer as acceptable or not"
+  ],
+  "faqs": [
+    {
+      "q": "What does the human evaluation icon mean?",
+      "a": "It stands for a person rating and scoring a model's answers. The icon marks the point in a workflow where human judgement is recorded, rather than a score produced automatically."
+    },
+    {
+      "q": "Where does a human evaluation icon belong in an interface?",
+      "a": "Put it on review queues, scoring forms and annotation toolbars, next to the controls where a rater records a score or preference for a model answer."
+    }
+  ]
+}

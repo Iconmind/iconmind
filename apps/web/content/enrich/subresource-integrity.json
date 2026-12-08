@@ -1,0 +1,24 @@
+{
+  "slug": "subresource-integrity",
+  "sourceHash": "7870589043fa491a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Subresource integrity icon for hash checks",
+  "description": "A script only loads when its hash matches: the subresource integrity icon marks that check in asset and security settings.",
+  "overview": "Subresource integrity lets a page refuse an external script or stylesheet unless its hash matches the value recorded in the markup. For a product team, the concept covers the integrity attribute on a tag and the hash values kept alongside it. It shows up in security settings, build output and the place where third-party assets are reviewed.",
+  "useCases": [
+    "The integrity attribute field on a script tag in the asset settings panel",
+    "A security review row showing which third-party scripts carry a hash check",
+    "The build output step that writes hash values into generated markup"
+  ],
+  "faqs": [
+    {
+      "q": "What does the subresource integrity icon mean?",
+      "a": "It represents a page loading a script only if the hash on it matches the expected value, so a changed or tampered file is refused."
+    },
+    {
+      "q": "When would I use the integrity attribute in an interface?",
+      "a": "Wherever external scripts or stylesheets are listed or configured, such as asset settings or a security review, the icon marks the hash check that guards them."
+    }
+  ]
+}

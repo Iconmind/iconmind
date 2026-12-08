@@ -1,0 +1,24 @@
+{
+  "slug": "grounding",
+  "sourceHash": "0d50026fbf108286",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Grounding icon for cited answers",
+  "description": "A grounding icon shows an answer tied to a real source, so claims can be traced to evidence. It sits beside citations in replies.",
+  "overview": "Grounding means an answer is tied to a real source, so every claim can be traced to evidence rather than taken on trust. For a product team, the icon gives readers a quick signal that a reply is anchored to something they can check. It shows up beside citations, source lists and evidence panels in chat and search interfaces, and it is often searched as attribution.",
+  "useCases": [
+    "Beside each citation in an assistant reply, linking the claim to its source",
+    "The evidence panel of a search results page, listing where an answer came from",
+    "A source badge on a generated summary card that opens the original document"
+  ],
+  "faqs": [
+    {
+      "q": "What does the grounding icon mean?",
+      "a": "It marks an answer tied to a real source, so every claim can be traced to evidence. Readers see it as a signal that the reply is anchored to something they can check."
+    },
+    {
+      "q": "Where should a grounding icon appear in an interface?",
+      "a": "Next to citations in chat replies, in source lists on search results, and on evidence panels or summary cards that link back to the original document."
+    }
+  ]
+}

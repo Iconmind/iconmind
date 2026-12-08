@@ -1,0 +1,24 @@
+{
+  "slug": "filter-run",
+  "sourceHash": "6079d42293c7c36e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Filter run icon for running a subset of tests",
+  "description": "Use the filter run icon on a test runner toolbar to start only the tests that match the current filter.",
+  "overview": "A filter run means starting only the tests that match a filter, so a developer can check a subset without waiting for the full suite. In a test runner or CI interface, the concept appears wherever a filter is active and a run can be scoped to it. People also search for this as a filtered run, and the funnel with a play below its stem makes that scope visible on the control that starts it.",
+  "useCases": [
+    "The run button beside an active filter in a test runner panel",
+    "A CI job step that runs only the tests matching a saved filter",
+    "The confirmation state after starting a filtered run from the test list"
+  ],
+  "faqs": [
+    {
+      "q": "What does a filter run icon mean?",
+      "a": "It stands for running only the tests that a filter selects, rather than the whole suite. The funnel shows the filter and the play below its stem shows the run."
+    },
+    {
+      "q": "When should I use the filter run icon instead of a general run icon?",
+      "a": "Use it where a filter is active and the action starts only the matching tests. A general run icon fits when the action starts the full suite."
+    }
+  ]
+}

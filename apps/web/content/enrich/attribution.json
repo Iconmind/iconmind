@@ -1,0 +1,24 @@
+{
+  "slug": "attribution",
+  "sourceHash": "8190ab8d60fe684e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Attribution icon for source credit",
+  "description": "Attribution icon: it shows which source a sentence came from and where credit belongs in a generated answer.",
+  "overview": "When a product generates an answer from retrieved documents, attribution is how the interface shows which source each sentence came from and gives credit to that origin. It appears next to quoted text, in citation rows beneath an answer, and wherever a reader needs to check provenance before trusting a claim.",
+  "useCases": [
+    "The citation row beneath each sentence in a generated answer panel",
+    "A quote block in a research assistant that names the document it came from",
+    "The source label beside a retrieved passage in a grounding review screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Attribution icon mean?",
+      "a": "It stands for the source a sentence came from and the credit given to that origin, so a reader can see which document supports a claim."
+    },
+    {
+      "q": "When should attribution appear next to generated text?",
+      "a": "Wherever an answer draws on retrieved documents: beside quoted sentences, in citation rows under an answer, and on any screen where a reader checks provenance."
+    }
+  ]
+}

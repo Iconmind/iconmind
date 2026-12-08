@@ -1,0 +1,24 @@
+{
+  "slug": "context-cache",
+  "sourceHash": "271a4d1fdc3bf8d4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context cache icon for reused model tokens",
+  "description": "Prompt and request views use the context cache icon to show which tokens the model keeps instead of reading again.",
+  "overview": "A context cache holds part of the context window so the model does not have to read those tokens again on a later pass. Teams building on LLMs use it to cut repeated work across requests that share the same opening context. In a product it shows up where prompts, requests or token usage are inspected, marking the part of the context that was reused.",
+  "useCases": [
+    "The token usage breakdown on a request detail page, marking tokens served from the cache",
+    "A prompt editor panel that flags the cached prefix before a request is sent",
+    "The cost summary of an API dashboard, separating cached tokens from newly read ones"
+  ],
+  "faqs": [
+    {
+      "q": "What does the context cache icon mean?",
+      "a": "It stands for the part of the context window kept in a cache, tokens the model does not have to read again. The icon marks reused context rather than new input."
+    },
+    {
+      "q": "Where should a context cache icon appear in an LLM tool?",
+      "a": "Put it where cached context is reported or acted on: request detail views, token usage breakdowns, prompt editors and cost summaries that separate cached tokens from fresh input."
+    }
+  ]
+}

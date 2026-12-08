@@ -1,0 +1,24 @@
+{
+  "slug": "folder-config",
+  "sourceHash": "8f6c4c4663f3d585",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder config icon for settings files",
+  "description": "Settings directories get a folder config icon in file browsers, showing where a project keeps the options it loads.",
+  "overview": "Configuration often lives in a folder rather than a single file, and this icon marks that directory in a file tree or project panel. It helps developers spot where the options a project reads are stored, including the dotfiles and settings directories that are easy to miss among source files.",
+  "useCases": [
+    "The config folder row in a project file tree, set apart from source directories",
+    "A settings directory entry in a file picker when choosing where a build reads options",
+    "The dotfiles section of a repository browser, marking files hidden by default"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder config icon mean?",
+      "a": "It stands for a folder that holds configuration, the settings a project reads. The sliders on the folder set it apart from a plain folder icon in a file tree."
+    },
+    {
+      "q": "When should I use a folder config icon instead of a plain folder?",
+      "a": "Use it when the directory itself is the point, such as a settings directory or dotfiles folder, so people can tell config apart from source folders at a glance."
+    }
+  ]
+}

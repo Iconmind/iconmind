@@ -1,0 +1,24 @@
+{
+  "slug": "spot-node",
+  "sourceHash": "cf256c9ef992d790",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Spot node icon for interruptible compute",
+  "description": "A spot node icon marks compute that is cheap until the provider reclaims it, used in cluster and capacity views.",
+  "overview": "A spot node is compute you get at a low price on the understanding that the provider can take it back. For anyone building infrastructure tooling, the concept matters because workloads placed there have to tolerate sudden interruption. It shows up in cluster capacity views, node pool settings and scheduling rules that decide which jobs may run on interruptible capacity.",
+  "useCases": [
+    "The node pool list in a Kubernetes cluster dashboard, marking which pools run on interruptible capacity",
+    "A scheduling rule that keeps long-running jobs off spot nodes",
+    "The capacity summary panel showing how much of a cluster runs on reclaimable compute"
+  ],
+  "faqs": [
+    {
+      "q": "What does a spot node mean in infrastructure?",
+      "a": "It is compute bought at a low price that the provider can reclaim, so any workload placed on it has to handle being interrupted at short notice."
+    },
+    {
+      "q": "When should a spot node be used instead of regular capacity?",
+      "a": "For work that can stop and restart without harm, such as batch jobs or stateless services, where the lower cost is worth the risk of the provider taking the node back."
+    }
+  ]
+}

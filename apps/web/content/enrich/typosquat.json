@@ -1,0 +1,24 @@
+{
+  "slug": "typosquat",
+  "sourceHash": "11bc7937f8b77747",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Typosquat icon for lookalike package alerts",
+  "description": "The Typosquat icon marks a package whose name is one letter off the real one, shown in dependency review screens and install warnings.",
+  "overview": "Typosquatting relies on a name that looks almost right: one letter swapped, added or dropped from a package your team meant to install. The icon marks that mismatch wherever a dependency list, install prompt or review step needs to show that the name was checked and did not match.",
+  "useCases": [
+    "The dependency review row that flags a package name one character off the one requested",
+    "An install warning shown when a typed package name matches a known lookalike",
+    "The security report entry listing a misspelled dependency found in the lockfile"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Typosquat icon mean?",
+      "a": "It marks a package name that is one letter off the real one, the kind of lookalike name used in typosquatting attacks against dependency installs."
+    },
+    {
+      "q": "When should a dependency screen show this icon?",
+      "a": "When a requested or typed package name does not match the real one and differs by a character, so the reviewer can confirm the name before the install goes ahead."
+    }
+  ]
+}

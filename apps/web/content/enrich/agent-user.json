@@ -1,0 +1,24 @@
+{
+  "slug": "agent-user",
+  "sourceHash": "b7cd84842d0920f8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent and user icon for human in the loop",
+  "description": "Agent and user icon: it stands for the person an agent works with and answers to, shown on review and escalation screens.",
+  "overview": "Agent and user covers the relationship between an automated agent and the person it works with and answers to. In a product it marks the places where that relationship becomes visible: a handoff, an approval step, or a request for a person to take over. Teams building agent features use it to show that a human stays in the loop rather than being replaced by the agent.",
+  "useCases": [
+    "The approval step where a person signs off on an agent's proposed action",
+    "A handoff banner on the agent conversation screen showing who takes over",
+    "The human in the loop setting in an agent configuration panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent and user icon mean?",
+      "a": "It stands for the relationship between an automated agent and the person it works with and answers to, so it marks screens where a human reviews, approves or takes over from the agent."
+    },
+    {
+      "q": "When should I use the agent and user icon instead of a plain user icon?",
+      "a": "Use it where the point is the pairing of agent and person, such as a handoff or approval screen. A plain user icon fits places that only refer to the person."
+    }
+  ]
+}

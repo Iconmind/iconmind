@@ -1,0 +1,24 @@
+{
+  "slug": "finally-block",
+  "sourceHash": "c5a776350ec81e55",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Finally block icon for guaranteed cleanup",
+  "description": "Cleanup that runs no matter how the try went: the finally block icon labels that step in code editors and error handling diagrams.",
+  "overview": "A finally block is the part of error handling that runs after a try, whether the attempt succeeded or failed, so resources get released either way. In a product it shows up wherever code or workflow steps are explained: editor gutters, error handling docs, and diagrams of a try, catch and finally sequence. Developers searching for cleanup that always runs use it to mark that step.",
+  "useCases": [
+    "The finally section of a code editor's error handling snippet",
+    "A workflow diagram showing cleanup after a failed step",
+    "The error handling guide page that explains resource release"
+  ],
+  "faqs": [
+    {
+      "q": "What does a finally block icon mean?",
+      "a": "It stands for cleanup that runs no matter how the try went. The block executes after a try, whether the attempt succeeded or failed, so resources are released either way."
+    },
+    {
+      "q": "When should I use the finally block icon in an interface?",
+      "a": "Use it wherever the always-runs cleanup step is shown: the finally section of a code snippet, a diagram of a try and catch sequence, or a page explaining resource release."
+    }
+  ]
+}

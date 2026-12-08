@@ -1,0 +1,24 @@
+{
+  "slug": "http-put",
+  "sourceHash": "a9f502ee74684699",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "HTTP PUT icon for replacing a whole resource",
+  "description": "The HTTP PUT icon marks a request that replaces a whole resource, shown in API docs and request builders.",
+  "overview": "HTTP PUT sends a complete representation of a resource to a server, replacing what was stored before. In a product this matters wherever a client can overwrite a record in one call, so the method label needs to be clear next to the endpoint. Teams building API tooling and documentation use it to separate a full replace from a partial edit.",
+  "useCases": [
+    "The method selector in an API request builder, set to PUT for a full replace",
+    "Endpoint reference rows that list PUT next to the URL for overwriting a record",
+    "A diff confirmation dialog shown before a client sends a full update"
+  ],
+  "faqs": [
+    {
+      "q": "What does the HTTP PUT icon mean?",
+      "a": "It represents the PUT request method, where a client sends a complete resource to replace the stored one, rather than changing a single field."
+    },
+    {
+      "q": "When should I show this icon instead of a partial update?",
+      "a": "Show it when the call replaces the whole resource. If the request only changes some fields, that is a partial update and belongs with a different method label."
+    }
+  ]
+}

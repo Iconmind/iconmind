@@ -1,0 +1,24 @@
+{
+  "slug": "pod-evict",
+  "sourceHash": "221f70b10b1db627",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pod evict icon for node pressure and removal",
+  "description": "Pod evict icon stands for a pod being pushed off a node under pressure, used in orchestration dashboards and eviction logs.",
+  "overview": "Pod eviction is the process of removing a pod from a node, often because the node is under pressure or a preemption decision. For product teams, the pod evict icon marks these events in orchestration interfaces, helping operators spot disruptions quickly. It appears in node status panels, event streams, and alert summaries where evicted or preempted pods are listed.",
+  "useCases": [
+    "The eviction events table in a cluster monitoring dashboard",
+    "A node pressure alert banner showing recently evicted pods",
+    "The pod status column in a workload list, marking evicted pods"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pod evict icon represent?",
+      "a": "It represents a pod being pushed off a node under pressure, such as when a node is low on resources or a preemption occurs. The icon is used to mark eviction events in orchestration interfaces."
+    },
+    {
+      "q": "Where should I use the pod evict icon in a UI?",
+      "a": "Use it in places where evicted or preempted pods are listed, such as event tables, node status panels, or alert summaries. It helps operators quickly identify pods that have been removed from a node."
+    }
+  ]
+}

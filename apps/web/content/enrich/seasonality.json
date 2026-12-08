@@ -1,0 +1,24 @@
+{
+  "slug": "seasonality",
+  "sourceHash": "685a2daa7426d1ac",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Seasonality icon for recurring weekly patterns",
+  "description": "A seasonality icon marks a pattern that returns on a cycle, used on charts and reports where recurring peaks and troughs are tracked.",
+  "overview": "Seasonality describes a pattern that returns on a cycle, so the same peaks and troughs show up again at a known interval. For a product team it signals that a metric should be read against its cycle rather than as a one-off change. It appears on trend charts, forecast panels and report filters where recurring behaviour is called out, often labelled as a periodic or weekly pattern.",
+  "useCases": [
+    "The seasonality toggle on a revenue trend chart that separates recurring swings from real growth",
+    "A forecast panel that flags a weekly pattern in signup volume",
+    "The annotation layer on an analytics dashboard marking recurring peaks in traffic"
+  ],
+  "faqs": [
+    {
+      "q": "What does the seasonality icon mean in a chart?",
+      "a": "It marks a pattern that comes round again on a cycle, so the same rise and fall repeats at a known interval rather than being a one-off change."
+    },
+    {
+      "q": "When should I use the seasonality icon instead of a trend icon?",
+      "a": "Use it when the point is repetition on a cycle, such as a weekly pattern or a recurring wave, and a plain trend line would not show that the movement returns."
+    }
+  ]
+}

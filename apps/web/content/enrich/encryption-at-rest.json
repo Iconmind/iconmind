@@ -1,0 +1,24 @@
+{
+  "slug": "encryption-at-rest",
+  "sourceHash": "6a08c5a07bfff16b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Encryption at rest icon for encrypted storage",
+  "description": "Encryption at rest icon marks stored data kept unreadable where it sits, and it labels storage and database settings.",
+  "overview": "Encryption at rest covers data that stays unreadable while it sits on a disk or in a database, so a copy taken from the storage layer is useless without the key. Product teams use it to label the settings and status readouts where that protection is switched on or checked. It also fits audit and compliance views that record how stored data is protected.",
+  "useCases": [
+    "The storage settings panel where disk encryption is switched on for a volume",
+    "A database configuration screen showing that encrypted storage is enabled",
+    "The compliance report row that records encryption at rest for each data store"
+  ],
+  "faqs": [
+    {
+      "q": "What does encryption at rest mean?",
+      "a": "It means stored data is kept unreadable where it sits, on a disk or in a database, so anyone who copies the storage cannot read it without the key."
+    },
+    {
+      "q": "When should the encryption at rest icon appear in a product?",
+      "a": "Use it wherever stored data protection is set or reported: storage and database settings, status readouts, and compliance or audit views that record how data is protected."
+    }
+  ]
+}

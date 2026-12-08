@@ -1,0 +1,24 @@
+{
+  "slug": "run-checkpoint",
+  "sourceHash": "1df7ab06e7213328",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Run checkpoint icon for mid-run save points",
+  "description": "The run checkpoint icon stands for a saved point partway through a run, used on run detail screens and progress lists.",
+  "overview": "A run checkpoint is a saved point partway inside a run, so work can resume from there instead of starting over. In a product it appears on run detail screens, timelines and progress panels, next to the step where the state was stored. Teams building test and automation tooling use it to show which run milestone was captured and where a resumed run picks up.",
+  "useCases": [
+    "The step marker on a test run timeline that shows where a mid-run save was taken",
+    "A progress panel listing each saved checkpoint inside a long-running job",
+    "The resume control on a run detail screen that restarts from the last run milestone"
+  ],
+  "faqs": [
+    {
+      "q": "What does a run checkpoint icon mean?",
+      "a": "It represents a checkpoint saved partway inside a run: a point where the run state was stored so the run can resume from there rather than from the start."
+    },
+    {
+      "q": "Where should a run checkpoint icon appear in an interface?",
+      "a": "On run timelines, progress panels and run detail screens, placed at the step where the mid-run save happened so people can see the run milestone and resume from it."
+    }
+  ]
+}

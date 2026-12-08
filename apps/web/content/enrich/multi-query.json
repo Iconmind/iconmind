@@ -1,0 +1,24 @@
+{
+  "slug": "multi-query",
+  "sourceHash": "07afa53699daa00f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Multi-query icon for query variants",
+  "description": "The multi-query icon marks a search that runs several phrasings of one question. It sits on retrieval controls in a RAG pipeline.",
+  "overview": "Multi-query means one question is rewritten into several phrasings before retrieval, so a search reaches documents a single wording would miss. In a product it shows up wherever retrieval is configured or reviewed: query variant lists, search settings and the step that expands a user's question. Teams building a RAG pipeline use it to mark the point where one input becomes many searches.",
+  "useCases": [
+    "The query variants panel in a retrieval settings screen",
+    "A search results page that lists the phrasings it ran",
+    "The retrieval step of a RAG pipeline builder, next to the query input"
+  ],
+  "faqs": [
+    {
+      "q": "What does multi-query mean in a RAG pipeline?",
+      "a": "It means one question is turned into several phrasings before retrieval, so the search can match documents that use different wording. The icon marks the control or step where those variants are generated."
+    },
+    {
+      "q": "When should I use the multi-query icon instead of a plain search icon?",
+      "a": "Use it when the interface is about several phrasings of one query, such as a variant list or retrieval setting. A plain search icon fits a single query box."
+    }
+  ]
+}

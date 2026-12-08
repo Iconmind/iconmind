@@ -1,0 +1,24 @@
+{
+  "slug": "cohort-ai",
+  "sourceHash": "f82529066b66949f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cohort icon for group tracking and aging",
+  "description": "A cohort icon marks everyone who began in the same week, tracked as the group ages. It appears in retention tables and segment views.",
+  "overview": "A cohort is a set of people who share a start period, such as everyone who signed up in the same week, and teams follow that group as it ages to see how many stay. In a product, the concept shows up in retention tables, segment breakdowns and reports that compare one start group with another. Designers often search for it as cohort analysis.",
+  "useCases": [
+    "The row labels of a weekly retention table that follows each signup group",
+    "A segment filter on the analytics dashboard for users who started in one week",
+    "The header of a cohort analysis report comparing start groups over time"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cohort icon mean?",
+      "a": "It represents a cohort: everyone who started in the same period, such as the same week, tracked together as the group ages. It is used where teams compare how different start groups behave over time."
+    },
+    {
+      "q": "Where should a cohort icon appear in an analytics interface?",
+      "a": "Put it on retention tables, segment filters and report headers that group users by their start period, so people can tell a start-group view apart from a general segment view."
+    }
+  ]
+}

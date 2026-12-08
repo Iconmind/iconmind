@@ -1,0 +1,24 @@
+{
+  "slug": "postmortem",
+  "sourceHash": "ee3f73f8ffa02fc4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Postmortem icon for incident review writeups",
+  "description": "Incident review screens use the postmortem icon to label the written account of an outage and the lessons the team drew from it.",
+  "overview": "A postmortem is the record a team writes after an incident, covering what went wrong and what should change. For anyone building an incident tool, the concept needs a marker that separates finished writeups from open incidents in a list. It shows up in review queues, report headers and links to past retrospectives.",
+  "useCases": [
+    "The report header on a finished incident page, next to the date and severity",
+    "A filter tab that lists closed incidents with a writeup attached",
+    "The link to a past retrospective in a team's incident history"
+  ],
+  "faqs": [
+    {
+      "q": "What does a postmortem icon represent?",
+      "a": "It represents the written account of an incident made afterwards so the team can learn: what went wrong, why, and what will change."
+    },
+    {
+      "q": "Where does the postmortem icon belong in an incident tool?",
+      "a": "On report pages, in lists of closed incidents and on links to past retrospectives, so readers can tell a finished writeup from an open incident."
+    }
+  ]
+}

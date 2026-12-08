@@ -1,0 +1,24 @@
+{
+  "slug": "table-rows-split",
+  "sourceHash": "838805f3473b5082",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Table rows split icon for dividing rows",
+  "description": "Use the table rows split icon where a table row has to be divided in two, such as the row controls of a table editor.",
+  "overview": "Splitting a row takes one table row and turns it into two, a change people make while editing a table's structure. The table rows split icon marks that action in row controls and layout panels, so the command reads clearly next to merge and insert options. Searchers also look for it as split row.",
+  "useCases": [
+    "The row menu of a table editor, next to the merge and insert row commands",
+    "The layout panel where a designer divides a table row into two",
+    "The toolbar state shown after a row is selected for splitting"
+  ],
+  "faqs": [
+    {
+      "q": "What does the table rows split icon mean?",
+      "a": "It stands for dividing a table row in two. The divided table with arrows pushing apart shows the row being separated across the middle."
+    },
+    {
+      "q": "Where does a split row control belong in a table editor?",
+      "a": "Next to the other row commands, such as merge and insert, so the actions on a selected row sit together in one menu or toolbar."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "a-record",
+  "sourceHash": "a5d443bee0daff99",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "A record icon for DNS hostname to IP mapping",
+  "description": "A record icon marks the DNS entry that maps a hostname to an IPv4 address, as seen in zone file and record list screens.",
+  "overview": "An A record is the DNS entry that maps a hostname to an IPv4 address, so a name resolves to the machine that serves it. In a product it shows up wherever people read or change DNS settings: zone editors, record tables and the detail panel for a single hostname. Anyone searching for hostname to IP will recognise this symbol in a record list.",
+  "useCases": [
+    "The record type column in a DNS zone editor, marking rows that resolve to an IPv4 address",
+    "The add record dialog where a user picks A record before entering a hostname and address",
+    "A hostname detail panel showing the address its A record points to"
+  ],
+  "faqs": [
+    {
+      "q": "What does an A record point to?",
+      "a": "It points a hostname straight at an IPv4 address, so the name resolves to the address given in the record."
+    },
+    {
+      "q": "Where does the A record icon appear in a DNS tool?",
+      "a": "It marks record rows and type pickers in zone editors, and it labels the detail view of a hostname that resolves to an IPv4 address."
+    }
+  ]
+}

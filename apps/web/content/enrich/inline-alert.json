@@ -1,0 +1,24 @@
+{
+  "slug": "inline-alert",
+  "sourceHash": "e232200f8c7fb55e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Inline alert icon for inline warning messages",
+  "description": "Inline alert icon: a warning that sits inside the flow of the page. Designers place it next to a message in forms, settings and lists.",
+  "overview": "An inline alert is a warning that sits inside the flow of the page, so the message stays next to the content it concerns instead of appearing in a popup. For a product team, the icon gives that message a consistent marker across forms, settings and lists. It is also searched as a callout, which is the same idea: a notice placed within the page.",
+  "useCases": [
+    "The message row above a form field that failed validation",
+    "A settings panel showing a saved value that needs review",
+    "The top of a list where some items could not be loaded"
+  ],
+  "faqs": [
+    {
+      "q": "What does the inline alert icon mean?",
+      "a": "It marks a warning that sits inside the flow of the page, next to the content it concerns, rather than in a popup or a separate dialog."
+    },
+    {
+      "q": "When should I use an inline alert instead of a popup?",
+      "a": "Use it when the message belongs to a specific part of the page, such as a form field or a list, so the warning stays visible in context as the user reads."
+    }
+  ]
+}

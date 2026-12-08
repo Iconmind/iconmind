@@ -1,0 +1,24 @@
+{
+  "slug": "anomaly",
+  "sourceHash": "1b306367ea33d292",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Anomaly icon for outlier detection and alerts",
+  "description": "An anomaly icon marks a single reading that falls outside the expected range, used on monitoring screens and alert lists.",
+  "overview": "An anomaly is a single reading that does not belong with the rest: an outlier, a spike, or a value that moved when nothing else did. For a product team it is the signal worth surfacing, because it points at a fault, a change in behaviour or a data problem before anyone reads the full series. It appears next to flagged points on charts, in alert lists and in review queues where someone decides whether the reading matters.",
+  "useCases": [
+    "A flagged point on a time series chart in a monitoring dashboard",
+    "The alert row that reports an unexpected value in a metrics feed",
+    "A review queue where an analyst marks a reading as a deviation or a real fault"
+  ],
+  "faqs": [
+    {
+      "q": "What does the anomaly icon represent?",
+      "a": "It represents one reading that does not belong in the data, such as an outlier, a spike or an unexpected value, and it is used to mark that point apart from the rest of a series."
+    },
+    {
+      "q": "When should I show the anomaly icon instead of a warning icon?",
+      "a": "Use it when the point is about the data itself, a reading outside the expected range, rather than about a system state. It fits charts, metric feeds and review queues where someone judges the reading."
+    }
+  ]
+}

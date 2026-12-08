@@ -1,0 +1,24 @@
+{
+  "slug": "service-k8s",
+  "sourceHash": "0a7ff06f14689015",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Service icon for cluster IP and pod routing",
+  "description": "The service icon marks the fixed address in front of a group of pods, used wherever a client needs one endpoint to call.",
+  "overview": "A service gives a workload one address that stays put while the pods behind it are replaced, restarted or scaled. In a product that runs on a cluster, the service is the thing other components call instead of tracking individual pods. Its entry appears in resource lists, detail panels and topology views, where the cluster IP and the pods it routes to sit side by side.",
+  "useCases": [
+    "The Services list in a cluster dashboard, showing each stable endpoint and its cluster IP",
+    "A topology view where a service node sits between clients and the pods it fronts",
+    "The detail panel of a service, listing the pods currently behind its address"
+  ],
+  "faqs": [
+    {
+      "q": "What does a service icon represent in a cluster?",
+      "a": "It represents a stable address that fronts a group of pods. Clients call that one name, and traffic reaches whichever pods are alive behind it at the time."
+    },
+    {
+      "q": "How is a service different from the pods it fronts?",
+      "a": "Pods come and go as they are replaced or scaled, while the service keeps the same address in front of them. That is why it is also searched as a stable endpoint or service discovery."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "hybrid-fuse",
+  "sourceHash": "18c8b14fe8d2dfdb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hybrid fuse icon for hybrid search ranking",
+  "description": "The Hybrid fuse icon stands for merging keyword and semantic results into one ranked list, as shown in a search results panel.",
+  "overview": "Hybrid fuse represents the step that takes keyword matches and semantic matches and combines them into one ranked list. For a team building retrieval, it marks the point where two result sets are scored and merged before anything is shown or passed on. It appears in retrieval pipelines, search settings and debugging views for ranking.",
+  "useCases": [
+    "The retrieval step in a RAG pipeline diagram where keyword and vector results are merged",
+    "A search settings panel that lets a team adjust how keyword and semantic scores are combined",
+    "The results header on a hybrid search page, marking that both match types are included"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Hybrid fuse icon mean?",
+      "a": "It stands for keyword and semantic results merged into one ranked list, the fusion step in a hybrid search or retrieval pipeline."
+    },
+    {
+      "q": "Where does a hybrid search fusion step appear in an interface?",
+      "a": "In retrieval pipeline diagrams, search settings that control how scores are combined, and result headers that note both keyword and vector matches."
+    }
+  ]
+}

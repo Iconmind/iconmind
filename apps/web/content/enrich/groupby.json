@@ -1,0 +1,24 @@
+{
+  "slug": "groupby",
+  "sourceHash": "beff7b0ee007e770",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Group by icon for aggregate by key",
+  "description": "The Group by icon marks the step that gathers rows under a shared key, so tables and query builders can show how records are combined.",
+  "overview": "Grouping rows by a shared key is how a dataset gets condensed before totals are calculated, so a product that handles data needs a clear marker for that step. The icon appears wherever a query is assembled or a result is summarised: beside a grouping control, in a column header, or on a step in a pipeline. Developers and analysts also search for it as aggregate by key when they want the stage that collects records together.",
+  "useCases": [
+    "The grouping control in a visual query builder, where a column is chosen as the shared key",
+    "A step in a data pipeline editor that collects rows before totals are calculated",
+    "The column header of a summary table that shows grouped rows alongside their counts"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Group by icon mean in a query builder?",
+      "a": "It marks the step that gathers rows sharing a key into one group, which is the stage before aggregate values such as counts or sums are worked out."
+    },
+    {
+      "q": "When should a grouped rows icon appear in a table?",
+      "a": "Use it where a table shows records collected under a shared key, such as a summary view or a column header, so readers can tell grouped output from raw rows."
+    }
+  ]
+}

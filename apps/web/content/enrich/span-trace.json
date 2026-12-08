@@ -1,0 +1,24 @@
+{
+  "slug": "span-trace",
+  "sourceHash": "9004230774ac18e6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Span icon for distributed trace timing",
+  "description": "The span icon stands for a single timed segment of work in a distributed trace, as listed in a waterfall or trace detail view.",
+  "overview": "A span is one timed piece of work inside a distributed trace, the unit that records how long a step took and where it sits relative to the services around it. In a product it appears wherever traces are read: waterfall charts, trace detail lists and timing breakdowns. Developers searching for opentelemetry often want exactly this segment, the child span nested under its parent.",
+  "useCases": [
+    "The row label in a trace waterfall chart showing each segment's duration",
+    "A trace detail panel listing parent and child spans for one request",
+    "The timing column of an LLM observability view that breaks a call into steps"
+  ],
+  "faqs": [
+    {
+      "q": "What does a span represent in a distributed trace?",
+      "a": "A span is one timed piece of work inside a distributed trace across services. It records a single segment of the request, and child spans nest under the span that started them."
+    },
+    {
+      "q": "When should the span icon be used instead of a trace icon?",
+      "a": "Use it where a single timed segment is meant, such as a waterfall row or a duration column. A trace icon suits the whole request, while the span icon marks one piece of it."
+    }
+  ]
+}

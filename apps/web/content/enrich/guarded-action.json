@@ -1,0 +1,24 @@
+{
+  "slug": "guarded-action",
+  "sourceHash": "9a980f1d6eb53c21",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Guarded action icon for safe agent execution",
+  "description": "A guarded action icon marks an agent step that runs only inside its guardrails, so the operation is protected before it executes.",
+  "overview": "For teams building agents, a guarded action is a step that executes only inside the guardrails set around it. The icon gives that constraint a visible marker in the product, so people can tell a protected run from an unguarded one at a glance. It appears wherever agent execution is shown, such as run logs, approval steps and execution settings.",
+  "useCases": [
+    "The run log entry for an agent step that executed inside its guardrails",
+    "An execution settings panel where guardrails are enabled for agent actions",
+    "The status badge on a task showing a protected run in progress"
+  ],
+  "faqs": [
+    {
+      "q": "What does a guarded action mean for an agent?",
+      "a": "It means the agent still acts, but only inside the shield of its guardrails. The action is a protected run rather than an unrestricted one."
+    },
+    {
+      "q": "Where should the guarded action icon appear in an interface?",
+      "a": "Anywhere agent execution is shown: run logs, execution settings and status badges, so people can see which steps ran inside their guardrails."
+    }
+  ]
+}

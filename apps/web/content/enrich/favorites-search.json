@@ -1,0 +1,24 @@
+{
+  "slug": "favorites-search",
+  "sourceHash": "18c6f9f3c6b6f5ab",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Favourites search icon for finding saved items",
+  "description": "Favourites search icon stands for looking up a saved item by name. It appears in a saved list's search field, above the results.",
+  "overview": "A favourites search control lets someone who has saved many items find one again without scrolling the whole list. The magnifying glass beside a heart signals that the search runs over saved items only, not the full catalogue. It belongs at the top of a saved or favourites screen, next to the list it filters.",
+  "useCases": [
+    "The search field at the top of a saved items page",
+    "The filter control on a favourites list that has grown long",
+    "The empty state shown when a search within saved items returns nothing"
+  ],
+  "faqs": [
+    {
+      "q": "Does this icon mean search everything or only saved items?",
+      "a": "It means search within favourites. The magnifying glass sits beside a heart, so the control looks up saved items rather than the whole catalogue."
+    },
+    {
+      "q": "Where should a favourites search field sit on the page?",
+      "a": "Place it at the top of the saved or favourites screen, above the list it filters, so people can narrow the list before they start scrolling."
+    }
+  ]
+}

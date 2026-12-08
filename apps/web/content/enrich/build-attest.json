@@ -1,0 +1,24 @@
+{
+  "slug": "build-attest",
+  "sourceHash": "c9d1e506f8314f4c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Build attestation icon for signed provenance",
+  "description": "The build attestation icon stands for a signed record of how and where a build was made, used in supply chain views.",
+  "overview": "A build attestation is a signed statement of how and where a build was made, so anyone downstream can check that an artifact came from the expected source and process. In a product it appears wherever provenance is shown or verified: pipeline results, artifact details and supply chain policy checks. Teams also file it under provenance attestation when they describe the same record.",
+  "useCases": [
+    "The provenance panel on an artifact detail page, next to the signature status",
+    "A supply chain policy check that flags builds without a valid attestation",
+    "The build summary step in a CI pipeline run view"
+  ],
+  "faqs": [
+    {
+      "q": "What does a build attestation record?",
+      "a": "It is a signed statement of how and where the build was made, so the source and the build process behind an artifact can be checked later."
+    },
+    {
+      "q": "Where does the build attestation icon appear in a product?",
+      "a": "On provenance and supply chain screens: artifact detail pages, pipeline run summaries and policy checks that verify a signed build."
+    }
+  ]
+}

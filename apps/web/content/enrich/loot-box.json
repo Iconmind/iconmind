@@ -1,0 +1,24 @@
+{
+  "slug": "loot-box",
+  "sourceHash": "a15d3a48599e8ea4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Loot box icon for game rewards and drops",
+  "description": "Game store screens and reward panels use the loot box icon to mark a sealed reward that stays hidden until opened.",
+  "overview": "A loot box is a sealed reward: the player knows something is inside but not what, and the reveal is the point. For a product team, the concept covers the whole moment, from the unopened box sitting in an inventory to the screen that shows what came out. It appears wherever a game hands out a drop, in store listings, reward panels and post match summaries.",
+  "useCases": [
+    "The unopened box slot in a player's inventory screen",
+    "A reward panel showing the drop earned after a match",
+    "The reveal screen that shows what is inside an opened box"
+  ],
+  "faqs": [
+    {
+      "q": "What does a loot box icon mean in a game interface?",
+      "a": "It marks a sealed reward whose contents are hidden until the player opens it. Use it wherever a drop is granted, stored or revealed so the player can tell an unopened box from an item they already own."
+    },
+    {
+      "q": "Where should the loot box icon go in a reward flow?",
+      "a": "Place it on the inventory slot that holds the unopened box, on the panel that announces a drop, and on the reveal screen. Keeping the same symbol across those steps lets the player follow one reward from grant to opening."
+    }
+  ]
+}

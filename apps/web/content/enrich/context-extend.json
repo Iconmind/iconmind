@@ -1,0 +1,24 @@
+{
+  "slug": "context-extend",
+  "sourceHash": "b1db5d26f79137d9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context extend icon for longer model windows",
+  "description": "The Context extend icon stands for a longer working window in a model. It belongs in inference settings and request configuration.",
+  "overview": "Context extend covers the moment a team raises how much text a model can hold in one request, often described as long-context work. In a product it shows up wherever request limits are configured: model settings, chat configuration panels and the screens where a prompt's length is checked before it is sent. The icon gives that control a consistent mark, so a developer can find the setting that widens the window without reading every label.",
+  "useCases": [
+    "The request limit field in a model's inference settings panel",
+    "A chat configuration screen where the working window is widened before a long document is sent",
+    "The warning state shown when a prompt exceeds the current context window"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Context extend icon mean?",
+      "a": "It stands for a longer working window in a model: the brackets pushed further apart, so more text fits in a single request. Teams also call this long-context or extend context."
+    },
+    {
+      "q": "Where should the Context extend icon appear in an interface?",
+      "a": "Place it on the control that changes how much text a model can hold, such as a request limit field or a chat configuration panel, and on the state that warns a prompt has gone past the current window."
+    }
+  ]
+}

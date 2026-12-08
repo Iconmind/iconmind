@@ -1,0 +1,24 @@
+{
+  "slug": "inference-batch",
+  "sourceHash": "0356ce9063bb7bf5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Batch inference icon for bulk offline job runs",
+  "description": "Batch inference icon, used where a queue of prompts is processed in one offline pass and the results are collected together.",
+  "overview": "Batch inference covers the case where a product sends a whole set of prompts through a model in one offline run instead of answering one request at a time. Teams reach for it when throughput matters more than an immediate reply, such as overnight scoring or a backlog of queued work. In a product it turns up wherever a job is submitted, tracked and then read back as a set of results.",
+  "useCases": [
+    "The job type selector on a screen that submits a queued run of prompts",
+    "A results table that lists every answer returned by one offline pass",
+    "The status badge on a bulk job that is still waiting in the queue"
+  ],
+  "faqs": [
+    {
+      "q": "What does batch inference mean?",
+      "a": "It means many answers are produced together in one bulk, offline pass, rather than one at a time as each request arrives."
+    },
+    {
+      "q": "Where does a batch inference icon belong in an interface?",
+      "a": "On controls and states tied to bulk work: the job type selector, the queue status of a running job, and the results view that lists the answers from one pass."
+    }
+  ]
+}

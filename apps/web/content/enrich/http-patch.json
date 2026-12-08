@@ -1,0 +1,24 @@
+{
+  "slug": "http-patch",
+  "sourceHash": "287f1a8b4cf8c8f2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "HTTP PATCH icon for partial update requests",
+  "description": "The HTTP PATCH icon stands for a request that changes only what it names. It marks method selectors and endpoint rows in API tools.",
+  "overview": "PATCH sends only the changes a request names, leaving every other field on the resource as it was. Teams building API tooling use the method label to show that an edit is partial rather than a full replacement. It shows up in request builders, method dropdowns and endpoint lists where the verb for a call has to be clear at a glance.",
+  "useCases": [
+    "The method selector in an API request builder, set to PATCH for a partial edit",
+    "An endpoint row in an API reference listing the PATCH operation for a resource",
+    "The request log entry for a call that changed a single field on a record"
+  ],
+  "faqs": [
+    {
+      "q": "What does the HTTP PATCH method mean?",
+      "a": "PATCH asks the server to change only the parts of a resource that the request names. Fields left out stay as they are, which separates it from a full replacement."
+    },
+    {
+      "q": "When should a request use PATCH instead of a full update?",
+      "a": "Use PATCH when only some fields change, such as one attribute on a record. The request carries just those changes, so the rest of the resource is left untouched."
+    }
+  ]
+}

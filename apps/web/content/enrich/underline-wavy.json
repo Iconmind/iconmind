@@ -1,0 +1,24 @@
+{
+  "slug": "underline-wavy",
+  "sourceHash": "17d6730896169cdc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Wavy underline icon for spellcheck marks",
+  "description": "Editors show the wavy underline icon next to flagged words and code, marking spelling and lint problems in the text.",
+  "overview": "A wavy underline is the mark people already read as a problem in their text, so the icon carries that meaning into menus, panels and settings. Product teams use it wherever a spellchecker or linter reports something: in editor gutters, in a problems list, and on the toggle that turns checking on or off. It also works as the label for the squiggle itself when users pick which warning style to show.",
+  "useCases": [
+    "The problems panel of a code editor listing lint warnings by file",
+    "A settings toggle that switches spellcheck squiggles on or off",
+    "The tooltip shown when a reader hovers a flagged word in a document"
+  ],
+  "faqs": [
+    {
+      "q": "What does a wavy underline icon mean?",
+      "a": "It stands for text that a spellchecker or linter has flagged. The wavy line under a word or line of code is the usual sign of a spelling or lint problem, so the icon labels that state in menus and panels."
+    },
+    {
+      "q": "When should I use the wavy underline icon instead of a plain error icon?",
+      "a": "Use it when the problem is in the text itself, such as a misspelling or a lint warning, since the squiggle is the mark users see there. A plain error icon suits failures that stop a task rather than a flagged word or line."
+    }
+  ]
+}

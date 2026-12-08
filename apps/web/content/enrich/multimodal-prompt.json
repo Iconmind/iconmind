@@ -1,0 +1,24 @@
+{
+  "slug": "multimodal-prompt",
+  "sourceHash": "2eafc58505e397df",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Multimodal prompt icon for vision input",
+  "description": "A multimodal prompt icon stands for input that carries a picture as well as words, such as an attached image in a message field.",
+  "overview": "A multimodal prompt carries more than text: a picture travels with the words, and the model reads both together. For a product team, the concept matters because the input control has to accept an attachment and show it before the prompt is sent. The icon marks that control, and it also labels the messages and settings that deal with mixed input.",
+  "useCases": [
+    "The attach control beside the message field in an AI chat panel",
+    "A thumbnail shown on a sent message that carried an image with its text",
+    "The input settings screen where a model's accepted input types are listed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a multimodal prompt mean?",
+      "a": "It is a prompt that carries more than text, such as a picture sent together with words. The model reads both parts as one input."
+    },
+    {
+      "q": "Where does the multimodal prompt icon belong in an interface?",
+      "a": "On the control that attaches an image to a prompt, on a sent message that included one, or wherever the accepted input types are listed."
+    }
+  ]
+}

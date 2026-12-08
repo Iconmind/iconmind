@@ -1,0 +1,24 @@
+{
+  "slug": "pin-end",
+  "sourceHash": "959c132b96361050",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "End point icon marking where a journey ends",
+  "description": "The end point icon marks the final stop of a route, used on maps and trip summaries to show where a journey finishes.",
+  "overview": "An end point tells someone where a route stops, so a map or trip view can show the last stop as clearly as the start. It appears wherever a journey has a finish: route previews, delivery tracking and itinerary screens. People also search for it as a destination marker, since the pin marks the place a traveller arrives at.",
+  "useCases": [
+    "The final stop marker on a route preview map before a trip starts",
+    "A trip summary panel listing the destination where the journey ends",
+    "Delivery tracking screen showing the address where the courier arrives"
+  ],
+  "faqs": [
+    {
+      "q": "What does the end point icon mean on a map?",
+      "a": "It marks the place where a journey ends, the final stop of a route. On a map or trip view it sits at the destination, opposite the starting point."
+    },
+    {
+      "q": "When should I use an end point icon instead of a start marker?",
+      "a": "Use it on screens that show the finish of a route, such as a trip summary or delivery tracking, so the last stop reads clearly as the arrival point."
+    }
+  ]
+}

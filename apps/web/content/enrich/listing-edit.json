@@ -1,0 +1,24 @@
+{
+  "slug": "listing-edit",
+  "sourceHash": "cb9c42a71105f424",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Edit listing icon for changing product details",
+  "description": "The edit listing icon marks the action that opens a product listing for changes, used on merchant dashboards and catalogue screens.",
+  "overview": "For a merchant tool, editing a listing means reopening a product that is already live and changing what it says. The edit listing icon marks that action wherever sellers manage their catalogue, from a row in a product table to the header of a single listing page. Searchers also look for it as the listing editor control.",
+  "useCases": [
+    "The action column of a merchant product table, next to each listing",
+    "Header of a single product listing page, beside the save button",
+    "Empty state shown when a seller needs to change a draft listing"
+  ],
+  "faqs": [
+    {
+      "q": "What does the edit listing icon mean?",
+      "a": "It stands for changing a listing that already exists, such as its details or content. The pencil stroke signals an edit action rather than creating something new."
+    },
+    {
+      "q": "Where should an edit listing icon appear in a merchant tool?",
+      "a": "Put it where a seller acts on an existing listing: in the row of a product table, on the listing page itself, or on a draft that needs changes before it goes live."
+    }
+  ]
+}

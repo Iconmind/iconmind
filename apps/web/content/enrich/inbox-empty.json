@@ -1,0 +1,24 @@
+{
+  "slug": "inbox-empty",
+  "sourceHash": "89a37ba4bc9641cb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Inbox empty icon for inbox zero states",
+  "description": "Inbox empty icon stands for a cleared message list, used where a mail or notification screen shows that nothing is waiting.",
+  "overview": "For a product team, an empty inbox is a state to design on purpose, not a gap to leave blank. It tells the person that everything has been dealt with and nothing is waiting, so the screen needs to say that clearly rather than look broken. It shows up on mail and notification screens, in list panels, and wherever a queue can reach zero.",
+  "useCases": [
+    "The confirmation state of a mail app once the last unread message is opened",
+    "An empty state panel in a notification centre with no new alerts",
+    "A support queue dashboard showing zero open tickets for the day"
+  ],
+  "faqs": [
+    {
+      "q": "What does an inbox empty icon mean?",
+      "a": "It stands for a message list with nothing waiting, where everything has been dealt with and the tray is clear. Teams also call this state inbox zero or all clear."
+    },
+    {
+      "q": "Where should an inbox empty icon appear in an interface?",
+      "a": "Put it where a list would otherwise be empty: a mail screen after the last message is read, a notification panel with no new alerts, or a queue that has reached zero."
+    }
+  ]
+}

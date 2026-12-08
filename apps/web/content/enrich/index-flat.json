@@ -1,0 +1,24 @@
+{
+  "slug": "index-flat",
+  "sourceHash": "cd5cbd49376ba389",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Flat index icon for exact vector search",
+  "description": "A flat index icon stands for exact search: every vector is compared against the query, which is accurate but slow.",
+  "overview": "A flat index compares a query against every single vector in a collection, so results are exact but the scan gets slower as the collection grows. Teams building retrieval features use it as the baseline choice and as a reference point when weighing approximate indexes. It appears wherever an index type is selected, listed or explained, and in documentation that describes how a search backend behaves.",
+  "useCases": [
+    "The index type selector in a vector database setup screen",
+    "A search settings panel where exact search is chosen over approximate options",
+    "Documentation comparing how a query is matched against every vector"
+  ],
+  "faqs": [
+    {
+      "q": "What does a flat index mean in vector search?",
+      "a": "It compares the query against every single vector in the collection. That makes the result exact, and the scan gets slower as the collection grows."
+    },
+    {
+      "q": "When would I choose a flat index over an approximate one?",
+      "a": "Choose it when exact results matter more than speed, or when the collection is small enough that scanning every vector stays fast. It is also a baseline for checking approximate results."
+    }
+  ]
+}

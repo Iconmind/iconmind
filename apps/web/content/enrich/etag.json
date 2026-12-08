@@ -1,0 +1,24 @@
+{
+  "slug": "etag",
+  "sourceHash": "0ca7da1d5174aefe",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "ETag icon for cache validator headers",
+  "description": "Cache checks in a request inspector use the ETag icon to show the validator sent with a conditional request.",
+  "overview": "An ETag is the value a client stores and sends back so the server can tell whether a cached copy is still current. When you build API tooling or a caching layer, this icon marks the places where that comparison happens and where a 304 result is decided. It also fits documentation of the etag header and the if-none-match request flow.",
+  "useCases": [
+    "The response headers panel of an HTTP client, next to the ETag value",
+    "A cache settings screen where a stored validator is compared before a refetch",
+    "The 304 status row in a request history log"
+  ],
+  "faqs": [
+    {
+      "q": "What does an ETag icon represent in an API tool?",
+      "a": "It marks the cache validator: the value a client keeps and sends back so the server can decide whether the cached copy is still valid or a fresh response is needed."
+    },
+    {
+      "q": "Where does the ETag icon belong in a request inspector?",
+      "a": "Next to the response header value and beside any conditional request that carries if-none-match, so the validator and the 304 outcome are easy to find."
+    }
+  ]
+}

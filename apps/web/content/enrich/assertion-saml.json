@@ -1,0 +1,24 @@
+{
+  "slug": "assertion-saml",
+  "sourceHash": "4e513cac380d3c49",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SAML assertion icon for signed identity claims",
+  "description": "On an SSO settings screen, the SAML assertion icon labels the signed statement that confirms a user's identity to the app.",
+  "overview": "A SAML assertion is the signed statement an identity provider sends to an application to confirm that a user is who they claim to be. For teams building sign-in flows, it is the payload that carries identity across the trust boundary between the provider and the app. It shows up in SSO configuration screens, session and login logs, and anywhere an admin inspects what the identity provider response contained.",
+  "useCases": [
+    "The SSO configuration panel where an admin maps identity provider attributes to user fields",
+    "A login audit log row recording the signed statement received during a single sign-on attempt",
+    "The session detail view that shows which identity provider response confirmed a user"
+  ],
+  "faqs": [
+    {
+      "q": "What does a SAML assertion actually represent?",
+      "a": "It is the signed statement from an identity provider that a user is who they say they are. Applications read it during single sign-on to decide whether to let the user in."
+    },
+    {
+      "q": "Where should the SAML assertion icon appear in an admin interface?",
+      "a": "Use it next to SSO settings, identity provider response details and login audit entries, so admins can tell the signed identity claim apart from session or token data."
+    }
+  ]
+}

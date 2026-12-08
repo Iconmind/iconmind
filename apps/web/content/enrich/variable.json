@@ -1,0 +1,24 @@
+{
+  "slug": "variable",
+  "sourceHash": "5668647eb6f6f741",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Variable icon for code bindings and values",
+  "description": "The variable icon marks a name bound to a value that changes as code runs, as seen in declaration lines and debugger panels.",
+  "overview": "A variable is a name with a value bound to it, and that value can change as the code runs. For a product team, the variable icon labels the places where a binding is declared, inspected or reassigned, so developers can tell a stored value apart from a constant or a function. It appears in code editors, debugger panels and documentation about how values are held.",
+  "useCases": [
+    "The declaration line where a binding is first introduced in a code editor",
+    "The variables pane of a debugger showing each name and its current value",
+    "A documentation page explaining how a name holds a value that can change"
+  ],
+  "faqs": [
+    {
+      "q": "What does the variable icon mean?",
+      "a": "It stands for a variable: a name with a value bound to it that can change as code runs. The icon marks bindings rather than fixed values."
+    },
+    {
+      "q": "Where does a variable icon appear in a developer tool?",
+      "a": "Commonly on declaration lines in a code editor, in a debugger's variable list, and in docs that explain how a name holds a value."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "parallel-job",
+  "sourceHash": "9d461a1a85741e5e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Parallel jobs icon for matrix builds",
+  "description": "The parallel jobs icon stands for work that runs at the same time, as in a CI pipeline where several jobs execute side by side.",
+  "overview": "Parallel jobs let a pipeline run several tasks at once rather than in sequence, which is how build, test and deploy stages finish sooner. The icon marks those concurrent runs wherever a pipeline view lists them, and it also fits matrix jobs that fan out across configurations.",
+  "useCases": [
+    "The stage list in a CI pipeline view where two jobs run side by side",
+    "A matrix build summary showing each configuration as a concurrent job",
+    "The run details panel that groups jobs started at the same time"
+  ],
+  "faqs": [
+    {
+      "q": "What does the parallel jobs icon mean in a CI pipeline?",
+      "a": "It marks jobs that run at the same time rather than one after another. You see it next to stages that execute side by side, including matrix jobs that fan out across configurations."
+    },
+    {
+      "q": "When should I use the parallel jobs icon instead of a single job icon?",
+      "a": "Use it where the interface shows two or more jobs running concurrently, such as a stage list or run summary. A single job icon fits a lone task, while this one signals concurrent execution."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "checkpoint-state",
+  "sourceHash": "04eff2b9e721523b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Checkpoint state icon for saved run progress",
+  "description": "Checkpoint state icon marks the point where a run's progress is saved, so work can resume from there instead of starting over.",
+  "overview": "A checkpoint state is the saved snapshot of a run, kept so work can continue from that point rather than restart. In a product it appears wherever long-running or agent sessions are tracked: run histories, session controls and recovery prompts. Developers also search for it as a resume point, since that is what the saved state gives them.",
+  "useCases": [
+    "The run history panel where each saved checkpoint is listed with its timestamp",
+    "A resume prompt shown after an agent session is interrupted",
+    "The session control that lets a user restore an earlier saved state"
+  ],
+  "faqs": [
+    {
+      "q": "What does a checkpoint state mean in an agent run?",
+      "a": "It is the saved state of a run at a given moment, kept so the run can pick up from that point later instead of starting again from the beginning."
+    },
+    {
+      "q": "When should a checkpoint state icon appear in an interface?",
+      "a": "Use it wherever a saved resume point is shown or acted on, such as a run history list, a restore control or a prompt to continue an interrupted session."
+    }
+  ]
+}

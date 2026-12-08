@@ -1,0 +1,24 @@
+{
+  "slug": "goal-filter",
+  "sourceHash": "3bde191270a50a54",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Goal filter icon for converted users",
+  "description": "The goal filter icon marks the control that narrows a report to users who completed a chosen goal, such as a signup or a purchase.",
+  "overview": "A goal filter narrows an analytics view to the people who completed a specific action, so a team can compare converted users against everyone else. In a product it appears wherever a segment is defined or applied: report builders, audience pickers and saved segment lists. Searchers also look for it as converted users, the group a goal filter is meant to isolate.",
+  "useCases": [
+    "The segment picker in a funnel report, set to users who completed checkout",
+    "A saved audience list showing segments built from a signup goal",
+    "The filter bar on a conversion dashboard, limited to converted users"
+  ],
+  "faqs": [
+    {
+      "q": "What does the goal filter icon mean?",
+      "a": "It stands for filtering a report or audience down to the users who hit a defined goal, such as completing a signup or a purchase."
+    },
+    {
+      "q": "When should I use the goal filter icon instead of a general filter icon?",
+      "a": "Use it when the filter is defined by a goal users reached, not by a property such as country or plan. It signals a segment of converted users."
+    }
+  ]
+}

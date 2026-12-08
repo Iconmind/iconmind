@@ -1,0 +1,24 @@
+{
+  "slug": "run-trend",
+  "sourceHash": "fcc67f93ac0f35c3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Run trend icon for runs over time",
+  "description": "A run trend icon stands for the direction runs are taking, rising or falling, and sits on the card that charts that movement.",
+  "overview": "For a team building test tooling, a run trend is the direction a series of runs takes: more of them, fewer, or longer each time. The icon marks the card that charts that movement, so the line reads as a summary rather than a single result. Searches for run duration trend usually land here.",
+  "useCases": [
+    "The summary card at the top of a CI dashboard that charts runs over time",
+    "A trend column in the test suite list showing whether run duration is climbing",
+    "The empty state of a metrics panel before enough runs have been recorded"
+  ],
+  "faqs": [
+    {
+      "q": "What does the run trend icon mean?",
+      "a": "It stands for the direction a series of runs is taking, such as run counts or durations rising or falling across recent builds. It labels the card or panel that charts that movement."
+    },
+    {
+      "q": "When should I use the run trend icon instead of a single run icon?",
+      "a": "Use it where the screen shows movement across several runs, such as a chart of run duration trend or runs over time. A single run icon fits a page about one specific run."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "request",
+  "sourceHash": "964b9fad38056840",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Request icon for outbound API calls",
+  "description": "A request icon stands for the call a client sends to a server asking for something, used wherever outbound API traffic is shown.",
+  "overview": "A request is the outbound call a client makes to a server, asking for something and waiting on a reply. In a product it appears wherever that traffic is visible: API consoles, network logs and integration settings. Developers searching for an http request icon use it to label the outgoing side of a call, distinct from the response that follows.",
+  "useCases": [
+    "The outbound request row in an API traffic log, next to the matching response",
+    "A network panel tab that filters calls by direction",
+    "The send step of an API console before a call is dispatched"
+  ],
+  "faqs": [
+    {
+      "q": "What does the request icon represent?",
+      "a": "It represents the call going out from a client to a server, asking for something. The tags call, ask and outbound all point to that same outgoing direction."
+    },
+    {
+      "q": "When should I use the request icon instead of a response icon?",
+      "a": "Use it on anything that shows the outgoing side of a call, such as a request row in a log or the send action in an API console. The reply that comes back is the response, which is a separate step."
+    }
+  ]
+}

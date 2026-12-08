@@ -1,0 +1,24 @@
+{
+  "slug": "cost-alert",
+  "sourceHash": "76da9bd6fedf58c1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Spend alert icon for budget threshold warnings",
+  "description": "A spend alert icon marks the moment spending crosses a set threshold, used in cost dashboards and budget settings.",
+  "overview": "A spend alert signals that spending has crossed a threshold someone set, so it belongs wherever a product tracks cost against a budget. Teams use it to flag a crossed limit before the next invoice arrives. People also search for it as a budget warning when they want the state to read clearly at a glance.",
+  "useCases": [
+    "The cost dashboard row where this month's spend has passed its budget",
+    "A budget settings screen showing the threshold that triggers the warning",
+    "The notification banner sent when a project crosses its spend limit"
+  ],
+  "faqs": [
+    {
+      "q": "What does a spend alert icon mean?",
+      "a": "It marks a budget warning: spending has crossed a threshold that was set for it, so the state needs attention."
+    },
+    {
+      "q": "Where should a spend alert icon appear in a cost dashboard?",
+      "a": "Next to the spend figure that crossed its limit, on the budget row that triggered it, and in any notification about the crossed threshold."
+    }
+  ]
+}

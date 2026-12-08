@@ -1,0 +1,24 @@
+{
+  "slug": "prompt-injection-block",
+  "sourceHash": "c5a24b37bac5aec7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Prompt injection blocked icon for LLM safety",
+  "description": "Use the prompt injection blocked icon where a guardrail stops smuggled instructions from reaching the model, as in chat and log views.",
+  "overview": "Prompt injection blocked stands for a guardrail that recognises an instruction smuggled into content and refuses to obey it. Teams building AI features use it to mark where untrusted text meets the model and where the instruction hierarchy is enforced. It appears in chat transcripts, safety logs and policy settings, often next to the phrase injection defence.",
+  "useCases": [
+    "The safety log entry showing a blocked injection attempt in a chat transcript",
+    "A guardrail status row in the model settings panel",
+    "The warning badge on a user message that carried a smuggled instruction"
+  ],
+  "faqs": [
+    {
+      "q": "What does prompt injection blocked mean?",
+      "a": "It marks a guardrail that has caught an instruction smuggled into content and stopped it, so the model does not follow it."
+    },
+    {
+      "q": "When should I show this icon in a chat interface?",
+      "a": "Show it when a message or tool output was flagged and not obeyed, so the reader can see the instruction hierarchy held."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "canary-token",
+  "sourceHash": "e104305965c752c6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Canary token icon for decoy credential alerts",
+  "description": "The canary token icon marks a decoy credential that trips an alarm when touched, used in security dashboards and alert lists.",
+  "overview": "A canary token is a decoy credential planted where an attacker might find it, and it raises the alarm the moment it is touched. In a product, the concept appears wherever security teams review planted traps, tripped alerts and the accounts they monitor. It is often searched as a honeytoken, and the label fits any decoy credential that exists only to reveal unauthorised access.",
+  "useCases": [
+    "The alert feed entry that fires when a planted decoy credential is used",
+    "A security settings row for adding a new canary token to a monitored account",
+    "The tripped state shown on a honeytoken in the credential inventory"
+  ],
+  "faqs": [
+    {
+      "q": "What does a canary token icon mean?",
+      "a": "It represents a decoy credential planted on purpose so that any use of it raises an alarm. The icon marks the token itself and the alerts it triggers."
+    },
+    {
+      "q": "When should I use the canary token icon instead of a general alert icon?",
+      "a": "Use it when the item is a planted decoy credential rather than an ordinary alert. A general alert icon says something happened, while this one names the trap that caught it."
+    }
+  ]
+}

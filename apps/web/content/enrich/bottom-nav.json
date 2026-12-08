@@ -1,0 +1,24 @@
+{
+  "slug": "bottom-nav",
+  "sourceHash": "251de06ec34b3b90",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bottom navigation icon for mobile tab bars",
+  "description": "Bottom navigation icon for the tab bar pinned to the foot of a mobile screen, where three destinations sit within thumb reach.",
+  "overview": "Bottom navigation puts an app's main destinations in a bar fixed to the foot of a mobile screen, within reach of the thumb. In a product it appears in layout specs and handoff notes for mobile screens, and in settings that control how the bar behaves. Designers and developers also search for it as a tab bar when they need to describe the pattern to each other.",
+  "useCases": [
+    "The layout spec for a mobile app shell, marking where the tab bar sits",
+    "A settings screen that controls which destinations appear in the bottom bar",
+    "Handoff notes describing the mobile nav to the development team"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bottom navigation icon represent?",
+      "a": "It represents a mobile screen with a bar of three destinations along its foot, the pattern commonly called bottom navigation or a tab bar."
+    },
+    {
+      "q": "When should bottom navigation be used in an app?",
+      "a": "It suits a mobile app with a small set of main destinations that should stay reachable from anywhere, since the bar remains fixed along the foot of the screen."
+    }
+  ]
+}

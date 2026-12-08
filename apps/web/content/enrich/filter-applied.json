@@ -1,0 +1,24 @@
+{
+  "slug": "filter-applied",
+  "sourceHash": "877477c27b3f2d00",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Filter applied icon for active filter states",
+  "description": "On a data table, the filter applied icon shows that a filter is narrowing the results and which view you are looking at.",
+  "overview": "When a product lets people narrow a list, table or search result, the interface needs a clear sign that a filter is in effect. The filter applied icon carries that state: it tells someone the view is restricted and that more items exist behind the current filter. Place it beside the filter control, in the toolbar, or in an empty state where results are hidden by an active filter.",
+  "useCases": [
+    "The filter button in a data table toolbar, shown in its active state",
+    "A results header on a search page noting that an active filter is narrowing the list",
+    "An empty state explaining that no rows match the current filter"
+  ],
+  "faqs": [
+    {
+      "q": "What does the filter applied icon mean?",
+      "a": "It shows that a filter is in effect on the current view, so the list, table or results on screen are narrowed rather than showing everything."
+    },
+    {
+      "q": "When should I use the filter applied icon instead of a plain filter icon?",
+      "a": "Use it when a filter is active and the results are already narrowed. A plain filter icon suits the control that opens the filter options before anything is applied."
+    }
+  ]
+}

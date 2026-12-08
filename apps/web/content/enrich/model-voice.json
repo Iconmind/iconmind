@@ -1,0 +1,24 @@
+{
+  "slug": "model-voice",
+  "sourceHash": "886ff30c99bdd5f6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model voice icon for speech and audio output",
+  "description": "Model voice icon marks speech coming from a model core, the kind of control you find on an assistant screen that reads answers aloud.",
+  "overview": "Model voice covers the point where a model turns its answer into speech instead of text on screen. Teams building assistants use it to label the control that plays a reply aloud, and to show that audio output is on. Searches for voice model or audio output usually land on the same idea: a model core with sound waves leaving it.",
+  "useCases": [
+    "The play reply button on an assistant chat screen",
+    "A speaker toggle in the settings for audio output",
+    "The speaking state shown while a model reads its answer aloud"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Model voice icon mean?",
+      "a": "It shows a model core with sound waves leaving it, so it stands for a model that speaks: speech or audio output rather than text on screen."
+    },
+    {
+      "q": "Where does a model voice control belong in an interface?",
+      "a": "Next to the reply on an assistant screen, as the control that plays the answer aloud, and in settings where audio output is switched on or off."
+    }
+  ]
+}

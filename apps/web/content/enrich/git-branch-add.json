@@ -1,0 +1,24 @@
+{
+  "slug": "git-branch-add",
+  "sourceHash": "cccd52a5c72abcf4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Git branch add icon for creating a new branch",
+  "description": "Creating a new branch to work on is what the Git branch add icon marks, often on branch menus and checkout controls.",
+  "overview": "Creating a branch lets a developer start work without touching the main line of commits, so the action sits close to the branch switcher in a version-control interface. The Git branch add icon marks that action wherever a product offers it: a repository view, a branch dropdown or a checkout step.",
+  "useCases": [
+    "The new branch button in a repository view",
+    "A branch dropdown that offers creating a branch alongside switching",
+    "The checkout step where a developer names a branch before starting work"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Git branch add icon mean?",
+      "a": "It stands for creating a new branch to work on, shown as a line of commits with a plus beside it. Use it for the action that starts a branch, not for switching between existing ones."
+    },
+    {
+      "q": "When should I use this instead of a plain branch icon?",
+      "a": "Use it when the control creates a branch, such as a new branch button or a checkout step. A plain branch icon fits switching or listing branches, where nothing new is created."
+    }
+  ]
+}

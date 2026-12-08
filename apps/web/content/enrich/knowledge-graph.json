@@ -1,0 +1,24 @@
+{
+  "slug": "knowledge-graph",
+  "sourceHash": "177c01a8fde8924a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Knowledge graph icon for linked facts",
+  "description": "The knowledge graph icon represents facts stored as entities and edges, and it marks the view where linked data is explored.",
+  "overview": "A knowledge graph stores facts as entities connected by edges, so a record can point to related records instead of sitting alone. Teams building search or retrieval features use the concept to describe how answers are assembled from linked data. The icon marks the screen where someone inspects those entities and relations, often labelled with triples or RDF in the interface.",
+  "useCases": [
+    "The entity detail panel of a search dashboard, showing relations to neighbouring records",
+    "A tab in the data explorer that lists triples for one subject",
+    "Empty state on the graph view before any ontology has been loaded"
+  ],
+  "faqs": [
+    {
+      "q": "What does a knowledge graph icon mean in an interface?",
+      "a": "It marks a view or setting that deals with facts stored as entities and edges, so the data is browsed through the relations between records rather than as flat rows."
+    },
+    {
+      "q": "When should I use the knowledge graph icon instead of a plain database icon?",
+      "a": "Use it where the data is modelled as entities joined by relations, such as a triples browser or an ontology view. A plain database icon suits tables and records without those links."
+    }
+  ]
+}

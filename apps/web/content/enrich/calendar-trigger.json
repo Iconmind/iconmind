@@ -1,0 +1,24 @@
+{
+  "slug": "calendar-trigger",
+  "sourceHash": "896bede651454c7f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Calendar trigger icon for scheduled runs",
+  "description": "The calendar trigger icon stands for a flow that starts on a chosen date, used in automation builders and run settings.",
+  "overview": "A calendar trigger is the starting condition for a flow that runs on a date or a scheduled day rather than in response to an event. In an automation builder it marks the step where the schedule is set, and it appears again on run lists and status panels so people can see when a flow last fired and when it fires next. Searches for a scheduled run usually land here.",
+  "useCases": [
+    "The trigger step of an automation builder where a date or day is chosen",
+    "Run history rows that show when a scheduled flow last fired",
+    "The schedule summary panel on a flow's settings screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a calendar trigger mean in an automation?",
+      "a": "It marks the start of a flow that runs on a date or a scheduled day, such as a monthly run, instead of starting when an event happens."
+    },
+    {
+      "q": "When should I use a calendar trigger instead of an event trigger?",
+      "a": "Use it when the flow should start at a set time or date, like a planned monthly report, rather than in response to something that happens in the product."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "request-body",
+  "sourceHash": "5cb4215aa295eb73",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Request body icon for payload and input data",
+  "description": "The request body icon marks the payload a call carries in, shown beside the input field or the sample request in API documentation.",
+  "overview": "When you build or document an API, the request body is the part of a call that carries the actual data in, such as a form submission or a JSON document. Developers look for it when they need to know what to send and in what shape. It shows up in reference pages, request builders and console logs, often labelled payload or input document.",
+  "useCases": [
+    "The sample request panel of an API reference page",
+    "A request builder form where the payload is typed or pasted",
+    "The expanded entry in an API console log showing what was sent"
+  ],
+  "faqs": [
+    {
+      "q": "What does a request body icon mean in API documentation?",
+      "a": "It marks the payload a request carries in, the data sent with the call rather than the address it goes to. Reference pages place it beside the sample request or the field where the payload is entered."
+    },
+    {
+      "q": "Is the request body the same as the payload?",
+      "a": "Yes, the terms are used for the same thing: the input document a call sends along with it. Some tools label the section request body, others payload or input document."
+    }
+  ]
+}

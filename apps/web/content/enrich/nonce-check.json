@@ -1,0 +1,24 @@
+{
+  "slug": "nonce-check",
+  "sourceHash": "ff958ac64b409ef8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Nonce check icon for replay protection",
+  "description": "A Nonce check icon marks a one-time value that has been seen to match, used on screens where a request or token is validated.",
+  "overview": "A nonce is a value that should only be accepted once, so a check against it confirms the value matches and has not already been used. In a product this appears wherever requests or tokens are validated, such as sign-in flows and endpoints that need replay protection.",
+  "useCases": [
+    "The token validation step of a sign-in or session flow",
+    "A request review panel that flags a reused nonce",
+    "The replay protection status shown on a security settings screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a nonce check mean?",
+      "a": "It means a value intended for one use is checked to confirm it matches and has not already been seen, which is how replay protection works."
+    },
+    {
+      "q": "Where does a nonce check icon belong in an interface?",
+      "a": "Next to any status or control that validates a one-time token, such as a sign-in step, a request review panel or a security settings screen."
+    }
+  ]
+}

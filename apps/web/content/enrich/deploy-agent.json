@@ -1,0 +1,24 @@
+{
+  "slug": "deploy-agent",
+  "sourceHash": "3b9c5b46636b2ed1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Deploy agent icon for release shipping",
+  "description": "A release screen uses the deploy agent icon to mark the action that ships a build and watches it land in production.",
+  "overview": "A deploy agent carries a release from a finished build to running production and keeps watching until it lands. For a product team, it is the point where a pipeline stops being a plan and starts changing what users see. It shows up on release screens, pipeline views and deployment logs, usually as the action that starts a ship.",
+  "useCases": [
+    "The ship button on a release detail screen, ready to send a build to production",
+    "The running step in a pipeline view that shows a release landing",
+    "The status row in a deployment log where an agent watches a release land"
+  ],
+  "faqs": [
+    {
+      "q": "What does a deploy agent do in a release pipeline?",
+      "a": "It ships the release and watches it land in production. On a release screen or pipeline view, the deploy agent icon marks the action that sends a finished build out and keeps track of it until it arrives."
+    },
+    {
+      "q": "When should a release screen use the deploy agent icon instead of a plain arrow?",
+      "a": "Use it when the action ships a release and then watches it land, not when a link simply moves between screens. The icon ties the ship step to the release agent that carries it through production."
+    }
+  ]
+}

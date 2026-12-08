@@ -1,0 +1,24 @@
+{
+  "slug": "alignment-tax",
+  "sourceHash": "cfac2df7a83f95c2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Alignment tax icon for capability tradeoff",
+  "description": "The alignment tax icon stands for the capability a model gives up to stay safe, shown wherever teams weigh safety against performance.",
+  "overview": "The alignment tax is the capability a model gives up in order to stay safe, so teams building AI products need a way to name that cost in their own tools. It shows up in evaluation reports, model comparison tables and policy notes where safety work is weighed against performance. People also search for it as the safety tax when they describe the same tradeoff.",
+  "useCases": [
+    "The safety versus capability panel in a model evaluation report",
+    "A comparison table row that records the capability cost of a safety change",
+    "Release notes that flag a tradeoff accepted to keep a model within policy"
+  ],
+  "faqs": [
+    {
+      "q": "What does the alignment tax mean?",
+      "a": "It is the capability a model gives up in order to stay safe. The icon shows axes with a line that steps down, standing for that loss."
+    },
+    {
+      "q": "Where does the alignment tax icon belong in a product?",
+      "a": "Anywhere a team weighs safety against performance: evaluation reports, model comparison tables and policy notes that record what a safety change cost."
+    }
+  ]
+}

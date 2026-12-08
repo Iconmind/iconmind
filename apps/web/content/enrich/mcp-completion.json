@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-completion",
+  "sourceHash": "5c0e38b440e06f69",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP completion icon for suggested values",
+  "description": "MCP completion icon: suggested values for an argument. It labels autocomplete hint lists and enum pickers in prompt and tool forms.",
+  "overview": "MCP completion covers the suggested values a server can offer for a tool argument, so a client can autocomplete a prompt field instead of asking the user to type a raw value. In a product it appears wherever arguments are entered: tool call forms, prompt builders and enum pickers that show hints as someone types. Searches for suggest or enum values usually land here.",
+  "useCases": [
+    "The argument field of a tool call form, showing suggested values as the user types",
+    "A prompt builder panel where enum choices appear in a dropdown hint list",
+    "The empty state of an argument input before any completion values are loaded"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP completion icon mean?",
+      "a": "It stands for suggested values for an argument: autocomplete hints a server offers so a client can fill in a prompt or tool argument instead of the user typing it."
+    },
+    {
+      "q": "When should I show this icon next to a field?",
+      "a": "Use it where an argument accepts a set of suggested values, such as an enum picker or a prompt field that autocompletes as the user types."
+    }
+  ]
+}

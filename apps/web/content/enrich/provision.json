@@ -1,0 +1,24 @@
+{
+  "slug": "provision",
+  "sourceHash": "13f6a3b2b2bc3f65",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Provision icon for spinning up a resource",
+  "description": "Provision icon: the action of making a resource exist, spinning it up and allocating it from a cloud or compute screen.",
+  "overview": "Provisioning is the step where a resource goes from planned to existing: a server, database or environment is created and its capacity allocated. In a product it appears wherever someone triggers that creation, from a console button to a pipeline stage. Developers also search for it as spin up when they mean the same action.",
+  "useCases": [
+    "The primary create button on a cloud compute console for launching a new instance",
+    "A pipeline stage that bootstraps an environment before deployment",
+    "The confirmation step in a resource allocation form before the request is submitted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the provision icon mean?",
+      "a": "It stands for making a resource exist: spinning it up and allocating it. The icon is used on actions that create a resource rather than edit or delete one."
+    },
+    {
+      "q": "Where should a provision action appear in an interface?",
+      "a": "On the screen where a resource is created, such as a compute console, a setup wizard or a deployment pipeline, usually as the main action that starts the allocation."
+    }
+  ]
+}

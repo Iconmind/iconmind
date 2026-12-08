@@ -1,0 +1,24 @@
+{
+  "slug": "inline-suggestion",
+  "sourceHash": "fdcc049a20bea018",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Inline suggestion icon for autocomplete",
+  "description": "An inline suggestion icon stands for the ghost text an editor proposes as you type. It marks autocomplete hints you accept with Tab.",
+  "overview": "Inline suggestions are the completions an editor proposes while you type, shown as ghost text ahead of the cursor. The icon marks the setting that turns these hints on, the state where a suggestion is waiting, and the action that accepts one. It also fits search fields and forms that offer autocomplete as you type.",
+  "useCases": [
+    "The editor settings row that toggles ghost text suggestions on or off",
+    "A status bar indicator showing a completion is waiting to be accepted with Tab",
+    "The autocomplete dropdown in a search field that proposes a full query"
+  ],
+  "faqs": [
+    {
+      "q": "What does an inline suggestion icon mean in an editor?",
+      "a": "It stands for ghost text: a completion the editor proposes ahead of your cursor as you type. The hint stays faint until you accept it, usually with Tab, or keep typing to dismiss it."
+    },
+    {
+      "q": "Is an inline suggestion the same as autocomplete?",
+      "a": "Both propose text as you type. Autocomplete usually fills a field or list from what you have entered, while an inline suggestion appears as ghost text in the document itself, waiting for you to accept or ignore it."
+    }
+  ]
+}

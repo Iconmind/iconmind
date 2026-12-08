@@ -1,0 +1,24 @@
+{
+  "slug": "ephemeral-volume",
+  "sourceHash": "618533039e4f03e7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Ephemeral volume icon for scratch space",
+  "description": "Ephemeral volume icon: storage tied to a pod's lifetime, shown in container specs and scratch space settings.",
+  "overview": "An ephemeral volume is storage that is created with a pod and removed when that pod goes away, so nothing written to it outlives the workload. Teams use it for scratch space, caches and files a container only needs while it runs. In a product it appears wherever pods and their storage are configured or inspected, such as manifest editors and workload detail views.",
+  "useCases": [
+    "The volumes section of a pod spec editor, next to persistent volume entries",
+    "A workload detail panel showing scratch space attached to a running pod",
+    "The storage step of a deployment form where a temporary volume is added"
+  ],
+  "faqs": [
+    {
+      "q": "What does an ephemeral volume mean for a pod?",
+      "a": "It is storage that lives as long as the pod and no longer. When the pod is removed, the volume and anything written to it are gone, so it suits scratch data rather than anything you need to keep."
+    },
+    {
+      "q": "When should I use ephemeral volume storage instead of persistent storage?",
+      "a": "Use it for temporary files, caches or scratch space a container needs only while the pod runs. Data that must survive a pod restart belongs on a persistent volume instead."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "test-quarantine",
+  "sourceHash": "25dfc007646698df",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test quarantine icon for flaky test isolation",
+  "description": "Set a flaky test aside with the test quarantine icon, shown on the run card where a muted test is held back from the build.",
+  "overview": "A test quarantine holds a flaky test apart from the rest of the run so a single unstable result cannot block the build. Teams reach for it when a test fails intermittently and needs to be isolated while someone investigates. The icon appears on run cards, test lists and reports to show which tests are currently set aside.",
+  "useCases": [
+    "The run card that lists a flaky test as quarantined instead of failed",
+    "A test report row where a muted test is set aside from the passing suite",
+    "The filter control for showing only quarantined tests in a build"
+  ],
+  "faqs": [
+    {
+      "q": "What does a quarantined test mean?",
+      "a": "It is a flaky test that has been set aside so it cannot block the rest of the run. The test still exists, but its result is held apart from the build until someone looks into it."
+    },
+    {
+      "q": "When should I use the test quarantine icon?",
+      "a": "Use it wherever a test is shown as isolated from the run: on the run card, in a test report row, or on a filter that lists muted tests. It signals the test is set aside, not that it passed."
+    }
+  ]
+}

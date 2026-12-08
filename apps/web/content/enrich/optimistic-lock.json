@@ -1,0 +1,24 @@
+{
+  "slug": "optimistic-lock",
+  "sourceHash": "3a725e20f49595fe",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Optimistic lock icon for version column checks",
+  "description": "A version check after a write is what the optimistic lock icon stands for, used where records carry a version column.",
+  "overview": "Optimistic locking lets a record be written without holding a lock, then confirms the version column still matches before the change is kept. When the check fails, the write is rejected and the caller retries with fresh data. In a product this shows up around version columns, compare and swap logic, and the retry path after a conflict.",
+  "useCases": [
+    "The version column field on a record edit form",
+    "A conflict notice shown when a compare and swap write fails",
+    "The retry step in a data sync job that reports version mismatches"
+  ],
+  "faqs": [
+    {
+      "q": "What does the optimistic lock icon mean?",
+      "a": "It stands for optimistic locking: a write goes ahead freely, then the version still has to match before the change is accepted. The tags version, check and retry sum up the idea."
+    },
+    {
+      "q": "Where does a version check icon belong in an interface?",
+      "a": "Next to a version column, on a compare and swap control, or on the message and retry action shown after a write is rejected because the version moved on."
+    }
+  ]
+}

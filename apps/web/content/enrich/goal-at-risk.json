@@ -1,0 +1,24 @@
+{
+  "slug": "goal-at-risk",
+  "sourceHash": "55c34fb88f6a9adc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Goal at risk icon for off track objectives",
+  "description": "The goal at risk icon flags an objective unlikely to be met, appearing in status columns and dashboard summaries.",
+  "overview": "A goal at risk means an objective is unlikely to be met on its current path, so someone needs to look at it before the deadline passes. In a product this shows up where targets are tracked: a status column on a goals board, a summary row on a dashboard, or a filter that pulls every objective that is off track. The icon gives that state a fixed mark, so a warning reads the same wherever it appears.",
+  "useCases": [
+    "The status column of a goals board where an objective has slipped behind its target",
+    "A dashboard summary row counting objectives that are off track",
+    "The alert badge on a single goal card in a quarterly review view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the goal at risk icon mean?",
+      "a": "It stands for an objective that is unlikely to be met. The trophy marks the goal, and the alert in its bowl signals that the goal is off track and needs attention."
+    },
+    {
+      "q": "When should I show the goal at risk icon instead of a plain goal icon?",
+      "a": "Show it when a target has fallen behind and the current path will not reach it. A plain goal icon suits objectives that are on track; this one marks the ones that need review."
+    }
+  ]
+}

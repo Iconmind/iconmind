@@ -1,0 +1,24 @@
+{
+  "slug": "trigger-event",
+  "sourceHash": "02815e62b2580924",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event trigger icon for starting a flow",
+  "description": "An event trigger icon shows where a flow begins, so a rule can start the moment a change is detected.",
+  "overview": "An event trigger is the starting point of a flow: something happens somewhere, and that event starts the work. In a product it appears wherever a user defines what should set an automation running, such as a rule that fires on a change. People also search for it as on event, meaning the flow is reactive rather than scheduled.",
+  "useCases": [
+    "The trigger step of an automation builder, where the user picks what starts the flow",
+    "A rule settings screen showing that the rule fires on an event rather than a schedule",
+    "The start node of a workflow canvas, labelled as the event that begins the run"
+  ],
+  "faqs": [
+    {
+      "q": "What does an event trigger mean in an automation?",
+      "a": "It is the event that starts a flow. Something happens somewhere, and the flow runs in response, so the trigger defines the moment the automation begins."
+    },
+    {
+      "q": "When should I use the event trigger icon instead of a schedule icon?",
+      "a": "Use it when the flow starts from something that happens, such as a change or an action, rather than at a fixed time. A schedule icon covers timed runs."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "index-warm",
+  "sourceHash": "e5d557b8d294eacb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Warm index icon for fast first search queries",
+  "description": "The warm index icon marks a search index kept loaded and hot so the first query returns fast. Use it where teams show index readiness.",
+  "overview": "A warm index is a search or vector index that stays loaded and hot, so the first query does not wait on a cold start. Teams building search and retrieval features use the concept when they plan how quickly results come back after a deploy or an idle period. The icon marks the state of an index that is ready to serve.",
+  "useCases": [
+    "The index status panel of a search settings screen, showing a warm index",
+    "A deployment checklist step that confirms the index is loaded before traffic",
+    "The empty state of a search box before the first query runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does a warm index mean?",
+      "a": "It is an index kept loaded and hot in memory so the first query is fast, rather than starting cold and paying a load cost on that first request."
+    },
+    {
+      "q": "When should I show the warm index icon?",
+      "a": "Show it wherever the state of a search or vector index matters: status panels, setup steps and empty states before the first query, so people know the index is ready."
+    }
+  ]
+}

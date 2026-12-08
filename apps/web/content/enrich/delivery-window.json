@@ -1,0 +1,24 @@
+{
+  "slug": "delivery-window",
+  "sourceHash": "21ca33a153873326",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delivery window icon for arrival time slots",
+  "description": "The Delivery window icon stands for the hours a parcel may arrive in. Use it beside a chosen slot on a checkout or tracking screen.",
+  "overview": "A delivery window is the span of hours a courier gives for a parcel's arrival, such as between 9 and 12. Shoppers pick one at checkout, and tracking screens show the chosen slot next to the order status. The icon labels that span wherever a product needs to name the hours a parcel may arrive in.",
+  "useCases": [
+    "The slot picker on a checkout page where the shopper chooses the hours a parcel may arrive",
+    "The order summary row that shows the confirmed delivery window beside the shipping address",
+    "A tracking screen state that shows the arrival window while the parcel is out for delivery"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Delivery window icon mean?",
+      "a": "It stands for the span of hours a parcel may arrive in, such as between 9 and 12. The bracketed span under the lid of the parcel stands for those hours."
+    },
+    {
+      "q": "Where should a delivery time slot icon appear in a checkout flow?",
+      "a": "Next to the slot picker where the shopper chooses the hours, and again in the order summary and on the tracking screen, so the chosen arrival window stays visible after checkout."
+    }
+  ]
+}

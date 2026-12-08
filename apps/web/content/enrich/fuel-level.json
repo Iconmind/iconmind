@@ -1,0 +1,24 @@
+{
+  "slug": "fuel-level",
+  "sourceHash": "bb11714299b572ba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fuel level icon for tank and gauge readouts",
+  "description": "The fuel level icon stands for how much is left in a tank, and it appears on vehicle dashboards and fuel monitoring screens.",
+  "overview": "Fuel level covers how much is left in a tank, a reading drivers and fleet managers check before a trip or a refuel. In a product it shows up as a gauge on a vehicle dashboard, a status line in a fleet tracking view, or a warning when the tank runs low. People also search for it as a fuel gauge when they want the dial rather than the tank itself.",
+  "useCases": [
+    "The fuel readout on a vehicle dashboard beside the speed and engine gauges",
+    "A low fuel warning that appears when the tank drops near empty",
+    "The tank level column in a fleet tracking table of active vehicles"
+  ],
+  "faqs": [
+    {
+      "q": "What does a fuel level icon mean?",
+      "a": "It stands for how much fuel is left in a tank, drawn as a gauge with its needle low. It is used wherever a product needs to report the amount remaining."
+    },
+    {
+      "q": "Where does a fuel gauge icon belong in an interface?",
+      "a": "On vehicle dashboards, in fleet tracking views and in low fuel warnings, usually beside other readings such as speed or engine status."
+    }
+  ]
+}

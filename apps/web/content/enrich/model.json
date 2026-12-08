@@ -1,0 +1,24 @@
+{
+  "slug": "model",
+  "sourceHash": "2dc2f41363467299",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model icon for neural network and weights",
+  "description": "The model icon marks a trained network of weights that maps an input to an output, used where a product selects or loads one.",
+  "overview": "For a product team, a model is the trained set of weights that maps an input to an output, so the icon marks the thing a system loads, selects or swaps. It shows up in model pickers, checkpoint lists and settings panels where someone chooses which trained network handles a request. Searches for neural network and checkpoint often land here.",
+  "useCases": [
+    "The model picker in a chat or assistant settings panel",
+    "A checkpoint list in a training or evaluation dashboard",
+    "The loaded model row in an inference job summary"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model icon represent?",
+      "a": "It stands for a trained machine learning model: the network of weights that turns an input into an output. Tags for it include neural, weights and network."
+    },
+    {
+      "q": "Where does a model icon belong in an interface?",
+      "a": "Anywhere a product refers to a trained network as a thing to load, choose or review, such as a model picker, a checkpoint list or an inference job summary."
+    }
+  ]
+}

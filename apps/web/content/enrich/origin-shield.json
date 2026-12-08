@@ -1,0 +1,24 @@
+{
+  "slug": "origin-shield",
+  "sourceHash": "e6858f19b1f37941",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Origin shield icon for CDN origin protection",
+  "description": "Origin shield icon: a caching wall placed before the origin server, used in CDN configuration and traffic routing screens.",
+  "overview": "An origin shield is one more caching wall before any request reaches the origin, so traffic is absorbed at the edge of your network rather than at the server itself. For anyone building a product, it is the setting that decides where requests stop and how much load the origin has to answer. It shows up in CDN configuration, traffic routing and network topology views, often searched as cdn shield.",
+  "useCases": [
+    "The caching layer toggle in a CDN configuration panel",
+    "A network topology diagram showing where requests stop before the origin",
+    "The protection status row of an origin server's settings page"
+  ],
+  "faqs": [
+    {
+      "q": "What does an origin shield do in a CDN?",
+      "a": "It adds one more caching wall before any request reaches the origin, so requests are absorbed at that layer instead of going straight to the origin server."
+    },
+    {
+      "q": "Where does the origin shield icon appear in a product?",
+      "a": "In CDN configuration panels, traffic routing screens and network topology diagrams, wherever the caching layer in front of the origin is shown or switched on."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "train-loss",
+  "sourceHash": "a02a8b45481bf1d6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Training loss icon for a falling loss curve",
+  "description": "The training loss icon marks a curve that falls then flattens, shown on run charts and model training screens.",
+  "overview": "Training loss tracks how far a model's predictions sit from the target during a run, and the shape people watch for is a curve that drops and then levels off. In a product it appears wherever runs are listed or inspected: charts, run tables and status badges that tell a team whether a job is still improving or has settled. Searches for convergence usually mean the same thing, the point where that curve goes flat.",
+  "useCases": [
+    "The loss chart on a model training dashboard, plotting steps against loss",
+    "A run table column that flags jobs whose curve has flattened",
+    "The status badge on a run detail page showing the loss has settled"
+  ],
+  "faqs": [
+    {
+      "q": "What does a training loss curve that goes flat mean?",
+      "a": "The curve drops as the model learns, then flattens when further steps stop reducing the loss. A flat curve is the convergence the icon depicts, the shape a run hopes to draw."
+    },
+    {
+      "q": "Where does a training loss icon belong in a dashboard?",
+      "a": "Next to loss charts, in run tables and on run detail pages, anywhere a team checks whether a job is still improving or has levelled off."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "monitor-stop",
+  "sourceHash": "eadc7b4386a45696",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Monitor stop icon for halted playback",
+  "description": "Playback controls use the monitor stop icon to show that a screen has stopped, so viewers can tell the display is halted.",
+  "overview": "For anyone building a media player or a display control panel, the monitor stop icon gives a clear marker that playback on a screen has been halted. It appears wherever a viewer or operator needs to see the current state of a display, such as a player bar, a device list or a status panel. People also search for it as screen stop when they want a symbol for a stopped screen rather than a stopped track.",
+  "useCases": [
+    "The status column of a device list showing which screens have halted playback",
+    "A player control bar where the stop button switches the display to a stopped state",
+    "The state label on a display settings panel after an operator halts a screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the monitor stop icon mean?",
+      "a": "It stands for a screen whose playback has been stopped. The stop mark on the monitor shows that the display is halted rather than playing."
+    },
+    {
+      "q": "When should I use the monitor stop icon instead of a plain stop icon?",
+      "a": "Use it when the stopped thing is a screen or display, such as in a device list or display control panel. A plain stop icon suits a single track or player."
+    }
+  ]
+}

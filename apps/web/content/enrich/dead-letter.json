@@ -1,0 +1,24 @@
+{
+  "slug": "dead-letter",
+  "sourceHash": "1a1678abd7b00e76",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dead letter icon for failed message queues",
+  "description": "The dead letter icon stands for a queue of undelivered messages, used in dashboards and alert rules that track failed deliveries.",
+  "overview": "A dead letter queue holds messages a system could not deliver, so they are kept for inspection instead of being lost. Teams building messaging or workflow features use the dead letter icon to label that holding area and the counts that point to it. It also fits alerts and admin screens where someone reviews a poison message before deciding to retry or discard it.",
+  "useCases": [
+    "The failed deliveries panel on a message queue monitoring dashboard",
+    "A retry or discard control on the detail view of an undelivered message",
+    "An alert rule that fires when the DLQ count passes a set threshold"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dead letter icon mean?",
+      "a": "It marks a dead letter queue, the place where messages that could not be delivered are collected so they can be reviewed rather than dropped."
+    },
+    {
+      "q": "When should a dead letter icon appear in a queue interface?",
+      "a": "Use it wherever undelivered messages are listed, counted or alerted on, such as a DLQ count, a failed delivery report or a poison message detail view."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "chat-dot",
+  "sourceHash": "618bf58424ba3e6d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat dot icon for unread message badges",
+  "description": "A chat dot icon signals an unread message in a conversation. Use it on a thread row or message button so people notice a new reply.",
+  "overview": "For product teams, a chat dot is the small cue that a conversation has something new in it. It shows up on thread lists, message buttons and tab bars, where a single mark tells someone there is a reply they have not opened yet. Searches for unread chat and new message dot usually mean the same thing: a badge that sits next to a conversation until it is read.",
+  "useCases": [
+    "The unread badge on a conversation row in a team messaging app",
+    "A message button in a header that shows a dot when a reply arrives",
+    "The new message dot beside a support thread in an inbox list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the chat dot icon mean?",
+      "a": "It shows a speech bubble with a dot inside, standing for a conversation that has an unread message or something new to read."
+    },
+    {
+      "q": "When should I use a chat dot instead of a plain chat icon?",
+      "a": "Use the dot when a conversation has a new reply waiting. A plain chat icon marks the messaging feature itself, while the dot adds the unread state."
+    }
+  ]
+}

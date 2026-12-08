@@ -1,0 +1,24 @@
+{
+  "slug": "counter-reset",
+  "sourceHash": "8aa5e79d95ee37c2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Counter reset icon for process restart charts",
+  "description": "The counter reset icon marks a metric that climbed, dropped to zero and climbed again, shown on charts and process restart panels.",
+  "overview": "A counter reset is what happens when a running total drops back to zero and starts climbing again, so the chart shows a sawtooth instead of a steady rise. For anyone building monitoring or analytics screens, the icon flags that point so a reader does not mistake the drop for lost data. It appears beside restart markers, in metric legends and in event lists that record a process restart.",
+  "useCases": [
+    "The restart marker on a counter metric chart that shows a sawtooth pattern",
+    "An event log row recording a process restart and the value it reset from",
+    "The legend entry for a counter that dropped to zero during the selected time range"
+  ],
+  "faqs": [
+    {
+      "q": "What does a counter reset mean on a metric chart?",
+      "a": "It marks the point where a counter that had been climbing dropped back to zero and began again, which is why the line forms a sawtooth rather than a continuous rise."
+    },
+    {
+      "q": "When should I use the counter reset icon instead of a warning icon?",
+      "a": "Use it to label the reset point itself, such as a process restart or a counter restart in a chart or event list, rather than to signal that something has gone wrong."
+    }
+  ]
+}

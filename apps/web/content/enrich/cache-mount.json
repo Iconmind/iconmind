@@ -1,0 +1,24 @@
+{
+  "slug": "cache-mount",
+  "sourceHash": "acfa6d9d6e007806",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cache mount icon for build cache directories",
+  "description": "The cache mount icon stands for a directory kept between builds, shown on build settings and pipeline configuration screens.",
+  "overview": "A cache mount keeps a directory alive between builds, so packages and compiled output already fetched or produced are reused on the next run. In a product it appears wherever build settings are edited: Dockerfile instructions, pipeline configuration and the panel that lists mount types. Developers searching for a buildkit cache reference reach for this symbol to mark that setting.",
+  "useCases": [
+    "The mount type selector in a Dockerfile build configuration panel",
+    "A pipeline settings row that sets the build cache directory path",
+    "The build log line reporting a restored cache mount before the compile step"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cache mount do in a build?",
+      "a": "It keeps a directory between builds, so the next run finds the files already there and skips the work of fetching or rebuilding them."
+    },
+    {
+      "q": "Where does the cache mount icon appear in a build tool?",
+      "a": "It labels the mount type option, the cache directory setting and any status line that reports a restored or empty cache before the build starts."
+    }
+  ]
+}

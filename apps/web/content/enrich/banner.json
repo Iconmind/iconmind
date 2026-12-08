@@ -1,0 +1,24 @@
+{
+  "slug": "banner",
+  "sourceHash": "a06aea4faf45a5ac",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Banner icon for top notice bars",
+  "description": "A banner icon stands for a notice or announcement pinned across the top of a screen, used in alerts and site-wide messages.",
+  "overview": "A banner carries a message the whole page should see: a release note, a maintenance warning or a policy change. In a product it usually sits at the top of the screen, above the main content, and can be dismissed once read. Teams reach for the banner icon when they label that slot in a design system or settings screen.",
+  "useCases": [
+    "The announcement bar slot in a design system's layout components",
+    "A settings toggle that turns the top notice on or off for a workspace",
+    "The preview panel where an admin writes a site-wide warning message"
+  ],
+  "faqs": [
+    {
+      "q": "What does the banner icon mean?",
+      "a": "It stands for a pill-shaped message across the head of a screen, such as an announcement bar or a top notice, and marks that slot in layouts and settings."
+    },
+    {
+      "q": "When should a banner icon be used instead of a plain alert icon?",
+      "a": "Use it when the message spans the top of the screen as a bar, as with announcement bars and top notices, rather than appearing as a small inline alert."
+    }
+  ]
+}

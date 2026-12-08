@@ -1,0 +1,24 @@
+{
+  "slug": "agent-unread",
+  "sourceHash": "bf440e470bf21fc6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent badge icon for new agent activity",
+  "description": "The agent badge icon marks an agent with something new to show, used on agent lists and chat headers to flag unread activity.",
+  "overview": "An agent badge tells someone that an agent has something new to show them, so the badge works as a small attention marker rather than a full message. In a product it appears next to an agent's name or avatar, on list rows and chat headers, and clears once the person has looked. Developers also search for it as an agent notification marker when they need a way to flag unread activity from an agent.",
+  "useCases": [
+    "The agent list row that shows an unread item waiting from that agent",
+    "The chat header where a new reply from an agent has arrived but not been opened",
+    "A notification panel entry that points to activity from a named agent"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent badge mean?",
+      "a": "It marks an agent that has something new to show you, such as an unread reply or a fresh result. The badge draws attention to the agent, and it goes away once the person has seen the item."
+    },
+    {
+      "q": "Where should an agent badge sit in an interface?",
+      "a": "Place it next to the agent's name or avatar, on list rows, chat headers or notification entries, so the new item is tied to the agent that produced it."
+    }
+  ]
+}

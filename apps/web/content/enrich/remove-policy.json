@@ -1,0 +1,24 @@
+{
+  "slug": "remove-policy",
+  "sourceHash": "1ab753917eb79167",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Remove policy icon for deleting an access rule",
+  "description": "On access control screens, the remove policy icon stands for taking a policy out of the set. It marks the delete action on rule lists.",
+  "overview": "Access rules accumulate as a product grows, and someone has to retire the ones that no longer apply. The remove policy icon marks that action: taking a policy out of the set rather than editing it. It belongs on permission lists, role editors and admin screens where rules are managed, often next to the edit control for the same entry.",
+  "useCases": [
+    "The delete control on each row of an access policy list in an admin console",
+    "The confirmation step after choosing to remove a rule from a role",
+    "A bulk action bar for removing several policies from a set at once"
+  ],
+  "faqs": [
+    {
+      "q": "What does the remove policy icon mean?",
+      "a": "It shows a policy sheet with a minus, meaning a policy is taken away from the set. It marks the delete action on access rules, not a change to an existing rule."
+    },
+    {
+      "q": "When should I use it instead of an edit icon?",
+      "a": "Use it when the action removes a rule from the set entirely. If the rule stays and only its settings change, an edit control fits better."
+    }
+  ]
+}

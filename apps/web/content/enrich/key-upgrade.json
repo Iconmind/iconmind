@@ -1,0 +1,24 @@
+{
+  "slug": "key-upgrade",
+  "sourceHash": "154ae9eba2fba544",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key upgrade icon for credential scope changes",
+  "description": "A key upgrade icon marks a credential being promoted to a higher scope, and it appears in account settings and access review screens.",
+  "overview": "A key upgrade stands for a credential that has been promoted to a higher scope, so the same key now reaches more than it did before. In a product it marks the moment an access level changes, and it also labels the screens where that change is reviewed or confirmed. Teams that search for promote credential often need exactly this marker in an admin flow.",
+  "useCases": [
+    "The confirmation step after an API key is granted a wider scope",
+    "An access review row where a credential was promoted",
+    "The audit log entry recording a key upgrade event"
+  ],
+  "faqs": [
+    {
+      "q": "What does the key upgrade icon mean?",
+      "a": "It shows a key whose bow carries a double chevron rising, standing for a credential promoted to a higher scope than it had before."
+    },
+    {
+      "q": "Where does a key upgrade icon belong in an interface?",
+      "a": "It fits screens where access levels change: permission settings, access reviews and audit logs that record a credential moving to a wider scope."
+    }
+  ]
+}

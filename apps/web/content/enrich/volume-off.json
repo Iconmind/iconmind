@@ -1,0 +1,24 @@
+{
+  "slug": "volume-off",
+  "sourceHash": "6d65130d51c7d1bd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Volume off icon for muted speakers",
+  "description": "The volume off icon marks a muted speaker, shown on media players and call screens where audio has been silenced.",
+  "overview": "Volume off covers the state where a speaker produces no sound at all, so people building players, calls or alerts need a clear marker for it. It appears on mute buttons, in status bars and next to any audio source that has been silenced. Searchers also look for it as a mute or silence symbol.",
+  "useCases": [
+    "The mute button on a video player's control bar while audio is silenced",
+    "A status bar indicator showing a device set to silent mode",
+    "The microphone toggle on a call screen after the participant mutes themselves"
+  ],
+  "faqs": [
+    {
+      "q": "What does the volume off icon mean?",
+      "a": "It marks a speaker that is muted or silenced, so no sound comes out. Use it wherever a person needs to see that audio has been turned off."
+    },
+    {
+      "q": "When should I show volume off instead of a speaker icon?",
+      "a": "Show volume off once audio is silenced, and keep a speaker icon for the state where sound plays. The two states should not share one symbol."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "data-lake",
+  "sourceHash": "5a64e950963fe602",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data lake icon for raw storage",
+  "description": "Data lake icon: a single pool holding raw, unstructured data until it is needed, used on storage and ingestion screens.",
+  "overview": "A data lake holds everything raw and unstructured in one place until a query or job needs it, which matters when you design the storage layer of a product. The icon marks the place where ingested files land before any cleaning or modelling, so it appears in ingestion pipelines, storage browsers and the settings that point a system at a bucket. Teams that describe the same setup as a lakehouse often use it for the layer that keeps the original files intact.",
+  "useCases": [
+    "The storage layer diagram in a data platform architecture doc",
+    "A bucket browser listing raw files before any cleaning step",
+    "The ingestion settings screen where a source path is chosen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the data lake icon represent?",
+      "a": "It represents a data lake: raw, unstructured data kept together in one pool until it is needed, rather than shaped into tables up front."
+    },
+    {
+      "q": "Where does this icon belong in a data platform interface?",
+      "a": "On screens that deal with the storage layer, such as an ingestion pipeline, a bucket or file browser, or the settings that connect a source to the pool."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "row-store",
+  "sourceHash": "af744d5eb5212083",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Row store icon for OLTP record storage",
+  "description": "Transaction screens use the row store icon to label storage that keeps a whole record together, so a single write touches one place.",
+  "overview": "A row store keeps a whole record together, so reading or writing one row means touching one place. That layout suits transaction workloads, where each request works on a complete record. In a product it turns up in database diagrams, storage engine settings and architecture notes that separate transaction tables from analytical ones. Developers also search for it as row oriented storage when comparing how tables are laid out.",
+  "useCases": [
+    "The storage engine selector in a database configuration screen, with the row store option chosen",
+    "A schema diagram that labels the transaction tables and their row oriented layout",
+    "The architecture note that explains why the orders table uses a row store"
+  ],
+  "faqs": [
+    {
+      "q": "What does a row store mean for a transaction workload?",
+      "a": "A row store keeps a whole row together, so a transaction that reads or writes one record touches a single place. That suits OLTP workloads, where each request works on complete records."
+    },
+    {
+      "q": "When would I label storage as row oriented in a diagram?",
+      "a": "Label it when the diagram needs to show that records are kept whole, as in OLTP tables. It separates those tables from storage laid out for analytical queries."
+    }
+  ]
+}

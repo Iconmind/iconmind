@@ -1,0 +1,24 @@
+{
+  "slug": "lr-schedule",
+  "sourceHash": "f2b548ce18348dd4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "LR schedule icon for learning rate decay steps",
+  "description": "The LR schedule icon stands for a learning rate stepped down on a plan during training, used in run configuration screens.",
+  "overview": "An LR schedule describes how the learning rate changes over the course of training, stepping down on a plan as the run proceeds. Teams building training tools use it to label the settings that control rate decay, warmup and step boundaries. It appears wherever a run's rate plan is configured or reviewed.",
+  "useCases": [
+    "The learning rate field in a training run configuration form",
+    "A run detail panel showing the rate plan across training steps",
+    "The warmup and decay section of an experiment setup screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does an LR schedule icon mean?",
+      "a": "It marks the learning rate stepped down on a plan as training proceeds, so it labels settings for rate decay, warmup and step boundaries in a training tool."
+    },
+    {
+      "q": "When should I use the LR schedule icon instead of a plain rate icon?",
+      "a": "Use it where the rate changes over the run, such as a decay plan or warmup steps, rather than a single fixed learning rate value."
+    }
+  ]
+}

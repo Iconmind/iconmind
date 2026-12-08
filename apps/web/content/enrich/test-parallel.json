@@ -1,0 +1,24 @@
+{
+  "slug": "test-parallel",
+  "sourceHash": "0b602f3e5f54cc79",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Parallel tests icon for concurrent test runs",
+  "description": "Parallel tests icon: it marks the run card where several test suites execute at once instead of one after another.",
+  "overview": "Parallel tests split a suite across several workers so the whole run finishes sooner, and the run card is where that split is reported. Teams watching a build look for this marker to confirm the suite is running concurrently rather than in a single queue. It also appears wherever workers are listed or counted.",
+  "useCases": [
+    "The run card on a CI dashboard that reports how many workers are executing the suite",
+    "A test settings screen where a team sets the number of concurrent tests",
+    "The status badge shown while a split suite is still running across workers"
+  ],
+  "faqs": [
+    {
+      "q": "What does the parallel tests icon mean in a test report?",
+      "a": "It marks a run where the suite was split across several workers and executed at the same time, rather than one test after another in a single queue."
+    },
+    {
+      "q": "Where should a parallel tests icon appear in a CI interface?",
+      "a": "On the run card that reports the split, on a settings control for the number of workers, and on any status badge that shows a suite still running concurrently."
+    }
+  ]
+}

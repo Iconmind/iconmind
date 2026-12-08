@@ -1,0 +1,24 @@
+{
+  "slug": "cloud-config",
+  "sourceHash": "054e9db760c59598",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cloud config icon for account settings",
+  "description": "The cloud config icon marks the screen where a cloud account and region are set, and it appears in setup flows and settings menus.",
+  "overview": "Cloud config covers the choices that tie a project to a provider account and a region. Teams meet it during first setup, when a new environment has to point at the right account, and later whenever those values are checked or changed. The cloud-cog shape is a common search term for the same idea, so it fits a settings entry as readily as a setup step.",
+  "useCases": [
+    "The account and region fields on a new cloud environment form",
+    "A settings menu entry that reopens the cloud configuration",
+    "The state shown when a saved cloud account needs to be reconnected"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cloud config icon mean?",
+      "a": "It stands for cloud settings: the account and region that a project or environment is configured against. It is used wherever those values are set, reviewed or changed."
+    },
+    {
+      "q": "Where should the cloud config icon go in a product?",
+      "a": "Put it on the setup step where an account and region are chosen, and on the settings entry that returns to those values later. It can also mark a state where a stored account needs attention."
+    }
+  ]
+}

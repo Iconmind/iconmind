@@ -1,0 +1,24 @@
+{
+  "slug": "agent-inbox",
+  "sourceHash": "76ec4502ded8aa31",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent inbox icon for queued messages and tasks",
+  "description": "The agent inbox icon stands for messages and tasks waiting for an agent, shown in queues and pending lists.",
+  "overview": "An agent inbox is the place where messages and tasks collect until the agent picks them up. For a product team it marks the boundary between work that has arrived and work that is underway, so people can see what is still waiting. It shows up in agent dashboards, assignment screens and any list of received items that have not been handled yet.",
+  "useCases": [
+    "The pending queue panel on an agent dashboard, listing messages and tasks not yet picked up",
+    "An assignment screen where a dispatcher routes received items to the right agent",
+    "The empty state of a work queue when no messages are waiting for the agent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent inbox icon mean?",
+      "a": "It represents the queue of messages and tasks waiting for a particular agent. The tags queue, pending and received describe the same idea: work that has arrived but has not been handled yet."
+    },
+    {
+      "q": "Where should the agent inbox icon appear in an interface?",
+      "a": "Put it where waiting work is shown: the pending queue on an agent dashboard, an assignment screen, or a list of received items. It also works in the empty state of a queue that has nothing waiting."
+    }
+  ]
+}

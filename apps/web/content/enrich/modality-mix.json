@@ -1,0 +1,24 @@
+{
+  "slug": "modality-mix",
+  "sourceHash": "cf1ef1927f86f920",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Modality mix icon for multimodal input fusion",
+  "description": "A modality mix icon shows text, image and sound taken in together. It marks the point where separate inputs join one stream.",
+  "overview": "Modality mix covers the point in a product where text, image and sound arrive together and are joined into one input. Teams building multimodal features use it to label the step where separate sources are combined before a model or pipeline reads them. It appears wherever users pick or attach more than one kind of input.",
+  "useCases": [
+    "The input selection step of a multimodal model playground",
+    "A settings panel that lists which input types a request accepts",
+    "The review screen showing text, image and sound joined before submission"
+  ],
+  "faqs": [
+    {
+      "q": "What does modality fusion mean here?",
+      "a": "It is the moment two or more input types, such as text, image and sound, are joined into a single stream. The icon marks that joining step in an interface."
+    },
+    {
+      "q": "Where should a modality mix icon go?",
+      "a": "Put it next to the control or screen where several input types are gathered, such as an input picker or a summary of what a request will send."
+    }
+  ]
+}

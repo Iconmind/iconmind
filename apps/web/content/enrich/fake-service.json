@@ -1,0 +1,24 @@
+{
+  "slug": "fake-service",
+  "sourceHash": "a43cbb9046015817",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fake icon for test doubles and stand-ins",
+  "description": "The Fake icon marks a test double that replaces a real dependency. It appears in test setup and dependency configuration.",
+  "overview": "A fake is a working stand-in for a real dependency: it behaves like the real thing but is simpler to run and control. Teams building software use it to test code without the cost or unpredictability of the real service. In a product it shows up where test doubles are configured, listed or switched, such as dependency settings and test setup screens.",
+  "useCases": [
+    "The dependency list in a test configuration screen, marking an entry as a fake service",
+    "A test setup panel where an in-memory implementation replaces a real database",
+    "The badge on a test double in a suite overview, next to stubs and mocks"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Fake icon mean in testing?",
+      "a": "It marks a test double that works like the real dependency but in a simpler form, such as an in-memory implementation or a fake service used during a test."
+    },
+    {
+      "q": "Where should a fake be shown in a test tool?",
+      "a": "Wherever test doubles are set up or reviewed: the dependency configuration screen, the test setup panel, or a list of doubles in a suite overview."
+    }
+  ]
+}

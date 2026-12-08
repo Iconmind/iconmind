@@ -1,0 +1,24 @@
+{
+  "slug": "cart-empty",
+  "sourceHash": "3632d4ba7663f254",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Empty cart icon for no items in a basket",
+  "description": "The empty cart icon marks the moment nothing has been chosen yet, shown on a basket page or checkout summary.",
+  "overview": "An empty cart means the shopper has not added anything yet, so the cart page or basket panel has no lines to show. The icon gives that state a clear marker instead of a blank area, and it pairs with a short message and a link back to browsing. Search terms like no items or cart is empty describe the same moment in a store flow.",
+  "useCases": [
+    "The cart page of a store when the shopper has added nothing yet",
+    "The mini basket panel that opens from the header with no items in it",
+    "The checkout summary after the last item is removed from the order"
+  ],
+  "faqs": [
+    {
+      "q": "What does the empty cart icon mean?",
+      "a": "It shows a cart with nothing in it, meaning nothing has been chosen yet. It marks the state of a basket or cart page that has no items."
+    },
+    {
+      "q": "Where should an empty cart icon appear in a store?",
+      "a": "On the cart page, in a mini basket panel, or in a checkout summary once every item has been removed. Pair it with a short message and a way back to browsing."
+    }
+  ]
+}

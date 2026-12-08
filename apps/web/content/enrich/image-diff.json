@@ -1,0 +1,24 @@
+{
+  "slug": "image-diff",
+  "sourceHash": "a3113c1709be1af1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Image diff icon for comparing container layers",
+  "description": "Image diff icon marks the view where two container images are compared layer by layer, so teams can see what changed between builds.",
+  "overview": "A diff view answers a plain question: what changed between two builds? For container images, that means showing the layers one image carries that another lacks, so a team can trace a size jump or an unexpected addition. The icon marks the entry point to that comparison, usually next to a build or a tag in a registry view.",
+  "useCases": [
+    "The compare action beside two tags in a container registry",
+    "A build detail panel that lists added and removed layers",
+    "The review step after a base image upgrade"
+  ],
+  "faqs": [
+    {
+      "q": "What does the image diff icon mean?",
+      "a": "It stands for a comparison between two container images, showing the layers one has that the other does not. The plus and minus in the box point to what was added and what was removed."
+    },
+    {
+      "q": "Where does a layer diff view belong in a registry?",
+      "a": "Next to the tags or builds being compared, so a developer can open the comparison from the image they are already looking at and see which layers differ before pulling or deploying."
+    }
+  ]
+}

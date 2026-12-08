@@ -1,0 +1,24 @@
+{
+  "slug": "weather-today",
+  "sourceHash": "79c290e79aa11248",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Today's weather icon for a day forecast panel",
+  "description": "A forecast panel uses the today's weather icon to mark the current day's outlook, so people can read conditions at a glance.",
+  "overview": "A day forecast answers a simple question: what will the weather be like today? The today's weather icon marks that answer in a forecast panel, usually beside the current date, so people can check conditions before they head out. It suits any screen that leads with the day ahead rather than a longer outlook.",
+  "useCases": [
+    "The current day row at the top of a weather app's forecast list",
+    "A home screen widget showing conditions for the day ahead",
+    "The date header of a daily forecast panel on a phone"
+  ],
+  "faqs": [
+    {
+      "q": "What does the today's weather icon mean?",
+      "a": "It marks the forecast for the current day, the day ahead, as opposed to later days in a forecast list. Use it wherever a screen shows conditions for today."
+    },
+    {
+      "q": "When should I use the today's weather icon instead of a general forecast icon?",
+      "a": "Use it when the screen is about the current day specifically, such as a daily summary or a home screen widget. A general forecast icon fits a longer outlook covering several days."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-router",
+  "sourceHash": "2981d7601d318897",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent router icon for routing requests",
+  "description": "Requests go to the agent that fits them: the agent router icon marks dispatch and intent routing in multi-agent tools.",
+  "overview": "In a multi-agent system, a request often has to be sent to the one agent that fits it, and the agent router is the part that makes that choice. The icon marks that dispatch step wherever a product shows how a request travels between agents. Teams also search for it as intent routing, since the split happens after the request's intent is read.",
+  "useCases": [
+    "The routing step in a multi-agent orchestration diagram",
+    "A dispatch log listing which agent received each request",
+    "The intent routing settings panel in an agent builder"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent router icon mean?",
+      "a": "It shows the agent ring with one line splitting into two: the request is sent to the agent that fits it. It stands for routing, dispatch and orchestration in multi-agent systems."
+    },
+    {
+      "q": "Where does an agent router icon belong in an interface?",
+      "a": "Anywhere a product shows a request being sent to one of several agents: orchestration diagrams, dispatch logs and intent routing settings are the usual places."
+    }
+  ]
+}

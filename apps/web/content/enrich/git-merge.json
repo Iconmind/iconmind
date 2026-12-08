@@ -1,0 +1,24 @@
+{
+  "slug": "git-merge",
+  "sourceHash": "bfc0840f5605a75e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Merge icon for combining git branches into one",
+  "description": "A merge icon marks where two branches of history are combined into one. It sits in version-control panels and branch menus.",
+  "overview": "Merging takes two lines of work and records them as one branch of history, so the result keeps both sets of commits. In a product, the merge action sits with the branch and pull request controls, where a developer finishes a change and brings it back to the main line. Searches for combine or integrate usually land on the same action.",
+  "useCases": [
+    "The merge button on a pull request that is ready to land",
+    "The branch menu in a git client, next to rebase and squash",
+    "A commit graph node where two lines of history join into one"
+  ],
+  "faqs": [
+    {
+      "q": "What does the merge icon mean in a git interface?",
+      "a": "It marks the action that joins two branches of history into one, keeping the commits from both lines of work. You see it on pull request buttons and branch menus."
+    },
+    {
+      "q": "Is merge the same as rebase or squash?",
+      "a": "No. Merge joins two branches and keeps both lines of history, while rebase and squash rewrite commits onto a single line. The icon is used for the merge action itself."
+    }
+  ]
+}

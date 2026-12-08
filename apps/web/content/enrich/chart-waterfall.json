@@ -1,0 +1,24 @@
+{
+  "slug": "chart-waterfall",
+  "sourceHash": "20fda65e338a83d5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Waterfall chart icon for step by step change",
+  "description": "The waterfall chart icon marks a breakdown of how a total changed, step by step, across a report or dashboard panel.",
+  "overview": "A waterfall chart shows how a starting figure reaches its end value through a sequence of increases and decreases, so each step is visible rather than folded into one number. Product teams use it when the story is the movement itself: which contributions pushed a total up, which pulled it down, and what remains at the end. It turns up in analytics dashboards, finance reports and any view that explains a delta between two periods.",
+  "useCases": [
+    "The revenue bridge panel of a finance dashboard, showing each contribution to the change",
+    "A month over month delta view in an analytics report, broken into gains and losses",
+    "The steps section of a report that explains how a starting total reached its final figure"
+  ],
+  "faqs": [
+    {
+      "q": "What does a waterfall chart icon represent?",
+      "a": "It represents a chart that walks a total from its starting value to its final value through a series of steps, showing each gain and loss along the way."
+    },
+    {
+      "q": "When should I use the waterfall chart icon instead of a bar chart icon?",
+      "a": "Use it when the point is the change between two totals and the individual contributions to that change. A bar chart compares separate values; a waterfall shows how one value became another."
+    }
+  ]
+}

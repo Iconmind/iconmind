@@ -1,0 +1,24 @@
+{
+  "slug": "chat-snooze",
+  "sourceHash": "3f49b4350d90b7e0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chat snooze icon for pausing a conversation",
+  "description": "The chat snooze icon stands for a conversation set aside until later, used on a message row or thread header to show it is paused.",
+  "overview": "Snoozing a conversation lets someone set a chat aside and return to it later, so it stays out of the way without being deleted. In a product, the chat snooze icon marks that state wherever the conversation appears, such as a message list row, a thread header or a filter for muted chats. It also gives people a clear way to tell a paused thread apart from an active one.",
+  "useCases": [
+    "The action button in a chat header that pauses a conversation until later",
+    "A message list row showing a conversation that is muted until later",
+    "A filter or tab that groups chats currently set to snooze"
+  ],
+  "faqs": [
+    {
+      "q": "What does a chat snooze icon mean?",
+      "a": "It marks a conversation that has been paused until later. The speech bubble with a Z shows the chat is set aside for now rather than deleted or closed."
+    },
+    {
+      "q": "Where should a snooze conversation control appear?",
+      "a": "Place it in the chat header or on the message row itself, so people can pause a thread and still see which conversations are currently muted until later."
+    }
+  ]
+}

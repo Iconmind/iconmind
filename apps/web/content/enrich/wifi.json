@@ -1,0 +1,24 @@
+{
+  "slug": "wifi",
+  "sourceHash": "8b089fb3f9792426",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Wi-Fi icon for wireless connection status",
+  "description": "The Wi-Fi icon stands for a wireless network connection. It shows signal strength in status bars and network settings.",
+  "overview": "Wi-Fi covers the state of a wireless link: whether a device is connected and how strong the signal is. Product teams use it wherever a connection state needs to be read at a glance, such as a status bar, a settings screen or a device list. People often search for it as a signal or connection icon, which matches how it reads in an interface.",
+  "useCases": [
+    "The status bar of a mobile app showing current wireless signal strength",
+    "The network settings screen where a user picks a wireless network to join",
+    "A device list in an admin dashboard marking which units are connected wirelessly"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Wi-Fi icon mean in an interface?",
+      "a": "It stands for a wireless connection and shows the signal strength of a network. A full set of bars means a strong link, and fewer bars mean a weaker one."
+    },
+    {
+      "q": "Where should a Wi-Fi icon appear in a product?",
+      "a": "Common places are the status bar, the network settings screen and any list of devices that connect wirelessly. It tells people at a glance whether the link is up and how strong it is."
+    }
+  ]
+}

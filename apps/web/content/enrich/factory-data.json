@@ -1,0 +1,24 @@
+{
+  "slug": "factory-data",
+  "sourceHash": "a6711ab39a08767e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Factory icon for generating test records",
+  "description": "The factory icon marks test data made to order, one record at a time, and shows up in testing tools that generate records.",
+  "overview": "A factory in a testing context means data built to order: each record is produced on demand rather than copied from a fixed file. Teams use it to label the code that generates fixtures, seed rows or sample objects for a test run. The term also covers factory bot style helpers that define how a record is assembled.",
+  "useCases": [
+    "The fixture setup section of a test suite's configuration screen",
+    "A generate records button in a seed data panel",
+    "The empty state of a test database before sample rows are created"
+  ],
+  "faqs": [
+    {
+      "q": "What does a factory icon mean in testing tools?",
+      "a": "It marks test data made to order, one record at a time, such as fixtures or seed records that a test run generates rather than reads from a fixed file."
+    },
+    {
+      "q": "Where should the factory icon appear in a test interface?",
+      "a": "Next to actions and settings that produce sample records, for example a generate button, a fixture configuration panel or the label for a factory bot helper."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "logit-bias",
+  "sourceHash": "9b41fcc5b5d22116",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Logit bias icon for token weighting",
+  "description": "Adjusting how likely a token is before the model samples: the logit bias icon marks that control in an inference settings panel.",
+  "overview": "Logit bias lets a builder push a model toward or away from specific tokens before sampling, so a chosen word or symbol becomes more or less likely in the response. In a product it turns up wherever inference settings are exposed: a parameter panel, a per-request configuration form, or a playground for tuning output. People also search for it as token bias, the same idea named by the unit it adjusts.",
+  "useCases": [
+    "The advanced sampling section of a model playground, next to temperature and top-p",
+    "A per-request configuration form where an API user maps token IDs to bias values",
+    "A prompt testing screen that shows which tokens were pushed up or down before sampling"
+  ],
+  "faqs": [
+    {
+      "q": "What does logit bias change in a model's output?",
+      "a": "It shifts the score of chosen tokens before sampling, so those tokens become more or less likely to appear in the generated text."
+    },
+    {
+      "q": "Where does a logit bias control belong in an interface?",
+      "a": "Usually in inference or sampling settings, near temperature and top-p, or in a per-request form where token IDs are mapped to bias values."
+    }
+  ]
+}

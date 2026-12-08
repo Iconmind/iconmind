@@ -1,0 +1,24 @@
+{
+  "slug": "static-analysis",
+  "sourceHash": "1a34046c4c18bf03",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Static analysis icon for code scanning checks",
+  "description": "Static analysis icon: code checked for bugs without being run, used on scan results and quality report screens.",
+  "overview": "Static analysis means checking source code for bugs and risky patterns without executing it, so problems surface before a build or a release. In a product it appears wherever teams review code health: scan configuration, findings lists and quality gates. The icon also fits SAST tooling that inspects code as part of a pipeline.",
+  "useCases": [
+    "The scan configuration panel where a team picks which rules run on each commit",
+    "A findings list that groups code scanning results by severity",
+    "The quality gate step that blocks a merge until analysis passes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the static analysis icon mean?",
+      "a": "It stands for code read for bugs without being run. The bracket pair suggests source code and the eye suggests inspection, so the icon marks scanning and analysis features."
+    },
+    {
+      "q": "Where should a static analysis icon appear in a developer tool?",
+      "a": "Common places are scan setup screens, findings and report lists, and quality gates in a pipeline, where the icon labels anything that inspects code before it executes."
+    }
+  ]
+}

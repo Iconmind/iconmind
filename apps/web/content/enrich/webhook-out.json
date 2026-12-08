@@ -1,0 +1,24 @@
+{
+  "slug": "webhook-out",
+  "sourceHash": "913b2d06e1e5ef30",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Outgoing webhook icon for sending events out",
+  "description": "Sending an event to an external endpoint is what the outgoing webhook icon shows. Place it on the screen where a URL is entered.",
+  "overview": "An outgoing webhook is the push your product makes to an endpoint someone else runs, so their system hears about an event as it happens. In a product it appears where a team adds a destination URL, chooses which events to send, and checks that deliveries are arriving. It is the outbound half of an integration setup, distinct from anything the product receives.",
+  "useCases": [
+    "The destination URL field in an integration settings form",
+    "A delivery log listing each push event sent to external endpoints",
+    "The toggle that turns on notifications to a customer's own URL"
+  ],
+  "faqs": [
+    {
+      "q": "What does an outgoing webhook icon mean?",
+      "a": "It marks the event your product sends as a push to an endpoint someone else runs. The direction is outbound: your system posts to a URL rather than receiving a call."
+    },
+    {
+      "q": "Where should the outgoing webhook icon appear in an interface?",
+      "a": "Put it where a team configures outbound delivery: the URL entry field, the event selection list, or the log of pushes already sent. It helps separate what the product sends from what it receives."
+    }
+  ]
+}

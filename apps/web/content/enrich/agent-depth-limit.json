@@ -1,0 +1,24 @@
+{
+  "slug": "agent-depth-limit",
+  "sourceHash": "0ad884a98edd7f0e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Depth limit icon for agent delegation depth",
+  "description": "The depth limit icon marks the cap on how many agents deep a delegation may go, shown in run settings and nesting rules.",
+  "overview": "Depth limit sets how far a chain of delegation can run before it stops, so a run cannot nest agents without end. Teams building agent execution features use it wherever that cap is configured or checked, and it also appears in logs that track how deep a run went.",
+  "useCases": [
+    "The max recursion field in an agent run configuration panel",
+    "A warning state when a delegation chain reaches its nesting limit",
+    "The run detail view that records how deep a delegation went"
+  ],
+  "faqs": [
+    {
+      "q": "What does the depth limit icon mean?",
+      "a": "It stands for the cap on how many agents deep a delegation may go, the point where a chain of agents handing work to each other has to stop."
+    },
+    {
+      "q": "Where does a depth limit setting appear in an agent tool?",
+      "a": "Usually in run configuration, where the maximum delegation depth is set, and in run details or logs that show how deep a chain went before it stopped."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "intrusion",
+  "sourceHash": "d1afc78eb8f60e31",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Intrusion icon for breach alerts",
+  "description": "Security screens use the intrusion icon to flag a breach, an attack or unauthorised access that got through.",
+  "overview": "An intrusion means something unauthorised got through a boundary, whether that is a breach, an attack or a compromise of an account or system. For a product team, the concept belongs wherever the interface has to tell someone that access happened without permission. It shows up in security dashboards, alert lists and audit logs, often next to the event that needs review.",
+  "useCases": [
+    "The alert row in a security dashboard that reports unauthorised access",
+    "A breach timeline marking the point where an attacker got through",
+    "The audit log entry for a blocked or successful intrusion attempt"
+  ],
+  "faqs": [
+    {
+      "q": "What does the intrusion icon mean?",
+      "a": "It stands for something unauthorised getting through: a breach, an attack or a compromise. Use it where the interface reports that access happened without permission."
+    },
+    {
+      "q": "When should I use the intrusion icon instead of a general warning?",
+      "a": "A general warning covers many kinds of problem. The intrusion icon is specific to a breach, an attack or unauthorised access, so it fits security alerts and audit logs better."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "push-gateway",
+  "sourceHash": "f6139b53a63a6b15",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Push gateway icon for batch job metrics",
+  "description": "A Push gateway icon stands for the place short-lived jobs push their metrics to. It belongs in monitoring and analytics interfaces.",
+  "overview": "Short-lived jobs finish before a scraper can reach them, so they push their metrics to a gateway that holds the values. The Push gateway icon labels that endpoint in monitoring and analytics interfaces, including the targets list and the screens where batch job metrics are read.",
+  "useCases": [
+    "The targets list on a monitoring dashboard, marking the gateway that receives pushed metrics",
+    "A batch job's configuration screen, showing where its metrics are sent when the run ends",
+    "The analytics view that reads metrics held for short-lived jobs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Push gateway icon mean?",
+      "a": "It stands for the endpoint where short-lived jobs push their metrics, so the values can be read after the job has finished. It is used in monitoring and analytics interfaces."
+    },
+    {
+      "q": "When should I use the Push gateway icon instead of a metrics icon?",
+      "a": "Use it when the screen is about the place short-lived jobs send metrics to, such as a targets list or a batch job's configuration. A general metrics icon covers the values themselves."
+    }
+  ]
+}

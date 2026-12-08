@@ -1,0 +1,24 @@
+{
+  "slug": "action-script",
+  "sourceHash": "db879f6e040fbbc7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Script action icon for custom code steps",
+  "description": "The script action icon stands for the workflow step that runs custom code, used in automation builders and pipeline editors.",
+  "overview": "A script action is the step in an automation or pipeline where you drop in code you wrote yourself instead of picking a preset action. It shows up in workflow builders, job editors and run histories, marking the point where custom logic takes over. Teams often search for it as a custom code step when they need to run a snippet between other actions.",
+  "useCases": [
+    "The step list in a workflow builder, marking where custom code runs",
+    "A pipeline editor showing a script action between two preset steps",
+    "The run history of an automation, flagging the step that executed custom code"
+  ],
+  "faqs": [
+    {
+      "q": "What does the script action icon represent?",
+      "a": "It represents the workflow step that runs custom code you wrote yourself, rather than a preset action, so it marks where your own logic takes over in a pipeline."
+    },
+    {
+      "q": "Is this the same as a custom code or eval step?",
+      "a": "Yes. People search for it as custom code, a JavaScript or Python step, or eval, and all of these refer to the same idea: a workflow step that runs code you supply."
+    }
+  ]
+}

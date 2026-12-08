@@ -1,0 +1,24 @@
+{
+  "slug": "trigger-webhook",
+  "sourceHash": "4fdbedc9ddc5d858",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Webhook trigger icon for incoming events",
+  "description": "Automation builders use the webhook trigger icon to label the step that an incoming event from an external service starts.",
+  "overview": "A webhook trigger is the entry point of a workflow that runs because something outside your product sent an event in. For anyone building automation or integration features, it marks the step that waits for that incoming push rather than a schedule or a manual click. It shows up in workflow builders, integration settings and event logs, often labelled as an incoming event or callback.",
+  "useCases": [
+    "The starting node of a workflow in an automation builder, marked as waiting for an incoming event",
+    "The trigger type picker when a user sets up an integration and chooses an external push",
+    "An event log row showing a callback that arrived and started a run"
+  ],
+  "faqs": [
+    {
+      "q": "What does a webhook trigger mean in a workflow?",
+      "a": "It is the step that starts a workflow when something outside pushes an event in. The run begins from that incoming event rather than from a schedule or a person clicking a button."
+    },
+    {
+      "q": "When should I use the webhook trigger icon instead of a manual trigger?",
+      "a": "Use it where the run depends on an external service sending an event, such as a callback or HTTP push. A manual trigger stands for a person starting the run themselves."
+    }
+  ]
+}

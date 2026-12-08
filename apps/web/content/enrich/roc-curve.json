@@ -1,0 +1,24 @@
+{
+  "slug": "roc-curve",
+  "sourceHash": "25568b2cbf72843a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "ROC curve icon for true positive rate plots",
+  "description": "Model evaluation screens use the ROC curve icon to mark the plot of true positive rate against false positive rate for a classifier.",
+  "overview": "A ROC curve plots a classifier's true positive rate against its false positive rate, so it tells a reader how well a model separates the classes across thresholds. Teams building or reviewing models meet it in evaluation reports, experiment tracking views and model cards, where the curve and its AUC summary sit beside the metrics.",
+  "useCases": [
+    "The model evaluation tab of a training dashboard, next to the AUC score",
+    "A classifier comparison table where each row links to its ROC curve",
+    "The metrics section of a model card shared with reviewers"
+  ],
+  "faqs": [
+    {
+      "q": "What does the ROC curve icon stand for?",
+      "a": "It stands for the receiver operating characteristic curve of a classifier, the plot of true positive rate against false positive rate that shows how the model performs across thresholds."
+    },
+    {
+      "q": "Where does a ROC curve icon belong in a training interface?",
+      "a": "Place it on evaluation screens, experiment tracking views and model cards, wherever the curve or its AUC value is shown so readers can find the classifier's performance plot."
+    }
+  ]
+}

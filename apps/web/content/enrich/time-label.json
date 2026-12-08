@@ -1,0 +1,24 @@
+{
+  "slug": "time-label",
+  "sourceHash": "a7267fbbca6b40d3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Time label icon for a named moment",
+  "description": "The time label icon stands for a moment in time given a name, shown beside clock readings in schedules and activity lists.",
+  "overview": "A time label gives a clock reading a name of its own, so a moment can be referred to by title rather than by its digits. In a product it appears wherever times are listed and need a short handle: schedules, activity feeds and saved moments. Developers also search for it as a named moment when they need a marker that ties a label to a point in time.",
+  "useCases": [
+    "The schedule row where a start time carries its own short title",
+    "Activity feed entries that pair a clock reading with a named moment",
+    "A saved moment in a timeline, shown with its label beside the time"
+  ],
+  "faqs": [
+    {
+      "q": "What does a time label icon mean?",
+      "a": "It stands for a moment in time that has been given a name of its own, so the clock reading and its title are read as one item."
+    },
+    {
+      "q": "When should I use a time label icon instead of a plain clock?",
+      "a": "Use it where the moment carries a name, such as a schedule row or timeline entry. A plain clock suits a bare time with no title attached."
+    }
+  ]
+}

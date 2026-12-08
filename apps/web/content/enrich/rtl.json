@@ -1,0 +1,24 @@
+{
+  "slug": "rtl",
+  "sourceHash": "c1eacec6d791f877",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Right to left icon for RTL text layout",
+  "description": "Right to left icon stands for the text direction used by languages written from right to left, shown in editor direction controls.",
+  "overview": "Right to left covers the text direction used by languages such as Arabic and Hebrew, where reading and layout run from the right edge. In a product it appears wherever text direction is chosen or shown: editor direction menus, paragraph settings and locale options. Teams handling bidirectional text use it to make the current direction clear at a glance.",
+  "useCases": [
+    "The text direction menu in a code or document editor",
+    "A paragraph alignment control for bidirectional text",
+    "The locale settings row that sets RTL text layout"
+  ],
+  "faqs": [
+    {
+      "q": "What does the right to left icon mean?",
+      "a": "It represents right-to-left text direction, the layout used by languages written from the right edge, such as Arabic and Hebrew. It marks direction settings rather than any specific language."
+    },
+    {
+      "q": "When should I use the right to left icon instead of a text icon?",
+      "a": "Use it where the direction of text matters, such as a direction toggle or an RTL layout option. A plain text icon says nothing about direction, so it does not carry that meaning."
+    }
+  ]
+}

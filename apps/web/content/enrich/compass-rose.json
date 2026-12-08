@@ -1,0 +1,24 @@
+{
+  "slug": "compass-rose",
+  "sourceHash": "8f677361e70d0665",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Compass rose icon for maps and cardinal points",
+  "description": "The compass rose icon shows the four points drawn on a map. Use it wherever a screen has to name north, south, east or west.",
+  "overview": "A compass rose gives a map its bearings: the four points that tell a reader which way north, south, east and west lie. In a product it works as the visual anchor for orientation, so a map view or a direction readout can show which way is which without a long label. It suits anything that deals in cardinal points, from a route planner to a simple location screen.",
+  "useCases": [
+    "The orientation control in the corner of a map viewer",
+    "A direction readout on a route planning screen",
+    "The empty state of a saved places list before any location is added"
+  ],
+  "faqs": [
+    {
+      "q": "What do the four points on a compass rose mean?",
+      "a": "They are the cardinal points: north, south, east and west. The rose arranges them around a centre so a reader can see which way each one lies on the map."
+    },
+    {
+      "q": "Where should a compass rose icon sit on a map screen?",
+      "a": "Usually in a corner of the map view, near the zoom controls, so the cardinal points stay visible while the map is panned. It can also head a direction readout."
+    }
+  ]
+}

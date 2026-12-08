@@ -1,0 +1,24 @@
+{
+  "slug": "backup",
+  "sourceHash": "a841c5cfa2c06106",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Backup icon for copies, snapshots and recovery",
+  "description": "A backup icon marks a copy of data kept apart from the original, used on storage screens and recovery controls.",
+  "overview": "A backup is a copy of data kept somewhere other than the original, so work can continue if the first copy is lost. In a product it appears wherever people save, schedule or restore those copies, from storage settings to recovery screens. Teams also search for it as a snapshot or dump when they mean the same idea.",
+  "useCases": [
+    "The schedule field on a storage settings page where a team sets how often a copy is taken",
+    "A restore control on a recovery screen after the original data was lost",
+    "The status badge on a job list showing that the latest copy finished"
+  ],
+  "faqs": [
+    {
+      "q": "What does a backup icon mean in an interface?",
+      "a": "It marks a copy of the data kept somewhere else, so the original can be recovered if it is lost. It usually sits next to actions that create, schedule or restore that copy."
+    },
+    {
+      "q": "When should I use a backup icon instead of a save icon?",
+      "a": "Use it when the action keeps a separate copy of existing data, such as a snapshot or archive. A save icon fits writing current changes, not storing a second copy elsewhere."
+    }
+  ]
+}

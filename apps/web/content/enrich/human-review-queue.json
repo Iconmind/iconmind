@@ -1,0 +1,24 @@
+{
+  "slug": "human-review-queue",
+  "sourceHash": "9962fa1e37ffd09c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Human review queue icon for escalated output",
+  "description": "A human review queue icon stands for work held back until someone looks at it, used where outputs are escalated for review.",
+  "overview": "A human review queue holds model output until a person has looked at it, so nothing reaches users unchecked. Teams building AI features use it to separate automated results from items that need a decision. It shows up in moderation dashboards, approval steps and anywhere escalated for review is the state of a record.",
+  "useCases": [
+    "The pending list in a moderation dashboard where flagged outputs wait for a person",
+    "An approval step in a content pipeline that holds generated text until someone signs off",
+    "The status badge on a record that has been escalated for review by an automated check"
+  ],
+  "faqs": [
+    {
+      "q": "What does a human review queue mean in an AI product?",
+      "a": "It is the holding area for outputs that a person must check before they move on. Items sit there after an automated step flags them, and a reviewer clears each one."
+    },
+    {
+      "q": "When should an interface show this icon?",
+      "a": "Use it where a record is waiting on a person: a pending list, an approval step or a status badge for something escalated for review. It signals that the next move is a human decision."
+    }
+  ]
+}

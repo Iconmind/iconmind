@@ -1,0 +1,24 @@
+{
+  "slug": "state-diff",
+  "sourceHash": "92f29cb239c774e6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "State diff icon for comparing two states",
+  "description": "A state diff icon marks what changed between two states, and it appears in comparison views, change logs and review screens.",
+  "overview": "A state diff is the record of what changed between two states, so anyone reviewing a result can see the delta rather than the whole picture again. In a product it shows up wherever two versions are held side by side: comparison panels, change history lists and the summary line above a review. The concept is also searched as compare states, which matches the label people expect on a control that opens that view.",
+  "useCases": [
+    "The comparison panel that puts two states side by side",
+    "A change history list marking each recorded delta",
+    "The summary line above a review of what changed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a state diff icon mean?",
+      "a": "It represents the difference between two states: the plus and minus in the ring show what was added and what was removed when one state became the other."
+    },
+    {
+      "q": "When should I use a state diff icon instead of a plain arrow?",
+      "a": "Use it where the point is the comparison itself, such as a change log or a review of two states, and a plain arrow where the point is only the move from one state to the next."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "side-channel",
+  "sourceHash": "5e14c4ba6b283013",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Side channel icon for hardware attack risks",
+  "description": "A side channel icon flags secrets read from power, cache or sound, and it marks threat entries in security tooling.",
+  "overview": "A side channel is a way to read a secret without breaking the lock: power draw, cache timing or sound can carry information out of a system. For a team building or reviewing software, the concept belongs in threat models, hardware security findings and audit notes, where an entry needs to name how data escaped rather than what was breached. Spectre-style attacks are one case people search for when they need this label.",
+  "useCases": [
+    "The threat model entry for a cache timing risk in a shared runtime",
+    "A hardware security review note describing a power analysis finding",
+    "The findings list of an audit report that groups leak paths by source"
+  ],
+  "faqs": [
+    {
+      "q": "What does a side channel mean in security?",
+      "a": "It is a path where a secret leaks through indirect signals such as power draw, cache timing or sound, rather than through a direct break of the protection around it."
+    },
+    {
+      "q": "When should I use the side channel icon instead of a general attack icon?",
+      "a": "Use it when the entry is about information read from power, cache or sound, so a reviewer can tell a leak path apart from other kinds of attack in the same list."
+    }
+  ]
+}

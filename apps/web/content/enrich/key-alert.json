@@ -1,0 +1,24 @@
+{
+  "slug": "key-alert",
+  "sourceHash": "44cec4299a6c109e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key alert icon for credential warnings",
+  "description": "The key alert icon marks a credential that needs attention, such as a key flagged in a security or auth settings screen.",
+  "overview": "A key alert stands for a credential that needs attention: a key that has been exposed, flagged or is otherwise unsafe to keep using. In a product it appears wherever keys and secrets are listed or managed, so someone can spot the affected entry and act on it. Developers often reach for it when a leaked credential turns up in a scan or audit.",
+  "useCases": [
+    "The warning badge on a row in an API keys list",
+    "A banner on the security settings page when a key is exposed",
+    "The alert state shown after a credential leak scan finishes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the key alert icon mean?",
+      "a": "It shows an upright key with an alert in its bow, standing for a credential that needs attention, such as a key that has been flagged or exposed."
+    },
+    {
+      "q": "Where should a key warning icon appear in an interface?",
+      "a": "Next to the affected key in a list of credentials, or in a security settings view where someone reviews keys and secrets that need action."
+    }
+  ]
+}

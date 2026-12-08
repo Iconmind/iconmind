@@ -1,0 +1,24 @@
+{
+  "slug": "quarantine",
+  "sourceHash": "67fd9a71b77f2051",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Quarantine icon for flagged and isolated files",
+  "description": "The quarantine icon marks files or items held apart after they are flagged, shown on review screens and status lists.",
+  "overview": "Quarantine means an item has been flagged and moved aside so it cannot affect anything else while someone decides what to do with it. In a product, the quarantine icon labels that held state: it appears next to files, messages or accounts that were isolated after a check. Searchers also look for it as the malware quarantine marker, so it should read clearly at small sizes on review and status screens.",
+  "useCases": [
+    "The held items list in a malware quarantine review screen",
+    "A status badge on a file row that was flagged and isolated",
+    "The empty state shown after all flagged items are cleared from quarantine"
+  ],
+  "faqs": [
+    {
+      "q": "What does the quarantine icon mean?",
+      "a": "It marks something that has been flagged and held apart where it can do no harm, such as a file isolated after a scan, until someone reviews it."
+    },
+    {
+      "q": "When should I show the quarantine icon instead of a warning icon?",
+      "a": "Use it once an item has been isolated and is no longer active. A warning suits a problem still in place; quarantine shows the item has already been held aside."
+    }
+  ]
+}

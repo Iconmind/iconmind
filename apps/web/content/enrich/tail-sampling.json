@@ -1,0 +1,24 @@
+{
+  "slug": "tail-sampling",
+  "sourceHash": "55c42cdfe52080ad",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tail sampling icon for keeping complete traces",
+  "description": "The tail sampling icon marks the point where a finished trace is kept or dropped. It labels retention rules in a tracing setup.",
+  "overview": "Tail sampling decides what to keep only after a trace has finished, which lets a team retain slow or failed requests that a start-of-trace rule would have discarded. In a product it shows up in collector configuration, retention policy screens and pipeline diagrams, often labelled as tail-based sampling. The decision point sits at the end of the span, so the icon marks a policy rather than a live action.",
+  "useCases": [
+    "The retention policy row in a tracing collector configuration screen",
+    "A pipeline diagram showing where spans are held until the trace completes",
+    "The sampling strategy selector on an observability settings page"
+  ],
+  "faqs": [
+    {
+      "q": "What does tail sampling mean?",
+      "a": "It means the keep-or-drop decision is made once the whole trace is complete, rather than at the start. A finished trace can then be judged on its outcome, such as a slow or failed request."
+    },
+    {
+      "q": "When should the tail sampling icon appear in an interface?",
+      "a": "Use it wherever a retention rule is set or explained: collector configuration, sampling strategy selectors and pipeline diagrams that show spans held until the trace ends."
+    }
+  ]
+}

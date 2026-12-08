@@ -1,0 +1,24 @@
+{
+  "slug": "chunk",
+  "sourceHash": "7fb01d368f1d58f7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chunk icon for retrieval and embedding pieces",
+  "description": "The chunk icon stands for one segment of a document, split to a size that suits retrieval and embedding in a search pipeline.",
+  "overview": "When you build a retrieval pipeline, a document rarely goes in whole. It is cut into chunks, each sized to suit retrieval and embedding, and each chunk becomes the unit you index, search and cite. The chunk icon marks that unit in a product: in a splitting preview, in a passage list, or beside a stored segment in a search index. Developers also searched for it as a passage or a window, since a chunk is the span of text a query is matched against.",
+  "useCases": [
+    "The chunk size and overlap controls in a document splitting panel",
+    "A passage list showing each indexed segment of an uploaded file",
+    "The retrieval results view where a matched chunk is highlighted in context"
+  ],
+  "faqs": [
+    {
+      "q": "What does a chunk mean in retrieval and embedding?",
+      "a": "A chunk is one piece of a document, split to a size that suits retrieval and embedding. Each chunk is indexed and matched against a query on its own, so its boundaries affect what a search returns."
+    },
+    {
+      "q": "When should a chunk icon appear in an interface?",
+      "a": "Wherever a single segment is the subject: a splitting preview, a passage list, or a result that shows the matched span. It labels the piece rather than the whole document."
+    }
+  ]
+}

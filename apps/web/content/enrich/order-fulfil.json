@@ -1,0 +1,24 @@
+{
+  "slug": "order-fulfil",
+  "sourceHash": "b7e82c2d7c5097f5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fulfil order icon for order fulfilment status",
+  "description": "Order screens use the fulfil order icon to show that picking and packing are finished and the order is on its way.",
+  "overview": "Fulfil order covers the step where a merchant has picked and packed an order and sent it on its way. In a commerce product it appears on order detail screens, in status columns and in the actions a merchant takes to close out an order. Teams building merchant tools often search for it as order-fulfill when they need a marker for that completed state.",
+  "useCases": [
+    "The status column of a merchant order list, marking rows that are picked and packed",
+    "A primary action button on the order detail screen that marks the order as fulfilled",
+    "The confirmation state shown after a seller completes an order in the admin panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the fulfil order icon mean?",
+      "a": "It stands for an order that has been picked, packed and sent on its way. The tray with a check over it marks the completed state rather than the act of ordering."
+    },
+    {
+      "q": "When should I show it instead of a shipping icon?",
+      "a": "Use it when the order itself is complete, meaning picking and packing are done. A shipping icon suits tracking and delivery, while this one marks the merchant's own fulfilment step."
+    }
+  ]
+}

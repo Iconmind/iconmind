@@ -1,0 +1,24 @@
+{
+  "slug": "battery",
+  "sourceHash": "5ff4ccc05c0a32be",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Battery icon for charge level and power",
+  "description": "The battery icon stands for how much charge a device has left, and it appears in status bars, device settings and low power warnings.",
+  "overview": "Battery tells a user how much charge a device has left, so the icon belongs anywhere a product reports power state. It appears in status bars, device settings and low battery alerts, where the level needs to be read at a glance. People also search for it as remaining charge when they look for a way to show power left on screen.",
+  "useCases": [
+    "The status bar of a mobile app, next to the time and signal indicators",
+    "A device settings screen listing the current power level",
+    "A low battery warning shown before a background task stops"
+  ],
+  "faqs": [
+    {
+      "q": "What does the battery icon mean?",
+      "a": "It represents the power level of a device, showing how much charge is left. It is used to report remaining energy in status bars, settings and warnings."
+    },
+    {
+      "q": "When should I show a battery icon in an interface?",
+      "a": "Show it wherever the user needs to know the charge state of a device: a status bar, a settings screen or an alert when the level runs low."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "pagination-offset",
+  "sourceHash": "e89173eae509c814",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Offset pagination icon for skip rows",
+  "description": "Offset pagination icon stands for skipping rows before a query returns results. Use it next to page number controls in an API console.",
+  "overview": "Offset pagination lets a caller skip a fixed number of rows and read from that point, which is how most APIs return page two, page three and beyond. In a product it shows up wherever someone sets a page number or a limit and offset pair, from an API console to a table view. Teams often search for it as limit offset when they need the control that sets both values together.",
+  "useCases": [
+    "The page number picker above a results table in an API console",
+    "A limit offset field pair in a query builder panel",
+    "The empty state shown when a requested offset lands past the last row"
+  ],
+  "faqs": [
+    {
+      "q": "What does offset mean in offset pagination?",
+      "a": "Offset is the number of rows skipped before results are returned. An offset of 40 with a limit of 20 reads rows 41 to 60, which is the third page of 20."
+    },
+    {
+      "q": "When should I show this icon instead of a next page arrow?",
+      "a": "Use it where the user picks a numbered page or sets skip rows directly. A next page arrow suits simple step by step paging without a visible page number."
+    }
+  ]
+}

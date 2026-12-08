@@ -1,0 +1,24 @@
+{
+  "slug": "bias",
+  "sourceHash": "a85b02a36971a775",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bias icon for fairness and skew in data",
+  "description": "The bias icon stands for a skew in data or outcomes, and it appears in audit reports and model cards where fairness work is tracked.",
+  "overview": "Bias means a skew in data or outcomes, where the scales are not even and some groups or cases get a different result. For a team building a model or a report, the icon marks the point where fairness work starts: a finding to review, a metric to watch, a section to fill in. It shows up in audit reports, model cards and review queues where someone records and corrects an imbalance.",
+  "useCases": [
+    "The findings section of a model audit report where a skew is recorded",
+    "A review queue entry flagging a dataset for fairness checks",
+    "The model card field that notes a known imbalance in training data"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bias icon mean?",
+      "a": "It stands for a skew in data or outcomes, where the scales are not even. It marks the place where fairness work corrects an imbalance."
+    },
+    {
+      "q": "Where does a bias icon belong in a product?",
+      "a": "In audit reports, model cards and review queues, next to a finding or a metric that records a skew. It signals that fairness work is needed or has been done."
+    }
+  ]
+}

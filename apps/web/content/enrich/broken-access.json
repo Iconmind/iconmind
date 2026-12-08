@@ -1,0 +1,24 @@
+{
+  "slug": "broken-access",
+  "sourceHash": "68d20a5e2631dad0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Broken access control icon for auth flaws",
+  "description": "Broken access control icon: a user inside an open lock, used where teams review authorization flaws and privilege escalation.",
+  "overview": "Broken access control covers the cases where a signed-in user reaches records, actions or admin areas that were never granted to them. For a product team it is the finding to surface when a role check fails or a request skips authorization. It appears in security dashboards, audit logs and permission review screens, often tagged as OWASP A01.",
+  "useCases": [
+    "The findings list of a security audit dashboard, next to a failed role check",
+    "A permission review screen where an account holds rights above its role",
+    "The alert detail panel for a request that skipped an authorization step"
+  ],
+  "faqs": [
+    {
+      "q": "What does the broken access control icon mean?",
+      "a": "It stands for a user reaching what was not theirs to reach: an open lock with someone inside, used for authorization flaws and privilege escalation findings."
+    },
+    {
+      "q": "Where should this icon appear in a security product?",
+      "a": "On audit and permission review screens, in findings lists and in alert details, wherever a role check failed or a request skipped authorization."
+    }
+  ]
+}

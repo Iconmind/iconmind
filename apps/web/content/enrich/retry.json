@@ -1,0 +1,24 @@
+{
+  "slug": "retry",
+  "sourceHash": "d16872b75abcdd23",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retry icon for failed requests and backoff",
+  "description": "The Retry icon marks the control that runs a failed request again, and it appears beside error messages and in backoff settings.",
+  "overview": "Retry covers the second attempt after an operation fails, whether a person presses a button or a client waits out a backoff delay before sending again. It shows up in error messages, in request logs and in settings that limit how many attempts a client makes.",
+  "useCases": [
+    "The button under an error message that resends a failed request",
+    "The attempt counter in a request log that shows how many times a call was retried",
+    "The backoff settings panel where a client's delay between attempts is configured"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Retry icon mean?",
+      "a": "It stands for running the same operation again after a failure, so it marks the control or the state that starts a second attempt."
+    },
+    {
+      "q": "Where does the Retry icon belong in an interface?",
+      "a": "Next to an error message, in a request log that counts attempts, or in backoff settings where the delay between attempts is set."
+    }
+  ]
+}

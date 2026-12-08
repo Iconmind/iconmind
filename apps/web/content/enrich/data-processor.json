@@ -1,0 +1,24 @@
+{
+  "slug": "data-processor",
+  "sourceHash": "cb9ecabd606964bc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data processor icon for GDPR role mapping",
+  "description": "Data processor icon: the role that handles personal data on behalf of a controller, used in GDPR and vendor compliance screens.",
+  "overview": "In privacy work, a data processor is the party that handles personal data on the controller's instructions rather than deciding why it is used. Product teams show this role in compliance settings, vendor records and data processing agreements, so reviewers can see who acts on whose behalf.",
+  "useCases": [
+    "The role field in a GDPR records-of-processing screen",
+    "Vendor onboarding forms that ask whether a supplier acts as processor",
+    "The data processing agreement summary in a compliance dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the data processor icon represent?",
+      "a": "It represents the party that handles personal data on the controller's instructions, the role GDPR and similar rules assign to service providers acting on someone else's behalf."
+    },
+    {
+      "q": "When should a product show the data processor role?",
+      "a": "Show it wherever a record names who handles personal data for another organisation, such as vendor onboarding, processing agreements or a compliance dashboard that lists each party's role."
+    }
+  ]
+}

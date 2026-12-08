@@ -1,0 +1,24 @@
+{
+  "slug": "token-ceiling",
+  "sourceHash": "4805d03f0ee5f344",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Token ceiling icon for max tokens limits",
+  "description": "Token ceiling icon shows the maximum output length for a request, placed in settings that cap how many tokens a response can contain.",
+  "overview": "For anyone building against a model API, the token ceiling is the hard stop on how long a response can get. It appears wherever a request or a playground sets max tokens, and in the warnings shown when a reply is cut off at the lid. Developers also search for it as max tokens when they need to explain why output stopped early.",
+  "useCases": [
+    "The max tokens field in a model playground's request settings panel",
+    "A warning banner on a chat reply that was cut off at the output limit",
+    "The response length control in an API key or endpoint configuration form"
+  ],
+  "faqs": [
+    {
+      "q": "What does the token ceiling icon mean?",
+      "a": "It represents the maximum output length of a model response: the stack of tokens meets the lid, marking the point where generation stops because the cap has been reached."
+    },
+    {
+      "q": "Where should a token ceiling icon appear in an interface?",
+      "a": "Next to any control that sets max tokens, on a notice that a response hit its output limit, and in request configuration screens where the cap is defined."
+    }
+  ]
+}

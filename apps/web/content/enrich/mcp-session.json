@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-session",
+  "sourceHash": "37de6b6db3c402b3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP session icon for connection lifetime",
+  "description": "Where a connection's lifetime is shown, the MCP session icon stands for one conversation between client and server.",
+  "overview": "An MCP session is the span of one conversation between a client and a server, from the moment it opens until it closes. For anyone building on MCP transport, the session is the unit that holds state and gives a connection its lifetime, which is why it often appears next to a session id in logs and debugging views.",
+  "useCases": [
+    "The connection status panel that shows an active MCP session and when it started",
+    "A session id column in a transport log for tracing one client to server conversation",
+    "The resume action on a dropped connection, reopening the same MCP session"
+  ],
+  "faqs": [
+    {
+      "q": "What does an MCP session represent?",
+      "a": "It represents one conversation between a client and a server, from open to close. The session is the unit that carries state and defines the connection's lifetime."
+    },
+    {
+      "q": "When should I show a session id next to this icon?",
+      "a": "When you need to tell one client to server conversation apart from another, such as in a transport log or a debugging view where several sessions may be open at once."
+    }
+  ]
+}

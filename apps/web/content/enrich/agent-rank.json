@@ -1,0 +1,24 @@
+{
+  "slug": "agent-rank",
+  "sourceHash": "b86073eaea3e29b7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent rank icon for agent grade or level",
+  "description": "Agent rank icon marks where an agent sits among the others, used for leaderboard rows and grade badges.",
+  "overview": "Agent rank gives a product a way to show where one agent stands among the others, as a grade, level or tier. It appears beside an agent's name in a ranked list, on a profile header, or wherever a leaderboard position needs a compact marker. Teams building agent tools also search for it as a leaderboard agent symbol.",
+  "useCases": [
+    "The position column of a leaderboard that ranks agents by score",
+    "A tier badge next to an agent's name on its profile header",
+    "The grade shown in a summary row after an evaluation run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent rank icon stand for?",
+      "a": "It stands for where an agent stands among the others, expressed as a grade, level or tier. Use it wherever a ranked position needs a compact visual marker."
+    },
+    {
+      "q": "Where does an agent rank icon belong in a leaderboard?",
+      "a": "Place it in the rank or position column of the leaderboard, or beside an agent's name on a profile header, so the grade reads at a glance without extra text."
+    }
+  ]
+}

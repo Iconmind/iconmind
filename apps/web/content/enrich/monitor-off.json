@@ -1,0 +1,24 @@
+{
+  "slug": "monitor-off",
+  "sourceHash": "8e4f809e8443aaae",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Monitor off icon for an offline display",
+  "description": "Use the monitor off icon where a screen is disabled or a device is unreachable, such as a status row in a device list.",
+  "overview": "A monitor off icon gives a product a single mark for a display that is switched off or a machine that cannot be reached. Teams building device lists, status panels or remote session tools use it to show at a glance that a screen is disabled or offline, so a person can tell an inactive device from a working one without reading the label.",
+  "useCases": [
+    "The status column of a device list, next to a machine marked unreachable",
+    "A remote session toolbar when the connected display is switched off",
+    "The device row in an admin panel where a screen has been disabled"
+  ],
+  "faqs": [
+    {
+      "q": "What does the monitor off icon mean?",
+      "a": "It shows a screen with a cross on it, meaning the display is off or the machine behind it is unreachable. It is used for offline, disabled or unreachable states."
+    },
+    {
+      "q": "When should I use the monitor off icon instead of a general offline icon?",
+      "a": "Use it when the thing that is offline or disabled is a display or a machine with a screen, so the state reads as a screen that is off rather than a general connection problem."
+    }
+  ]
+}

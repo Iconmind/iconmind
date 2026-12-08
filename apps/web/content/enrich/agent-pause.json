@@ -1,0 +1,24 @@
+{
+  "slug": "agent-pause",
+  "sourceHash": "087876028f2a2693",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent pause icon for a held agent",
+  "description": "An agent pause icon shows a run that is suspended but not stopped, used on lifecycle controls and status labels.",
+  "overview": "Agent pause covers the state between running and stopped: the agent stays where it is, keeps its place, and can carry on later. For a product team this is a lifecycle state to show and to act on, so the control that sets it and the label that reports it need to agree. It shows up on run controls, status columns and detail panels where someone suspends an agent and later resumes it.",
+  "useCases": [
+    "The pause control on an agent run detail panel",
+    "A status column that marks a suspended agent in the run list",
+    "The confirmation step before a running agent is held"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between pausing an agent and stopping it?",
+      "a": "A pause holds the agent where it is, suspended but not stopped, so it keeps its position and can resume. Stopping ends the run instead."
+    },
+    {
+      "q": "Where should the agent pause icon appear in an interface?",
+      "a": "Put it on the control that suspends a run, on the status label that reports a held agent, and in any list or detail view where someone checks which agents are paused."
+    }
+  ]
+}

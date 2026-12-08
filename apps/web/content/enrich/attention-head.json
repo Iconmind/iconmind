@@ -1,0 +1,24 @@
+{
+  "slug": "attention-head",
+  "sourceHash": "abb8a01854d812d0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Attention head icon for multi-head focus",
+  "description": "Attention head icon: one of the several viewpoints a model attends with at once, used to label a head in a self-attention diagram.",
+  "overview": "In a transformer, a model attends from several viewpoints at the same time, and each one is an attention head. When you build a model inspector or a diagram of a layer, this icon marks a single head so people can tell the heads apart and follow what each one focuses on. It also fits lists where heads are counted or compared.",
+  "useCases": [
+    "The head rows of a multi-head attention diagram in a model explainer",
+    "A per-head focus breakdown panel in a transformer inspector",
+    "The qkv projection step in a self-attention walkthrough"
+  ],
+  "faqs": [
+    {
+      "q": "What does an attention head represent in a model?",
+      "a": "It is one of the several viewpoints a model attends with at once. A layer runs several heads in parallel, and each head is drawn or listed separately so its focus can be read on its own."
+    },
+    {
+      "q": "Where does the attention head icon belong in a diagram?",
+      "a": "On the head rows of a multi-head or self-attention diagram, and in panels that break down what each head focuses on. It labels a single head, not the whole layer."
+    }
+  ]
+}

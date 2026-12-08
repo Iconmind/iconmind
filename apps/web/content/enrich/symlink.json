@@ -1,0 +1,24 @@
+{
+  "slug": "symlink",
+  "sourceHash": "7c79c3693b3c7ad1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Symlink icon for symbolic link pointers",
+  "description": "The symlink icon marks a file that points to another path on disk, shown wherever a listing needs to flag a linked file.",
+  "overview": "A symlink is a file that holds a path to another location rather than the data itself, so opening it reaches whatever sits at that path. In a product, that distinction matters when someone browses a directory, inspects a package or follows a reference that may resolve elsewhere. The icon gives that state a visible mark, so a linked file reads differently from a regular one.",
+  "useCases": [
+    "The file type column of a directory browser that lists linked files",
+    "A package contents panel where an entry points to another path",
+    "An error state shown when a symbolic link resolves to a missing target"
+  ],
+  "faqs": [
+    {
+      "q": "What does a symlink icon mean in a file listing?",
+      "a": "It marks an entry that is a symbolic link, a file that is really a pointer to another path on disk, so the listing shows it differs from a regular file."
+    },
+    {
+      "q": "When should a linked file be marked with this icon?",
+      "a": "Whenever a path resolves through a pointer, such as in a directory view, a package listing or a reference that may lead to another location."
+    }
+  ]
+}

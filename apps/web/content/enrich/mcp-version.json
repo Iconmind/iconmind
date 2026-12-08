@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-version",
+  "sourceHash": "fbc907d6c55fe522",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP version icon for protocol level agreement",
+  "description": "Where two sides negotiate a protocol level, the MCP version icon marks the agreed value in a connection's details.",
+  "overview": "When a client and a server connect, they have to settle on a protocol level before either can rely on the other's behaviour. The MCP version icon stands for that agreed level: the value both sides negotiate and then speak. It appears in connection details, handshake logs and compatibility checks, so people can see which level a session settled on.",
+  "useCases": [
+    "The connection details panel showing the protocol level a client and server agreed on",
+    "A handshake log entry recording the protocol version each side offered",
+    "The compatibility check in a server settings screen before a client connects"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP version icon represent?",
+      "a": "It represents the protocol level that both sides negotiate and agree to speak. It is used wherever a connection reports which level was settled on."
+    },
+    {
+      "q": "Where does a protocol version appear during negotiation?",
+      "a": "During negotiation each side states the protocol level it can speak, and the agreed level is recorded in the connection details and handshake logs."
+    }
+  ]
+}

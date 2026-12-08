@@ -1,0 +1,24 @@
+{
+  "slug": "task-queue-agent",
+  "sourceHash": "cca6458b5a2f0a70",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent task queue icon for ordered work items",
+  "description": "The agent task queue icon stands for work waiting to be picked up, shown wherever a product lists pending jobs in arrival order.",
+  "overview": "A task queue is how an agent keeps track of work it has not started yet, held in the order the requests arrived. For anyone building an agent product, the queue is where you show what is waiting, what runs next and how far behind the agent is. It appears in run monitors, backlog panels and scheduling views.",
+  "useCases": [
+    "The pending jobs list in an agent run monitor, ordered by arrival",
+    "A backlog panel showing queued requests before the agent starts them",
+    "The next-up slot on a scheduling screen for agent work"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent task queue icon represent?",
+      "a": "It represents work an agent has accepted but not yet started, held in the order the requests arrived so the next item to run is clear."
+    },
+    {
+      "q": "Where should a task queue icon appear in an agent interface?",
+      "a": "Anywhere the product lists pending work: a run monitor, a backlog panel or a scheduling view that shows what the agent will do next."
+    }
+  ]
+}

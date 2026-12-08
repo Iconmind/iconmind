@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-tool-list",
+  "sourceHash": "b833d7e34274eb65",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP tool list icon for server capabilities",
+  "description": "MCP tool list icon: the catalogue of everything this server can do, used wherever a client shows the available tools before a call.",
+  "overview": "The MCP tool list is the catalogue of everything a server can do, the set of capabilities a client reads before it calls anything. In a product it shows up wherever people or agents inspect what a server offers: a tools panel, a capabilities view, or the step where a connection is checked. Searches for tools/list and catalog often land here.",
+  "useCases": [
+    "The tools panel of an MCP client, listing every capability the connected server exposes",
+    "A server capabilities view that confirms which tools are available after a connection is made",
+    "The tool picker an agent consults before choosing which call to make"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP tool list represent?",
+      "a": "It represents the catalogue of everything a server can do: the list a client reads to see which tools are available before it calls one."
+    },
+    {
+      "q": "When should I show the tool list in an interface?",
+      "a": "Show it where people or agents inspect a server's capabilities, such as a tools panel, a connection check, or the picker used before a call is made."
+    }
+  ]
+}

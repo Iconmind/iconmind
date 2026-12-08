@@ -1,0 +1,24 @@
+{
+  "slug": "chart-area",
+  "sourceHash": "2ff5e230e95823d7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Area chart icon for volume and trend reports",
+  "description": "The area chart icon marks a filled trend line, so it fits volume panels and cumulative totals on an analytics screen.",
+  "overview": "For a product team, an area chart is the chart to reach for when the question is how much of something there was over time and the filled space under the line carries that weight. It shows up in analytics dashboards, report builders and any panel where a running total or a stacked series needs a label. Developers often search for it as a stacked graph when they mean the same filled shape.",
+  "useCases": [
+    "The chart type picker in a report builder, as the option for filled volume over time",
+    "A dashboard panel header showing cumulative signups across the last quarter",
+    "The legend entry for a stacked series in a usage analytics view"
+  ],
+  "faqs": [
+    {
+      "q": "What does an area chart icon mean?",
+      "a": "It stands for a chart that shows how much of something there was over time, with the space beneath the line filled. It is used to label volume, trend and cumulative views."
+    },
+    {
+      "q": "When should I use an area chart instead of a line chart?",
+      "a": "Reach for it when the size of the total matters as much as the direction, such as volume or a cumulative count. The filled space under the line makes that quantity visible."
+    }
+  ]
+}

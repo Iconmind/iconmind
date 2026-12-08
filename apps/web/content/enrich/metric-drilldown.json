@@ -1,0 +1,24 @@
+{
+  "slug": "metric-drilldown",
+  "sourceHash": "bbe0fe33fbc62c83",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Metric drilldown icon for breaking data down",
+  "description": "A metric drilldown icon stands for opening a single number to see what it is made of, used on analytics dashboards and report rows.",
+  "overview": "A metric drilldown is the step from a single figure to the parts behind it, so a person can see which segment, source or group moved the number. In a product it appears wherever a summary value is shown and someone may want to break down by a dimension to explain it.",
+  "useCases": [
+    "The expand control on a KPI card in an analytics dashboard",
+    "A row action in a summary report that opens the records behind a total",
+    "The drill into link beside a chart total when a segment needs explaining"
+  ],
+  "faqs": [
+    {
+      "q": "What does a metric drilldown icon mean?",
+      "a": "It stands for opening one metric to see what it is made of, so the parts behind a single figure become visible."
+    },
+    {
+      "q": "Where does a drilldown control belong in an analytics interface?",
+      "a": "Next to a summary value, a KPI card or a report row, wherever someone may want to explore metric detail without leaving the screen."
+    }
+  ]
+}

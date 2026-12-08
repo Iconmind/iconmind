@@ -1,0 +1,24 @@
+{
+  "slug": "dependency-outage",
+  "sourceHash": "4600a93bb767460b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dependency outage icon for upstream failures",
+  "description": "A dependency outage icon signals that an upstream service is down, used in status dashboards and incident alerts.",
+  "overview": "When a service your product calls stops responding, teams need a shared way to say the fault sits upstream. This icon marks that state on status pages, incident timelines and alert lists, so responders can tell a vendor incident from a problem in their own code. It also appears in postmortems and on dashboards that track third party health.",
+  "useCases": [
+    "The active incident banner on a public status page when a vendor API stops responding",
+    "The dependency health panel of an on-call dashboard listing upstream services",
+    "The root cause field of a postmortem recording a third party outage"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dependency outage icon mean?",
+      "a": "It represents an incident where something upstream, such as a vendor or third party service, is down. The line cut through the machine shows the break sits outside your own system."
+    },
+    {
+      "q": "When should I use it instead of a general incident icon?",
+      "a": "Use it when the cause is a dependency your service calls, not your own code. A general incident icon covers the wider alert; this one points responders to the upstream source."
+    }
+  ]
+}

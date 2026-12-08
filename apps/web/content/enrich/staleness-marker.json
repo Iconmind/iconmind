@@ -1,0 +1,24 @@
+{
+  "slug": "staleness-marker",
+  "sourceHash": "acafb32dc55db08b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Staleness marker icon for stale metric series",
+  "description": "A staleness marker icon flags a metric series that has stopped reporting, so a chart can show where the line ends and data goes quiet.",
+  "overview": "When a metric series stops sending values, a chart needs a way to say the data is gone rather than zero. A staleness marker records that break: the line ends and a cross sits where reporting stopped. Teams watching dashboards use it to tell a quiet series from a healthy one, and alerting rules often treat a stale series as its own state.",
+  "useCases": [
+    "The end of a time series line on a metrics dashboard, where reporting stopped",
+    "A status column in a series list that reads stale for a metric with no recent values",
+    "An alert rule condition that fires when a series is marked as stopped reporting"
+  ],
+  "faqs": [
+    {
+      "q": "What does a staleness marker mean on a chart?",
+      "a": "It marks a series that is no longer reporting. The line stops at the last value received and a cross shows where reporting ended, so the gap is not read as a drop to zero."
+    },
+    {
+      "q": "How is a stale series different from a series with no data?",
+      "a": "A stale series reported before and then stopped, so the marker sits at the point it went quiet. A series with no data has nothing to plot, and the staleness marker is not used for it."
+    }
+  ]
+}

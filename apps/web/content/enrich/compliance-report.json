@@ -1,0 +1,24 @@
+{
+  "slug": "compliance-report",
+  "sourceHash": "9404f2f60c53d383",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Compliance report icon for audit attestation",
+  "description": "A compliance report icon marks the document that attests you passed the audit, shown on evidence and attestation screens.",
+  "overview": "A compliance report is the document that attests you passed the audit, so teams reach for it when they need to show evidence to a customer, auditor or reviewer. In a product it appears wherever attestation status is tracked, such as a security dashboard or a shared evidence folder. Searchers often look for it under soc2 or audit report.",
+  "useCases": [
+    "The evidence panel of a security dashboard, next to a passed audit record",
+    "A compliance status row showing the attestation document for the current period",
+    "The download control on an audit report detail screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a compliance report icon represent?",
+      "a": "It represents the compliance report itself, the document that attests you passed the audit. Use it wherever that document or its attestation status is shown."
+    },
+    {
+      "q": "When should I use the compliance report icon instead of a general document icon?",
+      "a": "Use it when the document in question is an audit attestation, such as a soc2 report or evidence record. A general document icon does not carry that meaning."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "activation",
+  "sourceHash": "86a1f5519e055e9c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Activation icon for ReLU and nonlinear layers",
+  "description": "Model builder screens use the Activation icon to mark where a nonlinear function such as ReLU is applied to a layer's output.",
+  "overview": "In a neural network, an activation function decides what a layer passes on, and ReLU is the common case: nothing below zero, then the value itself. For anyone building training tools, the concept marks the point where a model stops being a plain stack of linear steps. It shows up in layer configuration panels, architecture diagrams and training logs that record which function each layer uses.",
+  "useCases": [
+    "The function dropdown in a layer configuration panel, where ReLU is selected",
+    "An architecture diagram node that labels the nonlinear step after a dense layer",
+    "A training log line recording the activation used by each layer in the model"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Activation icon mean in a model builder?",
+      "a": "It marks the nonlinear function applied to a layer's output, the step that makes a network more than a stack of linear operations. ReLU is the usual example."
+    },
+    {
+      "q": "Is this icon the same as ReLU?",
+      "a": "It covers activation functions generally, with ReLU as the common case: nothing below zero, then the value itself. People also search for it as relu or activation function."
+    }
+  ]
+}

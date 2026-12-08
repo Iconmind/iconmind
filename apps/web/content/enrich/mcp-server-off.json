@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-server-off",
+  "sourceHash": "32e12cd2dde96133",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP server off icon for disabled server states",
+  "description": "The MCP server off icon shows a server that is disabled, disconnected or stopped in a connection list or status row.",
+  "overview": "MCP server off stands for a server that is disabled, disconnected or stopped, so the state is visible rather than implied. In a product it appears wherever someone checks or changes a server's state: connection lists, server settings and status rows. Searchers also look for it as a disconnect or unavailable marker.",
+  "useCases": [
+    "The status column of a server list showing a disabled MCP server",
+    "A server settings panel where an administrator has switched a server off",
+    "The empty state of a connection view when a stopped server is not running"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP server off icon mean?",
+      "a": "It marks a server that is disabled, disconnected or stopped. It is used wherever the current state of a server needs to be visible, such as a connection list or a settings panel."
+    },
+    {
+      "q": "When should I show the MCP server off icon instead of a connected state?",
+      "a": "Show it when the server is disabled, disconnected or stopped, so the interface reflects that the server is not running rather than leaving the state implied."
+    }
+  ]
+}

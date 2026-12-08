@@ -1,0 +1,24 @@
+{
+  "slug": "registry-push",
+  "sourceHash": "29575b69db322bd9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Registry push icon for docker push",
+  "description": "The registry push icon marks the step that sends a container image up to a registry from a pipeline.",
+  "overview": "A registry push is the point where a built container image leaves the machine that made it and lands in a registry, ready for other people or systems to pull. Teams watching a pipeline look for this step to confirm the image arrived before a deploy starts. It appears wherever an image upload is triggered or reported, from a CI job log to a release checklist.",
+  "useCases": [
+    "The image upload step in a CI pipeline run view",
+    "A release checklist row showing the image was sent to the registry",
+    "The push stage of a build log, marked as passed or failed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a registry push actually do?",
+      "a": "It sends a container image up to a registry, so the image is stored there and can be pulled later by other machines, pipelines or deployments."
+    },
+    {
+      "q": "Is docker push the same as a registry push?",
+      "a": "Docker push is one command that performs a registry push. The concept covers any tool that uploads an image to a registry, not only Docker."
+    }
+  ]
+}

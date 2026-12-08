@@ -1,0 +1,24 @@
+{
+  "slug": "agent-spawn",
+  "sourceHash": "ba0ff97feab26bd0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent spawn icon for starting a child agent",
+  "description": "The Agent spawn icon marks the point where one agent starts another at runtime, shown in orchestration views and agent detail panels.",
+  "overview": "Agent spawn covers the moment one agent creates another while a run is already going, so the new agent is a child of the first. In a product it appears wherever people watch or control a run: orchestration views, agent detail panels and run logs that list parent and child agents. Teams also search for it as fork agent when they describe the same step.",
+  "useCases": [
+    "The spawn control on an agent detail panel that starts a child agent mid-run",
+    "A run log entry showing a parent agent creating a child at runtime",
+    "The orchestration view that draws the parent to child link between agents"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Agent spawn icon mean?",
+      "a": "It stands for one agent starting another at runtime, so the second agent is a child of the first. The tags create, child and runtime describe that step."
+    },
+    {
+      "q": "Where does a spawn control belong in an agent interface?",
+      "a": "Put it where a run is watched or controlled, such as an agent detail panel, an orchestration view or a run log that lists parent and child agents."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "postcondition",
+  "sourceHash": "9433bf2af877ad1a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Postcondition icon for contract checks",
+  "description": "The Postcondition icon stands for a check that must hold once code has run. It marks output validation in test results.",
+  "overview": "A postcondition is a condition that must be true after a block of code has executed. For developers, it is a contract check on the output, often written in assertions or test cases. The icon appears in test runners, contract annotations and validation reports to mark where that after-the-fact check is defined or has passed.",
+  "useCases": [
+    "The assertion line in a unit test that verifies a function's return value",
+    "A contract annotation panel showing postconditions for a method",
+    "The output validation step in a test report after a test run"
+  ],
+  "faqs": [
+    {
+      "q": "What does a postcondition check mean in code?",
+      "a": "A postcondition is a condition that must hold after a block of code has run. It is a contract check on the output, often used in testing to confirm the expected result."
+    },
+    {
+      "q": "Where does the postcondition icon appear in a testing interface?",
+      "a": "It appears next to assertions that verify output after execution, in contract annotations, and in test reports that show output validation results."
+    }
+  ]
+}

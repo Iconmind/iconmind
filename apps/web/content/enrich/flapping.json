@@ -1,0 +1,24 @@
+{
+  "slug": "flapping",
+  "sourceHash": "aadb9baf2e7f84b2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Flapping icon for alerts that fire and clear",
+  "description": "The flapping icon marks an alert that fires, clears and fires again, shown on incident timelines and check status lists.",
+  "overview": "Flapping describes a check or alert that fires, clears and fires again in quick succession, leaving responders unsure whether anything is really wrong. Marking that state in a product helps teams spot noisy checks and treat the pattern as a signal in its own right. It appears on alert history, check status and incident timelines.",
+  "useCases": [
+    "The status badge on a monitoring check that keeps firing and clearing",
+    "Alert history rows where a rule has fired more than once in a short window",
+    "The incident timeline entry noting that an alert flapped before it was acknowledged"
+  ],
+  "faqs": [
+    {
+      "q": "What does a flapping alert mean?",
+      "a": "It is an alert that fires, clears and fires again rather than staying in one state. The zigzag in the bell marks that unstable pattern so responders can tell it apart from a steady alert."
+    },
+    {
+      "q": "When should I use the flapping icon instead of a plain alert icon?",
+      "a": "Use it where the repeated firing and clearing is the point, such as a check status badge or alert history row. A plain alert icon suits a single notification that has not changed state."
+    }
+  ]
+}

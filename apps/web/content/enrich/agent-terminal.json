@@ -1,0 +1,24 @@
+{
+  "slug": "agent-terminal",
+  "sourceHash": "b84ecf4ba3e1b9df",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent terminal icon for shell commands",
+  "description": "The agent terminal icon marks an agent that runs shell commands, shown in a console panel of a developer tool.",
+  "overview": "An agent terminal represents an agent that runs shell commands on the user's behalf. In a product, it marks the place where the agent executes commands and reports what came back, so people can follow and check each step. It appears in agent consoles, run logs and tool-use settings where command execution is configured.",
+  "useCases": [
+    "The console panel of an agent session, next to each shell command the agent runs",
+    "The tool-use settings page where shell command execution is switched on or off",
+    "A run log entry showing the command an agent executed and its output"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent terminal icon mean?",
+      "a": "It stands for an agent that runs shell commands. The icon pairs an agent with a terminal prompt, so it marks command execution carried out by an agent rather than typed by a person."
+    },
+    {
+      "q": "Where should the agent terminal icon go in an interface?",
+      "a": "Put it where shell commands run or are configured: an agent console, a run log entry, or the tool-use settings that control command execution. It helps people tell agent-run commands apart from other actions."
+    }
+  ]
+}

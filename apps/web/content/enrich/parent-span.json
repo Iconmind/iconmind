@@ -1,0 +1,24 @@
+{
+  "slug": "parent-span",
+  "sourceHash": "5fe7b22af4b4647a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Parent span icon for trace hierarchy views",
+  "description": "The parent span icon marks the span a trace step was started from, shown in trace trees and span detail panels.",
+  "overview": "In distributed tracing, a parent span is the span that started another one, so the parent span id is what links a step to its caller. Product teams use the parent span icon wherever a trace is shown as a hierarchy: trace trees, span detail panels and the filters that narrow a trace to one branch. It also gives a quick way to jump from a span to the enclosing span it came from.",
+  "useCases": [
+    "The span detail panel where a child span shows the parent span id it was started from",
+    "Trace tree rows that expand to show the child spans under an enclosing span",
+    "A filter on the trace view that limits results to spans with a given caller span"
+  ],
+  "faqs": [
+    {
+      "q": "What does a parent span mean in a trace?",
+      "a": "It is the span that started another span, so the child span records it as the span it came from. The link is what builds the trace into a hierarchy."
+    },
+    {
+      "q": "Where does the parent span icon appear in a tracing tool?",
+      "a": "It marks the link from a span to the span it was started from, in trace trees, span detail panels and filters that narrow a trace to one branch."
+    }
+  ]
+}

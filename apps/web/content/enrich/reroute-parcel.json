@@ -1,0 +1,24 @@
+{
+  "slug": "reroute-parcel",
+  "sourceHash": "183fe39205712fdc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reroute parcel icon for redirect delivery",
+  "description": "Reroute parcel icon marks the action that sends a shipment to a new destination, as seen in tracking and address edit screens.",
+  "overview": "A reroute parcel action lets someone send a shipment to a different destination after it is already on its way. In a product it appears wherever a delivery is tracked or its address is edited, so the change is clear at the point where it is made. People also reach for it when they search for redirect delivery or need to change a delivery address.",
+  "useCases": [
+    "The change address button on a shipment tracking page",
+    "An order detail screen where the buyer redirects a parcel in transit",
+    "The divert package step in a courier's delivery management console"
+  ],
+  "faqs": [
+    {
+      "q": "What does the reroute parcel icon mean?",
+      "a": "It represents a parcel with a path that turns off, meaning the shipment is sent somewhere else on the way rather than to its original destination."
+    },
+    {
+      "q": "Where should a reroute parcel icon appear in a delivery interface?",
+      "a": "Put it on the control that changes a shipment's destination, such as the change address button on a tracking page or the redirect step in a courier console."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "semaphore",
+  "sourceHash": "d3afe7873f57da5c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Semaphore icon for concurrency limits",
+  "description": "A semaphore icon shows a lock with a few slots, the permit taken before a task enters. It labels concurrency limits on a dashboard.",
+  "overview": "A semaphore is a lock with a fixed number of slots. A task takes a permit before it enters a shared section and gives it back when it leaves, so only as many tasks run at once as there are slots. In a product it shows up wherever concurrency is set or watched: limit fields, queue depth readouts and the state of tasks waiting for a permit.",
+  "useCases": [
+    "The concurrency limit field in a job scheduler's settings panel",
+    "A queue depth readout showing tasks waiting for a free permit",
+    "The locked state badge on a worker that holds a semaphore permit"
+  ],
+  "faqs": [
+    {
+      "q": "What does a semaphore icon mean in software?",
+      "a": "It stands for a lock with a few slots: a task takes a permit before entering a shared section and returns it on exit, which caps how many tasks run at once."
+    },
+    {
+      "q": "Where does a semaphore icon belong in an interface?",
+      "a": "Next to concurrency limit settings, queue depth readouts and any state that shows tasks waiting for a free permit."
+    }
+  ]
+}

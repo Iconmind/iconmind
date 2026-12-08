@@ -1,0 +1,24 @@
+{
+  "slug": "flaky-test",
+  "sourceHash": "1d16d5695211d008",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Flaky test icon for unreliable test results",
+  "description": "A flaky test icon stands for a result that passes and fails on the same code, shown next to intermittent tests in a run list.",
+  "overview": "A flaky test passes and fails on the same code, so a result cannot be trusted on its own. For a team building a product, that means a failing run may point at the test rather than the code, and a passing run may hide a real defect. The icon marks those results in run histories, dashboards and triage lists so someone can decide to retry or investigate.",
+  "useCases": [
+    "The result row of a test run where the same test failed after passing earlier",
+    "A triage queue sorting intermittent failures before they reach the bug tracker",
+    "The history chart of a single test showing alternating pass and fail runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does a flaky test mean?",
+      "a": "A flaky test passes and fails on the same code. The result is unreliable and intermittent, so the same test can report different outcomes without any change to the code under test."
+    },
+    {
+      "q": "When should a flaky test icon appear in a test run?",
+      "a": "Use it where a result is unreliable: beside a test that failed after passing on the same code, in a triage list of intermittent failures, or in a test history that alternates between pass and fail."
+    }
+  ]
+}

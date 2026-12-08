@@ -1,0 +1,24 @@
+{
+  "slug": "canary",
+  "sourceHash": "48f8eddf0c4d024b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Canary icon for gradual release testing",
+  "description": "Ship a new version to one instance first: the canary icon labels the stage where a sample of traffic tests it.",
+  "overview": "A canary release sends a small share of traffic to the new version while most users stay on the old one, so faults appear before everyone is affected. In a product this shows up in deploy pipelines and release dashboards, where the canary stage sits between staging and the full rollout. Teams watching a gradual rollout use the same symbol to mark the sample group and the percentage of traffic it receives.",
+  "useCases": [
+    "The canary stage of a deployment pipeline, between staging and the full rollout",
+    "A release dashboard showing the percentage of traffic on the new version",
+    "The alert that fires when the canary instance reports errors"
+  ],
+  "faqs": [
+    {
+      "q": "What does a canary release mean?",
+      "a": "One instance runs the new version while the rest keep the old one, so problems show up early on a small sample before the change reaches everyone."
+    },
+    {
+      "q": "When should the canary icon be used instead of a general release icon?",
+      "a": "Use it where the interface refers to a gradual rollout or a sample of traffic, such as the canary stage of a pipeline or a percentage split in a release dashboard."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "escalation",
+  "sourceHash": "7fab261574155c86",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Escalation icon for issue handoff",
+  "description": "Escalation icon for raising an issue to a senior owner. It suits handoff controls, queue labels and status badges in support tools.",
+  "overview": "Escalation covers the point where an issue leaves the person or system that first received it and moves to someone more senior or a stronger system. In a product it appears on handoff controls, queue labels and status badges, so people can see that a ticket or job has moved up a tier. Teams often search for it as tier 2 or on-call work.",
+  "useCases": [
+    "The handoff button on a support ticket that moves it to a senior agent",
+    "A queue label showing a job has moved to tier 2 support",
+    "The status badge on an on-call alert that has been raised to the next responder"
+  ],
+  "faqs": [
+    {
+      "q": "What does the escalation icon mean?",
+      "a": "It stands for raising an issue up to somebody more senior or to a stronger system, so it marks handoffs, tier 2 queues and alerts that have moved to the next responder."
+    },
+    {
+      "q": "Where does an escalation icon belong in a support tool?",
+      "a": "Common places are the handoff button on a ticket, a queue label showing the current tier and the status badge on an on-call alert that has been raised."
+    }
+  ]
+}

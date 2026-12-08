@@ -1,0 +1,24 @@
+{
+  "slug": "pairwise-compare",
+  "sourceHash": "2c7508db9be24629",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pairwise compare icon for A vs B judging",
+  "description": "The pairwise compare icon marks a side-by-side verdict on which of two answers is better. It appears in evaluation tooling.",
+  "overview": "Pairwise comparison is how teams decide which of two model answers is better without writing a long rubric. The reviewer sees both responses together and records one verdict, which builds the preference data used to rank or tune a model. In a product it shows up in annotation queues, evaluation dashboards and any screen where a judge picks a winner.",
+  "useCases": [
+    "The verdict control on an annotation queue where reviewers pick the stronger of two answers",
+    "A preference column in an LLM evaluation dashboard that tallies wins per model",
+    "The A vs B judging step in a side-by-side answer review screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does pairwise comparison mean in LLM evaluation?",
+      "a": "A reviewer is shown two answers to the same prompt and states which one is better. The verdicts become preference data that can rank models or guide tuning."
+    },
+    {
+      "q": "When should I use an A vs B judge instead of a rating scale?",
+      "a": "Use it when reviewers struggle to agree on absolute scores. Comparing two answers at a time gives one clear verdict and is easier to apply consistently."
+    }
+  ]
+}

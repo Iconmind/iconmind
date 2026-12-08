@@ -1,0 +1,24 @@
+{
+  "slug": "access-request",
+  "sourceHash": "54a62596929bde6a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Access request icon for asking permission",
+  "description": "An access request icon stands for someone asking to be let into a resource, and it marks the pending approvals in an admin queue.",
+  "overview": "An access request is how someone asks to be let into a resource they cannot open yet, and the request waits until an owner approves or denies it. In a product it appears wherever people manage who gets in: admin approval queues, account settings and notification lists. Teams often search for it as ask for permission when they need a mark for that pending state.",
+  "useCases": [
+    "The pending items list in an admin approval queue",
+    "A row in account settings showing a request waiting on an owner",
+    "The confirmation step after a user submits a request for access"
+  ],
+  "faqs": [
+    {
+      "q": "What does an access request icon mean?",
+      "a": "It stands for a ticket with a plus on it: someone asking to be let in. Use it to mark a pending ask for permission that waits on an owner to approve or deny it."
+    },
+    {
+      "q": "Where does an access request icon belong in an interface?",
+      "a": "Put it where requests are raised, reviewed or tracked: an admin approval queue, a request form, or a settings row that shows a request still waiting on an owner."
+    }
+  ]
+}

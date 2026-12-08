@@ -1,0 +1,24 @@
+{
+  "slug": "context-relevance",
+  "sourceHash": "92bf272a05f1d675",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context relevance icon for RAG evaluation",
+  "description": "Retrieval quality dashboards use the context relevance icon to label the score for how useful the fetched passages were.",
+  "overview": "Context relevance measures how much of what a retrieval step fetched actually helps answer the query. Teams building RAG and search products track it to spot retrievals that return text on topic but not on point. It appears in evaluation reports, experiment comparisons and retrieval quality dashboards, often next to related scores such as faithfulness.",
+  "useCases": [
+    "The evaluation report row scoring each retrieved passage against the user query",
+    "A retrieval quality dashboard panel tracking context relevance across test queries",
+    "The experiment comparison view where two retrieval settings are scored side by side"
+  ],
+  "faqs": [
+    {
+      "q": "What does context relevance measure?",
+      "a": "It scores whether the context a retrieval step fetched was worth fetching, meaning how much of the retrieved text actually helps answer the query."
+    },
+    {
+      "q": "Where does a context relevance score show up in a product?",
+      "a": "In evaluation reports, retrieval quality dashboards and experiment comparisons, usually beside other retrieval scores so teams can see which queries fetched useful context."
+    }
+  ]
+}

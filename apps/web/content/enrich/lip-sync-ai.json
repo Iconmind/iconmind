@@ -1,0 +1,24 @@
+{
+  "slug": "lip-sync-ai",
+  "sourceHash": "f160a7127a015de0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lip sync icon for dubbing and mouth to audio",
+  "description": "Lip sync icon for a clip where the mouth movement is matched to the speech track, used in video editors and dubbing tools.",
+  "overview": "Lip sync covers the work of matching a mouth on screen to the words in an audio track, so a dubbed or generated voice lines up with the speaker. In a product it appears wherever speech and video meet: a clip timeline, a dubbing pass, or a check before export. People also search for it as mouth to audio, which is the same task seen from the sound side.",
+  "useCases": [
+    "The dubbing pass in a video editor, where a new voice track is lined up with the speaker's mouth",
+    "A clip inspector row that flags a segment as out of sync with its speech track",
+    "The review step of a speech to video tool, before the rendered clip is exported"
+  ],
+  "faqs": [
+    {
+      "q": "What does a lip sync icon mean in a video tool?",
+      "a": "It marks the task of matching mouth movement on screen to an audio track, so dubbed or generated speech lines up with the speaker. It can also flag a clip whose sync needs checking."
+    },
+    {
+      "q": "Is lip sync the same as dubbing sync?",
+      "a": "Dubbing sync is one use of lip sync: a replacement voice track is adjusted so the mouth matches the new words. Lip sync also covers generated speech matched to existing video."
+    }
+  ]
+}

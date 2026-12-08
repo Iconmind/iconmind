@@ -1,0 +1,24 @@
+{
+  "slug": "outpaint",
+  "sourceHash": "f8338f4bd3087e2b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Outpaint icon for generative expand",
+  "description": "Where a canvas is extended past its original edge, the Outpaint icon labels the generative expand control in an image editor.",
+  "overview": "Outpainting lets a product generate new image content past the original canvas edge, so a picture can grow wider or taller without a visible seam. Teams building image editors use it when a user wants more room around a subject or a different aspect ratio. The control usually sits next to crop and resize, and the icon marks the step that generates the new area.",
+  "useCases": [
+    "The generative expand button in an image editor's canvas toolbar",
+    "The step in a generation queue where a picture is widened past its original frame",
+    "The canvas settings panel where a user sets how far to extend an image"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Outpaint icon mean?",
+      "a": "It stands for outpainting: generating new image content beyond the original canvas edge, so the picture extends past its starting frame."
+    },
+    {
+      "q": "How is outpainting different from extending an image?",
+      "a": "Extending an image is the general idea of adding area to a canvas. Outpainting is the generative step that fills that new area with generated content past the original edge."
+    }
+  ]
+}

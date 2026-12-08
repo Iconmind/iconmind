@@ -1,0 +1,24 @@
+{
+  "slug": "session-count",
+  "sourceHash": "0b15b87ccd4188db",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Session count icon for concurrent users",
+  "description": "The session count icon marks how many people are signed in and active right now, and it sits on analytics dashboards and status bars.",
+  "overview": "Session count tells you how many people are signed in and active at this moment, which matters when you are watching load or adoption in real time. In a product it usually appears on an analytics dashboard, a status bar or an admin panel where the current figure is read at a glance. Teams also search for it as concurrent users when they plan capacity around peak traffic.",
+  "useCases": [
+    "The live figure on an analytics dashboard that tracks concurrent users",
+    "A status bar in an admin panel showing active sessions right now",
+    "The header of a capacity planning report listing online now totals"
+  ],
+  "faqs": [
+    {
+      "q": "What does a session count icon represent?",
+      "a": "It stands for how many people are signed in and active right now, a live metric rather than a stored total."
+    },
+    {
+      "q": "Where should a session count icon appear in a dashboard?",
+      "a": "Next to the current figure on an analytics dashboard, in a status bar, or in an admin panel where the active session total is read at a glance."
+    }
+  ]
+}

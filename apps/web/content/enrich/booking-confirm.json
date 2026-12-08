@@ -1,0 +1,24 @@
+{
+  "slug": "booking-confirm",
+  "sourceHash": "b1256c4e612c1525",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Booking confirmed icon for room booked states",
+  "description": "Booking confirmed icon: a reservation that has gone through. It marks confirmation screens and held rooms in a stay list.",
+  "overview": "A booking confirmed state tells a guest that the room is held and the reservation has gone through. In a lodging product it appears at the end of the booking flow, on the confirmation screen and in the summary a guest returns to later. The check on the calendar makes the held room readable at a glance in a list of stays.",
+  "useCases": [
+    "The confirmation screen shown at the end of a room booking flow",
+    "The status column of a reservations dashboard where held rooms are listed",
+    "A booking summary email header marking a confirmed stay"
+  ],
+  "faqs": [
+    {
+      "q": "What does the booking confirmed icon mean?",
+      "a": "It shows a calendar with a check on it, meaning the room is held and the reservation has gone through. It is used wherever a confirmed stay needs to be marked."
+    },
+    {
+      "q": "Where should a booking confirmed icon appear in a lodging app?",
+      "a": "On the confirmation screen at the end of booking, in the summary a guest returns to, and beside held rooms in a reservations list or dashboard."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "memory-conflict",
+  "sourceHash": "c3e21354ea5d29c1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory conflict icon for inconsistent memory",
+  "description": "A memory conflict icon marks the state where two stored memories cannot both be true, shown in review panels and agent context views.",
+  "overview": "Memory conflict covers the case where two stored memories contradict each other and both cannot be true. For a team building an AI product, it is the state worth surfacing before the context is used again. It appears in memory review panels, agent context views and logs where stored facts are checked.",
+  "useCases": [
+    "The memory review panel where stored facts are checked before reuse",
+    "A context inspector flagging an inconsistent memory against a newer one",
+    "The conflict badge on a saved memory in an agent settings screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a memory conflict mean in an AI context?",
+      "a": "It means two stored memories contradict each other, so they cannot both be true. The icon marks that state wherever stored context is reviewed."
+    },
+    {
+      "q": "Where should the memory conflict icon appear?",
+      "a": "On screens that list stored memories, such as a review panel, a context inspector or an agent settings page, next to the entry that clashes with another."
+    }
+  ]
+}

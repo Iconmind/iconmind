@@ -1,0 +1,24 @@
+{
+  "slug": "bandwidth-cap",
+  "sourceHash": "76a76c66576d7b5b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bandwidth cap icon for network rate limits",
+  "description": "The bandwidth cap icon marks a ceiling on how much traffic a connection carries, shown on usage and plan screens.",
+  "overview": "A bandwidth cap sets the ceiling above which no more traffic is carried, so anyone building a product needs a clear way to show that limit to users. It appears on usage meters, plan comparison tables and alerts that warn an account is close to its cap. Searches for a rate ceiling or throughput limit usually point to the same idea.",
+  "useCases": [
+    "The usage meter on an account billing page that shows traffic against the monthly cap",
+    "A plan comparison table row that states the throughput limit for each tier",
+    "An alert banner warning that a connection has reached its capped bandwidth"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bandwidth cap icon mean?",
+      "a": "It represents a ceiling on how much traffic a connection carries. Nothing above that limit is carried, so the icon marks the point where usage stops or slows."
+    },
+    {
+      "q": "Where should a bandwidth cap icon appear in a dashboard?",
+      "a": "Place it next to usage meters, plan limits and warning states so users can see the ceiling their traffic is measured against."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-branch",
+  "sourceHash": "3b3374e72b793422",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent branch icon for parallel paths in a run",
+  "description": "Agent branch icon stands for a fork in an agent's run, shown on planning screens and run views where work splits into a parallel path.",
+  "overview": "When an agent splits its work into more than one path, the run needs a marker for that fork so people can follow what happens next. The agent branch icon stands for that split: one agent continuing beside a parallel path. It shows up in run views, planning screens and step lists wherever a fork is drawn or listed.",
+  "useCases": [
+    "The step list of a run view, marking the row where the agent forks into a parallel path",
+    "A planning screen that lays out a fork the run will take before it starts",
+    "The run detail panel, labelling a branch that runs beside the main path"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent branch icon mean?",
+      "a": "It shows an agent beside a forking line, standing for an agent that branches into a parallel path. Use it wherever a run splits into more than one path."
+    },
+    {
+      "q": "When should I use the agent branch icon instead of a plain arrow?",
+      "a": "Use it when the point you are marking is a fork in an agent's run, not a single step forward. It names the parallel path that opens at that point."
+    }
+  ]
+}

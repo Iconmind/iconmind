@@ -1,0 +1,24 @@
+{
+  "slug": "step-limit",
+  "sourceHash": "74112df9b2d06e59",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Step limit icon for agent iteration caps",
+  "description": "Step limit icon stands for the cap on tries or iterations an agent can run, used where execution budgets are set and checked.",
+  "overview": "A step limit sets how many tries or iterations an agent may run before it has to stop. Teams use it to keep execution bounded when a task could otherwise loop or spend more than planned. It appears in run settings, execution logs and agent configuration screens, often labelled as a step budget or cap on tries.",
+  "useCases": [
+    "The max iterations field in an agent run settings panel",
+    "A run log line showing an agent stopped at its step budget",
+    "A warning state on a task that hit the cap on tries"
+  ],
+  "faqs": [
+    {
+      "q": "What does a step limit mean for an agent?",
+      "a": "It is the cap on how many tries or iterations an agent may run before it must stop. Once the count is reached, execution ends rather than continuing."
+    },
+    {
+      "q": "Where does the step limit icon appear in a product?",
+      "a": "It marks settings and states tied to the cap: the field where a step budget is entered, a log entry showing an agent stopped, or a warning when the limit is reached."
+    }
+  ]
+}

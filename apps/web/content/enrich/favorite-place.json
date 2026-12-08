@@ -1,0 +1,24 @@
+{
+  "slug": "favorite-place",
+  "sourceHash": "927f9b06ff320223",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Favourite place icon for saved location pins",
+  "description": "The favourite place icon stands for a location kept close, a pin beside a heart. Use it on saved place lists and map cards.",
+  "overview": "A favourite place is a location a user has marked to keep, so the symbol pairs a map pin with a heart to say saved rather than merely visited. Product teams use it wherever a person can keep a spot for later: map results, saved lists and place detail screens. It also reads well in empty states that explain what saving a location does.",
+  "useCases": [
+    "The save control on a place detail card in a maps app",
+    "A saved places list in a user's account settings",
+    "The empty state explaining how to keep a location for later"
+  ],
+  "faqs": [
+    {
+      "q": "What does the favourite place icon mean?",
+      "a": "It shows a location pin beside a heart, meaning a place the user has saved as a favourite. The pin names the location and the heart names the saved state."
+    },
+    {
+      "q": "When should I use a favourite place icon instead of a plain pin?",
+      "a": "Use it where the saved state matters, such as a save button or a list of saved locations. A plain pin suits a general map marker, while this one signals a place the user has kept."
+    }
+  ]
+}

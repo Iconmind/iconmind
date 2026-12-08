@@ -1,0 +1,24 @@
+{
+  "slug": "terms-of-sale",
+  "sourceHash": "853547d6b0ae0645",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Terms of sale icon for checkout conditions",
+  "description": "Checkout screens use the terms of sale icon to point to the conditions a purchase is made under before the buyer pays.",
+  "overview": "For a product team, terms of sale are the conditions a buyer agrees to when a purchase goes through, so the concept belongs where money changes hands. It shows up near the order summary, the payment step and the legal text a customer accepts before confirming. Designers often label the link with terms and conditions so shoppers can read the small print before they commit.",
+  "useCases": [
+    "The agreement checkbox on the final checkout step, before the order is placed",
+    "A link beside the order summary that opens the purchase terms in a modal",
+    "The footer of an invoice listing the conditions the sale was made under"
+  ],
+  "faqs": [
+    {
+      "q": "What does the terms of sale icon mean?",
+      "a": "It represents the conditions a sale is made under, drawn as a ticket with the small print on it. Use it wherever a buyer is asked to accept those conditions."
+    },
+    {
+      "q": "Where should the terms of sale icon go in a checkout flow?",
+      "a": "Place it next to the checkbox or link where the buyer accepts the conditions, usually on the payment step or beside the order summary, so the small print is easy to find before the order is confirmed."
+    }
+  ]
+}

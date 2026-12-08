@@ -1,0 +1,24 @@
+{
+  "slug": "cloud-sync",
+  "sourceHash": "95042552c89e2451",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cloud sync icon for backup status",
+  "description": "A cloud sync icon stands for keeping local files and remote storage matched, used on backup settings and status rows.",
+  "overview": "Cloud sync covers the job of keeping files on a device and files in remote storage matched, so a change on one side reaches the other. In a product it appears wherever a user sets up a backup, checks that a transfer finished, or sees that a folder is still being mirrored. Teams also search for it as sync to cloud when they label the control that starts that job.",
+  "useCases": [
+    "The status row of a backup settings screen showing the last completed transfer",
+    "A folder context menu entry that starts mirroring files to remote storage",
+    "The empty state of a file manager before a device is linked to an account"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cloud sync icon mean?",
+      "a": "It stands for a job that keeps local files and remote storage matched, so a change on one side is carried to the other. It marks the state of that job rather than a single file."
+    },
+    {
+      "q": "When should I use this instead of a plain cloud icon?",
+      "a": "Use the plain cloud for storage or hosting in general, and this one when the point is the transfer that keeps two copies in step, such as a backup status row or a mirroring control."
+    }
+  ]
+}

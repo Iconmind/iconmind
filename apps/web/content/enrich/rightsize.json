@@ -1,0 +1,24 @@
+{
+  "slug": "rightsize",
+  "sourceHash": "f4dc306d69649510",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rightsize icon for downsize instance tasks",
+  "description": "The Rightsize icon stands for matching a machine to the load it actually carries, and it appears in cost and capacity screens.",
+  "overview": "Rightsize means matching a machine to the work it actually does, so a team stops paying for capacity it never uses. In a product it turns up wherever instances are reviewed and adjusted: cost dashboards, capacity reports and the settings for a single machine. It is also searched as right-sizing, and it fits any control that helps someone downsize an instance to fit its load.",
+  "useCases": [
+    "The recommendation column of a cloud cost dashboard that flags oversized instances",
+    "A capacity review screen where an engineer lowers an instance class to fit measured load",
+    "The confirmation step before a downsize instance change is applied to a running machine"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Rightsize icon mean?",
+      "a": "It stands for matching a machine to the load it actually carries, so capacity and cost line up with real usage rather than a guess."
+    },
+    {
+      "q": "Where does a rightsize icon belong in a cloud console?",
+      "a": "It suits cost dashboards, capacity reports and instance settings, especially any control that lets someone downsize an instance to fit its load."
+    }
+  ]
+}

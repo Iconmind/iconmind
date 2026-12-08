@@ -1,0 +1,24 @@
+{
+  "slug": "paste",
+  "sourceHash": "7bd6b3506d8ddc8d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Paste icon for clipboard and ctrl-v actions",
+  "description": "The Paste icon stands for placing the copied item from the clipboard at the cursor, and it appears in edit menus and context menus.",
+  "overview": "Paste covers the moment a user takes what they copied and drops it into a document, field or list at the cursor. In a product it belongs wherever clipboard content can be inserted: edit menus, right-click context menus and toolbar buttons that act on a selection. People often reach for it through the ctrl-v shortcut, so the icon should read clearly next to that label.",
+  "useCases": [
+    "The Edit menu of a text editor, next to Cut and Copy",
+    "A right-click context menu on a canvas or document",
+    "A toolbar button that inserts clipboard content into a form field"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Paste icon mean?",
+      "a": "It stands for putting the copied item from the clipboard where the cursor is. The same action is often triggered with ctrl-v, so the icon usually sits beside that shortcut in menus."
+    },
+    {
+      "q": "Where should a Paste icon appear in an interface?",
+      "a": "Place it in edit menus, right-click context menus and toolbar buttons that insert clipboard content. It works best next to Cut and Copy, so the three clipboard actions read as one group."
+    }
+  ]
+}

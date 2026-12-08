@@ -1,0 +1,24 @@
+{
+  "slug": "clipboard-list",
+  "sourceHash": "e53f720d1f71a295",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Clipboard list icon for tasks and checklists",
+  "description": "A clipboard list icon marks a set of items to work through, shown on task boards and checklist screens.",
+  "overview": "A clipboard list stands for a set of items gathered in one place so someone can work through them in order. In a product it marks the screen or panel that holds those items, such as a checklist, a task board column or a list of steps still to do. Developers and designers reach for it when a view is about tracking items rather than editing a single record.",
+  "useCases": [
+    "The checklist panel of a project workspace, showing items still to do",
+    "A task board column header that groups the items assigned to one person",
+    "The empty state of a to do list before any items are added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a clipboard list icon mean?",
+      "a": "It stands for a list of items on a board, the set of things to work through. Interfaces use it to label checklists, task boards and lists of steps still to do."
+    },
+    {
+      "q": "When should I use a clipboard list instead of a plain list icon?",
+      "a": "Use the clipboard list when the list is something to act on and work through, such as a checklist or task board. A plain list suits a menu or a set of options to browse."
+    }
+  ]
+}

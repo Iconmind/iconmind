@@ -1,0 +1,24 @@
+{
+  "slug": "voice-agent",
+  "sourceHash": "2a9b4e9fae4387ad",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Voice agent icon for speech in and speech out",
+  "description": "Screens that start a spoken session use the voice agent icon to show an agent that listens to speech and answers with speech.",
+  "overview": "A voice agent is an agent a person talks to out loud: speech goes in and speech comes back, with no typing in between. For a product team this means the interface has to show when the microphone is live, when the agent is speaking and how a spoken session starts and stops. The icon marks those entry points and states, so people can tell a spoken exchange apart from a text chat.",
+  "useCases": [
+    "The start button on a screen that opens a spoken session with an agent",
+    "A live call panel showing that the agent is listening or speaking",
+    "The voice channel option in a support widget's list of contact methods"
+  ],
+  "faqs": [
+    {
+      "q": "What does a voice agent icon mean?",
+      "a": "It stands for an agent you talk to out loud, where speech goes in and speech comes out. It marks the places in an interface where a spoken exchange with an agent begins or is running."
+    },
+    {
+      "q": "Where should the voice agent icon appear in an app?",
+      "a": "Put it on the control that starts a spoken session, on the panel that shows the agent listening or speaking, and anywhere a voice channel sits beside text chat as a way to reach an agent."
+    }
+  ]
+}

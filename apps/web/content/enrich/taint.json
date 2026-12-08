@@ -1,0 +1,24 @@
+{
+  "slug": "taint",
+  "sourceHash": "b76844b34d46c49d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Taint icon for hazard and repel marks",
+  "description": "The taint icon stands for a hazard or repel mark in infrastructure tooling, shown where scheduling rules keep workloads away.",
+  "overview": "In infrastructure tooling, a taint marks a node or resource that should repel work unless a matching toleration is present. Teams use it when they need to reserve capacity, isolate hardware or keep certain workloads off a machine. It shows up in node detail views, scheduling rule editors and cluster configuration screens.",
+  "useCases": [
+    "The node detail panel listing taints applied to a machine",
+    "A scheduling rule editor where a toleration is added to a workload",
+    "The cluster configuration screen showing which nodes repel work by default"
+  ],
+  "faqs": [
+    {
+      "q": "What does a taint mean in node scheduling?",
+      "a": "A taint marks a node so that workloads are kept away from it unless they carry a matching toleration. It is a repel signal applied to the node rather than to the workload."
+    },
+    {
+      "q": "How is a taint different from a toleration?",
+      "a": "The taint sits on the node and says stay away. A toleration sits on the workload and says it can tolerate that taint, which is what allows the workload to be scheduled there."
+    }
+  ]
+}

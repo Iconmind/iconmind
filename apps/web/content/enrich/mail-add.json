@@ -1,0 +1,24 @@
+{
+  "slug": "mail-add",
+  "sourceHash": "b957d356b1bad30e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mail add icon for composing a new message",
+  "description": "A compose action needs a clear entry point, and the mail add icon gives it one in the corner of an inbox or mail app toolbar.",
+  "overview": "A mail add icon stands for the action of starting a fresh message rather than reading one. In a mail client or any product that sends notices, it marks the button that opens a blank compose form, and it can also label the step where a new address is added to a list. Developers often search for it as mail-plus when they wire up a toolbar.",
+  "useCases": [
+    "The compose button in the top bar of a webmail inbox",
+    "An empty state on the sent folder that invites the user to write a first message",
+    "The add recipient row in a notification settings form"
+  ],
+  "faqs": [
+    {
+      "q": "What does the mail add icon mean?",
+      "a": "It shows an opened envelope with a plus in its pocket, and it stands for composing a new message or adding a new address rather than opening mail you already have."
+    },
+    {
+      "q": "Where should a compose button with this icon go?",
+      "a": "Put it where people look first when they want to write, such as the top bar of an inbox or the corner of a mail app, and keep it in the same spot on every screen."
+    }
+  ]
+}

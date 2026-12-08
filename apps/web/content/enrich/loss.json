@@ -1,0 +1,24 @@
+{
+  "slug": "loss",
+  "sourceHash": "99d1b550dc141c5f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Loss icon for training error curves",
+  "description": "Loss icon for the training objective: the value that shows how wrong the model still is and that training works to drive down.",
+  "overview": "In model training, loss is the number that says how wrong the predictions still are, and the training loop adjusts weights to bring it down. Teams watch it on a loss curve to judge whether a run is learning or has stalled. Use it wherever a dashboard reports training error or the objective being optimised.",
+  "useCases": [
+    "The loss curve panel in a training run dashboard",
+    "A metric card showing the current training error value",
+    "The objective field in a model configuration form"
+  ],
+  "faqs": [
+    {
+      "q": "What does the loss icon represent in model training?",
+      "a": "It stands for the training objective: the value that measures how wrong the model still is and that the training process works to drive down over time."
+    },
+    {
+      "q": "When should I use the loss icon instead of an accuracy icon?",
+      "a": "Use it when you are showing the objective being minimised during training, such as a loss curve or training error value, rather than a final accuracy score."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-prompt-list",
+  "sourceHash": "8c788d904059c4f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP prompt list icon for server prompts",
+  "description": "An MCP prompt list icon marks the catalogue of prompt templates a server offers, shown where clients pick a prompt to run.",
+  "overview": "For anyone building an MCP server, the prompt list is the public inventory of prompt templates the server exposes, so clients can see what is available before running anything. It appears wherever a product surfaces that inventory: a prompt browser, a slash command menu or a catalogue view listing each template the server provides.",
+  "useCases": [
+    "The prompt browser in an MCP client, listing every template the connected server provides",
+    "A slash command menu that opens the available prompts for the current session",
+    "The catalogue view in a server dashboard that indexes each prompt template on offer"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP prompt list icon represent?",
+      "a": "It represents the full list of prompt templates an MCP server provides, the catalogue clients browse to see which prompts are available before choosing one."
+    },
+    {
+      "q": "Where should the MCP prompt list icon appear in an interface?",
+      "a": "Wherever the available prompts are shown: a prompt browser, a slash command menu or a catalogue view that indexes the templates the server exposes."
+    }
+  ]
+}

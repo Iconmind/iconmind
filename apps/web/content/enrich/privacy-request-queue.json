@@ -1,0 +1,24 @@
+{
+  "slug": "privacy-request-queue",
+  "sourceHash": "506270c813bd81a9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Privacy request queue icon for DSAR backlogs",
+  "description": "The privacy request queue icon stands for rights requests waiting to be answered, shown where a compliance team tracks its backlog.",
+  "overview": "A privacy request queue is the list of rights requests an organisation has received and not yet answered, kept in order so each one is tracked to a response. In a product it appears wherever a compliance or support team works through that list, from the queue view itself to the counters and filters that show how far behind the team is. Searches for dsar queue usually mean the same screen.",
+  "useCases": [
+    "The main queue view where a privacy team works through open rights requests",
+    "A backlog counter on a compliance dashboard showing requests still unanswered",
+    "The empty state shown when no rights requests are waiting in the queue"
+  ],
+  "faqs": [
+    {
+      "q": "What does a privacy request queue icon represent?",
+      "a": "It represents rights requests that have been received and are waiting to be answered, drawn as requests stacked over a tray so the backlog reads at a glance."
+    },
+    {
+      "q": "Where should a DSAR queue icon appear in a product?",
+      "a": "Put it on the navigation entry for the queue, on the dashboard card that counts open requests, and in any empty state that explains no rights requests are waiting."
+    }
+  ]
+}

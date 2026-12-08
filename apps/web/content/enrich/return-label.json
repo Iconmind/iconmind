@@ -1,0 +1,24 @@
+{
+  "slug": "return-label",
+  "sourceHash": "706de0701a300d9a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Return label icon for prepaid shipping",
+  "description": "The return label icon stands for the prepaid slip a customer prints to send an order back, shown in order history and return flows.",
+  "overview": "A return label is the prepaid shipping slip a customer prints and attaches to a parcel going back to the seller. In a product it marks the step where a return is authorised and the label is generated, so the customer knows what to print and where to attach it. It shows up in order history, returns portals and support tools that handle shipping.",
+  "useCases": [
+    "The print return label button on an order's return request page",
+    "A prepaid return step in a self-service returns portal",
+    "Order history rows where a shipped item can still be sent back"
+  ],
+  "faqs": [
+    {
+      "q": "What does a return label icon mean?",
+      "a": "It stands for the prepaid shipping label a customer prints and attaches to an order being sent back to the seller."
+    },
+    {
+      "q": "Where should a return label icon appear in a returns flow?",
+      "a": "Place it at the point where the label is generated or printed, and in order history next to items that can still be returned."
+    }
+  ]
+}

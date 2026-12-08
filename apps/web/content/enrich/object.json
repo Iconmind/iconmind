@@ -1,0 +1,24 @@
+{
+  "slug": "object",
+  "sourceHash": "f498a87d3d5932c4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Object icon for struct and record types",
+  "description": "The Object icon stands for a struct or record: named parts boxed together in braces. It marks the field list and value view.",
+  "overview": "An object in code groups named parts together, each part holding a value, and braces mark where that group starts and ends. For anyone building a product, the concept covers structs, records and key value pairs that a screen has to show field by field. It appears beside type names, in debuggers and inspectors, and wherever a list of fields and their values is displayed.",
+  "useCases": [
+    "The type column of a variable list, marking entries that hold a struct",
+    "A debugger panel that expands a record into its named fields",
+    "The schema view where key value pairs are listed for a record"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Object icon mean in code?",
+      "a": "It stands for an object: named parts boxed together in braces, the form a struct or record takes. The braces show where the group of fields begins and ends."
+    },
+    {
+      "q": "When should I use the Object icon instead of a plain braces symbol?",
+      "a": "Use it where a screen shows a struct or record as a set of named fields and values, such as a type column, a debugger panel or a schema view."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "snapshot-test",
+  "sourceHash": "86422b05557b7119",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Snapshot test icon for golden file comparisons",
+  "description": "A snapshot test icon stands for output captured once and compared against on every later run, used in test suites and review screens.",
+  "overview": "Snapshot testing saves a piece of output the first time a test runs, then compares later runs against that saved copy. For a team building a product, the concept covers golden files and approval tests, where a changed result needs a person to review and accept it. It shows up in test runners, diff views and review steps where saved output is accepted or rejected.",
+  "useCases": [
+    "The results list of a test runner, marking cases that compare against a saved file",
+    "A diff view showing how current output differs from the stored snapshot",
+    "The review step where a developer accepts a changed snapshot as the new baseline"
+  ],
+  "faqs": [
+    {
+      "q": "What does a snapshot test icon mean?",
+      "a": "It stands for output captured once and compared against on every later run, the idea behind snapshot testing, golden files and approval tests."
+    },
+    {
+      "q": "Where does a snapshot test icon belong in an interface?",
+      "a": "In test runners, diff views and review screens, anywhere saved output is compared with a new run or accepted as the new baseline."
+    }
+  ]
+}

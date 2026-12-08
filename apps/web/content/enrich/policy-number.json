@@ -1,0 +1,24 @@
+{
+  "slug": "policy-number",
+  "sourceHash": "2b29502ff9d44e3d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Policy number icon for insurance records",
+  "description": "The policy number icon marks the reference that ties a person to their insurance record, used on account pages and claim forms.",
+  "overview": "A policy number is the reference an insurer uses to find a person's cover, so a product that handles insurance needs a clear marker for it. The icon sits beside the field where the number is entered, and beside the value once it is stored. It also works as a label in support tools, where an agent reads the reference back to the customer.",
+  "useCases": [
+    "The insurance reference field on a customer account details page",
+    "A claim form step that asks the claimant to confirm the policy ID",
+    "The lookup panel a support agent uses to find a caller's cover"
+  ],
+  "faqs": [
+    {
+      "q": "What does a policy number icon represent?",
+      "a": "It stands for the reference an insurer uses to identify a policy, the number the customer quotes on claims and support calls."
+    },
+    {
+      "q": "When should I show a policy number icon instead of a text label?",
+      "a": "Use it where space is tight, such as a form field or a summary row, and keep a visible label nearby so the reference is still named in words."
+    }
+  ]
+}

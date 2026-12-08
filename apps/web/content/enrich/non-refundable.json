@@ -1,0 +1,24 @@
+{
+  "slug": "non-refundable",
+  "sourceHash": "828a4acb2ea9bee7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Non-refundable icon for no refund policies",
+  "description": "The non-refundable icon marks a rate or booking whose payment is final, shown next to fares and cancellation terms at checkout.",
+  "overview": "For anyone building a booking or checkout flow, a non-refundable rate is a term the customer has to see before paying, not after. The icon marks the fare, room rate or order line where the payment is final, so it sits next to prices, cancellation summaries and confirmation details. Shoppers often search for it as no refund when they want to know what they are agreeing to.",
+  "useCases": [
+    "The rate comparison table on a hotel booking site, marking fares that cannot be refunded",
+    "A cancellation policy summary shown before the payment step at checkout",
+    "The confirmation email line that states the charge will not be returned"
+  ],
+  "faqs": [
+    {
+      "q": "What does a non-refundable icon mean on a booking?",
+      "a": "It marks a rate or order where the payment is final. If the customer cancels, the money is not returned, so the term is shown next to the price before checkout."
+    },
+    {
+      "q": "Where should the no refund icon appear in a checkout flow?",
+      "a": "Place it beside the fare or rate name, in the cancellation summary and on the confirmation screen, so the final sale term is visible at the point of payment and afterwards."
+    }
+  ]
+}

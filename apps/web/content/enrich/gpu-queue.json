@@ -1,0 +1,24 @@
+{
+  "slug": "gpu-queue",
+  "sourceHash": "1abd7738d688bc54",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "GPU queue icon for waiting jobs",
+  "description": "The GPU queue icon stands for jobs waiting their turn for a scarce card to become free, and it marks scheduler and job list screens.",
+  "overview": "A GPU queue is the holding area where jobs wait their turn for a scarce card to become free. For anyone building infrastructure tooling, the icon marks the place where that waiting is visible, so people can see how much work is backed up and what is next in line. It turns up in schedulers, job lists and cluster dashboards.",
+  "useCases": [
+    "The pending jobs column of a cluster scheduler dashboard",
+    "A job detail panel showing queue position for a waiting run",
+    "The status badge on a training job that is waiting for a free card"
+  ],
+  "faqs": [
+    {
+      "q": "What does the GPU queue icon mean?",
+      "a": "It represents jobs waiting their turn for a scarce card to become free. Use it wherever a product shows queued work, queue position or a job that has not started yet."
+    },
+    {
+      "q": "When should I use the GPU queue icon instead of a plain queue icon?",
+      "a": "Use it when the queue is specifically about GPU jobs waiting for a card, as in a scheduler or cluster dashboard. A plain queue icon suits general task lists that are not tied to scarce hardware."
+    }
+  ]
+}

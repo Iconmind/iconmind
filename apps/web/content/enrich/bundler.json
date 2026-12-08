@@ -1,0 +1,24 @@
+{
+  "slug": "bundler",
+  "sourceHash": "4433e88b320b49a4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bundler icon for packing modules into one file",
+  "description": "The bundler icon stands for packing several modules into a single artifact, and it appears in build settings and pipeline views.",
+  "overview": "A bundler takes several module inputs and packs them into one artifact, so a build produces a single file to ship. In a product, the concept appears wherever build output is configured or watched: bundler settings, pipeline steps and the summary of what a build produced. Developers searching for module bundling usually want a mark for that step rather than for a single module.",
+  "useCases": [
+    "The bundler settings panel in a project's build configuration",
+    "A pipeline step that packs modules before deployment",
+    "The build output summary listing the artifact a run produced"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bundler icon represent?",
+      "a": "It represents a bundler: several inputs feeding into one box, meaning modules packed together into a single artifact."
+    },
+    {
+      "q": "Where should a bundler icon appear in a build interface?",
+      "a": "Use it where build output is set up or reviewed, such as bundler settings, a pipeline step that packs modules, or the summary of a finished build."
+    }
+  ]
+}

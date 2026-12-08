@@ -1,0 +1,24 @@
+{
+  "slug": "sso",
+  "sourceHash": "b972fe5c53e4e4e3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Single sign-on icon for one shared login",
+  "description": "Signing in once across connected apps is what the Single sign-on icon marks, from the login button to the identity provider list.",
+  "overview": "Single sign-on lets a person use one account to reach every application that trusts the same identity provider. Teams building a product show it wherever access is granted: the login screen, the account settings that list connected apps, and the admin console where SAML or OIDC connections are configured.",
+  "useCases": [
+    "The main login button on a product's sign-in screen, next to the option to use a company account",
+    "The connected applications list in account settings, marking each app reached through the identity provider",
+    "The SAML configuration form in an admin console, where an organization links its identity provider"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Single sign-on icon mean?",
+      "a": "It represents federated login: one key that opens every door, so a person signs in once with a shared identity and reaches every app that trusts that provider."
+    },
+    {
+      "q": "Where should a single sign-on icon appear in an interface?",
+      "a": "Put it on the sign-in screen beside the company login option, in account settings where connected apps are listed, and in admin screens where SAML or OIDC connections are set up."
+    }
+  ]
+}

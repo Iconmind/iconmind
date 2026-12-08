@@ -1,0 +1,24 @@
+{
+  "slug": "runner",
+  "sourceHash": "cfaaccbdd4a31547",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Runner icon for executing a job or test suite",
+  "description": "The runner icon marks the control that starts a job or a test suite, and it appears on pipeline screens and test panels.",
+  "overview": "A runner is the process that picks up a job or a test suite and executes it. In a product, the runner icon marks the control or status that starts that work, so people can tell a job is about to run or is running now. It shows up wherever jobs are queued, triggered or watched, from a CI pipeline view to a local test panel.",
+  "useCases": [
+    "The start button on a CI pipeline screen that queues a job",
+    "A test panel control that launches the whole suite",
+    "The status row showing a job runner is active"
+  ],
+  "faqs": [
+    {
+      "q": "What does the runner icon mean?",
+      "a": "It stands for the runner that executes a job or a test suite, so the icon marks the action or state of starting and running that work."
+    },
+    {
+      "q": "Where should a job runner icon go in an interface?",
+      "a": "Place it on the control that starts a job, on the status that shows a runner is active, or beside a queued job in a pipeline view."
+    }
+  ]
+}

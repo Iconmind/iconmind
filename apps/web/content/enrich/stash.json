@@ -1,0 +1,24 @@
+{
+  "slug": "stash",
+  "sourceHash": "5a5b3667d75c6ea6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stash icon for setting changes aside for later",
+  "description": "A Stash icon stands for shelving changes and returning to them later. It fits version-control screens where work is set aside.",
+  "overview": "In version control, a stash lets you put unfinished changes aside so you can switch tasks, then pick them up again later. The Stash icon marks that action in a repository panel, so people can see where held work lives and return to it. It also appears wherever temporary changes are set aside.",
+  "useCases": [
+    "The stash button in a version-control sidebar for holding uncommitted changes",
+    "A list of stashed changes waiting to be picked up later",
+    "The confirmation state shown after changes are set aside in a repository panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Stash icon mean in version control?",
+      "a": "It stands for putting changes aside for now and picking them up again later, the same action as shelving work so you can switch tasks without committing."
+    },
+    {
+      "q": "When would I use the Stash icon instead of a commit icon?",
+      "a": "Use it when changes are only temporary and will be picked up later, not saved as a permanent commit. The icon marks held work rather than finished history."
+    }
+  ]
+}

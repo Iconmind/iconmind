@@ -1,0 +1,24 @@
+{
+  "slug": "order-again",
+  "sourceHash": "93c0c8e21aa2f00c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Order again icon for repeat purchase actions",
+  "description": "The order again icon marks the action that places a previous order once more, used on order history rows and cart screens.",
+  "overview": "Order again covers the moment a customer wants the same items they bought before, without rebuilding the basket by hand. In a store interface it appears beside past orders and inside the cart, so a repeat purchase takes one click. People also reach for it as a reorder control when a regular supply runs low.",
+  "useCases": [
+    "The action button on each row of a customer's order history",
+    "A repeat order shortcut inside the cart after checkout completes",
+    "The empty cart state offering to restore the last order"
+  ],
+  "faqs": [
+    {
+      "q": "What does the order again icon mean?",
+      "a": "It shows a cart with an arrow looping back, standing for the last order placed once more. Use it wherever a customer can repeat a past purchase."
+    },
+    {
+      "q": "Where should a reorder button sit in a store?",
+      "a": "Put it on each row of the order history and in the cart, so a customer can repeat a past purchase without adding items one by one."
+    }
+  ]
+}

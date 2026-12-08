@@ -1,0 +1,24 @@
+{
+  "slug": "mask-layer",
+  "sourceHash": "11dc1b3418283df7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mask layer icon for clipping and layer masks",
+  "description": "Mask layer icon: a layer that clips what sits beneath it, used in layer panels and editing toolbars.",
+  "overview": "A mask layer defines what stays visible when one shape clips another, so it belongs to the layer controls of any editing interface. Designers reach for it when they need to hide part of a layer without deleting it, and it usually sits beside the add layer and group buttons.",
+  "useCases": [
+    "The add mask layer button in a photo editor's layers panel",
+    "A clipping mask option in the right-click menu of a selected layer",
+    "The mask layer row shown in a layer stack when a clipping mask is active"
+  ],
+  "faqs": [
+    {
+      "q": "What does a mask layer icon represent?",
+      "a": "It represents a layer used as a mask, clipping the content of the layer it is applied to so only part of that content shows."
+    },
+    {
+      "q": "When would I use a clipping mask in an interface?",
+      "a": "Use a clipping mask when one layer should hide the edges of another, such as fitting an image inside a shape without deleting the parts outside it."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "build-arg",
+  "sourceHash": "ced4a2e509e06f65",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Build argument icon for build parameters",
+  "description": "The Build argument icon marks a value passed into a build from outside, shown where a build parameter is entered.",
+  "overview": "A build argument is a value handed to a build from outside, so the same build definition can run with different settings. For teams building products, the icon marks where that value is supplied and reviewed. It appears in build configuration screens, pipeline settings and the logs that record what a build received.",
+  "useCases": [
+    "The parameter field in a container build configuration form",
+    "A pipeline settings panel where a build arg is defined for a job",
+    "The build log line that lists the arguments a run was given"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Build argument icon mean?",
+      "a": "It stands for a value passed into a build from outside, such as a build arg or build parameter supplied when the build runs rather than fixed in the build definition."
+    },
+    {
+      "q": "Where does a build argument icon belong in an interface?",
+      "a": "Next to any control where a value is passed into a build from outside: the parameter field of a build form, a pipeline settings panel, or the log entry recording the arguments a run received."
+    }
+  ]
+}

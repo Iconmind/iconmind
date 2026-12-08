@@ -1,0 +1,24 @@
+{
+  "slug": "replica",
+  "sourceHash": "18bbb6d939ee9eec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Replica icon for standby database copies",
+  "description": "The replica icon stands for a standby copy that serves reads and can take over from a failed primary, used in database topology views.",
+  "overview": "A replica is the standby copy of a database that answers reads and takes over if the primary fails. In a product, it shows up wherever teams check how storage is laid out: topology diagrams, failover status panels and read routing settings. The icon gives that standby copy a consistent mark, so a glance at a diagram tells you which node is the mirror db and which one is taking the writes.",
+  "useCases": [
+    "The node list on a database topology screen, marking the standby copy",
+    "A failover status panel showing which replica has taken over",
+    "Read routing settings where queries are sent to a read replica"
+  ],
+  "faqs": [
+    {
+      "q": "What does a replica icon mean in a database diagram?",
+      "a": "It marks the standby copy of a database: the node that answers reads and takes over if the primary fails. It is distinct from the primary, which handles writes."
+    },
+    {
+      "q": "When should I use the replica icon instead of a general database icon?",
+      "a": "Use it when the point is the copy relationship, such as a topology view or a failover panel. A general database icon suits a single store with no standby."
+    }
+  ]
+}

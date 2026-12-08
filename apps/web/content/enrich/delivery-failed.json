@@ -1,0 +1,24 @@
+{
+  "slug": "delivery-failed",
+  "sourceHash": "eb6964aa9736ad8d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Delivery failed icon for delivery exception",
+  "description": "The delivery failed icon marks an order that could not be handed over, and it appears in order tracking and shipment status lists.",
+  "overview": "For anyone building a storefront or a shipping dashboard, the delivery failed state is the point where an order stops moving and someone has to act. It shows up in order tracking timelines, shipment status lists and customer notifications, often next to a delivery exception note. The truck with a cross in its cargo makes that state readable at a glance, so support staff and customers both see that a parcel could not be handed over.",
+  "useCases": [
+    "The shipment status column of an order tracking timeline, marking a parcel that could not be handed over",
+    "A customer notification email that reports a delivery exception on an order",
+    "The failed deliveries filter in a support dashboard for shipping issues"
+  ],
+  "faqs": [
+    {
+      "q": "What does the delivery failed icon mean?",
+      "a": "It stands for a shipment that could not be handed over. The truck carries a cross in its cargo, so the state reads as a failed delivery rather than one still in transit."
+    },
+    {
+      "q": "Where should a delivery failed status appear in an order view?",
+      "a": "Place it in the order tracking timeline and in shipment status lists, and repeat it in customer notifications so the failed delivery is visible wherever someone checks the order."
+    }
+  ]
+}

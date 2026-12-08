@@ -1,0 +1,24 @@
+{
+  "slug": "incremental-index",
+  "sourceHash": "d7c94e879b420a86",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Incremental index icon for upserting vectors",
+  "description": "Adding vectors without a full rebuild is what the incremental index icon stands for. It appears in search index management screens.",
+  "overview": "An incremental index lets a retrieval system take in new vectors while the existing index stays in place. For product teams, it means search results can grow with fresh content without a full rebuild. The icon marks the action that adds or updates entries in the index, often next to a status or a count.",
+  "useCases": [
+    "The upsert action in a vector index management panel",
+    "A status row showing new vectors added since the last rebuild",
+    "The add to index button on a document ingestion screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the plus in the incremental index icon mean?",
+      "a": "The plus stands for adding new vectors to the index. It shows that the action brings in new entries without rebuilding the rest of the index."
+    },
+    {
+      "q": "When should I use the incremental index icon?",
+      "a": "Use it wherever a user adds or updates vectors in an existing index, such as an upsert button or an index status panel. It signals that the change is incremental, not a full rebuild."
+    }
+  ]
+}

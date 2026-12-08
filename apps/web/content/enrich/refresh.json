@@ -1,0 +1,24 @@
+{
+  "slug": "refresh",
+  "sourceHash": "9d99cbd9b2b7faec",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Refresh icon for reload and update view",
+  "description": "Refresh icon: a control that asks again and shows the latest answer, used where a view or its data needs reloading.",
+  "overview": "Refresh means asking again and showing the latest answer, so a view stops showing what it loaded earlier and picks up whatever is current. In a product it sits on toolbar buttons, empty states and error panels where a user wants to reload the view or fetch again after something changed.",
+  "useCases": [
+    "The toolbar button that reloads a list after a record is edited elsewhere",
+    "An empty state on a dashboard panel with nothing to show yet",
+    "The retry control on an error panel after a request fails"
+  ],
+  "faqs": [
+    {
+      "q": "What does a Refresh icon mean in an interface?",
+      "a": "It means ask again and show the latest answer. Pressing it reloads the view or fetches the data once more, replacing what was on screen with the current result."
+    },
+    {
+      "q": "When should I show a Refresh icon instead of a spinner?",
+      "a": "Use Refresh where the user chooses to ask again and see the latest answer, such as a toolbar button or a retry control. A spinner shows that a request is already running, not that the user can start another."
+    }
+  ]
+}

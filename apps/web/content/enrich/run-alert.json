@@ -1,0 +1,24 @@
+{
+  "slug": "run-alert",
+  "sourceHash": "125cb8f0df5a35cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Run alert icon for failed test runs",
+  "description": "The run alert icon marks a test run that needs attention, shown in run history lists and status banners.",
+  "overview": "A run alert tells a developer that a test run finished with a problem rather than a clean pass. Teams place it in run history, build status banners and notification rows so the failing result is visible before anyone opens the details.",
+  "useCases": [
+    "The status column of a test run history list, marking runs that need attention",
+    "A build status banner above a pipeline view when a run fails",
+    "A notification row that points a developer to a run warning"
+  ],
+  "faqs": [
+    {
+      "q": "What does the run alert icon mean?",
+      "a": "It stands for a run that needs attention, such as a test or build run that did not finish cleanly. The play button and alert mark together say the run happened and its result needs a look."
+    },
+    {
+      "q": "When should I show a run alert instead of a plain warning?",
+      "a": "Use it when the warning belongs to a specific run, for example in run history or a build status banner. A plain warning mark suits general messages that are not tied to a run."
+    }
+  ]
+}

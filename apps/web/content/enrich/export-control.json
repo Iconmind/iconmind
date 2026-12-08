@@ -1,0 +1,24 @@
+{
+  "slug": "export-control",
+  "sourceHash": "7558a0643b820dc3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Export control icon for restricted exports",
+  "description": "The Export control icon marks a model or chip that may not cross a border, shown on review screens where restricted items are flagged.",
+  "overview": "Export control covers models and chips that may not cross a border, so a product team needs a clear mark for anything held back by a restriction. It shows up in review queues, item detail pages and status labels where a restricted item is separated from the rest. Someone searching for export control or restricted will recognise the symbol as the point where a shipment or release stops.",
+  "useCases": [
+    "The restriction status label on a model or chip detail page",
+    "A review queue row where a restricted item is held at the border",
+    "The release checklist step that blocks an export until it is cleared"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Export control icon mean?",
+      "a": "It stands for a model or chip that may not cross a border. The icon marks a restricted item, so a reviewer can see at a glance that a release or shipment is held back."
+    },
+    {
+      "q": "Where should a restricted item be marked with this icon?",
+      "a": "Use it wherever a restricted model or chip is shown: a detail page status label, a review queue row, or a release checklist step that blocks the export until it is cleared."
+    }
+  ]
+}

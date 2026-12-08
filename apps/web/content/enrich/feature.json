@@ -1,0 +1,24 @@
+{
+  "slug": "feature",
+  "sourceHash": "b5f809729bfdddef",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Feature icon for model input columns",
+  "description": "Feature icon for the column of input a model reads as a signal, used in dataset schemas and feature tables.",
+  "overview": "A feature is the column of input a model actually reads as a signal, so the icon marks the boundary between raw data and what a model consumes. It shows up in dataset schemas, feature tables and model configuration screens, where teams pick which columns feed a model and which stay as metadata. Use it to label a column, a field or a table that carries model input.",
+  "useCases": [
+    "The column list in a dataset schema, marking fields a model reads",
+    "A feature table editor showing which columns feed a model",
+    "Model configuration screen where input columns are selected"
+  ],
+  "faqs": [
+    {
+      "q": "What does a feature mean in a dataset?",
+      "a": "A feature is the column of input a model actually reads as a signal. Other columns may describe or identify a row, but a feature is the one the model consumes."
+    },
+    {
+      "q": "When should a column be marked with the feature icon?",
+      "a": "Mark a column when it is input a model reads as a signal, such as in a dataset schema or feature table where teams choose which columns feed a model."
+    }
+  ]
+}

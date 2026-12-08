@@ -1,0 +1,24 @@
+{
+  "slug": "fusion-rank",
+  "sourceHash": "c61c4379bdbe6bba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fusion rank icon for merging result lists",
+  "description": "Merging two result lists into one order is what the fusion rank icon marks, as used in retrieval and search result screens.",
+  "overview": "Fusion rank covers the step in retrieval where two separate result lists are folded into one ordered list, so a search or RAG pipeline can hand back a single ranking. It shows up wherever results from more than one source or method are combined before display, and in the settings that control how that merge is weighted.",
+  "useCases": [
+    "The results panel of a search dashboard where two retrieval methods are merged into one list",
+    "A ranking settings screen for choosing how combined result lists are weighted",
+    "The retrieval step of a RAG pipeline diagram, shown where result lists are folded together"
+  ],
+  "faqs": [
+    {
+      "q": "What does the fusion rank icon mean?",
+      "a": "It represents rank fusion: two result lists tied together and folded into one combined ranking, as happens when retrieval results from more than one source are merged."
+    },
+    {
+      "q": "Where would I use a fusion rank icon in an interface?",
+      "a": "Anywhere two result lists become one: a search results panel, a ranking settings control, or a diagram of a retrieval pipeline where the merge step needs a label."
+    }
+  ]
+}

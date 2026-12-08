@@ -1,0 +1,24 @@
+{
+  "slug": "idempotency-key",
+  "sourceHash": "a8d9f8b483134a5d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Idempotency key icon for safe retry logic",
+  "description": "Retry logic in an API client relies on the idempotency key icon to show that a repeated request will not create a second record.",
+  "overview": "An idempotency key lets a client send the same request again without the server acting on it twice. For anyone building an API or an integration, it is the detail that makes automatic retries safe after a timeout or a dropped connection. It shows up in request headers, in retry settings and in logs that trace a duplicate call back to its first attempt.",
+  "useCases": [
+    "The retry policy panel of an API client, next to the option to resend a failed request",
+    "A request header field in the API reference for a payments or orders endpoint",
+    "The event log entry that flags a duplicate request caught by its key"
+  ],
+  "faqs": [
+    {
+      "q": "What does an idempotency key actually do?",
+      "a": "It tags a request so the server can recognise a repeat. Send the same request twice with the same key and the operation happens only once, which makes safe retry possible."
+    },
+    {
+      "q": "Where should an idempotency key appear in a developer interface?",
+      "a": "Common places are the request header field in API docs, the retry settings of an API client, and log entries that show a duplicate request being deduplicated."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "fallback-model",
+  "sourceHash": "25da0ce482d6c9f7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fallback model icon for backup model failover",
+  "description": "Routing screens use the fallback model icon to show which backup model takes over when the primary one is unavailable.",
+  "overview": "A fallback model is the backup a product calls when its first choice cannot answer, so requests still complete during an outage or a rate limit. In a product it appears wherever routing is configured or watched: model settings, failover rules and status panels that report which model served a request. Teams building on model APIs use it to make the switch visible to the people operating the system.",
+  "useCases": [
+    "The failover rule editor where a team names the backup model for each primary",
+    "A status panel showing that a request was served by the fallback model",
+    "Model routing settings where a backup model is assigned to a provider"
+  ],
+  "faqs": [
+    {
+      "q": "What does a fallback model mean?",
+      "a": "It is the backup model a system uses when the first model is unavailable, so a request can still be answered instead of failing."
+    },
+    {
+      "q": "Where should a fallback model icon appear in an interface?",
+      "a": "In places where routing is set or checked: failover rule editors, model settings and status views that report which model handled a request."
+    }
+  ]
+}

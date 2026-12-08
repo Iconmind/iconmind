@@ -1,0 +1,24 @@
+{
+  "slug": "agent-queue",
+  "sourceHash": "75607e1dc6c240bc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent queue icon for waiting tasks and backlog",
+  "description": "An agent queue icon marks work that is waiting to be picked up by an agent, shown in task lists and run monitors.",
+  "overview": "An agent queue means work that has been submitted but not yet picked up by an agent. In a product it shows up wherever people watch pending tasks, such as a backlog list, a run monitor or a status column, so they can see what is still waiting.",
+  "useCases": [
+    "The pending column of a task backlog view",
+    "A run monitor showing work waiting for an agent",
+    "The status badge on a queued task in a list"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent queue icon mean?",
+      "a": "It stands for the backlog of work waiting for an agent: tasks that have been queued but not yet picked up and run."
+    },
+    {
+      "q": "Where should I place the agent queue icon in an interface?",
+      "a": "Put it beside queued work in backlog lists, run monitors and status columns, so people can tell which tasks are still waiting for an agent."
+    }
+  ]
+}

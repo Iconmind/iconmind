@@ -1,0 +1,24 @@
+{
+  "slug": "document-heart",
+  "sourceHash": "5f60c89e1492cfd8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document heart icon for a starred file",
+  "description": "A document heart icon marks a file someone has starred or kept close, and it appears in file lists and save dialogs.",
+  "overview": "A document heart marks a file a person has starred or liked, so it reads as a favourite rather than an ordinary document. Teams building file managers, note apps or shared drives use it next to saved items and in filters that show only the files someone kept close. It also works as a toggle state on a file row, where the heart shows the file has been marked as a favourite file.",
+  "useCases": [
+    "The starred filter in a shared drive that lists only liked documents",
+    "A heart toggle on each row of a recent files list",
+    "The saved-items panel of a notes app showing favourite files"
+  ],
+  "faqs": [
+    {
+      "q": "What does a document heart icon mean?",
+      "a": "It shows a document that has been marked as a favourite, starred or liked, so the file is kept close rather than sitting in the general list."
+    },
+    {
+      "q": "Where should a document heart icon appear in a file interface?",
+      "a": "Place it on file rows and cards to show starred state, in a favourites filter, and in saved-items panels where liked documents are collected."
+    }
+  ]
+}

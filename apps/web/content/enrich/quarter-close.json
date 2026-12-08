@@ -1,0 +1,24 @@
+{
+  "slug": "quarter-close",
+  "sourceHash": "2118254ca36b17bf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Quarter close icon for quarter-end period lock",
+  "description": "Quarter close icon stands for an accounting period shut with the books locked. It fits close checklists and period lists.",
+  "overview": "Closing a quarter means the books are shut and no further entries are posted to the period. In a finance product the quarter close icon marks a period that has been locked, so users can see at a glance that the books are closed. It appears on period lists, close checklists and status badges where a locked period needs to be recognised fast.",
+  "useCases": [
+    "The period status column of an accounting dashboard, marking a locked quarter",
+    "The close checklist screen where each completed step locks the books",
+    "A read-only banner on a ledger showing the period is shut for entries"
+  ],
+  "faqs": [
+    {
+      "q": "What does a quarter close icon mean in an accounting app?",
+      "a": "It stands for a quarter that has been closed and locked, so the books for that period are shut and no more entries are written to it."
+    },
+    {
+      "q": "When should I show the quarter close icon instead of a plain lock?",
+      "a": "Use the quarter close icon when the state is specifically a closed accounting period, since the book with the padlock ties the lock to the books. A plain lock is better for general restricted access."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "sequential-test",
+  "sourceHash": "4083c7bf1341824e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sequential test icon for early stopping",
+  "description": "Sequential test icon: a staged check where results are reviewed at set points and the experiment can stop early.",
+  "overview": "A sequential test lets a team look at experiment results before the planned end, but only at defined checkpoints and with a rule for stopping. For product builders this means interim readouts are allowed as long as the decision to stop stays honest. It shows up in experiment dashboards next to stopping rules, checkpoint schedules and status labels for runs that ended early.",
+  "useCases": [
+    "The stopping-rule section of an A/B test setup form",
+    "A status badge on an experiment that ended at an early checkpoint",
+    "The interim readout panel of an experiment results dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a sequential test icon mean in an experiment tool?",
+      "a": "It marks staged checks on a running experiment: results are reviewed at set checkpoints, and the run can stop early when the rule allows it, rather than waiting for the planned end."
+    },
+    {
+      "q": "How is early stopping shown in an experiment dashboard?",
+      "a": "Early stopping is often labelled with this icon beside the run's status, so reviewers can see the experiment ended at a checkpoint rather than at its scheduled finish."
+    }
+  ]
+}

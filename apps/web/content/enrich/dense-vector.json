@@ -1,0 +1,24 @@
+{
+  "slug": "dense-vector",
+  "sourceHash": "d3779209738903d0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dense vector icon for embedding and retrieval",
+  "description": "The dense vector icon marks an embedding with every dimension set. It labels vector search and retrieval steps in a RAG pipeline.",
+  "overview": "A dense vector is an embedding that holds a value in every dimension, so the whole array carries information rather than sitting mostly empty. Teams building retrieval and RAG features use the term when they choose what to store and compare. In a product it shows up beside embedding steps, vector search settings and the stored representations a query is matched against.",
+  "useCases": [
+    "The embedding step of a RAG pipeline builder, marking the vectors written to the index",
+    "A vector search settings panel where the stored representation is chosen",
+    "The retrieval results view that lists matched passages from a dense embedding query"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dense vector mean in retrieval?",
+      "a": "It is an embedding with a value in every dimension, so the full array carries information. Retrieval systems store these vectors and compare them against a query embedding."
+    },
+    {
+      "q": "How is a dense vector different from a sparse one?",
+      "a": "A dense vector has something in every dimension, while a sparse vector leaves most dimensions empty. The icon shows the dense case with two full lines across the lattice."
+    }
+  ]
+}

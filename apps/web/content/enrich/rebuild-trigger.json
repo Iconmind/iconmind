@@ -1,0 +1,24 @@
+{
+  "slug": "rebuild-trigger",
+  "sourceHash": "bddea1673f0e9526",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Rebuild trigger icon for build restarts",
+  "description": "A rebuild trigger icon marks the point where a build starts again because its inputs changed, shown on pipeline and container screens.",
+  "overview": "A rebuild trigger is the condition that starts a build again once something it depends on has changed, such as a base image update or an edited input. Teams building pipelines and container images use it to make automatic restarts visible, so a run that repeats is understood as intended rather than a fault. It appears next to build settings, run history and dependency status.",
+  "useCases": [
+    "The auto rebuild toggle in a container image build settings panel",
+    "A run history row showing a build restarted after a base image update",
+    "The dependency status area of a pipeline, marking inputs that changed since the last build"
+  ],
+  "faqs": [
+    {
+      "q": "What does a rebuild trigger mean in a build pipeline?",
+      "a": "It marks the condition that starts a build again because its inputs changed, such as a base image update or an edited input, rather than a manual restart."
+    },
+    {
+      "q": "When should the rebuild trigger icon appear in an interface?",
+      "a": "Show it where a build restarts automatically on change: in build settings, on run history entries, and beside dependency status that has changed since the last run."
+    }
+  ]
+}

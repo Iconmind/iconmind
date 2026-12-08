@@ -1,0 +1,24 @@
+{
+  "slug": "guardrail",
+  "sourceHash": "98aeccd84cfcb09e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Guardrail icon for model output limits",
+  "description": "A guardrail icon marks a safety limit that a model's output is not allowed to cross, shown in policy and moderation settings.",
+  "overview": "A guardrail is a safety limit that a model's output is not allowed to cross, so the concept matters to anyone defining what a model may and may not produce. In a product it shows up wherever those limits are configured, reviewed or reported, from policy settings to moderation queues. Developers often search for it as a constraint or boundary control.",
+  "useCases": [
+    "The policy settings panel where output limits are configured for a model",
+    "A moderation queue entry flagging output that hit a safety boundary",
+    "The constraint summary on an AI safety review screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a guardrail icon represent in an AI product?",
+      "a": "It represents a safety limit that the model's output is not allowed to cross, so it marks places where constraints on output are set or reported."
+    },
+    {
+      "q": "Where should a guardrail icon appear in an interface?",
+      "a": "Use it where safety limits are configured or reviewed, such as policy settings, moderation queues and safety review screens, rather than for general settings."
+    }
+  ]
+}

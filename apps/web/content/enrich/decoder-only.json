@@ -1,0 +1,24 @@
+{
+  "slug": "decoder-only",
+  "sourceHash": "379b56a218998e9f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Decoder-only icon for generative model cores",
+  "description": "A decoder-only icon marks the model core that only generates output, used in architecture diagrams and model cards.",
+  "overview": "A decoder-only model takes input and produces output one step at a time, without a separate encoder stage. For anyone documenting a system, the icon marks that core in architecture diagrams and model comparison pages, so readers can tell it apart from encoder-decoder designs. It also fits where teams list the autoregressive model behind a chat or text generation feature.",
+  "useCases": [
+    "The architecture diagram on a model card, marking the generating core",
+    "A model comparison table row that lists decoder-only designs",
+    "The system overview slide for a text generation feature"
+  ],
+  "faqs": [
+    {
+      "q": "What does a decoder-only model mean?",
+      "a": "It is a model architecture with a single core that only generates output, rather than splitting the work into an encoder and a decoder."
+    },
+    {
+      "q": "Where should the decoder-only icon go in documentation?",
+      "a": "Put it on architecture diagrams, model cards and comparison tables, wherever readers need to see that the model core generates output."
+    }
+  ]
+}

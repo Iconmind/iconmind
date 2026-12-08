@@ -1,0 +1,24 @@
+{
+  "slug": "passage-merge",
+  "sourceHash": "16599cb06875034a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Passage merge icon for joining chunks",
+  "description": "Passage merge icon: two lines joining into one, used wherever adjacent chunks are stitched back together in a retrieval interface.",
+  "overview": "Retrieval systems often split documents into chunks, and the results read better when neighbouring pieces are stitched back together. A passage merge marker shows where that joining happens, so people reviewing retrieved text can tell a reassembled passage from a single stored chunk. It appears in retrieval result views and document inspection screens.",
+  "useCases": [
+    "The result detail view where adjacent chunks are stitched into one passage",
+    "A retrieval settings panel that controls when neighbouring chunks merge",
+    "The document preview state that shows a merged passage before it is sent to the model"
+  ],
+  "faqs": [
+    {
+      "q": "What does the passage merge icon mean?",
+      "a": "It stands for stitching neighbouring chunks back together into one continuous passage, so the joined text reads as a single piece rather than separate fragments."
+    },
+    {
+      "q": "Where would I use a passage merge icon in a retrieval interface?",
+      "a": "Anywhere adjacent chunks are joined: result detail views, retrieval settings that decide when merging happens, and previews of the reassembled passage."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "manifest-file",
+  "sourceHash": "7e5e53343ee7efd9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Manifest icon for table file listings",
+  "description": "A snapshot view of a table uses the manifest icon to show the current file list. It marks where the listing of table files is opened.",
+  "overview": "A manifest records which files are part of a table at a given moment, so a reader can see the exact file list behind a snapshot rather than guessing from a folder. In a data tool it appears next to snapshot details, file listings and the panels where you inspect what a table currently holds.",
+  "useCases": [
+    "The snapshot details panel of a table view, next to the current file list",
+    "A file listing screen that shows which files belong to the table right now",
+    "The index view where a manifest file is opened and read"
+  ],
+  "faqs": [
+    {
+      "q": "What does a manifest represent in a table?",
+      "a": "It is the file that lists which files are actually part of the table right now, so the listing matches one snapshot of the table rather than the folder contents."
+    },
+    {
+      "q": "When should the manifest icon be used instead of a folder icon?",
+      "a": "Use it where the point is the recorded file list for a snapshot, such as snapshot details or a file listing, and a folder icon where the point is storage location."
+    }
+  ]
+}

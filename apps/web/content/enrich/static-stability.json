@@ -1,0 +1,24 @@
+{
+  "slug": "static-stability",
+  "sourceHash": "61882c12f5b4e592",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Static stability icon for steady state systems",
+  "description": "Infrastructure dashboards use the static stability icon to mark a system that holds steady while the weather changes around it.",
+  "overview": "Static stability describes a system that keeps its behaviour steady even as the conditions around it change. For teams building infrastructure, it is a property to design in and to watch for, not a one-off setting. The icon shows up in architecture diagrams, resilience reviews and status views where someone needs to point at a component that holds steady by design.",
+  "useCases": [
+    "Resilience review slide marking the components expected to hold steady under load",
+    "Architecture diagram node for a subsystem designed to stay stable as traffic shifts",
+    "Status page badge for a service currently in a steady state"
+  ],
+  "faqs": [
+    {
+      "q": "What does static stability mean in a system design?",
+      "a": "It means the system keeps its behaviour steady while external conditions change. The design absorbs the change rather than passing it through, which is what makes it resilient."
+    },
+    {
+      "q": "When should I use the static stability icon instead of a general status icon?",
+      "a": "Use it when the point is that a component stays steady by design, such as in an architecture diagram or a resilience review. A general status icon covers current health, not the property of holding steady."
+    }
+  ]
+}

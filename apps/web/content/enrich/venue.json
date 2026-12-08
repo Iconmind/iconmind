@@ -1,0 +1,24 @@
+{
+  "slug": "venue",
+  "sourceHash": "56734d52efa98933",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Venue icon for event locations",
+  "description": "Event pages use the venue icon to point to the physical place where a gathering happens, next to the address and directions.",
+  "overview": "For anyone building an events product, a venue is the physical place a gathering happens, and people need to find it fast. The icon gives that place a single mark you can put beside an address, a map link or a directions button. It also works wherever a listing names where it is, from a ticket page to a schedule row.",
+  "useCases": [
+    "The location block on an event detail page, beside the street address",
+    "A directions button on a ticket confirmation screen",
+    "The place field in a schedule row that lists where each session happens"
+  ],
+  "faqs": [
+    {
+      "q": "What does the venue icon mean?",
+      "a": "It stands for the physical place where an event happens, drawn as doors under an awning. Use it wherever a screen names the location of a gathering."
+    },
+    {
+      "q": "Where should a venue icon go on an event page?",
+      "a": "Put it beside the address or the directions control, so people connect the place with the event. It can also mark the location field in a schedule or ticket view."
+    }
+  ]
+}

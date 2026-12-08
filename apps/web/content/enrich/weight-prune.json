@@ -1,0 +1,24 @@
+{
+  "slug": "weight-prune",
+  "sourceHash": "28b8efb3e6cc559a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Weight prune icon for sparse model trimming",
+  "description": "Training and compression screens use the weight prune icon to mark where small connections are cut so the model becomes sparse.",
+  "overview": "Weight pruning removes the connections in a model that contribute least, leaving a sparse network that is cheaper to store and run. In a product, the concept shows up wherever a team reviews sparsity settings, runs a pruning pass or compares a dense model with its trimmed version. Developers also search for it as sparsify when they describe the same step.",
+  "useCases": [
+    "The sparsity slider in a model compression settings panel",
+    "A training log entry recording how many weights were cut in a pruning pass",
+    "The summary card comparing a dense model with its pruned version"
+  ],
+  "faqs": [
+    {
+      "q": "What does the weight prune icon mean?",
+      "a": "It stands for cutting the model connections that matter least, so the network becomes sparse. The icon labels the pruning step in training and compression screens."
+    },
+    {
+      "q": "Where does a weight prune icon belong in an interface?",
+      "a": "Next to any control or report about sparsity: a pruning settings panel, a training log line for a pruning pass, or a summary that compares a dense model with a pruned one."
+    }
+  ]
+}

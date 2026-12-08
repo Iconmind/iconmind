@@ -1,0 +1,24 @@
+{
+  "slug": "event-bus",
+  "sourceHash": "81c236cb289122de",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event bus icon for pub sub event routing",
+  "description": "Event bus icon stands for a shared rail where services publish and subscribe to events, shown in messaging and architecture views.",
+  "overview": "An event bus is the shared rail that services tap into to publish events and subscribe to the ones they care about, so producers and consumers stay decoupled. In a product it shows up in architecture diagrams, messaging configuration and delivery settings where teams route events between services. Searchers often reach for it under the phrase pub sub rail.",
+  "useCases": [
+    "The messaging settings panel where a team attaches a service to the shared event rail",
+    "Architecture diagrams that map which services publish and subscribe to events",
+    "The delivery status view for events routed across the bus"
+  ],
+  "faqs": [
+    {
+      "q": "What does an event bus icon represent?",
+      "a": "It represents one shared rail that every service taps into for events, so publishers and subscribers connect through a single route instead of direct links."
+    },
+    {
+      "q": "Where should the event bus icon appear in an interface?",
+      "a": "Use it wherever the shared rail is configured or shown: messaging settings, architecture diagrams and event delivery views."
+    }
+  ]
+}

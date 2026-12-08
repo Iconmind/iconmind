@@ -1,0 +1,24 @@
+{
+  "slug": "key-usage",
+  "sourceHash": "fb7eb48764533fa5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key usage icon for credential tracking",
+  "description": "Key usage icon stands for tracking how much a credential is being used, shown on API key dashboards and usage reports.",
+  "overview": "Key usage covers the question of how much a credential is actually being used, which matters to anyone building auth or API access into a product. It appears where teams review API key activity, spot keys that have gone quiet, and check credential usage before rotating or revoking access.",
+  "useCases": [
+    "The usage column of an API key list showing request counts per key",
+    "A credential usage report charting activity over the past month",
+    "The detail panel for a single key, with its last-used timestamp"
+  ],
+  "faqs": [
+    {
+      "q": "What does the key usage icon mean?",
+      "a": "It represents how much a credential is being used. The rising line in the key's bow signals usage or activity, so the icon fits screens that report API key or credential activity."
+    },
+    {
+      "q": "Where should a key usage icon appear in an auth interface?",
+      "a": "Place it next to usage figures for API keys and credentials: key lists, activity reports and detail panels that show how often a key has been used."
+    }
+  ]
+}

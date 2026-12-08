@@ -1,0 +1,24 @@
+{
+  "slug": "git-pull-request",
+  "sourceHash": "2b0992037b358ae8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Git pull request icon for proposed changes",
+  "description": "Use the Git pull request icon where changes are proposed for review, such as a pull request list or a merge request form.",
+  "overview": "A pull request is how a branch is offered back to the line it came from, so the work can be read, discussed and merged. In a product, the icon marks the places where that proposal lives: the list of open requests, the review screen and the merge action. Developers also search for it as a merge request when the same idea carries a different name.",
+  "useCases": [
+    "The open pull request count in a repository sidebar",
+    "A review screen showing proposed changes against the target branch",
+    "The merge button state on a request that has been approved"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Git pull request icon mean?",
+      "a": "It shows a branch offered back to the line it came from: changes proposed for review before they are merged."
+    },
+    {
+      "q": "Is a pull request the same as a merge request?",
+      "a": "The icon covers both names. People search for it as a merge request, and it marks the same step: proposed changes waiting for review."
+    }
+  ]
+}

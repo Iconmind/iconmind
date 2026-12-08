@@ -1,0 +1,24 @@
+{
+  "slug": "loop-step",
+  "sourceHash": "d05bd4e96883f7ba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Loop step icon for repeat and until automation",
+  "description": "The loop step icon marks a workflow action that repeats until a condition is done. It appears in automation builders and flow editors.",
+  "overview": "A loop step is the point in a workflow where an action runs again and again until a condition is done. For someone building a product, it is the marker that tells a flow to repeat rather than move on. It shows up in automation builders and flow editors, often where a step is set to iterate or run while a condition holds.",
+  "useCases": [
+    "The step palette of a workflow editor, as the block that repeats until a condition is met",
+    "A flow canvas node set to iterate over a list before the next step runs",
+    "The run history of an automation, marking the step that repeated until done"
+  ],
+  "faqs": [
+    {
+      "q": "What does a loop step mean in a workflow?",
+      "a": "It marks an action that runs again and again until a condition is done, so the flow repeats that step instead of moving straight to the next one."
+    },
+    {
+      "q": "When should I use the loop step icon instead of a plain step icon?",
+      "a": "Use it when the step is meant to repeat, such as a step set to iterate or to run while a condition holds. A plain step icon does not carry that meaning."
+    }
+  ]
+}

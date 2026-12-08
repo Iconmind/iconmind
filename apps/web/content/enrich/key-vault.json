@@ -1,0 +1,24 @@
+{
+  "slug": "key-vault",
+  "sourceHash": "3089c1d8df0b1600",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key vault icon for stored secrets",
+  "description": "The key vault icon stands for credentials kept locked away, and it appears on secrets managers and credential store screens.",
+  "overview": "A key vault is where a product keeps its secrets: keys, tokens and other credentials that must stay locked away from ordinary users. Teams building a security or auth area use the icon to label the screen or section that holds those stored secrets, so people can tell it apart from the places where credentials are entered or rotated.",
+  "useCases": [
+    "The secrets manager section of an admin console, listing stored keys",
+    "A credential store screen in a security settings page",
+    "The locked state shown next to a secret that only admins can open"
+  ],
+  "faqs": [
+    {
+      "q": "What does the key vault icon mean?",
+      "a": "It shows a vault door with a key inside, standing for credentials kept locked away. Use it wherever a product stores secrets, keys or tokens in a protected place."
+    },
+    {
+      "q": "Where should a key vault icon go in an interface?",
+      "a": "Put it on the screen or section that holds stored secrets, such as a secrets manager or credential store, rather than on the form where a credential is entered."
+    }
+  ]
+}

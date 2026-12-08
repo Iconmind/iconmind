@@ -1,0 +1,24 @@
+{
+  "slug": "composer-expand",
+  "sourceHash": "5ed78ecc862f5c9e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Composer expand icon for a larger input",
+  "description": "A composer expand icon marks the control that grows a writing input to fullscreen so there is more room for a longer message.",
+  "overview": "Composer expand covers the moment a short message box is not enough and the writing area needs to open up. In a product it usually sits as a control on the composer, letting someone move from a single-line input to a fullscreen editor without losing what they have typed.",
+  "useCases": [
+    "The expand control beside a chat message input",
+    "A fullscreen writing view opened from a comment box",
+    "The button that grows a short composer into a large editor"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Composer expand icon mean?",
+      "a": "It shows more room to write: the input grown to fullscreen. The icon marks the control that takes a composer from its small inline state to a larger editing view."
+    },
+    {
+      "q": "When should I use the Composer expand icon instead of a plain expand arrow?",
+      "a": "Use it where the action is specifically about growing a writing input, such as a message or comment composer. It ties the expand action to the editor rather than to a generic panel."
+    }
+  ]
+}

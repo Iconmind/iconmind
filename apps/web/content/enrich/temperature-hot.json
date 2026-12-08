@@ -1,0 +1,24 @@
+{
+  "slug": "temperature-hot",
+  "sourceHash": "0b5e540200b7c960",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hot icon for high temperature and heat",
+  "description": "Weather panels use the hot icon to mark a high temperature, giving a warm reading a quick visual cue beside the number.",
+  "overview": "Hot marks a high temperature, so a reading near the top of the scale can be recognised before the number is read. It appears on weather panels, in temperature readouts and in any status row where a warm value needs a visual cue. People also search for it as a high temperature symbol.",
+  "useCases": [
+    "The current conditions block of a weather app, beside today's high",
+    "A temperature readout on a dashboard that flags readings above a set level",
+    "The warm end of a temperature scale in a settings or status view"
+  ],
+  "faqs": [
+    {
+      "q": "What does the hot icon mean?",
+      "a": "It stands for a high temperature: the thermometer column sits near the top, so the icon reads as hot, warm or a high reading at a glance."
+    },
+    {
+      "q": "Where should a hot icon appear in an interface?",
+      "a": "Anywhere a temperature is shown and a warm value needs a quick cue, such as a current conditions block, a temperature readout or the warm end of a scale."
+    }
+  ]
+}

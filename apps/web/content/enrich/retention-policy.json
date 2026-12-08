@@ -1,0 +1,24 @@
+{
+  "slug": "retention-policy",
+  "sourceHash": "53576c8d6491eaa6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retention policy icon for data expiry",
+  "description": "The retention policy icon stands for a keep-for period before data is deleted. It marks TTL and delete-after settings.",
+  "overview": "A retention policy decides how long data stays before it is deleted, so anyone building storage or pipeline screens needs a clear way to mark that rule. The icon labels the setting where a team sets a keep-for period, a TTL or a delete-after rule on a table, bucket or log stream. It also appears in review screens where someone checks which datasets have an expiry rule attached.",
+  "useCases": [
+    "The TTL field on a table settings panel where a keep-for period is entered",
+    "A storage bucket configuration screen showing the delete-after rule for objects",
+    "The data quality review list that flags datasets with no expiry rule set"
+  ],
+  "faqs": [
+    {
+      "q": "What does a retention policy icon mean?",
+      "a": "It stands for the rule that sets how long data is kept before it is deleted, often written as a TTL or a delete-after period on a table, bucket or log stream."
+    },
+    {
+      "q": "Where should the retention policy icon appear in a product?",
+      "a": "Put it next to TTL and expiry fields, on storage configuration screens, and in lists that show which datasets have a keep-for rule attached."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "model-family",
+  "sourceHash": "db9b72c550d71eae",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model family icon for model variants",
+  "description": "Model family icon stands for a base model and the variants that descend from it, used where teams compare model sizes and lineage.",
+  "overview": "A model family groups one base model with the variants that descend from it, so people can see how sizes and versions relate. Product screens use it wherever a lineage tree or model picker has to show that relationship at a glance.",
+  "useCases": [
+    "The model picker in an AI playground, grouping a base model with its variants",
+    "A lineage tree view on a model comparison page",
+    "The header of a model card that lists its sizes and descendants"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model family icon represent?",
+      "a": "It shows a base model and its several descendants as a lineage tree, so the relationship between one model and its variants is visible in a single mark."
+    },
+    {
+      "q": "Where does a model lineage icon belong in a product?",
+      "a": "Anywhere a base model and its variants are listed together, such as a model picker, a comparison page or a model card that names the sizes in the family."
+    }
+  ]
+}

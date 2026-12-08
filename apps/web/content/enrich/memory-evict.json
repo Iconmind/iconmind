@@ -1,0 +1,24 @@
+{
+  "slug": "memory-evict",
+  "sourceHash": "319b02b2afb024ac",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Evict memory icon for cache limits",
+  "description": "Eviction controls and cache capacity limits use the Evict memory icon to show a stored item being pushed out to make room.",
+  "overview": "Eviction is the rule that decides which stored item leaves a cache when capacity runs out, and the Evict memory icon marks that decision wherever it is configured or reported. Product teams use it on cache settings screens, in memory panels that show pressure, and beside log entries that record what was pushed out. Searchers also reach this page through the phrase memory eviction.",
+  "useCases": [
+    "The capacity limit field on a cache settings screen",
+    "A memory pressure banner in an AI context panel",
+    "Log rows that record which entry was pushed out of the cache"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Evict memory icon mean?",
+      "a": "It shows an arrow leaving over a tray, a memory pushed out to make room. In an interface it marks the point where a stored item is removed from a cache so new data can take its place."
+    },
+    {
+      "q": "Where does a memory eviction control belong in a product?",
+      "a": "Beside the setting that caps how much a cache holds, in a panel that reports memory pressure, or next to log entries that list what was pushed out and when."
+    }
+  ]
+}

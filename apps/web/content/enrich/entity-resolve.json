@@ -1,0 +1,24 @@
+{
+  "slug": "entity-resolve",
+  "sourceHash": "94d2aaa82f7e7231",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Entity resolve icon for record matching",
+  "description": "Matching records to one identity is what the Entity resolve icon marks, and it sits in data quality tools and merge review screens.",
+  "overview": "Entity resolution is the step where two spellings of a name are recognised as one person, and the records are matched to a single identity. For a team building a product, the icon marks the screens where that matching is reviewed, confirmed or undone. It also fits data quality reports that count how many records were merged.",
+  "useCases": [
+    "The merge review queue in a data quality tool, where two records are confirmed as one person",
+    "A record matching report showing how many entries were matched to a single identity",
+    "The duplicate check step of an import, when two spellings of a name are flagged as the same entity"
+  ],
+  "faqs": [
+    {
+      "q": "What does entity resolution mean in a data tool?",
+      "a": "It means deciding that two records, such as two spellings of a name, describe the same person, and matching them to one identity."
+    },
+    {
+      "q": "When should the Entity resolve icon appear in an interface?",
+      "a": "Use it wherever records are matched, merged or reviewed as one identity, such as a merge queue, a matching report or a duplicate check during import."
+    }
+  ]
+}

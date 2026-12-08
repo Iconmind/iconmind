@@ -1,0 +1,24 @@
+{
+  "slug": "canary-prompt",
+  "sourceHash": "4a7b2f52dea8a576",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Canary prompt icon for leak detection checks",
+  "description": "Canary prompt icon: a planted instruction whose answer shows up where it should not, used in model safety checks.",
+  "overview": "A canary prompt is an instruction planted on purpose so that its answer turns up somewhere it should not. For a team building with language models, it is a way to notice when text from one place, such as a system prompt or a private document, reaches a place it was never meant to go. It shows up in evaluation runs, safety dashboards and review notes about leak detection.",
+  "useCases": [
+    "The evaluation results panel that flags a canary string appearing in model output",
+    "A safety review checklist item for planted prompts in a system prompt",
+    "The alert row in a monitoring dashboard when a leak detection prompt is answered"
+  ],
+  "faqs": [
+    {
+      "q": "What does a canary prompt icon mean?",
+      "a": "It marks a prompt planted on purpose so that its answer shows up where it should not, which makes a leak visible to the team running the check."
+    },
+    {
+      "q": "Where does a canary prompt appear in a product?",
+      "a": "In evaluation tooling, safety dashboards and review notes, next to results or alerts about a planted prompt or canary string."
+    }
+  ]
+}

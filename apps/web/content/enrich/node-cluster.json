@@ -1,0 +1,24 @@
+{
+  "slug": "node-cluster",
+  "sourceHash": "a8374a793e15ddaa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Node cluster icon for fleet and group views",
+  "description": "A node cluster icon shows machines grouped to act as one system, used in fleet views and group status panels.",
+  "overview": "A node cluster means several machines are treated as a single system, so a product has to show them as one unit while still letting people look inside. It appears in cloud and compute tooling wherever a fleet is listed, grouped or checked for health, and it helps people read many nodes as one before they drill into individual machines.",
+  "useCases": [
+    "The fleet overview panel that lists every cluster a team runs",
+    "A group status row showing whether the machines in a cluster are healthy",
+    "The capacity summary on a compute dashboard that totals a cluster as one system"
+  ],
+  "faqs": [
+    {
+      "q": "What does a node cluster icon mean?",
+      "a": "It stands for machines grouped together to act as one system, so it is used wherever a product shows a fleet or group of nodes as a single unit."
+    },
+    {
+      "q": "When should I use the node cluster icon instead of a single node icon?",
+      "a": "Use it when the thing on screen is a group of machines managed as one system, such as a fleet list or a cluster status row, rather than one machine."
+    }
+  ]
+}

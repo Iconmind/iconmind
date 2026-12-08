@@ -1,0 +1,24 @@
+{
+  "slug": "database-arrow-down",
+  "sourceHash": "b1b798027c91a947",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Database arrow down icon for data import",
+  "description": "The database arrow down icon marks an action that pulls records into a store, used on import screens and load controls.",
+  "overview": "For anyone building a data product, this icon signals movement into storage: records arriving from a file, an API or another system. It belongs on the control or step where data is pulled in, so the direction of the action is clear before anyone clicks. Teams also search for it as load data when labelling a job or a batch that fills a table.",
+  "useCases": [
+    "The import step of a data pipeline wizard, where a source file is loaded into a table",
+    "A toolbar button on a table view that pulls records from an external system",
+    "The status row of a running load job that shows rows arriving in the store"
+  ],
+  "faqs": [
+    {
+      "q": "What does the database arrow down icon mean?",
+      "a": "It shows an import into a store: an arrow pointing down onto a database, standing for pulling data in from another source."
+    },
+    {
+      "q": "When should I use it instead of a plain database icon?",
+      "a": "Use it on actions and steps that bring records into storage, such as an import button or a load job, and keep the plain database icon for the store itself."
+    }
+  ]
+}

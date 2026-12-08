@@ -1,0 +1,24 @@
+{
+  "slug": "dead-code-check",
+  "sourceHash": "e9a3b5ffba5da158",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dead code check icon for unused code",
+  "description": "The dead code check icon marks code nothing calls any more, so teams can flag unused and unreachable blocks before cleanup.",
+  "overview": "Dead code is anything in a codebase that nothing calls any more: unused functions, unreachable branches, exports nobody imports. For a team building a product, marking that code makes cleanup decisions visible instead of leaving them to guesswork. It shows up in lint and analysis reports, code review threads and dependency tools that list what can be removed.",
+  "useCases": [
+    "The unused exports list in a codebase analysis report",
+    "A review comment flagging a function nothing calls any more",
+    "The unreachable branch warning in a lint results panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dead code check icon mean?",
+      "a": "It marks code that nothing calls any more, such as unused functions, unreachable branches or exports no file imports. The struck-through bracket pair signals a block that can be removed."
+    },
+    {
+      "q": "Where should a dead code check icon appear in a developer tool?",
+      "a": "In places that report or act on unused code: analysis reports, lint warnings, review comments and cleanup lists. It tells a reader the flagged block is unused rather than broken."
+    }
+  ]
+}

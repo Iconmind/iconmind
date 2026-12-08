@@ -1,0 +1,24 @@
+{
+  "slug": "dashboard-variable",
+  "sourceHash": "65ca495ab6da4fdf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dashboard variable icon for panel filters",
+  "description": "The dashboard variable icon stands for one value that every panel reads, so a picker in the header can retarget a whole view at once.",
+  "overview": "A dashboard variable is a single value held at the top of a view and read by every panel below it. Teams use it so one choice, such as an environment or a region, retargets the whole dashboard instead of each chart separately. In a product it appears in the header bar of an analytics screen, next to the controls that scope what the panels show.",
+  "useCases": [
+    "The header picker on an analytics dashboard that sets the environment every panel reads",
+    "A template variable editor where an admin defines the values a selector offers",
+    "The empty state shown when a dashboard variable has no value selected yet"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dashboard variable actually do?",
+      "a": "It holds one value that every panel on the dashboard reads. Change it in the picker under the header and the panels update to match, instead of editing each chart on its own."
+    },
+    {
+      "q": "Is a dashboard variable the same as a dropdown?",
+      "a": "A dropdown is one way to render the picker. The variable is the shared value itself, which the picker sets and the panels read, so the same variable can appear as a selector or another control."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "owasp",
+  "sourceHash": "7c45367184b629b3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "OWASP list icon for common vulnerabilities",
+  "description": "Use the OWASP list icon on a checklist screen where a team tracks the common vulnerabilities that come up most in its applications.",
+  "overview": "For a product team, the OWASP list is the shared record of the flaws that come up most, kept where engineers and reviewers can work through it. It shows up in security dashboards, review checklists and audit reports, usually next to a count of open items or a status per category. People also search for it as the OWASP top 10 when they want the ranked set rather than a single finding.",
+  "useCases": [
+    "The checklist panel of a security dashboard that tracks open items by category",
+    "A pull request review template listing the common vulnerabilities to confirm",
+    "The audit report section that summarises findings against the OWASP top 10"
+  ],
+  "faqs": [
+    {
+      "q": "What does the OWASP list icon represent?",
+      "a": "It represents the OWASP list, the flaws that come up most in web applications, drawn as a clipboard with a bulleted list."
+    },
+    {
+      "q": "Where should the OWASP list icon go in an interface?",
+      "a": "Place it on checklist screens, security dashboards and audit reports where a team tracks common vulnerabilities, so the list is easy to find."
+    }
+  ]
+}

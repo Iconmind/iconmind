@@ -1,0 +1,24 @@
+{
+  "slug": "auto-increment",
+  "sourceHash": "ffc7e52bb8cc0d25",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Auto increment icon for generated id columns",
+  "description": "Auto increment icon: a column that fills its own id, one higher each time, shown in table and schema views.",
+  "overview": "Auto increment describes a column that generates its own value, one higher with each new row, so records get a unique id without manual entry. You see it in table design views, column settings and schema diagrams where identity behaviour is defined.",
+  "useCases": [
+    "The identity column setting in a table design view",
+    "A serial column marked in a database schema diagram",
+    "The generated id field shown in a new row preview"
+  ],
+  "faqs": [
+    {
+      "q": "What does an auto increment column do?",
+      "a": "It fills its own id, one higher each time a row is added, so each record gets a unique value without anyone typing it."
+    },
+    {
+      "q": "When would I use the Auto increment icon in a schema editor?",
+      "a": "Place it beside a column to show that the database generates its value, which helps when reading table definitions and identity settings."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "arrow-right-to-line",
+  "sourceHash": "49c291adda1d96c0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Arrow right to line icon for last page and end",
+  "description": "The arrow right to line icon marks the control that jumps to the very end, used in pagination and list navigation.",
+  "overview": "Arrow right to line means the end of a sequence: the last page, the final row, the finish of a step. In a product it appears wherever people need to skip ahead to the end rather than move one step at a time, so it usually sits beside a first, previous and next control in the same group. Pair it with its left-facing counterpart so the two ends of a pager read consistently.",
+  "useCases": [
+    "The last page button in a table pager beside the first and next controls",
+    "A go to end link in a long activity feed or log viewer",
+    "The finish step control in a multi-step setup wizard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the arrow right to line icon mean?",
+      "a": "It shows an arrow pointing right at a line, which reads as go to the very end: the last page, the last item or the finish of a sequence."
+    },
+    {
+      "q": "Where should a go to end control sit in a pager?",
+      "a": "Place it at the right edge of the pager group, after the next control, and mirror it with an arrow left to line at the left edge so both ends of the sequence are easy to reach."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "slowly-changing-dimension",
+  "sourceHash": "e26efa9cc3196f47",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Slowly changing dimension icon for history",
+  "description": "Keeping the old row when a label changes is what the slowly changing dimension icon stands for in a data model.",
+  "overview": "A slowly changing dimension is the modelling choice that keeps the old row when a label changes, so history still reads right. For anyone building a product on a warehouse, it decides whether a past report shows the label as it was at the time. It shows up in data model diagrams, schema docs and the settings where versioned labels are configured.",
+  "useCases": [
+    "The dimension table diagram in a data model document, marking the row kept for history",
+    "A schema settings panel where versioned labels are turned on for a dimension",
+    "The data dictionary entry explaining how a renamed label keeps its old row"
+  ],
+  "faqs": [
+    {
+      "q": "What does the slowly changing dimension icon mean?",
+      "a": "It stands for keeping the old row when a label changes, so history still reads right. The icon marks the place in a data model where that versioned record is kept."
+    },
+    {
+      "q": "Is this icon the same as SCD type 2?",
+      "a": "It is searched as scd type 2 and dimension history. The concept it shows is the old row kept when a label changes, which is how versioned labels are recorded in a dimension."
+    }
+  ]
+}

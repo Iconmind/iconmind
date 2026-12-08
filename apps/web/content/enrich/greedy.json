@@ -1,0 +1,24 @@
+{
+  "slug": "greedy",
+  "sourceHash": "43eee4ff2626a272",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Greedy decoding icon for top-one token pick",
+  "description": "Pick the likeliest next token every time: the greedy decoding icon marks that deterministic top-one setting.",
+  "overview": "Greedy decoding means the model always takes the likeliest next token, so the same prompt gives the same output each run. For people building inference tools, it is the baseline choice to offer next to sampling controls, and it pairs naturally with argmax and temperature zero settings. It shows up wherever generation settings are configured or explained.",
+  "useCases": [
+    "The decoding strategy selector in a model playground, with greedy decoding listed as the top-one option",
+    "A generation settings panel where temperature zero is set for repeatable output",
+    "An inference log view that labels each run as deterministic single path decoding"
+  ],
+  "faqs": [
+    {
+      "q": "What does greedy decoding mean in an inference setting?",
+      "a": "It means the model always takes the likeliest next token at each step. The result is deterministic and top-one: the same prompt produces the same output, which is why it is also called argmax or temperature zero decoding."
+    },
+    {
+      "q": "When should a team choose greedy decoding over sampling?",
+      "a": "Choose it when output needs to be repeatable, such as testing a prompt or logging a run you may compare later. Sampling suits cases where varied wording is wanted instead of a single path."
+    }
+  ]
+}

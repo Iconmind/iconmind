@@ -1,0 +1,24 @@
+{
+  "slug": "composer-attach",
+  "sourceHash": "0476071ef789ee4a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Composer attach icon for file uploads",
+  "description": "A file clipped to a message is what the Composer attach icon stands for. It sits in the toolbar of a chat or mail composer.",
+  "overview": "Composer attach covers the moment a person adds a file to a message they are still writing. In a product, it labels the control that opens a file picker from the composer toolbar, and it can also mark the point where a chosen file appears as a pending attachment before sending. People often search for it as a paperclip.",
+  "useCases": [
+    "The paperclip button in a chat composer toolbar that opens the file picker",
+    "A pending attachment chip above the send button, showing a file waiting to go out",
+    "The add attachment control in an email draft window"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Composer attach icon mean?",
+      "a": "It stands for adding a file to a message that is being written, so the file travels with the message when it is sent. It is the paperclip control people look for in a composer toolbar."
+    },
+    {
+      "q": "Where should the Composer attach icon appear in an interface?",
+      "a": "Place it in the toolbar of a message composer, next to the send control, and use the same mark on any pending attachment shown before the message goes out."
+    }
+  ]
+}

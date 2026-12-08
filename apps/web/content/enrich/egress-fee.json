@@ -1,0 +1,24 @@
+{
+  "slug": "egress-fee",
+  "sourceHash": "4b92be91e36f59e5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Egress fee icon for cloud exit charges",
+  "description": "Egress fee icon stands for the charge on data moving out of a cloud network. It appears in billing summaries and cost breakdowns.",
+  "overview": "Egress fees are the charges that apply when data moves out of a cloud provider's network, and they often catch teams by surprise because the outbound direction is the costly one. For anyone building a product, the concept matters when transfer costs need to be visible before they reach an invoice. It shows up in billing dashboards, cost breakdowns and budget alerts.",
+  "useCases": [
+    "The outbound transfer line of a monthly cloud billing summary",
+    "A cost breakdown panel that separates storage, compute and transfer out",
+    "The budget alert that fires when leaving charges pass a set threshold"
+  ],
+  "faqs": [
+    {
+      "q": "What does an egress fee mean in cloud billing?",
+      "a": "It is the charge a cloud provider applies when data leaves its network. The outbound direction is the expensive one, so transfer out is tracked separately from storage and compute."
+    },
+    {
+      "q": "Where should an egress fee icon appear in a cost dashboard?",
+      "a": "Next to any line item that covers data transfer out, such as a billing summary row, a cost breakdown panel or a budget alert. Keeping it on those rows makes the leaving charge easy to spot."
+    }
+  ]
+}

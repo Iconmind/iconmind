@@ -1,0 +1,24 @@
+{
+  "slug": "hard-limit",
+  "sourceHash": "b087e3f07d303a95",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hard limit icon for quota and cap states",
+  "description": "A hard limit icon stands for a cap that is enforced rather than advisory, shown where usage meets its ceiling in a plan or quota view.",
+  "overview": "A hard limit is a cap that is enforced, not a warning: once usage reaches it, further requests are refused until the limit is raised or the period resets. Teams building plans, quotas or spending controls use this symbol to separate a firm ceiling from a soft alert. It shows up in usage dashboards, billing settings and error states where a request was blocked at the limit.",
+  "useCases": [
+    "The usage meter on a billing page when a plan reaches its enforced cap",
+    "An error state shown after a request is blocked at the limit",
+    "The quota settings row where an admin sets a hard cap for a workspace"
+  ],
+  "faqs": [
+    {
+      "q": "What does a hard limit mean compared with a soft limit?",
+      "a": "A hard limit is enforced: once usage reaches the cap, further requests are refused. A soft limit only warns, so work can continue past it."
+    },
+    {
+      "q": "Where should the hard limit icon appear in a product?",
+      "a": "Next to quota figures, on usage meters and in the error shown when a request is blocked at the limit, so the enforced cap is clear at a glance."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "list-indent-increase",
+  "sourceHash": "be9d149c06b9de95",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "List indent increase icon for deeper nesting",
+  "description": "Nesting a list item one level deeper is the job the list indent increase icon marks on toolbar and menu controls.",
+  "overview": "When a product lets people build ordered or unordered lists, someone eventually needs to push an item one level deeper under the one above it. The list indent increase icon marks that action, the counterpart to the control that pulls an item back out. It turns up in editor toolbars, right-click menus and outline panels where nesting is part of the work.",
+  "useCases": [
+    "The indent button in a rich text editor toolbar, next to the outdent control",
+    "A right-click context menu entry for nesting a selected list item",
+    "The outline panel of a notes app, where a row moves under its parent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the list indent increase icon mean?",
+      "a": "It marks the action that pushes a list item one level deeper, nesting it under the item above. It is the opposite of the control that decreases indent."
+    },
+    {
+      "q": "Where does the increase indent control usually appear?",
+      "a": "Most often in an editor toolbar beside the decrease indent button, in a context menu for a selected list item, or in an outline panel where rows can be nested."
+    }
+  ]
+}

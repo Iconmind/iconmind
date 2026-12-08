@@ -1,0 +1,24 @@
+{
+  "slug": "overlap",
+  "sourceHash": "226b1ec450be016f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Overlap icon for shared intersection regions",
+  "description": "Overlap icon for the shared intersection where two conditions are both true at once, used in filters and layout panels.",
+  "overview": "Overlap marks the shared intersection: the region where two conditions, sets or layers are true at once. In a product it shows up wherever a person has to see what two things have in common, such as a filter that combines two criteria or a layout panel that shows where two areas meet. Developers also search for it as intersect or intersection when labelling the shared region of a diagram.",
+  "useCases": [
+    "The combined filter chip that shows results matching two criteria at once",
+    "A layout panel marking where two regions meet on the canvas",
+    "The summary row of a comparison table that lists shared attributes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the overlap icon mean?",
+      "a": "It stands for the shared intersection, the place where both conditions are true at once. Use it wherever a screen needs to show what two sets or layers have in common."
+    },
+    {
+      "q": "When should I use overlap instead of a plain intersect symbol?",
+      "a": "The icon covers the same idea: the shared region where two things meet. Reach for it when the label is about the area both share rather than a single crossing point."
+    }
+  ]
+}

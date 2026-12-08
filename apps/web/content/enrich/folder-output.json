@@ -1,0 +1,24 @@
+{
+  "slug": "folder-output",
+  "sourceHash": "809662d4a67118dc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder output icon for export directories",
+  "description": "The folder output icon marks the directory where a build, export or script writes its files, shown in settings and file browsers.",
+  "overview": "A folder output icon marks the place where work lands: the directory a build, export or script writes its files into. In a product it appears wherever a user chooses or confirms a destination, so the path is easy to read at a glance. Developers often call this the output folder or the dist directory, and the icon gives that setting a consistent mark across screens.",
+  "useCases": [
+    "The destination field in a project's build settings panel",
+    "An export dialog where the user picks the folder for generated files",
+    "A file browser row showing the dist directory after a build completes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder output icon mean?",
+      "a": "It stands for a directory that receives files produced by a build, an export or a script, rather than a folder the user fills by hand."
+    },
+    {
+      "q": "Where should the folder output icon appear in an interface?",
+      "a": "Next to any setting, field or dialog that names the destination for generated files, such as build settings, export dialogs and file browser rows."
+    }
+  ]
+}

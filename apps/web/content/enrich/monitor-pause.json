@@ -1,0 +1,24 @@
+{
+  "slug": "monitor-pause",
+  "sourceHash": "065236b44e22fbf0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Monitor pause icon for paused playback",
+  "description": "The monitor pause icon marks a screen where playback is held, used on media players and status panels to show the display is paused.",
+  "overview": "Monitor pause covers the state where playback on a display is held rather than running. For a product team it is a status signal: it tells someone that the screen has stopped and nothing is advancing. It appears on media players, playback status panels and anywhere a display can be paused and resumed.",
+  "useCases": [
+    "The playback status area of a media player showing a held screen",
+    "A control bar button that pauses the current display",
+    "The device list row for a screen whose playback is paused"
+  ],
+  "faqs": [
+    {
+      "q": "What does the monitor pause icon mean?",
+      "a": "It stands for a screen with a pause mark on it, meaning playback on that display is held rather than running."
+    },
+    {
+      "q": "When should I use the monitor pause icon instead of a plain pause icon?",
+      "a": "Use it when the paused thing is the display itself, such as a screen in a device list or a playback status panel, so the state reads as screen pause rather than a general hold."
+    }
+  ]
+}

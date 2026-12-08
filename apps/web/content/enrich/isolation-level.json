@@ -1,0 +1,24 @@
+{
+  "slug": "isolation-level",
+  "sourceHash": "a1f890e2259dc3cf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Isolation level icon for concurrent reads",
+  "description": "An isolation level icon marks how much of one transaction another can see. It fits controls for read committed and repeatable read.",
+  "overview": "Isolation level describes how much of one transaction another transaction is allowed to see while both run at the same time. For anyone building a product on a relational database, it is the setting that trades visibility against concurrency, so read committed, repeatable read and serializable each change what a query can observe. It shows up in connection settings, database configuration screens and admin panels where a team picks the level for a session or a whole application.",
+  "useCases": [
+    "The transaction settings panel where a session picks read committed or serializable",
+    "A database configuration screen listing the default isolation level for new connections",
+    "The admin view that shows which level each running transaction uses"
+  ],
+  "faqs": [
+    {
+      "q": "What does an isolation level control?",
+      "a": "It sets how much of one transaction another transaction is allowed to see while both are running, which is the difference between read committed, repeatable read and serializable."
+    },
+    {
+      "q": "Where should the isolation level icon appear in an interface?",
+      "a": "Next to any control that sets or reports the level, such as a connection settings panel, a database configuration form or a list of running transactions."
+    }
+  ]
+}

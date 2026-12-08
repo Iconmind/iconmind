@@ -1,0 +1,24 @@
+{
+  "slug": "circuit-open",
+  "sourceHash": "c9c9568e91d44595",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Circuit open icon for tripped breaker states",
+  "description": "A circuit open icon signals that a breaker tripped and calls are no longer sent, used in health panels and fail fast states.",
+  "overview": "For teams building services, a circuit open state means the breaker has tripped and requests stop going to a dependency that keeps failing, so the system fails fast instead of waiting on timeouts. It shows up in health dashboards, service status panels and incident timelines, where the open state sits next to closed and half-open.",
+  "useCases": [
+    "The service health panel that lists each dependency and its breaker state",
+    "A status badge on an incident timeline marking when the breaker tripped",
+    "The fail fast state shown on a request dashboard when calls are cut off"
+  ],
+  "faqs": [
+    {
+      "q": "What does a circuit open icon mean?",
+      "a": "It represents a circuit breaker that has tripped open, so the switch blade is lifted away from its contact and calls to the failing dependency are stopped."
+    },
+    {
+      "q": "When should the circuit open state be shown in a UI?",
+      "a": "Show it once the breaker has tripped and traffic is no longer sent to the failing service, so people reading the screen know calls are being cut off rather than retried."
+    }
+  ]
+}

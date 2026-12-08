@@ -1,0 +1,24 @@
+{
+  "slug": "fleet-cluster",
+  "sourceHash": "f1a7a81f85d22e48",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fleet icon for multi-cluster fleet management",
+  "description": "Fleet icon: it marks multi-cluster management, shown on screens where many clusters are governed together.",
+  "overview": "Fleet covers the case where a team runs more than one cluster and treats the whole set as a single unit to govern. In a product it shows up in orchestration dashboards, cluster inventories and admin views where someone needs to see the group rather than a single node. People also search for it as cluster fleet when they want a symbol for that grouping.",
+  "useCases": [
+    "The cluster inventory header on an orchestration dashboard that lists every registered cluster",
+    "A multi-cluster admin screen where an operator selects which clusters to act on",
+    "The empty state shown before a team registers its first set of clusters"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Fleet icon mean?",
+      "a": "It stands for many clusters managed as one fleet. The drawing shows a cluster grid whose last cell trails off, pointing to more clusters than the grid can hold, all governed together."
+    },
+    {
+      "q": "Where should a fleet icon appear in a dashboard?",
+      "a": "Use it wherever the subject is the group of clusters rather than one cluster: the inventory header, a multi-cluster admin screen, or the empty state before any clusters are registered."
+    }
+  ]
+}

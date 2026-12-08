@@ -1,0 +1,24 @@
+{
+  "slug": "dose-taken",
+  "sourceHash": "91d05f4ab873a228",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dose taken icon for medication tracking apps",
+  "description": "A dose taken icon marks a scheduled medicine as done, so a tracker or reminder screen can show the entry as ticked off.",
+  "overview": "For anyone building a health or care product, dose taken is the state that closes the loop on a scheduled medicine: the entry is ticked off and no longer needs a reminder. It shows up in medication trackers, reminder lists and daily care logs, where a person or a carer confirms that a dose was done.",
+  "useCases": [
+    "The confirm step in a daily medication reminder, after the user taps to log a dose",
+    "A completed row in a carer's shift log of medicines given to a resident",
+    "The history view of a tracker, marking each entry that was ticked off"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dose taken icon mean?",
+      "a": "It shows that a scheduled dose has been ticked off, so the entry reads as done rather than still due."
+    },
+    {
+      "q": "When should a medication tracker show this icon?",
+      "a": "After the user confirms a dose, the row can switch to this icon so the reminder list shows the entry as done."
+    }
+  ]
+}

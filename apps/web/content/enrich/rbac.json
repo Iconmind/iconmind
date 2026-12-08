@@ -1,0 +1,24 @@
+{
+  "slug": "rbac",
+  "sourceHash": "cfccbeae7af22afc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Role-based access icon for roles and grants",
+  "description": "Role-based access icon stands for granting what a kind of person may do by role, used where admins assign permissions.",
+  "overview": "Role-based access means deciding what a kind of person may do and granting it through a role rather than one account at a time. In a product it appears wherever admins define roles, assign people to them and check who holds which permissions. Teams also reach for it when they talk about least privilege, the practice of granting only what a role needs.",
+  "useCases": [
+    "The role editor where an admin picks which permissions a role carries",
+    "A member row in the team settings table showing the assigned role",
+    "The access review screen listing who holds each grant"
+  ],
+  "faqs": [
+    {
+      "q": "What does the role-based access icon mean?",
+      "a": "It represents role-based access control: what a kind of person may do, granted by role rather than set per account."
+    },
+    {
+      "q": "Where does this icon belong in an admin interface?",
+      "a": "Next to role lists, permission pickers and member tables, marking the places where access is granted or reviewed."
+    }
+  ]
+}

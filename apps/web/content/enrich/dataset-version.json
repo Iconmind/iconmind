@@ -1,0 +1,24 @@
+{
+  "slug": "dataset-version",
+  "sourceHash": "5fc67c75098e1acc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dataset version icon for data snapshots",
+  "description": "A dataset version icon marks a stored snapshot of data as it was at a point in time, shown in lineage views and version pickers.",
+  "overview": "A dataset version represents the data exactly as it was at a given point, kept as a snapshot in the lineage so you can trace what a model or report was built on. In a product it appears wherever people compare, select or audit data states, such as version pickers and lineage graphs. Teams often search for it as a data snapshot when they need to point at one frozen copy of a table.",
+  "useCases": [
+    "The version picker on a dataset detail page, listing each stored snapshot",
+    "A lineage graph node marking the snapshot a training run consumed",
+    "The history panel entry that records when a data copy was taken"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dataset version icon mean?",
+      "a": "It stands for a dataset version: the data exactly as it was, kept as a snapshot in the lineage so the state at that point can be traced."
+    },
+    {
+      "q": "Where should a dataset version icon appear in an interface?",
+      "a": "Use it wherever a snapshot is referenced: version pickers, lineage graph nodes, history panels and audit views that list stored copies of data."
+    }
+  ]
+}

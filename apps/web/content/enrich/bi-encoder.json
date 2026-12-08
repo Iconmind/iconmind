@@ -1,0 +1,24 @@
+{
+  "slug": "bi-encoder",
+  "sourceHash": "87da9ec5aaec75f1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bi-encoder icon for two-tower retrieval models",
+  "description": "Search settings use the Bi-encoder icon to stand for separate query and document encoders whose vectors are compared after embedding.",
+  "overview": "A bi-encoder encodes queries and documents with separate towers, so each side becomes a vector that can be compared after embedding. Teams building retrieval pipelines use it to name the model stage that turns text into searchable vectors. In a product it appears wherever a search or RAG configuration names its embedding model, and in diagrams that show the query and document paths running apart until the comparison step.",
+  "useCases": [
+    "The embedding model field in a RAG pipeline configuration panel",
+    "A retrieval architecture diagram showing query and document towers",
+    "The model selector on a vector search index settings page"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bi-encoder do in retrieval?",
+      "a": "It embeds queries and documents with separate encoders, then compares the resulting vectors. The two towers work apart, so document vectors can be built ahead of time and reused for each query."
+    },
+    {
+      "q": "How is a bi-encoder different from a cross-encoder?",
+      "a": "A bi-encoder encodes query and document separately and compares their vectors afterwards. A cross-encoder reads both together in one pass, which is slower but can score a pair more directly."
+    }
+  ]
+}

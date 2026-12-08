@@ -1,0 +1,24 @@
+{
+  "slug": "openapi",
+  "sourceHash": "c497efd60de1aaa2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "OpenAPI icon for API specification documents",
+  "description": "The OpenAPI icon stands for the document that lists an API's endpoints and schemas, seen in developer portals and spec viewers.",
+  "overview": "For a team building a product, the OpenAPI document is the written contract for an API: its endpoints, request and response schemas, and the details clients rely on. The icon marks that contract wherever developers read or download it, such as a spec viewer, a docs sidebar or a repository file list. People also search for it as a swagger spec, so it often labels the YAML file itself.",
+  "useCases": [
+    "The spec download button on an API reference page",
+    "A file row for the YAML document in a repository browser",
+    "The endpoint list header in an interactive API explorer"
+  ],
+  "faqs": [
+    {
+      "q": "What does the OpenAPI icon represent?",
+      "a": "It represents the OpenAPI document, the Swagger specification that describes an API's endpoints and schemas. Use it wherever that description is shown, linked or downloaded."
+    },
+    {
+      "q": "Where should the OpenAPI icon appear in API docs?",
+      "a": "Place it next to links to the specification file, in a spec viewer header, or beside the endpoint list it describes, so readers can tell the contract from the reference content around it."
+    }
+  ]
+}

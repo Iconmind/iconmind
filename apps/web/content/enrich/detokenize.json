@@ -1,0 +1,24 @@
+{
+  "slug": "detokenize",
+  "sourceHash": "a07a49b646b444a6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Detokenise icon for joining tokens into text",
+  "description": "Detokenise icon marks the step where token pieces are joined back into a sentence, common in model output views.",
+  "overview": "Detokenise covers the step where the token pieces a model emits are joined back into a sentence a person can read. In a product it appears wherever raw token output is shown next to the assembled text, such as an inference output panel or a token viewer. Developers also search for it as detokenization when they document how the pipeline turns model output back into text.",
+  "useCases": [
+    "The output panel of an inference playground, beside the raw token list",
+    "A token viewer tool that shows each piece and the joined sentence side by side",
+    "The step label in a pipeline diagram where model output becomes readable text"
+  ],
+  "faqs": [
+    {
+      "q": "What does detokenise mean for model output?",
+      "a": "It is the step that takes the token pieces a model produces and joins them back into a sentence. The icon marks that step in output panels and token viewers."
+    },
+    {
+      "q": "When should I show the Detokenise icon instead of a token icon?",
+      "a": "Use it where the assembled text is the result, such as the joined sentence in an output panel. Keep token-level views for the individual pieces before they are joined."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "follow-up-review",
+  "sourceHash": "0a47913c7be368fe",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Follow-up review icon for action checks",
+  "description": "A follow-up review icon stands for checking back weeks later that agreed actions were done. It appears in incident action lists.",
+  "overview": "A follow-up review is the later pass over an incident, weeks after the fix, to confirm the agreed actions actually happened. For teams building incident tooling it is a distinct state: not the live response, but the scheduled check back. It shows up in action trackers, post-incident timelines and review queues where someone records whether each item was done.",
+  "useCases": [
+    "The action tracker row that marks an incident item as due for its 30 day review",
+    "A post-incident timeline entry for the scheduled check back on open actions",
+    "The review queue where an owner records that follow-up actions were completed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a follow-up review icon mean?",
+      "a": "It represents a check made weeks after an incident to confirm the agreed actions were carried out, rather than the response itself."
+    },
+    {
+      "q": "Where does a follow-up review icon belong in an incident tool?",
+      "a": "Alongside action items and post-incident timelines, marking the point where someone checks back that each action was done."
+    }
+  ]
+}

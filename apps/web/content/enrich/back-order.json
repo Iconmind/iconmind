@@ -1,0 +1,24 @@
+{
+  "slug": "back-order",
+  "sourceHash": "1a0efd55f1f99dd4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Back order icon for items awaiting stock",
+  "description": "The Back order icon marks a product a customer can still buy even though it is out of stock, shown on product pages and in the cart.",
+  "overview": "A back order tells a shopper that a product is temporarily out of stock but can still be ordered, and will ship once stock returns. In a store, the label appears next to the buy button, in the cart and in order confirmations so the customer knows the delivery will take longer than usual.",
+  "useCases": [
+    "The availability line on a product detail page when stock is zero",
+    "A cart line item that shows a longer delivery estimate",
+    "The order confirmation screen listing items that ship when available"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Back order icon mean in a store?",
+      "a": "It marks a product that is out of stock but can still be ordered. The item ships once stock returns, so the customer sees a longer delivery estimate than for items in stock."
+    },
+    {
+      "q": "When should I show a back order label instead of sold out?",
+      "a": "Show it when the product can still be ordered and will ship when stock returns. Use a sold out state only when the item cannot be ordered at all."
+    }
+  ]
+}

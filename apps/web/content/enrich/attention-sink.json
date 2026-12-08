@@ -1,0 +1,24 @@
+{
+  "slug": "attention-sink",
+  "sourceHash": "66111e695f8ad7f1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Attention sink icon for the first token",
+  "description": "The first token in a sequence soaks up leftover attention, and this attention sink icon marks that slot in model views.",
+  "overview": "In transformer inference, the first token of a sequence tends to collect attention that has nowhere else to go, and that behaviour is called an attention sink. A developer building model inspection tools uses the symbol to point at that slot, so the pattern is visible at a glance. It appears wherever token level attention is shown, such as a sequence view or an attention map.",
+  "useCases": [
+    "The first token column of an attention map in a model inspection tool",
+    "A sequence view that marks the attention sink at the start of the prompt",
+    "An inference dashboard row showing where leftover attention is absorbed"
+  ],
+  "faqs": [
+    {
+      "q": "What does an attention sink icon represent?",
+      "a": "It represents the attention sink: the first token of a sequence that soaks up attention with nowhere else to go. The icon marks that slot in views of token level attention."
+    },
+    {
+      "q": "Where should the attention sink icon appear in an interface?",
+      "a": "Place it next to the first token in a sequence view, in an attention map column, or in an inference dashboard row where leftover attention is shown. It labels the slot, not the model itself."
+    }
+  ]
+}

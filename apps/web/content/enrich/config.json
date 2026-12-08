@@ -1,0 +1,24 @@
+{
+  "slug": "config",
+  "sourceHash": "7286988ec33b0541",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Config icon for YAML and env settings",
+  "description": "Settings written as a file, whether YAML, JSON or environment values, are what the config icon marks in a setup or deployment screen.",
+  "overview": "Configuration is the set of values that tells a system how to behave: ports, paths, feature flags, credentials. Teams keep those values in a file, often YAML, TOML or a dotfile, and read them at startup or deploy time. In a product, the config icon labels the place where that file is shown, edited or attached to a service, so people can find the settings apart from the code.",
+  "useCases": [
+    "The environment variables panel of a deployment settings page",
+    "A file picker step where a YAML config is attached to a service",
+    "The advanced settings tab of a project, holding a dotfile editor"
+  ],
+  "faqs": [
+    {
+      "q": "What does a config icon represent?",
+      "a": "It represents the settings of a system written down as a file, such as YAML, JSON or environment values, rather than settings changed one by one in a form."
+    },
+    {
+      "q": "Where should a config icon go in an interface?",
+      "a": "Next to anything that opens or names a settings file: a YAML editor tab, an environment variable panel, or the step where a config file is uploaded before a deploy."
+    }
+  ]
+}

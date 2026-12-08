@@ -1,0 +1,24 @@
+{
+  "slug": "test-data-builder",
+  "sourceHash": "5efece578dca5ed1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test data builder icon for test fixtures",
+  "description": "On a test setup screen, the test data builder icon marks the helper that fills an object's fields with defaults before a test runs.",
+  "overview": "A test data builder keeps test setup readable by assembling an object one field at a time, starting from defaults and overriding only what a test cares about. Teams use it to avoid long constructors and repeated fixture code, and the object mother pattern is a common relative. In a codebase or docs page, the icon marks the builder class, the fixture helper or the section explaining how test data is created.",
+  "useCases": [
+    "The fixture helper class listed in a testing utilities folder",
+    "A docs section explaining how to override defaults in a builder",
+    "The test setup step in a unit test walkthrough"
+  ],
+  "faqs": [
+    {
+      "q": "What does a test data builder icon represent?",
+      "a": "It represents a helper that assembles test data a field at a time, setting defaults first and letting a test override only the values it needs."
+    },
+    {
+      "q": "How is a test data builder different from an object mother?",
+      "a": "Both supply ready-made test objects. A builder assembles them field by field with defaults, while an object mother typically returns fixed, named instances."
+    }
+  ]
+}

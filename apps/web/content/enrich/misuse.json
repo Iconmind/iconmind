@@ -1,0 +1,24 @@
+{
+  "slug": "misuse",
+  "sourceHash": "f65973c67a79fa8a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Misuse icon for abuse of tools",
+  "description": "Misuse icon: the right tool in the wrong hands. Use it in security and AI safety reviews to flag abuse of a capability.",
+  "overview": "Misuse covers the case where a capability built for a legitimate purpose is turned to something else. For a product team this is a review concern: it belongs wherever tools, models or permissions are assessed for how they could be abused. Expect it in security and AI safety surfaces, including threat write-ups and policy pages.",
+  "useCases": [
+    "A threat model row flagging abuse of an internal tool",
+    "The AI safety review checklist for a new model capability",
+    "A policy page section on misuse of platform features"
+  ],
+  "faqs": [
+    {
+      "q": "What does the misuse icon mean?",
+      "a": "It stands for the right tool in the wrong hands: the abuse of a capability, where something built for a legitimate purpose is used for another one."
+    },
+    {
+      "q": "Where does a misuse icon belong in a product?",
+      "a": "In security and AI safety surfaces, such as threat models, review checklists and policy pages that assess how a tool or capability could be abused."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-blackboard",
+  "sourceHash": "e5da1cc9f2d829af",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Blackboard icon for shared agent workspaces",
+  "description": "A shared board where agents post what they know: the blackboard icon marks coordination screens and agent memory panels.",
+  "overview": "In a multi-agent system, the blackboard is the common place where each agent posts what it has learned so the others can read it. The icon marks that shared workspace in orchestration views, so people can tell the common board apart from an individual agent's own state. It also fits panels that show what has been written to the board and which agent added it.",
+  "useCases": [
+    "The shared workspace panel on a multi-agent orchestration dashboard",
+    "A memory tab listing what each agent has written to the common board",
+    "The coordination step in a run timeline where agents post their findings"
+  ],
+  "faqs": [
+    {
+      "q": "What does the blackboard mean in a multi-agent system?",
+      "a": "It is the shared place where agents write what they know, so other agents can read it and build on it. The icon marks that common board in orchestration views."
+    },
+    {
+      "q": "Where does a blackboard icon belong in an agent interface?",
+      "a": "Put it on the shared workspace panel, on a memory tab that lists board entries, or on the coordination step of a run timeline where agents post findings."
+    }
+  ]
+}

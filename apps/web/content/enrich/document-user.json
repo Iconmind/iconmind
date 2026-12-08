@@ -1,0 +1,24 @@
+{
+  "slug": "document-user",
+  "sourceHash": "8e90ccfd40785828",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Document user icon for personal files",
+  "description": "A file tied to a single person is what the document user icon stands for. Use it in profile and account file lists.",
+  "overview": "A document user icon labels a file that belongs to one person rather than a shared or system file. In a product it helps people tell personal records apart from general documents, so they open the right file and know who owns it. It shows up in account settings, file lists and record detail views where ownership matters.",
+  "useCases": [
+    "The personal documents section of an account settings page",
+    "A file list row that marks a record as belonging to one user",
+    "The owner field on a profile record detail view"
+  ],
+  "faqs": [
+    {
+      "q": "What does a document user icon mean?",
+      "a": "It stands for a document that belongs to a person: a profile, a personal record or an owner file. It signals that the file is tied to one individual rather than shared."
+    },
+    {
+      "q": "When should I use a document user icon instead of a plain file icon?",
+      "a": "Use it when the point is who owns the file, such as a personal record in an account screen or an owner column in a list. A plain file icon suits documents where ownership is not the subject."
+    }
+  ]
+}

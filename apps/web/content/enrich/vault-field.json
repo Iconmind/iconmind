@@ -1,0 +1,24 @@
+{
+  "slug": "vault-field",
+  "sourceHash": "971663c04928cbf5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Vault field icon for storing a sensitive value",
+  "description": "The vault field icon stands for one value kept in the vault. It belongs beside fields that hold sensitive data.",
+  "overview": "A vault field is one value moved into the vault while a pointer stays behind in its place, so the rest of the system can still refer to it. For a product team, the concept separates sensitive data from the records that point at it. It shows up in security and compliance settings, in field-level access rules and in audit views that list what has been vaulted.",
+  "useCases": [
+    "The field-level access rule that marks a form field as vaulted",
+    "A compliance settings screen listing values stored in the vault",
+    "The audit log entry showing a sensitive field was vaulted"
+  ],
+  "faqs": [
+    {
+      "q": "What does a vault field mean in a product?",
+      "a": "It means one value is kept in the vault and a pointer is left behind in its place, so the field can be referenced without exposing the value itself."
+    },
+    {
+      "q": "When should a field-level vault be used?",
+      "a": "Use it where a single form field holds sensitive data that should sit in the vault while the rest of the record keeps a pointer to it."
+    }
+  ]
+}

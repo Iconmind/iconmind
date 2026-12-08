@@ -1,0 +1,24 @@
+{
+  "slug": "class",
+  "sourceHash": "56e9d6d39d5b7330",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Class icon for object types and templates",
+  "description": "The class icon stands for a type with fields and methods, the template objects are made from, shown in code trees and diagrams.",
+  "overview": "A class is the template other objects are made from: a type that declares fields and methods, and the basis for instances at runtime. In a product it appears wherever code structure is shown, from file trees to type pickers, so developers can tell a class apart from an interface, struct or plain instance.",
+  "useCases": [
+    "The type column of an object inspector in a debugger",
+    "A class browser panel listing declared fields and methods",
+    "The node label in a UML diagram that shows inheritance between types"
+  ],
+  "faqs": [
+    {
+      "q": "What does a class icon mean in code?",
+      "a": "It marks a class, the template other objects are made from: a type that declares fields and methods, and that instances are created from at runtime."
+    },
+    {
+      "q": "Is a class the same as an object or an instance?",
+      "a": "No. A class is the template, while an object or instance is a value made from that template. The icon marks the type itself, not one of its instances."
+    }
+  ]
+}

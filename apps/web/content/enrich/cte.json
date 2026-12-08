@@ -1,0 +1,24 @@
+{
+  "slug": "cte",
+  "sourceHash": "0f554550c63a322c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "CTE icon for named subqueries in SQL",
+  "description": "A CTE icon marks the named result a query defines before its main statement, used where SQL is written or explained.",
+  "overview": "A common table expression gives a query a named result it can read from, which keeps long SQL readable and lets one definition feed several statements. Teams building query editors, documentation or lineage tools use this symbol to mark that block apart from the main statement. It is also searched as the with clause.",
+  "useCases": [
+    "The with clause block at the top of a SQL editor tab",
+    "A lineage diagram node for a named subquery feeding the main query",
+    "The step in a query plan view that lists each CTE definition"
+  ],
+  "faqs": [
+    {
+      "q": "What does a CTE icon represent in a query editor?",
+      "a": "It marks a common table expression: a named result defined before the main query, which then reads from it. The icon separates that block from the main statement."
+    },
+    {
+      "q": "Is a CTE the same as a subquery?",
+      "a": "A CTE is a named subquery written ahead of the main query, so the main statement reads it by name. A plain subquery sits inside the statement instead of being named first."
+    }
+  ]
+}

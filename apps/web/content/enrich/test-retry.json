@@ -1,0 +1,24 @@
+{
+  "slug": "test-retry",
+  "sourceHash": "86b4e947eb76aeea",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test retry icon for rerunning a failed test",
+  "description": "The Test retry icon marks a failed test that is being run again, and it appears on run cards and result rows in a test dashboard.",
+  "overview": "When a test fails, the next step is often to run it again, either to confirm the failure or to check a flaky result. The Test retry icon gives that action a single clear mark, so a run card can show which test is being given a second attempt. It belongs wherever test results are listed and someone decides what to do next.",
+  "useCases": [
+    "The rerun button on a failed test's run card in a CI results view",
+    "A retry count badge on a flaky test in the test history list",
+    "The action menu on a single failed test in a build report"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Test retry icon mean?",
+      "a": "It stands for running a failed test again, a second attempt at a test that did not pass on the previous run."
+    },
+    {
+      "q": "When should I use the Test retry icon instead of a plain rerun arrow?",
+      "a": "Use it where the action applies to a test result, such as a failed test on a run card, so the retry reads as a second attempt at that test rather than a general refresh."
+    }
+  ]
+}

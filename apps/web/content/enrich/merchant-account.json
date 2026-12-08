@@ -1,0 +1,24 @@
+{
+  "slug": "merchant-account",
+  "sourceHash": "746481fd0d4af7ca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Merchant account icon for seller sign-in",
+  "description": "A merchant account icon marks the seller's own sign-in and the account menu where a shop manages its storefront access.",
+  "overview": "A merchant account is the identity a shop signs in with to reach its own storefront tools. In a seller product it appears wherever someone has to prove which shop they are acting for: the sign-in form, the account switcher and the settings area tied to that login. Searches for seller account or vendor login usually mean this same entry point.",
+  "useCases": [
+    "The sign-in form of a seller dashboard, above the email and password fields",
+    "An account menu in the shop admin showing the signed-in storefront",
+    "The empty state shown when a vendor login has expired and needs to be renewed"
+  ],
+  "faqs": [
+    {
+      "q": "What does a merchant account icon represent?",
+      "a": "It represents the account a shop signs in with, shown as a storefront with a person in it. It stands for the seller's own access to their storefront tools, not for a customer account."
+    },
+    {
+      "q": "Where should a seller account icon go in a dashboard?",
+      "a": "Put it on the sign-in form, in the account menu that names the signed-in shop, and in any state where a vendor login has expired and the seller has to sign in again."
+    }
+  ]
+}

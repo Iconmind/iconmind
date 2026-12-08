@@ -1,0 +1,24 @@
+{
+  "slug": "instrument-code",
+  "sourceHash": "dab823e74a1a652d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Instrument code icon for manual tracing spans",
+  "description": "The Instrument code icon marks manual instrumentation: a span added to code by hand, shown in tracing setup screens.",
+  "overview": "Manual instrumentation is the work of putting a tracing span into source code yourself, rather than relying on automatic instrumentation to capture it. For a team building a product, that means deciding which blocks of code deserve their own span and wrapping them deliberately so the trace shows the detail that matters. The icon marks that step in tracing setup screens, onboarding docs and code samples.",
+  "useCases": [
+    "The manual instrumentation step of a tracing setup wizard",
+    "A code sample panel showing a span wrapped around a function",
+    "The empty state of a traces list before any span is added"
+  ],
+  "faqs": [
+    {
+      "q": "What does manual instrumentation mean?",
+      "a": "It means adding a tracing span to code by hand, so the span is placed deliberately around the block you want to observe rather than captured automatically."
+    },
+    {
+      "q": "When would I add a span to code myself?",
+      "a": "When automatic tracing does not cover the part of the code you care about, you add a span by hand around that block so it appears in the trace."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "schema-registry",
+  "sourceHash": "fd967f6698c82a56",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Schema registry icon for schema versions",
+  "description": "The schema registry icon marks the place where schema versions are stored and checked, shown on data platform and pipeline screens.",
+  "overview": "A schema registry keeps every version of every schema in one place, so producers can check the contract before they publish data. Teams that build data platforms use it to track how a schema has changed and to keep producers and consumers agreed on the same version. It shows up in pipeline settings, topic configuration and schema browsing screens.",
+  "useCases": [
+    "The schema list in a data catalog, showing each version and when it was registered",
+    "A producer's publish step that checks the message against the registered contract",
+    "Topic settings in a streaming platform, where the registry connection is configured"
+  ],
+  "faqs": [
+    {
+      "q": "What does a schema registry icon represent?",
+      "a": "It represents a central store that keeps every version of every schema, so producers can check the contract before they publish data."
+    },
+    {
+      "q": "Where does a schema registry icon appear in an interface?",
+      "a": "On data platform screens: the schema list in a catalog, the producer's publish step that checks a contract, and topic settings where the registry is connected."
+    }
+  ]
+}

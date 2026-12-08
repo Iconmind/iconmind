@@ -1,0 +1,24 @@
+{
+  "slug": "receipt-scan",
+  "sourceHash": "3c4f3939cdad4b41",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scan receipt icon for expense capture and OCR",
+  "description": "The scan receipt icon marks the action that reads a paper receipt into a digital record, used on expense and wallet screens.",
+  "overview": "For a product team, the scan receipt concept covers turning a paper receipt into a digital record, usually through OCR. It appears wherever a person adds a purchase to an expense list or wallet, next to a capture button or an upload step. Searchers also reach it as the receipt scanner icon.",
+  "useCases": [
+    "The capture button on a mobile expense entry screen",
+    "An empty wallet state prompting the first receipt upload",
+    "The OCR review step after a receipt photo is taken"
+  ],
+  "faqs": [
+    {
+      "q": "What does the scan receipt icon mean?",
+      "a": "It stands for reading a paper receipt into a digital record, the action behind capture and OCR in an expense or wallet flow."
+    },
+    {
+      "q": "Where should a receipt scanner icon appear in an app?",
+      "a": "Beside the control that starts capture, such as a camera button on an expense screen, an upload step, or the empty state of a wallet."
+    }
+  ]
+}

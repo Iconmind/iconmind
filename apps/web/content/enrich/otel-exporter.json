@@ -1,0 +1,24 @@
+{
+  "slug": "otel-exporter",
+  "sourceHash": "5d291fffdc9a72aa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "OTel exporter icon for telemetry export",
+  "description": "Where telemetry leaves a service for a backend, the OTel exporter icon marks that step in collector and pipeline configuration.",
+  "overview": "An exporter is the part of an OpenTelemetry pipeline that takes collected telemetry and sends it on to a backend. For anyone building or operating a service, it is the point where traces, metrics and logs leave the process and reach the system that stores them. It shows up in collector configuration, pipeline diagrams and setup screens where a destination is chosen.",
+  "useCases": [
+    "The exporter section of an OpenTelemetry Collector configuration file",
+    "A pipeline diagram showing telemetry moving from a receiver to a backend",
+    "The destination step of a telemetry setup wizard"
+  ],
+  "faqs": [
+    {
+      "q": "What does an OTel exporter do?",
+      "a": "It sends collected telemetry on to a backend. In an OpenTelemetry pipeline, the exporter is the final stage, taking what the receiver and processors have gathered and delivering it to the destination system."
+    },
+    {
+      "q": "When should I use the OTel exporter icon?",
+      "a": "Use it wherever a screen or diagram refers to sending telemetry to a backend: collector configuration, pipeline diagrams, and setup steps where a destination is chosen."
+    }
+  ]
+}

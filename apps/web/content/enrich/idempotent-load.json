@@ -1,0 +1,24 @@
+{
+  "slug": "idempotent-load",
+  "sourceHash": "b02483657408fc75",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Idempotent load icon for safe retry jobs",
+  "description": "The idempotent load icon stands for a step that is safe to rerun, shown on load jobs and retry controls in a data pipeline.",
+  "overview": "An idempotent load means a job can run again without changing the result: two runs leave the table exactly as one run would. For anyone building a pipeline, that is what makes a retry safe after a timeout or a failed attempt. It shows up on load job settings, retry configuration and run history, where people check that rerunning a step will not duplicate rows.",
+  "useCases": [
+    "The retry setting on a scheduled load job, marked as safe to rerun",
+    "A run history entry showing a second attempt that left the table unchanged",
+    "The load step configuration in a data pipeline that runs on a schedule"
+  ],
+  "faqs": [
+    {
+      "q": "What does an idempotent load mean?",
+      "a": "It means running the load twice leaves the table exactly as running it once would. A retry after a failure therefore does not duplicate rows or change the result."
+    },
+    {
+      "q": "Where should the idempotent load icon appear in a pipeline?",
+      "a": "Put it next to load job settings, retry configuration and run history entries, so people can see at a glance that rerunning the step is safe."
+    }
+  ]
+}

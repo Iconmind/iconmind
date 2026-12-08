@@ -1,0 +1,24 @@
+{
+  "slug": "move",
+  "sourceHash": "1d71856ff590838a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Move icon for dragging and panning a canvas",
+  "description": "The Move icon stands for dragging, panning and repositioning content, and it appears on drag handles and canvas pan controls.",
+  "overview": "Move covers the actions that let someone pick up content and put it somewhere else: dragging an item, panning a canvas, or nudging an object into a new position. In a product it usually appears as a grab handle on a draggable card or list row, or as a control for panning a large canvas. People often search for it as a drag or grab handle, and it works wherever repositioning is the point of the control.",
+  "useCases": [
+    "The grab handle on a draggable card in a kanban board",
+    "A pan control in the corner of a zoomable canvas or map view",
+    "The drag state shown on a list row while it is being reordered"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Move icon mean?",
+      "a": "It signals that something can be dragged, panned or repositioned. It is used on grab handles, on canvas pan controls and on objects that can be moved to a new place."
+    },
+    {
+      "q": "When should I use a Move icon instead of an arrow?",
+      "a": "Use Move when the action is repositioning an object or panning a view, such as a drag handle or canvas control. An arrow suggests navigation or direction rather than moving content."
+    }
+  ]
+}

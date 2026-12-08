@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-ping",
+  "sourceHash": "0f7d5c3c962035e5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP ping icon for liveness checks",
+  "description": "A heartbeat that checks the other side is alive: the MCP ping icon marks liveness checks in connection status panels.",
+  "overview": "MCP ping covers the liveness check a client or server sends to confirm the other side is still responding. In a product it appears wherever a connection can drop silently: status panels, transport logs and the retry prompts that follow a missed heartbeat. Developers also search for it as a keepalive when wiring up transport monitoring.",
+  "useCases": [
+    "The connection status panel of an MCP client, next to the last heartbeat time",
+    "A transport log entry showing a ping sent and the reply received",
+    "The retry prompt shown after a heartbeat check goes unanswered"
+  ],
+  "faqs": [
+    {
+      "q": "What does an MCP ping check?",
+      "a": "It is a heartbeat that asks the other side of the connection whether it is still there. A reply confirms the peer is alive; no reply means the connection needs attention."
+    },
+    {
+      "q": "When should the MCP ping icon appear in an interface?",
+      "a": "Use it wherever liveness is shown or acted on: the connection status panel, transport log entries for sent and received pings, and the retry prompt after a missed heartbeat."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "join",
+  "sourceHash": "7a2669ab8e43cf81",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Join tables icon for SQL join and key match",
+  "description": "The join tables icon stands for merging rows where keys agree, and it marks the transform step in a data pipeline or a SQL editor.",
+  "overview": "A join takes two sets of rows and returns the ones whose keys agree, combined into a single result. For anyone building a data product, that step is where separate tables become one usable dataset, so it needs a clear marker in the interface. You see it in SQL editors, pipeline builders and schema views, often labelled join-data or on key.",
+  "useCases": [
+    "The join step in a visual pipeline builder, between two source tables",
+    "A SQL editor toolbar button that inserts a join clause into the query",
+    "The schema diagram link drawn between two tables on a matching column"
+  ],
+  "faqs": [
+    {
+      "q": "What does a join tables icon mean?",
+      "a": "It represents rows from two tables matched where their keys agree and merged into one result. It is used to mark a join step in a query, a pipeline or a schema view."
+    },
+    {
+      "q": "When should I use the join tables icon instead of a merge icon?",
+      "a": "Use it when the operation matches rows on a key, as in a SQL join. A merge icon fits cases where rows are combined without a key match."
+    }
+  ]
+}

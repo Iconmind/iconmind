@@ -1,0 +1,24 @@
+{
+  "slug": "pin",
+  "sourceHash": "62aa63bd02024013",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pin icon for fixing an item in place",
+  "description": "The pin icon stands for keeping an item in place so it does not move, shown on rows, cards and panels that can be fixed.",
+  "overview": "Pinning keeps something where the user put it, so a row, card or note stays in view while the rest of the list changes around it. In a product this usually appears as a small control on list rows, board cards and panel headers, and as a state that shows an item is already fixed. People also search for it as keep on top, since a pinned item is meant to stay visible above the rest.",
+  "useCases": [
+    "The pin control on each row of a saved search results list",
+    "A card menu on a project board that fixes a task to the top of its column",
+    "The header of a side panel where a note is held open while other pages load"
+  ],
+  "faqs": [
+    {
+      "q": "What does a pin icon mean in an interface?",
+      "a": "It means the item is fixed in place so it does not move. Clicking it usually holds a row, card or panel where it is, and clicking again releases it."
+    },
+    {
+      "q": "When should I use a pin icon instead of a star or bookmark?",
+      "a": "Use a pin when the point is position: keeping an item where it is so it does not move. A star or bookmark is about saving something for later, which is a different action."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "jumbo-frame",
+  "sourceHash": "0b803bc00032de14",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Jumbo frame icon for large MTU links",
+  "description": "Network settings screens use the jumbo frame icon to show a packet size above the default, common on links tuned for 9000 bytes.",
+  "overview": "A jumbo frame is a packet sized well above the default, and it only works on links that are configured to carry it end to end. In a product it appears wherever teams set or confirm MTU values, so a large MTU reads as a deliberate choice rather than a misconfiguration. Use it to flag the 9000 byte setting on interfaces that support big packets.",
+  "useCases": [
+    "The MTU field on a network interface settings panel",
+    "A link status row showing a 9000 byte packet size",
+    "The confirmation step before raising MTU on a virtual network"
+  ],
+  "faqs": [
+    {
+      "q": "What does a jumbo frame mean in networking?",
+      "a": "It is a packet far larger than the default size, sent over a link that has been set up to carry it. The common figure quoted is 9000 bytes, and both ends of the link must agree on it."
+    },
+    {
+      "q": "When should the jumbo frame icon appear in an interface?",
+      "a": "Show it next to MTU settings, link details or packet size fields when the value is above the default. It tells the reader the link is configured for big packets, not a standard frame."
+    }
+  ]
+}

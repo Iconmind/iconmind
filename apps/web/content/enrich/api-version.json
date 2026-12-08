@@ -1,0 +1,24 @@
+{
+  "slug": "api-version",
+  "sourceHash": "d7f6caedac94aaa9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "API version icon for pinned endpoint releases",
+  "description": "Use the API version icon where a client pins the release it builds against, such as endpoint references and changelogs.",
+  "overview": "For anyone building a product on an API, a version is the contract a client pins and builds against. The API version icon marks that contract in documentation, changelogs and settings, so teams can see which release an integration targets. Searches for versioning and version pin often land here.",
+  "useCases": [
+    "The version selector at the top of an API reference page",
+    "A changelog entry that flags a breaking change between v1 and v2",
+    "The pinned release field in an SDK or client configuration screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the API version icon mean?",
+      "a": "It stands for the release a client pins and builds against. The document with a pin below its title shows a version that is fixed rather than floating."
+    },
+    {
+      "q": "When should I use the API version icon instead of a tag icon?",
+      "a": "Use it where the version is a pinned release a client builds against, such as endpoint references or changelog entries. A plain tag icon suits labels that carry no version contract."
+    }
+  ]
+}

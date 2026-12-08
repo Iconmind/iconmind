@@ -1,0 +1,24 @@
+{
+  "slug": "agent-planner",
+  "sourceHash": "24ff63e762be0dea",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Planner agent icon for task decomposition",
+  "description": "Planning screens use the planner agent icon to mark the agent that splits a goal into ordered steps before any work starts.",
+  "overview": "A planner agent takes a broad goal and breaks it into ordered steps that other agents or workers can carry out. In a multi-agent product it marks the stage where the task is decomposed and the plan is set before execution begins. Teams building orchestration tooling use it to label that stage in run views and agent configuration.",
+  "useCases": [
+    "The plan review step of a multi-agent run, where the generated steps are listed before execution",
+    "An agent role picker in orchestration settings, marking the planner next to the executor",
+    "The task decomposition panel of a run detail page, showing how a goal was split into steps"
+  ],
+  "faqs": [
+    {
+      "q": "What does the planner agent icon mean?",
+      "a": "It stands for the agent that breaks a goal into steps. The ring marks it as an agent, and the staircase inside stands for the ordered plan it produces before work is handed on."
+    },
+    {
+      "q": "When should I use the planner agent icon instead of a general agent icon?",
+      "a": "Use it where the screen is about planning, task decomposition or orchestration, such as a plan review step or an agent role picker. A general agent icon fits screens that do not single out the planning stage."
+    }
+  ]
+}

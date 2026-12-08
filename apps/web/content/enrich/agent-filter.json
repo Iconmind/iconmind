@@ -1,0 +1,24 @@
+{
+  "slug": "agent-filter",
+  "sourceHash": "c602723c987729f2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent filter icon for incoming triage",
+  "description": "An agent filter icon stands for an agent that sorts incoming items through a funnel, used where a queue or inbox needs triage rules.",
+  "overview": "An agent filter represents an agent that screens what arrives and sends each item down the right path. In a product it appears wherever incoming work is sorted before anyone picks it up, such as queue routing rules or a triage step in an inbox. Teams building agent tooling use it to mark the point where the agent decides what to pass on and what to hold back.",
+  "useCases": [
+    "The routing rules panel where an agent assigns incoming tickets to queues",
+    "A triage step in a shared inbox that screens messages before they reach a person",
+    "The screening settings on an agent that decides which alerts get escalated"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent filter icon mean?",
+      "a": "It stands for an agent that filters and triages what comes in, drawn as an agent beside a funnel. Use it wherever the product shows an agent screening or routing incoming items."
+    },
+    {
+      "q": "Where does an agent filter icon belong in an interface?",
+      "a": "Put it on screens and controls about incoming triage: queue routing rules, inbox screening steps, and the settings where an agent decides which items to pass on."
+    }
+  ]
+}

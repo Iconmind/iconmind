@@ -1,0 +1,24 @@
+{
+  "slug": "canvas-pan",
+  "sourceHash": "31c08c3c3da34a21",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pan canvas icon for moving the whole view",
+  "description": "Drag the whole view rather than the item on it: the pan canvas icon marks the four-way move control in maps and canvas editors.",
+  "overview": "Panning moves the view itself, not the object inside it, which matters when a user needs to reach content beyond the visible area without changing anything. In a product it shows up as a hand or four-way control on maps, image editors and canvas boards, and as the state a space bar or middle mouse button switches into. People also search for it as pan or move canvas when they want the whole frame to shift.",
+  "useCases": [
+    "The hand tool button in a map viewer that shifts the visible region in four directions",
+    "A space bar held down in a canvas editor to switch the cursor into panning",
+    "The four-way drag handle on a diagram board that moves the whole frame, not a shape"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pan canvas icon mean?",
+      "a": "It stands for dragging the whole view in any of four directions, so the content stays where it is and the frame moves around it."
+    },
+    {
+      "q": "How is panning different from moving an item?",
+      "a": "Panning shifts the whole canvas or world, while moving an item changes that item's position on the canvas. The icon shows the four-way drag for the first case."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-escalate",
+  "sourceHash": "dc75cf3e4f46efaf",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent escalate icon for human handoff",
+  "description": "When a case needs a person or a stronger agent, the agent escalate icon shows the upward handoff on the control that sends it on.",
+  "overview": "Escalation is the point where an automated agent stops handling a case and passes it upward, either to a person or to a stronger agent. For a product team this is a state to show clearly, so whoever picks up the case can see that it was handed off rather than started fresh. It turns up on handoff buttons, queue and inbox rows, and case detail views where the current owner changes.",
+  "useCases": [
+    "The hand off to human button on an agent conversation panel",
+    "A queue row showing that a case was escalated to a person",
+    "The case detail header where the current owner changes to a stronger agent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent escalate icon mean?",
+      "a": "It stands for an agent sending a case up and away, escalating it to a person or a stronger agent rather than resolving it alone."
+    },
+    {
+      "q": "When should I use the agent escalate icon instead of a general arrow?",
+      "a": "Use it where a case is handed off upward, such as a handoff control or a queue row, so the action reads as escalation to a person or stronger agent."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "speaker-diarize",
+  "sourceHash": "0222e82d3b62f6f4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Speaker diarization icon for who spoke when",
+  "description": "Speaker diarization icon for marking who spoke when in a recording. It appears beside transcript segments and audio review controls.",
+  "overview": "Speaker diarization answers a question every recording raises: who spoke when. For a product team, it means a transcript or audio player can attribute each segment to a distinct voice instead of showing one undifferentiated stream. It shows up in transcription review screens, meeting summaries and audio analysis tools where speaker separation has to be visible at a glance.",
+  "useCases": [
+    "The speaker label beside each segment in a meeting transcript",
+    "The toggle that turns on speaker separation in an audio analysis tool",
+    "A review control for correcting who spoke when in a recording"
+  ],
+  "faqs": [
+    {
+      "q": "What does speaker diarization mean?",
+      "a": "It is the task of telling apart who said what in a recording, splitting the audio into segments attributed to distinct speakers. The icon stands for that step in a transcript or audio tool."
+    },
+    {
+      "q": "Where should the speaker diarization icon appear?",
+      "a": "Place it next to speaker labels in a transcript, on the control that turns speaker separation on, or wherever a recording is reviewed and corrected. It signals that each voice is being attributed."
+    }
+  ]
+}

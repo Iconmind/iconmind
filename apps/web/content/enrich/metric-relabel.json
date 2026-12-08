@@ -1,0 +1,24 @@
+{
+  "slug": "metric-relabel",
+  "sourceHash": "a1792c5e3d4bf9b3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Metric relabel icon for label rewrite rules",
+  "description": "Use the metric relabel icon where a label is rewritten or dropped on a series before that series is stored.",
+  "overview": "Metric relabeling changes a series on its way in: a label is rewritten or dropped before the sample is stored, so the stored series carries the edited label rather than the original. For someone building a monitoring product, that is a configuration step that sits between collection and storage. It shows up in rule editors, in ingestion pipeline settings and in review screens that list which labels a rule touches.",
+  "useCases": [
+    "The relabel rule editor where a label is rewritten before ingestion",
+    "Ingestion pipeline settings listing labels a rule drops from incoming series",
+    "A review step confirming which labels a relabel config changes before it is saved"
+  ],
+  "faqs": [
+    {
+      "q": "What does metric relabeling do to a series?",
+      "a": "It rewrites or drops a label on a series before the series is stored, so the stored data carries the edited label instead of the one that arrived."
+    },
+    {
+      "q": "Where does a relabel config apply?",
+      "a": "A relabel config applies at ingestion, between collection and storage, which is why the icon shows a label struck through before the series is written."
+    }
+  ]
+}

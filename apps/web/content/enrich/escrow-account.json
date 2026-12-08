@@ -1,0 +1,24 @@
+{
+  "slug": "escrow-account",
+  "sourceHash": "a3a85590a2d5f946",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Escrow account icon for held funds",
+  "description": "Escrow account icon: money kept by a third party until both sides deliver. It appears on payment and release screens.",
+  "overview": "An escrow account keeps a buyer's money with a neutral third party until both sides of a deal meet their terms. In a product, the concept shows up wherever funds are held, released or refunded, so people can see that the money is safe and who controls it. Teams building payments or marketplace flows use the escrow account icon to label those states, often alongside the phrase money in escrow.",
+  "useCases": [
+    "The held funds status on a marketplace order summary",
+    "A release payment button in a freelance contract screen",
+    "The escrow balance row in a payments admin dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the escrow account icon mean?",
+      "a": "It shows money held by a third party until both sides of a deal deliver. The money bag stands for the funds, and the padlock shows that they stay locked until the terms are met."
+    },
+    {
+      "q": "Where should the escrow account icon appear in an interface?",
+      "a": "Use it wherever held funds are shown or acted on: an order summary, a contract screen with a release action, or an admin view of escrow balances. It labels the state, not the payment method."
+    }
+  ]
+}

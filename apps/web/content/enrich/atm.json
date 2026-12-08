@@ -1,0 +1,24 @@
+{
+  "slug": "atm",
+  "sourceHash": "157fbd8d22986a2f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "ATM icon for cash withdrawals",
+  "description": "Cash machine icon for withdrawal screens and cashpoint locations, used wherever a banking interface points to an ATM.",
+  "overview": "An ATM is the fixed point where a bank customer turns a card into cash, so the symbol earns its place wherever a product has to point people to a machine. Banking apps use it on branch and machine finders, on withdrawal flows and on cards that explain where cash can be taken out. Some teams file it under cash-machine or cashpoint when they search their own libraries.",
+  "useCases": [
+    "The nearest machine marker on a bank branch and ATM locator map",
+    "The withdrawal amount step of a card cash advance screen",
+    "A cashpoint entry in the list of supported transaction types"
+  ],
+  "faqs": [
+    {
+      "q": "What does the ATM icon mean in a banking interface?",
+      "a": "It stands for a cash machine, the place where a cardholder withdraws notes. Interfaces use it to point to a machine's location or to a withdrawal action."
+    },
+    {
+      "q": "When should I use the ATM icon instead of a card or wallet symbol?",
+      "a": "Use it when the screen is about the machine itself, such as a cashpoint locator or a withdrawal at a machine. A card or wallet symbol suits payments and stored balances rather than cash taken out at a machine."
+    }
+  ]
+}

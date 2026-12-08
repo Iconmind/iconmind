@@ -1,0 +1,24 @@
+{
+  "slug": "session-fixation-guard",
+  "sourceHash": "a579039643ce88af",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Session fixation guard icon for login security",
+  "description": "The session fixation guard icon marks a new session id issued at login, so a planted one is useless.",
+  "overview": "Session fixation happens when an attacker plants a session id and waits for someone to log in with it. Guarding against it means issuing a fresh session id at login, so the planted one no longer identifies the user. In a product, this shows up in authentication flows and in the security settings where session handling is configured.",
+  "useCases": [
+    "The login step of an authentication flow, marking where the session id is regenerated",
+    "A security settings panel that lists session handling rules for the team",
+    "An admin audit view showing that a new session id was issued at sign-in"
+  ],
+  "faqs": [
+    {
+      "q": "What does the session fixation guard icon mean?",
+      "a": "It represents issuing a new session id at login so that a session id planted beforehand cannot be reused. The padlock with a pin stands for that rotation step in an auth flow."
+    },
+    {
+      "q": "Where should a session fixation guard icon appear in a product?",
+      "a": "Put it where session ids are regenerated or reviewed: the login step of an auth flow, a security settings panel for session rules, or an audit view of sign-ins."
+    }
+  ]
+}

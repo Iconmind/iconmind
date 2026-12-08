@@ -1,0 +1,24 @@
+{
+  "slug": "cloud-check",
+  "sourceHash": "90334c28067cb73a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cloud check icon for a healthy connection",
+  "description": "The cloud check icon marks a cloud service that is healthy, connected and in sync, and it appears beside status rows and sync results.",
+  "overview": "For anyone building a product that depends on a remote service, the cloud check gives users a quick read that the cloud side is healthy, connected and in sync. It belongs in status areas, sync results and connection indicators, where a glance has to answer whether the remote side is reachable and current.",
+  "useCases": [
+    "The connection status row in a desktop app's settings panel",
+    "A sync result banner after a document finishes uploading",
+    "The service health column of an admin dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cloud check icon mean?",
+      "a": "It means the cloud side is healthy, connected and in sync. Teams use it wherever a user needs to confirm that the remote service is reachable and current."
+    },
+    {
+      "q": "Where should a cloud check icon appear in an interface?",
+      "a": "Put it where connection state is reported: status rows, sync confirmations and service health lists. It reads as a positive state, so pair it with the healthy or synced label it stands for."
+    }
+  ]
+}

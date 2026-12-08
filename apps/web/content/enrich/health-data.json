@@ -1,0 +1,24 @@
+{
+  "slug": "health-data",
+  "sourceHash": "74d4096663c912cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Health data icon for medical records and PHI",
+  "description": "Records about a person's body and care: the health data icon marks privacy settings and consent screens.",
+  "overview": "Health data covers the records a product keeps about a person's body and care, from visit notes to test results. Because that information is sensitive, teams building anything that stores it need a clear marker for where it is held, shared or protected. The icon turns up in privacy settings, consent flows and audit logs, and it is often searched as PHI.",
+  "useCases": [
+    "The consent step of a patient onboarding form, beside the checkbox for sharing records",
+    "Privacy settings panel where a user reviews who can see their medical history",
+    "Audit log row showing an export of protected health information"
+  ],
+  "faqs": [
+    {
+      "q": "What does the health data icon represent?",
+      "a": "It stands for records about someone's body and care, such as medical history, test results or visit notes. It is used where that information is stored, shared or protected."
+    },
+    {
+      "q": "When should I use the health data icon instead of a general data icon?",
+      "a": "Use it when the data is specifically about a person's body or care, for example on consent screens, privacy settings or audit entries for medical records. A general data icon does not carry that meaning."
+    }
+  ]
+}

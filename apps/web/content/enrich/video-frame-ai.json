@@ -1,0 +1,24 @@
+{
+  "slug": "video-frame-ai",
+  "sourceHash": "a38408589a22a4c7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Video frame icon for film strip",
+  "description": "The video frame icon marks a single still from a clip, used where a video model reads footage one frame at a time.",
+  "overview": "A video frame is one still image taken from a clip, and it is the unit a video model works through when it reads footage. In a product it shows up wherever footage is broken into steps: a timeline of thumbnails, the input preview of a video model, or a scrubber that steps through a clip. The film-frame reading is the same idea, a single frame held between the rails of a strip.",
+  "useCases": [
+    "The frame-by-frame scrubber in a video model's input preview",
+    "A timeline of thumbnail frames in a clip review screen",
+    "The still-frame export option in a media asset panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does a video frame icon mean?",
+      "a": "It stands for one still image taken from a clip. The drawing shows a frame of film between its two rails, ready to play, which is how a video model reads footage one frame at a time."
+    },
+    {
+      "q": "Where does a video frame icon belong in an interface?",
+      "a": "Places where footage is handled as single stills: a timeline of thumbnails, a scrubber that steps through a clip, or the input preview of a video model. It also fits the film strip view of a media library."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "event-driven",
+  "sourceHash": "82d06cc4db3c1a7a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event driven icon for emitted events",
+  "description": "The event driven icon marks code that runs in response to an emitted event, used wherever a listener or pubsub subscription is set up.",
+  "overview": "Event driven code runs because something happened: a handler waits for an emitted event and reacts to it instead of running on a fixed schedule. In a product this shows up wherever someone binds a listener, subscribes to a topic, or wires a trigger to an action. The icon marks those reactive connections so the flow from emit to response is easy to read.",
+  "useCases": [
+    "The trigger step of an automation builder, where an emitted event starts the flow",
+    "A pubsub topic screen listing the subscriptions that listen for messages",
+    "The listener settings panel for a webhook that fires on each incoming event"
+  ],
+  "faqs": [
+    {
+      "q": "What does the event driven icon mean?",
+      "a": "It stands for code or a flow that runs in response to an emitted event, rather than on a schedule. You will see it next to listeners, subscriptions and triggers."
+    },
+    {
+      "q": "When should I use the event driven icon instead of a schedule icon?",
+      "a": "Use it when the action starts because something happened, such as an emitted event picked up by a listener. A schedule icon implies a fixed time instead."
+    }
+  ]
+}

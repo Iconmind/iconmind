@@ -1,0 +1,24 @@
+{
+  "slug": "memory",
+  "sourceHash": "a967a3127ac03880",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory icon for agent state and recall",
+  "description": "Memory icon: the place an agent stores what it learned between steps and reads back later, shown in agent settings and session views.",
+  "overview": "Memory covers what an AI agent writes down and reads back between steps and sessions. For a product team it marks the boundary between a single run and anything the agent carries forward, so users can see what was kept and what was dropped. It shows up in agent settings, session history and context panels.",
+  "useCases": [
+    "The context panel of an agent session, showing what was carried over from earlier steps",
+    "A settings row where the user turns long-term memory on or off for an agent",
+    "The session history view that lists what the agent stored between runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Memory icon mean for an AI agent?",
+      "a": "It stands for agent memory: the information an agent writes down and reads back between steps and sessions, so work can continue rather than restart."
+    },
+    {
+      "q": "Where does a memory icon belong in an agent interface?",
+      "a": "In places where stored context is shown or controlled, such as the context panel of a session, a memory setting, or a history view of what was kept between runs."
+    }
+  ]
+}

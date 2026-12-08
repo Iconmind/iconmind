@@ -1,0 +1,24 @@
+{
+  "slug": "traceroute",
+  "sourceHash": "aa65ba91df86f6a6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Traceroute icon for hop by hop path discovery",
+  "description": "Traceroute icon marking the network path view where each hop between source and destination is listed with its cost.",
+  "overview": "Traceroute maps the route a packet takes between two points, listing every hop along the way and the cost of each one. In a product it belongs wherever engineers inspect connectivity: a path discovery view, a latency breakdown, or a diagnostic panel opened from a host.",
+  "useCases": [
+    "The path discovery panel in a network diagnostics tool",
+    "A hop by hop latency breakdown opened from a host record",
+    "The connectivity check result shown after a failed request"
+  ],
+  "faqs": [
+    {
+      "q": "What does the traceroute icon represent?",
+      "a": "It stands for the traceroute concept: every hop between here and there, and what each one cost. Use it to label path discovery and hop by hop views."
+    },
+    {
+      "q": "Is traceroute the same as tracert?",
+      "a": "Tracert is the name of the same hop by hop path discovery command on Windows, so the icon fits either label in a network tool."
+    }
+  ]
+}

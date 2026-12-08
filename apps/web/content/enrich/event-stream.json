@@ -1,0 +1,24 @@
+{
+  "slug": "event-stream",
+  "sourceHash": "7ce6058724077bd9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event stream icon for append-only event logs",
+  "description": "Event stream icon stands for an append-only log where events arrive one after another, used in data pipelines and monitoring screens.",
+  "overview": "An event stream is a sequence of records that are written once and read in order, so a product team can move data between services or watch activity as it happens. The icon appears in data engineering and streaming tools, often next to a topic, a log or a live feed.",
+  "useCases": [
+    "The topic list in a streaming dashboard, marking each append-only log",
+    "A live feed panel on an operations screen showing events as they arrive",
+    "The data source step of a pipeline builder, labelled as an event stream"
+  ],
+  "faqs": [
+    {
+      "q": "What does the event stream icon mean?",
+      "a": "It represents events arriving one after another in an append-only log, the pattern behind streaming topics and change data capture feeds."
+    },
+    {
+      "q": "Where would I use an event stream icon in a product?",
+      "a": "Anywhere a sequence of records is shown or chosen: a topic list, a live feed panel, or the source step of a pipeline builder."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "table-properties",
+  "sourceHash": "39a4f05a0e99a271",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Table properties icon for key-value rows",
+  "description": "The table properties icon stands for a grid of attributes and their values, used in settings panels and detail views.",
+  "overview": "A table properties view is how a product shows a set of attributes next to the values they hold, one row per property. It appears wherever someone inspects or edits structured data: settings panels, record details, and configuration screens. Developers and designers also search for it as a key value table when labelling that kind of layout.",
+  "useCases": [
+    "The attributes section of a record detail page",
+    "A settings panel listing configuration keys beside their current values",
+    "The properties tab of a document or asset inspector"
+  ],
+  "faqs": [
+    {
+      "q": "What does a table properties icon mean?",
+      "a": "It stands for a table with a header column, where properties are listed down the left and their values sit beside them. Use it to label a key-value view of attributes."
+    },
+    {
+      "q": "Where does a table properties icon belong in an interface?",
+      "a": "It fits any screen that lists attributes and their values: a record detail page, a settings panel, or a properties tab in an inspector. It marks the place where someone reads or edits those values."
+    }
+  ]
+}

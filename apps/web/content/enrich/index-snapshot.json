@@ -1,0 +1,24 @@
+{
+  "slug": "index-snapshot",
+  "sourceHash": "9e0449efdd65ee5f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Index snapshot icon for vector index backup",
+  "description": "An index snapshot icon marks the saved state of a search index at one moment, used in backup lists and restore dialogs.",
+  "overview": "An index snapshot is a saved copy of a search or vector index as it stood at one moment, so a team can restore that state after a bad write, a failed rebuild or a migration. In a product it shows up in backup lists, restore dialogs and the history panel of an index management screen, where each entry records when the copy was taken. Developers also search for this as a point-in-time index, meaning the same idea: a fixed state kept for later.",
+  "useCases": [
+    "The snapshot list in an index management dashboard, with one row per saved copy",
+    "A restore dialog that asks which point-in-time index to roll back to",
+    "The backup history panel on a vector index settings page"
+  ],
+  "faqs": [
+    {
+      "q": "What does an index snapshot represent?",
+      "a": "It represents an index as it was at one moment, kept as a copy. The saved state can be restored later if the live index is damaged or needs to go back to an earlier version."
+    },
+    {
+      "q": "When would a team use an index snapshot instead of a rebuild?",
+      "a": "When the current index is wrong or lost and a known good state exists from an earlier moment. Restoring that copy is faster than rebuilding the index from source documents."
+    }
+  ]
+}

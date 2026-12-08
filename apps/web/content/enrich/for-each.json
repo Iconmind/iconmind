@@ -1,0 +1,24 @@
+{
+  "slug": "for-each",
+  "sourceHash": "51b3a83439df67f7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "For each icon for looping over items",
+  "description": "The for each icon stands for running the same steps once per item in a list. It marks the iteration step in a workflow builder.",
+  "overview": "A for each step takes a list and runs the same actions once for every item in it, so a workflow handles one record, file or row at a time without a separate branch for each. In a workflow builder it appears as the loop node that wraps the steps inside it, and it often carries a count of the items passing through. Teams also use it to show a map operation, where each input item becomes one output item.",
+  "useCases": [
+    "The loop node in a workflow builder that wraps the steps run for every record",
+    "A batch job screen showing how many items an iteration step will process",
+    "The map step in a data pipeline that turns each input row into an output row"
+  ],
+  "faqs": [
+    {
+      "q": "What does a for each icon mean in a workflow?",
+      "a": "It marks a step that runs the same actions once per item in a list, repeating the enclosed steps for every record, file or row that passes through it."
+    },
+    {
+      "q": "Is the for each icon the same as a loop or map step?",
+      "a": "It is used for both ideas. People search for it as for each, iterate, loop over items or map, and it marks the step that repeats work across a list of items."
+    }
+  ]
+}

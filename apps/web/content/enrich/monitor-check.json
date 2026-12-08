@@ -1,0 +1,24 @@
+{
+  "slug": "monitor-check",
+  "sourceHash": "373b520f45945735",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Monitor check icon for healthy display status",
+  "description": "The monitor check icon marks a display that reports healthy, used in status panels and device lists.",
+  "overview": "When a product tracks hardware, someone has to see at a glance which displays are reporting fine. The monitor check icon gives that state a single mark you can place in a device list, a status panel or a health summary. Teams also search for it as monitor ok when they need a clear sign that a screen passed its check.",
+  "useCases": [
+    "The display health column of a fleet management device table",
+    "A status panel row showing a monitor that passed its last check",
+    "The confirmation state after a screen test finishes in a diagnostics tool"
+  ],
+  "faqs": [
+    {
+      "q": "What does the monitor check icon mean?",
+      "a": "It shows a screen with a check on it: the display is fine and the machine reports healthy. Use it wherever a product needs to mark a monitor as ok."
+    },
+    {
+      "q": "When should I use the monitor check icon instead of a warning icon?",
+      "a": "Use it when a display reports healthy and you want that state visible in a list or panel. A warning icon is for a screen that needs attention, not one that passed its check."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "encoder",
+  "sourceHash": "6a80df30a56e69dc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Encoder icon for embeddings and latent space",
+  "description": "The encoder icon stands for turning an input into a compact internal representation, shown in model and embedding diagrams.",
+  "overview": "For anyone building with models, an encoder is the stage that reads an input and reduces it to a compact internal representation that later steps work from. It appears in pipeline diagrams, model architecture views and embedding tools, often labelled with the latent or bottleneck idea. Teams also search for it as embed when they map text or other input into vectors.",
+  "useCases": [
+    "The input stage of a model architecture diagram, ahead of the latent representation",
+    "An embedding pipeline view that shows text being compressed into a vector",
+    "A data flow screen where the bottleneck step is labelled between two model stages"
+  ],
+  "faqs": [
+    {
+      "q": "What does the encoder icon represent?",
+      "a": "It represents an encoder, the part that turns an input into a compact internal representation, so the icon suits diagrams of embedding and model pipelines."
+    },
+    {
+      "q": "Where does an encoder icon belong in a diagram?",
+      "a": "Place it at the stage where the input is read and reduced, before the latent representation and the steps that follow it."
+    }
+  ]
+}

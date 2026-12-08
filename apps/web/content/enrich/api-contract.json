@@ -1,0 +1,24 @@
+{
+  "slug": "api-contract",
+  "sourceHash": "ccf7f3d6dbedf3bc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "API contract icon for agreed schema and spec",
+  "description": "API contract icon: the agreed shape both sides build against, used for spec reviews and schema diffs in a developer interface.",
+  "overview": "An API contract is the shape two teams agree to build against, so a change to it is a change to both sides. In a product this shows up wherever a spec is reviewed, versioned or checked, and wherever a contract test reports a mismatch between what was published and what was built.",
+  "useCases": [
+    "The spec review panel where a proposed change to the agreed schema is approved",
+    "A contract testing report listing endpoints whose responses no longer match the published spec",
+    "The version history of an OpenAPI spec, marking the release both services build against"
+  ],
+  "faqs": [
+    {
+      "q": "What does an API contract icon represent?",
+      "a": "It stands for the agreed shape both sides build against: the document with a check below its title. Teams use it to mark a spec, an agreement between services, or a contract test result."
+    },
+    {
+      "q": "Is this icon the same as an OpenAPI spec icon?",
+      "a": "People search for it as an openapi spec icon, and the meaning is close: a published, agreed schema. The icon stands for the agreement itself, so it fits any spec format, not only OpenAPI."
+    }
+  ]
+}

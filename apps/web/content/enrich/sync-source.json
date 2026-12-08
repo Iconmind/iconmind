@@ -1,0 +1,24 @@
+{
+  "slug": "sync-source",
+  "sourceHash": "723668522f24b048",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sync source icon for source of truth",
+  "description": "Sync source icon stands for the origin side of a sync, the place data is read from. Use it in sync setup screens and pipeline maps.",
+  "overview": "A sync source is the side a sync reads from, the origin that other systems copy. Teams building pipelines use it to make direction explicit, so nobody confuses the system that holds the data with the one that receives it. It shows up in sync configuration, pipeline diagrams and status views that list each connection's origin.",
+  "useCases": [
+    "The source selector on a new sync connection form",
+    "A pipeline diagram labelling which system data flows from",
+    "The origin column of a sync status table showing each connection"
+  ],
+  "faqs": [
+    {
+      "q": "What does the sync source icon mean?",
+      "a": "It marks the origin side of a sync, the system the data is read from rather than the one it is written to. It helps show direction when a pipeline connects two systems."
+    },
+    {
+      "q": "When should I use the sync source icon instead of a general sync icon?",
+      "a": "Use it when the point is which side the data comes from, such as labelling the source of truth in a connection diagram. A general sync icon fits when direction does not matter."
+    }
+  ]
+}

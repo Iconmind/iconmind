@@ -1,0 +1,24 @@
+{
+  "slug": "favorite-remove",
+  "sourceHash": "149f0b4de64ac0e7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Remove favorite icon for unsaving and unliking",
+  "description": "Use the Remove favorite icon where a filled heart turns back into an empty one, letting people unsave or unlike an item in place.",
+  "overview": "Remove favorite covers the moment a person changes their mind about a saved item: the heart lets go and the item returns to an unsaved, unliked state. In a product it appears wherever a heart toggle already exists, on cards, detail pages and saved lists, so the same control can add or take away a favourite. Searches for unfavorite usually land on this action.",
+  "useCases": [
+    "The heart toggle on a product card, in the state that removes it from saved items",
+    "A saved items list where each row offers an unlike action",
+    "The detail page of an article, next to a filled heart that can be cleared"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Remove favorite icon mean?",
+      "a": "It represents the action that takes a favourite away: the heart lets go, so the item becomes unsaved and unliked rather than saved."
+    },
+    {
+      "q": "When should I show it instead of a save icon?",
+      "a": "Show it when the item is already saved or liked and the next tap removes that state. On items that are not saved yet, the save or like icon fits better."
+    }
+  ]
+}

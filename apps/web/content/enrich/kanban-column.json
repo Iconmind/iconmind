@@ -1,0 +1,24 @@
+{
+  "slug": "kanban-column",
+  "sourceHash": "8fd35aea76f4515a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Kanban column icon for board lanes",
+  "description": "A kanban column icon stands for a single lane of a task board. It marks the stage a card sits in, from To do through Doing to Done.",
+  "overview": "A kanban column is one vertical lane of a task board, holding the cards that belong to a single stage of work. Teams building project or issue trackers use the concept to show where a card sits, from To do through Doing to Done. The icon marks column headers, lane labels and board views where cards move between stages.",
+  "useCases": [
+    "Column header of a project board showing To do, Doing and Done",
+    "Lane label in a task tracker where cards move between stages",
+    "Board view control for adding a new column to a workflow"
+  ],
+  "faqs": [
+    {
+      "q": "What does a kanban column icon represent?",
+      "a": "It stands for one lane of a kanban board, the vertical container that holds the task cards for a single stage of work. It is used to label column headers and board views."
+    },
+    {
+      "q": "When should I use a kanban column icon instead of a board icon?",
+      "a": "Use the column icon when the label points to one lane or stage, such as To do or Done. A board icon suits a whole-board view, while the column icon marks a single stage within it."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "action-item",
+  "sourceHash": "282567e46e444d68",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Action item icon for incident follow-up tasks",
+  "description": "An action item icon marks a single task someone agreed to do, shown in incident trackers and follow-up lists.",
+  "overview": "An action item is a single task someone agreed to do, usually with an owner and a due date. In incident reviews and team trackers, the action item icon marks these follow-up tasks so they stay visible until closed. It also appears in to-do lists and assignment screens where one agreed step is recorded.",
+  "useCases": [
+    "The follow-up tasks section of an incident review page",
+    "A to-do list row showing the owner and due date",
+    "The checkbox control for marking an agreed task as done"
+  ],
+  "faqs": [
+    {
+      "q": "What does the action item icon represent?",
+      "a": "It represents one thing someone agreed to do, often called a follow-up task, with an owner and due date attached. The icon marks that single to-do in incident reviews and task lists."
+    },
+    {
+      "q": "Where should the action item icon appear in an interface?",
+      "a": "Use it wherever a single agreed task is recorded: incident follow-up sections, to-do lists, and assignment screens. It helps teams spot open action items and track them to completion."
+    }
+  ]
+}

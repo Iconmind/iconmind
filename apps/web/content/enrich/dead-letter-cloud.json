@@ -1,0 +1,24 @@
+{
+  "slug": "dead-letter-cloud",
+  "sourceHash": "9e2eed783d1d8e18",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dead letter icon for failed message queues",
+  "description": "A dead letter icon stands for a message that reached no destination but is retained. It appears in queue views and error lists.",
+  "overview": "A dead letter is a message that could not be delivered to its destination and is kept anyway so someone can inspect it. In a product, it shows up wherever failed messages are collected: queue dashboards, DLQ views and failure logs that let a team trace what went wrong before deciding to retry or discard.",
+  "useCases": [
+    "The failed message count on a queue monitoring dashboard",
+    "A DLQ screen listing undelivered messages kept for inspection",
+    "The status badge on a message that exhausted its retries"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dead letter mean in a message queue?",
+      "a": "It is a message that could not be delivered to its destination. Rather than dropping it, the system keeps it so a person can inspect the failure and decide what to do next."
+    },
+    {
+      "q": "When should a dead letter icon appear in an interface?",
+      "a": "Use it wherever failed messages are surfaced: queue dashboards, DLQ lists and failure logs. It signals that a message reached no destination and is being held for inspection."
+    }
+  ]
+}

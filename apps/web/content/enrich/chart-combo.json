@@ -1,0 +1,24 @@
+{
+  "slug": "chart-combo",
+  "sourceHash": "29f076be23a38709",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Combo chart icon for bar and line measures",
+  "description": "Bars plus a line in one frame: the combo chart icon labels the chart type that shows two measures together in a dashboard.",
+  "overview": "A combo chart puts two measures in one frame, with bars for one and a line for the other, so a reader can compare them against the same axis. In a product it shows up wherever someone picks a chart type or reads a report that tracks a total alongside a rate. Searches for bar and line chart usually land here.",
+  "useCases": [
+    "The chart type picker in a reporting or dashboard builder",
+    "A dual measure panel comparing revenue bars with a margin line",
+    "The empty state that suggests a chart type before data is added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a combo chart icon mean?",
+      "a": "It labels a chart that draws bars for one measure and a line for another in the same frame, so two values can be read side by side against one axis."
+    },
+    {
+      "q": "When should I use a combo chart instead of a bar chart?",
+      "a": "Use it when two measures need to be compared in one view and they differ in scale or kind, such as a count shown as bars and a rate shown as a line."
+    }
+  ]
+}

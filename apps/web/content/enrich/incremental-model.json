@@ -1,0 +1,24 @@
+{
+  "slug": "incremental-model",
+  "sourceHash": "86bfb2a29d1d2a1f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Incremental model icon for delta loads",
+  "description": "The incremental model icon represents a build that takes only the rows added since the previous run, as seen in pipeline views.",
+  "overview": "An incremental model is a build that processes only the rows that arrived since the last run, rather than rebuilding the whole table. For anyone building a data product, it marks the difference between a full refresh and a delta load, so people can see what a run will add. It appears in pipeline editors, run histories and model settings where append only builds are chosen.",
+  "useCases": [
+    "The model settings panel where a table is switched from full refresh to an append only build",
+    "A pipeline run history row that reports how many rows the delta load added",
+    "The schedule editor for a nightly incremental load job"
+  ],
+  "faqs": [
+    {
+      "q": "What does an incremental model mean in a data pipeline?",
+      "a": "It is a build that processes only the rows that arrived since the last run, instead of rebuilding the entire table each time."
+    },
+    {
+      "q": "When should I use the incremental model icon?",
+      "a": "Use it wherever a screen shows a delta load, an append only build or the rows added since the previous run, such as model settings and run histories."
+    }
+  ]
+}

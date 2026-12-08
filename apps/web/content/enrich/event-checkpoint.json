@@ -1,0 +1,24 @@
+{
+  "slug": "event-checkpoint",
+  "sourceHash": "69f4c2a9652274e9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event checkpoint icon for trigger markers",
+  "description": "The event checkpoint icon marks the moment a trigger fires in an automation flow, shown in run logs and timeline views.",
+  "overview": "A checkpoint records the moment an event fires inside an automation, so a run can be traced back to its trigger. Product teams use it in flow builders, run histories and audit views to show where a trigger was reached and what happened next. It is also searched as a checkpoint on trigger.",
+  "useCases": [
+    "The trigger row of an automation run history",
+    "A timeline marker showing where an event fired during a workflow",
+    "The checkpoint label on a step in a flow builder canvas"
+  ],
+  "faqs": [
+    {
+      "q": "What does an event checkpoint mean in an automation?",
+      "a": "It marks the point in a run where a specific event fired, so you can see the trigger that started the following steps and trace the run back to it."
+    },
+    {
+      "q": "Where should a checkpoint on trigger appear in a flow builder?",
+      "a": "Place it on the step where the trigger is evaluated, such as the start of a run history or the entry node of a canvas, so the firing event is visible at a glance."
+    }
+  ]
+}

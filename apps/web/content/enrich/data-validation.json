@@ -1,0 +1,24 @@
+{
+  "slug": "data-validation",
+  "sourceHash": "e89875e6ee97511d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data validation icon for checked records",
+  "description": "Data validation icon: it marks records checked against the shape and rules they must satisfy, as used in schema checks.",
+  "overview": "Data validation covers the step where records are checked against the shape and rules they must satisfy before they move further through a pipeline. For anyone building a product, the icon marks where that check happens and what its result means, so a failed constraint reads differently from a passed one. It shows up in schema check views, row quality reports and the status column of a data table.",
+  "useCases": [
+    "The status column of a data table that marks each row as valid or rejected",
+    "A schema check panel listing the rules a batch of records had to satisfy",
+    "The summary step of an import that reports how many rows passed validation"
+  ],
+  "faqs": [
+    {
+      "q": "What does the data validation icon mean?",
+      "a": "It stands for records checked against the shape and rules they must satisfy, so it marks a validation step or its result rather than the data itself."
+    },
+    {
+      "q": "When should I use the data validation icon instead of a warning icon?",
+      "a": "Use it where records are checked against schema rules and the outcome is valid or rejected. A warning icon suits a general alert, not a rule check."
+    }
+  ]
+}

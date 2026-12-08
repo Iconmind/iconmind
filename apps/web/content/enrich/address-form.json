@@ -1,0 +1,24 @@
+{
+  "slug": "address-form",
+  "sourceHash": "c4805f6ec6cba840",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Address form icon for delivery address entry",
+  "description": "A shipping address step in checkout carries the address form icon, marking the fields where a customer types the delivery address.",
+  "overview": "An address form is the part of a checkout where a customer types the delivery address for an order. For anyone building a shop, it is the point where the order gets a destination, so the label needs to read clearly at a glance. The icon appears on checkout steps, saved address lists and order review screens where the shipping address is confirmed.",
+  "useCases": [
+    "The shipping address step of a multi page checkout",
+    "A saved addresses list in the account settings screen",
+    "The delivery address summary panel on an order review page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the address form icon mean?",
+      "a": "It stands for the place in a checkout where a customer types the delivery address for an order. The window and pin drawing ties it to entering a location rather than viewing one."
+    },
+    {
+      "q": "Where should the address form icon go in a checkout flow?",
+      "a": "Put it on the step or section where the shipping address fields are filled in, and on any summary that shows the delivery address before the order is placed."
+    }
+  ]
+}

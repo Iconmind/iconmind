@@ -1,0 +1,24 @@
+{
+  "slug": "database-remove",
+  "sourceHash": "cb71c7f3b060832f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Database remove icon for delete record actions",
+  "description": "Storage screens use the database remove icon to mark actions that delete a record or drop the store, including destructive controls.",
+  "overview": "Database remove covers the destructive side of storage work: deleting a record or dropping a store outright. In a product it marks the controls and confirmations where data goes away for good, so the action reads clearly before anyone clicks it. Developers also search for it as database-minus when they need a symbol for a removal step in a data tool.",
+  "useCases": [
+    "The drop table option in a database admin panel's schema view",
+    "A delete record button on a single row in a data browser",
+    "The final confirmation dialog before a store is removed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the database remove icon mean?",
+      "a": "It stands for deleting a record or dropping a store. The minus on the database signals removal of stored data, so it is used on destructive actions rather than on read or write ones."
+    },
+    {
+      "q": "When should I use it instead of a plain delete icon?",
+      "a": "Use it when the thing being removed is a record or a whole store, as in a delete record button or a drop database option. A plain delete icon does not say what kind of data is going away."
+    }
+  ]
+}

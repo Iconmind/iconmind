@@ -1,0 +1,24 @@
+{
+  "slug": "jitter",
+  "sourceHash": "118a1ab0b1a42594",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Jitter icon for randomised retry delay",
+  "description": "A randomised delay added to a schedule is what the jitter icon marks, as seen on retry and backoff settings.",
+  "overview": "Jitter spreads repeated actions out in time so they do not all land at once. In a product it appears wherever a schedule or retry policy is defined, letting someone add a randomised delay to the timing. Teams building automation reach for it when they need to show that a retry will not fire at a fixed interval.",
+  "useCases": [
+    "The backoff settings panel where a randomised delay is added to each retry",
+    "A job scheduler form with a field for jitter on recurring runs",
+    "The retry policy summary on an automation rule's detail screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the jitter icon mean in a retry policy?",
+      "a": "It stands for a randomised delay added to a schedule, so retries do not all fire at the same fixed interval. The wobbling line above a baseline shows that timing varies."
+    },
+    {
+      "q": "Where should a jitter icon appear in a scheduling interface?",
+      "a": "Place it next to the control that sets a randomised delay, such as a retry backoff field or a job scheduler option, so the setting is easy to recognise."
+    }
+  ]
+}

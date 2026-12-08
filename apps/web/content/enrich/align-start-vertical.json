@@ -1,0 +1,24 @@
+{
+  "slug": "align-start-vertical",
+  "sourceHash": "9a114d7117eadbbb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Align start vertical icon for left edges",
+  "description": "The align start vertical icon marks the control that snaps selected objects to a shared left edge, used in layout and design toolbars.",
+  "overview": "Align start vertical covers the action of snapping two or more selected objects so their left edges sit on one line. In a product it appears wherever people arrange elements: design canvases, page builders and diagram editors. Developers also search for it as align left edge when they need the label for a toolbar button or a menu entry.",
+  "useCases": [
+    "Alignment group in a design canvas toolbar, next to the other edge and centre options",
+    "Right-click menu for a multi-object selection in a page builder",
+    "Button state shown as active when every selected object already shares a left edge"
+  ],
+  "faqs": [
+    {
+      "q": "What does align start vertical mean?",
+      "a": "It means lining up the selected objects so their left edges meet on a single vertical line, which is the start edge in left-to-right layouts."
+    },
+    {
+      "q": "When should I show this icon instead of align end vertical?",
+      "a": "Use it when the action moves objects to their left edge. The end version moves them to the right edge instead, so the two sit as a pair in an alignment group."
+    }
+  ]
+}

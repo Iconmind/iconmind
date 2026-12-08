@@ -1,0 +1,24 @@
+{
+  "slug": "retro-board",
+  "sourceHash": "b8d9f16955d661cb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Retro board icon for team retrospective notes",
+  "description": "The retro board icon stands for the split view of went well and did not go well notes. Teams use it to open a retrospective.",
+  "overview": "A retro board gives a team one place to write down what went well and what did not after a sprint or an incident. In a product it shows up as the entry point to a retrospective session, and as the split view where sticky notes sit on either side of the window. People often search for it as went well didn't go well, which is the layout the icon draws.",
+  "useCases": [
+    "The board view of a sprint retrospective, with notes split into went well and did not go well",
+    "A navigation item that opens the retrospective for a closed incident",
+    "The empty state shown before a team adds its first sticky note to a retro board"
+  ],
+  "faqs": [
+    {
+      "q": "What does a retro board icon mean?",
+      "a": "It stands for a retrospective board, a window split in two with notes either side: what went well and what did not. Teams use it to open or label the screen where a sprint or incident review is written up."
+    },
+    {
+      "q": "Where should the retro board icon go in an interface?",
+      "a": "Put it on the control or navigation item that opens a retrospective, and on the split board view itself where notes are grouped into went well and did not go well. It also suits the empty state before any notes are added."
+    }
+  ]
+}

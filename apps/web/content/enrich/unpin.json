@@ -1,0 +1,24 @@
+{
+  "slug": "unpin",
+  "sourceHash": "05c377caad531e42",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Unpin icon for releasing fixed items",
+  "description": "Release a fixed item so it can move again: the Unpin icon marks the control that unfixes a pinned panel, tab or row.",
+  "overview": "Pinning keeps an item in a fixed place, and unpinning is how a person takes that back. In a product, the Unpin control appears wherever something can be held in position: a pinned panel, a docked tab, a row kept at the top of a list. It is also the label people search for when they want to unstick an item and let it move again.",
+  "useCases": [
+    "The release control on a pinned side panel in an editor",
+    "A row action in a saved list that lets the item move back into order",
+    "The toggle in a dashboard that unsticks a widget from its fixed spot"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Unpin icon mean?",
+      "a": "It stands for releasing an item from a fixed place so it can move again. The tag words release, unfix and float describe the same action."
+    },
+    {
+      "q": "When should I show an Unpin icon instead of a pin?",
+      "a": "Show Unpin once an item is already fixed in place, so the control offers the way back. A pin icon marks the action of fixing an item; Unpin marks letting it go."
+    }
+  ]
+}

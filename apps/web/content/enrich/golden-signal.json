@@ -1,0 +1,24 @@
+{
+  "slug": "golden-signal",
+  "sourceHash": "55e82d6a393738fb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Golden signal icon for the four SRE metrics",
+  "description": "The Golden signal icon marks latency, traffic, errors and saturation, the four signals SRE teams watch first on a service dashboard.",
+  "overview": "Golden signals are the four measurements worth checking before anything else when a service looks unhealthy: latency, traffic, errors and saturation. For a product team, the icon gives monitoring, alerting and service health screens a single marker for that set, so an on-call engineer can tell at a glance which panel covers the first checks.",
+  "useCases": [
+    "The service health summary at the top of an on-call dashboard",
+    "A section header grouping latency, traffic, errors and saturation charts",
+    "The alert rule editor where a threshold is set on one golden signal"
+  ],
+  "faqs": [
+    {
+      "q": "What are the four golden signals?",
+      "a": "Latency, traffic, errors and saturation. They are the four signals worth watching first, which is what the icon's axes and diamond stand for."
+    },
+    {
+      "q": "Where should the golden signal icon go in a monitoring UI?",
+      "a": "Next to a service health summary, a group of metric charts or an alert rule, so the four first-check signals are easy to find during an incident."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "assert-check",
+  "sourceHash": "f6e39f5d71e1fa4f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Assert icon for invariant checks in tests",
+  "description": "Assert icon stands for a condition that must hold, shown beside failing checks and guard clauses in test runners.",
+  "overview": "An assert states a condition that has to be true, and when it is false the run stops rather than carrying on with bad state. Teams building test tooling and developer consoles use it to label the point where a check fails and execution halts. It also fits guard clauses that protect an invariant before the rest of a function runs.",
+  "useCases": [
+    "The failing check row in a test runner's results list",
+    "A guard clause that halts a function when an invariant check fails",
+    "The assertion count summary on a continuous integration build page"
+  ],
+  "faqs": [
+    {
+      "q": "What does an assert icon mean in a test report?",
+      "a": "It marks a condition that must hold. When that condition is false, the run stops instead of continuing, so the icon flags the point where a check failed and everything halted."
+    },
+    {
+      "q": "When should I use the assert icon instead of a plain check?",
+      "a": "Use it where a false result stops execution, such as an invariant check or guard clause. A plain check suits a result that is reported without halting the run."
+    }
+  ]
+}

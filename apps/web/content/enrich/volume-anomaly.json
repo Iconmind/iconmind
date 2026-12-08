@@ -1,0 +1,24 @@
+{
+  "slug": "volume-anomaly",
+  "sourceHash": "b33dd89e8b41b160",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Volume anomaly icon for sudden traffic spikes",
+  "description": "Spotting a sudden spike in data volume is what the volume anomaly icon represents. Use it in dashboards and alert lists.",
+  "overview": "A volume anomaly signals a sudden, unexpected change in how much data arrives, like a traffic spike or a row count alert. For product teams, it is a quick way to flag that something unusual happened and needs attention. You will see it on monitoring dashboards, in alert lists, and beside threshold settings.",
+  "useCases": [
+    "The alert row in a data quality dashboard that shows a sudden volume spike",
+    "A threshold configuration screen for row count alerts",
+    "The incident summary panel when traffic exceeds expected levels"
+  ],
+  "faqs": [
+    {
+      "q": "What does the volume anomaly icon represent?",
+      "a": "It represents a sudden spike in data volume, such as a traffic spike or a row count alert. The single bar rising above its neighbours shows an anomaly in the expected pattern."
+    },
+    {
+      "q": "Where should I use the volume anomaly icon in an interface?",
+      "a": "Use it wherever a volume spike is reported or configured: alert rows in monitoring dashboards, threshold settings for row count alerts, and incident summaries for traffic spikes."
+    }
+  ]
+}

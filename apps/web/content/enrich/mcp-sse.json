@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-sse",
+  "sourceHash": "01855ebc85dd347c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP server-sent events icon for event streams",
+  "description": "The MCP server-sent events icon stands for a server pushing a stream of events without being asked, as in a transport setting.",
+  "overview": "Server-sent events describe a one way transport: the server keeps a stream open and pushes events to the client without being asked. In an MCP product this shows up wherever a connection is configured or watched, so people can tell a pushed event stream apart from a request and response call.",
+  "useCases": [
+    "The transport picker in an MCP connection settings form",
+    "A live event log panel showing events arriving from the server",
+    "The connection status row for an open server-sent events stream"
+  ],
+  "faqs": [
+    {
+      "q": "What does server-sent events mean in MCP?",
+      "a": "It is a transport where the server pushes a stream of events to the client without being asked, so the connection stays open and events arrive as they happen."
+    },
+    {
+      "q": "When should I show the server-sent events icon instead of a request icon?",
+      "a": "Use it where the server pushes events without being asked, such as a transport picker or event log, and keep request and response icons for calls the client starts."
+    }
+  ]
+}

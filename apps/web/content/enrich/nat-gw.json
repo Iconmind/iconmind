@@ -1,0 +1,24 @@
+{
+  "slug": "nat-gw",
+  "sourceHash": "55ad5b3fd41147e2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "NAT gateway icon for address translation",
+  "description": "Network diagrams use the NAT gateway icon to show where private subnets leave through a shared public address.",
+  "overview": "A NAT gateway lets instances in a private subnet start connections to the internet while keeping their own addresses hidden. In a product it shows up in network topology views, subnet routing tables and the egress rules that decide how outbound traffic leaves. Developers also search for it as address translation when they trace why a service appears to call from a single address.",
+  "useCases": [
+    "The egress row of a subnet routing table showing where outbound traffic is sent",
+    "A network topology diagram linking a private subnet to the public internet",
+    "The outbound rules panel of a firewall configuration for a private subnet"
+  ],
+  "faqs": [
+    {
+      "q": "What does a NAT gateway do in a network diagram?",
+      "a": "It marks the point where traffic from a private subnet leaves for the internet under one shared public address, so the instances behind it keep their private addresses."
+    },
+    {
+      "q": "When should the NAT gateway icon appear in a routing table?",
+      "a": "Use it on the route that sends outbound traffic from a private subnet to the internet, so readers can see which gateway the traffic passes through."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "at-mention",
+  "sourceHash": "7ec69096e1a138f8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "At mention icon for tagging a person",
+  "description": "The at mention icon stands for tagging a person so they are notified. It shows in comment and chat inputs.",
+  "overview": "When a product lets people write to each other, an at mention is how one person pulls another into the conversation. Typing @ before a name turns plain text into a notification aimed at that person, so the interface needs a clear way to signal the action. The icon turns up in comment fields, chat composers and message toolbars, often beside the text entry area or in a list of people to tag.",
+  "useCases": [
+    "The comment composer on a task or ticket, where typing @ opens a list of people to tag",
+    "A chat message field, as the button that inserts an at mention into the draft",
+    "The notification settings screen, next to the option for alerts when someone tags you"
+  ],
+  "faqs": [
+    {
+      "q": "What does an at mention icon mean in a comment box?",
+      "a": "It marks the action of naming a person with @ so that person receives a notification about the comment. The icon shows where to start a mention or that a mention has been added."
+    },
+    {
+      "q": "When should I use the at mention icon instead of a bell?",
+      "a": "Use the at mention icon when the action is tagging a specific person in text, such as in a comment or chat field. A bell stands for notifications in general, while this icon points to notifying one named person."
+    }
+  ]
+}

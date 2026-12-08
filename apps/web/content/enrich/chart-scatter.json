@@ -1,0 +1,24 @@
+{
+  "slug": "chart-scatter",
+  "sourceHash": "646eb297a3b262d1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scatter chart icon for correlation and spread",
+  "description": "The scatter chart icon marks a plot of individual points, used to show correlation and spread across two variables.",
+  "overview": "A scatter chart plots individual points against two variables so a reader can see whether they move together or spread apart. In a product it labels the view or control that opens that plot, and it also works as a compact marker for correlation and distribution in a report. Teams searching for a distribution or cluster view can use it for any chart that shows where points fall.",
+  "useCases": [
+    "The chart type selector in an analytics dashboard, next to bar and line options",
+    "A report card that opens the correlation view for two measured variables",
+    "The empty state of a plotting tool before any points are added"
+  ],
+  "faqs": [
+    {
+      "q": "What does a scatter chart icon represent?",
+      "a": "It represents a scatter chart: a plot of individual points that shows where values fall and whether two variables correlate. It is used to label that chart type in an interface."
+    },
+    {
+      "q": "When should I use a scatter chart icon instead of a line chart icon?",
+      "a": "Use it when the view plots individual points to show correlation or spread between two variables. A line chart suits a series over time, while a scatter chart shows how single points are distributed."
+    }
+  ]
+}

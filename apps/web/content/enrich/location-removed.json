@@ -1,0 +1,24 @@
+{
+  "slug": "location-removed",
+  "sourceHash": "0290334186ff1149",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Location removed icon for deleted places",
+  "description": "A location removed icon stands for a place taken off the list, used where saved addresses or map pins are deleted.",
+  "overview": "Location removed covers the moment a saved place stops being part of the set: an address deleted from an account, a pin cleared from a map, an entry dropped from a list of stops. Teams building maps and address books use it to show that a place was taken off rather than never added. It appears in lists, confirmation messages and history views.",
+  "useCases": [
+    "The saved addresses list in an account settings screen, marking an address that was deleted",
+    "A confirmation message after a user removes a pin from a shared map",
+    "The activity history of a delivery app, showing a stop taken off the route"
+  ],
+  "faqs": [
+    {
+      "q": "What does the location removed icon mean?",
+      "a": "It shows a location pin with an X beside it, standing for a place that has been taken off a list, such as a deleted address or a removed map pin."
+    },
+    {
+      "q": "When should I use a location removed icon instead of a plain pin?",
+      "a": "Use it where a place was removed from a set, for example in a saved addresses list or an activity history, so the state reads as deleted rather than as a place still on the map."
+    }
+  ]
+}

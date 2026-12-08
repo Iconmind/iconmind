@@ -1,0 +1,24 @@
+{
+  "slug": "aspect-crop",
+  "sourceHash": "7c3286883fb05543",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Aspect crop icon for image ratio and framing",
+  "description": "Trim a photo to a fixed ratio with the aspect crop icon, used on image editors and upload screens that set the frame.",
+  "overview": "Aspect crop covers the step where a picture is cut to a fixed ratio, so the same image fits a banner, a card or a thumbnail without stretching. Teams building photo tools or media pipelines reach for it when a model returns an image at the wrong shape. It appears in editing toolbars and upload flows, often next to a ratio picker, and matches the phrase crop to ratio that people search for.",
+  "useCases": [
+    "The ratio picker in a photo editor, set to 16:9 before export",
+    "The crop step of an image upload form that enforces a banner shape",
+    "A thumbnail preview panel showing the frame after a smart crop"
+  ],
+  "faqs": [
+    {
+      "q": "What does an aspect crop icon mean?",
+      "a": "It stands for cutting a picture to a fixed ratio, such as 16:9, so the result fits the space it is placed in. The frame and the wide box inside it show the original photo and the shape it is trimmed to."
+    },
+    {
+      "q": "Where should the aspect crop control sit in an editor?",
+      "a": "Place it with the other framing tools, near the ratio picker, so the chosen shape is visible before the image is exported. On upload screens it belongs at the step where the required frame is applied."
+    }
+  ]
+}

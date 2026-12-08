@@ -1,0 +1,24 @@
+{
+  "slug": "pinch",
+  "sourceHash": "6794ca1b0263a60a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pinch icon for touch gesture and zoom controls",
+  "description": "Pinch icon stands for the two-finger gesture that zooms out or collapses a view, shown in gesture hints and touch controls.",
+  "overview": "Pinch covers the two-finger gesture people use to zoom out or collapse a view on a touch screen. When you build a product with gesture support, this icon labels the gesture in hints, tutorials and settings so users can find it without guessing. It also marks the action in onboarding screens and gesture reference lists.",
+  "useCases": [
+    "The gesture hint overlay shown the first time a user opens a zoomable canvas",
+    "A touch settings screen listing pinch-in alongside other two-finger gestures",
+    "The onboarding step that teaches new users how to collapse a photo preview"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pinch icon mean?",
+      "a": "It stands for the pinch gesture, where two fingers move together to zoom out or collapse a view. The two diagonal arrows closing on the centre show that movement."
+    },
+    {
+      "q": "Where should a pinch icon appear in an app?",
+      "a": "Place it wherever the gesture is taught or configured: first-run gesture hints, a touch settings list, or a help screen that explains how to zoom out of a view."
+    }
+  ]
+}

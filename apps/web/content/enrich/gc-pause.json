@@ -1,0 +1,24 @@
+{
+  "slug": "gc-pause",
+  "sourceHash": "a52f82384f3f1a34",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "GC pause icon for stop-the-world latency",
+  "description": "The GC pause icon marks the moment everything stops while the garbage collector runs, used in latency charts and runtime traces.",
+  "overview": "A GC pause is the interval when a garbage collector halts application work, so request handling stops and latency jumps. Teams building observability tools use this symbol wherever they plot pause time against throughput, or flag a hiccup in a runtime log. It gives a stop-the-world event a shape that reads at a glance.",
+  "useCases": [
+    "The latency chart on a runtime monitoring dashboard, marking each stop-the-world event",
+    "A JVM or runtime trace viewer, labelling the bar where application threads are halted",
+    "The alert detail panel that reports a pause time above the configured threshold"
+  ],
+  "faqs": [
+    {
+      "q": "What does a GC pause icon represent?",
+      "a": "It represents a stop-the-world pause: the interval when the garbage collector runs and application work halts, which shows up as a latency spike."
+    },
+    {
+      "q": "Where should the GC pause icon appear in a monitoring tool?",
+      "a": "On latency charts, runtime traces and alert panels, anywhere a stop-the-world event or a pause time spike needs to be labelled."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "token-in",
+  "sourceHash": "793e4e44514b4a70",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Token in icon for prompt token input",
+  "description": "The token in icon marks a prompt token entering the model, used where a request is sent to an inference endpoint.",
+  "overview": "For anyone building on an LLM, a token in is a unit of the prompt that the model reads before it generates anything. The concept shows up wherever input is counted or sent: request builders, token counters and inference logs that separate what went in from what came out. Developers often search for it as input tokens when reading usage figures.",
+  "useCases": [
+    "The prompt field of a request builder, beside the count of tokens sent",
+    "A usage table that splits input tokens from output tokens per call",
+    "The request detail panel in an inference log, next to the outgoing prompt"
+  ],
+  "faqs": [
+    {
+      "q": "What does a token in mean for a prompt?",
+      "a": "It is one unit of text from the prompt that the model reads on the way in, before any output is generated. Prompts are measured in these input tokens."
+    },
+    {
+      "q": "Where should the token in icon appear in an interface?",
+      "a": "Use it wherever a prompt or its token count is shown: request builders, usage tables and inference logs. It marks the input side, so keep it distinct from output tokens."
+    }
+  ]
+}

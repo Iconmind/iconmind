@@ -1,0 +1,24 @@
+{
+  "slug": "exchange-item",
+  "sourceHash": "e3f88dfc86926fa2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Exchange item icon for order swaps and returns",
+  "description": "The exchange item icon marks the action that swaps one ordered product for another, shown on order details and return screens.",
+  "overview": "For a store or checkout flow, the exchange item concept covers a customer trading a received product for a different one, usually a different variant or model. It appears on order history, return and replacement screens, and in support flows where an agent records the swap. Shoppers also find it under swap item when they look for the option in an order.",
+  "useCases": [
+    "The exchange option on an order details page next to the return button",
+    "A variant picker in the replacement flow after a customer requests a swap",
+    "The order status badge that shows an exchange is in progress"
+  ],
+  "faqs": [
+    {
+      "q": "What does the exchange item icon mean?",
+      "a": "It represents swapping one ordered item for another, such as a different variant or model, rather than a plain refund. It is used wherever a customer or support agent starts or tracks that swap."
+    },
+    {
+      "q": "Where should the exchange item icon appear in a checkout flow?",
+      "a": "Place it on order history and order details pages, in the returns and replacements flow, and on status badges that show an exchange is under way. It helps shoppers find the swap item option without reading the whole page."
+    }
+  ]
+}

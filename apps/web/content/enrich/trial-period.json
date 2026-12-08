@@ -1,0 +1,24 @@
+{
+  "slug": "trial-period",
+  "sourceHash": "bc67e29488ed19f8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Trial period icon for subscription trial days",
+  "description": "The trial period icon marks the days before a subscription's first charge, shown on billing and plan screens.",
+  "overview": "A trial period is the window before a subscription's first charge, so anyone building billing screens has to show how many days remain and when the trial ends. The icon appears next to trial days in plan summaries, account settings and upgrade prompts, giving the countdown a consistent mark. It is also searched as free trial, which is the same idea from the customer's side.",
+  "useCases": [
+    "The plan summary on an account settings page, beside the number of trial days left",
+    "An upgrade prompt shown when a free trial is close to its end date",
+    "The billing section of a checkout flow, above the date of the first charge"
+  ],
+  "faqs": [
+    {
+      "q": "What does the trial period icon mean?",
+      "a": "It stands for the days before a subscription's first charge. A ticket with a clock on it marks the trial window, so the icon fits anywhere a product shows trial days or the date a trial ends."
+    },
+    {
+      "q": "Where should a trial period icon go in a billing interface?",
+      "a": "Place it next to the trial countdown or the first charge date, in plan summaries, account settings and upgrade prompts. Keeping one mark for the trial window helps people read the countdown at a glance."
+    }
+  ]
+}

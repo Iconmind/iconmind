@@ -1,0 +1,24 @@
+{
+  "slug": "folder-edit",
+  "sourceHash": "b25770e50950406f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder edit icon for renaming a directory",
+  "description": "Use the folder edit icon where people rename a directory or change its contents. It sits next to a folder name in a file manager.",
+  "overview": "Folder edit covers the moment someone renames a directory or changes what it contains, without leaving the file list they are already working in. It appears next to a folder name in file managers, project trees and settings screens, usually as the control that opens a rename field or a contents editor. Developers and designers also search for it as folder-pen when they need a single mark for that action.",
+  "useCases": [
+    "The rename action beside a folder name in a file manager list",
+    "A settings row for changing which files a project folder holds",
+    "The edit control on a shared directory in a team workspace"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder edit icon mean?",
+      "a": "It shows a folder with a pencil on it, meaning rename this folder or change what is inside it. Use it for the action that edits a directory, not for opening one."
+    },
+    {
+      "q": "When should I use folder edit instead of a plain folder icon?",
+      "a": "A plain folder icon opens or represents a directory. The folder edit icon marks the action that renames it or changes its contents, so it belongs on the control, not on the folder itself."
+    }
+  ]
+}

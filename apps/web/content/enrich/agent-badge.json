@@ -1,0 +1,24 @@
+{
+  "slug": "agent-badge",
+  "sourceHash": "4a6820dad87080b9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent badge icon for verified identity",
+  "description": "An agent badge icon marks a verified identity credential, shown next to an agent's name in a directory or profile header.",
+  "overview": "An agent badge signals that an agent's identity has been checked and carries a credential you can point to. Product teams use it wherever a user needs to confirm who an agent is before trusting it with a task, such as a directory listing or a profile header. It also covers attestation, the record behind that claim.",
+  "useCases": [
+    "The verified label beside an agent's name in a directory listing",
+    "A profile header showing an agent's identity credential",
+    "The attestation record shown when someone opens an agent's details"
+  ],
+  "faqs": [
+    {
+      "q": "What does an agent badge mean?",
+      "a": "It marks an agent whose identity has been verified, so the badge stands for a checked credential rather than a decorative label."
+    },
+    {
+      "q": "Where should an agent badge appear in an interface?",
+      "a": "Place it next to the agent's name in a directory or profile header, and again on the attestation record that backs the claim."
+    }
+  ]
+}

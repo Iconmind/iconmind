@@ -1,0 +1,24 @@
+{
+  "slug": "spike-test",
+  "sourceHash": "c06f261c47401a38",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Spike test icon for sudden traffic bursts",
+  "description": "A spike test icon stands for a sudden burst of load followed by quiet, used in load testing tools and traffic dashboards.",
+  "overview": "A spike test checks how a system behaves when traffic jumps sharply and then drops away. For teams building load testing tools or monitoring dashboards, the icon marks the scenario where a sudden burst is configured or its results are read. It also fits places where a flash crowd is expected, such as a launch or a scheduled event.",
+  "useCases": [
+    "The scenario picker in a load testing tool, next to steady and stress profiles",
+    "A traffic dashboard panel reporting a sudden burst of requests",
+    "The alert detail view for a flash crowd event on a public endpoint"
+  ],
+  "faqs": [
+    {
+      "q": "What does a spike test icon mean?",
+      "a": "It stands for a test where load rises sharply for a short time and then falls back, showing how a system copes with a sudden burst rather than a steady increase."
+    },
+    {
+      "q": "Where should the spike test icon appear in a testing tool?",
+      "a": "Next to the scenario that configures a sudden burst, and in the results or traffic views where that burst is reported, so the scenario is recognisable at a glance."
+    }
+  ]
+}

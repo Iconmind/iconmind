@@ -1,0 +1,24 @@
+{
+  "slug": "folder-input",
+  "sourceHash": "1dc84a9da591f9c5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder input icon for import directories",
+  "description": "Import screens use the folder input icon to show a directory that receives files, marking where incoming files are placed.",
+  "overview": "A folder input marks a directory that takes files in, so anyone reading a form or settings screen knows which path receives the import. It appears wherever a product asks for a destination, such as an upload step or a watched directory setting. Developers also search for it as an input folder or import directory when wiring up a file picker.",
+  "useCases": [
+    "The destination field on a file import dialog, showing where incoming files are written",
+    "A watched directory setting in a build or sync tool, naming the folder that receives changes",
+    "The upload step of a data import wizard, marking the target folder for the batch"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder input icon mean?",
+      "a": "It shows a folder with an arrow going in, standing for a directory that receives files. Use it wherever a screen names the folder that incoming files are moved into."
+    },
+    {
+      "q": "When should I use it instead of a plain folder icon?",
+      "a": "Use it when the point is the direction of the files, such as an import directory or an upload destination. A plain folder suits browsing or listing folders that are not receiving anything."
+    }
+  ]
+}

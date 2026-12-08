@@ -1,0 +1,24 @@
+{
+  "slug": "snowflake-schema",
+  "sourceHash": "95084c344ec44e49",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Snowflake schema icon for data modelling",
+  "description": "A snowflake schema icon stands for dimensions broken into further tables, the normalised form of a star layout.",
+  "overview": "A snowflake schema describes a dimensional model where each dimension is normalised into further tables, so branches spread out from the centre. Someone building a warehouse or a reporting layer uses it to record how those tables join and where repeated values live in their own tables. It appears in data modelling diagrams, schema documentation and lineage views.",
+  "useCases": [
+    "The dimensional model diagram in a warehouse design document",
+    "A schema browser panel that lists normalised dimension tables",
+    "The lineage view showing how a branch of dimension tables joins"
+  ],
+  "faqs": [
+    {
+      "q": "What does a snowflake schema icon represent?",
+      "a": "It stands for a dimensional model whose dimensions are normalised into further tables, so each branch of the diagram is a dimension split apart rather than kept flat."
+    },
+    {
+      "q": "When should I use the snowflake schema icon instead of a star?",
+      "a": "Use it where dimensions are normalised into branching tables, which is the case the snowflake schema describes. A star layout keeps each dimension in a single table."
+    }
+  ]
+}

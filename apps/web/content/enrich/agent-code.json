@@ -1,0 +1,24 @@
+{
+  "slug": "agent-code",
+  "sourceHash": "e2699cfb54edc56b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent code icon for code generation agents",
+  "description": "The agent code icon marks a coding agent that writes and edits source, shown where a tool call changes files in a repository.",
+  "overview": "Agent code stands for a coding agent that writes and edits source on its own, so a product can show when a model is changing files rather than only suggesting text. It appears wherever an agent runs tool calls against a repository, from a task list to a diff view. Developers also search for it as a code generation agent when they look for a way to mark automated edits.",
+  "useCases": [
+    "The tool call row in an agent run log where a file write is recorded",
+    "A diff view header showing that a coding agent edited source in a branch",
+    "Repository settings where automated code generation agents are enabled"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent code icon mean?",
+      "a": "It represents a coding agent that writes and edits source, as opposed to an assistant that only returns text. Use it where an agent acts on files in a repository."
+    },
+    {
+      "q": "When should I show this icon instead of a plain code icon?",
+      "a": "Show it when the action comes from an agent that writes or edits source on its own, such as a tool call that changes files. A plain code icon fits static source or a file view."
+    }
+  ]
+}

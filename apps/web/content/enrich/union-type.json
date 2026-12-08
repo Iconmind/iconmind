@@ -1,0 +1,24 @@
+{
+  "slug": "union-type",
+  "sourceHash": "3837a507bb01314e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Union type icon for either-or type definitions",
+  "description": "A union type icon marks a value that can be one of two types, used in type definitions, API docs and editor hints.",
+  "overview": "A union type lets a value hold one of two or more types, so a field can accept a string or a number without losing type safety. In a product, the concept appears wherever types are written or explained: type definitions, generated API docs and editor hints. Developers searching for either or will recognise the same idea in this symbol.",
+  "useCases": [
+    "The type signature block of an API reference page listing accepted value types",
+    "A schema editor row where a field can hold one of two types",
+    "Editor hover hints that expand a union into its member types"
+  ],
+  "faqs": [
+    {
+      "q": "What does a union type mean in code?",
+      "a": "It describes a value that can be one of two or more types, so a field accepts either a string or a number while the type system still checks each case."
+    },
+    {
+      "q": "When should I use the union type icon instead of an OR symbol?",
+      "a": "Use it where the subject is types rather than logic: type definitions, schema fields and API docs. A plain OR symbol suits boolean logic and conditions."
+    }
+  ]
+}

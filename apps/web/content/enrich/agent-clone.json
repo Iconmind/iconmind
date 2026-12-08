@@ -1,0 +1,24 @@
+{
+  "slug": "agent-clone",
+  "sourceHash": "72ffb4db4c6470a3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent clone icon for parallel duplicate agents",
+  "description": "The agent clone icon marks an identical copy of an agent running in parallel, used for duplicate actions in agent lists.",
+  "overview": "Cloning an agent means creating an identical copy that runs in parallel with the original, keeping the same configuration. In a multi-agent product this shows up wherever people duplicate an agent to test a variation, run the same task twice, or keep a replica of a working setup. The icon labels those copy actions and the cloned agents themselves in lists and detail views.",
+  "useCases": [
+    "The duplicate action on an agent's detail page in a multi-agent dashboard",
+    "A list row marking an agent that is an identical copy of another",
+    "The confirmation step before a replica agent is created with the same config"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent clone icon mean?",
+      "a": "It stands for an identical copy of an agent running in parallel with the original, with the same configuration. It is used for duplicate and replica actions in agent management interfaces."
+    },
+    {
+      "q": "When should I use the agent clone icon instead of a plain copy icon?",
+      "a": "Use it when the thing being duplicated is an agent and the copy keeps the same configuration and runs alongside the original. A plain copy icon does not say that an agent is involved."
+    }
+  ]
+}

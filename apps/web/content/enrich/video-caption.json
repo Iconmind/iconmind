@@ -1,0 +1,24 @@
+{
+  "slug": "video-caption",
+  "sourceHash": "b4a6d9115472da53",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Video caption icon for subtitle tracks",
+  "description": "The video caption icon marks the control that turns spoken audio into on-screen text, used in players and editing timelines.",
+  "overview": "Caption generation turns the speech in a clip into text that runs along with the video, so viewers can follow it with the sound off or read along. In a product that handles media, the video caption icon marks the control that switches captions on, the track that holds the generated text, and the settings where a language is chosen. It is also searched as auto captions, which is the same idea: text produced from the audio rather than typed by hand.",
+  "useCases": [
+    "The captions toggle in the control bar of a video player",
+    "The caption track row in a clip editor's timeline",
+    "The language picker in the caption settings of a recorded meeting"
+  ],
+  "faqs": [
+    {
+      "q": "What does the video caption icon mean?",
+      "a": "It stands for text that follows what is said and seen in a clip. The camcorder with a line along the bottom marks captions, subtitles and caption generation controls."
+    },
+    {
+      "q": "Where should a video caption icon appear in a player?",
+      "a": "On the control that turns captions on and off, and in the settings where a viewer picks a caption track or language. The same symbol can label the caption track in an editor."
+    }
+  ]
+}

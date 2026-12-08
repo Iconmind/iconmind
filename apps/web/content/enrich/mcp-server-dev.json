@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-server-dev",
+  "sourceHash": "aad13e3858ee5902",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP server dev icon for building a server",
+  "description": "The MCP server dev icon marks a server that is still being written and built, shown on setup screens and build logs.",
+  "overview": "MCP server dev covers the stage where a server is still being written and built, before anything is published. In a product it appears wherever someone works on a server in progress: setup screens, build output and the steps that come before release. Developers searching to build an MCP server, or reaching for the SDK, land on this stage first.",
+  "useCases": [
+    "The build status line of an MCP server project before it is published",
+    "A setup checklist step where a developer writes the first server code",
+    "The unpublished draft entry in a list of MCP servers"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP server dev icon mean?",
+      "a": "It stands for a server that is still being written and built, not yet published. Use it to mark the development stage of an MCP server rather than a finished one."
+    },
+    {
+      "q": "Where does a server in development show up in an interface?",
+      "a": "Typically on setup and build screens, in build logs, and in draft entries of a server list, wherever someone is still writing the code before publishing."
+    }
+  ]
+}

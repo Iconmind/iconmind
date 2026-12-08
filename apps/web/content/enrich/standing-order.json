@@ -1,0 +1,24 @@
+{
+  "slug": "standing-order",
+  "sourceHash": "a35e1093cdd2ce3b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Standing order icon for recurring payment",
+  "description": "A standing order icon marks a fixed payment sent on the same schedule each time, shown in banking and billing screens.",
+  "overview": "A standing order is a payment a customer sets to go out on a fixed schedule, so the amount and date stay the same each time. In a banking or billing product it marks the screens where someone sets up, reviews or cancels that arrangement. People often reach for it when they search for a recurring payment or a repeat transfer.",
+  "useCases": [
+    "The scheduled payments list in a banking app, beside each active arrangement",
+    "A setup form where a customer chooses the amount and date for a repeat transfer",
+    "The confirmation state shown after a regular payment is created"
+  ],
+  "faqs": [
+    {
+      "q": "What does a standing order icon mean?",
+      "a": "It marks a payment that goes out on a fixed schedule, with the same amount each time. The card and the two arrows under the band show money moving back and forth on a set rhythm."
+    },
+    {
+      "q": "When should I use it instead of a general payment icon?",
+      "a": "Use it wherever the payment repeats on a schedule, such as a scheduled payments list or a setup form for a repeat transfer. A plain payment icon fits one-off charges."
+    }
+  ]
+}

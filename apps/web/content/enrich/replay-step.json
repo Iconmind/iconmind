@@ -1,0 +1,24 @@
+{
+  "slug": "replay-step",
+  "sourceHash": "42ea4ed2c729a944",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Replay step icon for re-running a step",
+  "description": "The Replay step icon marks the control that plays one recorded step again, shown in agent trace viewers and run history lists.",
+  "overview": "Replay step covers the action of playing one recorded step again without restarting the whole run. In a product it appears next to a single entry in a trace, log or history list, so a user can re-run that step and compare the new result with the old one. Searches for re-run step usually mean this control.",
+  "useCases": [
+    "The row action in an agent trace viewer that plays one recorded step again",
+    "A run history list where each entry has a control to replay that step",
+    "The retry control on a failed step in a pipeline run detail panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Replay step icon mean?",
+      "a": "It marks the action that plays one recorded step again. The ring with a skip mark stands for a single step repeating, not the whole run starting over."
+    },
+    {
+      "q": "When should I show a replay step control?",
+      "a": "Show it beside a single entry in a trace, run history or log, where a user may want to re-run that step and compare the result with the earlier one."
+    }
+  ]
+}

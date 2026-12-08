@@ -1,0 +1,24 @@
+{
+  "slug": "dose-reminder",
+  "sourceHash": "527ba6afdc2728ca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dose reminder icon for medication schedules",
+  "description": "A dose reminder icon marks the hour a medicine is due, shown beside a scheduled entry in a medication list or alert.",
+  "overview": "A dose reminder tells someone building a health product that a medicine is tied to a specific hour, not just a day. It appears where schedules are set and where a due time is shown, so a person can see at a glance when the next dose is expected. Searches for time for your dose often lead here.",
+  "useCases": [
+    "The next-dose line on a daily medication schedule screen",
+    "A push alert that fires when a scheduled dose comes due",
+    "The time field in a form for adding a new medicine to a routine"
+  ],
+  "faqs": [
+    {
+      "q": "What does the dose reminder icon mean?",
+      "a": "It stands for a dose of medicine tied to a set hour, so it marks the moment a scheduled dose is due rather than the medicine itself."
+    },
+    {
+      "q": "Where should a dose reminder icon appear in a health app?",
+      "a": "Put it beside the next due time on a schedule, on the alert that fires when a dose comes due, and in the time field where a new medicine is added."
+    }
+  ]
+}

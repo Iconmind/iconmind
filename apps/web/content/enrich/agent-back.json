@@ -1,0 +1,24 @@
+{
+  "slug": "agent-back",
+  "sourceHash": "3a48bf86f995fe8b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent back icon for previous step",
+  "description": "Use the agent back icon where a run needs to return to its previous step, such as a rewind control in an execution view.",
+  "overview": "When an agent runs through several steps, people watching it need a way to return to the step before the current one. The agent back icon marks that control, so a run can be reviewed from an earlier point before it continues. It appears in execution views and step timelines where someone is following or correcting an agent's progress.",
+  "useCases": [
+    "The rewind control in an agent run timeline, letting someone return to the previous step",
+    "A step detail panel showing a back action to the step before the current one",
+    "The toolbar of an execution log where a reviewer steps an agent backwards"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent back icon mean?",
+      "a": "It represents moving an agent back to its previous step, so a run can be rewound to the point before the current one."
+    },
+    {
+      "q": "Where should the agent back icon appear in an interface?",
+      "a": "Place it on controls that step an agent backwards, such as a rewind button in a run timeline or a back action in a step detail view."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "confidence-score",
+  "sourceHash": "031265a69e862a87",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Confidence score icon for answer certainty",
+  "description": "A confidence score icon marks how certain a model is about its answer, shown beside generated text and in evaluation views.",
+  "overview": "A confidence score tells someone using a model how sure it is about what it just produced. Teams put it next to generated answers, in evaluation dashboards and in review queues, so a person can decide what to trust and what to check. It is also searched as answer confidence, which is the same idea: a certainty estimate attached to a result.",
+  "useCases": [
+    "Beside a generated answer in a chat or assistant panel, showing how sure the model is",
+    "The results table of an evaluation dashboard, as a column for each answer's certainty",
+    "A review queue where low certainty answers are flagged for a person to check"
+  ],
+  "faqs": [
+    {
+      "q": "What does a confidence score mean on a model answer?",
+      "a": "It is the model's own estimate of how certain it is about the answer it produced. It sits beside the answer so a reader can judge how much to trust it before acting on it."
+    },
+    {
+      "q": "Where should a confidence score appear in an interface?",
+      "a": "Next to generated text, in an evaluation dashboard or in a review queue. In each place it helps a person decide whether to accept the answer or check it further."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "agent-email",
+  "sourceHash": "d9f73bd5a6863845",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent email icon for inbox automation",
+  "description": "Inbox automation is what the agent email icon stands for: a tool that reads and sends mail. It sits in agent settings and mail rules.",
+  "overview": "An agent email icon represents a tool that handles mail on the user's behalf, reading incoming messages and sending replies or new ones. In a product it appears wherever someone configures that agent, such as an agent setup screen or an inbox automation rule. It also fits logs and activity feeds that record what the agent sent or read.",
+  "useCases": [
+    "The agent setup screen where a user grants an agent access to read and send mail",
+    "A rule builder for inbox automation that routes incoming messages to an agent",
+    "The activity log entry showing a message an agent sent on the user's behalf"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent email icon mean?",
+      "a": "It stands for an agent that reads and sends email. The drawing pairs an agent with an envelope, so the icon points to mail handling done by a tool rather than by the user."
+    },
+    {
+      "q": "Where should an email agent icon go in an interface?",
+      "a": "Place it wherever the agent's mail access is set up or shown: the agent configuration screen, an inbox automation rule, or an activity feed listing messages the agent read or sent."
+    }
+  ]
+}

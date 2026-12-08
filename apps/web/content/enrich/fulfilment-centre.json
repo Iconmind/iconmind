@@ -1,0 +1,24 @@
+{
+  "slug": "fulfilment-centre",
+  "sourceHash": "a29b48e165958562",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fulfilment centre icon for order dispatch",
+  "description": "The fulfilment centre icon marks the warehouse stage of an order. Use it where stock is picked and shipped in a merchant dashboard.",
+  "overview": "A fulfilment centre is the place where stock is held and orders are picked, packed and sent out, so the icon marks the point in a product where an order moves from the shelf to the carrier. It suits merchant and logistics interfaces that track stock, dispatch and delivery, and teams often search for it as fulfillment center or 3PL when they need a symbol for that stage.",
+  "useCases": [
+    "The dispatch status column of a merchant order list",
+    "A warehouse selection field in a shipping settings screen",
+    "The picked and packed step of an order tracking timeline"
+  ],
+  "faqs": [
+    {
+      "q": "What does a fulfilment centre icon mean?",
+      "a": "It represents a warehouse where orders are picked and sent out. The arrow leaving the building shows stock going out to the customer rather than arriving."
+    },
+    {
+      "q": "Where should the fulfilment centre icon appear in a merchant dashboard?",
+      "a": "Put it on order status labels, warehouse pickers and shipping settings, wherever a screen shows that an order is being handled at a warehouse before it reaches the customer."
+    }
+  ]
+}

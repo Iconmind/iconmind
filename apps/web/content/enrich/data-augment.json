@@ -1,0 +1,24 @@
+{
+  "slug": "data-augment",
+  "sourceHash": "fb5b792739c44bd0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Data augment icon for expanding training data",
+  "description": "Data augment icon stands for deriving more rows from existing rows, and it marks expansion steps in a dataset pipeline.",
+  "overview": "Data augmentation means deriving more rows from the rows you already have, so a small dataset can support training or testing. In a product it marks the step where new rows are generated, and it labels the resulting dataset so people can tell derived rows from original ones.",
+  "useCases": [
+    "The augmentation step in a dataset preparation pipeline",
+    "A training set panel showing rows derived from the original rows",
+    "The expand dataset control on a data quality report"
+  ],
+  "faqs": [
+    {
+      "q": "What does the data augment icon mean?",
+      "a": "It stands for data augmentation: deriving more rows from the rows you already have, and it marks the step or the dataset where that happens."
+    },
+    {
+      "q": "Where should I place the data augment icon in an interface?",
+      "a": "Place it on the augmentation step of a pipeline, on a control that expands a dataset, or beside a label that marks rows as derived from the original rows."
+    }
+  ]
+}

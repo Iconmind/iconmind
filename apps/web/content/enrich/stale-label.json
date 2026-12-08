@@ -1,0 +1,24 @@
+{
+  "slug": "stale-label",
+  "sourceHash": "4f331bae5bd0ad95",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stale label icon for unused tags",
+  "description": "The stale label icon stands for a tag nobody has used in a long time. Find it in label management and cleanup views.",
+  "overview": "A stale label icon gives teams a way to flag tags that have gone unused for a long time, so the label list stays readable. It shows up in label management screens, cleanup views and filters that sort tags by age or activity. Developers and designers also search for it as an unused tag marker when they plan how old labels are surfaced.",
+  "useCases": [
+    "The label management list where tags unused for a long time are grouped",
+    "A cleanup screen offering to archive or remove old labels",
+    "Filter controls that sort tags by last used date"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stale label icon mean?",
+      "a": "It represents a label or tag that nobody has used in a long time, so it has gone stale. The Z inside the tag signals the age rather than any particular label type."
+    },
+    {
+      "q": "Where should the stale label icon appear in an interface?",
+      "a": "Put it next to tags in a label list, in cleanup views that review old labels, and in filters that sort tags by when they were last used."
+    }
+  ]
+}

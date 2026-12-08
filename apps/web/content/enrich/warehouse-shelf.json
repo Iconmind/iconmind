@@ -1,0 +1,24 @@
+{
+  "slug": "warehouse-shelf",
+  "sourceHash": "ebf221c4e27df87d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Warehouse shelf icon for stock and racking",
+  "description": "Warehouse shelf icon: stock held on racking before it is picked, used on inventory and storage screens in a shipping product.",
+  "overview": "For a product team, the warehouse shelf stands for stock that is stored and waiting to be picked, so the icon marks where inventory lives before it moves. It shows up in inventory lists, storage location records and picking screens, where a glanceable mark for racking helps staff tell stored stock from stock in transit.",
+  "useCases": [
+    "The storage location field on an inventory record for a stocked item",
+    "A picking list row that points staff to the rack holding an order line",
+    "The stock level summary on a warehouse dashboard for a shipping team"
+  ],
+  "faqs": [
+    {
+      "q": "What does the warehouse shelf icon mean?",
+      "a": "It shows a warehouse roof over two shelves, standing for stock that waits on racking to be picked. Use it wherever a screen refers to stored inventory or a storage location."
+    },
+    {
+      "q": "Where should the warehouse shelf icon go in a shipping interface?",
+      "a": "Put it on inventory and storage screens: stock level summaries, storage location records and picking lists. It helps staff tell stored stock apart from goods already moving."
+    }
+  ]
+}

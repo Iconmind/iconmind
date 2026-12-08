@@ -1,0 +1,24 @@
+{
+  "slug": "load-balancer",
+  "sourceHash": "45972ea64d126fbe",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Load balancer icon for traffic distribution",
+  "description": "The load balancer icon marks where one address spreads traffic across many machines. Place it on network and ingress screens.",
+  "overview": "A load balancer sits between clients and a group of machines, taking requests at one address and spreading them across the pool. In a product it appears on network topology diagrams, ingress configuration screens and server pool settings, often labelled lb or round robin.",
+  "useCases": [
+    "The ingress node in a network topology diagram",
+    "The server pool section of a cloud console",
+    "A round robin setting on the traffic routing screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does a load balancer icon represent in a diagram?",
+      "a": "It marks the single entry point that receives requests and spreads them across several machines, so viewers can see where traffic is distributed before it reaches the servers."
+    },
+    {
+      "q": "When should I use the load balancer icon instead of a server icon?",
+      "a": "Use it for the component that spreads traffic across a pool, and keep plain server icons for the machines behind it. That keeps the entry point distinct from the hosts it routes to."
+    }
+  ]
+}

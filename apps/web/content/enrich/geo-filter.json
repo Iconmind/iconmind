@@ -1,0 +1,24 @@
+{
+  "slug": "geo-filter",
+  "sourceHash": "94f9dae8af86e275",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Geo filter icon for traffic by region",
+  "description": "A geo filter icon stands for narrowing traffic by where it comes from. It marks region rules in network and cloud tools.",
+  "overview": "A geo filter lets a product act on traffic according to where it comes from, so requests from one region can be allowed, blocked or routed differently. Teams building network and cloud tools use it for geo blocking and for rules that apply to a single area. It shows up wherever an operator sets or reviews those rules.",
+  "useCases": [
+    "The region rules panel of a cloud firewall console",
+    "A geo blocking toggle in a web application firewall settings screen",
+    "The traffic breakdown chart on a network analytics dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the geo filter icon mean?",
+      "a": "It stands for filtering traffic by where it comes from. The location pin and funnel together show a rule that applies to a region rather than to a single address."
+    },
+    {
+      "q": "Where does a geo filter icon belong in an interface?",
+      "a": "Next to controls that set or show region rules, such as a geo blocking toggle, a firewall rule list or a traffic report grouped by area."
+    }
+  ]
+}

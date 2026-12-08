@@ -1,0 +1,24 @@
+{
+  "slug": "log-stream",
+  "sourceHash": "aefa116250ce41aa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Log stream icon for live tailed log output",
+  "description": "A log stream icon stands for lines of output arriving as they happen, used on screens where a running service is watched in real time.",
+  "overview": "A log stream is the live view of output from a running service, with new lines appended as they are written and the view following the latest entry. For a product team it marks the place where someone watches a deployment, a job or a server as it runs, rather than reading a saved file. It shows up in observability dashboards and build consoles, often labelled with the tail and follow terms people search for.",
+  "useCases": [
+    "The live output panel of a deployment screen while a release is rolling out",
+    "A build console that keeps following new lines until the job finishes",
+    "The toggle that switches a log viewer from a saved file to a live tail"
+  ],
+  "faqs": [
+    {
+      "q": "What does a log stream icon mean?",
+      "a": "It stands for log lines arriving live as they happen, tailed and followed, so the view keeps showing the newest output rather than a fixed file."
+    },
+    {
+      "q": "When should I use the log stream icon instead of a log file icon?",
+      "a": "Use it where output is being followed in real time, such as a running job or deployment, and keep the file symbol for saved or downloaded logs."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "patient",
+  "sourceHash": "39a9d8bdc27d9abe",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Patient icon for hospital admission records",
+  "description": "Admission screens use the patient icon to show someone is in a hospital bed and currently admitted to a ward.",
+  "overview": "For teams building clinical or ward software, the patient concept covers anyone admitted to a bed and currently receiving care. It appears wherever staff need to see occupancy at a glance: admission records, ward lists and bed status boards. Searches for an inpatient or someone in hospital usually land on this same meaning.",
+  "useCases": [
+    "The admission record header in a hospital patient management system",
+    "A ward bed status board marking each occupied bed as admitted",
+    "The inpatient list on a nurse's shift handover screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the patient icon mean?",
+      "a": "It represents a person in a bed, meaning someone admitted to hospital and currently occupying a bed as an inpatient."
+    },
+    {
+      "q": "Where should a patient icon appear in a hospital interface?",
+      "a": "Common places are admission records, ward bed status boards and inpatient lists, where staff need to see who is admitted and which bed is occupied."
+    }
+  ]
+}

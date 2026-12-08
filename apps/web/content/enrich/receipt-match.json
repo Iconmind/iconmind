@@ -1,0 +1,24 @@
+{
+  "slug": "receipt-match",
+  "sourceHash": "beebfd28c5b99389",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Receipt match icon for reconciling payments",
+  "description": "Use the receipt match icon wherever a receipt is linked to its payment, such as a reconciliation queue or an expense review step.",
+  "overview": "Receipt match covers the step where a receipt is tied to the payment it belongs to, so the books show one confirmed transaction instead of two loose records. It appears in accounting and expense tools wherever someone reviews a queue of unmatched items and confirms each pairing.",
+  "useCases": [
+    "The reconciliation queue where an accountant pairs receipts with their payments",
+    "An expense review screen showing a receipt already linked to its transaction",
+    "The matched state of a single payment record after its receipt is attached"
+  ],
+  "faqs": [
+    {
+      "q": "What does receipt match mean in accounting?",
+      "a": "It means a receipt has been linked to the payment it belongs to, so the two records are confirmed as one transaction rather than left as separate entries."
+    },
+    {
+      "q": "When should I use the receipt match icon instead of a plain receipt?",
+      "a": "Use it when the point is the link between a receipt and its payment, such as a reconciliation queue. A plain receipt suits the document itself, without the matching step."
+    }
+  ]
+}

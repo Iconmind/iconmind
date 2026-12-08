@@ -1,0 +1,24 @@
+{
+  "slug": "adversarial-input",
+  "sourceHash": "a10c2fb539597002",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Adversarial input icon for crafted prompts",
+  "description": "Adversarial input icon marks the crafted data that makes a model fail, used in safety test reports and attack simulations.",
+  "overview": "Adversarial input covers any crafted data written to make a model fail: a prompt, a sample or a payload that slips past normal handling. Teams building or auditing AI products use the term when they log attacks, run red-team checks and record where a model broke. It also appears in review notes when someone flags a suspicious prompt for follow-up.",
+  "useCases": [
+    "The red-team results table listing each crafted prompt and the model response it produced",
+    "A warning badge on a saved prompt that was flagged as an adversarial example",
+    "The attack simulation step of a model evaluation report"
+  ],
+  "faqs": [
+    {
+      "q": "What counts as an adversarial input?",
+      "a": "Any input crafted on purpose to make a model fail, such as a prompt or example written to trigger a wrong answer, a leak or another unwanted response."
+    },
+    {
+      "q": "Where does the adversarial input icon appear in a product?",
+      "a": "In safety and evaluation tooling: red-team result tables, flagged prompt badges and attack simulation reports where crafted inputs are logged."
+    }
+  ]
+}

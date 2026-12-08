@@ -1,0 +1,24 @@
+{
+  "slug": "event-stopped",
+  "sourceHash": "593342fcb78085dc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event stopped icon for stop propagation",
+  "description": "The event stopped icon marks a trigger that has been halted before it propagates further, shown on automation logs and rule cards.",
+  "overview": "When an automation rule halts a trigger, people reviewing the flow need to see where propagation ended. The event stopped icon marks that point on a rule card or run log, so a halted trigger reads as deliberate rather than as a failure. It suits condition editors and run histories where stop propagation is a step someone chose.",
+  "useCases": [
+    "The run log of an automation rule, beside the step where the trigger was halted",
+    "A condition editor row that sets stop propagation on a matched event",
+    "The status badge on an event card in a workflow canvas"
+  ],
+  "faqs": [
+    {
+      "q": "What does the event stopped icon mean in an automation flow?",
+      "a": "It marks an event that has been stopped from propagating, so the trigger ends at that point instead of reaching later steps in the rule."
+    },
+    {
+      "q": "When should I use the event stopped icon instead of a warning symbol?",
+      "a": "Use it when a halt is intended, such as a condition that stops propagation. A warning symbol suggests something went wrong, which is a different state."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "elevation",
+  "sourceHash": "f8dfb542fa38fa6b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Elevation icon for route climb and height gain",
+  "description": "Elevation icon showing the climb drawn as a line over the ground, used on route and trip screens to show height gain.",
+  "overview": "Elevation tells a user how much height a route gains and where the climbing sits along the way. In a product it appears wherever a route is described, so people can judge how steep a trip is before they commit to it. Search results often call this an elevation profile, and the icon marks the chart that shows it.",
+  "useCases": [
+    "The elevation profile chart on a hiking route detail page",
+    "A ride summary card showing total height gain",
+    "The climb preview panel in a trip planning screen"
+  ],
+  "faqs": [
+    {
+      "q": "What does the elevation icon stand for?",
+      "a": "It stands for the climb along a route, drawn as a line over the ground. Products use it to mark height gain and the elevation profile of a trip."
+    },
+    {
+      "q": "Where should an elevation icon appear in a route app?",
+      "a": "Place it next to the elevation profile chart, on route detail pages and in trip summaries where height gain is reported, so the chart is easy to find."
+    }
+  ]
+}

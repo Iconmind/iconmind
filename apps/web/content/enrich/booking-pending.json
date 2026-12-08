@@ -1,0 +1,24 @@
+{
+  "slug": "booking-pending",
+  "sourceHash": "6b1359eed58b2ee8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Booking pending icon for awaiting confirmation",
+  "description": "A booking pending icon stands for a request that is waiting on a reply, used in reservation lists and status labels.",
+  "overview": "A booking pending state tells someone their request has been sent and is waiting on a reply, so they know nothing is confirmed yet. In a travel or lodging product it appears wherever a reservation has a status: request lists, trip summaries and detail pages. People often arrive searching for awaiting confirmation, which is the same state under another name.",
+  "useCases": [
+    "The status column of a reservations list showing requests not yet accepted",
+    "A trip summary card where the stay is still awaiting a reply",
+    "The confirmation step after a booking request is submitted"
+  ],
+  "faqs": [
+    {
+      "q": "What does the booking pending icon mean?",
+      "a": "It stands for a booking that has been asked for but not yet held: the request has been sent and is waiting on a reply."
+    },
+    {
+      "q": "When should I show it instead of a confirmed state?",
+      "a": "Show it while a request is awaiting confirmation, and switch to the confirmed state once the booking is held."
+    }
+  ]
+}

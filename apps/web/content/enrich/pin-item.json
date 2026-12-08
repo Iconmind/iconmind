@@ -1,0 +1,24 @@
+{
+  "slug": "pin-item",
+  "sourceHash": "1c2ff5b0bf8f8d05",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pin item icon for pinned messages",
+  "description": "Pinning a message or a list row keeps it at the top. The pin item icon labels that control in threads, inboxes and settings lists.",
+  "overview": "Pinning keeps a single row of a list at the top so it stays visible while the rest of the list scrolls or changes. For a product team, the pin item icon marks the control that does this, and it also marks the state of a row that is already pinned. It shows up in message threads, inboxes and settings lists where one entry needs to stay in reach.",
+  "useCases": [
+    "The pin control on a message in a team chat thread",
+    "A pinned message banner at the top of a channel",
+    "The row action menu in a settings list that keeps one entry on top"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pin item icon mean?",
+      "a": "It stands for pinning one row of a list so it stays at the top. The same icon can label the action and show that an item is already pinned."
+    },
+    {
+      "q": "Where does a pin item icon belong in an interface?",
+      "a": "On the control that pins a message or list row, and beside the pinned entry itself, for example a pinned message at the top of a channel or a kept entry in a settings list."
+    }
+  ]
+}

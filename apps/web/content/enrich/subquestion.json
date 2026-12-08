@@ -1,0 +1,24 @@
+{
+  "slug": "subquestion",
+  "sourceHash": "8cc78c0ce55d1d7a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Subquestion icon for question decomposition",
+  "description": "The subquestion icon marks a single piece of a larger question that has been split apart, as shown in a query breakdown view.",
+  "overview": "When a query is too broad to answer in one step, it gets decomposed into subquestions that can each be retrieved and answered on their own. The concept matters to anyone building a retrieval pipeline, because the split decides what gets searched and how the parts are recombined. In a product it shows up in query breakdown views, retrieval traces and the planning step of a search or RAG workflow.",
+  "useCases": [
+    "The query breakdown panel that lists each subquestion generated from one user ask",
+    "A retrieval trace showing which subquestion produced which set of results",
+    "The planning step of a RAG pipeline where a broad question is split before search"
+  ],
+  "faqs": [
+    {
+      "q": "What does a subquestion icon mean in a retrieval interface?",
+      "a": "It marks one part of a larger question that has been decomposed so each piece can be retrieved and answered separately, rather than searching the whole ask at once."
+    },
+    {
+      "q": "When should a query be split into subquestions?",
+      "a": "When one ask covers several things that need separate retrieval, splitting it into subquestions lets each part be searched on its own before the answers are combined."
+    }
+  ]
+}

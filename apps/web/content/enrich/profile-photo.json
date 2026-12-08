@@ -1,0 +1,24 @@
+{
+  "slug": "profile-photo",
+  "sourceHash": "6214316010862853",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Profile photo icon for avatar and account",
+  "description": "Profile photo icon: the picture tied to a person's account, shown in comment threads, member lists and account settings.",
+  "overview": "A profile photo is the picture a person attaches to their account, so the icon marks wherever that picture appears or can be changed. It turns up in account settings, comment threads and member lists, and often stands in as a placeholder when no picture has been uploaded yet.",
+  "useCases": [
+    "The avatar slot at the top of an account settings page",
+    "A placeholder circle in a comment thread where no picture is set",
+    "The member list of a shared workspace, beside each person's name"
+  ],
+  "faqs": [
+    {
+      "q": "What does a profile photo icon mean?",
+      "a": "It marks the picture attached to a person's account, or the place where that picture is shown or changed. It is also searched as an avatar icon."
+    },
+    {
+      "q": "When should I use an avatar icon instead of a photo?",
+      "a": "The two name the same thing: the round picture tied to an account. Use the icon wherever that picture appears, such as a header, a comment thread or an account settings page."
+    }
+  ]
+}

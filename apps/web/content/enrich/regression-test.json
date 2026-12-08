@@ -1,0 +1,24 @@
+{
+  "slug": "regression-test",
+  "sourceHash": "069c48aeab63304c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Regression test icon for a test suite",
+  "description": "A regression test icon marks the check that old behaviour still passes after a change, used in test suites and CI result views.",
+  "overview": "A regression test is the check that confirms something which worked before still works after a change. For a product team it is the guard against a fix quietly breaking an older path, so it appears in test suites, CI run results and pull request checks where a pass or fail has to be read at a glance.",
+  "useCases": [
+    "The suite summary row that reports how many regression checks passed",
+    "A pull request check list showing the guard test result after a change",
+    "The snapshot test entry in a CI run log that compares output before and after"
+  ],
+  "faqs": [
+    {
+      "q": "What does a regression test icon mean?",
+      "a": "It marks a test that confirms an old behaviour still passes after a change, so a reader can tell the check is about guarding what already worked."
+    },
+    {
+      "q": "Where does a regression test icon appear in a test suite?",
+      "a": "It sits beside suite entries, CI run results and pull request checks, next to the pass or fail state of a test that guards earlier behaviour."
+    }
+  ]
+}

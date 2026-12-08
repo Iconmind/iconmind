@@ -1,0 +1,24 @@
+{
+  "slug": "reverse-proxy",
+  "sourceHash": "82653ba92ea9c728",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reverse proxy icon for a front door to servers",
+  "description": "A reverse proxy icon shows one address in front of many servers, used in routing and gateway screens.",
+  "overview": "A reverse proxy gives a product one public address while several servers sit behind it, and each incoming request is routed to one of them. For anyone building or documenting a system, the concept explains where traffic enters and how it is spread across backends. It shows up in network diagrams, gateway configuration screens and traffic routing views, often labelled as the front door or load balancer front.",
+  "useCases": [
+    "The gateway settings screen where an admin sets the public address that forwards to backend servers",
+    "A network diagram in architecture docs showing one entry point in front of several servers",
+    "The routing table view that lists which backend server receives each incoming request"
+  ],
+  "faqs": [
+    {
+      "q": "What does a reverse proxy icon represent?",
+      "a": "It represents one address in front of many servers, where each request is routed to a chosen backend server. The icon marks that single entry point in diagrams and settings screens."
+    },
+    {
+      "q": "Where should a reverse proxy icon appear in an interface?",
+      "a": "Place it wherever traffic entry and routing are shown: gateway configuration, network diagrams and routing tables that list which backend receives a request."
+    }
+  ]
+}

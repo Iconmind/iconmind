@@ -1,0 +1,24 @@
+{
+  "slug": "sub-question",
+  "sourceHash": "065589ebafb37e1f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sub-question icon for follow-up queries",
+  "description": "The Sub-question icon marks one part of a larger query that has been split up, as shown in a search or retrieval interface.",
+  "overview": "When a large question is too broad for one search, it gets split into smaller parts, and each part needs a label in the interface. The Sub-question icon marks those parts wherever they are listed, reviewed or edited. It also fits follow-up questions that build on an earlier query in a retrieval or search tool.",
+  "useCases": [
+    "The list of generated sub-questions on a retrieval results screen",
+    "A follow-up question field in a search assistant panel",
+    "Each sub query row in a query breakdown table"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Sub-question icon mean?",
+      "a": "It stands for one of the smaller questions a big question breaks into, such as a sub query or follow-up question in a search or retrieval tool."
+    },
+    {
+      "q": "Where should a sub-question icon appear in a search interface?",
+      "a": "Next to each smaller query in a breakdown list, on a follow-up question field, or beside any row where a split query is shown."
+    }
+  ]
+}

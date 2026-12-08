@@ -1,0 +1,24 @@
+{
+  "slug": "sample-rows",
+  "sourceHash": "4d3d699fd7f4e555",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sample rows icon for previewing data",
+  "description": "Sample rows icon stands for a preview of a table, used where a dataset is checked before a full run.",
+  "overview": "Sample rows means showing a small pick of records so someone can judge a dataset without loading all of it. In a data product it turns up wherever a table, query result or file is inspected before a job runs, and it usually sits next to a control that opens the preview. Teams also search for it as head, the rows at the top of a result set.",
+  "useCases": [
+    "The preview panel of a table before a pipeline run",
+    "A query result screen showing the first rows returned",
+    "The dataset detail page where a file is checked before import"
+  ],
+  "faqs": [
+    {
+      "q": "What does the sample rows icon mean?",
+      "a": "It marks a preview of part of a dataset, a few rows picked out so someone can look at the data before using the whole table."
+    },
+    {
+      "q": "Where does a sample rows icon belong in a data tool?",
+      "a": "Next to any control that opens a preview: a table view, a query result or a file check before import, so the action reads as looking at part of the data."
+    }
+  ]
+}

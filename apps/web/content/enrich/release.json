@@ -1,0 +1,24 @@
+{
+  "slug": "release",
+  "sourceHash": "12b3597e220b351f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Release icon for version tag and ship",
+  "description": "The release icon stands for a version tagged, built and shipped to users, seen in deploy pipelines and changelog entries.",
+  "overview": "A release is the point where a version is tagged, built and shipped to users as a package. Teams building a product use the concept to separate work in progress from what users can actually get, so the icon turns up wherever a version becomes available. It also fits changelog and semver contexts, where each shipped version needs a clear marker.",
+  "useCases": [
+    "The deploy pipeline stage that tags a build and ships it to users",
+    "A changelog entry marking the version that went out this week",
+    "The version history panel where a tagged package is listed as shipped"
+  ],
+  "faqs": [
+    {
+      "q": "What does the release icon represent?",
+      "a": "It represents a version that has been tagged, built and shipped to users as a package, rather than code still in progress."
+    },
+    {
+      "q": "Where should a release icon go in a product interface?",
+      "a": "Put it where a version becomes available: deploy pipeline stages, changelog entries and version history lists that show a tagged package as shipped."
+    }
+  ]
+}

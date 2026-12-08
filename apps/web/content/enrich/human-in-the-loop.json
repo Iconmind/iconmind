@@ -1,0 +1,24 @@
+{
+  "slug": "human-in-the-loop",
+  "sourceHash": "daf45bf079d9ab75",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Human in the loop icon for manual review steps",
+  "description": "The human in the loop icon stands for a manual step where a person reviews or decides before the run moves on.",
+  "overview": "Automation rarely runs start to finish without someone checking the result. A human in the loop step is where a person reviews, approves or decides by hand before the run continues. In a product it shows up in workflow builders, approval queues and run logs that record who acted and when.",
+  "useCases": [
+    "The approval step in a workflow builder where a run pauses for a person to decide",
+    "A review queue listing runs waiting on an operator before they continue",
+    "The run log entry that records a manual step and who completed it"
+  ],
+  "faqs": [
+    {
+      "q": "What does a human in the loop step mean in an automation?",
+      "a": "It is a point where the run pauses and a person reviews or decides by hand before it continues, rather than the system acting alone."
+    },
+    {
+      "q": "When should I show this icon instead of an automatic step?",
+      "a": "Use it wherever a person has to act: a review gate, an approval queue or a manual step in a run. Automatic steps should not carry it."
+    }
+  ]
+}

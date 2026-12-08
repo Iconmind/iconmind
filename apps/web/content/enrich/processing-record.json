@@ -1,0 +1,24 @@
+{
+  "slug": "processing-record",
+  "sourceHash": "74bc6baa5c6d0f10",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Record of processing icon for ROPA logs",
+  "description": "A record of processing icon stands for the written register of processing activities, shown on compliance and privacy pages.",
+  "overview": "A record of processing is the written register a team keeps of each activity that handles personal data, often called a ROPA. For anyone building a product, the icon labels the place where that register lives, so privacy and security staff can find it without hunting through settings. It appears in compliance dashboards, audit preparation screens and data protection settings.",
+  "useCases": [
+    "The Article 30 register section of a privacy compliance dashboard",
+    "A row in the audit preparation checklist linking to the processing register",
+    "The empty state shown before a team adds its first processing activity"
+  ],
+  "faqs": [
+    {
+      "q": "What does a record of processing icon represent?",
+      "a": "It represents a register of processing activities: a written list of each activity that handles personal data, kept as part of GDPR compliance work."
+    },
+    {
+      "q": "Where should a ROPA icon appear in a product?",
+      "a": "Use it wherever the processing register is reached or referenced, such as a compliance dashboard section, an audit checklist row or a privacy settings page."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "stop-loss",
+  "sourceHash": "da2a327c58053f54",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stop loss icon for sell stop orders",
+  "description": "The stop loss icon shows where a falling position is sold to limit the damage, used on trade entry screens.",
+  "overview": "A stop loss is the level at which a trader exits a losing position so the loss stays bounded. For product teams, the concept maps to a single number a user sets and a trigger that fires when price reaches it. It shows up on order tickets, position tables and risk summaries, often labelled as a sell stop.",
+  "useCases": [
+    "The sell stop price field on a trade order ticket",
+    "A position row showing the stop level and its distance from current price",
+    "The risk settings panel where a default stop loss is configured"
+  ],
+  "faqs": [
+    {
+      "q": "What does a stop loss icon mean in trading interfaces?",
+      "a": "It marks the price level where a position is sold automatically if the market drops that far, so the loss on the trade stays limited to the amount the user chose."
+    },
+    {
+      "q": "Is a sell stop the same as a stop loss?",
+      "a": "A sell stop is the order type that carries out a stop loss on a long position: it triggers a sale once price falls to the level the user set."
+    }
+  ]
+}

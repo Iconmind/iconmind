@@ -1,0 +1,24 @@
+{
+  "slug": "unit-test",
+  "sourceHash": "1b8f642dae036f5e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Unit test icon for isolated test cases",
+  "description": "A unit test icon marks the check that runs one small piece of code on its own, shown beside a single test case in a runner or report.",
+  "overview": "A unit test checks one small piece of code on its own, so a failure points to a single function rather than a whole flow. In a product, the concept appears wherever tests are listed, run or reported: a runner's case list, a coverage view, or the status of one check in a build. Developers also search for it as an isolated test when they want to mark a case that runs without its dependencies.",
+  "useCases": [
+    "The case list in a test runner, beside a single passing or failing check",
+    "A coverage report row that shows which functions have an isolated test",
+    "The status line of one check in a continuous integration build summary"
+  ],
+  "faqs": [
+    {
+      "q": "What does a unit test icon mean?",
+      "a": "It stands for testing one small piece of code on its own, so the check covers a single function or unit rather than a whole flow."
+    },
+    {
+      "q": "When should I use the unit test icon instead of a general test icon?",
+      "a": "Use it when the label refers to one isolated test case, such as a row in a runner or a single check in a report, rather than testing as a whole."
+    }
+  ]
+}

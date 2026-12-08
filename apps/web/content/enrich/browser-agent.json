@@ -1,0 +1,24 @@
+{
+  "slug": "browser-agent",
+  "sourceHash": "85b30d01f5716505",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Browser agent icon for navigating the web",
+  "description": "A browser agent icon stands for software that navigates and automates the web. It labels the agent step in a task builder.",
+  "overview": "A browser agent is software that drives a real web browser: it opens pages, follows links, fills in forms and reads what comes back. For a product team, the icon marks the point where an agent takes over the web rather than an API. It shows up in agent consoles, task builders and run logs, next to the step that reaches a site.",
+  "useCases": [
+    "The step list in an agent console where a run switches from API calls to a live web page",
+    "A task builder block that lets an agent fill in a login form and submit it",
+    "The run log entry recording each page a web agent opened and read"
+  ],
+  "faqs": [
+    {
+      "q": "What does a browser agent icon mean?",
+      "a": "It stands for an agent that lives inside the browser, navigating and automating the web: opening pages, following links, filling forms and reading content on its own."
+    },
+    {
+      "q": "Where should a browser agent icon appear in a product?",
+      "a": "Next to any step, block or log entry where an agent drives a web page instead of calling an API, such as a task builder block or a run timeline."
+    }
+  ]
+}

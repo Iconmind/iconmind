@@ -1,0 +1,24 @@
+{
+  "slug": "breakpoint-conditional",
+  "sourceHash": "b5361df3e9a2c93a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Conditional breakpoint icon for debugger",
+  "description": "A conditional breakpoint icon stands for a pause that fires only when its expression evaluates true, as set in the editor gutter.",
+  "overview": "A conditional breakpoint lets a debugger pause only when an expression evaluates true, so you can skip the loops and noise before the interesting state. In an editor it appears in the gutter beside the line number, and the condition is usually edited from the same spot.",
+  "useCases": [
+    "The gutter marker on a line in the source editor where a stop if expression is set",
+    "The breakpoint list panel showing which stops have a condition attached",
+    "The debugger toolbar toggle that enables or disables conditional stops during a session"
+  ],
+  "faqs": [
+    {
+      "q": "What does a conditional breakpoint mean in a debugger?",
+      "a": "It is a breakpoint that stops execution only when its expression evaluates true. If the condition is false, the debugger passes the line without pausing."
+    },
+    {
+      "q": "Where does the conditional breakpoint icon appear in an editor?",
+      "a": "It sits in the gutter next to the line number, marking the line where the debugger will check the expression before deciding to pause."
+    }
+  ]
+}

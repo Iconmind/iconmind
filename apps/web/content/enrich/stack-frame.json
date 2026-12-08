@@ -1,0 +1,24 @@
+{
+  "slug": "stack-frame",
+  "sourceHash": "f944bf9b1190ffbd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Stack frame icon for the current call",
+  "description": "The stack frame icon marks the one call you are standing in, with its own scope, and appears in debugger panels and call stack views.",
+  "overview": "A stack frame is the record of one call in progress: the function being run and the scope it holds. In a product, the concept shows up wherever a debugger lists the call stack or shows the variables that belong to the selected frame. Use it to point at the call context a developer is inspecting right now.",
+  "useCases": [
+    "The selected row in a debugger call stack list",
+    "A variables panel scoped to the current frame",
+    "The frame picker in a step-through debugging session"
+  ],
+  "faqs": [
+    {
+      "q": "What does the stack frame icon represent?",
+      "a": "It stands for a single call in progress, the one you are standing in, together with the scope that belongs to it."
+    },
+    {
+      "q": "Where does a stack frame icon appear in a debugger?",
+      "a": "It marks the current frame in a call stack list and labels the variable or scope panel that shows the values for that call."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "grid-2x2-remove",
+  "sourceHash": "41347c3c8e0293de",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Grid 2×2 remove icon for deleting a cell",
+  "description": "Grid 2×2 remove icon: a four-cell grid with a minus in one cell, used where a tile or cell is deleted from a layout.",
+  "overview": "For anyone building a layout editor or dashboard, this symbol covers the action of taking a single item off a four-cell grid. It appears on tile controls, in context menus and on toolbars where a cell is deleted or dropped from the arrangement. Searchers also reach it as remove from grid, which is the same action under a different name.",
+  "useCases": [
+    "The delete control on a tile in a four-cell dashboard layout",
+    "A context menu entry for dropping a cell from a grid editor",
+    "The toolbar button that removes the selected item from a 2×2 arrangement"
+  ],
+  "faqs": [
+    {
+      "q": "What does the minus in the grid mean?",
+      "a": "It marks removal: the four-cell grid stands for the layout and the minus in one cell shows that a single item is taken off it, not the whole grid."
+    },
+    {
+      "q": "When should I use this instead of a plain delete icon?",
+      "a": "Use it where the item being removed sits in a grid, so the control reads as removing one cell from a layout rather than deleting a record or a file."
+    }
+  ]
+}

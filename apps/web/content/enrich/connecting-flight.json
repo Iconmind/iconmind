@@ -1,0 +1,24 @@
+{
+  "slug": "connecting-flight",
+  "sourceHash": "fb4387f10a4657b9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Connecting flight icon for transfer bookings",
+  "description": "Use the connecting flight icon where a trip includes a transfer, such as an itinerary showing two legs as one booking.",
+  "overview": "A connecting flight is a journey split across two legs, where the traveller changes aircraft or waits at an intermediate airport before carrying on. In a booking product, the concept shows up in itinerary summaries, search results that pair two legs, and status views that track each segment separately. It helps people see that their trip is one booking with a stop in the middle, not two unrelated journeys.",
+  "useCases": [
+    "The itinerary summary on a booking confirmation that lists two legs as one trip",
+    "Search results that pair an onward flight with a transfer at an intermediate airport",
+    "The trip status screen tracking each segment of a journey with a stop"
+  ],
+  "faqs": [
+    {
+      "q": "What does the connecting flight icon mean?",
+      "a": "It represents a trip that continues through a transfer, where one flight leads into the next. It is used to mark an onward leg or a booking made of two segments."
+    },
+    {
+      "q": "Where should a connecting flight icon appear in a booking flow?",
+      "a": "Place it beside itinerary summaries, paired search results and trip status views, so travellers can tell a transfer apart from a single nonstop leg."
+    }
+  ]
+}

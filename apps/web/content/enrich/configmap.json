@@ -1,0 +1,24 @@
+{
+  "slug": "configmap",
+  "sourceHash": "96a5fde679bbb4ac",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "ConfigMap icon for key-value settings",
+  "description": "Settings handed to pods without a rebuild: the ConfigMap icon marks key and value rows on a deployment screen.",
+  "overview": "A ConfigMap holds configuration as key and value rows, so a team can change what a workload reads without rebuilding the image. In a product it shows up wherever that configuration is listed, edited or attached to a workload, and it is the label people look for when they want to check which settings a pod will receive.",
+  "useCases": [
+    "The environment config panel of a workload detail page, listing each key and its value",
+    "A key-value editor in the deploy form where settings are attached before a rollout",
+    "The settings tab of a pod view, showing which values come from a ConfigMap"
+  ],
+  "faqs": [
+    {
+      "q": "What does a ConfigMap icon represent?",
+      "a": "It represents configuration stored as key and value rows that are handed to pods, so settings can change without rebuilding the container image."
+    },
+    {
+      "q": "Where should a ConfigMap icon appear in an interface?",
+      "a": "Next to any list or editor of key and value settings tied to a workload, such as an environment config panel or the settings tab of a pod view."
+    }
+  ]
+}

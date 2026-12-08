@@ -1,0 +1,24 @@
+{
+  "slug": "parcel-size",
+  "sourceHash": "2bad618689407c04",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Parcel size icon for length width height",
+  "description": "Parcel size icon showing a box with two sides measured, used on shipping forms where length, width and height decide the rate.",
+  "overview": "Parcel size covers the dimensions a package is measured by, usually length, width and height, because carriers price shipments on the space they take up. In a product it appears wherever a seller or shipper records those measurements, from a quote form to an order summary. It is often searched as length width height, and it also fits volumetric weight calculations.",
+  "useCases": [
+    "Dimension fields on a carrier rate quote form",
+    "The package details step of an order checkout",
+    "Volumetric weight row in a shipping cost breakdown"
+  ],
+  "faqs": [
+    {
+      "q": "What does the parcel size icon mean?",
+      "a": "It stands for the measured dimensions of a parcel, typically length, width and height, the figures a shipping price is based on."
+    },
+    {
+      "q": "Where should the parcel size icon sit in a form?",
+      "a": "Next to the fields where a package's dimensions are entered, or beside a summary row that shows the size used to calculate a shipping rate."
+    }
+  ]
+}

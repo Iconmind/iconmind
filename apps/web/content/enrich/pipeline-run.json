@@ -1,0 +1,24 @@
+{
+  "slug": "pipeline-run",
+  "sourceHash": "a3f531d2192dcd51",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pipeline run icon for a build in progress",
+  "description": "The pipeline run icon marks a build stage that has started and is still going, shown on a CI/CD dashboard while the job executes.",
+  "overview": "A pipeline run tells a team that a build stage has started and is still going, so nobody mistakes an active job for a finished or queued one. In a product it appears on CI/CD dashboards and run lists, next to the stage name, while the job executes. Developers also look for it as build running or in progress when they check whether execution has begun.",
+  "useCases": [
+    "The active stage row on a CI/CD dashboard while the build executes",
+    "A run history list where a started job is marked as in progress",
+    "The status badge on a build detail page after execution begins"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pipeline run icon mean?",
+      "a": "It marks a build stage that has started and is in progress, so the job is going rather than queued or finished."
+    },
+    {
+      "q": "When should I show it instead of a finished state?",
+      "a": "Show it while the stage is started and still executing, and switch to a finished state once the build stops running."
+    }
+  ]
+}

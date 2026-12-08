@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-oauth",
+  "sourceHash": "48c7bfe17c83958a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP OAuth icon for server token authorisation",
+  "description": "Server setup screens use the MCP OAuth icon to mark the token an authorisation flow issues before a client can call the server.",
+  "overview": "MCP OAuth covers the step where a server confirms who is allowed to call it, using a token obtained through an authorisation flow. In a product, it marks the screens where a client is granted access, where that token is stored, and where a failed or expired token is reported. Developers often search for this as mcp-auth when wiring a server connection.",
+  "useCases": [
+    "The authorisation step of an MCP server connection setup",
+    "A token field in the client credentials panel",
+    "An expired token warning on a server status page"
+  ],
+  "faqs": [
+    {
+      "q": "What does the MCP OAuth icon mean?",
+      "a": "It represents a server that proves who may call it with a token from an authorisation flow, so the icon marks the auth and token parts of a server connection."
+    },
+    {
+      "q": "Where should an MCP auth icon appear in an interface?",
+      "a": "Place it wherever a token is issued, entered or checked: the authorisation step of a connection setup, a credentials field, or a warning that a token has expired."
+    }
+  ]
+}

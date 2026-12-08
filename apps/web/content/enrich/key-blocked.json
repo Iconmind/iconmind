@@ -1,0 +1,24 @@
+{
+  "slug": "key-blocked",
+  "sourceHash": "cb990eaf14732102",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key blocked icon for a denied credential",
+  "description": "The key blocked icon marks a credential that can no longer be used, shown on access lists and permission screens.",
+  "overview": "A key blocked icon represents a credential that has been stopped from any further use, so a person viewing it knows the key will not open anything again. Product teams use it wherever access is reviewed: lists of issued keys, permission settings and audit screens that record a denied credential. It pairs with the plain key icon so active and suspended keys read differently at a glance.",
+  "useCases": [
+    "The status column of a list of issued API keys, next to a suspended entry",
+    "A permission settings row where an admin has denied a credential",
+    "The audit log entry recording that a key was blocked"
+  ],
+  "faqs": [
+    {
+      "q": "What does the key blocked icon mean?",
+      "a": "It stands for a credential that has been blocked from any further use, so the key no longer grants access."
+    },
+    {
+      "q": "When should I show a blocked key instead of a plain key?",
+      "a": "Use it on access lists, permission settings and audit screens where a credential has been denied or suspended, so it reads differently from a key still in use."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "mtbf",
+  "sourceHash": "a0d09c3f6d8a0f98",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MTBF icon for mean time between failures",
+  "description": "The MTBF icon represents the average time between failures, a reliability figure shown on uptime and incident dashboards.",
+  "overview": "MTBF, or mean time between failures, is the average interval a system runs before it fails again. Teams track it to judge how reliable a service or component is over time and to compare how that reliability changes between releases. In a product it appears on reliability dashboards, service detail pages and incident reports, usually next to uptime and failure counts.",
+  "useCases": [
+    "The reliability summary panel of a service monitoring dashboard",
+    "A metric card on an incident review page showing average time between failures",
+    "The component health table in an asset or fleet management view"
+  ],
+  "faqs": [
+    {
+      "q": "What does MTBF stand for?",
+      "a": "MTBF stands for mean time between failures, the average time a system runs between one failure and the next."
+    },
+    {
+      "q": "Where should the MTBF icon appear in a dashboard?",
+      "a": "Place it beside the reliability metric it labels, such as a summary card or a service detail page, so readers connect the number to the failure interval it measures."
+    }
+  ]
+}

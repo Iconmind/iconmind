@@ -1,0 +1,24 @@
+{
+  "slug": "webhook-retry",
+  "sourceHash": "febb1058d76071aa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Webhook retry icon for redelivery",
+  "description": "The Webhook retry icon marks the point where a failed delivery is queued to be sent again, shown in API settings and delivery logs.",
+  "overview": "Webhook retry covers the second attempt after a delivery to an endpoint fails, so a team can see that an event was not lost. It appears in delivery logs, endpoint settings and status views where a failed attempt is queued to be sent again. Searchers also reach it through redelivery and retry backoff.",
+  "useCases": [
+    "The delivery log row that shows a failed attempt queued for another try",
+    "Endpoint settings where a team reviews retry backoff for failed deliveries",
+    "The status badge on an event marked for redelivery after a timeout"
+  ],
+  "faqs": [
+    {
+      "q": "What does the webhook retry icon mean?",
+      "a": "It stands for a delivery that failed once and will be tried again, so the event is not treated as lost. Use it wherever a failed attempt is queued for redelivery."
+    },
+    {
+      "q": "When should I show a webhook retry icon?",
+      "a": "Show it when a delivery to an endpoint has failed and another attempt is scheduled, such as in a delivery log or on an endpoint status view."
+    }
+  ]
+}

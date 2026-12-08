@@ -1,0 +1,24 @@
+{
+  "slug": "debug",
+  "sourceHash": "4461ac408188ae24",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Debug icon for breakpoints and bug chasing",
+  "description": "Debug icon stands for inspecting what code is actually doing. It marks breakpoints, logs and bug chasing in run and inspect panels.",
+  "overview": "Debugging is how a team finds out what the code is actually doing rather than what it was meant to do. A bug icon or breakpoint marker gives that work a fixed place in the interface, so a developer can see at a glance where inspection, logging and stepping live. It turns up in run and inspect panels, in editor gutters and in issue trackers where a fault is being chased.",
+  "useCases": [
+    "The gutter of a code editor where a breakpoint is set on a line",
+    "The run and inspect panel of a development environment during a session",
+    "A bug report in an issue tracker assigned to a developer for troubleshooting"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Debug icon mean?",
+      "a": "It stands for inspecting what the code is actually doing, covering breakpoints, logs and a bug to chase. It is used wherever a developer pauses execution or follows a fault."
+    },
+    {
+      "q": "Where should a breakpoint or bug icon appear in a developer tool?",
+      "a": "Put it where inspection happens: the editor gutter for a breakpoint, the run and inspect panel for a session, or an issue tracker entry for a bug being troubleshooted."
+    }
+  ]
+}

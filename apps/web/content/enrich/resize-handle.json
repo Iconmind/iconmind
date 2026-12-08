@@ -1,0 +1,24 @@
+{
+  "slug": "resize-handle",
+  "sourceHash": "dc599afc780a4886",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Resize handle icon for draggable panel corners",
+  "description": "A resize handle icon shows where a panel can be dragged to a new size, used on sidebars, split panes and floating windows.",
+  "overview": "A resize handle gives people a direct way to change how much space a panel takes, without opening a settings menu or picking a preset. In a product it usually sits at the corner or edge of a sidebar, a split pane or a floating window, and the cursor changes as the pointer crosses it. Showing the grip lines tells users the boundary is adjustable before they try to drag it.",
+  "useCases": [
+    "The corner of a resizable sidebar in an editor or dashboard layout",
+    "The divider between two split panes in a document or diff view",
+    "A floating inspector window that the user can drag larger or smaller"
+  ],
+  "faqs": [
+    {
+      "q": "What does a resize handle icon mean?",
+      "a": "It marks a spot the user can drag to change the size of a panel, sidebar or window. The three grip lines signal that the corner or edge responds to dragging."
+    },
+    {
+      "q": "Where should a resize handle icon be placed?",
+      "a": "Put it on the corner or edge that actually moves, such as the bottom right of a panel or the divider between split panes, so the grip sits where the drag begins."
+    }
+  ]
+}

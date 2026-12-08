@@ -1,0 +1,24 @@
+{
+  "slug": "fork",
+  "sourceHash": "c4da416ce5128f72",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Fork icon for your own copy of a repo",
+  "description": "A fork icon marks a copy of a repository that can diverge from its upstream. It sits in repository headers and contribution menus.",
+  "overview": "A fork is your own copy of somebody else's repository, kept separate so you can change it without touching the original. Products show it wherever a developer starts contributing or takes a project in a new direction, from repository headers to the moment a change is proposed back to the upstream.",
+  "useCases": [
+    "The fork button in a repository header, next to star and watch",
+    "The step in a contribution flow where a copy is made before a branch is opened",
+    "A repository settings panel listing forks that have diverged from upstream"
+  ],
+  "faqs": [
+    {
+      "q": "What does a fork icon mean in version control?",
+      "a": "It marks a fork: your own copy of somebody else's repository. The copy is free to diverge from the original, so changes made there do not affect the upstream project until they are proposed back."
+    },
+    {
+      "q": "When should a fork icon appear instead of a clone or branch icon?",
+      "a": "Use it when the action creates your own copy of a repository that can diverge, as in a contribution flow. Clone and branch describe different steps, so keep the fork icon for the copy itself."
+    }
+  ]
+}

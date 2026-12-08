@@ -1,0 +1,24 @@
+{
+  "slug": "splade",
+  "sourceHash": "4f8a864b0bf6ca7a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SPLADE icon for learned sparse retrieval",
+  "description": "The SPLADE icon stands for a learned sparse vector that expands a query with related terms, used in retrieval and search pipelines.",
+  "overview": "SPLADE covers a retrieval approach where a model turns text into a sparse vector and expands it with related terms, so a search can match documents that share meaning but not exact words. In a product it appears wherever retrieval settings, index types or model choices are shown, letting a team pick learned sparse search next to other methods.",
+  "useCases": [
+    "The retrieval method selector on a search configuration screen",
+    "An index settings panel where the sparse encoder is chosen",
+    "The query expansion step shown in a search debugging view"
+  ],
+  "faqs": [
+    {
+      "q": "What does learned sparse mean in SPLADE?",
+      "a": "The model produces a sparse vector for a query or document and adds related terms to it, so matching goes beyond the words that were typed."
+    },
+    {
+      "q": "Where does the SPLADE icon belong in a search interface?",
+      "a": "Next to any control or label that names the retrieval method, such as an index type picker, a model choice or a query expansion step in a debugging view."
+    }
+  ]
+}

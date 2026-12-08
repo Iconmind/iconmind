@@ -1,0 +1,24 @@
+{
+  "slug": "pod-disruption-budget",
+  "sourceHash": "7997cc694020e38b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Disruption budget icon for pod downtime",
+  "description": "A disruption budget icon marks the allowed pod downtime during voluntary disruption, used in availability settings and rollout checks.",
+  "overview": "A disruption budget caps how many pods of a workload may be down at the same time during voluntary disruption, such as node drains or rolling updates. Teams building orchestration tooling use it to show that a workload has an availability floor before maintenance proceeds. It appears wherever a PDB is configured or checked, including workload detail pages and drain confirmations.",
+  "useCases": [
+    "The availability settings panel where a pod disruption budget is created",
+    "A drain confirmation dialog that checks the budget before evicting pods",
+    "The workload detail page listing min available for each disruption budget"
+  ],
+  "faqs": [
+    {
+      "q": "What does a disruption budget control?",
+      "a": "It sets how many pods of a workload may be down at once during voluntary disruption, so operations like node drains and rolling updates keep enough pods running."
+    },
+    {
+      "q": "What does min available mean in a pod disruption budget?",
+      "a": "Min available is the floor a disruption budget enforces: the number or percentage of pods that must stay running while voluntary disruption proceeds."
+    }
+  ]
+}

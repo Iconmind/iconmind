@@ -1,0 +1,24 @@
+{
+  "slug": "flaky-job",
+  "sourceHash": "1fa22115f9d442a2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Flaky job icon for intermittent build failures",
+  "description": "A flaky job icon marks a build that passes and fails without any code change, shown in CI status lists and test history views.",
+  "overview": "A flaky job is one that passes and fails without a change to the code, so its result says little about the build itself. For teams running CI, marking these jobs helps people tell a real break from noise before they spend time on a fix. It shows up in pipeline status lists, test history and retry controls, and is often searched as an intermittent failure.",
+  "useCases": [
+    "The job status column of a CI pipeline dashboard, flagging runs that flip between pass and fail",
+    "A test history view that groups repeated failures of the same job across builds",
+    "The retry control on a failed build, offered when the job is known to be unstable"
+  ],
+  "faqs": [
+    {
+      "q": "What does a flaky job mean in a CI pipeline?",
+      "a": "It is a job that passes and fails without any change to the code, so the same commit can produce different results on different runs."
+    },
+    {
+      "q": "When should I use the flaky job icon instead of a failed build icon?",
+      "a": "Use it when the job is known to fail intermittently, so people reading the pipeline can tell an unstable result from a real break in the build."
+    }
+  ]
+}

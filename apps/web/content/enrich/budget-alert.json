@@ -1,0 +1,24 @@
+{
+  "slug": "budget-alert",
+  "sourceHash": "4c75a60274f85170",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Budget alert icon for spending limit warnings",
+  "description": "A budget alert icon marks the point where spending nears the limit set for an account, shown in cost dashboards and billing settings.",
+  "overview": "A budget alert tells someone that spending has moved close to the limit set for an account, project or team. In a product it appears wherever cost is tracked: dashboards, billing settings and notification lists, often next to a threshold or forecast. People also search for it as a quota warning, since the same signal covers any cap on usage.",
+  "useCases": [
+    "The threshold row of a cloud cost dashboard when spend passes the warning level",
+    "A billing settings page where an admin sets the monthly cap",
+    "The notification list entry that fires when a project nears its quota"
+  ],
+  "faqs": [
+    {
+      "q": "What does a budget alert icon mean?",
+      "a": "It marks a state where spending is close to the limit that was set, so the reader knows the cap is near before it is reached."
+    },
+    {
+      "q": "Where should a budget alert icon appear in a cost dashboard?",
+      "a": "Next to the threshold or forecast figure it relates to, in the notification list, and on the billing settings control where the cap is set."
+    }
+  ]
+}

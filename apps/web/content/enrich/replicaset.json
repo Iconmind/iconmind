@@ -1,0 +1,24 @@
+{
+  "slug": "replicaset",
+  "sourceHash": "b4ff1564dac32912",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "ReplicaSet icon for pod replica count",
+  "description": "A ReplicaSet icon marks the controller that maintains a set number of identical pods, seen in pod and workload views.",
+  "overview": "A ReplicaSet keeps a stated number of identical pods running, starting or stopping copies as conditions change. For anyone building an orchestration product, it is the object behind a replica count and the thing that acts when a pod disappears. It shows up in workload lists, pod detail panels and scaling controls, often next to the pods it manages.",
+  "useCases": [
+    "The workload list row that groups pods under their ReplicaSet",
+    "The replica count field in a pod scaling panel",
+    "A pod detail view showing which ReplicaSet created it"
+  ],
+  "faqs": [
+    {
+      "q": "What does a ReplicaSet do for the pods it manages?",
+      "a": "It keeps a set number of identical pods running, making more of the same pod on demand and replacing copies that stop, so the count matches what was asked for."
+    },
+    {
+      "q": "When should a replica count appear next to the ReplicaSet icon?",
+      "a": "Wherever a team checks or edits how many copies of a pod should run, such as a workload list or a scaling control, the count belongs beside the icon."
+    }
+  ]
+}

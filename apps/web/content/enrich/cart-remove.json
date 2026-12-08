@@ -1,0 +1,24 @@
+{
+  "slug": "cart-remove",
+  "sourceHash": "dcf09e38777b50fc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Remove from cart icon for deleting a line item",
+  "description": "The remove from cart icon marks the control that takes one product back out of a basket. It appears on cart lines and order summaries.",
+  "overview": "Remove from cart covers the moment a shopper decides against one product while keeping the rest of the basket. In a store, it belongs on the cart screen next to each line, usually beside the quantity control, and on the compact order summary shown before payment. The action should only affect the line it sits on, so the rest of the basket stays as it was.",
+  "useCases": [
+    "The delete control on each line of a shopping cart screen",
+    "A small remove link beside the quantity stepper in a basket drawer",
+    "The order summary panel where a shopper drops a line before paying"
+  ],
+  "faqs": [
+    {
+      "q": "What does the remove from cart icon mean?",
+      "a": "It stands for taking one product back out of a basket. The cart with a minus shows that a single line is deleted, while the other items in the cart stay where they are."
+    },
+    {
+      "q": "Where should a remove from cart control sit?",
+      "a": "Place it on the cart line it affects, next to the quantity stepper or the line total, so the shopper can see which product will be taken out. The same control fits the order summary shown before payment."
+    }
+  ]
+}

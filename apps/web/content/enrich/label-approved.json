@@ -1,0 +1,24 @@
+{
+  "slug": "label-approved",
+  "sourceHash": "d1c6b15e67c33c96",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Label approved icon for verified tag states",
+  "description": "The label approved icon marks a tag that has passed review, shown beside tag names in lists and detail panels.",
+  "overview": "Label approved stands for a tag that has been checked and accepted, so people reading a list know which tags are confirmed. It fits wherever tags are managed or reviewed: tag lists, detail panels and moderation queues. Designers searching for a verified tag will find the same idea here.",
+  "useCases": [
+    "The status column of a tag management table, next to each accepted tag",
+    "A moderation queue row where a reviewer confirms a submitted tag",
+    "The tag summary panel on a record that has passed review"
+  ],
+  "faqs": [
+    {
+      "q": "What does the label approved icon mean?",
+      "a": "It shows a label with a check inside, standing for a tag that has been approved. Use it to mark tags that have passed review and are accepted."
+    },
+    {
+      "q": "Where should an approved label icon appear in a UI?",
+      "a": "Place it next to a tag name in lists, tables and detail panels, or in a moderation queue, so readers can tell an approved tag from one still waiting for review."
+    }
+  ]
+}

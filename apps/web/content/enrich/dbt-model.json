@@ -1,0 +1,24 @@
+{
+  "slug": "dbt-model",
+  "sourceHash": "8de9768f0b966cd7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model file icon for SQL transformation models",
+  "description": "A model file icon marks the select that builds a table and the tests that come with it, as used in transformation work.",
+  "overview": "A model file is the unit where a SQL select is defined so it can be built into a table, and where the tests that check that output live alongside it. For data teams, it is the place a transformation is written, reviewed and run. It shows up in project file trees, build and lineage views, and documentation pages that list the models in a project.",
+  "useCases": [
+    "The file tree of a data project, marking each SQL model file",
+    "A lineage or build view where a transformation model is selected",
+    "The tests section of a model page listing checks on its output"
+  ],
+  "faqs": [
+    {
+      "q": "What does a model file icon represent?",
+      "a": "It represents a model file: the SQL select that is built into a table, together with the tests that come with it. It is used in data engineering and modelling contexts."
+    },
+    {
+      "q": "Where would I use a model file icon in an interface?",
+      "a": "Use it wherever a transformation model is listed or opened, such as a project file tree, a build or lineage graph, or a model page that shows the tests attached to it."
+    }
+  ]
+}

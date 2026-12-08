@@ -1,0 +1,24 @@
+{
+  "slug": "spam",
+  "sourceHash": "96a9c06772c15660",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Spam icon for junk mail and phishing reports",
+  "description": "The spam icon marks messages filtered as junk or phishing, and it appears in mail lists and report actions.",
+  "overview": "Spam means mail a person did not ask for and probably should not trust, from bulk junk to phishing attempts. In a mail product the concept turns up wherever a message needs flagging, filtering or reporting, so the label has to read clearly at a glance. People also search for it as unsolicited mail when they want a way to mark a sender.",
+  "useCases": [
+    "The junk folder label in a mail sidebar",
+    "A report spam button in the message toolbar",
+    "A warning banner on a message flagged as phishing"
+  ],
+  "faqs": [
+    {
+      "q": "What does the spam icon mean in a mail interface?",
+      "a": "It marks a message as unwanted mail that is probably junk or a phishing attempt, and it often sits next to the action that reports or blocks the sender."
+    },
+    {
+      "q": "When should I show the spam icon instead of a warning?",
+      "a": "Use it to label filtered junk and to offer a report action. For a message already flagged as phishing, pair it with a clear warning so the risk is not missed."
+    }
+  ]
+}

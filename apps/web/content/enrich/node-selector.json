@@ -1,0 +1,24 @@
+{
+  "slug": "node-selector",
+  "sourceHash": "0d02c58f1fda2634",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Node selector icon for pod placement rules",
+  "description": "The node selector icon marks the label that decides which nodes a pod may run on, shown in scheduling forms and cluster settings.",
+  "overview": "A node selector is how a workload gets tied to a set of machines by label, so the scheduler places pods only on nodes that match. In a product it appears wherever someone sets placement rules: workload forms, cluster views and the details panel of a running pod. It is also the term people search for when they mean node affinity or schedule to node.",
+  "useCases": [
+    "The placement section of a workload form where a pod is assigned to a node label",
+    "A cluster view listing nodes that match the current selector",
+    "The scheduling details panel on a running pod showing its node label"
+  ],
+  "faqs": [
+    {
+      "q": "Does a node selector icon mean node affinity?",
+      "a": "It is used for both. The chevron picking one node from three stands for the label that limits a pod to certain nodes, which covers node selector and the broader idea of node affinity."
+    },
+    {
+      "q": "Where should a node selector icon appear in an interface?",
+      "a": "Anywhere placement is set or read: workload forms, cluster views of matching nodes, and pod details. It helps when the label is what the user is choosing or checking."
+    }
+  ]
+}

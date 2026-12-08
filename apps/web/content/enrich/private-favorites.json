@@ -1,0 +1,24 @@
+{
+  "slug": "private-favorites",
+  "sourceHash": "7f36c8047a5bd7b9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Private favourites icon for hidden likes",
+  "description": "The private favourites icon marks saved items that stay hidden from other people, used on account settings and saved lists.",
+  "overview": "Private favourites cover the saved items a person keeps out of public view, such as bookmarks or likes that other people cannot browse. In a product this usually sits in account privacy settings and on saved lists, where the state has to be clear at a glance. People often search for it as hidden likes, since the same control decides who can see what they saved.",
+  "useCases": [
+    "The privacy toggle in account settings that hides saved items from other people",
+    "A saved items list where each entry shows a lock beside the heart",
+    "The confirmation state after a user turns off public visibility for their likes"
+  ],
+  "faqs": [
+    {
+      "q": "What does the private favourites icon mean?",
+      "a": "It stands for favourites that nobody else is able to see. The heart marks the saved item and the padlock shows that the save stays private to the account that made it."
+    },
+    {
+      "q": "Where should a private favourites icon appear in an interface?",
+      "a": "Use it wherever the private state of a saved item needs to be visible: account privacy settings, a saved items list, or the confirmation shown after visibility is turned off."
+    }
+  ]
+}

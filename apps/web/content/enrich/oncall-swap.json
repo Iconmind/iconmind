@@ -1,0 +1,24 @@
+{
+  "slug": "oncall-swap",
+  "sourceHash": "b702264365adda1a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "On-call swap icon for covering a shift",
+  "description": "The on-call swap icon marks the action that hands a scheduled shift to another engineer, shown on rota and schedule screens.",
+  "overview": "An on-call swap moves a scheduled shift from one engineer to another, so the rota stays accurate when someone cannot cover their turn. In a product it appears wherever schedules are edited: the rota view, a shift's detail panel, or a request flow where a teammate agrees to take the slot. Teams often search for this as swap shifts, and the icon marks that action in each of those places.",
+  "useCases": [
+    "The action button on a shift detail panel that reassigns the on-call engineer",
+    "A request row in the schedule where a teammate offers to cover my shift",
+    "The confirmation state after a rota override is saved on the team schedule"
+  ],
+  "faqs": [
+    {
+      "q": "What does the on-call swap icon mean?",
+      "a": "It represents the rotation loop with a person inside it: the on-call rota turned so someone else takes the shift. Use it for the action that reassigns a scheduled shift."
+    },
+    {
+      "q": "Where should an on-call swap icon appear in a scheduling tool?",
+      "a": "On the rota or schedule screen, in a shift's detail panel, and in any request flow where an engineer asks a teammate to cover a shift. It marks the action, not the shift itself."
+    }
+  ]
+}

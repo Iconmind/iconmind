@@ -1,0 +1,24 @@
+{
+  "slug": "reasoning-budget",
+  "sourceHash": "e61657fa3e2a4d61",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reasoning budget icon for token limits",
+  "description": "The reasoning budget icon stands for the cap on tokens a model may spend on thinking, shown in settings where inference cost is set.",
+  "overview": "A reasoning budget is the cap on how many tokens a model may spend thinking before it answers, so teams can trade depth of reasoning against cost and latency. It appears in model configuration panels, run settings and cost dashboards where that limit is chosen or reviewed.",
+  "useCases": [
+    "The model settings panel where a reasoning budget is set before a run",
+    "A cost dashboard row showing thinking tokens spent against the cap",
+    "The run detail view that reports how much of the reasoning budget was used"
+  ],
+  "faqs": [
+    {
+      "q": "What does a reasoning budget control?",
+      "a": "It sets the number of tokens a model may spend on thinking before it produces an answer, so the limit is chosen rather than left open."
+    },
+    {
+      "q": "Where do thinking tokens appear in a product?",
+      "a": "Thinking tokens show up in model configuration, run details and cost views, where the reasoning budget is set and the spend against it is reviewed."
+    }
+  ]
+}

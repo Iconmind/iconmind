@@ -1,0 +1,24 @@
+{
+  "slug": "sample-log",
+  "sourceHash": "9b96c1a54db0a76a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Sample log icon for log sampling",
+  "description": "Sample log icon stands for a single log entry picked out of a larger stream, used in observability tools where a sample is shown.",
+  "overview": "Sampling is how an observability product keeps a busy log stream readable: one entry stands in for the many behind it. The sample log icon marks that chosen entry wherever a product shows a reduced view of traffic, so people know they are reading a pick rather than the whole stream.",
+  "useCases": [
+    "The sampled results panel of a log explorer, next to the entry kept from a burst of events",
+    "A sampling rule row in observability settings, showing which entries are retained",
+    "The detail drawer of a single log line opened from a sampled stream"
+  ],
+  "faqs": [
+    {
+      "q": "What does the sample log icon mean?",
+      "a": "It marks one log entry picked out of many, so a reader knows the line shown is a sample rather than a complete record of what happened."
+    },
+    {
+      "q": "Where should a sample log icon appear in a log viewer?",
+      "a": "Next to any entry kept by a sampling rule, and in the controls that set how much of a stream is retained, so the reduced view is clear at a glance."
+    }
+  ]
+}

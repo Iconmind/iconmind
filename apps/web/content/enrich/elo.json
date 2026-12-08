@@ -1,0 +1,24 @@
+{
+  "slug": "elo",
+  "sourceHash": "757024e054a0a69c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Elo icon for head to head rating exchange",
+  "description": "An Elo icon stands for a rating that moves between two players when they meet, used in leaderboards and head to head match results.",
+  "overview": "Elo describes a rating system where one side's gain is the other side's loss, so every head to head result moves the pair by the same amount. Product teams use it to rank players, models or entries that compete directly, and to show how a match changed each side's standing. It appears wherever a rating exchange is displayed, from a leaderboard row to a match result card.",
+  "useCases": [
+    "The rating column of a head to head leaderboard, showing each entry's current Elo",
+    "A match result card that lists the points one player gained and the other lost",
+    "The rank history chart on a player profile after a rated game"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Elo icon mean?",
+      "a": "It stands for an Elo rating, where one rating rises by exactly what the other loses when two players meet, so the pair always moves by the same amount."
+    },
+    {
+      "q": "Where should an Elo icon be used in an interface?",
+      "a": "Use it next to a rating value, a rank change or a head to head result, so readers can tell the number comes from an Elo exchange rather than a plain score."
+    }
+  ]
+}

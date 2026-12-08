@@ -1,0 +1,24 @@
+{
+  "slug": "apdex",
+  "sourceHash": "32e19956fc36cebc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Apdex icon for satisfaction scoring",
+  "description": "Apdex icon: a satisfaction score that sorts response times into three tiers, shown on a performance summary or report.",
+  "overview": "Apdex turns response times into a single satisfaction score by sorting requests into satisfied, tolerating and frustrated tiers. Teams building monitoring or analytics products use it to summarise how users experience load speed without reading raw latency data. The icon marks the score on a dashboard, a report header or a settings field where the threshold is defined.",
+  "useCases": [
+    "The score card at the top of an application performance dashboard",
+    "A settings panel where the target response time for the score is set",
+    "The summary row of a weekly performance report sent to stakeholders"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Apdex score measure?",
+      "a": "It measures user satisfaction with response times, grouping requests into satisfied, tolerating and frustrated tiers and reporting the result as one score."
+    },
+    {
+      "q": "Where should the Apdex icon appear in a dashboard?",
+      "a": "Next to the score value on a performance summary, in a report header, or beside the setting that defines the target response time the score is based on."
+    }
+  ]
+}

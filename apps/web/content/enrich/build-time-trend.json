@@ -1,0 +1,24 @@
+{
+  "slug": "build-time-trend",
+  "sourceHash": "ff36fb2587ee90a2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Build time trend icon for CI duration charts",
+  "description": "Build time trend icon: a brick with a rising line, used in CI dashboards to show how long builds take over time.",
+  "overview": "Build time trend represents how long builds take across runs, so teams can spot slowdowns before they reach the main branch. It appears in CI dashboards, duration charts and slow build reports, often beside a rising line that shows the change over time. Use it wherever build duration is tracked or compared.",
+  "useCases": [
+    "The build duration chart on a CI pipeline dashboard",
+    "A slow builds report listing runs that exceeded their time budget",
+    "The trend column in a build history table"
+  ],
+  "faqs": [
+    {
+      "q": "What does the build time trend icon mean?",
+      "a": "It stands for how long builds take over time, shown as a brick with a rising trend. Use it to label duration charts, slow build reports and build history views in CI tools."
+    },
+    {
+      "q": "Where should I place the build time trend icon in a CI dashboard?",
+      "a": "Put it next to the build duration chart or the slow builds list, so the metric is easy to find. It also works in a build history table where each run's time is compared."
+    }
+  ]
+}

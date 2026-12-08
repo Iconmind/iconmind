@@ -1,0 +1,24 @@
+{
+  "slug": "page-bookmark",
+  "sourceHash": "2df102e89dac3cf7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bookmark icon for a saved page",
+  "description": "A bookmark icon stands for saving a page so you can return to it, and it appears on reading tools, article headers and browser bars.",
+  "overview": "A bookmark records where a reader stopped or which page they want to return to, so the same symbol covers both saving and resuming. It shows up in article headers, reading lists and browser bars, where a filled or outlined state tells someone the page is already saved.",
+  "useCases": [
+    "The save control in the header of a long article",
+    "A reading list entry that shows a page was kept for later",
+    "The browser bar button that stores the current page"
+  ],
+  "faqs": [
+    {
+      "q": "What does a bookmark icon mean in an interface?",
+      "a": "It signals that a page can be saved so the reader can come back to it, or that a place in a longer text has been kept. The same symbol often covers both saving and resuming."
+    },
+    {
+      "q": "When should the bookmark icon be filled instead of outlined?",
+      "a": "Use the outlined form when the page is not saved and the filled form once it is, so the state is visible at a glance. Keep the meaning consistent between the article header and any reading list."
+    }
+  ]
+}

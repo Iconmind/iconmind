@@ -1,0 +1,24 @@
+{
+  "slug": "table-columns-split",
+  "sourceHash": "c892c3cd882ca0a1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Table columns split icon for column layouts",
+  "description": "Splitting a column in two is what the table columns split icon marks, a common action in data grid and table layout controls.",
+  "overview": "When a table needs an extra field beside an existing one, splitting a column is the layout change that makes room for it. The table columns split icon marks that action in table and grid editing tools, so people can tell it apart from adding a row or merging cells. It fits anywhere a data grid is being restructured.",
+  "useCases": [
+    "The column toolbar of a data grid editor, next to the merge and delete column actions",
+    "A table layout panel where a single column is divided into two narrower ones",
+    "The split cells option in the context menu of a spreadsheet-style table"
+  ],
+  "faqs": [
+    {
+      "q": "What does the table columns split icon mean?",
+      "a": "It shows a table divided down the middle with arrows pushing the halves apart, which stands for splitting one column into two."
+    },
+    {
+      "q": "Where does a split column action appear in an interface?",
+      "a": "Usually in a table or grid editor: a column toolbar, a layout panel, or the context menu on a selected column, alongside merge and insert options."
+    }
+  ]
+}

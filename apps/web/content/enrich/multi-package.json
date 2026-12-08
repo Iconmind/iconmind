@@ -1,0 +1,24 @@
+{
+  "slug": "multi-package",
+  "sourceHash": "c0e3aaccd47ef474",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Multi-package icon for linked workspaces",
+  "description": "The Multi-package icon marks many packages in one repository, with workspaces linked together, as in a package tree.",
+  "overview": "A multi-package setup keeps several packages in a single repository, with workspaces linked so they share tooling and depend on each other. For anyone building developer tools, the concept matters when a project holds more than one publishable package. The icon turns up in repository explorers, workspace switchers and package lists that show how the packages relate.",
+  "useCases": [
+    "The repository header of a monorepo project page, next to the package count",
+    "A workspace switcher in an editor sidebar that lists each linked package",
+    "The package tree panel of a build dashboard showing shared dependencies"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Multi-package icon mean?",
+      "a": "It stands for many packages in one repository, with workspaces linked together. It is used wherever a product shows a monorepo layout or a list of linked workspaces."
+    },
+    {
+      "q": "When should I use the Multi-package icon instead of a single package icon?",
+      "a": "Use it when the thing being shown is a repository or workspace holding several packages at once. A single package icon fits a view of one package."
+    }
+  ]
+}

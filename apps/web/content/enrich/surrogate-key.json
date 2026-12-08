@@ -1,0 +1,24 @@
+{
+  "slug": "surrogate-key",
+  "sourceHash": "ba7e6a0882ad3d50",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Surrogate key icon for synthetic id columns",
+  "description": "The surrogate key icon marks a generated id with no meaning of its own. It belongs in schema diagrams and data model views.",
+  "overview": "A surrogate key is an identifier the system generates, so it stands in for a record without carrying any meaning of its own. Data teams use the concept when they design tables and join them on a stable id rather than on business data. Look for it in schema diagrams, data dictionaries and migration plans where key columns are marked.",
+  "useCases": [
+    "The key column of a table in a schema diagram",
+    "A data dictionary entry that labels a column as a synthetic key",
+    "The join condition in a data model view where tables link on generated ids"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a surrogate key and a natural key?",
+      "a": "A surrogate key is generated and has no meaning of its own, while a natural key comes from the data itself. The icon marks the generated id column in a schema."
+    },
+    {
+      "q": "Where should a surrogate key icon appear in a data model?",
+      "a": "Next to the id column it labels, in schema diagrams, data dictionaries and migration plans, so readers can tell generated keys apart from business columns."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "escalation-policy",
+  "sourceHash": "fecf47bedd3406a8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Escalation policy icon for paging tiers",
+  "description": "Escalation policy icon: the sequence of people paged when nobody acknowledges an alert. It appears on the on-call settings screen.",
+  "overview": "An escalation policy decides who gets paged next when an alert is not acknowledged, and how long the system waits before moving on. In a product it belongs where on-call tiers are configured and where an incident shows which tier is currently being paged. People often search for it as the escalation chain.",
+  "useCases": [
+    "The on-call settings screen where each escalation tier and its timeout are defined",
+    "An incident detail panel showing which tier is being paged right now",
+    "The step in an alert setup flow that attaches a paging order to a monitor"
+  ],
+  "faqs": [
+    {
+      "q": "What does an escalation policy icon represent?",
+      "a": "It stands for the order in which responders are paged when an alert goes unanswered, including who is contacted next and when the system moves to the following tier."
+    },
+    {
+      "q": "Where should the escalation policy icon appear in an incident tool?",
+      "a": "Put it on the screen where on-call tiers are configured, on the control that attaches a paging order to a monitor, and on an incident view that shows the tier currently being paged."
+    }
+  ]
+}

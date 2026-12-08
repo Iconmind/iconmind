@@ -1,0 +1,24 @@
+{
+  "slug": "self-reflect",
+  "sourceHash": "bdfafc9ae2057a71",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Self-reflect icon for agent review steps",
+  "description": "Self-reflect icon: a model checking its own answer before it commits, shown in agent traces and review steps.",
+  "overview": "Self-reflection is the step where a model looks at its own answer and critiques it before that answer is committed or passed on. In a product it appears in agent pipelines, evaluation tooling and review screens, where a second pass catches weak reasoning early. Teams building with LLMs use it to make the review step visible rather than hidden inside a run.",
+  "useCases": [
+    "The critique step in an agent run timeline, shown between draft and final answer",
+    "An evaluation dashboard row where a model scores its own response",
+    "A settings toggle that enables a self critique pass before output is returned"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Self-reflect icon mean in an agent interface?",
+      "a": "It marks a point where the model reviews its own answer before committing it. The icon sits on the step between a draft response and the final output, so users can see that a critique pass happened."
+    },
+    {
+      "q": "Is self reflection the same as self critique?",
+      "a": "The two terms describe the same step: the model examines its own answer and judges it before the result is committed. Self reflection and reflexion are also used for it, and the icon covers all of these."
+    }
+  ]
+}

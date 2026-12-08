@@ -1,0 +1,24 @@
+{
+  "slug": "dag",
+  "sourceHash": "33cd4079725909d2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "DAG icon for pipeline dependency graphs",
+  "description": "The DAG icon stands for tasks linked by one-way dependencies, shown on orchestration screens that map the order jobs run in.",
+  "overview": "A DAG, short for directed acyclic graph, describes work as tasks joined by one-way dependencies, so every job has a clear order and nothing loops back on itself. In a product it appears wherever people inspect or edit a pipeline: the run history of a scheduler, a dependency map, or the editor where a new task is wired to its upstream jobs. Teams often search for it as a dependency graph.",
+  "useCases": [
+    "The run history view of an orchestration scheduler, showing which tasks completed before others",
+    "A pipeline editor canvas where a new task is wired to its upstream dependencies",
+    "The topology panel of a data platform that lists jobs and the order they execute in"
+  ],
+  "faqs": [
+    {
+      "q": "What does a DAG icon mean in a pipeline tool?",
+      "a": "It stands for a directed acyclic graph: tasks connected by dependencies that only run one way, with no path that returns to an earlier task."
+    },
+    {
+      "q": "When should I use a DAG icon instead of a plain flowchart icon?",
+      "a": "Use it when the screen is about dependency order and execution, such as a scheduler or pipeline map, where each task waits on the ones before it."
+    }
+  ]
+}

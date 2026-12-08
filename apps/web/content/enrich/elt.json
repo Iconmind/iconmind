@@ -1,0 +1,24 @@
+{
+  "slug": "elt",
+  "sourceHash": "7bbacfdfaaadbc64",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "ELT icon for in-warehouse transform pipelines",
+  "description": "Load first, transform inside the warehouse: the ELT icon marks that order on pipeline diagrams and data flow screens in a data tool.",
+  "overview": "ELT means raw data lands in the warehouse before any transformation runs, so the transform step happens inside the warehouse itself. For a product team, the icon labels that order wherever a pipeline is drawn or a model is scheduled, keeping the sequence visible to the people who maintain it. Searches for extract load transform and in-warehouse often lead here.",
+  "useCases": [
+    "The pipeline diagram step that loads raw data before any model runs",
+    "A warehouse models list showing which transforms run after the load",
+    "The run history row for a load job that precedes transformation"
+  ],
+  "faqs": [
+    {
+      "q": "What does ELT mean in a data pipeline?",
+      "a": "ELT is extract, load, transform: data is extracted from sources, loaded into the warehouse as it arrives, and transformed there afterwards. The icon marks that order."
+    },
+    {
+      "q": "Where should the ELT icon appear in a data tool?",
+      "a": "On pipeline diagrams, model lists and run histories where the load step comes before transformation, so people can see the sequence the warehouse follows."
+    }
+  ]
+}

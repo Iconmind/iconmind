@@ -1,0 +1,24 @@
+{
+  "slug": "attention-mask",
+  "sourceHash": "ff688a8a6bf55e74",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Attention mask icon for causal masking",
+  "description": "The attention mask icon marks the causal triangle that hides future tokens during inference, shown on model settings and token views.",
+  "overview": "An attention mask keeps a model from looking ahead: the causal triangle hides future tokens so each position only sees what came before it. For anyone building inference tooling, it is the visual marker for that setting, separating masked from unmasked attention in a token view or a run configuration. Developers also search for it as a causal-mask when they need to point at the option that enforces the ordering.",
+  "useCases": [
+    "The masking toggle in a model inference settings panel",
+    "A token view that shades hidden future positions during generation",
+    "The causal-mask option in a transformer run configuration"
+  ],
+  "faqs": [
+    {
+      "q": "What does an attention mask do?",
+      "a": "It hides future tokens from a position, so the model can only attend to what came before. The causal triangle is the shape that represents this restriction."
+    },
+    {
+      "q": "When is causal masking applied during inference?",
+      "a": "Causal masking applies while tokens are generated, keeping each step from seeing tokens that have not been produced yet. The icon marks the setting that controls it."
+    }
+  ]
+}

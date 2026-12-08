@@ -1,0 +1,24 @@
+{
+  "slug": "model-check",
+  "sourceHash": "ca8bbfc2c09cd060",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model check icon for eval passed status",
+  "description": "A model check icon stands for a validated model, the state a model list shows once evaluation passes and serving is allowed.",
+  "overview": "For a team building an AI product, the model check marks the moment a model has passed evaluation and can be served. It gives reviewers and engineers a single state to look for in a registry, a deployment list or an approval step, so nobody promotes a model that has not been verified. Searches for validated or eval passed usually point to this same state.",
+  "useCases": [
+    "The status column of a model registry, marking entries that passed evaluation",
+    "An approval step before a model is promoted to a serving endpoint",
+    "The header of a model card showing it is verified and ready to serve"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model check icon mean?",
+      "a": "It shows that a model passed evaluation: the model is verified, approved and ready to serve. It is a state marker, not an action."
+    },
+    {
+      "q": "Where should a model check icon appear in a product?",
+      "a": "On model cards, in registry status columns and at approval steps before deployment, anywhere a reader needs to confirm a model passed evaluation."
+    }
+  ]
+}

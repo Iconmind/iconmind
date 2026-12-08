@@ -1,0 +1,24 @@
+{
+  "slug": "insight",
+  "sourceHash": "f474813dc8b7b2a1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Insight icon for findings and recommendations",
+  "description": "An insight icon marks the finding a dashboard surfaces from its numbers, used where a report turns data into a recommendation.",
+  "overview": "An insight is the finding a set of numbers was hiding, the point where a chart stops describing and starts telling someone what to do. In a product it marks the moment a report, dashboard or alert hands over a conclusion rather than another table. Teams also use it for recommendations and the aha moment a user reaches while reading their own data.",
+  "useCases": [
+    "The summary panel at the top of an analytics dashboard that states the main finding",
+    "A recommendation card shown after a user finishes a report",
+    "The empty state of a metrics page before any finding has been generated"
+  ],
+  "faqs": [
+    {
+      "q": "What does the insight icon mean?",
+      "a": "It stands for a finding: the conclusion drawn from numbers, the idea that lights up once the data has been read. It is used for recommendations and aha moments in reports and dashboards."
+    },
+    {
+      "q": "When should I use the insight icon instead of a chart icon?",
+      "a": "Use it where the interface presents a conclusion, such as a recommendation or a stated finding, and keep chart icons for the raw visualisation itself."
+    }
+  ]
+}

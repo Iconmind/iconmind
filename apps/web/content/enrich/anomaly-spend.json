@@ -1,0 +1,24 @@
+{
+  "slug": "anomaly-spend",
+  "sourceHash": "1b0e4356e6aebbfa",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Spend anomaly icon for unexpected cost spikes",
+  "description": "A spend anomaly icon marks a cost that jumped when nothing should have changed, used on budget and cloud cost screens.",
+  "overview": "A spend anomaly is a cost that jumped when nothing should have changed, so the icon marks the moment a budget or cloud bill needs a second look. It shows up beside alerts, trend charts and review queues where someone checks an unexpected rise before it grows. Teams often search for it as a cost anomaly alert when wiring up their monitoring.",
+  "useCases": [
+    "The alert row in a cloud cost dashboard when a daily total rises above its usual range",
+    "A budget review screen listing spend that changed without a matching deployment",
+    "The notification badge on a billing page flagging a spike in cost for the current month"
+  ],
+  "faqs": [
+    {
+      "q": "What does a spend anomaly icon mean?",
+      "a": "It stands for spend that jumped when nothing should have changed, so it points to an unexpected rise in cost that someone needs to check."
+    },
+    {
+      "q": "Where should a spend anomaly icon appear in a cost tool?",
+      "a": "Place it next to alerts, trend charts and review lists where an unexpected rise in spend is flagged for someone to confirm or dismiss."
+    }
+  ]
+}

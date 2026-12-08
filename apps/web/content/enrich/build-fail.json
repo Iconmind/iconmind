@@ -1,0 +1,24 @@
+{
+  "slug": "build-fail",
+  "sourceHash": "91e79288ae49e72d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Build fail icon for broken CI pipeline results",
+  "description": "The build fail icon marks a build that broke with an error and has to be fixed, as shown on a CI pipeline run or a build results list.",
+  "overview": "A build fail icon tells a team at a glance that a build broke and returned an error that has to be fixed. It belongs on CI pipeline run lists, build result summaries and notification banners, wherever someone needs to spot a red build and move on to the fix.",
+  "useCases": [
+    "The status column of a CI pipeline run list, marking the runs that broke",
+    "A build results summary panel that counts failed runs for the day",
+    "A notification banner alerting the team that a merge broke the build"
+  ],
+  "faqs": [
+    {
+      "q": "What does the build fail icon mean in a CI pipeline?",
+      "a": "It marks a build that broke and returned an error that has to be fixed, so a failed run reads as a failure rather than a neutral status."
+    },
+    {
+      "q": "When should I use the build fail icon instead of a generic error icon?",
+      "a": "Use it on build and pipeline screens where the failure is specifically a broken build, and keep a generic error icon for other error states elsewhere in the product."
+    }
+  ]
+}

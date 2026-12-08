@@ -1,0 +1,24 @@
+{
+  "slug": "downtime",
+  "sourceHash": "09fdb465c9099ff9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Downtime icon for outage and offline status",
+  "description": "The downtime icon marks a service that is not answering, used on status pages and incident banners to show an outage.",
+  "overview": "Downtime covers the moment a service stops answering and the people watching it need to say so plainly. In a product it turns up on status pages, incident timelines and alert lists, where a single mark has to read as an outage before anyone opens the details. Teams also file it under sev1 when the whole service is unreachable and the response starts immediately.",
+  "useCases": [
+    "The current status badge on a public status page when a service is not answering",
+    "An alert row in an on-call queue marked as an outage",
+    "The incident header on a postmortem draft describing an unreachable service"
+  ],
+  "faqs": [
+    {
+      "q": "What does the downtime icon mean?",
+      "a": "It stands for a service that is not answering: an outage while it is offline. It is used wherever a product reports that something has stopped responding."
+    },
+    {
+      "q": "When should I use the downtime icon instead of a warning icon?",
+      "a": "Use it when the service is already offline and unreachable, as on a status page or alert list. A warning marks a risk that has not yet caused an outage."
+    }
+  ]
+}

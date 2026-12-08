@@ -1,0 +1,24 @@
+{
+  "slug": "web-navigator",
+  "sourceHash": "e75e9c427acef62f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Web navigator icon for browser agent tasks",
+  "description": "Where a product shows an agent browsing the web, the Web navigator icon marks automated page navigation and browser tasks.",
+  "overview": "For a product team, the Web navigator icon represents an agent that works inside a browser window, moving through pages and handling web navigation on the user's behalf. It appears where a tool reports what such an agent is doing, from a live task panel to a list of finished browsing runs. Developers also search for it as a browser agent symbol when labelling agent and tool-use features.",
+  "useCases": [
+    "The running task panel that shows an agent moving through pages in a browser window",
+    "A run history list where each finished browsing agent task is logged",
+    "The tool-use settings screen where a browsing agent is switched on for a workflow"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Web navigator icon mean?",
+      "a": "It shows an agent inside a browser window, standing for an agent that browses and navigates the web. It is used in the Agents and tool-use category to mark automated browsing."
+    },
+    {
+      "q": "Where should a browsing agent icon appear in a product?",
+      "a": "Anywhere the interface reports an agent working in a browser: a live task panel, a run history list, or the settings where a browsing agent is enabled for a workflow."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "batch-job",
+  "sourceHash": "6c99800c54115623",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Batch job icon for scheduled bulk runs",
+  "description": "The batch job icon stands for work that runs in bulk on a schedule, used on job lists and run history views.",
+  "overview": "A batch job is work that runs in bulk on a schedule instead of on demand, so a product that orchestrates data needs a way to mark those runs apart from one-off tasks. The icon shows up in job lists, run histories and schedule settings, where a nightly or cron job entry has to read as scheduled work at a glance.",
+  "useCases": [
+    "The job list in a data orchestration dashboard, marking entries that run on a schedule",
+    "A run history table where each row shows a completed nightly batch",
+    "The schedule settings panel for a recurring bulk ETL run"
+  ],
+  "faqs": [
+    {
+      "q": "What does a batch job icon mean?",
+      "a": "It stands for work that runs in bulk on a schedule rather than on demand, such as a nightly or cron job. Teams use it to mark scheduled runs apart from one-off tasks."
+    },
+    {
+      "q": "Where should a batch job icon appear in an interface?",
+      "a": "Common places are job lists in an orchestration dashboard, run history tables and schedule settings, anywhere a scheduled bulk run needs to be told apart from an on-demand task."
+    }
+  ]
+}

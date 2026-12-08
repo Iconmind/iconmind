@@ -1,0 +1,24 @@
+{
+  "slug": "agent-working",
+  "sourceHash": "0294c869b786a166",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent working icon for busy task status",
+  "description": "The agent working icon marks a task that is running right now, shown on status rows and activity panels while the agent is busy.",
+  "overview": "When an agent has picked up a task but has not finished, the interface needs a way to say it is busy right now and will report back. The agent working icon covers that state, so people watching a run can tell it is active rather than stalled or done. It appears wherever a run's status is shown: task lists, activity feeds and detail panels.",
+  "useCases": [
+    "The status column of a task list, marking each run that is still in progress",
+    "An activity feed entry showing an agent is busy on a job it will report back on",
+    "The header of a run detail panel while the agent is active on the task"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent working icon mean?",
+      "a": "It shows that an agent is busy on a task right now and will report back when it is done. It marks the running state, not a finished or failed one."
+    },
+    {
+      "q": "When should I show this icon instead of a finished state?",
+      "a": "Show it while the agent is still active on the task, then swap it for the result state once the agent reports back. It belongs to the in progress part of the lifecycle."
+    }
+  ]
+}

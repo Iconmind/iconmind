@@ -1,0 +1,24 @@
+{
+  "slug": "action-database",
+  "sourceHash": "91346bed3b5aa6c6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Database action icon for query and write steps",
+  "description": "A Database action icon stands for the step that reads or writes a table, shown on query, insert and store nodes in a workflow.",
+  "overview": "A database action is the point in a workflow where a task reads from or writes to a table, so people building the flow need a symbol that separates it from the steps around it. It appears on the node itself, in the step list and in the run log, where a query, insert or upsert is recorded.",
+  "useCases": [
+    "The database step node in a visual workflow editor",
+    "A run log entry showing an insert or upsert against a table",
+    "The query configuration panel of an automation step"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Database action icon represent in a workflow?",
+      "a": "It marks the step that reads or writes a table, covering queries, inserts and upserts, so the action is distinct from the steps before and after it."
+    },
+    {
+      "q": "When should I use the Database action icon instead of a generic action icon?",
+      "a": "Use it when the step touches a table directly, such as a query, insert or upsert, so the node and its run log entry show what kind of action ran."
+    }
+  ]
+}

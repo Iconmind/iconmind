@@ -1,0 +1,24 @@
+{
+  "slug": "encrypt",
+  "sourceHash": "765343fda9720730",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Encrypt icon for cipher and key protection",
+  "description": "Encrypt icon stands for turning readable data into cipher text that only a key holder can open, shown on settings and storage screens.",
+  "overview": "Encryption turns readable data into cipher text, so anyone without the key sees nothing useful. In a product it appears wherever data is stored or sent: a toggle on a storage settings page, a step in a backup flow, a marker on a field that is sealed at rest. The icon gives that state a quick visual cue next to the label.",
+  "useCases": [
+    "The encryption toggle in a workspace security settings page",
+    "A backup job row showing that files are sealed with a cipher before upload",
+    "The field badge on a database column that stores values encrypted at rest"
+  ],
+  "faqs": [
+    {
+      "q": "What does the encrypt icon mean?",
+      "a": "It marks a step or setting that turns readable data into cipher text, so only someone holding the key can read it again."
+    },
+    {
+      "q": "When should I show an encrypt icon next to a field?",
+      "a": "Use it where data is sealed at rest or before sending, such as a storage column, a backup job or a sharing control, so people can see the protection state."
+    }
+  ]
+}

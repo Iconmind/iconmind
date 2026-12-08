@@ -1,0 +1,24 @@
+{
+  "slug": "sql-agent",
+  "sourceHash": "57e845aa337d6568",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "SQL agent icon for text to SQL query tools",
+  "description": "The SQL agent icon marks a tool that writes and runs queries against a database, shown in chat panels and query builders.",
+  "overview": "An SQL agent is an assistant that turns a request into a query, runs it against a database and returns the result. For anyone building a product, the icon marks the point where a person hands a question to the tool instead of writing SQL by hand. It shows up in chat panels, query builders and agent settings, often labelled text to SQL.",
+  "useCases": [
+    "The prompt box in a text to SQL chat panel where a request becomes a query",
+    "A run history row showing which database agent handled each query",
+    "The tool permissions screen where an agent is allowed to run SQL"
+  ],
+  "faqs": [
+    {
+      "q": "What does the SQL agent icon mean?",
+      "a": "It stands for an agent that writes and runs SQL queries against a database table, used to mark tools and settings where a request is turned into a query."
+    },
+    {
+      "q": "Where should the SQL agent icon appear in a product?",
+      "a": "Places where a person hands a question to the tool or reviews its work: the prompt box, the run history and the screen that grants the agent access to run queries."
+    }
+  ]
+}

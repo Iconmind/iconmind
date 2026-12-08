@@ -1,0 +1,24 @@
+{
+  "slug": "vpc-peering",
+  "sourceHash": "cdd77f78619c01a1",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "VPC peering icon for private network links",
+  "description": "A VPC peering icon stands for a private link between two networks, used in cloud topology views and connection settings.",
+  "overview": "VPC peering connects two private networks so traffic between them stays off the public internet. Teams building cloud products use the symbol in topology diagrams, connection lists and setup screens to show which networks are paired. It also appears wherever a private link is created, reviewed or removed.",
+  "useCases": [
+    "The connection list in a cloud console, marking which networks are paired",
+    "A topology diagram that maps how two private networks link together",
+    "The confirmation step when a private link between two networks is removed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the VPC peering icon mean?",
+      "a": "It stands for a private link that joins two networks, so traffic between them does not pass over the public internet. The drawing shows two private networks joined by one corridor."
+    },
+    {
+      "q": "Where should a network pair symbol appear in a cloud console?",
+      "a": "Use it in connection lists, topology diagrams and setup screens, anywhere a developer needs to see that two private networks are linked or is about to create such a link."
+    }
+  ]
+}

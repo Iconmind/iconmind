@@ -1,0 +1,24 @@
+{
+  "slug": "cover-amount",
+  "sourceHash": "941a4653aa696db6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cover amount icon for sum insured",
+  "description": "The cover amount icon marks the most a policy will pay, shown on quote summaries and policy detail screens.",
+  "overview": "The cover amount is the ceiling on what an insurance policy will pay, and people building quote or policy screens need a clear marker for it. It appears next to the sum insured on policy details, in comparison tables and in claim summaries where the payout limit matters. Some teams label the same field as the policy limit or coverage amount.",
+  "useCases": [
+    "The sum insured field on a policy detail page",
+    "A column in a side-by-side quote comparison table",
+    "The payout limit line in a claim summary panel"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cover amount icon mean?",
+      "a": "It marks the most the cover will pay, the sum insured on a policy. Use it beside that figure on quotes, policy details and claim summaries."
+    },
+    {
+      "q": "Is cover amount the same as sum insured or policy limit?",
+      "a": "Yes. Cover amount, sum insured, coverage amount and policy limit all name the ceiling a policy pays out, so one icon can label any of those fields."
+    }
+  ]
+}

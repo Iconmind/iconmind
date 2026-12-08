@@ -1,0 +1,24 @@
+{
+  "slug": "market-closed",
+  "sourceHash": "8cbcf6474de0d565",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Market closed icon for after-hours screens",
+  "description": "The market closed icon marks the end of the trading session. It appears beside a ticker when the exchange is shut for the night.",
+  "overview": "Traders need to know at a glance whether an exchange is taking orders, so a market closed marker sits next to prices and balances once the session ends. It covers the after-hours window, when quotes may still update but trading is shut. Place it wherever a status needs to read as closed rather than live.",
+  "useCases": [
+    "The status bar of a portfolio app showing the exchange is shut for the night",
+    "A watchlist row where a ticker is marked as trading closed",
+    "The order ticket screen that blocks new trades during after hours"
+  ],
+  "faqs": [
+    {
+      "q": "What does the market closed icon mean?",
+      "a": "It shows the moon over the horizon, standing for an exchange that has shut for the night. Use it wherever a screen needs to say that trading has stopped."
+    },
+    {
+      "q": "When should I show a market closed state instead of a live one?",
+      "a": "Show it once the session ends and orders stop matching, such as during after hours. Quotes may still refresh, but the marker tells people the exchange is shut."
+    }
+  ]
+}

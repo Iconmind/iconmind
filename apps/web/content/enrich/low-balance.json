@@ -1,0 +1,24 @@
+{
+  "slug": "low-balance",
+  "sourceHash": "9508e895341c4fc5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Low balance icon for running low alerts",
+  "description": "The low balance icon marks the point where an account is nearly out of money, shown beside a wallet total or a payment warning.",
+  "overview": "A low balance state tells someone their account is close to empty before a payment fails. In a product it appears on wallet and account screens, in payment flows and in alerts that prompt a top-up. Developers also search for it as running low, so the same marker often sits beside a remaining credit figure.",
+  "useCases": [
+    "The wallet summary card when the stored amount drops below the set threshold",
+    "A payment review screen that blocks checkout until the account is topped up",
+    "The alert banner shown after a failed charge due to insufficient funds"
+  ],
+  "faqs": [
+    {
+      "q": "What does the low balance icon mean?",
+      "a": "It marks an account or wallet that is nearly empty, warning that the remaining amount may not cover the next payment."
+    },
+    {
+      "q": "When should a low balance warning appear?",
+      "a": "Show it once the remaining amount falls below a threshold you set, and again when a payment fails because the funds are insufficient."
+    }
+  ]
+}

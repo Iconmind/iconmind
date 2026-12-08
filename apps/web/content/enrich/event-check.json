@@ -1,0 +1,24 @@
+{
+  "slug": "event-check",
+  "sourceHash": "707c364f53e45a4c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Event check icon for handled events",
+  "description": "Event check icon: an event that was handled and acknowledged. It marks a confirmed trigger in automation activity lists.",
+  "overview": "For anyone building automation or condition handling, an event check marks the moment a trigger was received and acknowledged rather than left pending. It gives a run history or activity feed a clear state to point at, so a developer can tell a handled event from one still waiting. Search results often reach it as event acknowledged.",
+  "useCases": [
+    "The completed row of an automation run history, showing which triggers were handled",
+    "A condition list in a workflow builder where each fired event carries a check",
+    "The activity feed of a monitoring dashboard, marking acknowledged triggers"
+  ],
+  "faqs": [
+    {
+      "q": "What does the event check icon mean?",
+      "a": "It stands for an event that was handled and acknowledged. The lightning bolt refers to the trigger itself, and the check shows it was received and confirmed rather than left pending."
+    },
+    {
+      "q": "Where should an event check icon appear in an interface?",
+      "a": "Put it beside rows in a run history, activity feed or condition list where a trigger has fired and been acknowledged, so handled events read differently from ones still waiting."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "private-link",
+  "sourceHash": "02bead8ba05435d2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Private link icon for internal endpoints",
+  "description": "Network settings use the private link icon to mark connections that never leave the private network.",
+  "overview": "A private link describes a connection between services that never leaves the private network, so traffic stays internal instead of crossing the public internet. For anyone building a product, the concept covers private endpoints and VPC peering between networks, and it appears wherever a team configures how services reach each other.",
+  "useCases": [
+    "The peering section of a cloud network console, next to each connected VPC",
+    "A private endpoint row in a service connection list",
+    "The internal access setting on a database connection form"
+  ],
+  "faqs": [
+    {
+      "q": "What does a private link icon mean in a network diagram?",
+      "a": "It marks a connection between services that stays inside the private network, so the link never leaves it for the public internet."
+    },
+    {
+      "q": "When should I use the private link icon instead of a general connection icon?",
+      "a": "Use it when the point is that traffic stays internal, such as a private endpoint or VPC peering, rather than a link that crosses the public internet."
+    }
+  ]
+}

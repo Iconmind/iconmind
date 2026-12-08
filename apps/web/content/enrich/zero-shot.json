@@ -1,0 +1,24 @@
+{
+  "slug": "zero-shot",
+  "sourceHash": "f14d9a022c923347",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Zero-shot icon for prompts with no examples",
+  "description": "The zero-shot icon labels a request that gives the model no examples, used in prompt editors and test runs.",
+  "overview": "Zero-shot means you hand the model a task and no examples, relying on the instruction alone. In a product it appears wherever people write or compare prompts, such as a mode selector next to few-shot options or a label on a saved prompt. Developers also search for it as instruction only, since the request carries nothing but the wording.",
+  "useCases": [
+    "A mode toggle in a prompt editor that switches between zero-shot and example-based runs",
+    "The label on a saved prompt in a library that stores requests with no examples",
+    "A test run summary showing results for an instruction-only prompt"
+  ],
+  "faqs": [
+    {
+      "q": "What does zero-shot mean in prompting?",
+      "a": "It means the model is asked to do the task with no examples at all. The instruction alone has to carry the request, so the wording of the prompt matters more."
+    },
+    {
+      "q": "When would I mark a prompt as zero-shot?",
+      "a": "When the prompt you wrote gives the model no sample inputs or outputs. Labelling it that way helps a team tell it apart from prompts that include examples."
+    }
+  ]
+}

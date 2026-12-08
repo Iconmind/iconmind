@@ -1,0 +1,24 @@
+{
+  "slug": "pooling",
+  "sourceHash": "3d6f5331d34a14d5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pooling icon for token vector reduction",
+  "description": "Pooling icon marks where many token vectors are folded into one by averaging or taking the max, as in a model pipeline diagram.",
+  "overview": "Pooling turns a set of token vectors into a single vector, either by averaging them or by taking the max across the set. Teams building inference pipelines use it to shrink a sequence down to one representation before the next layer or a classifier. You will see it in model diagrams, pipeline step lists and settings panels that name the reduction method.",
+  "useCases": [
+    "The reduction step in a diagram of an inference pipeline",
+    "A settings panel where the pooling method is set to average or max",
+    "The layer list of a model viewer, next to the block that folds token vectors"
+  ],
+  "faqs": [
+    {
+      "q": "What does pooling mean in a model pipeline?",
+      "a": "Pooling is the step that folds many token vectors into one, either by averaging them or by taking the max across the set, so the next stage works from a single vector."
+    },
+    {
+      "q": "Where does a pooling icon belong in an interface?",
+      "a": "Use it wherever the reduction step is named or configured: pipeline diagrams, layer lists and settings panels that choose between averaging and max."
+    }
+  ]
+}

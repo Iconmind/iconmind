@@ -1,0 +1,24 @@
+{
+  "slug": "mutation-score",
+  "sourceHash": "6a5181b2c533e6a6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mutation score icon for killed mutants",
+  "description": "The mutation score icon represents how many planted bugs a test suite caught, shown on a testing report or quality dashboard.",
+  "overview": "Mutation testing plants small bugs in the code and checks whether the tests notice them. The mutation score is the share of those planted bugs the suite caught, so it gives a team a concrete read on how much its tests actually verify. It appears on test reports, quality dashboards and CI summaries, often beside a run's killed mutants count.",
+  "useCases": [
+    "The summary panel of a mutation testing report, next to the killed mutants count",
+    "A CI pipeline result page showing the score for the latest run",
+    "The quality dashboard tile that tracks the score across recent builds"
+  ],
+  "faqs": [
+    {
+      "q": "What does a mutation score measure?",
+      "a": "It measures how many of the bugs planted by mutation testing the test suite caught. A higher score means the tests detected more of the planted changes."
+    },
+    {
+      "q": "How is the mutation score related to killed mutants?",
+      "a": "Killed mutants are the planted bugs the tests caught. The mutation score is the share of planted bugs that were killed, so the two figures appear together on a report."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "context-prefix",
+  "sourceHash": "6fc24c6ce93bef5f",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Context prefix icon for shared prompt starts",
+  "description": "Prompt editors use the context prefix icon to show the fixed first line that every request carries, ahead of the changing content.",
+  "overview": "A context prefix is the fixed opening of a request, the part that stays the same while the rest changes. For anyone building on a model, it is the piece worth marking separately, because it is the same on every call. It shows up in prompt editors, caching settings and request inspectors, wherever a team needs to see what every request begins with.",
+  "useCases": [
+    "The prompt editor header that separates the fixed opening from the variable body",
+    "A caching settings panel showing which part of the request is shared",
+    "The request inspector that highlights the same first line across calls"
+  ],
+  "faqs": [
+    {
+      "q": "What does a context prefix mean in a prompt?",
+      "a": "It is the fixed first line of a request, the part that stays the same while the rest of the prompt changes. Every request begins with it."
+    },
+    {
+      "q": "Where does the context prefix icon belong in an interface?",
+      "a": "Next to the fixed opening in a prompt editor, in caching settings that show the shared part of a request, or in a request inspector that compares calls."
+    }
+  ]
+}

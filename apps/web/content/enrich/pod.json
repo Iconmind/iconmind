@@ -1,0 +1,24 @@
+{
+  "slug": "pod",
+  "sourceHash": "db4d0eee9ca698a3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pod icon for Kubernetes container groups",
+  "description": "The pod icon marks a Kubernetes scheduling unit, a set of containers that live and die together, used in cluster and workload screens.",
+  "overview": "In Kubernetes, a pod is the unit you schedule: one or more containers that are placed together and share a lifecycle. Teams building cluster tooling use the pod symbol wherever workloads are listed, inspected or scaled, and where a sidecar container is shown beside its main container.",
+  "useCases": [
+    "The workload list in a Kubernetes dashboard, one row per running pod",
+    "A pod detail panel showing the containers co-located in the same unit",
+    "The scaling control where a deployment's pod count is raised or lowered"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pod icon mean in Kubernetes?",
+      "a": "It stands for a pod, the scheduling unit in Kubernetes: a group of containers that are placed together and live and die as one."
+    },
+    {
+      "q": "When should I use the pod icon instead of a container icon?",
+      "a": "Use it when the thing shown is a Kubernetes pod, a group of co-located containers with one lifecycle, rather than a single container on its own."
+    }
+  ]
+}

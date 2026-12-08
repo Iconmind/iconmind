@@ -1,0 +1,24 @@
+{
+  "slug": "training",
+  "sourceHash": "5e6e6241b7b10e54",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Training icon for model fitting and epochs",
+  "description": "Training icon represents fitting a model to data across epochs, used on run controls and progress readouts in a model workspace.",
+  "overview": "Training covers the work of teaching a model from data by adjusting its weights over many epochs. In a product it marks the controls that start and stop a run, the settings that set epochs, and the readouts that show how fitting is going. People often reach for it when they search for a loss curve or a gradient step, since both belong to the same training loop.",
+  "useCases": [
+    "The start and stop controls on a model training run panel",
+    "An epochs setting field in a training configuration form",
+    "The loss curve chart on a training progress dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Training icon mean?",
+      "a": "It stands for teaching a model from data by adjusting its weights over many epochs, so it marks the fitting step of a model workflow rather than inference or deployment."
+    },
+    {
+      "q": "Where does a training icon belong in an interface?",
+      "a": "It fits run controls, epoch settings and progress readouts, such as a loss curve chart, where a developer starts a run and watches the model fit over many epochs."
+    }
+  ]
+}

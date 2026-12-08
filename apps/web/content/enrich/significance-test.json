@@ -1,0 +1,24 @@
+{
+  "slug": "significance-test",
+  "sourceHash": "bb931348769ed545",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Significance icon for statistical test results",
+  "description": "The significance icon marks a result that the statistics back up, shown on experiment readouts and analysis panels.",
+  "overview": "Significance tells a product team that a measured difference is real rather than noise from chance. In an experiment tool it appears beside a result once the statistics confirm the gap, so people reading the report know the outcome can be acted on. Searches for stat-sig often lead here.",
+  "useCases": [
+    "The results column of an A/B test dashboard, next to a variant that beat the control",
+    "A status badge on an experiment summary card once the analysis confirms the gap",
+    "The callout on a metrics report that separates a real change from random variation"
+  ],
+  "faqs": [
+    {
+      "q": "What does the significance icon mean in an experiment report?",
+      "a": "It marks a result the statistics confirm: the difference between variants is real, not luck, so the team can treat the outcome as decided."
+    },
+    {
+      "q": "When should a result show the significance icon?",
+      "a": "Once the analysis confirms the gap, such as a p value below 0.05. Before that point the result is still uncertain and should not carry the mark."
+    }
+  ]
+}

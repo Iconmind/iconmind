@@ -1,0 +1,24 @@
+{
+  "slug": "metadata-filter",
+  "sourceHash": "b49fb0671b7443ca",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Metadata filter icon for field-based search",
+  "description": "The metadata filter icon shows a search narrowed by field values. It sits beside result lists and query builders.",
+  "overview": "A metadata filter lets someone narrow a search so only records whose fields match the chosen values come back. In a retrieval product it usually appears as a control next to the search bar or above a result list, where people set field conditions before running a query. Searchers often reach for it as filter by field when they want to cut a large result set down to the chunks that qualify.",
+  "useCases": [
+    "The control beside a search bar that opens field conditions before a query runs",
+    "A filter chip row above a result list showing the field values currently applied",
+    "The query builder panel where a retrieval pipeline sets metadata conditions"
+  ],
+  "faqs": [
+    {
+      "q": "What does the metadata filter icon mean?",
+      "a": "It stands for a search narrowed to records whose fields match chosen values. The funnel with a tag under it shows that filtering is applied to metadata rather than to the query text itself."
+    },
+    {
+      "q": "When should I show a metadata filter instead of a plain search icon?",
+      "a": "Use it where people set field conditions, such as attribute filters on a result list, rather than typing a query. A plain search icon fits the text box; the filter icon fits the controls that limit which records come back."
+    }
+  ]
+}

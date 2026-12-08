@@ -1,0 +1,24 @@
+{
+  "slug": "normalize-data",
+  "sourceHash": "634880b0a6fe3c02",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Normalise icon for scaling data into one range",
+  "description": "Normalise icon marks the step where values are scaled into one band or range, shown on pipeline and data quality screens.",
+  "overview": "Normalise covers the step where values of different magnitudes are scaled into the same band or range so they can be compared or fed into a model. In a product it appears wherever a pipeline step, a data quality check or a transform is listed, and it tells the reader that scaling happens at that point. Developers also search for it as normalize or scaling, and the 0 to 1 range is the common target.",
+  "useCases": [
+    "The transform step in a data pipeline editor where values are rescaled before a model runs",
+    "A data quality rule list showing which columns are scaled into the same range",
+    "The column detail panel in a dataset view, next to a field that needs rescaling"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Normalise icon mean?",
+      "a": "It stands for normalising data: everything scaled into the same band or range, so values of different magnitudes can be compared or used together."
+    },
+    {
+      "q": "Where should a normalise icon appear in an interface?",
+      "a": "On pipeline step lists, transform menus and data quality rules, marking the point where values are scaled into one range. It also fits a dataset column panel that flags fields needing rescaling."
+    }
+  ]
+}

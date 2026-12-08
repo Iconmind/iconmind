@@ -1,0 +1,24 @@
+{
+  "slug": "tag-alert",
+  "sourceHash": "8201f70d8c2a1f4e",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tag alert icon for labels that need attention",
+  "description": "The tag alert icon marks a label that needs someone's attention, shown beside tags in lists and detail views.",
+  "overview": "A tag alert stands for a label that has been flagged and needs someone to look at it. In a product it appears next to tags in lists, on detail panels and in filters, so a person can spot the one label that requires action without opening every entry. It is also searched as label warning.",
+  "useCases": [
+    "The tag list on a record detail page, marking the one label that needs review",
+    "A filter panel where a flagged tag shows a warning beside its name",
+    "The row of a tag management table where an issue is waiting to be resolved"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tag alert icon mean?",
+      "a": "It represents a tag or label that needs attention from someone, such as a label with an open issue or a warning attached to it."
+    },
+    {
+      "q": "When should I show a tag alert icon next to a label?",
+      "a": "Show it when a tag carries a warning or an unresolved issue, so people scanning a tag list or detail panel can see which label needs action."
+    }
+  ]
+}

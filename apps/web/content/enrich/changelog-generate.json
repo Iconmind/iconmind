@@ -1,0 +1,24 @@
+{
+  "slug": "changelog-generate",
+  "sourceHash": "42620df01ff5e6a5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Generate changelog icon for release notes",
+  "description": "Generate changelog icon: it marks the build step that turns conventional commits into release notes for a version.",
+  "overview": "A changelog is the record of what changed between releases, and generating it from conventional commits keeps that record tied to the work that produced it. In a product this shows up in the release pipeline, where a step writes the notes, and on the release page where readers check what shipped. Teams that follow conventional commits often automate the whole step.",
+  "useCases": [
+    "The changelog generation step in a CI pipeline, shown next to the release job",
+    "A release page listing the notes written from merged commits",
+    "The command output panel after running the changelog task"
+  ],
+  "faqs": [
+    {
+      "q": "What does the generate changelog icon mean?",
+      "a": "It stands for the step that writes release notes from commit history, so it marks automation rather than a document someone edits by hand."
+    },
+    {
+      "q": "Where does this icon belong in a release workflow?",
+      "a": "Next to the pipeline step or button that produces the changelog, and on the release page that shows the generated notes for a version."
+    }
+  ]
+}

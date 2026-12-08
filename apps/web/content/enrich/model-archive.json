@@ -1,0 +1,24 @@
+{
+  "slug": "model-archive",
+  "sourceHash": "663ec75b5bc06b07",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model archive icon for retired model storage",
+  "description": "The model archive icon stands for a retired model kept for the record, shown on a model inventory row or a version history panel.",
+  "overview": "A model archive is where a team keeps a model that is no longer in service but still worth holding on to. For anyone building an AI product, the concept covers the moment a model is retired from active use and moved into storage so its record stays available. It shows up in model inventories, version histories and admin screens that list what a team has run.",
+  "useCases": [
+    "The retired models section of a model inventory screen",
+    "A version history row marking a model that is no longer in service",
+    "The confirm step when an admin retires a model from active use"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model archive icon mean?",
+      "a": "It represents a retired model kept in storage for the record, so the icon marks a model that is no longer in active use but has been retained."
+    },
+    {
+      "q": "Where should a model archive icon appear in an interface?",
+      "a": "On model inventory lists, version history panels and admin screens where retired models are listed or moved into storage."
+    }
+  ]
+}

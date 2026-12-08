@@ -1,0 +1,24 @@
+{
+  "slug": "wind-gust",
+  "sourceHash": "a9b0e5c288c34b66",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Gust icon for sudden wind and squall warnings",
+  "description": "A gust icon marks a short burst of wind stronger than the steady flow around it, used in weather readouts and wind speed displays.",
+  "overview": "A gust is a brief spike in wind that runs higher than the steady speed around it, so a product that reports wind needs a way to show the two apart. The icon appears in weather apps, marine and aviation readouts, and any dashboard that tracks wind conditions, often next to a sustained wind figure. People also search for it as a squall marker when the spike is strong enough to matter.",
+  "useCases": [
+    "The wind detail panel of a weather app, beside the sustained speed value",
+    "A marine forecast screen flagging squall conditions before a crossing",
+    "The current conditions card on an outdoor events dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does a gust icon mean in a weather app?",
+      "a": "It marks a brief burst of wind that is stronger than the steady wind around it, usually shown next to the sustained wind speed so the two can be compared."
+    },
+    {
+      "q": "When should a wind gust be shown instead of average wind speed?",
+      "a": "Show the gust when the brief spike matters more than the steady flow, such as in squall warnings or conditions that affect small craft and outdoor work."
+    }
+  ]
+}

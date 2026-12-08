@@ -1,0 +1,24 @@
+{
+  "slug": "reserved-capacity",
+  "sourceHash": "ff030bba1d12ab92",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Reserved capacity icon for held cloud spend",
+  "description": "Reserved capacity icon stands for cloud capacity bought ahead of time and held for later use, shown on billing and planning screens.",
+  "overview": "Reserved capacity means a team has paid for compute or storage ahead of time so it stays available when demand arrives. In a product it appears wherever spend and allocation are tracked, marking the portion of usage already covered by a commitment rather than billed on demand. Teams check it when comparing what they reserved against what they actually consumed.",
+  "useCases": [
+    "The commitment summary panel on a cloud cost dashboard",
+    "A capacity reservation row in the billing breakdown table",
+    "The coverage column of a usage report comparing reserved and on-demand hours"
+  ],
+  "faqs": [
+    {
+      "q": "What does reserved capacity mean in cloud billing?",
+      "a": "It is capacity a team buys ahead of time and holds, so the resources stay available for later use instead of being billed on demand as usage happens."
+    },
+    {
+      "q": "When should a product show the reserved capacity icon?",
+      "a": "Use it wherever a commitment is being described or measured, such as a cost dashboard, a billing breakdown or a usage report that compares reserved hours with on-demand hours."
+    }
+  ]
+}

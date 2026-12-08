@@ -1,0 +1,24 @@
+{
+  "slug": "shield-check",
+  "sourceHash": "63000a5a63f275a0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Shield check icon for passed safety policy",
+  "description": "Verified and compliant status is what the shield check icon stands for, used wherever a passed safety policy is shown.",
+  "overview": "A shield check tells the person reading a screen that a check has already run and the result was a pass. For teams building a product, it is the marker that sits next to an item once a safety policy has been satisfied, so the state is visible without opening a report. It shows up in security settings, review queues and audit lists where verified and compliant records are listed.",
+  "useCases": [
+    "The status column of a security review queue, next to items that passed the safety policy",
+    "A policy detail panel showing a verified and compliant record after an audit",
+    "Account security settings where a completed check confirms the current state"
+  ],
+  "faqs": [
+    {
+      "q": "What does the shield check icon mean?",
+      "a": "It marks something that passed the safety policy and is verified and compliant. The check inside the shield shows the result of the check, not a warning or a pending state."
+    },
+    {
+      "q": "When should I use the shield check icon instead of a plain shield?",
+      "a": "Use it once a check has passed and the item is verified or compliant. A plain shield suits the policy or protection itself, while the check adds the confirmed result."
+    }
+  ]
+}

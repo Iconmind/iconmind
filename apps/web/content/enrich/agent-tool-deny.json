@@ -1,0 +1,24 @@
+{
+  "slug": "agent-tool-deny",
+  "sourceHash": "a2075cdf2a37a1d8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Tool denied icon for blocked agent tool calls",
+  "description": "Tool denied icon: the plug with a bar across it, marking a tool an agent may not call. It appears where permission rules block a tool.",
+  "overview": "Tool denied covers the case where an agent asks to call a tool and a permission rule says no. Teams building agent products use it to make blocked tools visible in settings, logs and run traces, so a refusal is easy to spot and explain. It also fits a blocklist tool entry that an admin has switched off.",
+  "useCases": [
+    "The denied entry in an agent's tool permission settings",
+    "A run trace line showing a tool call stopped by a deny rule",
+    "The blocklist tool row an admin has turned off for a workspace"
+  ],
+  "faqs": [
+    {
+      "q": "What does the tool denied icon mean?",
+      "a": "It marks a tool an agent may not call. The plug with a bar across it signals that a permission rule or blocklist entry stops the call before it runs."
+    },
+    {
+      "q": "When should a tool denied state appear in an agent interface?",
+      "a": "Show it when a requested tool call is refused by a rule, so the user can see which tool was blocked and check the permission settings behind it."
+    }
+  ]
+}

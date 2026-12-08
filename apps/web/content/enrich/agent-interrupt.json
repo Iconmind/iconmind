@@ -1,0 +1,24 @@
+{
+  "slug": "agent-interrupt",
+  "sourceHash": "cbb315372f8424b0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent interrupt icon for an external stop",
+  "description": "The agent interrupt icon marks a run that has been broken into from outside, shown on controls that halt an agent mid-task.",
+  "overview": "An agent interrupt is the moment a run is broken into from outside, so the work stops before it finishes on its own. For anyone building agent tooling, the symbol needs to read as a deliberate external stop rather than a failure. It shows up on run controls, status rows and logs where an operator cut a task short.",
+  "useCases": [
+    "The stop control on a live agent run panel, pressed to break in from outside",
+    "A run history row marking a task that was interrupted before it finished",
+    "The confirmation dialog shown when an operator halts a running agent"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent interrupt icon mean?",
+      "a": "It stands for a run broken into from outside, where an external stop halts the agent before the task completes on its own."
+    },
+    {
+      "q": "Where should an agent interrupt icon appear in an interface?",
+      "a": "On the control that halts a live run, and in run history or status rows that mark a task stopped from outside before it finished."
+    }
+  ]
+}

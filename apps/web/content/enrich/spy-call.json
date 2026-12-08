@@ -1,0 +1,24 @@
+{
+  "slug": "spy-call",
+  "sourceHash": "0060954d9a82fcbe",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Spy icon for test doubles and call records",
+  "description": "The spy icon stands for a test double that keeps a record of each call, letting a test confirm what arguments a function received.",
+  "overview": "A spy stands in for a real dependency during a test but keeps the real behaviour, recording each call as it happens. That record lets a test check what a function was called with and how many times it ran, without stubbing the result. Teams reach for it when they need to confirm interactions rather than return values, and the icon marks that role wherever test doubles are configured.",
+  "useCases": [
+    "The test doubles section of a unit test configuration panel",
+    "A call log panel showing arguments passed to a spied function",
+    "The assertion step where a test checks how often a method ran"
+  ],
+  "faqs": [
+    {
+      "q": "What does a test spy record?",
+      "a": "It records every call the spied function receives, including the arguments passed and how many times it was called, while the real implementation still runs."
+    },
+    {
+      "q": "When should I use a spy instead of a stub?",
+      "a": "Use a spy when the test needs to confirm how a function was called, such as the arguments it received or its call count. A stub replaces the behaviour instead."
+    }
+  ]
+}

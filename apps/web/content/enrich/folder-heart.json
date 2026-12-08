@@ -1,0 +1,24 @@
+{
+  "slug": "folder-heart",
+  "sourceHash": "51037a3be23dfa71",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Folder heart icon for a favourite folder",
+  "description": "The folder heart icon labels a directory kept as a favourite, shown in file lists and sidebars where saved folders sit.",
+  "overview": "A folder heart marks a directory a user has chosen to keep close, separate from the rest of the tree. In a file manager or storage product it appears beside saved folders in a sidebar, a favourites list or a pinned section, so people can return to a location without browsing to it again. It also fits the control that adds or removes a folder from that list.",
+  "useCases": [
+    "The favourites section of a file manager sidebar, next to each saved directory",
+    "A star or heart toggle on a folder row that adds it to the user's pinned list",
+    "The empty state of a favourites screen before any folder has been saved"
+  ],
+  "faqs": [
+    {
+      "q": "What does the folder heart icon mean?",
+      "a": "It marks a folder kept as a favourite, so it stays easy to reach. It can label the saved folder itself or the control that adds a folder to that list."
+    },
+    {
+      "q": "When should I use it instead of a plain folder icon?",
+      "a": "Use the plain folder for ordinary directories and the folder heart for ones the user has saved, starred or pinned, so the two states stay distinct in a list."
+    }
+  ]
+}

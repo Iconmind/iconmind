@@ -1,0 +1,24 @@
+{
+  "slug": "end-to-end-test",
+  "sourceHash": "2d89efbd1c467071",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "End-to-end test icon for full flow testing",
+  "description": "The end-to-end test icon stands for checking a whole user journey from start to finish, and it marks e2e suites in a test runner.",
+  "overview": "An end-to-end test checks a whole path through a product the way a user would take it, from the first screen to the last step. Teams use it to confirm that connected parts still work together after changes. In a product it shows up in test runners, CI results and quality dashboards, often under the label e2e testing.",
+  "useCases": [
+    "The e2e suite entry in a test runner's project tree",
+    "A CI pipeline stage that runs full flow checks before deploy",
+    "The full flow result badge on a release quality dashboard"
+  ],
+  "faqs": [
+    {
+      "q": "What does the end-to-end test icon mean?",
+      "a": "It stands for a test that covers the whole path a user takes through a product, from start to finish, rather than one isolated function."
+    },
+    {
+      "q": "When should I use the e2e icon instead of a unit test icon?",
+      "a": "Use it for suites that run a complete user journey across connected parts. Keep it off single functions or components, which belong to unit and component tests."
+    }
+  ]
+}

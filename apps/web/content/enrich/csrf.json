@@ -1,0 +1,24 @@
+{
+  "slug": "csrf",
+  "sourceHash": "ac0fbdcf130becd8",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "CSRF icon for forged session requests",
+  "description": "A CSRF icon stands for a forged request sent with your session, used beside token checks and request warnings.",
+  "overview": "CSRF, also searched as cross site request forgery, is a request the browser sends with your session that you never asked for. For anyone building a product, it is a security concern to name plainly wherever session and token handling is explained or reviewed. The icon appears in security settings, request logs and token configuration screens.",
+  "useCases": [
+    "The token check row in an account security settings page",
+    "A warning banner on a request review screen showing a forged request",
+    "The session handling section of a developer security guide"
+  ],
+  "faqs": [
+    {
+      "q": "What does the CSRF icon represent?",
+      "a": "It represents a request the browser sends with your session that you never asked for, which is what cross site request forgery means."
+    },
+    {
+      "q": "Where should a CSRF icon appear in a product?",
+      "a": "Beside token checks in security settings, in request review screens that flag a forged request, and in documentation about session handling."
+    }
+  ]
+}

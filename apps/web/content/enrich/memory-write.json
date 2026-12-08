@@ -1,0 +1,24 @@
+{
+  "slug": "memory-write",
+  "sourceHash": "78b1eabab324ff12",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Memory write icon for saving state in an agent",
+  "description": "Saving state during a run is what the memory write icon marks, and it sits on controls that store a value for later recall.",
+  "overview": "An agent that cannot keep anything between steps has to start over each time. Memory write covers the moment a value, a result or a decision is put away in the agent's memory so a later step can read it back. It shows up in run logs, in step editors and on any control that commits a record to the store.",
+  "useCases": [
+    "The save step in an agent workflow editor, where a result is written to memory",
+    "A run log row that records a value committed to the agent's store",
+    "The commit button on a memory panel that persists state between runs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the memory write icon mean?",
+      "a": "It marks the act of putting something away in an agent's memory for later. The stored value can be read back by a later step, which is why the icon sits on save and commit controls."
+    },
+    {
+      "q": "When should I use memory write instead of a plain save icon?",
+      "a": "Use it where the thing being stored is an agent's memory rather than a file or a document. It fits step editors and run logs where state is persisted for a later step to recall."
+    }
+  ]
+}

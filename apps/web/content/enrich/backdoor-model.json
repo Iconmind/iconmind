@@ -1,0 +1,24 @@
+{
+  "slug": "backdoor-model",
+  "sourceHash": "35e413b2924c4638",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Backdoor icon for hidden model access",
+  "description": "A backdoor icon marks hidden access planted in a model, such as a trojan that nobody was told about, and appears in AI security views.",
+  "overview": "A backdoor is access or behaviour planted in a model that nobody was told about, often described as a trojan. For a team building an AI product, that means a model can look normal in testing and still carry a hidden keyhole that responds to a specific trigger. The concept shows up in model audit reports, security review checklists and risk summaries that flag a model as trojaned.",
+  "useCases": [
+    "The model audit report row that flags a model as trojaned",
+    "A security review checklist item for hidden access in a trained model",
+    "Risk summary panel on an AI security dashboard showing flagged models"
+  ],
+  "faqs": [
+    {
+      "q": "What does a backdoor mean in an AI model?",
+      "a": "It is hidden access or behaviour built into a model that nobody was told about, often called a trojan. The model can appear normal while still carrying the hidden keyhole."
+    },
+    {
+      "q": "When should a backdoor icon appear in a security interface?",
+      "a": "Use it where a model is flagged as trojaned or suspected of hidden access, such as an audit report, a review checklist or a risk summary, so the finding is easy to spot."
+    }
+  ]
+}

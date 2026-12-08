@@ -1,0 +1,24 @@
+{
+  "slug": "paid",
+  "sourceHash": "764d522e3d006261",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Paid icon for a completed payment",
+  "description": "The Paid icon marks a payment that went through successfully, shown next to settled invoices and confirmed checkout totals.",
+  "overview": "Paid describes the state after money has actually cleared, not just been requested. In billing and checkout screens it appears beside an invoice, order or subscription row so a customer or an accountant can see at a glance that nothing is outstanding. It is the settled counterpart to pending and overdue states.",
+  "useCases": [
+    "The status column of an invoice list in a billing dashboard",
+    "The confirmation screen after a customer completes checkout",
+    "A subscription row showing the current billing period is settled"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Paid icon mean?",
+      "a": "It shows a banknote with a check on it, standing for a payment that went through successfully. Use it wherever you need to mark an invoice, order or subscription as settled."
+    },
+    {
+      "q": "When should I show a Paid icon instead of a pending state?",
+      "a": "Show it once the payment has cleared, such as on an invoice marked paid or an order confirmation. Before that, a pending or processing state describes the situation more accurately."
+    }
+  ]
+}

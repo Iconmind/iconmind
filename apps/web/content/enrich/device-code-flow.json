@@ -1,0 +1,24 @@
+{
+  "slug": "device-code-flow",
+  "sourceHash": "c9c44be8b89c8871",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Device code flow icon for TV login codes",
+  "description": "A device code flow icon marks the screen where a short code from a TV or console is typed into a browser to sign in.",
+  "overview": "The device code flow lets someone sign in on a device that has no keyboard or browser by showing a short code there and having them type it on a phone or computer. In a product it appears wherever that handoff happens: the screen that displays the code, the page where the code is entered, and the waiting state while the two devices connect. Searches for the device authorization grant usually mean this same step.",
+  "useCases": [
+    "The screen on a smart TV that shows a short code and a web address to visit",
+    "The code entry field on the page where a phone confirms a console sign-in",
+    "The waiting state shown after the code is submitted, before the devices connect"
+  ],
+  "faqs": [
+    {
+      "q": "What does the device code flow icon mean?",
+      "a": "It stands for signing in on one device by typing a code that another device shows, the step used when the first device has no keyboard or browser."
+    },
+    {
+      "q": "When is a device code flow used in an interface?",
+      "a": "It appears when a TV, console or similar device asks someone to enter a short code on a phone or computer to complete sign-in, and while that handoff is pending."
+    }
+  ]
+}

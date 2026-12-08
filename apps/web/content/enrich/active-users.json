@@ -1,0 +1,24 @@
+{
+  "slug": "active-users",
+  "sourceHash": "cf5f6c31c23df5e9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Active users icon for daily and monthly counts",
+  "description": "The active users icon marks the count of people actually using a product, shown on analytics dashboards and metric cards.",
+  "overview": "Active users tells you how many people are actually here, counted daily or monthly, rather than how many signed up. Product teams track it to see whether usage is holding up after a launch or a change, and it often sits beside retention and engagement figures. In a product it appears on analytics dashboards, in metric cards and in reports shared with stakeholders.",
+  "useCases": [
+    "The DAU metric card at the top of a product analytics dashboard",
+    "A monthly active users chart on the growth reporting screen",
+    "The live count of people online shown in an admin panel header"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between active users and total users?",
+      "a": "Total users counts everyone who has signed up. Active users counts only the people actually here in a given period, daily or monthly, so it shows real usage rather than accumulated accounts."
+    },
+    {
+      "q": "Where should the active users icon appear in a dashboard?",
+      "a": "Put it on the metric card or chart label that reports the count, so the number reads as people actually using the product. It also fits report headers and admin panels that show who is online now."
+    }
+  ]
+}

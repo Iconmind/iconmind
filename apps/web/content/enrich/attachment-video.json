@@ -1,0 +1,24 @@
+{
+  "slug": "attachment-video",
+  "sourceHash": "ecaf28d94987e0dd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Video attachment icon for sending a clip",
+  "description": "A video attachment icon marks a clip sent along with a message as a file, shown in chat threads and mail compose windows.",
+  "overview": "A video attachment is a clip sent along with a message as a file, so the icon tells people that a video travels with the conversation rather than playing inline. In a product it appears wherever someone adds footage to a message, a comment or a support ticket, and where a reader sees that a clip is waiting to be opened.",
+  "useCases": [
+    "The attach control in a chat composer, next to the file and image options",
+    "The attachment row of a received message showing a clip that has not been opened yet",
+    "A support ticket where the reporter adds footage of the problem"
+  ],
+  "faqs": [
+    {
+      "q": "What does the video attachment icon mean?",
+      "a": "It marks a clip sent along with a message as a file, rather than a video that plays inside the message. The icon tells the reader that footage is attached and can be opened."
+    },
+    {
+      "q": "When should I use the video attachment icon instead of a play icon?",
+      "a": "Use it where someone adds or sees a video file attached to a message, such as a chat composer or an attachment row. A play icon suits a player control, not a file sent along with a message."
+    }
+  ]
+}

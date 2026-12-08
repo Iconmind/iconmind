@@ -1,0 +1,24 @@
+{
+  "slug": "change-capture",
+  "sourceHash": "76bfd447fda514b6",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Change capture icon for database streaming",
+  "description": "Change capture icon marks change data capture, the stream of every row edit, on CDC feed and replication status labels.",
+  "overview": "Change data capture turns every insert, update and delete in a source table into a stream other systems can consume. For a team building a pipeline, the concept covers the feed itself, its replication status and the point where changes leave the database. It shows up wherever someone configures or monitors that stream, often labelled as CDC.",
+  "useCases": [
+    "The CDC feed row in a data pipeline configuration screen",
+    "A replication status badge on a database monitoring dashboard",
+    "The change stream step of a warehouse sync setup"
+  ],
+  "faqs": [
+    {
+      "q": "What does change data capture mean here?",
+      "a": "It refers to change data capture: table rows with a lightning bolt beside them, standing for a stream that carries every edit made to the data."
+    },
+    {
+      "q": "Where should the change capture icon go in an interface?",
+      "a": "Place it on anything tied to the change stream: a CDC feed entry in a pipeline list, a replication status badge, or the step where changes are synced to another system."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "judge-rubric",
+  "sourceHash": "05462dfcb133166c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Judge rubric icon for grading criteria",
+  "description": "A judge rubric icon marks the scoring criteria a judge is given, and it appears beside the panel where those criteria are edited.",
+  "overview": "A judge rubric is the written set of criteria a judge model is told to weigh when it scores an output. For anyone building an evaluation or review flow, the rubric is where the standard lives: what counts, how much each part matters, and what a passing result looks like. The icon marks the place in a product where that standard is written down, reviewed or attached to a run.",
+  "useCases": [
+    "The criteria editor in an evaluation tool, where each scoring rule is written and weighted",
+    "A run summary panel that links back to the judge instructions used for that batch",
+    "The review step where a teammate checks the grading rubric before results are published"
+  ],
+  "faqs": [
+    {
+      "q": "What does a judge rubric icon mean?",
+      "a": "It stands for the written criteria a judge model is told to weigh. The clipboard and scale refer to instructions that are recorded and then applied when an output is scored."
+    },
+    {
+      "q": "Where does a judge rubric icon belong in an interface?",
+      "a": "Next to anything that defines or shows the scoring criteria: the rubric editor, the judge instructions attached to a run, or the panel that explains how a result was graded."
+    }
+  ]
+}

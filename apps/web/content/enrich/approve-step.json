@@ -1,0 +1,24 @@
+{
+  "slug": "approve-step",
+  "sourceHash": "d089f68b69399381",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Approval step icon for a manual sign off gate",
+  "description": "An approval step icon marks the stage of a workflow that pauses for a person to say yes, shown on review screens and status lists.",
+  "overview": "An approval step is the point in an automated workflow where the run stops and waits for a person to say yes before it continues. Teams building products with automation use it to keep a human decision in the loop at the moments that matter, such as a release or a payment. In a product it appears in workflow builders, run timelines and notification lists, often labelled as a manual gate.",
+  "useCases": [
+    "The stage list in a workflow builder, marking the step that pauses for a reviewer",
+    "A run timeline entry that shows the workflow is waiting on a human decision",
+    "The notification card sent to a reviewer who has to sign off before the run continues"
+  ],
+  "faqs": [
+    {
+      "q": "What does an approval step mean in a workflow?",
+      "a": "It is the stage that waits for a human yes. The automated run stops at that point and continues only after a person approves it, which keeps a manual gate in the loop."
+    },
+    {
+      "q": "When should a workflow include a human in the loop?",
+      "a": "Place an approval step wherever a decision needs a person before the run goes on, such as a sign off on a release or a payment, so the automated flow pauses for that review."
+    }
+  ]
+}

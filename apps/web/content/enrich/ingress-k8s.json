@@ -1,0 +1,24 @@
+{
+  "slug": "ingress-k8s",
+  "sourceHash": "94870bfea2dc7a9a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Ingress icon for Kubernetes HTTP routing rules",
+  "description": "The Ingress icon marks rules that send external HTTP traffic to services by host and path in a cluster.",
+  "overview": "Ingress describes how outside HTTP traffic reaches services inside a cluster, matched by host and path. For a team building or operating a product, it is the place where public routes are declared and reviewed. It shows up in Kubernetes networking views, routing rule editors and traffic configuration screens.",
+  "useCases": [
+    "The routing rules table in a Kubernetes networking dashboard",
+    "A host and path editor for exposing a service to outside traffic",
+    "The traffic flow panel that traces a request from the edge to a service"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Ingress icon mean in Kubernetes?",
+      "a": "It represents the rules that route external HTTP traffic into a cluster, matched by host and path, and the controller that applies them."
+    },
+    {
+      "q": "When should I use the Ingress icon instead of a generic network icon?",
+      "a": "Use it where the screen is about routing outside traffic to services by host and path, such as a rules list or a route editor, so the symbol names the task."
+    }
+  ]
+}

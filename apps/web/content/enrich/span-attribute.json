@@ -1,0 +1,24 @@
+{
+  "slug": "span-attribute",
+  "sourceHash": "ce4e4b466fa9c2c9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Span attribute icon for span metadata",
+  "description": "Span attribute icon for the key-value metadata attached to a trace span, used in trace detail views and observability tooling.",
+  "overview": "A span attribute is the key-value data attached to a single span in a trace, such as a status code or a resource name. For teams building observability tooling, the span attribute icon marks where that metadata is shown, edited or filtered. It appears in trace detail panels and query builders where span tags and span metadata are inspected.",
+  "useCases": [
+    "The attributes table in a trace detail panel, next to each span's key-value rows",
+    "A filter builder where a query narrows traces by span tags",
+    "The expanded row of a span list showing its metadata"
+  ],
+  "faqs": [
+    {
+      "q": "What does the span attribute icon represent?",
+      "a": "It represents the key-values attached to a span, the metadata that travels with one operation in a trace and can be read or filtered in observability tools."
+    },
+    {
+      "q": "Where should the span attribute icon appear in a tracing interface?",
+      "a": "Next to the attribute list in a span detail view, in filters that query span tags, and anywhere span metadata is shown or edited."
+    }
+  ]
+}

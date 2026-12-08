@@ -1,0 +1,24 @@
+{
+  "slug": "build-log",
+  "sourceHash": "2c2485282f698792",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Build log icon for CI console output",
+  "description": "The build log icon marks the console output a CI job prints while it runs, used on pipeline run pages and job detail views.",
+  "overview": "A build log is the record of everything a CI job printed while it ran, from the first command to the final exit status. Teams open it to see why a step failed or to confirm what a deployment actually did. In a product it appears as a link or tab on a pipeline run page, and as the panel that streams output while a job is still going.",
+  "useCases": [
+    "The log tab on a pipeline run page, next to the job that failed",
+    "A console output panel that streams lines while a job is still running",
+    "The link from a failed step in the run summary to its full job log"
+  ],
+  "faqs": [
+    {
+      "q": "What does a build log icon represent?",
+      "a": "It stands for the console output a CI job printed while it ran, the text you read to see each command and its result."
+    },
+    {
+      "q": "Where should a build log icon appear in a CI interface?",
+      "a": "On pipeline run pages and job detail views, as the link or tab that opens the console output, and beside a failed step that points to its log."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "check",
+  "sourceHash": "709ba1f2c7c3a223",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Check icon for success and done states",
+  "description": "A check icon marks a success, done or confirmed state in an interface, such as a completed step or a passed test.",
+  "overview": "A check mark tells someone at a glance that something worked: a step finished, a payment confirmed, a test passed. In a product it usually sits beside a status label, a finished list item or a summary line, so people can scan a screen and see what is complete without reading every word.",
+  "useCases": [
+    "The confirmation line on an order summary after payment goes through",
+    "A finished step in a multi-step setup or checkout flow",
+    "The passed state beside each test in a build results list"
+  ],
+  "faqs": [
+    {
+      "q": "What does a check icon mean in an interface?",
+      "a": "It signals that something worked: success, done, confirmed or passed. It is a state marker, so it usually appears next to a status label or a finished item rather than as a button on its own."
+    },
+    {
+      "q": "When should I use a check icon instead of a success message?",
+      "a": "Use the check when the state is short and clear, such as a completed step or a passed test. A full message fits better when the user needs detail about what happened or what to do next."
+    }
+  ]
+}

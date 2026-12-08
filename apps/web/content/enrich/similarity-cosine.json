@@ -1,0 +1,24 @@
+{
+  "slug": "similarity-cosine",
+  "sourceHash": "11c74bcc34c5a525",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cosine similarity icon for vector matching",
+  "description": "Cosine similarity icon stands for how closely two vectors point in the same direction, used where search results are ranked by score.",
+  "overview": "Cosine similarity measures how closely two vectors point in the same direction, which is how a retrieval system decides which stored items are near a query. In a product it appears wherever similarity scores are shown or tuned, from search result ranking to the settings that set a match threshold. People also search for it as cosine distance, the related measure of how far apart the vectors are.",
+  "useCases": [
+    "The result list of a vector search where each hit shows its similarity score",
+    "A retrieval settings panel where the minimum match threshold is set",
+    "The detail view of a stored embedding that compares it against a query vector"
+  ],
+  "faqs": [
+    {
+      "q": "What does the cosine similarity icon represent?",
+      "a": "It represents the angle between two vectors: the closer they point, the higher the similarity score. It is used in retrieval and search interfaces to mark that score."
+    },
+    {
+      "q": "How is cosine similarity different from cosine distance?",
+      "a": "Cosine similarity scores how close two vectors point, while cosine distance measures how far apart they are. Both come from the same angle between vectors, so interfaces often show one or the other."
+    }
+  ]
+}

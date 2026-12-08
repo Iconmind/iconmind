@@ -1,0 +1,24 @@
+{
+  "slug": "model-off",
+  "sourceHash": "7a5eba638ba07116",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model off icon for a disabled or retired model",
+  "description": "The model off icon marks a model that is disabled and no longer serving requests, shown beside its name in a model list.",
+  "overview": "For anyone building a product on top of models, model off marks an entry that has been disabled and is no longer serving requests. It belongs wherever models are listed or managed, so people can tell at a glance which ones are inactive, deprecated or unavailable before they try to call them.",
+  "useCases": [
+    "The status column of a model list, beside an entry marked inactive",
+    "A model detail page showing that the model is disabled and not serving requests",
+    "The picker where a developer chooses a model and sees which ones are unavailable"
+  ],
+  "faqs": [
+    {
+      "q": "What does the model off icon mean?",
+      "a": "It shows a model frame struck through: the model is disabled and no longer serving requests. It is used to mark entries that are inactive, retired or unavailable."
+    },
+    {
+      "q": "When should I show model off instead of a normal model icon?",
+      "a": "Show it wherever a model appears in a list or detail view once that model is disabled or retired, so people can see it is not serving requests before they try to use it."
+    }
+  ]
+}

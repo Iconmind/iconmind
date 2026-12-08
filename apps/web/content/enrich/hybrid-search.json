@@ -1,0 +1,24 @@
+{
+  "slug": "hybrid-search",
+  "sourceHash": "3e2cfdb36b36bb52",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Hybrid search icon for fused retrieval",
+  "description": "A hybrid search icon stands for retrieval that fuses keyword and vector results, used in search settings and pipeline views.",
+  "overview": "Hybrid search covers the retrieval setups that run a keyword query and a vector query together, then fuse the two result lists into one ranking. Teams building a RAG pipeline or a product search feature use it to label the mode that draws on both lexical matching and meaning. It appears wherever that choice is made or explained, from a retrieval settings panel to an architecture diagram.",
+  "useCases": [
+    "The retrieval mode selector in a RAG pipeline configuration screen",
+    "A search settings panel where keyword and vector weighting is chosen",
+    "The legend of an architecture diagram showing lexical and vector branches merging"
+  ],
+  "faqs": [
+    {
+      "q": "What does hybrid search mean in a RAG pipeline?",
+      "a": "It means the retriever runs a keyword search and a vector search, then fuses both result lists into a single ranked set that is passed on to the next stage."
+    },
+    {
+      "q": "Where does the hybrid search icon belong in a search interface?",
+      "a": "Next to the control that picks the retrieval mode, in a settings panel for weighting the two sources, or in a diagram that shows lexical and vector results being merged."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "null-value",
+  "sourceHash": "744e9cb6129a17b4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Null icon for missing or unknown values",
+  "description": "Where a value is absent rather than zero or empty, the null icon marks it in table cells and query results.",
+  "overview": "Null means a value was never recorded, which is different from a zero or an empty string. For anyone building a product, that distinction matters when reading query results, exporting data or checking a form field that was left untouched. The icon marks those cells and fields so a missing value reads as unknown rather than as a real number.",
+  "useCases": [
+    "Cells in a query results table where a column has no recorded value",
+    "The field state in a record editor when a value was never entered",
+    "Export preview rows flagged as missing value before a data handoff"
+  ],
+  "faqs": [
+    {
+      "q": "Does the null icon mean zero or empty text?",
+      "a": "No. It marks the absence of a value, which is not zero and not empty text. A zero is a recorded number and empty text is a recorded string, while null means nothing was set."
+    },
+    {
+      "q": "Where should a null icon appear in a data interface?",
+      "a": "In table cells, query results and record fields where no value was recorded. It helps a reader tell an unknown value apart from a real zero or an empty entry."
+    }
+  ]
+}

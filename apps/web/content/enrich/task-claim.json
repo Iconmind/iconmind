@@ -1,0 +1,24 @@
+{
+  "slug": "task-claim",
+  "sourceHash": "7083187270d4e379",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Task claim icon for claiming work",
+  "description": "The task claim icon marks the moment a worker takes a queued task as their own, so it fits assignment controls and queue screens.",
+  "overview": "Task claim covers the handover from a shared queue to one worker: a task stops waiting and becomes someone's responsibility. In a product it appears wherever work is picked up, such as a claim button on a queue row, an assign-to-me action, or a status that shows a task is now owned. Teams building agent or execution tools use it to make ownership visible at the moment it changes.",
+  "useCases": [
+    "The claim button on a shared task queue that assigns the row to the current worker",
+    "An assign-to-me action in the task detail panel for unowned work",
+    "The owned status label on a worker's board after a task leaves the queue"
+  ],
+  "faqs": [
+    {
+      "q": "What does the task claim icon mean?",
+      "a": "It represents a task being taken from the queue by one worker, so the task is now theirs. Use it where ownership changes from unassigned to a named owner."
+    },
+    {
+      "q": "When should I show a task claim icon instead of a plain assign icon?",
+      "a": "Use it when the action takes a task out of a shared queue and gives it to the person clicking, rather than assigning the task to someone else."
+    }
+  ]
+}

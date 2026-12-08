@@ -1,0 +1,24 @@
+{
+  "slug": "dormant-location",
+  "sourceHash": "10817f3c3d80a0dd",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Dormant location icon for inactive places",
+  "description": "The dormant location icon marks a place that has gone quiet, helping teams spot inactive sites in a location list.",
+  "overview": "A dormant location is a place that has gone quiet: it is still on the map, but nothing has happened there recently. Teams building maps, asset registers or site lists use this marker to separate quiet places from active ones at a glance. It also appears in filters and status columns where an inactive place needs a clear label.",
+  "useCases": [
+    "The status column of a site list, marking locations with no recent activity",
+    "A map filter that hides or highlights quiet regions",
+    "The detail panel for an inactive place, shown beside its last recorded activity"
+  ],
+  "faqs": [
+    {
+      "q": "What does a dormant location mean?",
+      "a": "It is a place with no recent activity, gone quiet. The pin beside a Z shows that the location still exists but has not been active lately."
+    },
+    {
+      "q": "Where should the dormant location icon appear in an interface?",
+      "a": "Anywhere an inactive place needs a label: a site list status column, a map filter for quiet regions, or the detail panel of a location with no recent activity."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "model-weights",
+  "sourceHash": "f7af2be14288f844",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Model weights icon for checkpoint files",
+  "description": "Model weights icon stands for the saved parameters that make up a trained model, shown wherever a checkpoint file is listed or loaded.",
+  "overview": "Model weights are the parameters a trained model is made of, and saving them produces a checkpoint file you can reload later. In a product, the icon marks those files: a run's saved checkpoint, a downloaded safetensors or gguf file, or the weights a job loads before it starts. It gives people a quick way to tell a weights file apart from configs, logs and datasets in the same list.",
+  "useCases": [
+    "The artifact list of a finished training run, next to the saved checkpoint",
+    "A model download page where each safetensors or gguf file is listed",
+    "The load step of an inference job, showing which weights will be used"
+  ],
+  "faqs": [
+    {
+      "q": "What do model weights mean in a checkpoint file?",
+      "a": "The weights are the parameters the model learned during training. A checkpoint file stores those parameters so the model can be loaded again later without retraining."
+    },
+    {
+      "q": "When should I use the model weights icon instead of a generic file icon?",
+      "a": "Use it when the file is a saved set of parameters, such as a safetensors or gguf checkpoint. A generic file icon fits configs, logs and datasets, which are not the model itself."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "keyword-search",
+  "sourceHash": "1a471a768afb5e7a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Keyword search icon for exact text matching",
+  "description": "Keyword search icon marks the mode that matches the exact words typed, shown beside a search bar that offers a literal text option.",
+  "overview": "Keyword search covers the retrieval mode that matches the literal words in a query, so results contain the exact text rather than a paraphrase. Teams building search or RAG features use it to mark the option users pick when they need full-text or exact match behaviour. It appears in search mode selectors, filter panels and settings where the matching strategy is chosen.",
+  "useCases": [
+    "The search mode toggle above a results list, set to exact match",
+    "A filter panel checkbox that limits results to literal text hits",
+    "The retrieval settings page where a team picks lexical matching for an index"
+  ],
+  "faqs": [
+    {
+      "q": "What does keyword search mean in a retrieval interface?",
+      "a": "It means results are matched on the literal words in the query, so a document appears when it contains that exact text. It is the counterpart to matching on meaning."
+    },
+    {
+      "q": "When should a search bar offer a keyword search option?",
+      "a": "Offer it when users need exact match behaviour, such as finding a specific identifier, error string or phrase, where a meaning-based match could return loosely related results."
+    }
+  ]
+}

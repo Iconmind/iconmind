@@ -1,0 +1,24 @@
+{
+  "slug": "test-pyramid",
+  "sourceHash": "a53b8e9d25e8cb96",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test pyramid icon for test strategy layers",
+  "description": "A testing strategy screen uses the test pyramid icon to show many unit tests at the base and fewer end-to-end tests above.",
+  "overview": "The test pyramid represents a testing strategy: a large base of unit tests, fewer integration tests, and a small number of end-to-end tests on top. Teams use it to explain how much of each test type to write and to argue against relying on slow end-to-end suites. It appears in testing guides, onboarding docs and quality dashboards, often labelled with the phrase unit integration e2e.",
+  "useCases": [
+    "The testing strategy section of a project's contributor guide",
+    "A quality dashboard panel comparing counts of unit, integration and end-to-end tests",
+    "The onboarding slide that explains which test type a change needs"
+  ],
+  "faqs": [
+    {
+      "q": "What does the test pyramid mean?",
+      "a": "It describes a testing strategy with many unit tests at the base, fewer integration tests in the middle and a small number of end-to-end tests at the top."
+    },
+    {
+      "q": "Where should the test pyramid icon appear in a product?",
+      "a": "In developer documentation, testing guides and quality dashboards, wherever a team explains how many unit, integration and end-to-end tests to write."
+    }
+  ]
+}

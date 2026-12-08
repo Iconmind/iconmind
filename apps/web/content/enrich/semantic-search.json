@@ -1,0 +1,24 @@
+{
+  "slug": "semantic-search",
+  "sourceHash": "fc9cde9934be1607",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Semantic search icon for meaning-based lookup",
+  "description": "The semantic search icon stands for finding things by meaning and vector similarity rather than keywords.",
+  "overview": "Semantic search matches items by what they mean, using vectors and similarity rather than exact keywords. For a product team it marks the retrieval step where a query is compared against stored embeddings and the closest results come back. It shows up wherever people run meaning-based lookup, from a search box to a retrieval pipeline behind an assistant.",
+  "useCases": [
+    "The search box of a documentation site that returns results by meaning",
+    "A retrieval settings panel where the similarity threshold is set",
+    "The results list of a knowledge base lookup that ranks by nearest neighbour"
+  ],
+  "faqs": [
+    {
+      "q": "What does the semantic search icon mean?",
+      "a": "It stands for finding things by what they mean, using vectors and similarity rather than keywords, so results can match a query even when the words differ."
+    },
+    {
+      "q": "Where does a semantic search icon belong in an interface?",
+      "a": "Next to a search control or results list that ranks by meaning, and in retrieval settings where vector similarity is configured, such as a nearest neighbour or knn lookup."
+    }
+  ]
+}

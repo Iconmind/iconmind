@@ -1,0 +1,24 @@
+{
+  "slug": "significance",
+  "sourceHash": "cd892b8e09e67c6b",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Significance icon for statistical test results",
+  "description": "The significance icon marks a result that sits far enough out to be unlikely to be luck, used beside p-values and test outcomes.",
+  "overview": "Significance tells a reader that an observed result is far enough from the expected range that luck is an unlikely explanation. In a product it appears wherever experiment or test output is read: beside a p-value, on a threshold marker, or as a status on a result row. Teams building analytics views use it to separate findings worth acting on from noise.",
+  "useCases": [
+    "The results table of an A/B test dashboard, marking rows that pass the threshold",
+    "A p-value readout in a statistical test summary panel",
+    "The status badge on an experiment card once a result clears significance"
+  ],
+  "faqs": [
+    {
+      "q": "What does a significance icon mean in a results table?",
+      "a": "It marks a result that is far enough out that luck is an unlikely explanation, so the row can be read as a real effect rather than noise."
+    },
+    {
+      "q": "Is the significance icon the same as a p-value marker?",
+      "a": "It is related but not identical. The icon signals the conclusion that a result is statistically significant, while the p-value is the number compared against a threshold to reach it."
+    }
+  ]
+}
