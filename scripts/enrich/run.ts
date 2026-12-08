@@ -29,7 +29,7 @@ const URL_ = "https://router.ariaseta.com/v1/chat/completions";
 const MODEL = process.env.ARIASETA_MODEL ?? "deepseek-v4.1-flash-1017";
 const OUT = fromRoot("apps/web/content/enrich");
 const TRIES = 3;
-const PARALLEL = 4;
+const PARALLEL = Number(process.env.ENRICH_PARALLEL ?? 4);
 
 interface Meta {
   slug: string; name: string; description: string; category: string; subcategory: string;
@@ -109,7 +109,16 @@ const remember = (e: Enriched) => {
 const rejected: { slug: string; faults: string[] }[] = [];
 let written = 0, current = 0;
 
+let done = 0;
+const progress = () => {
+  if (++done % 100 === 0) console.log(`… ${done} done: written ${written}, current ${current}, rejected ${rejected.length}, ${usage.input + usage.output} tokens`);
+};
+
 async function one(i: Meta) {
+  try { await attempt(i); } finally { progress(); }
+}
+
+async function attempt(i: Meta) {
   const f = factsOf(i);
   const hash = sourceHash(f);
   const file = join(OUT, `${i.slug}.json`);
