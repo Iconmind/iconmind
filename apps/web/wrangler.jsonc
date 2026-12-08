@@ -7,6 +7,13 @@
   "$schema": "../../node_modules/wrangler/config-schema.json",
   "name": "iconmind",
   "compatibility_date": "2026-12-01",
+  // iconmind.dev and www are Custom Domains of this Worker since 8 December 2026. www is
+  // sent to the apex by a Redirect Rule on the zone (301, path and query kept) before it
+  // reaches the Worker, so it never serves a second copy of the site.
+  "routes": [
+    { "pattern": "iconmind.dev", "custom_domain": true },
+    { "pattern": "www.iconmind.dev", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./out",
     // /icons/agent/ is out/icons/agent/index.html, and /icons/agent redirects to it, as

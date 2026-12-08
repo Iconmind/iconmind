@@ -1,11 +1,13 @@
 name: IndexNow
 
 # After each production deploy, tell Bing which pages the latest release changed.
-# Vercel reports its deploys back to GitHub as deployment statuses; this runs on the
-# successful Production ones. Run it by hand with "all" after a change to the site
-# itself, which moves no lastmod.
+# The site deploys from the "Deploy to Cloudflare" workflow; this runs when that run
+# succeeds. Run it by hand with "all" after a change to the site itself, which moves no
+# lastmod.
 on:
-  deployment_status:
+  workflow_run:
+    workflows: [Deploy to Cloudflare]
+    types: [completed]
   workflow_dispatch:
     inputs:
       all:
@@ -24,8 +26,7 @@ jobs:
   submit:
     if: >-
       github.event_name == 'workflow_dispatch' ||
-      (github.event.deployment_status.state == 'success' &&
-       github.event.deployment_status.environment == 'Production')
+      github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
