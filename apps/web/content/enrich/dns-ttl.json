@@ -1,0 +1,24 @@
+{
+  "slug": "dns-ttl",
+  "sourceHash": "b0f8fcefabae02f0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "DNS TTL icon for cache expiry timing",
+  "description": "The DNS TTL icon represents how long a resolver may keep an answer before asking again, shown beside record values in DNS settings.",
+  "overview": "DNS TTL sets how long a resolver may keep an answer before asking again, so it decides how quickly a record change reaches users. In a product it appears wherever records are listed or edited, next to the TTL value in seconds and in views that show cached answers going stale.",
+  "useCases": [
+    "The TTL column of a DNS record table in a domain management panel",
+    "A record edit form where the admin sets cache seconds before saving",
+    "A resolver cache view showing entries that are close to expiring"
+  ],
+  "faqs": [
+    {
+      "q": "What does TTL mean on a DNS record?",
+      "a": "It is how long a resolver may keep the answer before asking again. A lower value means changes spread sooner, while a higher one means fewer repeat queries."
+    },
+    {
+      "q": "Why does a DNS TTL show in seconds?",
+      "a": "TTL is expressed as a count of seconds, so a value of 3600 means a resolver may hold the answer for one hour before it queries again."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "ticket-scan",
+  "sourceHash": "87ae895f3b11af73",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scan ticket icon for event check-in",
+  "description": "Scan ticket icon: the control that reads a code and confirms entry, used on event check-in screens and door controls.",
+  "overview": "For anyone building an event product, the scan ticket concept covers the moment a ticket is read and a guest is let in. It belongs on check-in screens, door controls and the states that follow a successful or failed scan. People also search for it as check them in, which is the job the control does at the door.",
+  "useCases": [
+    "The check-in button on an event organiser's door scanner screen",
+    "A failed scan state that tells staff the ticket was already used",
+    "The guest list row action that marks an attendee as checked in"
+  ],
+  "faqs": [
+    {
+      "q": "What does the scan ticket icon mean?",
+      "a": "It stands for reading a ticket at the door and confirming entry. The beam across the ticket shows the moment of scanning, so the icon marks check-in controls and their results."
+    },
+    {
+      "q": "Where should a scan ticket icon appear in an event app?",
+      "a": "Put it on the control that starts a check-in, on door scanner screens and on the states that report whether a scan succeeded. It also suits the row action that marks a guest as checked in."
+    }
+  ]
+}

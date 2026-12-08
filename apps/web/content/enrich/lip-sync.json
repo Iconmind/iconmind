@@ -1,0 +1,24 @@
+{
+  "slug": "lip-sync",
+  "sourceHash": "22eba533e43070d3",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Lip sync icon for dubbing and speech",
+  "description": "Lip sync icon: a mouth with sound waves, used where generated or dubbed speech is matched to lip movement in video and avatar tools.",
+  "overview": "Lip sync covers the step where recorded or generated speech is matched to the mouth movement on screen, so a dubbed track or a talking head reads as one performance. In a product it marks the control or status for that alignment, next to a preview of the clip or an avatar. Teams working on dubbing and talking head video use it to separate the alignment step from plain audio playback.",
+  "useCases": [
+    "The alignment control in a dubbing editor, beside the clip preview",
+    "A status label on a talking head render showing whether lip movement matches the speech",
+    "The step in a video export flow where generated speech is matched to the mouth"
+  ],
+  "faqs": [
+    {
+      "q": "What does the lip sync icon mean?",
+      "a": "It stands for matching lip movement to generated or dubbed speech, so the mouth on screen lines up with the audio track."
+    },
+    {
+      "q": "Where should a lip sync icon appear in an interface?",
+      "a": "On the alignment control or status of a dubbing or talking head tool, near the clip preview, so it reads as the step that matches speech to the mouth."
+    }
+  ]
+}

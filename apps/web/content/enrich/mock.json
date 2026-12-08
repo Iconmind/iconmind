@@ -1,0 +1,24 @@
+{
+  "slug": "mock",
+  "sourceHash": "8f07a07757ac8eea",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Mock icon for test doubles and stubs",
+  "description": "The mock icon stands for a fake that replaces a real dependency in a test. It marks test setup panels and fixture lists.",
+  "overview": "A mock is a fake that stands in for a real dependency while a test runs, so code can be checked without the real service or object. Teams building test tooling use the mock icon to label these stand-ins wherever they are configured or listed. Searchers also look for it as a stub, fake or test double.",
+  "useCases": [
+    "The dependency list on a test setup screen, marking entries that are mocked",
+    "A fixture editor row where a fake replaces a real service",
+    "Test run results showing which dependencies were mocked during the run"
+  ],
+  "faqs": [
+    {
+      "q": "What does the mock icon mean in a testing tool?",
+      "a": "It marks a fake that stands in for a real dependency in a test, so the test can run without the real object or service. It is also used for stubs and other test doubles."
+    },
+    {
+      "q": "Where should a mock icon appear in a test interface?",
+      "a": "Place it next to any dependency that has been replaced by a fake: in test setup panels, fixture lists and run results that show which dependencies were mocked."
+    }
+  ]
+}

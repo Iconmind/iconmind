@@ -1,0 +1,24 @@
+{
+  "slug": "scope-deny",
+  "sourceHash": "a2f9aa53ad9b7dcc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scope deny icon for refused permission states",
+  "description": "The scope deny icon marks a permission the application requested and did not receive, shown on consent and access screens.",
+  "overview": "When an application asks for a permission and the request comes back refused, the interface needs a clear marker for that outcome. The scope deny icon gives that state its own symbol, separate from a general error, so people can see which access was not granted. It appears in consent screens, connected app settings and permission review lists where granted and refused scopes sit side by side.",
+  "useCases": [
+    "The refused entry in a list of requested scopes on a consent screen",
+    "A connected app's permission details showing a scope that was not granted",
+    "The result row after an authorisation request returns a denial"
+  ],
+  "faqs": [
+    {
+      "q": "What does the scope deny icon mean?",
+      "a": "It represents a scope the application asked for and did not get. The struck-through funnel on the clipboard signals that a requested permission was refused rather than granted."
+    },
+    {
+      "q": "When should I show the scope deny icon instead of a general error?",
+      "a": "Use it when a specific permission request was refused, such as a denied scope on a consent screen. A general error icon suits failures that are not about access being turned down."
+    }
+  ]
+}

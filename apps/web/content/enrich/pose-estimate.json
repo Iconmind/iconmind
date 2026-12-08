@@ -1,0 +1,24 @@
+{
+  "slug": "pose-estimate",
+  "sourceHash": "39ca90071b9ad717",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pose estimation icon for body keypoints",
+  "description": "Pose estimation icon for the skeleton and joints a model finds in a person, shown in a keypoint detection view.",
+  "overview": "Pose estimation covers the task of finding a person's joints and keypoints in an image or video, so a model can report where the body is and how it is arranged. In a product it appears wherever that output is set up or reviewed: model configuration, annotated frames, and live body tracking views. People often reach for it when searching keypoints or keypoint detection.",
+  "useCases": [
+    "The model settings panel where keypoint detection is enabled for a vision task",
+    "An annotated video frame showing the skeleton drawn over a tracked person",
+    "The results list of a pose estimation run, with joints listed per person"
+  ],
+  "faqs": [
+    {
+      "q": "What does the pose estimation icon represent?",
+      "a": "It shows the stick-figure skeleton a model sees inside a person: the joints and keypoints that pose estimation detects and reports."
+    },
+    {
+      "q": "Where does a pose estimation icon belong in an interface?",
+      "a": "Anywhere keypoint detection output is configured or reviewed, such as model settings, annotated frames, and body tracking views."
+    }
+  ]
+}

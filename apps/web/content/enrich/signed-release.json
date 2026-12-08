@@ -1,0 +1,24 @@
+{
+  "slug": "signed-release",
+  "sourceHash": "433011a8cbbb7267",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Signed release icon for release verification",
+  "description": "The signed release icon marks a release whose signature has been verified, used in build and deployment screens.",
+  "overview": "A signed release tells the people shipping software that a release tag was signed and that the signature has been checked. Build and deployment screens use the mark to separate releases that passed verification from those that did not, so anyone reading a release list can see the state at a glance.",
+  "useCases": [
+    "The release list on a CI/CD pipeline dashboard, next to each tag that passed signature verification",
+    "A deployment approval step where the chosen release must show a verified signature",
+    "The artifact detail panel that records when a release signature was checked"
+  ],
+  "faqs": [
+    {
+      "q": "What does a signed release mean?",
+      "a": "It means the release tag carries a signature that has been verified. The check inside the tag shows that verification passed, so the release can be treated as the one that was signed."
+    },
+    {
+      "q": "When should the signed release icon appear?",
+      "a": "Show it next to a release only after its signature has been checked. Release lists, deployment approvals and artifact details are the places where that state matters to the people shipping."
+    }
+  ]
+}

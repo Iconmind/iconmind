@@ -1,0 +1,24 @@
+{
+  "slug": "scrape-interval",
+  "sourceHash": "9d0b9f572e5f07eb",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Scrape interval icon for polling frequency",
+  "description": "On a metric source form, the scrape interval icon stands for how often a target is read and the schedule set for polling.",
+  "overview": "A scrape interval sets how often a monitored target is read, so the value you choose decides how fresh the samples are and how much load the target takes. In a product it appears wherever a metric source is configured, next to the field that holds the timing value, and in summaries that list each target's polling schedule.",
+  "useCases": [
+    "The timing field on a metric source settings form, beside the value for how often the target is read",
+    "A target list row that shows each monitored endpoint and its polling interval",
+    "The sample period control in a dashboard panel that reads from a polled metric source"
+  ],
+  "faqs": [
+    {
+      "q": "What does a scrape interval control?",
+      "a": "It sets how often a monitored target is read. The value decides the gap between samples, so a shorter interval gives fresher data and reads the target more often."
+    },
+    {
+      "q": "Is a scrape interval the same as a polling interval?",
+      "a": "Yes. People search for both terms, and sample period means the same thing: the time between two reads of the same target."
+    }
+  ]
+}

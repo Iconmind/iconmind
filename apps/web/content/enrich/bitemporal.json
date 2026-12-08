@@ -1,0 +1,24 @@
+{
+  "slug": "bitemporal",
+  "sourceHash": "c7bd936cb66b5f78",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Bitemporal icon for valid and transaction time",
+  "description": "The bitemporal icon marks valid time and transaction time in data modelling tools and audit screens.",
+  "overview": "Bitemporal modelling tracks two timelines for every row: valid time, when a fact was true in the real world, and transaction time, when the table recorded it. For product teams, the bitemporal icon marks the controls and views that let users query history as of a past date or correct records without losing the original entry. It appears in schema editors, audit logs and as-of query builders.",
+  "useCases": [
+    "The valid time and transaction time columns in a table schema editor",
+    "An as-of query builder that lets users pick a past date for reporting",
+    "The audit trail view that shows when a record was corrected and what changed"
+  ],
+  "faqs": [
+    {
+      "q": "What does the bitemporal icon represent?",
+      "a": "It represents bitemporal data: the combination of valid time, when a fact was true, and transaction time, when the database recorded it. The icon is used where both timelines need to be shown or queried."
+    },
+    {
+      "q": "Where would I use the bitemporal icon in an interface?",
+      "a": "Use it in schema editors to label valid and transaction time columns, in as-of query builders, and in audit views that show when a record was corrected."
+    }
+  ]
+}

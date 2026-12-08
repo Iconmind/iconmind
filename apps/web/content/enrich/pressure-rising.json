@@ -1,0 +1,24 @@
+{
+  "slug": "pressure-rising",
+  "sourceHash": "aaea18b0969dbfc0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Pressure rising icon for barometer readings",
+  "description": "Weather screens use the pressure rising icon to show a barometer climbing toward high pressure and settled conditions.",
+  "overview": "Pressure rising describes the barometer trend a weather app reports when the reading climbs toward high pressure, the signal people watch for settled weather coming. Product teams place it next to a numeric reading, a trend arrow or a short forecast line so the direction of change is clear at a glance. It suits any surface that reports barometric pressure over time rather than a single snapshot.",
+  "useCases": [
+    "The current conditions card in a weather app, beside the barometer reading and its trend",
+    "A station detail panel on a home weather device dashboard showing the pressure change",
+    "The forecast summary row that flags high pressure and settled weather coming"
+  ],
+  "faqs": [
+    {
+      "q": "What does a pressure rising icon mean?",
+      "a": "It stands for a barometer reading that is climbing toward high pressure. The dial with its needle swinging to the right shows the direction of the change, not a single fixed value."
+    },
+    {
+      "q": "When should I show the pressure rising icon instead of a pressure value?",
+      "a": "Use it where the trend matters more than the number, such as a conditions card or forecast summary. Keep the numeric reading nearby when people need the exact figure."
+    }
+  ]
+}

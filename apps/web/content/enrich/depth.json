@@ -1,0 +1,24 @@
+{
+  "slug": "depth",
+  "sourceHash": "8cadc463c9e2e2d9",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Depth icon for network layers and model stack",
+  "description": "Depth icon stands for how many layers a network stacks, used in model summary panels and architecture diagrams.",
+  "overview": "Depth describes how many layers a network stacks, so it tells a reader how deep the model goes. In a product it appears in model summary panels, architecture diagrams and configuration screens where the layer count is set or reviewed. People also search for it as hidden layers or an n-layer stack.",
+  "useCases": [
+    "The layer count row of a model summary panel",
+    "Architecture diagrams that annotate each block in a stack",
+    "A configuration form field that sets the number of hidden layers"
+  ],
+  "faqs": [
+    {
+      "q": "What does the depth icon mean for a model?",
+      "a": "It stands for how many layers a network stacks, the measure of how deep the model goes. Use it wherever a layer count is shown or set."
+    },
+    {
+      "q": "Where does the depth icon belong in an interface?",
+      "a": "Next to a layer count in a model summary, on an architecture diagram that labels blocks in a stack, or on a form field that sets the number of hidden layers."
+    }
+  ]
+}

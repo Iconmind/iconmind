@@ -1,0 +1,24 @@
+{
+  "slug": "cohort",
+  "sourceHash": "b2a1e196f158d738",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Cohort icon for retention segments",
+  "description": "Cohort icon: a group of users who started together and are tracked as one segment, shown in analytics views and segment lists.",
+  "overview": "A cohort is a group of users who started together, such as everyone who signed up in the same month, and who are then tracked as one segment. For a product team, the concept matters because it turns a large user base into comparable groups whose behaviour can be followed over time. It shows up in analytics dashboards, segment pickers and retention reports.",
+  "useCases": [
+    "The segment picker in a retention report where an analyst chooses a signup month",
+    "A row label in a cohort table that groups users by the period they started",
+    "The empty state of a segment list before any cohort has been defined"
+  ],
+  "faqs": [
+    {
+      "q": "What does a cohort mean in analytics?",
+      "a": "It is a group of users who started together, for example everyone who signed up in the same month, and who are tracked as one segment from that point on."
+    },
+    {
+      "q": "When should I use the cohort icon instead of a plain group icon?",
+      "a": "Use it where the grouping depends on when users started, such as a signup month or a retention view. A plain group icon covers sets that are not tied to a start period."
+    }
+  ]
+}

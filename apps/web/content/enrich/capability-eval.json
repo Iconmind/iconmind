@@ -1,0 +1,24 @@
+{
+  "slug": "capability-eval",
+  "sourceHash": "1876581ae15d3e6a",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Capability eval icon for model risk checks",
+  "description": "Safety teams use a capability eval icon to label the check that measures what a model can do and how dangerous it is before release.",
+  "overview": "A capability eval is the check a safety team runs to measure what a model can do and how dangerous that makes it before release. In a product, the concept shows up wherever evaluation results are recorded and reviewed, from model cards to release gates. Teams also file it under dangerous capabilities when they track which risks a model carries into production.",
+  "useCases": [
+    "The pre-release safety review screen that lists each model's measured capabilities",
+    "A model card section recording dangerous capabilities found during evaluation",
+    "The release gate checklist where a reviewer signs off on eval results"
+  ],
+  "faqs": [
+    {
+      "q": "What does a capability eval measure?",
+      "a": "It measures what a model can do and how dangerous those abilities are, so the results can be reviewed before the model is released."
+    },
+    {
+      "q": "When should a capability eval be run?",
+      "a": "Before release, as the check that records a model's abilities and danger level for reviewers to sign off on."
+    }
+  ]
+}

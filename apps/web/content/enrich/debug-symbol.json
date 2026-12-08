@@ -1,0 +1,24 @@
+{
+  "slug": "debug-symbol",
+  "sourceHash": "16ba472122dab865",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Debug symbol icon for symbol files",
+  "description": "The debug symbol icon marks symbol files and source maps, the data that turns addresses back into code during debugging.",
+  "overview": "A debug symbol is what lets a stack trace name a function instead of showing a raw address. Teams that build software keep symbol files and source maps alongside each release so crashes and errors can be read back to the source line that caused them. In a product, the icon marks the places where those files are generated, uploaded or matched to a build.",
+  "useCases": [
+    "The symbol upload step of a crash reporting dashboard",
+    "A release settings page listing the symbol files attached to a build",
+    "The empty state shown when a stack trace has no source map to resolve it"
+  ],
+  "faqs": [
+    {
+      "q": "What does a debug symbol icon represent?",
+      "a": "It represents debug symbols: the symbol files and source maps that turn memory addresses back into function names and source lines, so a stack trace can be read."
+    },
+    {
+      "q": "Where should the debug symbol icon appear in a product?",
+      "a": "It fits build and release screens where symbol files are produced or uploaded, and crash views where a trace is resolved against them."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "filter-cleared",
+  "sourceHash": "a5426292360544e4",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Filter cleared icon for reset filter actions",
+  "description": "A filter cleared icon stands for filters being removed so the whole list returns. It marks that state in a toolbar.",
+  "overview": "Filter cleared covers the moment a user removes every active filter and the list goes back to its full set. In a product it marks that state, so people can tell the difference between a narrowed list and an untouched one. It shows up in toolbars, result headers and empty states where a reset has just happened.",
+  "useCases": [
+    "The reset control in a data table toolbar after several filters were applied",
+    "An empty state shown when a filtered search returns nothing and offers to clear filters",
+    "A results header confirming that all filters are removed and the full list is back"
+  ],
+  "faqs": [
+    {
+      "q": "What does the filter cleared icon mean?",
+      "a": "It marks the state where all filters have been removed and the list is restored to its full set. Use it to show that a reset has happened, not that a filter is currently active."
+    },
+    {
+      "q": "When should I use it instead of a plain filter icon?",
+      "a": "Use it for the clear or reset action and for the state that follows it. A plain filter icon suits opening or applying filters, while this one tells people the list is unfiltered again."
+    }
+  ]
+}

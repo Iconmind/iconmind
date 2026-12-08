@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
 import { allIcons, categoryOf, getIcon, iconCount, iconsIn } from "@/lib/icons";
-import { hasTagPage, titleCase } from "@/lib/index-pages";
+import { hasTagPage, phrase, titleCase } from "@/lib/index-pages";
 import { readCells, readSvg, svgBody } from "@/lib/svg";
 import { IconStudio } from "@/components/icon-studio";
 import { IconTileGrid } from "@/components/icon-tile-grid";
@@ -10,6 +10,7 @@ import { PageCta } from "@/components/page-cta";
 import { JsonLd, breadcrumbs } from "@/components/json-ld";
 import { Badge } from "@/components/ui/badge";
 import { ORGANIZATION, SITE_URL } from "@/lib/site";
+import { enrichOf } from "@/lib/enrich";
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -27,12 +28,16 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const icon = getIcon(slug);
   if (!icon) return {};
+  // Written copy when it is current (lib/enrich.ts), the template otherwise.
+  const e = enrichOf(slug);
   return {
     // The query these pages rank for is "<name> icon"; the words that earn the click are
     // the ones a searcher is after next: free, SVG, PNG. Search Console showed pages on
     // the first page with no clicks under the old title, which promised only the brand.
-    title: `${icon.name} icon · free SVG & PNG`,
-    description: `${icon.description}. Download free as SVG or PNG, or use it as a React, Vue, Svelte or Flutter component. Outline and duotone, MIT.`,
+    // Written copy keeps the words that earn the click: the writer's limits leave room.
+    title: e ? `${e.title} · free SVG` : `${icon.name} icon · free SVG & PNG`,
+    description: e ? `${e.description} Free as SVG or PNG, MIT.` :
+      `${icon.description}. Download free as SVG or PNG, or use it as a React, Vue, Svelte or Flutter component. Outline and duotone, MIT.`,
     alternates: { canonical: `/icons/${icon.slug}/` },
   };
 }
@@ -47,7 +52,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
  */
 function schema(icon: {
   slug: string; name: string; description: string; category: string; subcategory: string; addedIn: string;
-}, categoryName: string) {
+}, categoryName: string, faqs: { q: string; a: string }[]) {
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -76,8 +81,63 @@ function schema(icon: {
         { name: titleCase(icon.subcategory), path: `/categories/${icon.category}/${icon.subcategory}/` },
         { name: icon.name, path: `/icons/${icon.slug}/` },
       ]),
+      {
+        "@type": "FAQPage",
+        mainEntity: faqs.map(({ q, a }) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+      },
     ],
   };
+}
+
+/**
+ * Written copy with its topic words linked: the first mention of one of the icon's tags
+ * that has a page, of its group or of its category, each linked once. 4,431 pages sit in
+ * Search Console as "discovered, not indexed"; a link in body text is the one Google
+ * weighs most when deciding what is worth crawling, and these point at the index pages
+ * that list the rest.
+ */
+type Topic = { phrase: string; href: string };
+function topicsOf(icon: { name: string; tags: string[]; category: string; subcategory: string }, categoryName: string): Topic[] {
+  const own = new Set(icon.name.toLowerCase().split(/\s+/));
+  return [
+    ...icon.tags.filter((t) => hasTagPage(t) && !own.has(t)).map((t) => ({ phrase: t.replace(/-/g, " "), href: `/tags/${t}/` })),
+    { phrase: phrase(icon.subcategory), href: `/categories/${icon.category}/${icon.subcategory}/` },
+    { phrase: categoryName, href: `/categories/${icon.category}/` },
+  ];
+}
+function linked(text: string, topics: Topic[], used: Set<string>) {
+  const out: (string | React.ReactElement)[] = [];
+  let rest = text;
+  for (;;) {
+    let best: { at: number; t: Topic; len: number } | null = null;
+    for (const t of topics) {
+      if (used.has(t.href)) continue;
+      const m = new RegExp(`\\b${t.phrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").exec(rest);
+      if (m && (!best || m.index < best.at)) best = { at: m.index, t, len: m[0].length };
+    }
+    if (!best) break;
+    used.add(best.t.href);
+    out.push(rest.slice(0, best.at));
+    out.push(<Link key={best.t.href} href={best.t.href} className="text-accent underline-offset-2 hover:underline">{rest.slice(best.at, best.at + best.len)}</Link>);
+    rest = rest.slice(best.at + best.len);
+  }
+  out.push(rest);
+  return out;
+}
+
+/**
+ * The page's questions: two written for this icon when there is current copy, and one that
+ * is always true because it is read from the package — the exact export to import. That
+ * one is the answer most searchers who land here are after, and no other page has it.
+ */
+function faqsOf(icon: { name: string; componentName: string }, written: { q: string; a: string }[]) {
+  return [
+    ...written,
+    {
+      q: `How do I use the ${icon.name} icon in React?`,
+      a: `Install @iconmind/react, then import { ${icon.componentName} } from "@iconmind/react" and render <${icon.componentName} />. The same name is exported by the Vue, Svelte, Solid, Preact, React Native and Astro packages.`,
+    },
+  ];
 }
 
 /**
@@ -124,10 +184,14 @@ export default async function IconPage({ params }: { params: Promise<{ slug: str
     body: svgBody(readSvg(i.category, i.slug)),
   }));
   const siblings = rest.slice(0, 18).map(tile);
+  const written = enrichOf(icon.slug);
+  const faqs = faqsOf(icon, written?.faqs ?? []);
+  const topics = topicsOf(icon, categoryName);
+  const used = new Set<string>();
 
   return (
     <article className="px-5 pt-6 pb-20 sm:px-7">
-      <JsonLd data={schema(icon, categoryName)} />
+      <JsonLd data={schema(icon, categoryName, faqs)} />
 
       <Breadcrumb>
         <BreadcrumbList>
@@ -222,6 +286,28 @@ export default async function IconPage({ params }: { params: Promise<{ slug: str
           }}
         />
       </div>
+
+      <section className="mt-12 max-w-[68ch]">
+        {written && (
+          <>
+            <h2 className="text-[15px] font-semibold tracking-[-0.01em]">About the {icon.name} icon</h2>
+            <p className="mt-2 text-ink-2">{linked(written.overview, topics, used)}</p>
+            <h3 className="mt-6 text-[14px] font-semibold">Where it fits</h3>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-ink-2">
+              {written.useCases.map((u) => <li key={u}>{linked(u, topics, used)}</li>)}
+            </ul>
+          </>
+        )}
+        <h3 className={`${written ? "mt-6" : ""} text-[14px] font-semibold`}>Questions</h3>
+        <dl className="mt-2 space-y-4">
+          {faqs.map(({ q, a }) => (
+            <div key={q}>
+              <dt className="font-medium text-ink">{q}</dt>
+              <dd className="mt-1 text-ink-2">{a}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
 
       {related.length > 0 && (
         <section className="mt-12">

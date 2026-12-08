@@ -1,0 +1,24 @@
+{
+  "slug": "unique-constraint",
+  "sourceHash": "35d805d574b7b8d7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Unique constraint icon for no duplicate values",
+  "description": "Database tools use the unique constraint icon to mark a rule that blocks duplicate values across rows in a table.",
+  "overview": "A unique constraint is a rule on a table that stops two rows from carrying the same value in a column or set of columns. In a schema editor or migration tool it labels the column definition or index that enforces that rule, so a reviewer can see at a glance where duplicates are blocked. It also turns up in data modelling diagrams and in error messages when an insert or update breaks the rule.",
+  "useCases": [
+    "The column definition panel in a database schema editor, next to the field marked unique",
+    "The index list of a table view, labelling the unique index that blocks duplicate values",
+    "A validation error on an insert form, telling the user the value already exists in the table"
+  ],
+  "faqs": [
+    {
+      "q": "What does a unique constraint mean in a database?",
+      "a": "It is a rule that no two rows may carry the same value in a column or set of columns. The database rejects any insert or update that would create a duplicate."
+    },
+    {
+      "q": "How is a unique constraint different from a unique index?",
+      "a": "The constraint is the rule itself, while a unique index is the structure many databases build to enforce it. Both stop duplicate values from appearing in the table."
+    }
+  ]
+}

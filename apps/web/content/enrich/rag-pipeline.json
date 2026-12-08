@@ -1,0 +1,24 @@
+{
+  "slug": "rag-pipeline",
+  "sourceHash": "068d7ce04c68fa4d",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "RAG pipeline icon for retrieve then generate",
+  "description": "The RAG pipeline icon stands for retrieve then generate, used where a search step feeds a writing step.",
+  "overview": "A RAG pipeline covers the two stages a retrieval augmented system runs in order: fetch the relevant passages, then generate an answer from what came back. Teams use it to label the flow in diagrams, to mark the settings that control each stage, and to show where a search step hands off to a writing step.",
+  "useCases": [
+    "The flow diagram on a docs page that traces a query from retrieval through to the generated answer",
+    "A settings panel where the retrieval stage and the generation stage are configured side by side",
+    "The empty state of a search tool that explains how passages are found and then written into a reply"
+  ],
+  "faqs": [
+    {
+      "q": "What do the two stages of a RAG pipeline mean?",
+      "a": "Retrieval finds the passages relevant to a query, and generation writes the answer using those passages. The icon shows both stages in that order."
+    },
+    {
+      "q": "Where does a RAG pipeline icon belong in an interface?",
+      "a": "It fits flow diagrams, configuration screens and empty states that explain how a search step feeds a writing step, so readers see the order of the two stages."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "queue-worker",
+  "sourceHash": "42b4f1da65d8f098",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Queue worker icon for background job consumers",
+  "description": "The queue worker icon marks the consumer that takes jobs off a queue and runs them in the background.",
+  "overview": "A queue worker is the consumer on the other side of a queue: it takes jobs as they arrive and runs them, so the producer does not have to wait. In a product it appears wherever background processing is visible, such as worker status panels, job lists and automation settings. Developers also search for it as a consumer or job runner when they map out how work moves through a system.",
+  "useCases": [
+    "The worker status panel of an automation dashboard, showing which consumers are running",
+    "A job list row that marks each task as queued, running or done",
+    "The consumer settings screen where a queue worker is assigned to a job type"
+  ],
+  "faqs": [
+    {
+      "q": "What does the queue worker icon stand for?",
+      "a": "It stands for the consumer side of a queue: the worker that takes jobs off the queue and runs them. It is the counterpart to whatever produces the jobs."
+    },
+    {
+      "q": "When should I use a queue worker icon instead of a plain queue icon?",
+      "a": "Use it when the screen is about the consumer that processes jobs, such as worker status or job runner settings. A plain queue icon suits the backlog itself."
+    }
+  ]
+}

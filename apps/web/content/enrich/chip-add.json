@@ -1,0 +1,24 @@
+{
+  "slug": "chip-add",
+  "sourceHash": "0abf73a1ad79f844",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Chip add icon for adding a filter or tag",
+  "description": "Adding a filter or tag to a field starts with the Chip add icon. It sits at the end of the chip row and in the field's add control.",
+  "overview": "Chip add covers the moment a user extends a set of filters or tokens already in a field. In a product it shows up at the end of the chip row and in the control that opens a picker for the next value. Search for add filter and this is the action you are labelling.",
+  "useCases": [
+    "The add button at the end of a filter bar holding the active chips",
+    "A token field in a message composer where recipients are added as chips",
+    "The empty state of a tag picker on a record, prompting the first chip"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Chip add icon mean?",
+      "a": "It stands for adding another chip to the set of filters or tokens already in a field, so it labels the control that opens a picker or creates a new chip."
+    },
+    {
+      "q": "Where should the Chip add icon go in a filter field?",
+      "a": "Place it at the end of the row of existing chips or in the field's add button, so the action of adding a filter reads as part of the same control."
+    }
+  ]
+}

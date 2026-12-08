@@ -1,0 +1,24 @@
+{
+  "slug": "agent-video",
+  "sourceHash": "4dcbe9a86744b0d0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Agent video icon for video understanding tools",
+  "description": "The agent video icon marks an agent that watches and understands video, shown in media tools and agent task lists.",
+  "overview": "An agent that watches and understands video is a tool-use case where a model takes in media and reports on what happens in it. In a product it appears wherever a user hands footage to an agent, from a task list entry to the panel that shows the agent's reading of a clip. People also search for it as video understanding.",
+  "useCases": [
+    "The task type picker where a user assigns a clip to an agent for review",
+    "A results panel that lists the moments an agent flagged in a recording",
+    "The media library row that marks which clips an agent has already watched"
+  ],
+  "faqs": [
+    {
+      "q": "What does the agent video icon mean?",
+      "a": "It stands for an agent that watches and understands video, a tool-use case in the agents category. It is used where a product hands footage to an agent and shows what the agent found."
+    },
+    {
+      "q": "Where does an agent video icon belong in an interface?",
+      "a": "Anywhere a user assigns video to an agent or reads the result: task type pickers, agent task lists, and panels that report what an agent understood from a clip."
+    }
+  ]
+}

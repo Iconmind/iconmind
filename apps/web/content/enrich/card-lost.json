@@ -1,0 +1,24 @@
+{
+  "slug": "card-lost",
+  "sourceHash": "f6a023cb52acb56c",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Card lost icon for a missing card report",
+  "description": "The Card lost icon marks the state of a payment card that cannot be found and the action to report it missing in a banking app.",
+  "overview": "Card lost covers the moment a customer cannot find a payment card and needs to tell the bank. In a banking product it appears on card management screens, in support flows and in status labels that mark a card as missing or stolen. Searches for report lost card often lead here, since the same state usually sits next to the action that starts the report.",
+  "useCases": [
+    "The card status row in a mobile banking app when a customer marks a card as missing",
+    "The report lost card action on a card management screen",
+    "A support article step that tells a customer to block a card that cannot be found"
+  ],
+  "faqs": [
+    {
+      "q": "What does the Card lost icon mean?",
+      "a": "It represents a payment card that cannot be found. The lens under the band points to the search for a card that is missing, and the same symbol is used for a card reported as stolen."
+    },
+    {
+      "q": "When should a card be marked with this icon instead of a blocked state?",
+      "a": "Use it while the card is missing and the customer is reporting it, before or alongside a block. Tags for lost, missing and stolen all fit this state, so it can label a card that is gone but not yet replaced."
+    }
+  ]
+}

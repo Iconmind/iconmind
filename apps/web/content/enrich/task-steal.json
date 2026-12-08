@@ -1,0 +1,24 @@
+{
+  "slug": "task-steal",
+  "sourceHash": "090e7c9098ed3fc5",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Task steal icon for work stealing queues",
+  "description": "The task steal icon stands for an idle worker taking queued work from a busy one to rebalance the load across a pool.",
+  "overview": "Work stealing is how a pool keeps itself busy: when one worker runs dry it takes tasks from another worker's queue instead of sitting idle. Teams building schedulers, job runners or agent pools use the concept to explain why throughput stays even as demand shifts. The icon marks the setting, the queue view or the log line where that rebalancing happens.",
+  "useCases": [
+    "The scheduler settings panel where work stealing between workers is switched on",
+    "A queue view showing an idle worker pulling tasks from a busy worker's backlog",
+    "The rebalance event in a job runner's activity log"
+  ],
+  "faqs": [
+    {
+      "q": "What does the task steal icon mean?",
+      "a": "It represents work stealing: an idle worker takes queued tasks from a busy worker so the load stays balanced across the pool instead of piling up in one queue."
+    },
+    {
+      "q": "When should I use the task steal icon in an interface?",
+      "a": "Use it wherever work stealing is configured or observed: scheduler settings, queue views that show one worker drawing from another, and log entries for a rebalance event."
+    }
+  ]
+}

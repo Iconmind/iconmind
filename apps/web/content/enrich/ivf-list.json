@@ -1,0 +1,24 @@
+{
+  "slug": "ivf-list",
+  "sourceHash": "a7e573c0b90c6820",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "IVF list icon for clustered vector index",
+  "description": "Search screens use the IVF list icon to mark a coarse quantiser that assigns each vector to a cell before lookup.",
+  "overview": "An IVF list is the structure behind an inverted file index: vectors are grouped into cells, each cell has a centroid, and every centroid keeps a list of the vectors assigned to it. For a product team, it is the part of a retrieval pipeline that narrows a search before any distance is computed. It shows up in index settings, in explanations of how a query is routed to a few cells, and in diagnostics that report how full each list is.",
+  "useCases": [
+    "The index configuration panel where the number of cells and lists is set",
+    "A retrieval debug view showing which cells a query was routed to",
+    "The cluster summary table that reports how many vectors each list holds"
+  ],
+  "faqs": [
+    {
+      "q": "What does an IVF list hold?",
+      "a": "Each list holds the vectors assigned to one cell, and the cell has a centroid that represents them. A query is compared against centroids first, then only the lists nearest to it are searched."
+    },
+    {
+      "q": "How does an IVF list relate to a coarse quantiser?",
+      "a": "The coarse quantiser is the step that picks the cell for a vector or a query. The IVF list is the bucket that step fills, so the two names describe the same grouping from different sides."
+    }
+  ]
+}

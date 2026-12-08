@@ -1,0 +1,24 @@
+{
+  "slug": "collapse-block",
+  "sourceHash": "2f4082b9888487c2",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Collapse block icon for folding code sections",
+  "description": "The collapse block icon stands for folding a block of code out of view, shown in the editor gutter beside the block header.",
+  "overview": "Code folding lets a developer hide the body of a long function, loop or configuration block so the surrounding lines stay readable. The collapse block icon marks the control that performs that fold, and it also appears in the folded state to show that a block is currently hidden. You will find it in editor gutters, in the context menu for a selected block, and on any panel that lists collapsible sections of source.",
+  "useCases": [
+    "The gutter beside a function header in a code editor, offering to fold the body",
+    "A folded block marker that expands the hidden lines when clicked",
+    "The context menu item for collapsing the selected block of source"
+  ],
+  "faqs": [
+    {
+      "q": "What does the collapse block icon mean?",
+      "a": "It marks the control that folds a block of code out of view, hiding the body while the surrounding lines stay in place. The same icon in its folded state shows that a block is currently hidden."
+    },
+    {
+      "q": "Where does a collapse block control appear in an editor?",
+      "a": "Usually in the gutter next to a block header, in the context menu for a selected block, and on any panel that lists collapsible sections of source code."
+    }
+  ]
+}

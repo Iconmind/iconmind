@@ -1,0 +1,24 @@
+{
+  "slug": "action-step",
+  "sourceHash": "33740bcde6f97934",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Action step icon for agent loop execution",
+  "description": "On a run timeline, the action step icon marks one operation an agent performs. It separates a single action from the surrounding plan.",
+  "overview": "An action step is the single operation an agent carries out inside its loop: one call, one invocation, one thing done before the loop moves on. For anyone building an agent product, the concept separates what the agent decided from what it actually ran, which matters when a run is reviewed or replayed. It shows up in run timelines, step lists and execution logs, and people also search for it as an invoke or call step.",
+  "useCases": [
+    "The step list in an agent run detail view, one row per executed action",
+    "A run timeline marking each action step as it completes during execution",
+    "The execution log panel where a single invoke is expanded to show its result"
+  ],
+  "faqs": [
+    {
+      "q": "What does an action step mean in an agent loop?",
+      "a": "It is one concrete thing an agent actually does during its loop, such as a single call or invocation, as opposed to the planning that comes before it."
+    },
+    {
+      "q": "When should I use the action step icon instead of a general step icon?",
+      "a": "Use it where you want to point at one executed operation, such as a row in a run log or a point on a timeline, rather than at the loop or the plan as a whole."
+    }
+  ]
+}

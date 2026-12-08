@@ -1,0 +1,24 @@
+{
+  "slug": "token-budget",
+  "sourceHash": "c62caa0927c4c999",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Token budget icon for context window limits",
+  "description": "Token budget icon: the cap on tokens a call is allowed to spend. Use it to label max tokens inputs and context window limits.",
+  "overview": "A token budget is the cap on how many tokens a single call may spend, and it shapes what a model can read and return. Teams building AI products show it wherever someone sets a limit or checks what is left. The icon gives that control a fixed mark, so a max tokens field or a context window readout reads the same across screens.",
+  "useCases": [
+    "The max tokens field in a model call configuration form",
+    "A context window meter on a chat session settings panel",
+    "The token allowance row in an API usage summary"
+  ],
+  "faqs": [
+    {
+      "q": "What does a token budget icon mean?",
+      "a": "It stands for the token allowance a call may spend: the context window with a coin in it, marking how many tokens are permitted before the call stops."
+    },
+    {
+      "q": "Where should a token budget icon appear in an AI product?",
+      "a": "Next to any control that sets or reports a token limit, such as a max tokens input, a context window setting or a usage summary that shows tokens spent against the allowance."
+    }
+  ]
+}

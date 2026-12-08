@@ -1,0 +1,24 @@
+{
+  "slug": "test-select",
+  "sourceHash": "d996c412f39017ba",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Test select icon for focused test runs",
+  "description": "Test select icon marks the option to run only the chosen test, so a suite can be narrowed to the case under investigation.",
+  "overview": "Test select covers the moment a developer wants to run one specific test instead of the full suite. In a test runner or editor, it appears next to a test case or in a run menu, letting someone isolate the failing or new case. It is also searched as test.only, the marker that focuses a run.",
+  "useCases": [
+    "The run menu of a test runner, next to a single test case",
+    "A gutter action in an editor that runs only the test at the cursor",
+    "The focused test marker shown in a test file before a run"
+  ],
+  "faqs": [
+    {
+      "q": "What does test select mean in a test runner?",
+      "a": "It means running only the chosen test, not the whole suite. The icon marks the control or marker that narrows a run to one case, often written as test.only."
+    },
+    {
+      "q": "When should I use the test select icon instead of a full run?",
+      "a": "Use it when you are fixing or writing one test and want fast feedback from that case alone. A full suite run stays the default for checking everything."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "arrow-external",
+  "sourceHash": "14517a302f9c9cd7",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "External arrow icon for opening in a new tab",
+  "description": "Use the external arrow icon beside links and buttons that open a new tab or hand off to another app, so the change of place is clear.",
+  "overview": "For anyone building a product, the external arrow marks the point where a click takes someone out of the current page, into a new tab or another app. It appears next to outbound links, documentation references and handoffs to a separate tool, so the change of place is visible before the click. Developers often search for it as arrow-up-right when placing it in a link row or a settings panel.",
+  "useCases": [
+    "The documentation link in a settings panel that opens a separate help site",
+    "A table row action that hands the record off to another app",
+    "The footer link to a status page that loads in a new tab"
+  ],
+  "faqs": [
+    {
+      "q": "What does the external arrow icon mean?",
+      "a": "It shows that the link or button opens somewhere else, in a new tab or another app, rather than loading inside the current page."
+    },
+    {
+      "q": "When should I add an external arrow to a link?",
+      "a": "Add it wherever a click leaves the current page or app, such as outbound links, help references or handoffs to a separate tool, so the change of place is clear."
+    }
+  ]
+}

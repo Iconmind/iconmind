@@ -1,0 +1,24 @@
+{
+  "slug": "key-shield",
+  "sourceHash": "a4e9201269dbc9cc",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "Key shield icon for credential protection",
+  "description": "The key shield icon represents a protected key, a credential held under guard in a security or auth interface.",
+  "overview": "A key shield signals that a credential is stored under protection rather than left exposed. In a product it appears wherever keys, tokens or secrets are created, listed or checked, so people can tell at a glance that the value is guarded. Teams building auth and security screens use it to mark a protected key without adding a label.",
+  "useCases": [
+    "The saved credentials list in an API key management screen",
+    "A row in the auth settings that marks a key as stored under protection",
+    "The confirmation step after a new secret is generated and guarded"
+  ],
+  "faqs": [
+    {
+      "q": "What does the key shield icon mean?",
+      "a": "It shows a shield with a key inside, standing for a credential kept under protection. Use it where a key, token or secret is stored and guarded."
+    },
+    {
+      "q": "Where does a key shield icon belong in an interface?",
+      "a": "On screens that handle credentials: key management lists, auth settings and the state that confirms a secret is protected. It tells people the value is guarded."
+    }
+  ]
+}

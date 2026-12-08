@@ -1,0 +1,24 @@
+{
+  "slug": "mcp-server",
+  "sourceHash": "f6e7c42e1db46ba0",
+  "model": "deepseek-v4.1-flash-1017",
+  "generated": "2026-12-08",
+  "title": "MCP server icon for model tools",
+  "description": "The MCP server icon stands for the provider that hands tools, resources and prompts to a model, as seen in host configuration.",
+  "overview": "An MCP server is the provider side of a model context protocol connection: it exposes tools, resources and prompts that a host can offer to a model. In a product it appears wherever someone registers, inspects or troubleshoots a connection, such as a server list or a transport setting. Developers also search for it as a tool server when they describe what the connection supplies.",
+  "useCases": [
+    "The server list in a host settings screen, showing each registered provider",
+    "A connection detail panel that names the transport, such as stdio",
+    "The empty state shown before any tool server has been added"
+  ],
+  "faqs": [
+    {
+      "q": "What does an MCP server provide to a model?",
+      "a": "It exposes tools, resources and prompts. A host connects to it and makes those available to the model, which is why the icon stands for the provider side of the connection."
+    },
+    {
+      "q": "Where does an MCP server icon belong in an interface?",
+      "a": "Anywhere a connection is registered, listed or checked: a server list, a connection detail panel, or the state shown before a provider is added."
+    }
+  ]
+}
