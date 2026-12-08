@@ -186,7 +186,7 @@ export const BATCH_128: Icon[] = [
     "figure", [raw("M7 5A4 4 0 0 1 12 7A4 4 0 0 1 17 5C19 9 17 19 14.5 19C13 19 13 13 12 13C11 13 11 19 9.5 19C7 19 5 9 7 5Z", "a tooth: a crown over two roots", true), row(21, 7, 17)]),
   c("toothbrush", "Toothbrush", "The head with its bristles and the handle",
     ["toothbrush", "brush", "clean"], [], ["toothbrush", "brush your teeth", "oral care", "brush"],
-    "figure", [poly([[9, 3], [15, 3], [15, 10], [9, 10]], true), col(12, 10, 21), row(6, 9, 15)]),
+    "figure", [poly([[4, 20], [15, 9]]), poly([[13, 7], [17, 3], [21, 7], [17, 11]], true), poly([[15, 5], [19, 9]])]),
   c("surgery", "Surgery", "The mask worn over the mouth",
     ["surgery", "operation", "cut"], ["operation"], ["surgery", "operation", "surgical", "procedure"],
     "figure", [raw("M5 8H19V13A7 5 0 0 1 5 13Z", "the mask over the mouth", true), row(11, 7, 17), row(14, 7, 17), arc(5, 11, 3, 90, 270), arc(19, 11, 3, 270, 90)]),

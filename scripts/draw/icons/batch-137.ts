@@ -111,7 +111,7 @@ export const BATCH_137: Icon[] = [
     "note", [disc(7, 17, 2), disc(15, 17, 2), poly([[9, 17], [9, 5]]), poly([[17, 17], [17, 5]]), poly([[9, 5], [17, 5]])]),
   c("music-sheet", "Sheet music", "The stave with a note on it",
     ["sheet", "stave", "score"], [], ["sheet music", "score", "stave", "notation"],
-    "page", [rect(3, 3, 18, 18, 2), row(8, 6, 18), row(12, 6, 18), disc(9, 16, 2), poly([[11, 16], [11, 9]])]),
+    "page", [rect(3, 3, 18, 18, 2), row(8, 6, 18), disc(10, 15, 2), poly([[12, 15], [12, 10.5]])]),
   c("treble-clef", "Treble clef", "The curl at the top of the stave",
     ["treble", "clef", "curl"], ["g-clef"], ["treble clef", "g clef", "the curl", "notation"],
     "clef", [raw("M12 21C10 21 9 19 9 17C9 13 15 10 15 6C15 4 13 3 12 4C10 5 10 8 11 11C12 15 14 17 14 19", "the clef curling up the stave", false), disc(11, 16, 2)]),

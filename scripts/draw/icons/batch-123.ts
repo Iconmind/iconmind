@@ -141,7 +141,7 @@ export const BATCH_123: Icon[] = [
     "moon", [raw("M13 4A8 8 0 1 0 13 20A6.5 6.5 0 0 1 13 4Z", "a crescent: the long way round one circle and back on a smaller one", true), STAR(19, 7, 2.5), STAR(19, 15, 2.5)]),
   c("moon-crescent", "Crescent moon", "The moon as a crescent",
     ["moon", "crescent", "night"], [], ["crescent moon", "moon", "night", "waxing moon"],
-    "moon", [MOON()]),
+    "moon", [raw("M17.5 3A9 9 0 1 0 17.5 21A7 7 0 0 1 17.5 3Z", "the crescent, moved right so its weight, which sits on its outer curve, lands in the middle of the frame", true)]),
   c("moon-full", "Full moon", "The moon whole, with its two craters",
     ["moon", "full", "round"], [], ["full moon", "whole moon", "round moon", "moonlight"],
     "moon", [disc(12, 12, 9), disc(9, 9, 2), disc(15, 15, 3)]),

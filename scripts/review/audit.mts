@@ -44,6 +44,9 @@ const GLYPHS = new Set([
   "interface/minus", "interface/more-horizontal", "interface/more-vertical",
   "interface/chevron-up", "interface/chevron-down", "interface/chevron-left",
   "interface/chevron-right", "interface/pause", "interface/link", "automation/action",
+  // A treble clef is a written symbol, as narrow as the stave draws it; widening it would
+  // make it some other sign.
+  "education/treble-clef",
 ]);
 /** Metaphors that are inherently anchored, so their centroid legitimately sits off-centre. */
 const ANCHORED = new Set([
@@ -195,6 +198,9 @@ const ANCHORED = new Set([
   "travel/travel-alert",
   // A building and a stair stand on their floor; a shower head hangs from its pipe.
   "education/museum", "home/staircase", "home/shower-head",
+  // A broom's bristles are its weight; a cave is a mouth in a rock standing on the ground,
+  // as the landforms above stand on theirs.
+  "home/broom", "weather/cave",
 ]);
 
 function inkStats(svg: string, size: number) {

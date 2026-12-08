@@ -21,15 +21,19 @@
   "family": "pipette",
   "shapes": [
     {
-      "d": "M9 6L15 6L15 15L12 18L9 15Z",
+      "d": "M10 10L14 14L8 20L4 16Z",
       "closed": true
     },
     {
-      "d": "M9 6A3 3 0 0 1 15 6",
+      "d": "M12 12L14 10",
       "closed": false
     },
     {
-      "d": "M9 11H15",
+      "d": "M13 7.5a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0Z",
+      "closed": true
+    },
+    {
+      "d": "M6 18L3 21",
       "closed": false
     }
   ]

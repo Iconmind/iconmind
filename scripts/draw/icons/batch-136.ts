@@ -45,7 +45,7 @@ export const BATCH_136: Icon[] = [
     "dish", [arc(12, 9, 9, 0, 180), row(9, 3, 21), disc(9, 12, 1), disc(14, 13, 1)]),
   c("pipette", "Pipette", "The dropper with its bulb",
     ["pipette", "dropper", "drop"], ["dropper"], ["pipette", "dropper", "a drop at a time", "measure out"],
-    "pipette", [poly([[9, 6], [15, 6], [15, 15], [12, 18], [9, 15]], true), arc(12, 6, 3, 180, 360), row(11, 9, 15)]),
+    "pipette", [poly([[10, 10], [14, 14], [8, 20], [4, 16]], true), poly([[12, 12], [14, 10]]), disc(16.5, 7.5, 3.5), poly([[6, 18], [3, 21]])]),
   c("bunsen-burner", "Burner", "The flame over the barrel, gas going in",
     ["burner", "flame", "heat"], ["bunsen"], ["bunsen burner", "burner", "heat it", "flame"],
     "burner", [row(21, 4, 20), poly([[10, 21], [10, 12], [14, 12], [14, 21]]), col(12, 8, 12), poly([[14, 17], [19, 17]]), raw("M12 3C13 5.5 15 6.5 15 8A3 3 0 1 1 9 8C9 6 10.5 5.5 10.5 4.5C11 5.5 12 5.5 12 3Z", "a flame over the barrel", true)]),

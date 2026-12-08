@@ -64,7 +64,7 @@ export const BATCH_132: Icon[] = [
     "crib", [row(8, 3, 21), row(20, 3, 21), col(3, 6, 20), col(9, 8, 20), col(15, 8, 20), col(21, 6, 20)]),
   c("nappy", "Nappy", "The nappy with its tabs",
     ["nappy", "diaper", "change"], ["diaper"], ["nappy", "diaper", "change a nappy", "tabs"],
-    "nappy", [poly([[5, 8], [19, 8], [12, 15]], true), poly([[5, 8], [5, 5], [9, 5], [9, 8]]), poly([[15, 8], [15, 5], [19, 5], [19, 8]])]),
+    "nappy", [poly([[5, 11.5], [19, 11.5], [12, 18.5]], true), poly([[5, 11.5], [5, 8.5], [9, 8.5], [9, 11.5]]), poly([[15, 11.5], [15, 8.5], [19, 8.5], [19, 11.5]])]),
   c("pregnancy", "Pregnancy", "The figure carrying",
     ["pregnancy", "expecting", "bump"], ["expecting"], ["pregnancy", "pregnant", "expecting", "bump"],
     "figure", [disc(9, 5, 3), col(9, 8, 18), raw("M9 10C15 10 17 12 17 15C17 17 14 18 9 18", "the bump the body carries", false), poly([[9, 18], [6, 21]]), poly([[9, 18], [12, 21]])]),

@@ -123,7 +123,7 @@ export const BATCH_127: Icon[] = [
     "figure", [poly([[8, 7], [8, 21], [16, 21], [16, 7]], true), poly([[10, 7], [10, 3], [14, 3], [14, 7]]), row(12, 8, 16)]),
   c("litter-pick", "Litter pick", "The grabber picking up a piece of litter",
     ["litter", "pick", "clean-up"], ["clean-up"], ["litter pick", "clean up", "pick up litter", "tidy up"],
-    "figure", [poly([[4, 4], [13, 13]]), poly([[13, 13], [10, 16]]), poly([[13, 13], [16, 16]]), poly([[8, 19], [14, 19], [14, 22], [8, 22]], true)]),
+    "figure", [poly([[6, 3], [15, 12]]), poly([[15, 12], [12, 15]]), poly([[15, 12], [18, 15]]), poly([[10, 17.5], [16, 17.5], [16, 20.5], [10, 20.5]], true)]),
   c("eco-label", "Eco label", "The label with a leaf on it",
     ["label", "eco", "certified"], [], ["eco label", "eco certified", "green label", "environment mark"],
     "label", [poly([[4, 12], [12, 4], [20, 4], [20, 12], [12, 20]], true), LEAF(14, 10, 3.5)]),

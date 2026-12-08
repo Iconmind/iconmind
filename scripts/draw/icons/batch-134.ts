@@ -68,7 +68,7 @@ export const BATCH_134: Icon[] = [
   /* ── where books live ───────────────────────────────────────────────────────── */
   c("bookshelf", "Bookshelf", "The books between two boards",
     ["shelf", "books", "stand"], [], ["bookshelf", "shelf of books", "shelving", "stand"],
-    "shelf", [rect(3, 3, 18, 18, 2), row(12, 3, 21), col(7, 5, 10), col(10, 5, 10), col(14, 14, 19), col(17, 14, 19)]),
+    "shelf", [poly([[3, 3], [3, 21], [21, 21], [21, 3]]), row(12, 3, 21), col(7, 5, 12), col(10, 5, 12), col(15, 14, 21)]),
   c("library", "Library", "The shelves under one roof",
     ["library", "building", "public"], [], ["library", "public library", "the library", "building"],
     "figure", [poly([[4, 12], [12, 4], [20, 12]]), row(14, 6, 18), row(17, 6, 18), row(20, 6, 18)]),

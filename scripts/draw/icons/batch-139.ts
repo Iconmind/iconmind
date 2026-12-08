@@ -33,7 +33,7 @@ export const BATCH_139: Icon[] = [
     "unit", [UNIT(), row(15, 5, 19), poly([[12, 5], [15.5, 8.5], [12, 12], [8.5, 8.5]], true)]),
   c("oven", "Oven", "The door with its handle and dial",
     ["oven", "bake", "door"], [], ["oven", "bake", "roast", "the oven"],
-    "box", [rect(3, 3, 18, 18, 2), row(9, 3, 21), row(6, 6, 14), disc(17, 6, 1), poly([[7, 12], [17, 12], [17, 18], [7, 18]], true)]),
+    "box", [rect(3, 3, 18, 18, 2), row(8.5, 3, 21), disc(17, 5.5, 1), poly([[8, 12.5], [16, 12.5], [16, 17], [8, 17]], true)]),
   c("hob", "Hob", "The four rings on the top",
     ["hob", "rings", "cook"], ["stovetop"], ["hob", "stovetop", "rings", "cook on it"],
     "box", [rect(2, 4, 20, 16, 2), disc(8, 9, 3), disc(16, 9, 3), disc(8, 16, 2), disc(16, 16, 2)]),

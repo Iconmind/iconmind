@@ -189,5 +189,5 @@ export const BATCH_126: Icon[] = [
     "figure", [disc(12, 6, 4), poly([[8, 13], [4, 17]]), col(12, 13, 20), poly([[16, 13], [20, 17]])]),
   c("moonlight", "Moonlight", "The moon with its light falling in beams",
     ["moonlight", "night", "beams"], [], ["moonlight", "moon beams", "night light", "by moonlight"],
-    "figure", [raw("M14 3A7 7 0 1 0 14 15A5.5 5.5 0 0 1 14 3Z", "a crescent: the long way round one circle and back on a smaller one", true), poly([[8, 17], [5, 20]]), col(13, 17, 21), poly([[17, 17], [20, 20]])]),
+    "figure", [raw("M17 3A7 7 0 1 0 17 15A5.5 5.5 0 0 1 17 3Z", "a crescent: the long way round one circle and back on a smaller one", true), poly([[8, 17], [5, 20]]), col(13, 17, 21), poly([[17, 17], [20, 20]])]),
 ];

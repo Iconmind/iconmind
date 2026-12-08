@@ -62,7 +62,7 @@ export const BATCH_120: Icon[] = [
     "figure", [poly([[2, 11], [8, 5], [14, 11]]), poly([[4, 11], [4, 19], [12, 19], [12, 11]]), poly([[15, 14], [17, 12], [19, 14], [21, 12]]), poly([[15, 19], [17, 17], [19, 19], [21, 17]])]),
   c("holiday-apartment", "Holiday apartment", "One flat in a block, marked out from the rest",
     ["apartment", "flat", "self-catering"], ["flat"], ["holiday apartment", "flat", "self catering", "apartment rental"],
-    "hotel", [rect(3, 3, 18, 18, 2), row(12, 3, 21), col(12, 3, 12), poly([[14, 15], [19, 15], [19, 19], [14, 19]], true)]),
+    "hotel", [rect(5, 3, 14, 18, 2), row(12, 5, 19), poly([[12.5, 15], [16, 15], [16, 18], [12.5, 18]], true)]),
   c("cabin", "Cabin", "A log cabin with its chimney",
     ["cabin", "lodge", "wood"], ["lodge"], ["cabin", "log cabin", "lodge", "chalet"],
     "figure", [poly([[3, 11], [12, 2], [21, 11]]), poly([[6, 11], [6, 21], [18, 21], [18, 11]]), row(16, 6, 18), poly([[16, 6], [16, 3], [19, 3], [19, 6]])]),
